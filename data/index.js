@@ -12,6 +12,15 @@ window.TEST_INDEX = [
     duration: 180
   },
   {
+    id: "tnpsc-ae-eec-01",
+    exam: "TNPSC AE",
+    title: "TNPSC AE Electrical – Electrical Circuits Mock Test EEC-01",
+    description: "Full-length Electrical Circuits subject test with detailed solutions. Five options including (E) Answer not known, no negative marking.",
+    questions: 100,
+    marks: 150,
+    duration: 90
+  },
+  {
     id: "tnpsc-ae-psy-06",
     exam: "TNPSC AE",
     title: "TNPSC AE Electrical – Power Systems Mock Test PSY-06",
