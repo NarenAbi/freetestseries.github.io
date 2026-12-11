@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Free GATE EE &amp; TNPSC AE Electrical Mock Tests</title>
-  <meta name="claude:search" content="A free mock test website for GATE Electrical Engineering and TNPSC Assistant Engineer (Electrical) exams. A 3D animated three-phase motor hero, test cards that tilt in 3D, then timed MCQ, MSQ and numerical tests with a question palette, scores, section analysis and worked solutions. Exam-hall style online test series.">
-  <meta name="description" content="Free online mock tests for GATE Electrical Engineering and TNPSC Assistant Engineer (Electrical), with timer, question palette, instant results and detailed solutions.">
+  <title>Free TNPSC AE Electrical Mock Tests</title>
+  <meta name="claude:search" content="A free mock test website for the TNPSC Assistant Engineer (Electrical) exam. A 3D animated three-phase motor hero, test cards that tilt in 3D, then timed MCQ tests with a question palette, scores, section analysis and worked solutions. Exam-hall style online test series.">
+  <meta name="description" content="Free online mock tests for TNPSC Assistant Engineer (AE) Electrical, with timer, question palette, instant results and detailed solutions.">
   <meta name="theme-color" content="#0b1022">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1022'/%3E%3Cpath d='M18 4 8 18h7l-2 10 10-14h-7z' fill='%2319d3b7'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=3">
+  <link rel="stylesheet" href="css/style.css?v=4">
 </head>
 <body class="home">
   <header class="nav" id="nav">
@@ -38,7 +38,7 @@
     <div class="hero-grid">
       <div class="hero-copy">
         <p class="pill"><span class="dot"></span> 100% free · free student account</p>
-        <h1>Crack <span class="grad">GATE EE</span> and <span class="grad">TNPSC AE</span> with real exam practice</h1>
+        <h1>Crack <span class="grad">TNPSC AE Electrical</span> with real exam practice</h1>
         <p class="lead">Timed mock tests in an exam-hall interface, with instant scores, section-wise analysis and step-by-step solutions for every question.</p>
         <div class="hero-cta">
           <a class="btn primary lg" href="#tests">Take a free mock test</a>
@@ -59,22 +59,10 @@
     <section class="band" id="tracks">
       <div class="wrap">
         <div class="section-head reveal">
-          <h2>Choose your exam</h2>
-          <p class="muted">Each track follows its own official pattern and marking scheme.</p>
+          <h2>Your exam</h2>
+          <p class="muted">Every test follows the official TNPSC pattern and marking scheme.</p>
         </div>
         <div class="tracks">
-          <article class="track tilt reveal" data-exam="GATE EE">
-            <div class="track-glow gate"></div>
-            <div class="track-top"><span class="exam-tag gate">GATE EE</span><span class="track-icon">∿</span></div>
-            <h3>GATE Electrical Engineering</h3>
-            <ul class="facts">
-              <li><b>65</b><span>Questions</span></li>
-              <li><b>100</b><span>Marks</span></li>
-              <li><b>3 h</b><span>Duration</span></li>
-            </ul>
-            <p class="muted">MCQ, MSQ and NAT questions. −1/3 negative marking on MCQs only.</p>
-            <button class="btn ghost block" data-go="GATE EE">See GATE tests →</button>
-          </article>
           <article class="track tilt reveal" data-exam="TNPSC AE">
             <div class="track-glow tnpsc"></div>
             <div class="track-top"><span class="exam-tag tnpsc">TNPSC AE</span><span class="track-icon">⚡</span></div>
@@ -87,6 +75,18 @@
             <p class="muted">Degree-standard Electrical Engineering MCQs. No negative marking.</p>
             <button class="btn ghost block" data-go="TNPSC AE">See TNPSC tests →</button>
           </article>
+          <article class="track tilt reveal subjects-card">
+            <div class="track-glow gate"></div>
+            <div class="track-top"><span class="exam-tag gate">Syllabus</span><span class="track-icon">∿</span></div>
+            <h3>All 11 subjects of Paper I</h3>
+            <ul class="subject-list">
+              <li>Electric Circuits</li><li>Electromagnetic Fields</li><li>Measurements &amp; Instrumentation</li>
+              <li>Control Systems</li><li>Electrical Machines</li><li>Power Systems</li>
+              <li>Analog &amp; Digital Electronics</li><li>Power Electronics &amp; Drives</li><li>Microprocessors</li>
+              <li>Signals &amp; Communication</li><li>Renewable Energy &amp; Utilization</li>
+            </ul>
+            <p class="muted">Full mocks follow the official subject weightage; subject tests go deep into one area.</p>
+          </article>
         </div>
       </div>
     </section>
@@ -98,11 +98,7 @@
           <h2>Free mock tests</h2>
           <p class="muted">Pick a test and start right away. Your progress is saved if the page closes.</p>
         </div>
-        <div class="filters reveal" id="filters">
-          <button class="chip active" data-exam="all">All tests</button>
-          <button class="chip" data-exam="GATE EE">GATE EE</button>
-          <button class="chip" data-exam="TNPSC AE">TNPSC AE</button>
-        </div>
+        <div class="filters hidden" id="filters"></div>
         <div id="test-list" class="test-grid"></div>
       </div>
     </section>
@@ -125,7 +121,7 @@
           <h2>Three steps to a better score</h2>
         </div>
         <ol class="steps">
-          <li class="step reveal"><span class="step-n">1</span><h3>Pick a mock</h3><p>Choose GATE EE or TNPSC AE and read the marking scheme.</p></li>
+          <li class="step reveal"><span class="step-n">1</span><h3>Pick a mock</h3><p>Choose a full mock or a subject test and read the marking scheme.</p></li>
           <li class="step reveal"><span class="step-n">2</span><h3>Beat the clock</h3><p>Answer, mark for review and jump around with the palette, just like the real exam.</p></li>
           <li class="step reveal"><span class="step-n">3</span><h3>Learn from every mistake</h3><p>See your score, section analysis and a worked solution for every question.</p></li>
         </ol>
@@ -153,21 +149,21 @@
         </a>
         <p>Free practice tests for Electrical Engineering aspirants.</p>
       </div>
-      <p class="small">All questions are original and written for practice. Check the latest official GATE and TNPSC notifications for the exact exam pattern.</p>
+      <p class="small">All questions are original and written for practice. Check the latest official TNPSC notification for the exact exam pattern.</p>
     </div>
   </footer>
 
   <!-- Always load the newest list of tests (no stale browser copy). -->
   <script>document.write('<script src="data/index.js?t=' + Date.now().toString(36) + '"><\/script>');</script>
-  <script src="vendor/firebase/firebase-app-compat.js?v=3"></script>
-  <script src="vendor/firebase/firebase-auth-compat.js?v=3"></script>
-  <script src="vendor/firebase/firebase-firestore-compat.js?v=3"></script>
+  <script src="vendor/firebase/firebase-app-compat.js?v=4"></script>
+  <script src="vendor/firebase/firebase-auth-compat.js?v=4"></script>
+  <script src="vendor/firebase/firebase-firestore-compat.js?v=4"></script>
   <script src="js/firebase-config.js?v=4"></script>
-  <script src="js/auth.js?v=3"></script>
-  <script src="js/storage.js?v=3"></script>
-  <script src="js/fx.js?v=3"></script>
-  <script src="js/home.js?v=3"></script>
-  <script src="vendor/three.min.js?v=3" defer></script>
-  <script src="js/hero3d.js?v=3" defer></script>
+  <script src="js/auth.js?v=4"></script>
+  <script src="js/storage.js?v=4"></script>
+  <script src="js/fx.js?v=4"></script>
+  <script src="js/home.js?v=4"></script>
+  <script src="vendor/three.min.js?v=4" defer></script>
+  <script src="js/hero3d.js?v=4" defer></script>
 </body>
 </html>

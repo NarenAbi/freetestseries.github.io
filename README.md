@@ -1,4 +1,6 @@
-# FreeTestSeries – free GATE EE & TNPSC AE mock tests
+# FreeTestSeries – free TNPSC AE Electrical mock tests
+
+> GATE EE is hidden for now: `data/gate-ee-mock-01.js` is kept but not listed in `data/index.js`. Add its entry back to show it again.
 
 Live site: https://freetestseries.github.io/
 

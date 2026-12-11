@@ -449,3 +449,7 @@ a { color: var(--primary); }
   .login-visual { display: none; }
   .my-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* Syllabus card on the exam band */
+.subject-list { list-style: none; padding: 0; margin: .2rem 0 1rem; display: flex; flex-wrap: wrap; gap: .45rem; position: relative; }
+.subject-list li { font-size: .82rem; font-weight: 600; padding: .32rem .7rem; border-radius: 99px; background: var(--grey); color: var(--ink); }

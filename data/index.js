@@ -21,15 +21,6 @@ window.TEST_INDEX = [
     duration: 90
   },
   {
-    id: "gate-ee-mock-01",
-    exam: "GATE EE",
-    title: "GATE Electrical – Mini Mock 1",
-    description: "General Aptitude + EE core. MCQ, MSQ and NAT questions with GATE-style negative marking.",
-    questions: 16,
-    marks: 23,
-    duration: 30
-  },
-  {
     id: "tnpsc-ae-mock-01",
     exam: "TNPSC AE",
     title: "TNPSC AE Electrical – Paper I Mini Mock 1",

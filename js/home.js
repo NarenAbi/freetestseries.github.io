@@ -7,7 +7,7 @@
   const tests = window.TEST_INDEX;
   const qCount = tests.reduce((t, x) => t + x.questions, 0);
   document.getElementById("hero-stats").innerHTML = [
-    [tests.length, "Mock tests"], [qCount, "Questions"], [2, "Exams"], ["₹0", "Forever"]
+    [tests.length, "Mock tests"], [qCount, "Questions"], [11, "Subjects"], ["₹0", "Forever"]
   ].map(([n, l]) => `<li><b data-count="${typeof n === "number" ? n : ""}">${n}</b><span>${l}</span></li>`).join("");
 
   const ICON = {
@@ -21,8 +21,8 @@
   const features = [
     ["timer", "Real countdown timer", "Auto-submits at zero and turns red in the last 5 minutes."],
     ["grid", "Exam-style palette", "Answered, not answered, not visited and marked for review, colour-coded."],
-    ["types", "MCQ · MSQ · NAT", "Every GATE question type, including typed numerical answers."],
-    ["chart", "Instant analysis", "Score, accuracy, negative marks and section-wise breakdown."],
+    ["types", "Real TNPSC pattern", "Five options including (E) Answer not known, 1½ marks each, no negative marking."],
+    ["chart", "Instant analysis", "Score, accuracy and a subject-wise breakdown of every attempt."],
     ["book", "Worked solutions", "A clear explanation for every question, filterable by wrong or skipped."],
     ["phone", "Your history, anywhere", "Sign in on any phone or computer to see every past attempt and its solutions."]
   ];
