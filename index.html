@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=2">
+  <link rel="stylesheet" href="css/style.css?v=3">
 </head>
 <body class="home">
   <header class="nav" id="nav">
@@ -23,15 +23,21 @@
       <a href="#tests">Tests</a>
       <a href="#features">Features</a>
       <a href="#how">How it works</a>
+      <a href="#history-band">My attempts</a>
     </nav>
-    <a class="btn primary small nav-cta" href="#tests">Start free</a>
+    <div class="user-chip hidden" id="user-chip">
+      <span class="avatar" id="user-avatar" aria-hidden="true"></span>
+      <span class="user-name" id="user-name"></span>
+      <button class="btn glass small" id="btn-logout" type="button">Log out</button>
+    </div>
+    <a class="btn primary small nav-cta" id="nav-cta" href="#tests">Start free</a>
   </header>
 
   <!-- HERO -->
   <section class="hero">
     <div class="hero-grid">
       <div class="hero-copy">
-        <p class="pill"><span class="dot"></span> 100% free · no sign-up</p>
+        <p class="pill"><span class="dot"></span> 100% free · free student account</p>
         <h1>Crack <span class="grad">GATE EE</span> and <span class="grad">TNPSC AE</span> with real exam practice</h1>
         <p class="lead">Timed mock tests in an exam-hall interface, with instant scores, section-wise analysis and step-by-step solutions for every question.</p>
         <div class="hero-cta">
@@ -130,8 +136,8 @@
     <section class="band" id="history-band">
       <div class="wrap">
         <div class="section-head reveal">
-          <h2>Your recent attempts</h2>
-          <p class="muted">Saved only in this browser.</p>
+          <h2>My attempts</h2>
+          <p class="muted" id="history-note">Saved only in this browser.</p>
         </div>
         <div id="history" class="reveal"></div>
       </div>
@@ -153,10 +159,15 @@
 
   <!-- Always load the newest list of tests (no stale browser copy). -->
   <script>document.write('<script src="data/index.js?t=' + Date.now().toString(36) + '"><\/script>');</script>
-  <script src="js/storage.js?v=2"></script>
-  <script src="js/fx.js?v=2"></script>
-  <script src="js/home.js?v=2"></script>
-  <script src="vendor/three.min.js?v=2" defer></script>
-  <script src="js/hero3d.js?v=2" defer></script>
+  <script src="vendor/firebase/firebase-app-compat.js?v=3"></script>
+  <script src="vendor/firebase/firebase-auth-compat.js?v=3"></script>
+  <script src="vendor/firebase/firebase-firestore-compat.js?v=3"></script>
+  <script src="js/firebase-config.js?v=3"></script>
+  <script src="js/auth.js?v=3"></script>
+  <script src="js/storage.js?v=3"></script>
+  <script src="js/fx.js?v=3"></script>
+  <script src="js/home.js?v=3"></script>
+  <script src="vendor/three.min.js?v=3" defer></script>
+  <script src="js/hero3d.js?v=3" defer></script>
 </body>
 </html>

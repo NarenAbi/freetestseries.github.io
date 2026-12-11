@@ -24,7 +24,7 @@
     ["types", "MCQ · MSQ · NAT", "Every GATE question type, including typed numerical answers."],
     ["chart", "Instant analysis", "Score, accuracy, negative marks and section-wise breakdown."],
     ["book", "Worked solutions", "A clear explanation for every question, filterable by wrong or skipped."],
-    ["phone", "Works on any phone", "Resume after refresh. Nothing to install, nothing to pay."]
+    ["phone", "Your history, anywhere", "Sign in on any phone or computer to see every past attempt and its solutions."]
   ];
   document.getElementById("feature-list").innerHTML = features.map(([ic, t, d], i) => `
     <div class="feature tilt reveal" style="--d:${i * 70}ms">
@@ -32,16 +32,22 @@
       <h3>${t}</h3><p>${d}</p>
     </div>`).join("");
 
+  let attemptsByTest = {};
+
   function renderTests() {
     const shown = tests.filter((t) => filter === "all" || t.exam === filter);
     list.innerHTML = shown.map((t, i) => {
       const inProgress = Store.progress(t.id);
+      const done = attemptsByTest[t.id];
       const gate = t.exam.startsWith("GATE");
+      const badge = inProgress ? `<span class="badge live">In progress</span>`
+        : done ? `<span class="badge free">Best ${done.best}/${t.marks}</span>`
+        : `<span class="badge free">Free</span>`;
       return `
         <article class="card test-card tilt reveal in" style="--d:${i * 80}ms">
           <div class="tc-top">
             <span class="exam-tag ${gate ? "gate" : "tnpsc"}">${esc(t.exam)}</span>
-            ${inProgress ? `<span class="badge live">In progress</span>` : `<span class="badge free">Free</span>`}
+            ${badge}
           </div>
           <h3>${esc(t.title)}</h3>
           <p class="muted">${esc(t.description)}</p>
@@ -50,29 +56,44 @@
             <li><b>${t.marks}</b> Marks</li>
             <li><b>${t.duration}</b> Min</li>
           </ul>
-          <a class="btn primary block" href="test.html?id=${encodeURIComponent(t.id)}">${inProgress ? "Resume test" : "Start test"} →</a>
+          <a class="btn primary block" href="test.html?id=${encodeURIComponent(t.id)}">${inProgress ? "Resume test" : done ? "Take again" : "Start test"} →</a>
         </article>`;
     }).join("") || `<p class="muted">No tests yet.</p>`;
     FX.bindTilt(list);
   }
 
-  function renderHistory() {
-    const attempts = Store.attempts();
+  async function renderHistory() {
+    history.innerHTML = `<p class="muted">Loading your attempts…</p>`;
+    const attempts = await Store.attempts();
+    attemptsByTest = {};
+    attempts.forEach((a) => {
+      const s = attemptsByTest[a.testId] || (attemptsByTest[a.testId] = { best: a.score, count: 0 });
+      s.best = Math.max(s.best, a.score); s.count++;
+    });
+    renderTests();
     if (!attempts.length) {
       history.innerHTML = `<div class="empty"><p>You haven't taken a test yet.</p><a class="btn primary" href="#tests">Take your first mock</a></div>`;
       return;
     }
+    const avgAcc = Math.round(attempts.reduce((t, a) => t + (a.accuracy || 0), 0) / attempts.length);
+    const totalTime = attempts.reduce((t, a) => t + (a.timeTaken || 0), 0);
     history.innerHTML = `
+      <ul class="my-stats">
+        <li><b>${attempts.length}</b><span>Tests taken</span></li>
+        <li><b>${Object.keys(attemptsByTest).length}</b><span>Different tests</span></li>
+        <li><b>${avgAcc}%</b><span>Average accuracy</span></li>
+        <li><b>${fmtTime(totalTime / 1000)}</b><span>Practice time</span></li>
+      </ul>
       <div class="table-wrap"><table class="table">
         <thead><tr><th>Test</th><th class="num">Score</th><th class="num">Accuracy</th><th>Date</th><th></th></tr></thead>
         <tbody>
-          ${attempts.slice(0, 10).map((a) => `
+          ${attempts.map((a) => `
             <tr>
               <td>${esc(a.title)}</td>
-              <td class="num"><b>${a.score}</b> / ${a.maxScore}</td>
-              <td class="num">${a.accuracy}%</td>
+              <td class="num"><b>${esc(a.score)}</b> / ${esc(a.maxScore)}</td>
+              <td class="num">${esc(a.accuracy)}%</td>
               <td class="nowrap">${new Date(a.at).toLocaleDateString()}</td>
-              <td><a href="test.html?id=${encodeURIComponent(a.testId)}&attempt=${a.at}">View →</a></td>
+              <td class="nowrap"><a href="test.html?id=${encodeURIComponent(a.testId)}&attempt=${encodeURIComponent(a.at)}">Result &amp; solutions →</a></td>
             </tr>`).join("")}
         </tbody>
       </table></div>`;
@@ -84,6 +105,17 @@
     renderTests();
   }
 
+  function showUser(u) {
+    if (!u) return;
+    const name = Auth.displayName(u);
+    document.getElementById("user-name").textContent = name;
+    document.getElementById("user-avatar").textContent = name.trim().charAt(0).toUpperCase() || "S";
+    document.getElementById("user-chip").classList.remove("hidden");
+    document.getElementById("nav-cta").classList.add("hidden");
+    document.getElementById("history-note").textContent = "Saved to your account. Sign in on any device to see them.";
+    document.getElementById("btn-logout").addEventListener("click", () => Auth.signOut());
+  }
+
   document.getElementById("filters").addEventListener("click", (e) => {
     const b = e.target.closest("[data-exam]");
     if (b) setFilter(b.dataset.exam);
@@ -93,14 +125,19 @@
     document.getElementById("tests").scrollIntoView({ behavior: "smooth" });
   }));
 
-  renderTests();
-  renderHistory();
-  FX.bindTilt(document);
-  FX.reveal();
-  FX.countUp(document.querySelectorAll("#hero-stats [data-count]"));
-
   const nav = document.getElementById("nav");
   const onScroll = () => nav.classList.toggle("scrolled", window.scrollY > 20);
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
+
+  // Students must sign in first (when login is set up); then show their tests and history.
+  Auth.requireLogin().then(async (u) => {
+    showUser(u);
+    renderTests();
+    FX.bindTilt(document);
+    FX.reveal();
+    FX.countUp(document.querySelectorAll("#hero-stats [data-count]"));
+    await Store.sync();
+    renderHistory();
+  });
 })();

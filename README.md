@@ -54,3 +54,24 @@ Raise the `?v=` number on the changed files in `index.html` and `test.html` (e.g
 - Answers are inside the JS files, so a tech-savvy user can read them. That is fine for free practice.
   For ranked or prize tests, move checking to a server (e.g. Supabase Edge Functions).
 - Write your own questions or use official previous-year papers. Don't copy paid coaching material.
+
+## Student login (Firebase)
+
+Students sign in (Google or email + password) before they can see the tests. Every attempt is
+saved to their account in Firestore, so their history, results and solutions are available on any device.
+
+Login stays **off** until `js/firebase-config.js` has values; until then the site works without
+login and keeps history in the browser only.
+
+To switch it on:
+1. Create a project at https://console.firebase.google.com (the free Spark plan is enough).
+2. **Authentication → Sign-in method:** enable **Google** and **Email/Password**.
+3. **Authentication → Settings → Authorized domains:** add `narenabi.github.io`.
+4. **Firestore Database → Create database** (production mode, region `asia-south1`).
+5. **Firestore → Rules:** paste the contents of `firestore.rules` and click **Publish**.
+6. **Project settings → Your apps → Web (</>)**: register an app and copy the `firebaseConfig`
+   values into `js/firebase-config.js`. These values are public identifiers, not secrets;
+   the security rules are what protect each student's data.
+
+Data layout: `users/{uid}` (name, email, last login) and `users/{uid}/attempts/{timestamp}`.
+Students can only read and write their own data.

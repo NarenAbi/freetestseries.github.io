@@ -11,6 +11,10 @@
 
   // ---------- Load test data (works on file:// and any static host) ----------
   if (!/^[a-z0-9-]+$/.test(testId)) return fail("Test not found.");
+  // Students must be signed in before they can see a test (when login is set up).
+  Auth.requireLogin().then(() => { Store.sync(); loadTest(); });
+
+  function loadTest() {
   const s = document.createElement("script");
   // Version parameter so browsers fetch an updated test instead of an old saved copy.
   s.src = `data/${testId}.js?v=${Date.now().toString(36)}`;
@@ -21,6 +25,7 @@
   };
   s.onerror = () => fail("Test not found.");
   document.body.appendChild(s);
+  }
 
   function fail(msg) {
     const v = $("view-instructions");
@@ -48,13 +53,13 @@
     window.scrollTo(0, 0);
   }
 
-  function init() {
-    document.title = `${test.title} · EE Test Series`;
+  async function init() {
+    document.title = `${test.title} · Free Test Series`;
     $("test-title").textContent = test.title;
     test.sections.forEach((sec, si) => sec.questions.forEach((q) => flat.push({ q, si })));
 
     if (attemptAt) {
-      const a = Store.getAttempt(attemptAt);
+      const a = await Store.getAttempt(attemptAt);
       if (!a || a.testId !== testId) return fail("Attempt not found.");
       return renderResult(evaluate(a.responses), a.timeTaken, false);
     }
