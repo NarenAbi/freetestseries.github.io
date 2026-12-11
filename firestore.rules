@@ -7,8 +7,7 @@ service cloud.firestore {
       match /attempts/{attemptId} {
         allow read, delete: if request.auth != null && request.auth.uid == uid;
         allow create, update: if request.auth != null && request.auth.uid == uid
-          && request.resource.data.keys().hasAll(["at", "testId", "score", "maxScore"])
-          && request.resource.size() < 200000;
+          && request.resource.data.keys().hasAll(["at", "testId", "score", "maxScore"]);
       }
     }
   }
