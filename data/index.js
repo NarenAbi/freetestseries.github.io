@@ -12,6 +12,15 @@ window.TEST_INDEX = [
     duration: 180
   },
   {
+    id: "tnpsc-ae-csy-04",
+    exam: "TNPSC AE",
+    title: "TNPSC AE Electrical – Control Systems Mock Test CSY-04",
+    description: "Full-length Control Systems subject test with block diagrams, Routh arrays and step-by-step solutions. Five options including (E) Answer not known, no negative marking.",
+    questions: 100,
+    marks: 150,
+    duration: 90
+  },
+  {
     id: "tnpsc-ae-emf-02",
     exam: "TNPSC AE",
     title: "TNPSC AE Electrical – Electric and Magnetic Fields Mock Test EMF-02",

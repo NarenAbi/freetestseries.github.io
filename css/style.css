@@ -457,3 +457,9 @@ a { color: var(--primary); }
 /* Last question: "Save & Submit" */
 .btn.submit-now { background: var(--good); color: #fff; border-color: transparent; box-shadow: 0 6px 18px rgba(22, 163, 106, .3); }
 .btn.submit-now:hover { filter: brightness(1.05); }
+
+/* Routh arrays and figures inside solutions */
+.explanation table.routh { border-collapse: collapse; margin: .5rem 0 .6rem; font-variant-numeric: tabular-nums; background: #fff; border-radius: 8px; overflow: hidden; display: block; max-width: 100%; overflow-x: auto; width: max-content; }
+.explanation table.routh td { border: 1px solid var(--line); padding: .3rem .75rem; white-space: nowrap; }
+.explanation table.routh td:first-child { font-weight: 700; background: var(--grey); }
+.explanation .sol-fig { display: block; max-width: 100%; height: auto; margin: .5rem auto; background: #fff; border-radius: 8px; }

@@ -23,12 +23,46 @@ def rich(s):
     return re.sub(r"([_^])\{([^}]*)\}", lambda m: f"<{'sub' if m[1] == '_' else 'sup'}>{m[2]}</{'sub' if m[1] == '_' else 'sup'}>", s)
 
 def lines(s):
-    return "<br>".join(rich(x) for x in (s if isinstance(s, list) else [s]))
+    """Solution lines -> HTML. Items may be text, {"row": [...]} (a Routh-array row:
+    consecutive rows become one table) or {"fig": dataURI} (a figure)."""
+    parts, rows = [], []
+    def flush():
+        if rows:
+            width = max(len(r) for r in rows)
+            body = "".join("<tr>" + "".join(f"<td>{rich(c)}</td>" for c in r) + "<td></td>" * (width - len(r)) + "</tr>" for r in rows)
+            parts.append(f'<table class="routh">{body}</table>')
+            rows.clear()
+    for x in (s if isinstance(s, list) else [s]):
+        if isinstance(x, str):
+            flush(); parts.append(rich(x) + "<br>")
+        elif "row" in x:
+            rows.append(x["row"])
+        elif "fig" in x:
+            flush(); parts.append(f'<img class="sol-fig" src="{check_img(x["fig"])}" alt="Figure for the solution">')
+        else:
+            raise ValueError(f"unknown solution item {x!r}")
+    flush()
+    out = "".join(parts)
+    return out[:-4] if out.endswith("<br>") else out
+
+def check_img(uri):
+    import base64
+    m = re.fullmatch(r"data:image/(png|jpeg|gif|webp);base64,([A-Za-z0-9+/=]+)", uri)
+    assert m, "unexpected image format"
+    raw = base64.b64decode(m[2], validate=True)
+    assert raw[:8] == b"\x89PNG\r\n\x1a\n" or m[1] != "png", "PNG data is damaged"
+    return uri
 
 for i, q in enumerate(Q):
     assert isinstance(q["q"], str) and len(q["o"]) == 4 and q["a"] in (0, 1, 2, 3), i + 1
-qs = [{"type": "mcq", "marks": mark, "text": rich(q["q"]), "options": [rich(o) for o in q["o"]],
-       "answer": q["a"], "explanation": lines(q["s"])} for q in Q]
+    assert set(q) <= {"q", "o", "a", "s", "f"}, (i + 1, set(q))
+qs = []
+for q in Q:
+    item = {"type": "mcq", "marks": mark, "text": rich(q["q"]), "options": [rich(o) for o in q["o"]],
+            "answer": q["a"], "explanation": lines(q["s"])}
+    if q.get("f"):
+        item["figures"] = [check_img(u) for u in q["f"]]
+    qs.append(item)
 total = len(Q) * mark
 data = {
     "id": test_id, "exam": "TNPSC AE",
@@ -44,4 +78,5 @@ data = {
 with open(out_path, "w", encoding="utf-8") as f:
     f.write(f"// TNPSC AE (Electrical) Mock Test {code}: {subject}. Converted from the author's mock test page.\n")
     f.write(f'(window.TEST_DATA = window.TEST_DATA || {{}})["{test_id}"] = ' + json.dumps(data, ensure_ascii=False, indent=1) + ";\n")
+print(f"{sum(1 for q in qs if 'figures' in q)} questions with figures;", end=" ")
 print(f"{len(Q)} questions, {duration} min, {total:g} marks, answers", dict(Counter('ABCD'[q['a']] for q in Q)))
