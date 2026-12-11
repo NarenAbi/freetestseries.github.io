@@ -12,7 +12,8 @@
   // ---------- Load test data (works on file:// and any static host) ----------
   if (!/^[a-z0-9-]+$/.test(testId)) return fail("Test not found.");
   const s = document.createElement("script");
-  s.src = `data/${testId}.js`;
+  // Version parameter so browsers fetch an updated test instead of an old saved copy.
+  s.src = `data/${testId}.js?v=${Date.now().toString(36)}`;
   s.onload = () => {
     test = window.TEST_DATA && window.TEST_DATA[testId];
     if (!test) return fail("Test not found.");
