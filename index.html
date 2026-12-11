@@ -4,43 +4,158 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Free GATE EE &amp; TNPSC AE Electrical Mock Tests</title>
-  <meta name="claude:search" content="A free mock test website for GATE Electrical Engineering and TNPSC Assistant Engineer (Electrical) exams. Pick a test, answer timed MCQ, MSQ and numerical questions with a question palette, then see your score, section analysis and worked solutions. Exam-hall style online test series.">
+  <meta name="claude:search" content="A free mock test website for GATE Electrical Engineering and TNPSC Assistant Engineer (Electrical) exams. A 3D animated three-phase motor hero, test cards that tilt in 3D, then timed MCQ, MSQ and numerical tests with a question palette, scores, section analysis and worked solutions. Exam-hall style online test series.">
   <meta name="description" content="Free online mock tests for GATE Electrical Engineering and TNPSC Assistant Engineer (Electrical), with timer, question palette, instant results and detailed solutions.">
+  <meta name="theme-color" content="#0b1022">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1022'/%3E%3Cpath d='M18 4 8 18h7l-2 10 10-14h-7z' fill='%2319d3b7'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-  <header class="site-header">
-    <a class="brand" href="index.html">⚡ EE Test Series</a>
-    <span class="tagline">Free mock tests · GATE EE · TNPSC AE</span>
+<body class="home">
+  <header class="nav" id="nav">
+    <a class="brand" href="index.html" aria-label="Free Test Series home">
+      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="currentColor"/><path d="M18 4 8 18h7l-2 10 10-14h-7z" fill="#19d3b7"/></svg>
+      <span>Free<b>Test</b>Series</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#tests">Tests</a>
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+    </nav>
+    <a class="btn primary small nav-cta" href="#tests">Start free</a>
   </header>
 
-  <main class="container">
-    <section class="hero">
-      <h1>Free Electrical Engineering Mock Tests</h1>
-      <p>Practise in an exam-like interface: timer, question palette, mark for review, instant score and step-by-step solutions.</p>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="pill"><span class="dot"></span> 100% free · no sign-up</p>
+        <h1>Crack <span class="grad">GATE EE</span> and <span class="grad">TNPSC AE</span> with real exam practice</h1>
+        <p class="lead">Timed mock tests in an exam-hall interface, with instant scores, section-wise analysis and step-by-step solutions for every question.</p>
+        <div class="hero-cta">
+          <a class="btn primary lg" href="#tests">Take a free mock test</a>
+          <a class="btn glass lg" href="#how">How it works</a>
+        </div>
+        <ul class="hero-stats" id="hero-stats"></ul>
+      </div>
+      <div class="hero-visual" id="hero-visual" aria-hidden="true">
+        <canvas id="hero-canvas"></canvas>
+        <div class="phase-legend"><span class="r">R</span><span class="y">Y</span><span class="b">B</span> Rotating magnetic field</div>
+      </div>
+    </div>
+    <div class="hero-wave" aria-hidden="true"></div>
+  </section>
+
+  <main>
+    <!-- EXAM TRACKS -->
+    <section class="band" id="tracks">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>Choose your exam</h2>
+          <p class="muted">Each track follows its own official pattern and marking scheme.</p>
+        </div>
+        <div class="tracks">
+          <article class="track tilt reveal" data-exam="GATE EE">
+            <div class="track-glow gate"></div>
+            <div class="track-top"><span class="exam-tag gate">GATE EE</span><span class="track-icon">∿</span></div>
+            <h3>GATE Electrical Engineering</h3>
+            <ul class="facts">
+              <li><b>65</b><span>Questions</span></li>
+              <li><b>100</b><span>Marks</span></li>
+              <li><b>3 h</b><span>Duration</span></li>
+            </ul>
+            <p class="muted">MCQ, MSQ and NAT questions. −1/3 negative marking on MCQs only.</p>
+            <button class="btn ghost block" data-go="GATE EE">See GATE tests →</button>
+          </article>
+          <article class="track tilt reveal" data-exam="TNPSC AE">
+            <div class="track-glow tnpsc"></div>
+            <div class="track-top"><span class="exam-tag tnpsc">TNPSC AE</span><span class="track-icon">⚡</span></div>
+            <h3>TNPSC Assistant Engineer (Electrical)</h3>
+            <ul class="facts">
+              <li><b>200</b><span>Questions</span></li>
+              <li><b>300</b><span>Marks</span></li>
+              <li><b>3 h</b><span>Paper I</span></li>
+            </ul>
+            <p class="muted">Degree-standard Electrical Engineering MCQs. No negative marking.</p>
+            <button class="btn ghost block" data-go="TNPSC AE">See TNPSC tests →</button>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <div class="filters" role="tablist" id="filters">
-      <button class="chip active" data-exam="all">All tests</button>
-      <button class="chip" data-exam="GATE EE">GATE EE</button>
-      <button class="chip" data-exam="TNPSC AE">TNPSC AE</button>
-    </div>
+    <!-- TESTS -->
+    <section class="band alt" id="tests">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>Free mock tests</h2>
+          <p class="muted">Pick a test and start right away. Your progress is saved if the page closes.</p>
+        </div>
+        <div class="filters reveal" id="filters">
+          <button class="chip active" data-exam="all">All tests</button>
+          <button class="chip" data-exam="GATE EE">GATE EE</button>
+          <button class="chip" data-exam="TNPSC AE">TNPSC AE</button>
+        </div>
+        <div id="test-list" class="test-grid"></div>
+      </div>
+    </section>
 
-    <section id="test-list" class="test-grid"></section>
+    <!-- FEATURES -->
+    <section class="band" id="features">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>Everything the real exam has</h2>
+          <p class="muted">Practise the interface as much as the syllabus, so exam day feels familiar.</p>
+        </div>
+        <div class="features" id="feature-list"></div>
+      </div>
+    </section>
 
-    <section class="history">
-      <h2>Your recent attempts</h2>
-      <p class="muted small">Saved only in this browser.</p>
-      <div id="history"></div>
+    <!-- HOW -->
+    <section class="band dark" id="how">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>Three steps to a better score</h2>
+        </div>
+        <ol class="steps">
+          <li class="step reveal"><span class="step-n">1</span><h3>Pick a mock</h3><p>Choose GATE EE or TNPSC AE and read the marking scheme.</p></li>
+          <li class="step reveal"><span class="step-n">2</span><h3>Beat the clock</h3><p>Answer, mark for review and jump around with the palette, just like the real exam.</p></li>
+          <li class="step reveal"><span class="step-n">3</span><h3>Learn from every mistake</h3><p>See your score, section analysis and a worked solution for every question.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- HISTORY -->
+    <section class="band" id="history-band">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>Your recent attempts</h2>
+          <p class="muted">Saved only in this browser.</p>
+        </div>
+        <div id="history" class="reveal"></div>
+      </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <p>Free practice tests. Questions are original and written for practice; check the latest official notification for the exact exam pattern.</p>
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div>
+        <a class="brand" href="index.html">
+          <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="currentColor"/><path d="M18 4 8 18h7l-2 10 10-14h-7z" fill="#19d3b7"/></svg>
+          <span>Free<b>Test</b>Series</span>
+        </a>
+        <p>Free practice tests for Electrical Engineering aspirants.</p>
+      </div>
+      <p class="small">All questions are original and written for practice. Check the latest official GATE and TNPSC notifications for the exact exam pattern.</p>
+    </div>
   </footer>
 
   <script src="data/index.js"></script>
   <script src="js/storage.js"></script>
+  <script src="js/fx.js"></script>
   <script src="js/home.js"></script>
+  <script src="vendor/three.min.js" defer></script>
+  <script src="js/hero3d.js" defer></script>
 </body>
 </html>

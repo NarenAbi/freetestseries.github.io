@@ -1,6 +1,9 @@
-# EE Test Series – free GATE EE & TNPSC AE mock tests
+# FreeTestSeries – free GATE EE & TNPSC AE mock tests
+
+Live site: https://freetestseries.github.io/
 
 A free, static mock-test website. No server, no database, no cost.
+The home page has a 3D animated three-phase motor (three.js, bundled in `vendor/`), 3D-tilt cards and scroll animations.
 
 **Features:** test list with exam filter · instructions page · countdown timer with auto-submit ·
 GATE-style question palette (answered / not answered / not visited / marked for review) ·
@@ -12,10 +15,10 @@ mobile-friendly.
 Open `index.html` in a browser. That's it.
 
 ## Put it online for free (GitHub Pages)
-1. Create a free account at github.com and make a new **public** repository, e.g. `ee-test-series`.
+1. On the GitHub account `freetestseries`, create a **public** repository named exactly `freetestseries.github.io`.
 2. Upload all files in this folder (keep the folder structure).
 3. Repository → **Settings → Pages** → Source: *Deploy from a branch* → Branch: `main`, folder `/ (root)` → Save.
-4. After a minute your site is live at `https://<your-username>.github.io/ee-test-series/`.
+4. After a minute or two the site is live at `https://freetestseries.github.io/`.
 
 (Netlify or Cloudflare Pages also work: drag and drop this folder.)
 

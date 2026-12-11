@@ -23,7 +23,7 @@
 
   function fail(msg) {
     const v = $("view-instructions");
-    v.innerHTML = `<div class="card"><h2>${esc(msg)}</h2><a class="btn primary" href="index.html">Back to tests</a></div>`;
+    v.innerHTML = `<div class="card empty"><h2>${esc(msg)}</h2><a class="btn primary" href="index.html">Back to tests</a></div>`;
     show("view-instructions");
   }
 
@@ -52,9 +52,11 @@
     const total = flat.reduce((t, f) => t + f.q.marks, 0);
     const v = $("view-instructions");
     v.innerHTML = `
-      <div class="card">
-        <span class="exam-tag ${test.exam.startsWith("GATE") ? "gate" : "tnpsc"}">${esc(test.exam)}</span>
-        <h1>${esc(test.title)}</h1>
+      <div class="card intro-card">
+        <div class="intro-head">
+          <span class="exam-tag ${test.exam.startsWith("GATE") ? "gate" : "tnpsc"}">${esc(test.exam)}</span>
+          <h1>${esc(test.title)}</h1>
+        </div>
         <ul class="meta">
           <li><b>${flat.length}</b> Questions</li>
           <li><b>${total}</b> Marks</li>
@@ -191,6 +193,10 @@
       if (multi) body += `<p class="muted small">Select ALL correct options.</p>`;
     }
     $("q-body").innerHTML = body;
+    const card = $("q-card");
+    card.classList.remove("enter");
+    void card.offsetWidth;
+    card.classList.add("enter");
 
     if (q.type === "nat") {
       const inp = $("nat-input");
@@ -220,6 +226,8 @@
     const counts = { "answered": 0, "not-answered": 0, "not-visited": 0, "marked": 0, "answered-marked": 0 };
     flat.forEach((_, i) => counts[statusOf(i)]++);
     $("legend").innerHTML = legendHtml(counts);
+    const done = counts["answered"] + counts["answered-marked"];
+    $("progress-bar").style.width = (done / flat.length) * 100 + "%";
     $("palette-grid").innerHTML = test.sections.map((sec, si) => `
       <div class="pal-section">
         <div class="pal-title">${esc(sec.name)}</div>
@@ -236,7 +244,7 @@
     state.visited[i] = true;
     persist();
     renderQuestion();
-    $("palette").classList.remove("open");
+    closeDrawer();
   }
 
   $("palette-grid").onclick = (e) => {
@@ -257,7 +265,9 @@
     persist();
     renderQuestion();
   };
-  $("palette-toggle").onclick = () => $("palette").classList.toggle("open");
+  function closeDrawer() { $("palette").classList.remove("open"); $("scrim").classList.remove("on"); }
+  $("palette-toggle").onclick = () => { $("palette").classList.add("open"); $("scrim").classList.add("on"); };
+  $("scrim").onclick = closeDrawer;
   $("btn-submit").onclick = confirmSubmit;
 
   function confirmSubmit() {
@@ -304,7 +314,7 @@
     });
     Store.clearProgress(testId);
     history.replaceState(null, "", `test.html?id=${encodeURIComponent(testId)}&attempt=${at}`);
-    renderResult(res, timeTaken, auto);
+    renderResult(res, timeTaken, auto, true);
   }
 
   // ---------- Scoring ----------
@@ -346,22 +356,22 @@
   }
 
   // ---------- Result ----------
-  function renderResult(res, timeTaken, auto) {
+  function renderResult(res, timeTaken, auto, fresh) {
     const pct = res.max ? Math.max(0, Math.round((res.score / res.max) * 100)) : 0;
     $("view-result").innerHTML = `
       ${auto ? `<div class="notice">Time is up. Your test was submitted automatically.</div>` : ""}
       <div class="card">
-        <h1>Your Result</h1>
-        <p class="muted">${esc(test.title)}</p>
+        <p class="eyebrow-muted">${esc(test.title)}</p>
+        <h1>${pct >= 75 ? "Outstanding work!" : pct >= 50 ? "Good attempt!" : pct >= 25 ? "Keep going, you're improving" : "Every mock makes you stronger"}</h1>
         <div class="score-row">
-          <div class="score-ring" style="--p:${pct}"><span>${res.score}<small>/ ${res.max}</small></span></div>
+          <div class="score-ring" id="score-ring" style="--p:0"><span><b data-count="${res.score}">${res.score}</b><small>out of ${res.max}</small></span></div>
           <div class="stats">
             <div class="stat"><b class="good-text">${res.correct}</b><span>Correct</span></div>
             <div class="stat"><b class="bad-text">${res.wrong}</b><span>Wrong</span></div>
             <div class="stat"><b>${res.skipped}</b><span>Skipped</span></div>
             <div class="stat"><b>${res.accuracy}%</b><span>Accuracy</span></div>
             <div class="stat"><b>${fmtTime(timeTaken / 1000)}</b><span>Time taken</span></div>
-            <div class="stat"><b class="bad-text">−${res.negative}</b><span>Negative marks</span></div>
+            <div class="stat"><b class="${res.negative ? "bad-text" : ""}">${res.negative ? "−" + res.negative : "0"}</b><span>Negative marks</span></div>
           </div>
         </div>
         <h3>Section-wise analysis</h3>
@@ -376,6 +386,11 @@
         </div>
       </div>`;
     show("view-result");
+    const ring = $("score-ring");
+    if (FX.reduce) ring.style.setProperty("--p", pct);
+    else requestAnimationFrame(() => requestAnimationFrame(() => ring.style.setProperty("--p", pct)));
+    FX.countUp(ring.querySelectorAll("[data-count]"));
+    if (fresh && pct >= 50) setTimeout(FX.confetti, 500);
     $("btn-solutions").onclick = () => renderSolutions(res, "all");
   }
 
