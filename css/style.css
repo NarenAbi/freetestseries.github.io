@@ -453,3 +453,7 @@ a { color: var(--primary); }
 /* Syllabus card on the exam band */
 .subject-list { list-style: none; padding: 0; margin: .2rem 0 1rem; display: flex; flex-wrap: wrap; gap: .45rem; position: relative; }
 .subject-list li { font-size: .82rem; font-weight: 600; padding: .32rem .7rem; border-radius: 99px; background: var(--grey); color: var(--ink); }
+
+/* Last question: "Save & Submit" */
+.btn.submit-now { background: var(--good); color: #fff; border-color: transparent; box-shadow: 0 6px 18px rgba(22, 163, 106, .3); }
+.btn.submit-now:hover { filter: brightness(1.05); }

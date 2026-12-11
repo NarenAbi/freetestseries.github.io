@@ -239,6 +239,13 @@
       });
     }
     $("btn-prev").disabled = i === 0;
+    // On the last question, "Save & Next" becomes "Save & Submit" so students can finish
+    // without opening the question panel (it is hidden in a drawer on phones).
+    const last = i === flat.length - 1;
+    $("btn-next").textContent = last ? "Save & Submit ✓" : "Save & Next →";
+    $("btn-next").classList.toggle("primary", !last);
+    $("btn-next").classList.toggle("submit-now", last);
+    $("btn-mark").textContent = last ? "Mark for Review" : "Mark for Review & Next";
     renderPalette();
   }
 
@@ -274,7 +281,9 @@
   $("btn-prev").onclick = () => goTo(state.current - 1);
   $("btn-next").onclick = () => {
     state.marked[state.current] = false;
-    state.current < flat.length - 1 ? goTo(state.current + 1) : (persist(), renderPalette());
+    if (state.current < flat.length - 1) return goTo(state.current + 1);
+    persist(); renderPalette();
+    confirmSubmit();
   };
   $("btn-mark").onclick = () => {
     state.marked[state.current] = true;
