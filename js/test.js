@@ -27,6 +27,20 @@
     show("view-instructions");
   }
 
+  // Options shown for a question: TNPSC-style tests add "(E) Answer not known" to MCQs.
+  function optsOf(q) {
+    return q.type === "mcq" && test.answerNotKnown ? q.options.concat(["Answer not known"]) : q.options;
+  }
+  function isNotKnown(q, r) {
+    return q.type === "mcq" && !!test.answerNotKnown && r === q.options.length;
+  }
+  // Figures: only embedded data:image URIs are allowed.
+  function figHtml(q) {
+    return (q.figures || [])
+      .filter((u) => /^data:image\/(png|jpeg|gif|webp);base64,[A-Za-z0-9+/=]+$/.test(u))
+      .map((u) => `<div class="q-fig"><img src="${u}" alt="Figure for this question" loading="lazy"></div>`).join("");
+  }
+
   function show(id) {
     ["view-instructions", "view-exam", "view-result", "view-solutions"].forEach((v) => $(v).classList.toggle("hidden", v !== id));
     $("timer").classList.toggle("hidden", id !== "view-exam");
@@ -177,14 +191,14 @@
       <span class="badge ${neg ? "bad" : ""}">${neg ? "−" + neg : "No negative"}</span>`;
 
     const r = state.responses[i];
-    let body = `<div class="q-text">${q.text}</div>`;
+    let body = `<div class="q-text">${q.text}</div>${figHtml(q)}`;
     if (q.type === "nat") {
       body += `<label class="nat"><span>Your answer:</span>
         <input id="nat-input" type="text" inputmode="decimal" autocomplete="off" placeholder="Enter a number" value="${r != null ? esc(r) : ""}"></label>
         <p class="muted small">Numbers only (e.g. 5.54 or -2).</p>`;
     } else {
       const multi = q.type === "msq";
-      body += `<div class="options">${q.options.map((opt, oi) => {
+      body += `<div class="options">${optsOf(q).map((opt, oi) => {
         const checked = multi ? Array.isArray(r) && r.includes(oi) : r === oi;
         return `<label class="option ${checked ? "selected" : ""}">
           <input type="${multi ? "checkbox" : "radio"}" name="opt" value="${oi}" ${checked ? "checked" : ""}>
@@ -320,6 +334,7 @@
   // ---------- Scoring ----------
   function judge(q, r) {
     if (r === undefined || r === null || (Array.isArray(r) && !r.length) || String(r).trim() === "") return "skipped";
+    if (isNotKnown(q, r)) return "skipped";
     if (q.type === "mcq") return r === q.answer ? "correct" : "wrong";
     if (q.type === "msq") {
       const a = [...q.answer].sort().join(","), b = [...r].sort().join(",");
@@ -416,7 +431,7 @@
         if (q.type !== "nat") {
           const correctSet = Array.isArray(q.answer) ? q.answer : [q.answer];
           const mine = it.r === undefined ? [] : Array.isArray(it.r) ? it.r : [it.r];
-          opts = `<div class="options">${q.options.map((o, oi) => {
+          opts = `<div class="options">${optsOf(q).map((o, oi) => {
             const isC = correctSet.includes(oi), isMine = mine.includes(oi);
             return `<div class="option static ${isC ? "is-correct" : isMine ? "is-wrong" : ""}">
               <span class="opt-letter">${LETTERS[oi]}</span><span class="opt-text">${o}</span>
@@ -432,10 +447,11 @@
               <span class="badges">
                 <span class="badge">${TYPE_LABEL[q.type]}</span>
                 <span class="badge ${it.verdict === "correct" ? "good" : it.verdict === "wrong" ? "bad" : ""}">
-                  ${it.verdict === "correct" ? "Correct" : it.verdict === "wrong" ? "Wrong" : "Skipped"} · ${it.marks > 0 ? "+" : ""}${+it.marks.toFixed(2)}</span>
+                  ${it.verdict === "correct" ? "Correct" : it.verdict === "wrong" ? "Wrong" : isNotKnown(q, it.r) ? "Not known" : "Skipped"} · ${it.marks > 0 ? "+" : ""}${+it.marks.toFixed(2)}</span>
               </span>
             </div>
             <div class="q-text">${q.text}</div>
+            ${figHtml(q)}
             ${opts}
             <p><b>Correct answer:</b> ${fmtAns(q, q.answer)}</p>
             ${q.explanation ? `<div class="explanation"><b>Explanation:</b> ${q.explanation}</div>` : ""}

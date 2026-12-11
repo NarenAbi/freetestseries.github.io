@@ -35,6 +35,8 @@ Open `index.html` in a browser. That's it.
 { type: "msq", marks: 2, text: "...", options: [...], answer: [0, 2], explanation: "..." }              // all correct indices
 { type: "nat", marks: 2, text: "...", answer: { min: 5.50, max: 5.58 }, explanation: "..." }          // accepted range
 ```
+- `answerNotKnown: true` on the test adds TNPSC's option (E) "Answer not known" to every MCQ (scores 0, counted as not attempted).
+- `figures: ["data:image/png;base64,..."]` on a question shows images under the question text and in the solutions.
 - `negativeFraction` on the test: `1/3` for GATE (applied to MCQ only), `0` for TNPSC.
 - Question text and explanations accept simple HTML: `<sub>`, `<sup>`, `<b>`, `<i>`, `<br>`, `<img src="...">`.
 

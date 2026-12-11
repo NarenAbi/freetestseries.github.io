@@ -3,6 +3,15 @@
 // "id" must match the file name (data/<id>.js) and use only a-z, 0-9 and "-".
 window.TEST_INDEX = [
   {
+    id: "tnpsc-ae-psy-06",
+    exam: "TNPSC AE",
+    title: "TNPSC AE Electrical – Power Systems Mock Test PSY-06",
+    description: "Full-length Power Systems subject test with figures and detailed solutions. Five options including (E) Answer not known, no negative marking.",
+    questions: 100,
+    marks: 150,
+    duration: 90
+  },
+  {
     id: "gate-ee-mock-01",
     exam: "GATE EE",
     title: "GATE Electrical – Mini Mock 1",

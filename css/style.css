@@ -287,6 +287,10 @@ a { color: var(--primary); }
 }
 .exam-actions #btn-prev { margin-right: auto; }
 
+/* Figures inside questions */
+.q-fig { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: .6rem; margin: 0 0 1.1rem; overflow-x: auto; }
+.q-fig img { display: block; max-width: 100%; height: auto; margin: 0 auto; }
+
 /* Palette */
 .palette { background: #fff; border-left: 1px solid var(--line); padding: 1.1rem; overflow-y: auto; max-height: calc(100vh - 60px); position: sticky; top: 60px; }
 .legend { display: grid; gap: .45rem; font-size: .8rem; margin-bottom: 1.1rem; padding-bottom: 1rem; border-bottom: 1px solid var(--line); }
