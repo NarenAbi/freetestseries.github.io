@@ -1,0 +1,433 @@
+(function () {
+  const $ = (id) => document.getElementById(id);
+  const LETTERS = "ABCDEFGH";
+  const TYPE_LABEL = { mcq: "MCQ", msq: "MSQ", nat: "NAT" };
+
+  const params = new URLSearchParams(location.search);
+  const testId = params.get("id") || "";
+  const attemptAt = params.get("attempt");
+
+  let test, flat = [], state, timerHandle, examRunning = false;
+
+  // ---------- Load test data (works on file:// and any static host) ----------
+  if (!/^[a-z0-9-]+$/.test(testId)) return fail("Test not found.");
+  const s = document.createElement("script");
+  s.src = `data/${testId}.js`;
+  s.onload = () => {
+    test = window.TEST_DATA && window.TEST_DATA[testId];
+    if (!test) return fail("Test not found.");
+    init();
+  };
+  s.onerror = () => fail("Test not found.");
+  document.body.appendChild(s);
+
+  function fail(msg) {
+    const v = $("view-instructions");
+    v.innerHTML = `<div class="card"><h2>${esc(msg)}</h2><a class="btn primary" href="index.html">Back to tests</a></div>`;
+    show("view-instructions");
+  }
+
+  function show(id) {
+    ["view-instructions", "view-exam", "view-result", "view-solutions"].forEach((v) => $(v).classList.toggle("hidden", v !== id));
+    $("timer").classList.toggle("hidden", id !== "view-exam");
+    window.scrollTo(0, 0);
+  }
+
+  function init() {
+    document.title = `${test.title} · EE Test Series`;
+    $("test-title").textContent = test.title;
+    test.sections.forEach((sec, si) => sec.questions.forEach((q) => flat.push({ q, si })));
+
+    if (attemptAt) {
+      const a = Store.getAttempt(attemptAt);
+      if (!a || a.testId !== testId) return fail("Attempt not found.");
+      return renderResult(evaluate(a.responses), a.timeTaken, false);
+    }
+    renderInstructions();
+  }
+
+  // ---------- Instructions ----------
+  function renderInstructions() {
+    const saved = Store.progress(testId);
+    const total = flat.reduce((t, f) => t + f.q.marks, 0);
+    const v = $("view-instructions");
+    v.innerHTML = `
+      <div class="card">
+        <span class="exam-tag ${test.exam.startsWith("GATE") ? "gate" : "tnpsc"}">${esc(test.exam)}</span>
+        <h1>${esc(test.title)}</h1>
+        <ul class="meta">
+          <li><b>${flat.length}</b> Questions</li>
+          <li><b>${total}</b> Marks</li>
+          <li><b>${test.duration}</b> Minutes</li>
+        </ul>
+        <h3>Sections</h3>
+        <table class="table">
+          <thead><tr><th>Section</th><th>Questions</th><th>Marks</th></tr></thead>
+          <tbody>${test.sections.map((s) => `<tr><td>${esc(s.name)}</td><td>${s.questions.length}</td><td>${s.questions.reduce((t, q) => t + q.marks, 0)}</td></tr>`).join("")}</tbody>
+        </table>
+        <h3>Instructions</h3>
+        <ul class="instructions">
+          ${test.instructions.map((i) => `<li>${esc(i)}</li>`).join("")}
+          <li>Use the question palette to jump to any question. Colours show your status:</li>
+        </ul>
+        <div class="legend static">${legendHtml()}</div>
+        <div class="row gap">
+          ${saved && saved.endTime > Date.now()
+            ? `<button class="btn primary" id="btn-resume">Resume Test (${fmtTime((saved.endTime - Date.now()) / 1000)} left)</button>
+               <button class="btn ghost" id="btn-restart">Start Over</button>`
+            : `<button class="btn primary" id="btn-start">I am ready – Start Test</button>`}
+          <a class="btn ghost" href="index.html">Back</a>
+        </div>
+      </div>`;
+    show("view-instructions");
+
+    if (saved && saved.endTime <= Date.now()) {
+      // Time ran out while the page was closed: submit what was saved.
+      state = saved;
+      return submit(true);
+    }
+    const start = $("btn-start"), resume = $("btn-resume"), restart = $("btn-restart");
+    if (start) start.onclick = () => startExam(null);
+    if (resume) resume.onclick = () => startExam(saved);
+    if (restart) restart.onclick = () => { Store.clearProgress(testId); startExam(null); };
+  }
+
+  function legendHtml(counts) {
+    const items = [
+      ["answered", "Answered"], ["not-answered", "Not Answered"], ["not-visited", "Not Visited"],
+      ["marked", "Marked for Review"], ["answered-marked", "Answered & Marked (will be evaluated)"]
+    ];
+    return items.map(([cls, label]) =>
+      `<span class="legend-item"><span class="pbtn ${cls}">${counts ? counts[cls] : ""}</span>${label}</span>`).join("");
+  }
+
+  // ---------- Exam ----------
+  function startExam(saved) {
+    state = saved || {
+      current: 0,
+      responses: {},
+      visited: {},
+      marked: {},
+      startedAt: Date.now(),
+      endTime: Date.now() + test.duration * 60 * 1000
+    };
+    state.visited[state.current] = true;
+    examRunning = true;
+    show("view-exam");
+    renderSectionTabs();
+    renderQuestion();
+    tick();
+    timerHandle = setInterval(tick, 1000);
+    window.addEventListener("beforeunload", warnLeave);
+  }
+
+  function warnLeave(e) {
+    if (!examRunning) return;
+    e.preventDefault();
+    e.returnValue = "";
+  }
+
+  function persist() { Store.saveProgress(testId, state); }
+
+  function tick() {
+    const left = (state.endTime - Date.now()) / 1000;
+    const t = $("timer");
+    t.textContent = "⏱ " + fmtTime(left);
+    t.classList.toggle("low", left <= 300);
+    if (left <= 0) submit(true);
+  }
+
+  function hasResponse(i) {
+    const r = state.responses[i];
+    if (r === undefined || r === null) return false;
+    if (Array.isArray(r)) return r.length > 0;
+    return String(r).trim() !== "";
+  }
+
+  function statusOf(i) {
+    const ans = hasResponse(i), mk = !!state.marked[i];
+    if (ans && mk) return "answered-marked";
+    if (mk) return "marked";
+    if (ans) return "answered";
+    if (state.visited[i]) return "not-answered";
+    return "not-visited";
+  }
+
+  function renderSectionTabs() {
+    $("section-tabs").innerHTML = test.sections.length > 1
+      ? test.sections.map((s, si) => `<button class="tab" data-si="${si}">${esc(s.name)}</button>`).join("")
+      : "";
+    $("section-tabs").onclick = (e) => {
+      const b = e.target.closest("[data-si]");
+      if (b) goTo(flat.findIndex((f) => f.si === Number(b.dataset.si)));
+    };
+  }
+
+  function renderQuestion() {
+    const i = state.current, { q, si } = flat[i];
+    document.querySelectorAll("#section-tabs .tab").forEach((t) => t.classList.toggle("active", Number(t.dataset.si) === si));
+    $("q-num").textContent = `Question ${i + 1} of ${flat.length}`;
+
+    const neg = q.type === "mcq" && test.negativeFraction ? +(q.marks * test.negativeFraction).toFixed(2) : 0;
+    $("q-badges").innerHTML = `
+      <span class="badge">${TYPE_LABEL[q.type]}</span>
+      <span class="badge good">+${q.marks}</span>
+      <span class="badge ${neg ? "bad" : ""}">${neg ? "−" + neg : "No negative"}</span>`;
+
+    const r = state.responses[i];
+    let body = `<div class="q-text">${q.text}</div>`;
+    if (q.type === "nat") {
+      body += `<label class="nat"><span>Your answer:</span>
+        <input id="nat-input" type="text" inputmode="decimal" autocomplete="off" placeholder="Enter a number" value="${r != null ? esc(r) : ""}"></label>
+        <p class="muted small">Numbers only (e.g. 5.54 or -2).</p>`;
+    } else {
+      const multi = q.type === "msq";
+      body += `<div class="options">${q.options.map((opt, oi) => {
+        const checked = multi ? Array.isArray(r) && r.includes(oi) : r === oi;
+        return `<label class="option ${checked ? "selected" : ""}">
+          <input type="${multi ? "checkbox" : "radio"}" name="opt" value="${oi}" ${checked ? "checked" : ""}>
+          <span class="opt-letter">${LETTERS[oi]}</span><span class="opt-text">${opt}</span></label>`;
+      }).join("")}</div>`;
+      if (multi) body += `<p class="muted small">Select ALL correct options.</p>`;
+    }
+    $("q-body").innerHTML = body;
+
+    if (q.type === "nat") {
+      const inp = $("nat-input");
+      inp.oninput = () => {
+        inp.value = inp.value.replace(/[^0-9.\-]/g, "");
+        state.responses[i] = inp.value;
+        persist(); renderPalette();
+      };
+    } else {
+      $("q-body").querySelectorAll("input[name=opt]").forEach((inp) => {
+        inp.onchange = () => {
+          if (q.type === "msq") {
+            state.responses[i] = [...$("q-body").querySelectorAll("input[name=opt]:checked")].map((x) => Number(x.value));
+          } else {
+            state.responses[i] = Number(inp.value);
+          }
+          $("q-body").querySelectorAll(".option").forEach((l) => l.classList.toggle("selected", l.querySelector("input").checked));
+          persist(); renderPalette();
+        };
+      });
+    }
+    $("btn-prev").disabled = i === 0;
+    renderPalette();
+  }
+
+  function renderPalette() {
+    const counts = { "answered": 0, "not-answered": 0, "not-visited": 0, "marked": 0, "answered-marked": 0 };
+    flat.forEach((_, i) => counts[statusOf(i)]++);
+    $("legend").innerHTML = legendHtml(counts);
+    $("palette-grid").innerHTML = test.sections.map((sec, si) => `
+      <div class="pal-section">
+        <div class="pal-title">${esc(sec.name)}</div>
+        <div class="pal-grid">
+          ${flat.map((f, i) => f.si === si
+            ? `<button class="pbtn ${statusOf(i)} ${i === state.current ? "current" : ""}" data-i="${i}">${i + 1}</button>` : "").join("")}
+        </div>
+      </div>`).join("");
+  }
+
+  function goTo(i) {
+    if (i < 0 || i >= flat.length) return;
+    state.current = i;
+    state.visited[i] = true;
+    persist();
+    renderQuestion();
+    $("palette").classList.remove("open");
+  }
+
+  $("palette-grid").onclick = (e) => {
+    const b = e.target.closest("[data-i]");
+    if (b) goTo(Number(b.dataset.i));
+  };
+  $("btn-prev").onclick = () => goTo(state.current - 1);
+  $("btn-next").onclick = () => {
+    state.marked[state.current] = false;
+    state.current < flat.length - 1 ? goTo(state.current + 1) : (persist(), renderPalette());
+  };
+  $("btn-mark").onclick = () => {
+    state.marked[state.current] = true;
+    state.current < flat.length - 1 ? goTo(state.current + 1) : (persist(), renderPalette());
+  };
+  $("btn-clear").onclick = () => {
+    delete state.responses[state.current];
+    persist();
+    renderQuestion();
+  };
+  $("palette-toggle").onclick = () => $("palette").classList.toggle("open");
+  $("btn-submit").onclick = confirmSubmit;
+
+  function confirmSubmit() {
+    const c = { answered: 0, notAnswered: 0, marked: 0 };
+    flat.forEach((_, i) => {
+      if (hasResponse(i)) c.answered++; else c.notAnswered++;
+      if (state.marked[i]) c.marked++;
+    });
+    openModal(`
+      <h3>Submit test?</h3>
+      <table class="table">
+        <tr><td>Answered</td><td><b>${c.answered}</b></td></tr>
+        <tr><td>Not answered</td><td><b>${c.notAnswered}</b></td></tr>
+        <tr><td>Marked for review</td><td><b>${c.marked}</b></td></tr>
+        <tr><td>Time left</td><td><b>${fmtTime((state.endTime - Date.now()) / 1000)}</b></td></tr>
+      </table>
+      <div class="row gap end">
+        <button class="btn ghost" id="m-cancel">Go back</button>
+        <button class="btn danger" id="m-ok">Yes, submit</button>
+      </div>`);
+    $("m-cancel").onclick = closeModal;
+    $("m-ok").onclick = () => { closeModal(); submit(false); };
+  }
+
+  function openModal(html) { $("modal-box").innerHTML = html; $("modal").classList.remove("hidden"); }
+  function closeModal() { $("modal").classList.add("hidden"); }
+
+  function submit(auto) {
+    if (state.submitted) return;
+    state.submitted = true;
+    examRunning = false;
+    clearInterval(timerHandle);
+    window.removeEventListener("beforeunload", warnLeave);
+
+    const timeTaken = Math.min(Date.now(), state.endTime) - state.startedAt;
+    const responses = {};
+    flat.forEach((_, i) => { if (hasResponse(i)) responses[i] = state.responses[i]; });
+    const res = evaluate(responses);
+    const at = Date.now();
+    Store.addAttempt({
+      at, testId, title: test.title, exam: test.exam,
+      score: res.score, maxScore: res.max, accuracy: res.accuracy,
+      timeTaken, responses
+    });
+    Store.clearProgress(testId);
+    history.replaceState(null, "", `test.html?id=${encodeURIComponent(testId)}&attempt=${at}`);
+    renderResult(res, timeTaken, auto);
+  }
+
+  // ---------- Scoring ----------
+  function judge(q, r) {
+    if (r === undefined || r === null || (Array.isArray(r) && !r.length) || String(r).trim() === "") return "skipped";
+    if (q.type === "mcq") return r === q.answer ? "correct" : "wrong";
+    if (q.type === "msq") {
+      const a = [...q.answer].sort().join(","), b = [...r].sort().join(",");
+      return a === b ? "correct" : "wrong";
+    }
+    const n = parseFloat(r);
+    if (isNaN(n)) return "wrong";
+    return n >= q.answer.min - 1e-9 && n <= q.answer.max + 1e-9 ? "correct" : "wrong";
+  }
+
+  function evaluate(responses) {
+    const round = (x) => Math.round(x * 100) / 100;
+    const sections = test.sections.map((s) => ({ name: s.name, score: 0, max: 0, correct: 0, wrong: 0, skipped: 0 }));
+    const items = flat.map(({ q, si }, i) => {
+      const r = responses[i];
+      const verdict = judge(q, r);
+      let marks = 0;
+      if (verdict === "correct") marks = q.marks;
+      else if (verdict === "wrong" && q.type === "mcq") marks = -q.marks * (test.negativeFraction || 0);
+      const sec = sections[si];
+      sec.score += marks; sec.max += q.marks; sec[verdict]++;
+      return { q, si, r, verdict, marks };
+    });
+    sections.forEach((s) => { s.score = round(s.score); });
+    const sum = (k) => sections.reduce((t, s) => t + s[k], 0);
+    const correct = sum("correct"), wrong = sum("wrong");
+    return {
+      items, sections,
+      score: round(sum("score")), max: round(sum("max")),
+      correct, wrong, skipped: sum("skipped"),
+      negative: round(items.reduce((t, it) => t + (it.marks < 0 ? -it.marks : 0), 0)),
+      accuracy: correct + wrong ? Math.round((correct / (correct + wrong)) * 100) : 0
+    };
+  }
+
+  // ---------- Result ----------
+  function renderResult(res, timeTaken, auto) {
+    const pct = res.max ? Math.max(0, Math.round((res.score / res.max) * 100)) : 0;
+    $("view-result").innerHTML = `
+      ${auto ? `<div class="notice">Time is up. Your test was submitted automatically.</div>` : ""}
+      <div class="card">
+        <h1>Your Result</h1>
+        <p class="muted">${esc(test.title)}</p>
+        <div class="score-row">
+          <div class="score-ring" style="--p:${pct}"><span>${res.score}<small>/ ${res.max}</small></span></div>
+          <div class="stats">
+            <div class="stat"><b class="good-text">${res.correct}</b><span>Correct</span></div>
+            <div class="stat"><b class="bad-text">${res.wrong}</b><span>Wrong</span></div>
+            <div class="stat"><b>${res.skipped}</b><span>Skipped</span></div>
+            <div class="stat"><b>${res.accuracy}%</b><span>Accuracy</span></div>
+            <div class="stat"><b>${fmtTime(timeTaken / 1000)}</b><span>Time taken</span></div>
+            <div class="stat"><b class="bad-text">−${res.negative}</b><span>Negative marks</span></div>
+          </div>
+        </div>
+        <h3>Section-wise analysis</h3>
+        <table class="table">
+          <thead><tr><th>Section</th><th>Score</th><th>Correct</th><th>Wrong</th><th>Skipped</th></tr></thead>
+          <tbody>${res.sections.map((s) => `<tr><td>${esc(s.name)}</td><td><b>${s.score}</b> / ${s.max}</td><td>${s.correct}</td><td>${s.wrong}</td><td>${s.skipped}</td></tr>`).join("")}</tbody>
+        </table>
+        <div class="row gap">
+          <button class="btn primary" id="btn-solutions">View Solutions</button>
+          <a class="btn ghost" href="test.html?id=${encodeURIComponent(testId)}">Retake Test</a>
+          <a class="btn ghost" href="index.html">All Tests</a>
+        </div>
+      </div>`;
+    show("view-result");
+    $("btn-solutions").onclick = () => renderSolutions(res, "all");
+  }
+
+  // ---------- Solutions ----------
+  function renderSolutions(res, filter) {
+    const fmtAns = (q, v) => {
+      if (q.type === "nat") return `${v.min === v.max ? v.min : v.min + " to " + v.max}`;
+      return (Array.isArray(v) ? v : [v]).map((x) => LETTERS[x]).join(", ");
+    };
+    const list = res.items.map((it, i) => ({ ...it, i })).filter((it) => filter === "all" || it.verdict === filter);
+    const counts = { all: res.items.length, correct: res.correct, wrong: res.wrong, skipped: res.skipped };
+
+    $("view-solutions").innerHTML = `
+      <div class="row between wrap">
+        <h1>Solutions</h1>
+        <button class="btn ghost" id="btn-back-result">← Back to result</button>
+      </div>
+      <div class="filters">${["all", "correct", "wrong", "skipped"].map((f) =>
+        `<button class="chip ${f === filter ? "active" : ""}" data-f="${f}">${f[0].toUpperCase() + f.slice(1)} (${counts[f]})</button>`).join("")}</div>
+      ${list.map((it) => {
+        const q = it.q;
+        let opts = "";
+        if (q.type !== "nat") {
+          const correctSet = Array.isArray(q.answer) ? q.answer : [q.answer];
+          const mine = it.r === undefined ? [] : Array.isArray(it.r) ? it.r : [it.r];
+          opts = `<div class="options">${q.options.map((o, oi) => {
+            const isC = correctSet.includes(oi), isMine = mine.includes(oi);
+            return `<div class="option static ${isC ? "is-correct" : isMine ? "is-wrong" : ""}">
+              <span class="opt-letter">${LETTERS[oi]}</span><span class="opt-text">${o}</span>
+              ${isMine ? `<span class="your">Your answer</span>` : ""}</div>`;
+          }).join("")}</div>`;
+        } else {
+          opts = `<p>Your answer: <b>${it.r !== undefined ? esc(it.r) : "—"}</b></p>`;
+        }
+        return `
+          <article class="card sol ${it.verdict}">
+            <div class="row between wrap">
+              <b>Q${it.i + 1} · ${esc(test.sections[it.si].name)}</b>
+              <span class="badges">
+                <span class="badge">${TYPE_LABEL[q.type]}</span>
+                <span class="badge ${it.verdict === "correct" ? "good" : it.verdict === "wrong" ? "bad" : ""}">
+                  ${it.verdict === "correct" ? "Correct" : it.verdict === "wrong" ? "Wrong" : "Skipped"} · ${it.marks > 0 ? "+" : ""}${+it.marks.toFixed(2)}</span>
+              </span>
+            </div>
+            <div class="q-text">${q.text}</div>
+            ${opts}
+            <p><b>Correct answer:</b> ${fmtAns(q, q.answer)}</p>
+            ${q.explanation ? `<div class="explanation"><b>Explanation:</b> ${q.explanation}</div>` : ""}
+          </article>`;
+      }).join("") || `<p class="muted">No questions here.</p>`}`;
+    show("view-solutions");
+    $("btn-back-result").onclick = () => show("view-result");
+    $("view-solutions").querySelectorAll("[data-f]").forEach((b) => { b.onclick = () => renderSolutions(res, b.dataset.f); });
+  }
+})();

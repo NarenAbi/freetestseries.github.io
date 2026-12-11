@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free GATE EE &amp; TNPSC AE Electrical Mock Tests</title>
+  <meta name="claude:search" content="A free mock test website for GATE Electrical Engineering and TNPSC Assistant Engineer (Electrical) exams. Pick a test, answer timed MCQ, MSQ and numerical questions with a question palette, then see your score, section analysis and worked solutions. Exam-hall style online test series.">
+  <meta name="description" content="Free online mock tests for GATE Electrical Engineering and TNPSC Assistant Engineer (Electrical), with timer, question palette, instant results and detailed solutions.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">⚡ EE Test Series</a>
+    <span class="tagline">Free mock tests · GATE EE · TNPSC AE</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Free Electrical Engineering Mock Tests</h1>
+      <p>Practise in an exam-like interface: timer, question palette, mark for review, instant score and step-by-step solutions.</p>
+    </section>
+
+    <div class="filters" role="tablist" id="filters">
+      <button class="chip active" data-exam="all">All tests</button>
+      <button class="chip" data-exam="GATE EE">GATE EE</button>
+      <button class="chip" data-exam="TNPSC AE">TNPSC AE</button>
+    </div>
+
+    <section id="test-list" class="test-grid"></section>
+
+    <section class="history">
+      <h2>Your recent attempts</h2>
+      <p class="muted small">Saved only in this browser.</p>
+      <div id="history"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Free practice tests. Questions are original and written for practice; check the latest official notification for the exact exam pattern.</p>
+  </footer>
+
+  <script src="data/index.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

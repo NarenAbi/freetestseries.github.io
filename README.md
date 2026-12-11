@@ -1,0 +1,48 @@
+# EE Test Series – free GATE EE & TNPSC AE mock tests
+
+A free, static mock-test website. No server, no database, no cost.
+
+**Features:** test list with exam filter · instructions page · countdown timer with auto-submit ·
+GATE-style question palette (answered / not answered / not visited / marked for review) ·
+MCQ, MSQ and NAT questions · negative marking · resume after page refresh ·
+result with section-wise analysis · solutions with explanations · attempt history (saved in the browser) ·
+mobile-friendly.
+
+## Run it on your computer
+Open `index.html` in a browser. That's it.
+
+## Put it online for free (GitHub Pages)
+1. Create a free account at github.com and make a new **public** repository, e.g. `ee-test-series`.
+2. Upload all files in this folder (keep the folder structure).
+3. Repository → **Settings → Pages** → Source: *Deploy from a branch* → Branch: `main`, folder `/ (root)` → Save.
+4. After a minute your site is live at `https://<your-username>.github.io/ee-test-series/`.
+
+(Netlify or Cloudflare Pages also work: drag and drop this folder.)
+
+## Add a new test
+1. Copy `data/gate-ee-mock-01.js` (GATE) or `data/tnpsc-ae-mock-01.js` (TNPSC) to a new file,
+   e.g. `data/gate-ee-mock-02.js`.
+2. Change the key on the first line and the `id` to `gate-ee-mock-02` (lowercase letters, numbers and `-` only).
+3. Edit the questions.
+4. Add an entry for it in `data/index.js` (id, exam, title, questions, marks, duration).
+
+### Question formats
+```js
+{ type: "mcq", marks: 1, text: "...", options: ["A", "B", "C", "D"], answer: 1, explanation: "..." }   // answer = index (0 = A)
+{ type: "msq", marks: 2, text: "...", options: [...], answer: [0, 2], explanation: "..." }              // all correct indices
+{ type: "nat", marks: 2, text: "...", answer: { min: 5.50, max: 5.58 }, explanation: "..." }          // accepted range
+```
+- `negativeFraction` on the test: `1/3` for GATE (applied to MCQ only), `0` for TNPSC.
+- Question text and explanations accept simple HTML: `<sub>`, `<sup>`, `<b>`, `<i>`, `<br>`, `<img src="...">`.
+
+## Current exam patterns (check the latest official notification)
+| | GATE EE | TNPSC AE (Electrical) |
+|---|---|---|
+| Paper | 65 Q, 100 marks, 3 h (GA 15 + EE 85) | Paper I: 200 Q, 300 marks, 3 h (degree-standard subject) |
+| Types | MCQ, MSQ, NAT | MCQ |
+| Negative | MCQ only: −1/3 (1-mark), −2/3 (2-mark) | None |
+
+## Notes
+- Answers are inside the JS files, so a tech-savvy user can read them. That is fine for free practice.
+  For ranked or prize tests, move checking to a server (e.g. Supabase Edge Functions).
+- Write your own questions or use official previous-year papers. Don't copy paid coaching material.

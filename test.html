@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mock Test · EE Test Series</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="test-page">
+  <header class="site-header">
+    <a class="brand" href="index.html">⚡ EE Test Series</a>
+    <span class="tagline" id="test-title"></span>
+    <div class="timer hidden" id="timer" aria-live="off">--:--</div>
+  </header>
+
+  <!-- 1. Instructions -->
+  <main class="container hidden" id="view-instructions"></main>
+
+  <!-- 2. Exam -->
+  <div class="exam hidden" id="view-exam">
+    <div class="exam-main">
+      <div class="section-tabs" id="section-tabs"></div>
+      <div class="q-head">
+        <span class="q-num" id="q-num"></span>
+        <span class="badges" id="q-badges"></span>
+        <button class="btn small ghost palette-toggle" id="palette-toggle">☰ Questions</button>
+      </div>
+      <div class="q-body" id="q-body"></div>
+      <div class="exam-actions">
+        <button class="btn ghost" id="btn-prev">← Previous</button>
+        <button class="btn ghost" id="btn-clear">Clear Response</button>
+        <button class="btn warn" id="btn-mark">Mark for Review &amp; Next</button>
+        <button class="btn primary" id="btn-next">Save &amp; Next →</button>
+      </div>
+    </div>
+    <aside class="palette" id="palette">
+      <div class="legend" id="legend"></div>
+      <div id="palette-grid"></div>
+      <button class="btn danger block" id="btn-submit">Submit Test</button>
+    </aside>
+  </div>
+
+  <!-- 3. Result + 4. Solutions -->
+  <main class="container hidden" id="view-result"></main>
+  <main class="container hidden" id="view-solutions"></main>
+
+  <div class="modal hidden" id="modal"><div class="modal-box" id="modal-box"></div></div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/test.js"></script>
+</body>
+</html>
