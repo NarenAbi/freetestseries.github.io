@@ -12,6 +12,15 @@ window.TEST_INDEX = [
     duration: 180
   },
   {
+    id: "tnpsc-ae-emc-05",
+    exam: "TNPSC AE",
+    title: "TNPSC AE Electrical – Electrical Machines Mock Test EMC-05",
+    description: "Full-length Electrical Machines subject test: DC machines, transformers, induction, synchronous and special machines, with circuit diagrams and step-by-step solutions. Five options including (E) Answer not known, no negative marking.",
+    questions: 100,
+    marks: 150,
+    duration: 90
+  },
+  {
     id: "tnpsc-ae-csy-04",
     exam: "TNPSC AE",
     title: "TNPSC AE Electrical – Control Systems Mock Test CSY-04",
