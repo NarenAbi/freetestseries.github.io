@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Handwritten Notes – TNPSC AE Electrical</title>
+  <meta name="description" content="Handwritten-style short notes for TNPSC AE Electrical – flip through them like a real notebook.">
+  <meta name="theme-color" content="#0b1022">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1022'/%3E%3Cpath d='M18 4 8 18h7l-2 10 10-14h-7z' fill='%2319d3b7'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vendor/page-flip/stPageFlip.css?v=1">
+  <link rel="stylesheet" href="css/style.css?v=13">
+</head>
+<body class="book-page">
+  <header class="nav solid notes-nav" id="nav">
+    <a class="brand" href="index.html" aria-label="Free Test Series home">
+      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="currentColor"/><path d="M18 4 8 18h7l-2 10 10-14h-7z" fill="#19d3b7"/></svg>
+      <span class="brand-text">Free<b>Test</b>Series</span>
+    </a>
+    <nav class="nav-tabs" aria-label="Sections">
+      <a href="index.html#tests">Tests</a>
+      <a class="active" aria-current="page" href="notes.html">Notes</a>
+    </nav>
+    <div class="user-chip hidden" id="user-chip">
+      <span class="avatar" id="user-avatar" aria-hidden="true"></span>
+      <span class="user-name" id="user-name"></span>
+      <button class="btn glass small" id="btn-logout" type="button">Log out</button>
+    </div>
+  </header>
+
+  <main class="book-main">
+    <div class="book-top">
+      <a class="toc-back" href="notes.html">← All subjects</a>
+      <div class="book-title">
+        <h1 id="book-title">Notebook</h1>
+        <p id="book-sub" class="muted"></p>
+      </div>
+      <div class="book-mode" role="tablist" aria-label="Reading mode">
+        <span class="on" role="tab" aria-selected="true">📖 Notebook</span>
+        <a id="quick-link" role="tab" aria-selected="false" href="notes.html">⚡ Quick notes</a>
+      </div>
+    </div>
+
+    <div class="book-stage" id="stage">
+      <div class="book-wrap" id="wrap"><div id="book"></div></div>
+      <p class="book-msg hidden" id="book-msg"></p>
+    </div>
+
+    <div class="book-bar" id="bar">
+      <button class="bb" id="bb-first" type="button" aria-label="First page">⏮</button>
+      <button class="bb big" id="bb-prev" type="button" aria-label="Previous page">◀</button>
+      <label class="bb-page"><input id="bb-input" type="number" min="1" inputmode="numeric" aria-label="Page number"> <span id="bb-total">/ –</span></label>
+      <button class="bb big" id="bb-next" type="button" aria-label="Next page">▶</button>
+      <span class="bb-sep"></span>
+      <button class="bb" id="bb-zoom" type="button" aria-label="Zoom page">🔍 <span>Zoom</span></button>
+      <button class="bb" id="bb-full" type="button" aria-label="Full screen">⛶ <span>Full screen</span></button>
+      <a class="bb" id="bb-pdf" href="#" download aria-label="Download PDF">⬇ <span>PDF</span></a>
+    </div>
+    <div class="book-progress" aria-hidden="true"><span id="bp-bar"></span></div>
+    <p class="book-hint" id="book-hint">Swipe or tap the page edge to turn · ← → keys on a laptop · 🔍 Zoom for small text</p>
+  </main>
+
+  <div class="zoom hidden" id="zoom" role="dialog" aria-modal="true" aria-label="Zoomed page">
+    <div class="zoom-bar">
+      <button class="bb" id="z-prev" type="button" aria-label="Previous page">◀</button>
+      <span id="z-label">Page 1</span>
+      <button class="bb" id="z-next" type="button" aria-label="Next page">▶</button>
+      <span class="bb-sep"></span>
+      <button class="bb" id="z-out" type="button" aria-label="Zoom out">−</button>
+      <button class="bb" id="z-in" type="button" aria-label="Zoom in">+</button>
+      <button class="bb" id="z-close" type="button" aria-label="Close zoom">✕</button>
+    </div>
+    <div class="zoom-scroll" id="z-scroll"><img id="z-img" alt=""></div>
+  </div>
+
+  <script>document.write('<script src="data/notes/index.js?t=' + Date.now().toString(36) + '"><\/script>');</script>
+  <script src="vendor/firebase/firebase-app-compat.js?v=4"></script>
+  <script src="vendor/firebase/firebase-auth-compat.js?v=4"></script>
+  <script src="vendor/firebase/firebase-firestore-compat.js?v=4"></script>
+  <script src="js/firebase-config.js?v=5"></script>
+  <script src="js/auth.js?v=5"></script>
+  <script src="js/notes-common.js?v=1"></script>
+  <script src="vendor/page-flip/page-flip.browser.js?v=1"></script>
+  <script src="js/notebook.js?v=1"></script>
+</body>
+</html>

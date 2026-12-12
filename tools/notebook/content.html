@@ -1,0 +1,577 @@
+<!-- Electrical Circuits – handwritten-style short notes (theory, formulas, graphs; no worked examples).
+     Every direct child of #src is one block; the paginator packs blocks into pages.
+     Block kinds: .cover .key .chap (full-page openers), h2, h3, p, ul/ol (split across pages if needed),
+     .box.f (formula) .box.star (frequently asked) .box.der (derivation) .rem .trap .tip, .fig[data-fig], table.t -->
+
+<section class="cover" data-head="">
+  <div class="cv-top">TNPSC AE (Electrical) · TANGEDCO · Unit I</div>
+  <h1>Electrical<br><span>Circuits</span></h1>
+  <div class="cv-sub">Handwritten-style short notes<br>concepts · formulas · graphs · exam traps</div>
+  <div class="fig" data-fig="cover"></div>
+  <div class="cv-chips"><span class="r">15 chapters</span><span class="g">all formulas boxed</span><span class="b">graphs sketched</span></div>
+  <div class="cv-foot">FreeTestSeries · free revision notes · edition Dec 2026</div>
+</section>
+
+<section class="key" data-head="How to read these notes">
+  <h2>How to read these notes</h2>
+  <p>Every colour and box has one fixed meaning. Learn the code once, then your eyes find things fast.</p>
+  <div class="box f"><b class="tag">Formula</b>A result you must <b>memorise</b>. Blue ink, boxed.</div>
+  <div class="box star"><b class="tag">★ Frequently asked</b>Asked again and again in TNPSC / TANGEDCO papers. Revise these the night before.</div>
+  <div class="box der"><b class="tag">Derivation</b><ol><li>Numbered steps, short.</li><li>Read once with a pen, then redo on paper.</li></ol><div class="res">Final result written here.</div></div>
+  <p class="rem"><b>Remember:</b> a short point that clears a common doubt.</p>
+  <p class="trap"><b>× Trap:</b> a mistake students make in the exam hall.</p>
+  <p class="tip"><b>Exam tip:</b> a shortcut that saves time (no calculator in the exam!).</p>
+  <p><mark>Yellow highlight</mark> = key words examiners use in options. <mark class="g">Green</mark> = conditions / "only when". <mark class="p">Pink</mark> = numbers to remember.</p>
+  <h3>The syllabus in one line</h3>
+  <p>Unit I of the Code 400 paper (25 questions): circuit elements, Kirchhoff's laws, mesh &amp; nodal analysis, network theorems (DC &amp; AC), transients, sinusoidal steady state, resonance, coupled circuits, three-phase circuits, power &amp; power factor, two-port networks, network graphs.</p>
+  <p class="tip"><b>Plan:</b> one chapter per sitting → redraw every graph yourself → take the Circuits mock test → re-read only the ★ boxes and the formula sheet before the exam.</p>
+</section>
+
+<!-- ============================== CHAPTER 1 ============================== -->
+<section class="chap" data-head="1 · Basic Concepts &amp; Electrostatics">
+  <div class="cn">1</div><h1>Basic Concepts &amp; Electrostatics</h1>
+  <p class="lead">Charge, current, voltage, power, energy — and the electrostatics behind the capacitor.</p>
+  <div class="fig" data-fig="iq"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Units &amp; prefixes</li><li>Charge &amp; current</li><li>Voltage &amp; emf</li><li>Power, energy, sign convention</li><li>Coulomb's law, field, potential</li><li>Parallel-plate capacitor</li></ol></div>
+  <p class="wt">★ Weightage: 1–3 Qs — units, charge/current, energy bills, lamps in series, Coulomb's law.</p>
+</section>
+
+<h2>1.1 Units you must not mix up</h2>
+<table class="t"><tr><th>Quantity</th><th>Unit</th><th>Same as</th></tr>
+<tr><td>Charge Q</td><td>coulomb C</td><td>A·s</td></tr>
+<tr><td>Current I</td><td>ampere A</td><td>C/s</td></tr>
+<tr><td>Voltage V</td><td>volt V</td><td>J/C = W/A</td></tr>
+<tr><td>Resistance R</td><td>ohm Ω</td><td>V/A</td></tr>
+<tr><td>Conductance G</td><td>siemens S (mho ℧)</td><td>A/V</td></tr>
+<tr><td>Inductance L</td><td>henry H</td><td>Wb/A = V·s/A</td></tr>
+<tr><td>Capacitance C</td><td>farad F</td><td>C/V</td></tr>
+<tr><td>Energy W</td><td>joule J</td><td>W·s</td></tr>
+<tr><td>Flux φ</td><td>weber Wb</td><td>V·s</td></tr></table>
+<p class="rem"><b>Remember:</b> kΩ × mA = V &nbsp;·&nbsp; kΩ × μF = ms &nbsp;·&nbsp; MΩ × μF = s &nbsp;·&nbsp; mH ÷ Ω = ms. Prefixes: m 10<sup>−3</sup>, μ 10<sup>−6</sup>, n 10<sup>−9</sup>, p 10<sup>−12</sup>; k 10<sup>3</sup>, M 10<sup>6</sup>, G 10<sup>9</sup>.</p>
+
+<h2>1.2 Charge &amp; current</h2>
+<ul><li>Electron charge e = <mark class="p">1.602 × 10<sup>−19</sup> C</mark>. Charge is <mark>quantised</mark> (Q = ne) and <mark>conserved</mark> (basis of KCL).</li>
+<li>Conventional current flows + to −, <span class="r">opposite</span> to electron drift.</li></ul>
+<div class="box f"><b class="tag">Formula</b>
+<div class="eq">i = dq/dt &nbsp;&nbsp;&nbsp; q = ∫ i dt &nbsp;&nbsp;&nbsp; DC: Q = I t</div>
+<div class="eq">1 C = 1/(1.602×10<sup>−19</sup>) = <mark class="p">6.24 × 10<sup>18</sup> electrons</mark></div></div>
+<div class="box star"><b class="tag">★ Frequently asked</b>Area under the <b>i–t graph = charge</b>. Slope of the <b>q–t graph = current</b>. (Graph at the start of this chapter.)</div>
+<div class="box der"><b class="tag">Derivation · I = nAev<sub>d</sub></b><ol><li>n free electrons per m³, area A, drift speed v<sub>d</sub>.</li><li>In time t they sweep volume A·v<sub>d</sub>t → charge q = n A v<sub>d</sub> t e.</li><li>I = q/t.</li></ol><div class="res">I = n A e v<sub>d</sub> &nbsp;&nbsp; J = I/A = n e v<sub>d</sub> (A/m²)</div></div>
+<p class="rem"><b>Remember:</b> drift velocity is tiny (<mark>mm/s</mark>), but the signal travels near the speed of light. Same current, double diameter → area ×4 → v<sub>d</sub> becomes ¼.</p>
+
+<h2>1.3 Voltage &amp; emf</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">V = W/Q &nbsp; (1 V = 1 J/C) &nbsp;&nbsp;&nbsp; v = dw/dq</div><div class="eq">Terminal voltage of a real source: V = E − I r</div></div>
+<table class="t"><tr><th>EMF (E)</th><th>Potential difference (V)</th></tr><tr><td>energy <b>given</b> per coulomb by the source</td><td>energy <b>used</b> per coulomb between two points</td></tr><tr><td>exists even on open circuit</td><td>exists only when current flows in the load</td></tr><tr><td>cause</td><td>effect</td></tr></table>
+
+<h2>1.4 Power &amp; energy</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">p = vi &nbsp;&nbsp; P = VI = I²R = V²/R</div><div class="eq">W = P t &nbsp;&nbsp; 1 kWh = 1 unit = <mark class="p">3.6 × 10<sup>6</sup> J</mark></div><div class="eq">1 hp = <mark class="p">746 W</mark> &nbsp;&nbsp; η = output/input</div></div>
+<h3>Passive sign convention</h3>
+<p>Current <span class="g">enters the + terminal</span> → p = +vi is power <b>absorbed</b>. If the answer for "absorbed" comes out <span class="r">negative</span>, the element is actually <b>delivering</b> power (a source).</p>
+<p class="rem"><b>Remember:</b> in every circuit Σ p = 0 — power supplied = power absorbed (Tellegen's theorem).</p>
+<div class="box star"><b class="tag">★ Two lamps, same voltage rating</b>Lower watt lamp has <b>higher R</b> (R = V²/P).<br>• In <b>series</b> (same I, P = I²R) → the <mark>lower-watt lamp glows brighter</mark>.<br>• In <b>parallel</b> (same V, P = V²/R) → the higher-watt lamp glows brighter.</div>
+
+<h2>1.5 Coulomb's law &amp; electric field</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">F = Q<sub>1</sub>Q<sub>2</sub> / (4π ε<sub>0</sub> ε<sub>r</sub> r²) &nbsp; newton</div><div class="eq">1/(4πε<sub>0</sub>) = <mark class="p">9 × 10<sup>9</sup></mark> N·m²/C² &nbsp;&nbsp; ε<sub>0</sub> = <mark class="p">8.854 × 10<sup>−12</sup> F/m</mark></div></div>
+<div class="fig" data-fig="coulomb"></div>
+<ul><li>Electric field E = F/q = Q/(4πε r²), unit <mark>N/C = V/m</mark>.</li><li>Flux density D = ε<sub>0</sub>ε<sub>r</sub>E (C/m²). Field lines start on +, end on −, <span class="r">never cross</span>.</li><li>ε<sub>r</sub> (dielectric constant) of air ≈ 1. A medium of ε<sub>r</sub> reduces the force ε<sub>r</sub> times.</li></ul>
+
+<h2>1.6 Electric potential</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Point charge: V = Q/(4πε r) &nbsp; (V ∝ 1/r, a scalar)</div><div class="eq">E = −dV/dx &nbsp;&nbsp; uniform field: E = V/d</div></div>
+<p class="rem"><b>Remember:</b> field points from high to low potential. Inside a charged conductor <mark>E = 0</mark> and the potential is the same everywhere (equipotential surface).</p>
+
+<h2>1.7 Parallel-plate capacitor</h2>
+<div class="box der"><b class="tag">Derivation · C = ε<sub>0</sub>ε<sub>r</sub>A/d</b><ol><li>Charge density σ = Q/A.</li><li>Uniform field between plates E = σ/ε = Q/(εA).</li><li>V = E d = Qd/(εA).</li><li>C = Q/V.</li></ol><div class="res">C = ε<sub>0</sub>ε<sub>r</sub> A / d</div></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq">W = ½ C V² = Q²/2C = ½ Q V</div><div class="eq">energy density w = ½ ε E² (J/m³)</div><div class="eq">n plates (alternate connection): C = (n − 1) ε A/d</div></div>
+<p class="trap"><b>× Trap:</b> C does <b>not</b> depend on the charge or the voltage — only on A, d and ε. Halve d and double A → C becomes 4 times.</p>
+<p class="rem"><b>Remember:</b> dielectric strength = maximum field before breakdown; air ≈ <mark class="p">3 kV/mm</mark>.</p>
+
+<!-- ============================== CHAPTER 2 ============================== -->
+<section class="chap" data-head="2 · Circuit Elements">
+  <div class="cn">2</div><h1>Circuit Elements</h1>
+  <p class="lead">R, L, C and sources — how each behaves, and the words used to classify them.</p>
+  <div class="fig" data-fig="vi3"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Resistance &amp; resistivity</li><li>Temperature coefficient</li><li>Ohm's law</li><li>Linear / bilateral / active</li><li>Inductor &amp; capacitor</li><li>Independent &amp; dependent sources</li></ol></div>
+  <p class="wt">★ Weightage: 2–3 Qs — stretched wire, α, classification of elements, L &amp; C behaviour.</p>
+</section>
+
+<h2>2.1 Resistance</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">R = ρ l / A &nbsp;&nbsp; G = 1/R &nbsp;&nbsp; σ = 1/ρ</div><div class="eq">ρ in Ω·m &nbsp;&nbsp; σ in S/m</div></div>
+<div class="box star"><b class="tag">★ Stretched wire</b>Wire drawn to <b>n times</b> its length (volume constant → area becomes A/n):<div class="eq">R<sub>new</sub> = n² R</div>Same material: R ∝ l/d². Double both l and d → R becomes ½.</div>
+
+<h2>2.2 Effect of temperature</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">R<sub>t</sub> = R<sub>0</sub>(1 + α<sub>0</sub> t)</div><div class="eq">α<sub>t</sub> = α<sub>0</sub> / (1 + α<sub>0</sub> t) &nbsp;&nbsp; R<sub>2</sub>/R<sub>1</sub> = (1 + α<sub>0</sub>t<sub>2</sub>)/(1 + α<sub>0</sub>t<sub>1</sub>)</div></div>
+<div class="fig" data-fig="rt"></div>
+<ul><li><mark>Metals</mark>: α positive — R rises with temperature. Copper α<sub>0</sub> ≈ <mark class="p">0.00427 /°C</mark> (= 1/234.5).</li>
+<li><mark>Carbon, semiconductors, insulators, electrolytes</mark>: α negative — R falls when hot.</li>
+<li><mark>Alloys</mark> manganin, constantan, eureka: α ≈ 0 → used for standard resistors and shunts.</li></ul>
+
+<h2>2.3 Ohm's law</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">V = I R &nbsp;&nbsp; (V–I graph is a straight line through the origin, slope = R)</div></div>
+<p class="rem"><b>Remember:</b> Ohm's law holds <mark class="g">only when temperature and other physical conditions stay constant</mark>. It does <span class="r">not</span> apply to non-linear elements: diode, lamp filament, arc, thyristor, electrolyte.</p>
+
+<h2>2.4 Classifying elements</h2>
+<table class="t"><tr><th>Word</th><th>Meaning</th><th>Example</th></tr>
+<tr><td><b>Linear</b></td><td>V–I straight line; obeys superposition &amp; homogeneity</td><td>R, L, C (fixed)</td></tr>
+<tr><td><b>Non-linear</b></td><td>V–I curved</td><td>diode, lamp, transistor</td></tr>
+<tr><td><b>Bilateral</b></td><td>same behaviour for either current direction</td><td>R, L, C, wire</td></tr>
+<tr><td><b>Unilateral</b></td><td>behaves differently in the two directions</td><td>diode, rectifier</td></tr>
+<tr><td><b>Active</b></td><td>can deliver net energy</td><td>battery, generator, op-amp, transistor</td></tr>
+<tr><td><b>Passive</b></td><td>can only absorb / store energy</td><td>R, L, C</td></tr>
+<tr><td><b>Lumped</b></td><td>element concentrated at one place</td><td>R, L, C in a circuit</td></tr>
+<tr><td><b>Distributed</b></td><td>spread along a length</td><td>transmission line</td></tr></table>
+<p class="tip"><b>Exam tip:</b> a V–I graph that is <b>symmetric about the origin</b> = bilateral. A straight line through the origin = linear <i>and</i> bilateral.</p>
+
+<h2>2.5 The inductor</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">v = L di/dt &nbsp;&nbsp; i = (1/L)∫ v dt</div><div class="eq">W = ½ L I² &nbsp;&nbsp; L = N φ / I = μ N² A / l</div></div>
+<ul><li>Current through L <mark>cannot change instantly</mark> (would need infinite voltage).</li><li>Steady DC → di/dt = 0 → <mark>L acts as a short circuit</mark>.</li><li>Stores energy in the <b>magnetic field</b>. Ideal L dissipates no power.</li><li>L ∝ N²: doubling turns makes L four times.</li></ul>
+
+<h2>2.6 The capacitor</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">i = C dv/dt &nbsp;&nbsp; v = (1/C)∫ i dt &nbsp;&nbsp; Q = CV</div><div class="eq">W = ½ C V²</div></div>
+<ul><li>Voltage across C <mark>cannot change instantly</mark> (would need infinite current).</li><li>Steady DC → dv/dt = 0 → <mark>C acts as an open circuit</mark> (blocks DC).</li><li>Stores energy in the <b>electric field</b>.</li></ul>
+<p class="trap"><b>× Trap:</b> the dual pairs — L ↔ C, series ↔ parallel, V ↔ I, short ↔ open, KVL ↔ KCL, mesh ↔ node, Thevenin ↔ Norton. Questions often swap one word of a pair.</p>
+
+<h2>2.7 Sources</h2>
+<div class="fig" data-fig="sources"></div>
+<ul><li><b>Ideal voltage source</b>: zero internal resistance, terminal V fixed for any current. Practical: small r in <span class="r">series</span>.</li>
+<li><b>Ideal current source</b>: infinite internal resistance. Practical: large r in <span class="r">parallel</span>.</li>
+<li>Never short an ideal voltage source; never open an ideal current source.</li></ul>
+<table class="t"><tr><th>Dependent source</th><th>Output</th><th>Controlled by</th></tr><tr><td>VCVS</td><td>voltage μv<sub>x</sub></td><td>a voltage</td></tr><tr><td>CCVS</td><td>voltage r i<sub>x</sub></td><td>a current</td></tr><tr><td>VCCS</td><td>current g v<sub>x</sub></td><td>a voltage</td></tr><tr><td>CCCS</td><td>current β i<sub>x</sub></td><td>a current</td></tr></table>
+<p class="rem"><b>Remember:</b> dependent sources model transistors and op-amps. They are <b>active</b> and are <mark class="g">never switched off</mark> while applying theorems.</p>
+
+<h2>2.8 R, L, C at a glance</h2>
+<table class="t"><tr><th></th><th>R</th><th>L</th><th>C</th></tr>
+<tr><td>v–i</td><td>v = iR</td><td>v = L di/dt</td><td>i = C dv/dt</td></tr>
+<tr><td>energy</td><td>dissipates I²R</td><td>stores ½LI²</td><td>stores ½CV²</td></tr>
+<tr><td>DC steady</td><td>R</td><td>short</td><td>open</td></tr>
+<tr><td>cannot jump</td><td>—</td><td>current</td><td>voltage</td></tr>
+<tr><td>series</td><td>add</td><td>add</td><td>reciprocals add</td></tr>
+<tr><td>parallel</td><td>reciprocals add</td><td>reciprocals add</td><td>add</td></tr></table>
+
+<!-- ============================== CHAPTER 3 ============================== -->
+<section class="chap" data-head="3 · Basic Laws">
+  <div class="cn">3</div><h1>Basic Laws: Kirchhoff, Series–Parallel, Star–Delta</h1>
+  <p class="lead">The two laws behind every method, plus the quick tricks that reduce a network in seconds.</p>
+  <div class="fig" data-fig="starDelta"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>KCL &amp; KVL</li><li>Voltage &amp; current division</li><li>L &amp; C combinations</li><li>Star–delta</li><li>Bridge, symmetry, ladders</li><li>Source transformation</li></ol></div>
+  <p class="wt">★ Weightage: 3–4 Qs — equivalent resistance, VDR/CDR, star–delta, balanced bridge.</p>
+</section>
+
+<h2>3.1 Kirchhoff's laws</h2>
+<div class="box f"><b class="tag">KCL · Kirchhoff's current law</b><div class="eq">Σ I entering a node = Σ I leaving &nbsp;&nbsp; (Σ i = 0)</div>Based on <mark>conservation of charge</mark>.</div>
+<div class="box f"><b class="tag">KVL · Kirchhoff's voltage law</b><div class="eq">Σ V around any closed loop = 0</div>Based on <mark>conservation of energy</mark>.</div>
+<p class="rem"><b>Remember:</b> both laws hold for linear and non-linear, DC and AC, time-varying circuits — any <mark class="g">lumped</mark> circuit.</p>
+
+<h2>3.2 Series &amp; parallel</h2>
+<div class="fig" data-fig="seriesPar"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Series: R<sub>s</sub> = R<sub>1</sub> + R<sub>2</sub> + … &nbsp;&nbsp; same current</div><div class="eq">Parallel: 1/R<sub>p</sub> = 1/R<sub>1</sub> + 1/R<sub>2</sub> + … &nbsp;&nbsp; same voltage</div><div class="eq">Two in parallel: R<sub>1</sub>R<sub>2</sub>/(R<sub>1</sub> + R<sub>2</sub>) &nbsp;&nbsp; n equal R: R/n</div></div>
+<div class="box star"><b class="tag">★ Voltage &amp; current division</b><div class="eq">VDR: V<sub>1</sub> = V · R<sub>1</sub>/(R<sub>1</sub> + R<sub>2</sub>)</div><div class="eq">CDR: I<sub>1</sub> = I · R<sub>2</sub>/(R<sub>1</sub> + R<sub>2</sub>)</div></div>
+<p class="trap"><b>× Trap:</b> in CDR the current in R<sub>1</sub> uses the <b>other</b> resistor R<sub>2</sub> on top. More current goes through the smaller resistor.</p>
+<p class="tip"><b>Exam tip:</b> parallel R is always <b>less than the smallest</b> branch. n equal resistors: series nR, parallel R/n → ratio series/parallel = n².</p>
+
+<h2>3.3 L and C combinations</h2>
+<ul><li>Inductors (no coupling) combine like resistors: series add, parallel product/sum.</li>
+<li>Capacitors combine the <span class="r">opposite</span> way: parallel <b>add</b> (C<sub>p</sub> = ΣC), series 1/C<sub>s</sub> = Σ 1/C.</li>
+<li>Series capacitors carry the <b>same charge</b>; the smaller C takes the larger voltage: V<sub>1</sub> = V·C<sub>2</sub>/(C<sub>1</sub> + C<sub>2</sub>).</li></ul>
+
+<h2>3.4 Open &amp; short circuits</h2>
+<table class="t"><tr><th></th><th>Open circuit</th><th>Short circuit</th></tr><tr><td>R</td><td>∞</td><td>0</td></tr><tr><td>current</td><td>0</td><td>any value</td></tr><tr><td>voltage</td><td>any value</td><td>0</td></tr></table>
+<p class="rem"><b>Remember:</b> a resistor across a short carries no current — remove it. A resistor in series with an open branch carries no current.</p>
+
+<h2>3.5 Star–delta transformation</h2>
+<div class="box f"><b class="tag">Δ → Y</b><div class="eq">R<sub>a</sub> = R<sub>ab</sub>R<sub>ca</sub> / (R<sub>ab</sub> + R<sub>bc</sub> + R<sub>ca</sub>)</div>(product of the two delta arms touching that node ÷ sum of all three)</div>
+<div class="box f"><b class="tag">Y → Δ</b><div class="eq">R<sub>ab</sub> = R<sub>a</sub> + R<sub>b</sub> + R<sub>a</sub>R<sub>b</sub>/R<sub>c</sub></div>(sum of the two + their product ÷ the third)</div>
+<div class="box star"><b class="tag">★ Balanced case</b><div class="eq">R<sub>Y</sub> = R<sub>Δ</sub>/3 &nbsp;&nbsp;&nbsp; R<sub>Δ</sub> = 3R<sub>Y</sub></div>Same rule for impedances; for capacitors C<sub>Y</sub> = 3C<sub>Δ</sub> (reactance is 1/ωC).</div>
+
+<h2>3.6 Bridge, symmetry, ladders</h2>
+<div class="fig" data-fig="bridge"></div>
+<ul><li>Wheatstone bridge balanced when <mark>P/Q = R/S</mark> (PS = QR) → galvanometer current zero → <b>remove</b> the middle branch (or short it — both give the same answer).</li>
+<li><b>Symmetry</b>: points at equal potential can be joined; branches between them carry no current.</li>
+<li><b>Infinite ladder</b>: R<sub>eq</sub> seen after one section is still R<sub>eq</sub> → solve a quadratic. Ladder of R series, R shunt: R<sub>eq</sub> = R(1 + √5)/2 ≈ 1.618R.</li></ul>
+<p class="tip"><b>Exam tip:</b> 12 equal resistors R on a cube edges — across a body diagonal R<sub>eq</sub> = 5R/6; across one edge 7R/12; across a face diagonal 3R/4.</p>
+
+<h2>3.7 Source transformation</h2>
+<div class="fig" data-fig="srcTrans"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq">E in series with R &nbsp;⇔&nbsp; I = E/R in parallel with the same R</div></div>
+<p class="trap"><b>× Trap:</b> not possible for an <b>ideal</b> source (R = 0 for a voltage source, R = ∞ for a current source). The arrow of I points toward the + terminal of E.</p>
+
+<!-- ============================== CHAPTER 4 ============================== -->
+<section class="chap" data-head="4 · Nodal &amp; Mesh Analysis">
+  <div class="cn">4</div><h1>Methods of Analysis: Nodal &amp; Mesh</h1>
+  <p class="lead">Two systematic recipes that solve any linear network — and how to pick the shorter one.</p>
+  <div class="fig" data-fig="tree"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Nodal analysis &amp; supernode</li><li>Mesh analysis &amp; supermesh</li><li>Dependent sources</li><li>Equations by inspection</li><li>Choosing a method</li></ol></div>
+  <p class="wt">★ Weightage: 1–2 Qs — number of equations, supernode/supermesh, a 2-node or 2-mesh circuit.</p>
+</section>
+
+<h2>4.1 Nodal analysis (uses KCL)</h2>
+<ol class="steps"><li>Pick a reference node (ground) — usually the one with most branches.</li><li>Name the other node voltages V<sub>1</sub>, V<sub>2</sub>, …</li><li>KCL at each non-reference node, writing each current as (V<sub>here</sub> − V<sub>there</sub>)/R.</li><li>Solve the simultaneous equations.</li></ol>
+<div class="box f"><b class="tag">Number of equations</b><div class="eq">nodal: <mark class="p">n − 1</mark> &nbsp;&nbsp;&nbsp; mesh: <mark class="p">b − n + 1</mark></div>(n nodes, b branches)</div>
+<div class="box star"><b class="tag">★ Supernode</b>A voltage source connected <b>directly</b> (no series resistor) between two non-reference nodes. Enclose both nodes; write <b>one KCL</b> for the closed surface + the source equation V<sub>a</sub> − V<sub>b</sub> = E.</div>
+
+<h2>4.2 Mesh analysis (uses KVL)</h2>
+<ol class="steps"><li>Check the circuit is <mark class="g">planar</mark> (drawable without crossing wires).</li><li>Assign clockwise mesh currents I<sub>1</sub>, I<sub>2</sub>, …</li><li>KVL round each mesh; a shared resistor carries (I<sub>1</sub> − I<sub>2</sub>).</li><li>Solve.</li></ol>
+<div class="box star"><b class="tag">★ Supermesh</b>A current source <b>common to two meshes</b>. Skip that branch: write one KVL around the outer loop of both meshes + the source equation I<sub>1</sub> − I<sub>2</sub> = I<sub>s</sub>.</div>
+<p class="trap"><b>× Trap:</b> mesh analysis is for <b>planar</b> networks only; nodal works for planar and <b>non-planar</b> networks.</p>
+
+<h2>4.3 Equations by inspection</h2>
+<ul><li><b>Nodal</b> (only current sources): [G][V] = [I]. Diagonal G<sub>kk</sub> = sum of conductances at node k; off-diagonal = <span class="r">−</span>(conductance between the two nodes).</li>
+<li><b>Mesh</b> (only voltage sources): [R][I] = [V]. Diagonal = total R in the mesh; off-diagonal = <span class="r">−</span>(shared R) when all meshes are clockwise.</li>
+<li>Without dependent sources both matrices are <mark>symmetric</mark>.</li></ul>
+<p class="rem"><b>Remember:</b> with a dependent source, first treat it as independent, then add one equation expressing its controlling variable in terms of the unknowns.</p>
+
+<h2>4.4 Which method?</h2>
+<table class="t"><tr><th>Prefer nodal when…</th><th>Prefer mesh when…</th></tr><tr><td>fewer nodes than meshes</td><td>fewer meshes than nodes</td></tr><tr><td>many parallel branches / current sources</td><td>many series elements / voltage sources</td></tr><tr><td>non-planar circuit</td><td>you need branch currents</td></tr></table>
+
+<!-- ============================== CHAPTER 5 ============================== -->
+<section class="chap" data-head="5 · Network Theorems">
+  <div class="cn">5</div><h1>Network Theorems</h1>
+  <p class="lead">Shortcuts that replace a whole network with something tiny — and exactly when each one is allowed.</p>
+  <div class="fig" data-fig="thevenin"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Superposition</li><li>Thevenin &amp; Norton</li><li>Maximum power transfer</li><li>Reciprocity, Millman, Tellegen</li><li>Substitution &amp; compensation</li><li>Where each applies</li></ol></div>
+  <p class="wt">★ Weightage: 3–4 Qs — the most asked chapter. MPT, Thevenin/Norton values, "applicable to" questions.</p>
+</section>
+
+<h2>5.1 Superposition</h2>
+<p>In a <mark class="g">linear bilateral</mark> network with several independent sources, any current or voltage = sum of the responses due to each source acting alone.</p>
+<ul><li>Switch off the others: <b>voltage source → short</b>, <b>current source → open</b> (keep internal resistances).</li><li><mark>Dependent sources stay</mark> in the circuit.</li></ul>
+<p class="trap"><b>× Trap:</b> superposition does <b>not</b> work for <b>power</b> (P ∝ I², not linear) and not for non-linear circuits. Find total current first, then power.</p>
+
+<h2>5.2 Thevenin's theorem</h2>
+<p>Any linear two-terminal network = a voltage source <b>V<sub>th</sub></b> in <b>series</b> with <b>R<sub>th</sub></b> (Z<sub>th</sub> for AC).</p>
+<ol class="steps"><li>Remove the load. V<sub>th</sub> = open-circuit voltage across a–b.</li><li>Switch off independent sources; R<sub>th</sub> = resistance seen from a–b.</li><li>Put the load back: I<sub>L</sub> = V<sub>th</sub>/(R<sub>th</sub> + R<sub>L</sub>).</li></ol>
+<h2>5.3 Norton's theorem</h2>
+<p>Same network = current source <b>I<sub>N</sub></b> (short-circuit current) in <b>parallel</b> with R<sub>N</sub> = R<sub>th</sub>.</p>
+<div class="box f"><b class="tag">Formula</b><div class="eq">V<sub>th</sub> = I<sub>N</sub> R<sub>th</sub> &nbsp;&nbsp;&nbsp; R<sub>th</sub> = V<sub>oc</sub> / I<sub>sc</sub></div><div class="eq">I<sub>L</sub> = I<sub>N</sub> · R<sub>N</sub>/(R<sub>N</sub> + R<sub>L</sub>)</div></div>
+<p class="rem"><b>Remember:</b> with <b>dependent sources</b>, R<sub>th</sub> cannot be found by simple series–parallel. Use V<sub>oc</sub>/I<sub>sc</sub>, or apply a test source V<sub>t</sub> and find R<sub>th</sub> = V<sub>t</sub>/I<sub>t</sub>. R<sub>th</sub> can even come out <span class="r">negative</span>.</p>
+
+<h2>5.4 Maximum power transfer</h2>
+<div class="fig" data-fig="mpt"></div>
+<div class="box star"><b class="tag">★ Frequently asked</b><div class="eq">DC: R<sub>L</sub> = R<sub>th</sub> &nbsp;&nbsp;&nbsp; P<sub>max</sub> = V<sub>th</sub>² / 4R<sub>th</sub></div><div class="eq">Efficiency at MPT = <mark class="p">50 %</mark></div><div class="eq">AC: Z<sub>L</sub> = Z<sub>th</sub>* (complex conjugate) → P<sub>max</sub> = V<sub>th</sub>²/4R<sub>th</sub></div><div class="eq">AC, only a pure resistor R<sub>L</sub> allowed: R<sub>L</sub> = |Z<sub>th</sub>|</div><div class="eq">Norton form: P<sub>max</sub> = I<sub>N</sub>² R<sub>N</sub> / 4</div></div>
+<div class="box der"><b class="tag">Derivation · R<sub>L</sub> = R<sub>th</sub></b><ol><li>P = V<sub>th</sub>² R<sub>L</sub>/(R<sub>th</sub> + R<sub>L</sub>)².</li><li>dP/dR<sub>L</sub> = 0 → (R<sub>th</sub> + R<sub>L</sub>) − 2R<sub>L</sub> = 0.</li></ol><div class="res">R<sub>L</sub> = R<sub>th</sub> → P<sub>max</sub> = V<sub>th</sub>²/4R<sub>th</sub></div></div>
+<p class="trap"><b>× Trap:</b> MPT is used in <b>communication / electronic</b> circuits; power systems want high efficiency, not 50 %, so they do <b>not</b> run at MPT.</p>
+
+<h2>5.5 Reciprocity theorem</h2>
+<p>In a linear, bilateral network with a <mark class="g">single source</mark> and no dependent sources: the ratio of the source to the response stays the same when source and response positions are <b>interchanged</b> (V/I same).</p>
+<h2>5.6 Millman's theorem</h2>
+<div class="box f"><b class="tag">Parallel voltage sources with series R</b><div class="eq">E<sub>eq</sub> = (E<sub>1</sub>G<sub>1</sub> + E<sub>2</sub>G<sub>2</sub> + …)/(G<sub>1</sub> + G<sub>2</sub> + …) &nbsp;&nbsp; R<sub>eq</sub> = 1/ΣG</div></div>
+<h2>5.7 Tellegen's theorem</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Σ v<sub>k</sub> i<sub>k</sub> = 0 &nbsp; over all branches</div></div>
+<p class="rem"><b>Remember:</b> Tellegen's theorem depends <b>only on topology</b> (KCL + KVL). It is valid for <mark>any lumped network</mark> — linear or non-linear, active or passive, time-varying or not. It is the statement of energy conservation.</p>
+<h2>5.8 Substitution &amp; compensation</h2>
+<ul><li><b>Substitution</b>: a branch with known V and I can be replaced by a source of that V (or I) without changing the rest.</li><li><b>Compensation</b>: if a branch R changes by ΔR, the change in the network currents = the currents produced by a source <b>I·ΔR</b> placed in that branch (opposing), with all other sources off.</li></ul>
+
+<h2>5.9 Where each theorem applies</h2>
+<table class="t"><tr><th>Theorem</th><th>Needs</th></tr>
+<tr><td>Superposition</td><td>linear (not for power)</td></tr>
+<tr><td>Thevenin / Norton</td><td>linear (load may be non-linear)</td></tr>
+<tr><td>Max. power transfer</td><td>linear; fixed source, variable load</td></tr>
+<tr><td>Reciprocity</td><td>linear, bilateral, single source, no dependent source</td></tr>
+<tr><td>Millman</td><td>parallel sources with series impedances</td></tr>
+<tr><td>Tellegen</td><td>any lumped network — even non-linear</td></tr></table>
+
+<!-- ============================== CHAPTER 6 ============================== -->
+<section class="chap" data-head="6 · First-Order Transients">
+  <div class="cn">6</div><h1>First-Order Circuits: RC &amp; RL Transients</h1>
+  <p class="lead">What happens in the moments after a switch moves — the exponential and its time constant.</p>
+  <div class="fig" data-fig="rc"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Why transients occur</li><li>Initial &amp; final conditions</li><li>RC charge &amp; discharge</li><li>RL rise &amp; decay</li><li>The general formula</li><li>Natural vs forced response</li></ol></div>
+  <p class="wt">★ Weightage: 2–3 Qs — time constant value, 63.2 %, behaviour at t = 0⁺ and t = ∞.</p>
+</section>
+
+<h2>6.1 Why transients occur</h2>
+<p>Energy in L (½Li²) and C (½Cv²) cannot change in zero time. So <mark>inductor current</mark> and <mark>capacitor voltage</mark> are continuous; the circuit needs time to move to its new steady state.</p>
+<div class="box star"><b class="tag">★ Initial &amp; final conditions</b><table class="t"><tr><th></th><th>t = 0⁺ (just after switching)</th><th>t = ∞ (DC steady)</th></tr><tr><td>C uncharged</td><td>short circuit</td><td>open circuit</td></tr><tr><td>C charged to V<sub>0</sub></td><td>voltage source V<sub>0</sub></td><td>open circuit</td></tr><tr><td>L, no current</td><td>open circuit</td><td>short circuit</td></tr><tr><td>L carrying I<sub>0</sub></td><td>current source I<sub>0</sub></td><td>short circuit</td></tr></table></div>
+
+<h2>6.2 RC circuit</h2>
+<div class="box f"><b class="tag">Formula · τ = RC</b><div class="eq">Charging: v<sub>C</sub> = V(1 − e<sup>−t/τ</sup>) &nbsp;&nbsp; i = (V/R) e<sup>−t/τ</sup></div><div class="eq">Discharging: v<sub>C</sub> = V<sub>0</sub> e<sup>−t/τ</sup></div></div>
+<div class="box der"><b class="tag">Derivation · charging</b><ol><li>KVL: V = Ri + v<sub>C</sub>, with i = C dv<sub>C</sub>/dt.</li><li>RC dv<sub>C</sub>/dt + v<sub>C</sub> = V; solution = forced V + natural Ae<sup>−t/RC</sup>.</li><li>v<sub>C</sub>(0) = 0 → A = −V.</li></ol><div class="res">v<sub>C</sub> = V(1 − e<sup>−t/RC</sup>)</div></div>
+
+<h2>6.3 RL circuit</h2>
+<div class="fig" data-fig="rl"></div>
+<div class="box f"><b class="tag">Formula · τ = L/R</b><div class="eq">Rise: i = (V/R)(1 − e<sup>−t/τ</sup>) &nbsp;&nbsp; v<sub>L</sub> = V e<sup>−t/τ</sup></div><div class="eq">Decay: i = I<sub>0</sub> e<sup>−t/τ</sup></div></div>
+<div class="box star"><b class="tag">★ Time-constant facts</b>• At t = τ: rising quantity reaches <mark class="p">63.2 %</mark>; decaying quantity falls to <mark class="p">36.8 %</mark>.<br>• Practically steady after <mark class="p">5τ</mark> (99.3 %).<br>• τ = time to reach final value <b>if the initial slope continued</b>.<br>• Larger τ → slower circuit. τ = RC grows with R; τ = L/R <span class="r">falls</span> with R.</div>
+<p class="trap"><b>× Trap:</b> use the <b>Thevenin resistance seen by the C or L</b> (sources off) — not just the resistor next to it. τ = R<sub>th</sub>C or L/R<sub>th</sub>.</p>
+
+<h2>6.4 The general first-order formula</h2>
+<div class="box f"><b class="tag">One formula for every RC / RL question</b><div class="eq">x(t) = x(∞) + [x(0⁺) − x(∞)] e<sup>−t/τ</sup></div></div>
+<ol class="steps"><li>Find x(0⁺) using the t = 0⁺ models above.</li><li>Find x(∞) with L shorted, C opened.</li><li>Find τ with R<sub>th</sub>.</li><li>Fill the formula.</li></ol>
+<table class="t"><tr><th>Natural response</th><th>Forced response</th></tr><tr><td>due to stored energy, sources off</td><td>due to the sources</td></tr><tr><td>decays to zero (transient part)</td><td>stays (steady-state part)</td></tr></table>
+<p class="rem"><b>Remember:</b> complete response = natural + forced = transient + steady state.</p>
+
+<!-- ============================== CHAPTER 7 ============================== -->
+<section class="chap" data-head="7 · Second-Order Transients">
+  <div class="cn">7</div><h1>Second-Order Circuits: RLC Transients</h1>
+  <p class="lead">With both L and C, energy swings between them — the response can overshoot and ring.</p>
+  <div class="fig" data-fig="damping"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Characteristic equation</li><li>Over, critical, under damping</li><li>Series vs parallel RLC</li><li>Initial derivatives</li></ol></div>
+  <p class="wt">★ Weightage: 1–2 Qs — identify the damping type, critical resistance, ζ.</p>
+</section>
+
+<h2>7.1 Series RLC</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">s² + (R/L) s + 1/LC = 0</div><div class="eq">α = R/2L &nbsp;&nbsp; ω<sub>0</sub> = 1/√(LC) &nbsp;&nbsp; s = −α ± √(α² − ω<sub>0</sub>²)</div><div class="eq">ζ = α/ω<sub>0</sub> = (R/2)√(C/L)</div></div>
+<h2>7.2 The three responses</h2>
+<table class="t"><tr><th>Case</th><th>Condition</th><th>Roots</th><th>Response</th></tr>
+<tr><td><b class="b">Over-damped</b></td><td>α &gt; ω<sub>0</sub>, ζ &gt; 1</td><td>real, unequal</td><td>slow, no overshoot</td></tr>
+<tr><td><b class="g">Critically damped</b></td><td>α = ω<sub>0</sub>, ζ = 1</td><td>real, equal</td><td>fastest without overshoot</td></tr>
+<tr><td><b class="r">Under-damped</b></td><td>α &lt; ω<sub>0</sub>, ζ &lt; 1</td><td>complex conjugate</td><td>decaying oscillation at ω<sub>d</sub></td></tr>
+<tr><td>Undamped</td><td>R = 0, ζ = 0</td><td>imaginary ±jω<sub>0</sub></td><td>sustained oscillation</td></tr></table>
+<div class="box star"><b class="tag">★ Critical resistance</b><div class="eq">Series RLC: R<sub>c</sub> = 2√(L/C) &nbsp;&nbsp; (R &lt; R<sub>c</sub> → under-damped)</div><div class="eq">Damped frequency: ω<sub>d</sub> = √(ω<sub>0</sub>² − α²)</div></div>
+<p class="tip"><b>Exam tip:</b> given s² + as + b = 0, compare a² with 4b: a² &gt; 4b over, = critical, &lt; under. e.g. s² + 4s + 4 → equal roots → critical.</p>
+<h2>7.3 Parallel RLC</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">α = 1/(2RC) &nbsp;&nbsp; ω<sub>0</sub> = 1/√(LC) &nbsp;&nbsp; ζ = (1/2R)√(L/C)</div></div>
+<p class="trap"><b>× Trap:</b> in parallel RLC, a <b>larger R gives less damping</b> (opposite of series). Critical: R = ½√(L/C).</p>
+<h2>7.4 Initial values of derivatives</h2>
+<ul><li>dv<sub>C</sub>/dt (0⁺) = i<sub>C</sub>(0⁺)/C</li><li>di<sub>L</sub>/dt (0⁺) = v<sub>L</sub>(0⁺)/L</li><li>Find i<sub>C</sub>(0⁺) and v<sub>L</sub>(0⁺) from the t = 0⁺ circuit (C as voltage source, L as current source).</li></ul>
+
+<!-- ============================== CHAPTER 8 ============================== -->
+<section class="chap" data-head="8 · Sinusoids &amp; Phasors">
+  <div class="cn">8</div><h1>Sinusoids &amp; Phasors</h1>
+  <p class="lead">The language of AC — peak, average, rms, phase — and the arrow that replaces the sine wave.</p>
+  <div class="fig" data-fig="sine"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>AC terms</li><li>Phase difference</li><li>Average &amp; rms</li><li>Form &amp; peak factor</li><li>RMS of mixed waves</li><li>Phasors &amp; complex numbers</li></ol></div>
+  <p class="wt">★ Weightage: 2–3 Qs — rms/avg/form factor table, f = PN/120, rms of DC + AC.</p>
+</section>
+
+<h2>8.1 Terms used in AC</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">v = V<sub>m</sub> sin(ωt + φ) &nbsp;&nbsp; ω = 2πf &nbsp;&nbsp; f = 1/T</div><div class="eq">Alternator: f = PN/120 &nbsp; (P poles, N rpm)</div></div>
+<ul><li>India: f = <mark class="p">50 Hz</mark>, T = 20 ms, ω = 314 rad/s.</li><li><b>Cycle</b> = one full set of + and − values; <b>amplitude</b> = peak V<sub>m</sub>.</li></ul>
+<h2>8.2 Phase difference</h2>
+<div class="fig" data-fig="phase"></div>
+<p>The wave that reaches its peak <b>first</b> is <mark>leading</mark>. Compare only waves of the <b>same frequency</b>, both written as sin (or both cos). cos ωt = sin(ωt + 90°).</p>
+
+<h2>8.3 Average &amp; rms values</h2>
+<div class="box der"><b class="tag">Derivation · rms of a sine</b><ol><li>Square: V<sub>m</sub>² sin²ωt = (V<sub>m</sub>²/2)(1 − cos 2ωt).</li><li>Mean over a cycle: V<sub>m</sub>²/2 (cos term averages to 0).</li><li>Root.</li></ol><div class="res">V<sub>rms</sub> = V<sub>m</sub>/√2 = 0.707 V<sub>m</sub></div></div>
+<ul><li><b>RMS</b> (effective) value = the DC value giving the <mark>same heating</mark> in a resistor.</li><li><b>Average</b> of a full sine cycle = 0; so average is taken over a <b>half cycle</b>: 2V<sub>m</sub>/π = 0.637V<sub>m</sub>.</li><li>Meters read <b>rms</b>. 230 V supply → peak 325 V.</li></ul>
+<div class="box star"><b class="tag">★ Form factor &amp; peak factor table</b><div class="eq">Form factor = rms/average &nbsp;&nbsp; Peak (crest) factor = peak/rms</div>
+<table class="t"><tr><th>Wave</th><th>rms</th><th>avg</th><th>FF</th><th>PF</th></tr>
+<tr><td>sine / full-wave</td><td>0.707V<sub>m</sub></td><td>0.637V<sub>m</sub></td><td><mark class="p">1.11</mark></td><td><mark class="p">1.414</mark></td></tr>
+<tr><td>half-wave rect.</td><td>V<sub>m</sub>/2</td><td>V<sub>m</sub>/π</td><td>1.57</td><td>2</td></tr>
+<tr><td>square</td><td>V<sub>m</sub></td><td>V<sub>m</sub></td><td>1</td><td>1</td></tr>
+<tr><td>triangular</td><td>V<sub>m</sub>/√3</td><td>V<sub>m</sub>/2</td><td>1.155</td><td>1.732</td></tr></table></div>
+<h2>8.4 RMS of mixed waves</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">v = V<sub>0</sub> + V<sub>1m</sub> sin ωt + V<sub>3m</sub> sin 3ωt + …</div><div class="eq">V<sub>rms</sub> = √(V<sub>0</sub>² + V<sub>1</sub>² + V<sub>3</sub>² + …) &nbsp; (V<sub>1</sub>, V<sub>3</sub> are rms values)</div></div>
+<p class="trap"><b>× Trap:</b> rms values of different frequencies do <b>not</b> add directly — they add as squares. Two sines of the <b>same</b> frequency add as phasors.</p>
+
+<h2>8.5 Phasors &amp; complex numbers</h2>
+<ul><li>A phasor is a rotating arrow: length = rms (or peak) value, angle = phase. V = V∠φ.</li><li>Rectangular a + jb ⇔ polar r∠θ: r = √(a² + b²), θ = tan<sup>−1</sup>(b/a).</li><li><b>Add/subtract</b> in rectangular form; <b>multiply/divide</b> in polar (multiply → magnitudes multiply, angles add).</li><li>j = 1∠90°: multiplying by j rotates a phasor 90° anticlockwise; j² = −1.</li></ul>
+
+<!-- ============================== CHAPTER 9 ============================== -->
+<section class="chap" data-head="9 · Sinusoidal Steady State">
+  <div class="cn">9</div><h1>Sinusoidal Steady-State Analysis</h1>
+  <p class="lead">R, L and C with AC — reactance, impedance, and which current leads or lags.</p>
+  <div class="fig" data-fig="phasorRLC"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Phasor relations of R, L, C</li><li>Reactance vs frequency</li><li>Impedance &amp; admittance</li><li>Series &amp; parallel AC circuits</li><li>Theorems with phasors</li></ol></div>
+  <p class="wt">★ Weightage: 2–3 Qs — lead/lag, X<sub>L</sub> and X<sub>C</sub> vs f, impedance and pf of a series circuit.</p>
+</section>
+
+<h2>9.1 R, L and C with AC</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">R: V = IR &nbsp; (in phase)</div><div class="eq">L: V = jωL·I &nbsp; → I lags V by 90°</div><div class="eq">C: I = jωC·V &nbsp; → I leads V by 90°</div></div>
+<div class="box star"><b class="tag">★ CIVIL</b>In a <b>C</b>, <b>I</b> leads <b>V</b>; <b>V</b> leads <b>I</b> in an <b>L</b>.<br>Pure L or pure C: average power = 0, pf = 0.</div>
+<h2>9.2 Reactance &amp; frequency</h2>
+<div class="fig" data-fig="xf"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq">X<sub>L</sub> = ωL = 2πfL &nbsp; (∝ f) &nbsp;&nbsp;&nbsp; X<sub>C</sub> = 1/ωC = 1/(2πfC) &nbsp; (∝ 1/f)</div></div>
+<p class="rem"><b>Remember:</b> at f = 0 (DC): X<sub>L</sub> = 0 (short), X<sub>C</sub> = ∞ (open). At very high f: L ≈ open, C ≈ short. Double f → X<sub>L</sub> doubles, X<sub>C</sub> halves.</p>
+
+<h2>9.3 Impedance &amp; admittance</h2>
+<div class="fig" data-fig="impTri"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Z = R + jX = |Z|∠φ &nbsp;&nbsp; |Z| = √(R² + X²) &nbsp;&nbsp; cos φ = R/Z</div><div class="eq">Y = 1/Z = G + jB &nbsp; (siemens)</div><div class="eq">G = R/(R² + X²) &nbsp;&nbsp; B = −X/(R² + X²)</div></div>
+<p class="trap"><b>× Trap:</b> G ≠ 1/R unless X = 0. Y is conductance + j susceptance; capacitive susceptance is positive.</p>
+<h2>9.4 Series circuits</h2>
+<table class="t"><tr><th>Circuit</th><th>Z</th><th>φ</th><th>I w.r.t. V</th></tr>
+<tr><td>RL</td><td>√(R² + X<sub>L</sub>²)</td><td>tan<sup>−1</sup>(X<sub>L</sub>/R)</td><td>lags</td></tr>
+<tr><td>RC</td><td>√(R² + X<sub>C</sub>²)</td><td>tan<sup>−1</sup>(X<sub>C</sub>/R)</td><td>leads</td></tr>
+<tr><td>RLC</td><td>√(R² + (X<sub>L</sub> − X<sub>C</sub>)²)</td><td>tan<sup>−1</sup>((X<sub>L</sub> − X<sub>C</sub>)/R)</td><td>lags if X<sub>L</sub> &gt; X<sub>C</sub></td></tr></table>
+<p class="tip"><b>Exam tip:</b> 3-4-5 triangles are everywhere: R = 3, X = 4 → Z = 5, pf 0.6; R = 8, X = 6 → Z = 10, pf 0.8. In series, element voltages add as phasors: V = √(V<sub>R</sub>² + (V<sub>L</sub> − V<sub>C</sub>)²) — not arithmetically.</p>
+<h2>9.5 Parallel circuits</h2>
+<ul><li>Branch currents add as phasors: R branch I<sub>R</sub> and L branch I<sub>L</sub> → I = √(I<sub>R</sub>² + I<sub>L</sub>²).</li><li>Parallel circuits are solved easily with admittances: Y = Y<sub>1</sub> + Y<sub>2</sub> + …</li></ul>
+<h2>9.6 Theorems with phasors</h2>
+<p>All DC methods (KCL, KVL, mesh, nodal, superposition, Thevenin, Norton) work for AC with <mark>R → Z</mark>, values as phasors. For sources of <b>different frequencies</b>, superposition is the only way: solve each frequency separately and add in time domain.</p>
+
+<!-- ============================== CHAPTER 10 ============================== -->
+<section class="chap" data-head="10 · AC Power">
+  <div class="cn">10</div><h1>AC Power Analysis</h1>
+  <p class="lead">Real, reactive and apparent power, the power triangle, and why utilities chase power factor.</p>
+  <div class="fig" data-fig="ptri"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Instantaneous &amp; average power</li><li>Reactive &amp; apparent power</li><li>Complex power</li><li>Power factor</li><li>Power-factor correction</li><li>Measuring power</li></ol></div>
+  <p class="wt">★ Weightage: 2–3 Qs — P, Q, S numbers, kVA from kW &amp; kVAR, capacitor for pf correction.</p>
+</section>
+
+<h2>10.1 Instantaneous &amp; average power</h2>
+<div class="fig" data-fig="pt"></div>
+<p>p(t) = v·i pulsates at <mark>twice the supply frequency</mark>. Its average is the real power.</p>
+<div class="box f"><b class="tag">Formula (V, I are rms)</b><div class="eq">P = V I cos φ = I² R &nbsp; watt (W)</div><div class="eq">Q = V I sin φ = I² X &nbsp; volt-ampere reactive (VAR)</div><div class="eq">S = V I = I² Z = √(P² + Q²) &nbsp; volt-ampere (VA)</div></div>
+<h2>10.2 Complex power</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">S = V I* = P + jQ</div></div>
+<p class="rem"><b>Remember:</b> with S = VI*, an <b>inductive</b> (lagging) load has Q <b>positive</b> — it absorbs VARs. A capacitor has Q negative — it supplies VARs.</p>
+<h2>10.3 Power factor</h2>
+<div class="box star"><b class="tag">★ Frequently asked</b><div class="eq">pf = cos φ = P/S = R/Z</div>φ = angle between V and I. Lagging pf → inductive load (motors, fans). Leading pf → capacitive. Unity pf → purely resistive (or resonance).</div>
+<ul><li>Low pf → <span class="r">larger current</span> for the same power → more I²R loss, bigger conductors, bigger kVA rating of alternators &amp; transformers, poor voltage regulation.</li><li>Main cause: induction motors at light load, transformers on no load, arc lamps, welding sets.</li></ul>
+<h2>10.4 Power-factor correction</h2>
+<div class="box f"><b class="tag">Formula · shunt capacitor</b><div class="eq">Q<sub>C</sub> = P (tan φ<sub>1</sub> − tan φ<sub>2</sub>)</div><div class="eq">C = Q<sub>C</sub> / (ωV²)</div></div>
+<ul><li>Capacitors are connected in <mark>parallel (shunt)</mark> with the load — the load current and real power stay the same; line current falls.</li><li>Other correctors: <b>synchronous condenser</b> (over-excited synchronous motor on no load), <b>phase advancer</b> (for induction motors).</li></ul>
+<p class="trap"><b>× Trap:</b> pf correction does not change the load's own kW. It reduces kVA drawn from the supply and line current.</p>
+<h2>10.5 Measuring power &amp; energy</h2>
+<ul><li>Wattmeter reads V I cos φ: current coil in series, pressure coil across the load.</li><li>Energy meter reads kWh; kVARh meter for reactive energy; maximum demand in kVA.</li></ul>
+
+<!-- ============================== CHAPTER 11 ============================== -->
+<section class="chap" data-head="11 · Resonance">
+  <div class="cn">11</div><h1>Resonance</h1>
+  <p class="lead">When X<sub>L</sub> cancels X<sub>C</sub> — selective circuits, voltage magnification and bandwidth.</p>
+  <div class="fig" data-fig="res"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Series resonance</li><li>Quality factor</li><li>Bandwidth &amp; half-power points</li><li>Parallel resonance</li><li>Tank circuit</li><li>Series vs parallel</li></ol></div>
+  <p class="wt">★ Weightage: 2–3 Qs — f<sub>0</sub>, Q, BW, V<sub>C</sub> = QV, behaviour above/below f<sub>0</sub>.</p>
+</section>
+
+<h2>11.1 Series resonance</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">X<sub>L</sub> = X<sub>C</sub> &nbsp;→&nbsp; f<sub>0</sub> = 1 / (2π√(LC)) &nbsp;&nbsp; ω<sub>0</sub> = 1/√(LC)</div></div>
+<ul><li>At f<sub>0</sub>: Z = R (<mark>minimum</mark>), I = V/R (<mark>maximum</mark>), pf = 1.</li><li>Below f<sub>0</sub> → capacitive (I leads). Above f<sub>0</sub> → inductive (I lags).</li><li>Called an <b>acceptor circuit</b>.</li></ul>
+<h2>11.2 Quality factor</h2>
+<div class="box star"><b class="tag">★ Voltage magnification</b><div class="eq">Q = ω<sub>0</sub>L/R = 1/(ω<sub>0</sub>CR) = (1/R)√(L/C)</div><div class="eq">V<sub>L</sub> = V<sub>C</sub> = Q · V</div>With high Q, V<sub>C</sub> can be many times the supply voltage — dangerous for insulation.</div>
+<h2>11.3 Bandwidth</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">BW = f<sub>2</sub> − f<sub>1</sub> = f<sub>0</sub>/Q = R/(2πL) Hz</div><div class="eq">f<sub>0</sub> = √(f<sub>1</sub> f<sub>2</sub>) &nbsp; (geometric mean)</div><div class="eq">at f<sub>1</sub>, f<sub>2</sub>: I = 0.707 I<sub>0</sub>, power = ½ P<sub>max</sub> (−3 dB)</div></div>
+<p class="rem"><b>Remember:</b> high Q → narrow BW → <mark>more selective</mark>. Increasing R widens BW and lowers Q; f<sub>0</sub> does not depend on R.</p>
+<h2>11.4 Parallel resonance (ideal R ∥ L ∥ C)</h2>
+<ul><li>f<sub>0</sub> = 1/(2π√LC) again; Z = R (<mark>maximum</mark>), line current <mark>minimum</mark>.</li><li>Q = R/(ω<sub>0</sub>L) = ω<sub>0</sub>CR = R√(C/L); branch currents I<sub>L</sub> = I<sub>C</sub> = Q·I → <b>current magnification</b>.</li><li>Called a <b>rejector circuit</b>.</li></ul>
+<h2>11.5 Practical tank circuit (coil R–L ∥ C)</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">f<sub>0</sub> = (1/2π) √(1/LC − R²/L²)</div><div class="eq">dynamic impedance Z<sub>D</sub> = L / (CR)</div></div>
+<p class="trap"><b>× Trap:</b> if R² &gt; L/C, the tank has no resonance at all. When R is small, f<sub>0</sub> ≈ 1/(2π√LC).</p>
+<table class="t"><tr><th></th><th>Series</th><th>Parallel</th></tr><tr><td>impedance at f<sub>0</sub></td><td>minimum (R)</td><td>maximum (L/CR)</td></tr><tr><td>current</td><td>maximum</td><td>minimum</td></tr><tr><td>magnifies</td><td>voltage</td><td>current</td></tr><tr><td>name</td><td>acceptor</td><td>rejector</td></tr><tr><td>below f<sub>0</sub></td><td>capacitive</td><td>inductive</td></tr></table>
+
+<!-- ============================== CHAPTER 12 ============================== -->
+<section class="chap" data-head="12 · Magnetically Coupled Circuits">
+  <div class="cn">12</div><h1>Magnetically Coupled Circuits</h1>
+  <p class="lead">Two coils sharing flux — mutual inductance, the dot rule, and the ideal transformer.</p>
+  <div class="fig" data-fig="dots"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Self &amp; mutual inductance</li><li>Coefficient of coupling</li><li>Dot convention</li><li>Coils in series &amp; parallel</li><li>Energy stored</li><li>Ideal transformer</li></ol></div>
+  <p class="wt">★ Weightage: 1–2 Qs — M from k, series aiding/opposing, M from two readings.</p>
+</section>
+
+<h2>12.1 Self &amp; mutual inductance</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">L = Nφ/I &nbsp;&nbsp; M = N<sub>2</sub>φ<sub>12</sub>/I<sub>1</sub> &nbsp;&nbsp; v<sub>2</sub> = M di<sub>1</sub>/dt</div><div class="eq">M = k √(L<sub>1</sub>L<sub>2</sub>) &nbsp;&nbsp; 0 ≤ k ≤ 1</div></div>
+<p class="rem"><b>Remember:</b> k = 1 → all flux links both coils (tight coupling, ideal transformer). k ≈ 0 → loosely coupled (air-core). M is the same both ways (M<sub>12</sub> = M<sub>21</sub>).</p>
+<h2>12.2 Dot convention</h2>
+<p>If both currents <b>enter</b> (or both leave) the dotted ends, the fluxes <mark>aid</mark> → mutual voltage is <b>+M</b>. One enters a dot, the other leaves → <b>−M</b>.</p>
+<h2>12.3 Coupled coils in series &amp; parallel</h2>
+<div class="box star"><b class="tag">★ Frequently asked</b><div class="eq">Series aiding: L<sub>a</sub> = L<sub>1</sub> + L<sub>2</sub> + 2M</div><div class="eq">Series opposing: L<sub>o</sub> = L<sub>1</sub> + L<sub>2</sub> − 2M</div><div class="eq">M = (L<sub>a</sub> − L<sub>o</sub>)/4</div></div>
+<div class="box f"><b class="tag">Parallel</b><div class="eq">aiding: (L<sub>1</sub>L<sub>2</sub> − M²)/(L<sub>1</sub> + L<sub>2</sub> − 2M)</div><div class="eq">opposing: (L<sub>1</sub>L<sub>2</sub> − M²)/(L<sub>1</sub> + L<sub>2</sub> + 2M)</div></div>
+<h2>12.4 Energy</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">W = ½L<sub>1</sub>i<sub>1</sub>² + ½L<sub>2</sub>i<sub>2</sub>² ± M i<sub>1</sub>i<sub>2</sub></div></div>
+<p class="rem"><b>Remember:</b> W ≥ 0 always is what proves M ≤ √(L<sub>1</sub>L<sub>2</sub>), i.e. k ≤ 1.</p>
+<h2>12.5 Ideal transformer</h2>
+<div class="box f"><b class="tag">Formula · n = N<sub>1</sub>/N<sub>2</sub></b><div class="eq">V<sub>1</sub>/V<sub>2</sub> = N<sub>1</sub>/N<sub>2</sub> = n &nbsp;&nbsp; I<sub>1</sub>/I<sub>2</sub> = N<sub>2</sub>/N<sub>1</sub> = 1/n</div><div class="eq">Z<sub>in</sub> = n² Z<sub>L</sub> &nbsp;&nbsp; (impedance seen from primary)</div></div>
+<p class="tip"><b>Exam tip:</b> to match a load for maximum power, choose n = √(R<sub>source</sub>/R<sub>L</sub>). Ideal: k = 1, no losses, infinite permeability, V<sub>1</sub>I<sub>1</sub> = V<sub>2</sub>I<sub>2</sub>.</p>
+
+<!-- ============================== CHAPTER 13 ============================== -->
+<section class="chap" data-head="13 · Three-Phase Circuits">
+  <div class="cn">13</div><h1>Three-Phase Circuits</h1>
+  <p class="lead">Three sine waves 120° apart — star, delta, three-phase power and the two-wattmeter method.</p>
+  <div class="fig" data-fig="threePh"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Why three phase</li><li>Phase sequence</li><li>Star &amp; delta relations</li><li>Three-phase power</li><li>Star vs delta loads</li><li>Two-wattmeter method</li><li>Unbalanced &amp; open phase</li></ol></div>
+  <p class="wt">★ Weightage: 3–4 Qs — √3 relations, P<sub>Δ</sub> = 3P<sub>Y</sub>, wattmeter readings vs pf.</p>
+</section>
+
+<h2>13.1 Why three phase?</h2>
+<ul><li>Less conductor material for the same power and distance.</li><li><mark>Constant instantaneous power</mark> in a balanced system → smooth torque, less vibration.</li><li>Produces a <mark>rotating magnetic field</mark> → self-starting induction motors.</li><li>A 3-φ machine gives more output than a 1-φ machine of the same size.</li></ul>
+<h2>13.2 Phase sequence</h2>
+<p>Normal sequence <b>R–Y–B</b> (each 120° behind the previous). In a balanced system the three voltages add to <mark>zero</mark>. Sequence is reversed by <mark>interchanging any two lines</mark> — this reverses an induction motor.</p>
+<h2>13.3 Star (Y) connection</h2>
+<div class="fig" data-fig="starPh"></div>
+<div class="box star"><b class="tag">★ Star</b><div class="eq">V<sub>L</sub> = √3 V<sub>ph</sub> &nbsp;&nbsp; I<sub>L</sub> = I<sub>ph</sub></div>Line voltage <b>leads</b> its phase voltage by 30°. Neutral available → 3-phase 4-wire (415 V line / 240 V phase).</div>
+<h2>13.4 Delta (Δ) connection</h2>
+<div class="box star"><b class="tag">★ Delta</b><div class="eq">V<sub>L</sub> = V<sub>ph</sub> &nbsp;&nbsp; I<sub>L</sub> = √3 I<sub>ph</sub></div>Line current <b>lags</b> its phase current by 30°. No neutral.</div>
+<h2>13.5 Three-phase power</h2>
+<div class="box f"><b class="tag">Formula (star or delta)</b><div class="eq">P = 3 V<sub>ph</sub>I<sub>ph</sub> cos φ = √3 V<sub>L</sub>I<sub>L</sub> cos φ</div><div class="eq">Q = √3 V<sub>L</sub>I<sub>L</sub> sin φ &nbsp;&nbsp; S = √3 V<sub>L</sub>I<sub>L</sub></div></div>
+<p class="trap"><b>× Trap:</b> φ is the angle between <b>phase voltage and phase current</b> (the load angle) — not between line voltage and line current.</p>
+<h2>13.6 Same impedances: star vs delta</h2>
+<div class="box star"><b class="tag">★ Frequently asked</b><div class="eq">P<sub>Δ</sub> = 3 P<sub>Y</sub> &nbsp;&nbsp; I<sub>L(Δ)</sub> = 3 I<sub>L(Y)</sub></div>Star–delta starter uses this: starting in star cuts line current and torque to one-third.</div>
+<h2>13.7 Two-wattmeter method</h2>
+<div class="fig" data-fig="twoW"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq">P = W<sub>1</sub> + W<sub>2</sub> &nbsp; (algebraic sum)</div><div class="eq">tan φ = √3 (W<sub>1</sub> − W<sub>2</sub>)/(W<sub>1</sub> + W<sub>2</sub>)</div><div class="eq">W<sub>1</sub> = V<sub>L</sub>I<sub>L</sub> cos(30° − φ) &nbsp;&nbsp; W<sub>2</sub> = V<sub>L</sub>I<sub>L</sub> cos(30° + φ)</div></div>
+<div class="box star"><b class="tag">★ Readings vs power factor</b><table class="t"><tr><th>pf</th><th>φ</th><th>Readings</th></tr><tr><td>1</td><td>0°</td><td>W<sub>1</sub> = W<sub>2</sub></td></tr><tr><td>0.5</td><td>60°</td><td>one reads zero</td></tr><tr><td>&lt; 0.5</td><td>&gt; 60°</td><td>one reads <span class="r">negative</span> (reverse its coil)</td></tr><tr><td>0</td><td>90°</td><td>equal and opposite, total 0</td></tr></table></div>
+<h2>13.8 Unbalanced &amp; open phase</h2>
+<ul><li>Unbalanced 4-wire star: neutral carries I<sub>N</sub> = I<sub>R</sub> + I<sub>Y</sub> + I<sub>B</sub> (phasor sum). Balanced → I<sub>N</sub> = 0.</li><li>Balanced 3-wire star, one phase open → the other two are in series across V<sub>L</sub> → power becomes <mark class="p">½</mark>.</li><li>Balanced delta, one phase open (V-connection) → power becomes <mark class="p">2/3</mark>.</li></ul>
+
+<!-- ============================== CHAPTER 14 ============================== -->
+<section class="chap" data-head="14 · Two-Port Networks">
+  <div class="cn">14</div><h1>Two-Port Networks</h1>
+  <p class="lead">A box with an input pair and an output pair — described completely by four parameters.</p>
+  <div class="fig" data-fig="twoport"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Z parameters</li><li>Y parameters</li><li>h parameters</li><li>ABCD parameters</li><li>Reciprocity &amp; symmetry</li><li>Conversions &amp; interconnections</li></ol></div>
+  <p class="wt">★ Weightage: 1–2 Qs — the reciprocity/symmetry table, interconnection rules, a T or π network.</p>
+</section>
+
+<p>A port = two terminals where the current entering one leaves by the other. Variables V<sub>1</sub>, I<sub>1</sub>, V<sub>2</sub>, I<sub>2</sub>; both currents are taken <mark>entering</mark> the network.</p>
+<h2>14.1 Z parameters (open-circuit impedance)</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">V<sub>1</sub> = z<sub>11</sub>I<sub>1</sub> + z<sub>12</sub>I<sub>2</sub> &nbsp;&nbsp; V<sub>2</sub> = z<sub>21</sub>I<sub>1</sub> + z<sub>22</sub>I<sub>2</sub></div><div class="eq">z<sub>11</sub> = V<sub>1</sub>/I<sub>1</sub>|<sub>I2=0</sub> &nbsp;&nbsp; z<sub>21</sub> = V<sub>2</sub>/I<sub>1</sub>|<sub>I2=0</sub></div></div>
+<p class="rem"><b>Remember:</b> T network (series Z<sub>a</sub>, Z<sub>b</sub>, shunt Z<sub>c</sub>): z<sub>11</sub> = Z<sub>a</sub> + Z<sub>c</sub>, z<sub>22</sub> = Z<sub>b</sub> + Z<sub>c</sub>, z<sub>12</sub> = z<sub>21</sub> = Z<sub>c</sub>.</p>
+<h2>14.2 Y parameters (short-circuit admittance)</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">I<sub>1</sub> = y<sub>11</sub>V<sub>1</sub> + y<sub>12</sub>V<sub>2</sub> &nbsp;&nbsp; I<sub>2</sub> = y<sub>21</sub>V<sub>1</sub> + y<sub>22</sub>V<sub>2</sub></div><div class="eq">found by shorting a port (V<sub>1</sub> = 0 or V<sub>2</sub> = 0)</div></div>
+<p class="rem"><b>Remember:</b> π network (shunt Y<sub>a</sub>, Y<sub>b</sub>, series Y<sub>c</sub>): y<sub>11</sub> = Y<sub>a</sub> + Y<sub>c</sub>, y<sub>22</sub> = Y<sub>b</sub> + Y<sub>c</sub>, y<sub>12</sub> = y<sub>21</sub> = −Y<sub>c</sub>.</p>
+<h2>14.3 h parameters (hybrid)</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">V<sub>1</sub> = h<sub>11</sub>I<sub>1</sub> + h<sub>12</sub>V<sub>2</sub> &nbsp;&nbsp; I<sub>2</sub> = h<sub>21</sub>I<sub>1</sub> + h<sub>22</sub>V<sub>2</sub></div></div>
+<ul><li>h<sub>11</sub> input impedance (Ω), h<sub>21</sub> forward current gain → output <b>shorted</b> (V<sub>2</sub> = 0).</li><li>h<sub>12</sub> reverse voltage gain, h<sub>22</sub> output admittance (S) → input <b>open</b> (I<sub>1</sub> = 0).</li><li>Mixed units — the standard <mark>transistor</mark> small-signal model.</li></ul>
+<h2>14.4 ABCD (transmission) parameters</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">V<sub>1</sub> = A V<sub>2</sub> − B I<sub>2</sub> &nbsp;&nbsp; I<sub>1</sub> = C V<sub>2</sub> − D I<sub>2</sub></div><div class="eq">A, D no unit · B in Ω · C in S</div></div>
+<table class="t"><tr><th>Network</th><th>ABCD</th></tr><tr><td>series Z</td><td>[1 Z ; 0 1]</td></tr><tr><td>shunt Y</td><td>[1 0 ; Y 1]</td></tr><tr><td>ideal transformer n:1</td><td>[n 0 ; 0 1/n]</td></tr></table>
+<p class="rem"><b>Remember:</b> ABCD is used for <mark>transmission lines</mark> and cascaded networks.</p>
+<h2>14.5 Reciprocity &amp; symmetry</h2>
+<div class="box star"><b class="tag">★ Most-asked table</b><table class="t"><tr><th>Set</th><th>Reciprocal if</th><th>Symmetric if</th></tr><tr><td>Z</td><td>z<sub>12</sub> = z<sub>21</sub></td><td>z<sub>11</sub> = z<sub>22</sub></td></tr><tr><td>Y</td><td>y<sub>12</sub> = y<sub>21</sub></td><td>y<sub>11</sub> = y<sub>22</sub></td></tr><tr><td>h</td><td>h<sub>12</sub> = −h<sub>21</sub></td><td>Δh = h<sub>11</sub>h<sub>22</sub> − h<sub>12</sub>h<sub>21</sub> = 1</td></tr><tr><td>ABCD</td><td>AD − BC = 1</td><td>A = D</td></tr></table></div>
+<p class="rem"><b>Remember:</b> any network of R, L, C and transformers (no dependent sources) is <b>reciprocal</b>. With a dependent source it is generally non-reciprocal. Symmetric = the ports can be swapped without any change at the terminals.</p>
+<h2>14.6 Conversions</h2>
+<div class="box f"><b class="tag">Formula · Δz = z<sub>11</sub>z<sub>22</sub> − z<sub>12</sub>z<sub>21</sub></b><div class="eq">[Y] = [Z]<sup>−1</sup>: y<sub>11</sub> = z<sub>22</sub>/Δz, y<sub>12</sub> = −z<sub>12</sub>/Δz, y<sub>22</sub> = z<sub>11</sub>/Δz</div><div class="eq">A = z<sub>11</sub>/z<sub>21</sub>, B = Δz/z<sub>21</sub>, C = 1/z<sub>21</sub>, D = z<sub>22</sub>/z<sub>21</sub></div><div class="eq">h<sub>11</sub> = Δz/z<sub>22</sub>, h<sub>12</sub> = z<sub>12</sub>/z<sub>22</sub>, h<sub>21</sub> = −z<sub>21</sub>/z<sub>22</sub>, h<sub>22</sub> = 1/z<sub>22</sub></div></div>
+<h2>14.7 Interconnections</h2>
+<table class="t"><tr><th>Connection</th><th>Rule</th></tr><tr><td>series–series</td><td>Z matrices add</td></tr><tr><td>parallel–parallel</td><td>Y matrices add</td></tr><tr><td>series–parallel</td><td>h matrices add</td></tr><tr><td>parallel–series</td><td>g matrices add</td></tr><tr><td>cascade (tandem)</td><td><mark>ABCD matrices multiply</mark></td></tr></table>
+
+<!-- ============================== CHAPTER 15 ============================== -->
+<section class="chap" data-head="15 · Network Topology &amp; Filters">
+  <div class="cn">15</div><h1>Network Topology &amp; Filters</h1>
+  <p class="lead">Graph-theory counts that tell you how many equations a network needs — and the basic filters.</p>
+  <div class="fig" data-fig="filters"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Graph of a network</li><li>Tree, twigs, links</li><li>Incidence matrix</li><li>Tie-sets &amp; cut-sets</li><li>Filters &amp; cut-off</li><li>Constant-k filters</li></ol></div>
+  <p class="wt">★ Weightage: 0–2 Qs — twig/link counts, rank of incidence matrix, cut-off frequency.</p>
+</section>
+
+<h2>15.1 Graph, tree, twigs, links</h2>
+<p>Replace each element by a line (<b>branch</b>) and each junction by a dot (<b>node</b>); first short voltage sources and open current sources. With arrows it is an <b>oriented graph</b>.</p>
+<div class="fig" data-fig="tree"></div>
+<div class="box star"><b class="tag">★ Counts</b><table class="t"><tr><th>Term</th><th>Meaning</th><th>Number</th></tr><tr><td>Tree</td><td>connects all nodes, no closed loop</td><td>—</td></tr><tr><td>Twig</td><td>branch of the tree</td><td><mark class="p">n − 1</mark></td></tr><tr><td>Link (chord)</td><td>branch not in the tree</td><td><mark class="p">b − n + 1</mark></td></tr><tr><td>Trees of a complete graph</td><td>—</td><td>n<sup>n−2</sup></td></tr></table></div>
+<p class="rem"><b>Remember:</b> twigs = number of nodal equations; links = number of mesh equations. Each link closes one fundamental loop; each twig defines one fundamental cut-set.</p>
+<h2>15.2 Matrices</h2>
+<ul><li><b>Complete incidence matrix</b> A<sub>a</sub>: n × b; +1 branch leaves node, −1 enters, 0 otherwise. Each column has one +1 and one −1 → rows add to zero → <mark>rank = n − 1</mark>.</li><li><b>Reduced incidence matrix</b>: delete the reference row → (n − 1) × b. KCL: A·I<sub>b</sub> = 0.</li><li><b>Tie-set matrix</b> B: one row per link, (b − n + 1) × b. KVL: B·V<sub>b</sub> = 0.</li><li><b>Cut-set matrix</b> Q: one row per twig, (n − 1) × b. KCL: Q·I<sub>b</sub> = 0.</li></ul>
+<h2>15.3 Filters</h2>
+<p>A filter passes a band of frequencies (<b>pass band</b>) and attenuates the rest (<b>stop band</b>). Cut-off: output falls to <mark class="p">0.707</mark> of maximum (−3 dB, half power).</p>
+<div class="box f"><b class="tag">Formula</b><div class="eq">RC low-pass / high-pass: f<sub>c</sub> = 1/(2πRC)</div><div class="eq">RL filters: f<sub>c</sub> = R/(2πL)</div></div>
+<div class="box der"><b class="tag">Derivation · RC low-pass cut-off</b><ol><li>V<sub>o</sub>/V<sub>i</sub> = (1/jωC)/(R + 1/jωC) = 1/(1 + jωRC).</li><li>|V<sub>o</sub>/V<sub>i</sub>| = 1/√(1 + ω²R²C²) = 1/√2 when ωRC = 1.</li></ol><div class="res">f<sub>c</sub> = 1/(2πRC)</div></div>
+<ul><li>RC with output across <b>C</b> → <mark>low-pass</mark> (C shorts high f). Output across <b>R</b> → high-pass.</li><li>RL with output across <b>L</b> → high-pass; across R → low-pass.</li></ul>
+<div class="box f"><b class="tag">Constant-k filters</b><div class="eq">design impedance R<sub>0</sub> = √(L/C)</div><div class="eq">low-pass (series L, shunt C): f<sub>c</sub> = 1/(π√LC)</div><div class="eq">high-pass (series C, shunt L): f<sub>c</sub> = 1/(4π√LC)</div></div>
+<p class="rem"><b>Remember:</b> π-filter in a power supply = C–L–C (two shunt C, one series L). T-section: two series arms, one shunt arm. Band-stop = notch filter.</p>
+
+<!-- ============================== FORMULA SHEET ============================== -->
+<section class="chap fs-open" data-head="Formula Sheet">
+  <div class="cn">★</div><h1>One-Page Formula Sheet</h1>
+  <p class="lead">The whole subject in a few pages. Read this on the morning of the exam.</p>
+  <div class="fig" data-fig="cover"></div>
+</section>
+<table class="t fs"><tr><th>Topic</th><th>Must-know</th></tr>
+<tr><td>Basics</td><td>I = Q/t; V = W/Q; P = VI = I²R = V²/R; 1 kWh = 3.6 MJ; 1 C = 6.24×10<sup>18</sup> e; I = nAev<sub>d</sub>; 1 hp = 746 W</td></tr>
+<tr><td>Electrostatics</td><td>F = Q<sub>1</sub>Q<sub>2</sub>/4πεr²; E = V/d; C = εA/d; W = ½CV²</td></tr>
+<tr><td>Resistance</td><td>R = ρl/A; stretched n times → n²R; R<sub>t</sub> = R<sub>0</sub>(1 + α<sub>0</sub>t); α<sub>t</sub> = α<sub>0</sub>/(1 + α<sub>0</sub>t)</td></tr>
+<tr><td>L and C</td><td>v = L di/dt, ½LI², L = μN²A/l; i = C dv/dt, ½CV²; DC: L short, C open</td></tr>
+<tr><td>Series/parallel</td><td>R<sub>s</sub> = ΣR; 1/R<sub>p</sub> = Σ1/R; C<sub>p</sub> = ΣC; 1/C<sub>s</sub> = Σ1/C; VDR V<sub>1</sub> = VR<sub>1</sub>/ΣR; CDR I<sub>1</sub> = IR<sub>2</sub>/(R<sub>1</sub> + R<sub>2</sub>)</td></tr>
+<tr><td>Star–delta</td><td>R<sub>a</sub> = R<sub>ab</sub>R<sub>ca</sub>/ΣR<sub>Δ</sub>; R<sub>ab</sub> = R<sub>a</sub> + R<sub>b</sub> + R<sub>a</sub>R<sub>b</sub>/R<sub>c</sub>; R<sub>Y</sub> = R<sub>Δ</sub>/3; bridge PS = QR</td></tr>
+<tr><td>Analysis</td><td>nodal n − 1; mesh b − n + 1; mesh only for planar</td></tr>
+<tr><td>Theorems</td><td>I<sub>L</sub> = V<sub>th</sub>/(R<sub>th</sub> + R<sub>L</sub>); V<sub>th</sub> = I<sub>N</sub>R<sub>th</sub>; R<sub>th</sub> = V<sub>oc</sub>/I<sub>sc</sub>; P<sub>max</sub> = V<sub>th</sub>²/4R<sub>th</sub>, η = 50 %; AC Z<sub>L</sub> = Z<sub>th</sub>*; Millman ΣEG/ΣG</td></tr>
+<tr><td>First order</td><td>τ = RC, L/R; x(t) = x(∞) + [x(0⁺) − x(∞)]e<sup>−t/τ</sup>; 63.2 % / 36.8 %; 5τ</td></tr>
+<tr><td>Second order</td><td>α = R/2L (series), 1/2RC (parallel); ω<sub>0</sub> = 1/√LC; ζ = (R/2)√(C/L); R<sub>c</sub> = 2√(L/C)</td></tr>
+<tr><td>AC basics</td><td>ω = 2πf; f = PN/120; sine rms 0.707V<sub>m</sub>, avg 0.637V<sub>m</sub>, FF 1.11, PF 1.414; half-wave V<sub>m</sub>/2, V<sub>m</sub>/π, 1.57, 2</td></tr>
+<tr><td>AC circuits</td><td>X<sub>L</sub> = 2πfL; X<sub>C</sub> = 1/2πfC; Z = √(R² + X²); cos φ = R/Z; Y = G + jB; CIVIL</td></tr>
+<tr><td>AC power</td><td>P = VI cos φ; Q = VI sin φ; S = VI = √(P² + Q²); S = VI*; Q<sub>C</sub> = P(tan φ<sub>1</sub> − tan φ<sub>2</sub>); C = Q<sub>C</sub>/ωV²</td></tr>
+<tr><td>Resonance</td><td>f<sub>0</sub> = 1/2π√LC; Q = ω<sub>0</sub>L/R = (1/R)√(L/C); V<sub>C</sub> = QV; BW = f<sub>0</sub>/Q = R/2πL; f<sub>0</sub> = √(f<sub>1</sub>f<sub>2</sub>); tank Z<sub>D</sub> = L/CR</td></tr>
+<tr><td>Coupling</td><td>M = k√(L<sub>1</sub>L<sub>2</sub>); L<sub>1</sub> + L<sub>2</sub> ± 2M; M = (L<sub>a</sub> − L<sub>o</sub>)/4; Z<sub>in</sub> = n²Z<sub>L</sub></td></tr>
+<tr><td>Three phase</td><td>Y: V<sub>L</sub> = √3V<sub>ph</sub>, I<sub>L</sub> = I<sub>ph</sub>; Δ: V<sub>L</sub> = V<sub>ph</sub>, I<sub>L</sub> = √3I<sub>ph</sub>; P = √3V<sub>L</sub>I<sub>L</sub> cos φ; P<sub>Δ</sub> = 3P<sub>Y</sub>; P = W<sub>1</sub> + W<sub>2</sub>; tan φ = √3(W<sub>1</sub> − W<sub>2</sub>)/(W<sub>1</sub> + W<sub>2</sub>)</td></tr>
+<tr><td>Two-port</td><td>reciprocal z<sub>12</sub> = z<sub>21</sub>, y<sub>12</sub> = y<sub>21</sub>, h<sub>12</sub> = −h<sub>21</sub>, AD − BC = 1; symmetric z<sub>11</sub> = z<sub>22</sub>, y<sub>11</sub> = y<sub>22</sub>, Δh = 1, A = D; cascade → ABCD multiply</td></tr>
+<tr><td>Graph &amp; filters</td><td>twigs n − 1; links b − n + 1; trees n<sup>n−2</sup>; rank n − 1; f<sub>c</sub> = 1/2πRC; constant-k LPF 1/π√LC, HPF 1/4π√LC; R<sub>0</sub> = √(L/C)</td></tr></table>
+
+<h2>Last-day checklist</h2>
+<ol class="steps"><li>Lower-watt lamp glows brighter in <b>series</b>.</li><li>Ohm's law needs constant temperature; superposition needs linearity and fails for power.</li><li>Tellegen: any lumped network. Reciprocity: single source, no dependent sources.</li><li>MPT: R<sub>L</sub> = R<sub>th</sub>, 50 %; AC conjugate match.</li><li>t = 0⁺: C short, L open. t = ∞: C open, L short.</li><li>τ = RC and L/R using R<sub>th</sub>; 63.2 % at τ, 5τ to settle.</li><li>Sine: FF 1.11, PF 1.414. Half-wave: FF 1.57, PF 2.</li><li>CIVIL. X<sub>L</sub> ∝ f, X<sub>C</sub> ∝ 1/f.</li><li>Series resonance: Z min, I max, V<sub>C</sub> = QV. Parallel: Z max, I min.</li><li>M = (L<sub>a</sub> − L<sub>o</sub>)/4; k ≤ 1.</li><li>P<sub>Δ</sub> = 3P<sub>Y</sub>. Two wattmeters: equal → pf 1; one zero → 0.5; one negative → below 0.5.</li><li>Reciprocal ABCD: AD − BC = 1; cascade → multiply.</li><li>Twigs n − 1, links b − n + 1, rank n − 1.</li></ol>
+<p class="tip end"><b>All the best!</b> Now take the <b>Electrical Circuits – Test 1</b> on FreeTestSeries and check yourself.</p>

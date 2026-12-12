@@ -138,6 +138,9 @@
 
   Auth.requireLogin().then((u) => {
     showUser(u);
-    load().then(render).catch((e) => fail(e.message));
+    load().then((d) => {
+      render(d);
+      if (meta.book) head.insertAdjacentHTML("beforebegin", `<a class="book-banner" href="notebook.html?s=${encodeURIComponent(slug)}"><span class="bk-ico" aria-hidden="true">📖</span><div><b>Handwritten notebook</b><span>${meta.book.pages} colourful pages with sketched graphs — flip through like a real notebook.</span></div><span class="go">Open →</span></a>`);
+    }).catch((e) => fail(e.message));
   });
 })();

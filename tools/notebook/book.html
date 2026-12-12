@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Electrical Circuits – Handwritten Short Notes</title>
+<style>
+@font-face { font-family: Kalam; src: url(fonts/Kalam-Regular.ttf); font-weight: 400; }
+@font-face { font-family: Kalam; src: url(fonts/Kalam-Bold.ttf); font-weight: 700; }
+@font-face { font-family: Yomogi; src: url(fonts/Yomogi-Regular.ttf); }
+@font-face { font-family: "Noto Sans Math"; src: url(fonts/NotoSansMath-Regular.ttf); }
+@font-face { font-family: Caveat; src: url(fonts/Caveat.ttf); font-weight: 400 700; }
+@page { size: 148mm 210mm; margin: 0; }
+:root {
+  --ink: #1f2c5c; --blue: #1d3d8f; --red: #d63a2f; --green: #13866f; --purple: #7a2fb5; --orange: #e07b00;
+  --paper: #fffdf5; --hand: Kalam, Yomogi, "Noto Sans Math", Caveat, cursive;
+  --title: Caveat, Kalam, Yomogi, "Noto Sans Math", cursive;
+  --sketch: 255px 12px 225px 12px / 12px 225px 12px 255px;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #d9d4c7; }
+body { font-family: var(--hand); color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+#src { position: absolute; left: -9999px; width: 148mm; }
+.page {
+  width: 148mm; height: 210mm; position: relative; overflow: hidden; margin: 0 auto 8mm; break-after: page;
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(90deg, transparent 11.5mm, rgba(214,58,47,.35) 11.5mm, rgba(214,58,47,.35) 11.8mm, transparent 11.8mm),
+    radial-gradient(circle, rgba(29,61,143,.16) .55px, transparent .9px);
+  background-size: 100% 100%, 5mm 5mm; background-position: 0 0, 2.5mm 2.5mm;
+}
+@media print { html, body { background: none; } .page { margin: 0; } }
+.phead { position: absolute; top: 5mm; left: 15mm; right: 9mm; font: 600 13px/1 var(--title); color: #8a8fa6; display: flex; justify-content: space-between; }
+.phead b { color: var(--purple); font-weight: 700; }
+.pfoot { position: absolute; bottom: 4.2mm; left: 0; right: 0; text-align: center; font: 700 15px/1 var(--title); color: var(--blue); }
+.pfoot span { display: inline-block; min-width: 8mm; padding: 1px 6px; border: 1.6px solid var(--blue); border-radius: 50% 44% 52% 46% / 48% 54% 46% 52%; }
+.pbody { position: absolute; top: 11mm; bottom: 12mm; left: 15mm; right: 8.5mm; font-size: 13.6px; line-height: 1.42; }
+.pbody > *:first-child { margin-top: 0; }
+.pbody > .box:first-child { margin-top: 3.4mm; }
+
+/* text */
+p { margin: 0 0 2.2mm; }
+ul, ol { margin: 0 0 2.4mm; padding-left: 5.5mm; }
+li { margin: 0 0 .8mm; }
+ul li::marker { content: "• "; color: var(--orange); font-size: 1.1em; }
+ol li::marker { color: var(--red); font-weight: 700; }
+b { font-weight: 700; }
+sub, sup { font-size: .68em; line-height: 0; }
+.r { color: var(--red); } .g { color: var(--green); } .b { color: var(--blue); } .pu { color: var(--purple); }
+h2 { font: 700 23px/1.1 var(--title); color: var(--purple); margin: 3.4mm 0 2mm; padding-bottom: 1.2mm; display: inline-block;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 10' preserveAspectRatio='none'%3E%3Cpath d='M2 6 C60 2 110 9 170 5 S260 3 298 6' fill='none' stroke='%23e07b00' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") left bottom / 100% 7px no-repeat; }
+h2:nth-of-type(3n+2) { color: var(--red); } h2:nth-of-type(3n) { color: var(--green); }
+.pbody > h2 { display: table; }
+h3 { font: 700 19px/1.15 var(--title); color: var(--blue); margin: 2.4mm 0 1.4mm; }
+mark { color: inherit; padding: 0 .18em; border-radius: 3px 6px 4px 7px; -webkit-box-decoration-break: clone; box-decoration-break: clone;
+  background: linear-gradient(100deg, rgba(255,226,0,.15) 0%, rgba(255,226,0,.62) 4%, rgba(255,226,0,.45) 50%, rgba(255,226,0,.62) 96%, rgba(255,226,0,.1) 100%); }
+mark.g { background: linear-gradient(100deg, rgba(60,220,140,.12), rgba(60,220,140,.45) 5%, rgba(60,220,140,.35) 95%, rgba(60,220,140,.1)); }
+mark.p { background: linear-gradient(100deg, rgba(255,105,170,.12), rgba(255,105,170,.42) 5%, rgba(255,105,170,.32) 95%, rgba(255,105,170,.1)); }
+
+/* boxes */
+.box { position: relative; margin: 3.6mm 0 3mm; padding: 3mm 3.2mm 2.2mm; border: 2px solid; border-radius: var(--sketch); }
+.box .tag { position: absolute; top: -3.1mm; left: 4mm; padding: 0 2mm; font: 700 15px/1.2 var(--title); background: var(--paper); border-radius: 4px; }
+.box.f { border-color: var(--blue); color: #16307a; background: rgba(29,61,143,.045); }
+.box.f .tag { color: var(--blue); }
+.box.star { border-color: #e0a800; background: rgba(255,214,10,.16); transform: rotate(-.35deg); }
+.box.star .tag { color: #b77900; background: #fff7d6; }
+.box.der { border-color: var(--green); border-style: dashed; background: rgba(19,134,111,.045); }
+.box.der .tag { color: var(--green); }
+.box.der ol { margin-bottom: 1mm; }
+.box .res { margin-top: 1mm; padding: 1mm 2.5mm; display: inline-block; font-weight: 700; color: var(--green); border: 1.6px solid var(--green); border-radius: var(--sketch); }
+.eq { font-size: 14.4px; text-align: center; margin: .9mm 0; font-weight: 700; letter-spacing: .1px; }
+.box .t { margin: 1mm 0 .5mm; }
+.rem, .trap, .tip { padding: 1.6mm 2.6mm 1.6mm 3.2mm; border-left: 4px solid; border-radius: 2px 9px 9px 2px; }
+.rem { border-color: var(--purple); background: rgba(122,47,181,.06); }
+.rem > b:first-child { color: var(--purple); }
+.trap { border-color: var(--red); background: rgba(214,58,47,.06); }
+.trap > b:first-child { color: var(--red); }
+.tip { border-color: var(--green); background: rgba(19,134,111,.07); }
+.tip > b:first-child { color: var(--green); }
+ol.steps { list-style: none; padding: 0; counter-reset: st; }
+ol.steps li { counter-increment: st; position: relative; padding-left: 8mm; margin-bottom: 1.3mm; }
+ol.steps li::before { content: counter(st); position: absolute; left: 0; top: -.2mm; width: 5.6mm; height: 5.6mm; border: 1.6px solid var(--red); border-radius: 50% 46% 54% 48%; color: var(--red); font: 700 14px/5.2mm var(--title); text-align: center; }
+
+/* tables */
+table.t { width: 100%; border-collapse: collapse; margin: 1.5mm 0 3mm; font-size: 12.6px; line-height: 1.3; }
+.t th { font: 700 15px/1.2 var(--title); color: var(--purple); text-align: left; padding: 1mm 1.6mm; border-bottom: 2px solid var(--purple); }
+.t td { padding: .9mm 1.6mm; border-bottom: 1px dashed rgba(31,44,92,.3); vertical-align: top; }
+.t tr:nth-child(odd) td { background: rgba(29,61,143,.03); }
+.t td:first-child { font-weight: 700; color: var(--blue); }
+.t.fs td:first-child { white-space: nowrap; color: var(--red); }
+
+/* figures */
+.fig { margin: 2mm auto 3mm; text-align: center; }
+.fig svg { width: 100%; height: auto; max-height: 52mm; }
+
+/* chapter openers */
+section.key, section.cover { height: 100%; position: relative; display: flow-root; }
+section.chap { position: relative; display: flow-root; margin-bottom: 3mm; }
+section.chap .cn { width: 21mm; height: 21mm; margin: 2mm 0 2mm; display: grid; place-items: center; font: 700 44px/1 var(--title); color: #fff;
+  background: var(--red); border-radius: 52% 48% 55% 45% / 46% 55% 45% 54%; box-shadow: 2.5mm 2mm 0 rgba(255,214,10,.75); transform: rotate(-4deg); }
+section.chap h1 { font: 700 31px/1.02 var(--title); color: var(--blue); margin: 2mm 0 1.5mm; }
+section.chap .fig svg { max-height: 44mm; }
+section.chap .lead { font-size: 14.4px; color: #4a5378; }
+section.chap .fig { margin: 3mm auto; padding: 2mm; border-radius: var(--sketch); border: 1.6px dashed rgba(29,61,143,.35); background: rgba(255,255,255,.6); }
+section.chap .inch { position: relative; margin-top: 3mm; padding: 3mm 4mm 1mm; background: #fff6b8; border-radius: 3px; box-shadow: 1px 2px 6px rgba(0,0,0,.12); transform: rotate(.6deg); }
+section.chap .inch::before { content: ""; position: absolute; top: -3mm; left: 40%; width: 24mm; height: 6mm; background: rgba(122,47,181,.28); transform: rotate(-3deg); }
+section.chap .inch b { font: 700 19px/1 var(--title); color: var(--red); }
+section.chap .inch ol { columns: 2; column-gap: 6mm; margin: 2mm 0 1.5mm; font-size: 13px; }
+section.chap .wt { margin-top: 3mm; font-weight: 700; color: #b77900; }
+section.fs-open .cn { background: #e0a800; }
+
+/* cover */
+section.cover { text-align: center; padding-top: 4mm; }
+.cv-top { font: 700 16px/1.2 var(--title); color: var(--purple); }
+section.cover h1 { font: 700 60px/.9 var(--title); color: var(--blue); margin: 6mm 0 3mm; }
+section.cover h1 span { color: var(--red); font-size: 72px; display: inline-block; transform: rotate(-3deg); background: linear-gradient(100deg, transparent 2%, rgba(255,226,0,.55) 6%, rgba(255,226,0,.45) 94%, transparent 98%) 0 70% / 100% 45% no-repeat; padding: 0 3mm; }
+.cv-sub { font-size: 16px; color: #4a5378; margin-bottom: 4mm; }
+section.cover .fig { margin: 3mm 0; }
+.cv-chips { display: flex; gap: 2mm; justify-content: center; flex-wrap: wrap; margin-top: 4mm; }
+.cv-chips span { padding: 1mm 3mm; border: 1.8px solid currentColor; border-radius: var(--sketch); font-weight: 700; font-size: 13px; }
+.cv-foot { position: absolute; bottom: 2mm; left: 0; right: 0; font: 600 14px/1 var(--title); color: #8a8fa6; }
+section.key h2 { margin-top: 0; }
+section.key .box { margin: 4mm 0 3mm; }
+.tip.end { margin-top: 5mm; font-size: 15px; }
+</style>
+</head>
+<body>
+<div id="src"><!--CONTENT--></div>
+<div id="book"></div>
+<script src="rough.js"></script>
+<script src="figs.js"></script>
+<script>
+(async function () {
+  await document.fonts.load("16px Kalam"); await document.fonts.load("bold 16px Kalam"); await document.fonts.load("16px Caveat");
+  await document.fonts.load("16px Yomogi"); await document.fonts.load("16px 'Noto Sans Math'");
+  drawFigs();
+  await document.fonts.ready;
+  const src = document.getElementById("src"), book = document.getElementById("book");
+  let body = null, head = "", count = 0, forceNew = true;
+  function newPage() {
+    count++;
+    const p = document.createElement("div"); p.className = "page";
+    p.innerHTML = `<div class="phead"><span>Electrical Circuits · short notes</span><b>${head}</b></div><div class="pbody"></div><div class="pfoot"><span>${count}</span></div>`;
+    book.appendChild(p); body = p.querySelector(".pbody"); return p;
+  }
+  const over = () => body.scrollHeight > body.clientHeight + 1;
+  function placeSplittable(el) {
+    // Move list items / table rows one by one so a long list or table continues on the next page.
+    // If fewer than 2 items would stay on the current page, move the whole start (and its heading) over instead.
+    const isTable = el.tagName === "TABLE";
+    const headRow = isTable ? [...el.querySelectorAll("tr")].find(r => r.querySelector("th")) : null;
+    const items = isTable ? [...el.querySelectorAll("tr")].filter(r => r !== headRow) : [...el.children];
+    const fresh = (k) => { const c = el.cloneNode(false);
+      if (isTable) { const tb = document.createElement("tbody"); if (headRow) tb.appendChild(headRow.cloneNode(true)); c.appendChild(tb); }
+      if (el.tagName === "OL") { if (el.classList.contains("steps")) c.style.counterReset = "st " + k; else c.setAttribute("start", k + 1); }
+      return c; };
+    let cur = fresh(0), n = 0, first = true; body.appendChild(cur);
+    const target = () => isTable ? cur.querySelector("tbody") : cur;
+    const own = () => [...target().children].filter(r => !(isTable && r.querySelector("th")));
+    items.forEach((it, k) => {
+      target().appendChild(it);
+      if (!over()) { n++; return; }
+      target().removeChild(it);
+      if (first && n < 2) {
+        const moved = own(); body.removeChild(cur);
+        const carry = []; while (body.lastElementChild && /^H[23]$/.test(body.lastElementChild.tagName)) carry.unshift(body.removeChild(body.lastElementChild));
+        newPage(); carry.forEach(c => body.appendChild(c)); cur = fresh(k - moved.length); body.appendChild(cur);
+        moved.forEach(m => target().appendChild(m)); target().appendChild(it); n = moved.length + 1;
+      } else {
+        if (!own().length) body.removeChild(cur);
+        newPage(); cur = fresh(k); body.appendChild(cur); target().appendChild(it); n = 1;
+      }
+      first = false;
+    });
+  }
+  for (const el of [...src.children]) {
+    if (el.matches("section")) {
+      head = el.dataset.head || ""; newPage(); body.appendChild(el);
+      body.parentElement.classList.add("is-" + el.className.split(" ")[0]);
+      if (el.matches(".cover")) body.parentElement.querySelector(".phead").style.display = "none";
+      forceNew = !el.matches(".chap"); continue;
+    }
+    if (forceNew) { newPage(); forceNew = false; }
+    body.appendChild(el);
+    if (!over()) continue;
+    body.removeChild(el);
+    if (/^(UL|OL|TABLE)$/.test(el.tagName)) { placeSplittable(el); continue; }
+    const carry = [];
+    while (body.lastElementChild && /^H[23]$/.test(body.lastElementChild.tagName)) carry.unshift(body.removeChild(body.lastElementChild));
+    newPage(); carry.forEach(c => body.appendChild(c)); body.appendChild(el);
+    if (over()) console.warn("BLOCK TOO TALL on page " + count + ": " + el.textContent.slice(0, 60));
+  }
+  document.querySelectorAll(".pbody").forEach(b => { if (b.scrollHeight > b.clientHeight + 1) console.warn("OVERFLOW page", b.parentElement.querySelector(".pfoot").textContent); });
+  window.PAGES = count; document.body.dataset.ready = "1";
+})();
+</script>
+</body>
+</html>

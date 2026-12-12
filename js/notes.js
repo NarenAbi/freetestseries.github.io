@@ -15,7 +15,7 @@
     const ready = s.status === "ready";
     const done = ready ? Math.min(revised(s.slug).size, s.topics || 0) : 0;
     const pct = ready && s.topics ? done / s.topics : 0;
-    const tag = ready ? (s.sample ? `<span class="badge sample">Sample</span>` : `<span class="badge free">Ready</span>`) : `<span class="badge soon">Coming soon</span>`;
+    const tag = ready && s.book ? `<span class="badge book">📖 Notebook</span>` : ready ? (s.sample ? `<span class="badge sample">Sample</span>` : `<span class="badge free">Ready</span>`) : `<span class="badge soon">Coming soon</span>`;
     const body = `
         <div class="sc-top">
           <span class="glyph tone-${esc(s.tone || "t")}">${esc(s.glyph || "⚡")}</span>
@@ -25,14 +25,14 @@
         <p class="muted">${esc(s.summary || "")}</p>
         ${ready ? `
         <div class="sc-foot">
-          <ul class="meta"><li><b>${s.topics}</b> topics</li><li><b>${s.minutes}</b> min read</li></ul>
+          <ul class="meta">${s.book ? `<li><b>${s.book.pages}</b> pages</li>` : ""}<li><b>${s.topics}</b> topics</li>${s.book ? "" : `<li><b>${s.minutes}</b> min read</li>`}</ul>
           <div class="ring-wrap" title="${done} of ${s.topics} topics revised">${ring(pct)}</div>
         </div>
-        <span class="sc-cta">${done ? (done >= s.topics ? "Revise again" : "Continue revising") : "Start revising"} →</span>
+        <span class="sc-cta">${s.book ? "Open notebook" : done ? (done >= s.topics ? "Revise again" : "Continue revising") : "Start revising"} →</span>
         ${s.updated ? `<span class="sc-date">Updated ${esc(fmtDate(s.updated))}</span>` : ""}` : `
         <div class="sc-foot soon"><span>Notes for this subject are on the way.</span></div>`}`;
     return ready
-      ? `<a class="subject-card tilt reveal in tone-${esc(s.tone || "t")}" style="--d:${i * 60}ms" href="note.html?s=${encodeURIComponent(s.slug)}">${body}</a>`
+      ? `<a class="subject-card tilt reveal in tone-${esc(s.tone || "t")}" style="--d:${i * 60}ms" href="${s.book ? "notebook" : "note"}.html?s=${encodeURIComponent(s.slug)}">${body}</a>`
       : `<div class="subject-card is-soon reveal in" style="--d:${i * 60}ms" aria-disabled="true">${body}</div>`;
   }
 
