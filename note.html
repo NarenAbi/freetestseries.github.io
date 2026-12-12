@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Revision Notes – TNPSC AE Electrical</title>
+  <meta name="description" content="Quick revision notes and key formulas for TNPSC AE Electrical.">
+  <meta name="theme-color" content="#0b1022">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1022'/%3E%3Cpath d='M18 4 8 18h7l-2 10 10-14h-7z' fill='%2319d3b7'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=10">
+</head>
+<body class="notes-page reader-page">
+  <header class="nav solid notes-nav" id="nav">
+    <a class="brand" href="index.html" aria-label="Free Test Series home">
+      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="currentColor"/><path d="M18 4 8 18h7l-2 10 10-14h-7z" fill="#19d3b7"/></svg>
+      <span class="brand-text">Free<b>Test</b>Series</span>
+    </a>
+    <nav class="nav-tabs" aria-label="Sections">
+      <a href="index.html#tests">Tests</a>
+      <a class="active" aria-current="page" href="notes.html">Notes</a>
+    </nav>
+    <div class="user-chip hidden" id="user-chip">
+      <span class="avatar" id="user-avatar" aria-hidden="true"></span>
+      <span class="user-name" id="user-name"></span>
+      <button class="btn glass small" id="btn-logout" type="button">Log out</button>
+    </div>
+  </header>
+  <div class="read-progress" aria-hidden="true"><span id="read-bar"></span></div>
+
+  <main class="reader">
+    <aside class="toc" id="toc" aria-label="Topics">
+      <a class="toc-back" href="notes.html">← All subjects</a>
+      <div class="toc-card">
+        <p class="toc-label">Topics</p>
+        <ol id="toc-list"></ol>
+        <div class="toc-meter"><span id="toc-meter-bar"></span></div>
+        <p class="toc-meter-text" id="toc-meter-text"></p>
+      </div>
+    </aside>
+
+    <article class="note" id="note">
+      <header class="note-head" id="note-head"></header>
+      <div id="note-body"><p class="muted">Loading notes…</p></div>
+      <nav class="note-pager" id="note-pager"></nav>
+    </article>
+  </main>
+
+  <div class="reader-tools" id="reader-tools">
+    <button class="tool" id="btn-toc" type="button" aria-label="Topics">☰ <span>Topics</span></button>
+    <button class="tool" id="btn-font-down" type="button" aria-label="Smaller text">A−</button>
+    <button class="tool" id="btn-font-up" type="button" aria-label="Larger text">A+</button>
+    <button class="tool" id="btn-top" type="button" aria-label="Back to top">↑</button>
+  </div>
+  <div class="scrim" id="scrim"></div>
+
+  <script>document.write('<script src="data/notes/index.js?t=' + Date.now().toString(36) + '"><\/script>');</script>
+  <script src="vendor/firebase/firebase-app-compat.js?v=4"></script>
+  <script src="vendor/firebase/firebase-auth-compat.js?v=4"></script>
+  <script src="vendor/firebase/firebase-firestore-compat.js?v=4"></script>
+  <script src="js/firebase-config.js?v=5"></script>
+  <script src="js/auth.js?v=5"></script>
+  <script src="js/fx.js?v=5"></script>
+  <script src="js/notes-common.js?v=1"></script>
+  <script src="js/note.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quick Revision Notes – TNPSC AE Electrical</title>
+  <meta name="description" content="Free quick revision notes and formula sheets for every TNPSC AE Electrical subject.">
+  <meta name="theme-color" content="#0b1022">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1022'/%3E%3Cpath d='M18 4 8 18h7l-2 10 10-14h-7z' fill='%2319d3b7'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=10">
+</head>
+<body class="notes-page">
+  <header class="nav solid notes-nav" id="nav">
+    <a class="brand" href="index.html" aria-label="Free Test Series home">
+      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="currentColor"/><path d="M18 4 8 18h7l-2 10 10-14h-7z" fill="#19d3b7"/></svg>
+      <span class="brand-text">Free<b>Test</b>Series</span>
+    </a>
+    <nav class="nav-tabs" aria-label="Sections">
+      <a href="index.html#tests">Tests</a>
+      <a class="active" aria-current="page" href="notes.html">Notes</a>
+    </nav>
+    <div class="user-chip hidden" id="user-chip">
+      <span class="avatar" id="user-avatar" aria-hidden="true"></span>
+      <span class="user-name" id="user-name"></span>
+      <button class="btn glass small" id="btn-logout" type="button">Log out</button>
+    </div>
+  </header>
+
+  <section class="notes-hero">
+    <div class="wrap">
+      <p class="pill"><span class="dot"></span> Quick revision · formula sheets</p>
+      <h1>Revise every subject <span class="grad">in minutes</span></h1>
+      <p class="lead">Short notes, key formulas, exam tips and common mistakes, subject by subject. Tick each topic as you revise it.</p>
+      <label class="notes-search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="notes-q" type="search" placeholder="Search a subject or topic…" autocomplete="off" aria-label="Search notes">
+      </label>
+      <ul class="notes-stats" id="notes-stats"></ul>
+    </div>
+    <div class="notes-hero-art" aria-hidden="true">
+      <svg viewBox="0 0 600 200" preserveAspectRatio="none"><g><path class="w r" d="M-300 100 C -250 20, -200 20, -150 100 S -50 180, 0 100 C 50 20, 100 20, 150 100 S 250 180, 300 100 C 350 20, 400 20, 450 100 S 550 180, 600 100 C 650 20, 700 20, 750 100 S 850 180, 900 100 C 950 20, 1000 20, 1050 100 S 1150 180, 1200 100"/></g><g><path class="w y" transform="translate(-100 0)" d="M-300 100 C -250 20, -200 20, -150 100 S -50 180, 0 100 C 50 20, 100 20, 150 100 S 250 180, 300 100 C 350 20, 400 20, 450 100 S 550 180, 600 100 C 650 20, 700 20, 750 100 S 850 180, 900 100 C 950 20, 1000 20, 1050 100 S 1150 180, 1200 100"/></g><g><path class="w b" transform="translate(-200 0)" d="M-300 100 C -250 20, -200 20, -150 100 S -50 180, 0 100 C 50 20, 100 20, 150 100 S 250 180, 300 100 C 350 20, 400 20, 450 100 S 550 180, 600 100 C 650 20, 700 20, 750 100 S 850 180, 900 100 C 950 20, 1000 20, 1050 100 S 1150 180, 1200 100"/></g></svg>
+    </div>
+  </section>
+
+  <main class="band alt notes-main">
+    <div class="wrap">
+      <div id="subject-grid" class="subject-grid"></div>
+      <p class="muted notes-empty hidden" id="notes-empty">No subject matches your search.</p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div><a class="brand" href="index.html"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="currentColor"/><path d="M18 4 8 18h7l-2 10 10-14h-7z" fill="#19d3b7"/></svg><span>Free<b>Test</b>Series</span></a>
+      <p>Free practice tests and revision notes for Electrical Engineering aspirants.</p></div>
+      <p class="small">Notes are for quick revision. Check the latest official TNPSC notification for the exact syllabus.</p>
+    </div>
+  </footer>
+
+  <script>document.write('<script src="data/notes/index.js?t=' + Date.now().toString(36) + '"><\/script>');</script>
+  <script src="vendor/firebase/firebase-app-compat.js?v=4"></script>
+  <script src="vendor/firebase/firebase-auth-compat.js?v=4"></script>
+  <script src="vendor/firebase/firebase-firestore-compat.js?v=4"></script>
+  <script src="js/firebase-config.js?v=5"></script>
+  <script src="js/auth.js?v=5"></script>
+  <script src="js/fx.js?v=5"></script>
+  <script src="js/notes-common.js?v=1"></script>
+  <script src="js/notes.js?v=1"></script>
+</body>
+</html>

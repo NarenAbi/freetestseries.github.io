@@ -84,3 +84,11 @@ To switch it on:
 
 Data layout: `users/{uid}` (name, email, last login) and `users/{uid}/attempts/{timestamp}`.
 Students can only read and write their own data.
+
+## Revision notes (Notes tab)
+- `notes.html` lists every subject from `data/notes/index.js`; `note.html?s=<slug>` shows one subject's notes.
+- To publish a subject: create `data/notes/<slug>.js` (copy `data/notes/circuits.js`), then in `data/notes/index.js` set its
+  `status: "ready"`, `topics`, `minutes` and `updated`. Remove `sample: true` from Electrical Circuits when its real notes arrive.
+- Building blocks inside a section's `html`: `.formula-grid` with `.formula` cards (`<span>label</span><b>equation</b>`),
+  `.callout tip|trap|key`, `ul.points`, `table.note-table`, `<h4>` sub-headings and `<img>` figures.
+- "Revised" ticks are saved in the student's browser (per account).

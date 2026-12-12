@@ -11,16 +11,19 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=9">
+  <link rel="stylesheet" href="css/style.css?v=10">
 </head>
 <body class="home">
   <header class="nav" id="nav">
     <a class="brand" href="index.html" aria-label="Free Test Series home">
       <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="currentColor"/><path d="M18 4 8 18h7l-2 10 10-14h-7z" fill="#19d3b7"/></svg>
-      <span>Free<b>Test</b>Series</span>
+      <span class="brand-text">Free<b>Test</b>Series</span>
     </a>
+    <nav class="nav-tabs" aria-label="Sections">
+      <a class="active" aria-current="page" href="index.html#tests">Tests</a>
+      <a href="notes.html">Notes</a>
+    </nav>
     <nav class="nav-links">
-      <a href="#tests">Tests</a>
       <a href="#features">Features</a>
       <a href="#how">How it works</a>
       <a href="#history-band">My attempts</a>
@@ -103,6 +106,22 @@
         <div id="full-list" class="test-grid"></div>
         <h3 class="group-head" id="subject-tests">Subject-wise Tests <span class="muted">· one subject at a time</span></h3>
         <div id="test-list" class="test-grid"></div>
+      </div>
+    </section>
+
+    <!-- NOTES TEASER -->
+    <section class="band" id="notes-teaser">
+      <div class="wrap notes-teaser reveal">
+        <div class="nt-copy">
+          <p class="note-kicker">New · Quick revision</p>
+          <h2>Short notes &amp; formula sheets for every subject</h2>
+          <p class="muted">Key formulas, exam tips and common mistakes on one clean page per subject. Tick topics as you revise and track your progress.</p>
+          <a class="btn primary lg" href="notes.html">Open revision notes →</a>
+        </div>
+        <div class="nt-art" aria-hidden="true">
+          <span class="glyph big tone-r">Ω</span><span class="glyph big tone-y">∇</span><span class="glyph big tone-b">G(s)</span>
+          <span class="glyph big tone-t">⚙</span><span class="glyph big tone-r">kV</span><span class="glyph big tone-b">μP</span>
+        </div>
       </div>
     </section>
 
