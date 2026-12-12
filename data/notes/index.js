@@ -2,8 +2,8 @@
 // status: "ready" (notes file exists in data/notes/<slug>.js) or "soon" (card shows "Coming soon").
 // To publish a subject: add data/notes/<slug>.js, then set status "ready", topics, minutes and updated here.
 window.NOTES_INDEX = [
-  { slug: "circuits", subject: "Electrical Circuits", glyph: "Ω", tone: "r", status: "ready", sample: true,
-    summary: "Network laws, theorems, AC phasors, resonance, three-phase and transients.", topics: 6, minutes: 8, updated: "2026-12-12" },
+  { slug: "circuits", subject: "Electrical Circuits", glyph: "Ω", tone: "r", status: "ready",
+    summary: "All of Unit I: laws, star–delta, nodal/mesh, theorems, transients, AC, power, resonance, coupled coils, three-phase, two-port and graphs.", topics: 16, minutes: 45, updated: "2026-12-12" },
   { slug: "em-fields", subject: "Electric and Magnetic Fields", glyph: "∇", tone: "y", status: "soon",
     summary: "Coulomb, Gauss, potential, capacitance, Biot–Savart, Ampère, Faraday and Maxwell's equations." },
   { slug: "measurements", subject: "Measurements and Instrumentation", glyph: "⏚", tone: "b", status: "soon",

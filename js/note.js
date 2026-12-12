@@ -63,15 +63,23 @@
         <p class="note-kicker">Quick revision notes</p>
         <h1>${esc(note.subject)}</h1>
         <p class="note-intro">${esc(note.intro || "")}</p>
-        <ul class="meta"><li><b>${note.sections.length}</b> topics</li>${meta.minutes ? `<li><b>${meta.minutes}</b> min read</li>` : ""}${meta.updated ? `<li>Updated ${esc(fmtDate(meta.updated))}</li>` : ""}</ul>
+        <ul class="meta">${note.examQs ? `<li><b>${esc(note.examQs)}</b> exam Qs</li>` : ""}<li><b>${note.sections.length}</b> topics</li>${meta.minutes ? `<li><b>${meta.minutes}</b> min read</li>` : ""}${meta.updated ? `<li>Updated ${esc(fmtDate(meta.updated))}</li>` : ""}</ul>
       </div>
+      ${note.legend ? `<ul class="legend">
+        <li><span class="lg formula-lg"></span>Formula</li><li><span class="lg star-lg">★</span>Most asked</li>
+        <li><span class="lg tip-lg">✓</span>Exam tip</li><li><span class="lg trap-lg">!</span>Common trap</li>
+        <li><span class="lg steps-lg">1</span>How to solve</li><li><span class="lg quiz-lg">?</span>Quick check</li></ul>` : ""}
       ${meta.sample ? `<p class="sample-note"><b>Sample notes.</b> The full ${esc(note.subject)} notes will replace this page soon.</p>` : ""}`;
 
     body.innerHTML = note.sections.map((s, i) => `
       <section class="note-sec reveal" id="t-${esc(s.id)}" data-id="${esc(s.id)}">
         <header class="sec-head">
           <span class="sec-n">${String(i + 1).padStart(2, "0")}</span>
-          <h2>${esc(s.title)}</h2>
+          <div class="sec-titles">
+            <h2>${esc(s.title)}</h2>
+            ${s.lead ? `<p class="sec-lead">${esc(s.lead)}</p>` : ""}
+          </div>
+          ${s.weight ? `<span class="sec-weight" title="Questions usually asked from this topic">★ ${esc(s.weight)}</span>` : ""}
         </header>
         <div class="sec-body">${s.html.replace(/<table class="note-table">/g, '<div class="table-scroll"><table class="note-table">').replace(/<\/table>/g, "</table></div>")}</div>
         <button class="mark ${done.has(s.id) ? "on" : ""}" type="button" data-mark="${esc(s.id)}" aria-pressed="${done.has(s.id)}">
