@@ -10,7 +10,9 @@ tmp=$(mktemp -d)
 node "$here/build.js" "$tmp" "$slug"
 mkdir -p "$out/pages"
 rm -f "$out"/pages/*.webp
-cp "$tmp/$slug-notes.pdf" "$out/$slug-notes.pdf"
+# The PDF stays out of the site on purpose (notes are read in the flipbook only).
+# Keep a copy for yourself with: KEEP_PDF=/some/dir tools/notebook/build.sh <slug>
+[ -n "${KEEP_PDF:-}" ] && cp "$tmp/$slug-notes.pdf" "$KEEP_PDF/"
 pdftoppm -r 150 -png "$tmp/$slug-notes.pdf" "$tmp/p"
 python3 - "$tmp" "$out/pages" <<'PY'
 import sys, glob, os

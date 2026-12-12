@@ -1,4 +1,4 @@
-// Notebook reader: a 3D page-turning flipbook of the handwritten-style notes (page images + PDF download).
+// Notebook reader: a 3D page-turning flipbook of the handwritten-style notes (page images; read on the site only — no download, save or print).
 (function () {
   const { esc, showUser } = NotesKit;
   const slug = new URLSearchParams(location.search).get("s") || "";
@@ -164,6 +164,9 @@
     }, 200);
   });
 
+  // Notes are for reading on the site: no right-click / long-press "save image" menu on the pages.
+  document.addEventListener("contextmenu", (e) => { if (e.target.closest(".bk-page, #zoom")) e.preventDefault(); });
+
   Auth.requireLogin().then((u) => {
     showUser(u);
     if (!/^[a-z0-9-]+$/.test(slug) || !meta || !meta.book) return fail("These notes aren't available yet.");
@@ -171,8 +174,6 @@
     document.title = `${meta.subject} – Handwritten Notes`;
     $("book-title").textContent = meta.subject;
     $("book-sub").textContent = `Handwritten-style short notes · ${total} pages${book.edition ? " · " + book.edition : ""}`;
-    $("bb-pdf").href = book.dir + book.pdf;
-    $("bb-pdf").setAttribute("download", `${meta.subject} – short notes.pdf`);
     if (meta.status === "ready" && meta.quick !== false) $("quick-link").href = "note.html?s=" + encodeURIComponent(slug);
     else $("quick-link").classList.add("hidden");
     let start = 0;

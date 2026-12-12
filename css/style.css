@@ -643,6 +643,11 @@ code.asm { font-family: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mo
   #btn-toc span { display: none; }
   .nav-tabs a { padding: .35rem .75rem; }
 }
+/* Notes are read on the site only: printing (and print-to-PDF) shows nothing. */
+@media print {
+  body.book-page, body.reader-page { display: none !important; }
+}
+.bk-page img, #zoom img { -webkit-touch-callout: none; }
 @media print {
   .nav, .read-progress, .toc, .reader-tools, .mark, .note-pager, .footer { display: none !important; }
   .reader { display: block; padding: 0; }
