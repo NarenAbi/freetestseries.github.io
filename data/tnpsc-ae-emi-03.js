@@ -1339,7 +1339,7 @@
       "Two-way communication between the meter and the utility"
      ],
      "answer": 3,
-     "explanation": "A smart meter is part of the advanced metering infrastructure (AMI). It sends consumption data to the utility at regular intervals and receives commands such as tariff updates and remote connect or disconnect.<br>——————— END OF SOLUTION BANK ———————"
+     "explanation": "A smart meter is part of the advanced metering infrastructure (AMI). It sends consumption data to the utility at regular intervals and receives commands such as tariff updates and remote connect or disconnect."
     }
    ]
   }

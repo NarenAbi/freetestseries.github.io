@@ -1339,7 +1339,7 @@
       "500 rpm"
      ],
      "answer": 2,
-     "explanation": "Steps per revolution = 360°/1.8° = 200.<br>Revolutions per second = pulse rate/steps per revolution = 1000/200 = 5 rev/s. Speed = 5 × 60 = 300 rpm.<br>——————— END OF SOLUTION BANK ———————"
+     "explanation": "Steps per revolution = 360°/1.8° = 200.<br>Revolutions per second = pulse rate/steps per revolution = 1000/200 = 5 rev/s. Speed = 5 × 60 = 300 rpm."
     }
    ]
   }

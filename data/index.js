@@ -12,6 +12,15 @@ window.TEST_INDEX = [
     duration: 180
   },
   {
+    id: "tnpsc-ae-ade-07",
+    exam: "TNPSC AE",
+    title: "TNPSC AE Electrical – Analog and Digital Electronics Mock Test ADE-07",
+    description: "Full-length Analog and Digital Electronics subject test: diodes, transistors, amplifiers, op-amps, 555 timer, logic gates, K-maps, MUX and memories, with circuit diagrams and step-by-step solutions. Five options including (E) Answer not known, no negative marking.",
+    questions: 100,
+    marks: 150,
+    duration: 90
+  },
+  {
     id: "tnpsc-ae-emi-03",
     exam: "TNPSC AE",
     title: "TNPSC AE Electrical – Measurements and Instrumentation Mock Test EMI-03",
