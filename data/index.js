@@ -134,17 +134,5 @@ window.TEST_INDEX = [
     questions: 100,
     marks: 150,
     duration: 90
-  },
-  {
-    id: "tnpsc-ae-mixed-practice-01",
-    exam: "TNPSC AE",
-    category: "subject",
-    subject: "Mixed Practice",
-    number: 1,
-    title: "Mixed Practice – Test 1",
-    description: "A quick 15-question, 20-minute practice paper mixing Electrical Engineering subjects. Objective MCQs, no negative marking.",
-    questions: 15,
-    marks: 22.5,
-    duration: 20
   }
 ];
