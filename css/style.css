@@ -468,3 +468,6 @@ a { color: var(--primary); }
 table.match { border-collapse: collapse; margin: .7rem 0 .2rem; font-size: .95em; min-width: min(100%, 420px); }
 table.match th, table.match td { border: 1px solid var(--line); padding: .4rem .8rem; text-align: left; }
 table.match th { background: var(--grey); font-weight: 700; }
+
+/* Assembly-language program lines inside questions */
+code.asm { font-family: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: .92em; background: var(--grey); padding: .1rem .45rem; border-radius: 6px; display: inline-block; margin: .1rem 0; }

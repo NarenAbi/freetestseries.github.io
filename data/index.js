@@ -12,6 +12,15 @@ window.TEST_INDEX = [
     duration: 180
   },
   {
+    id: "tnpsc-ae-dpc-09",
+    exam: "TNPSC AE",
+    title: "TNPSC AE Electrical – Digital Processors and Communication Mock Test DPC-09",
+    description: "Full-length subject test on 8085/8086 microprocessors, 8051, peripherals, DSP and communication systems, with program-based questions, figures and step-by-step solutions. Five options including (E) Answer not known, no negative marking.",
+    questions: 100,
+    marks: 150,
+    duration: 90
+  },
+  {
     id: "tnpsc-ae-ped-08",
     exam: "TNPSC AE",
     title: "TNPSC AE Electrical – Power Electronics and Drives Mock Test PED-08",
