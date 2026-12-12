@@ -1,15 +1,25 @@
-// Build the Electrical Circuits notebook: content.html → paginated book → PDF (+ page images via build.sh).
-// Usage: node build.js <outdir>
+// Build a handwritten-style notebook: content file → paginated book → PDF (+ page images via build.sh).
+// Usage: node build.js <outdir> [slug]      slug: circuits (default) | digital-electronics
 const { chromium } = require("playwright");
 const fs = require("fs"), path = require("path");
+const SUBJECTS = {
+  "circuits": { title: "Electrical Circuits", content: "content.html", figs: [] },
+  "digital-electronics": { title: "Digital Electronics", content: "content-digital.html", figs: ["figs-digital.js"] }
+};
 (async () => {
   const out = path.resolve(process.argv[2] || "out"); fs.mkdirSync(out, { recursive: true });
-  const html = fs.readFileSync(path.join(__dirname, "book.html"), "utf8").replace("<!--CONTENT-->", fs.readFileSync(path.join(__dirname, "content.html"), "utf8"));
+  const slug = process.argv[3] || "circuits", cfg = SUBJECTS[slug];
+  if (!cfg) throw new Error("Unknown subject " + slug);
+  const html = fs.readFileSync(path.join(__dirname, "book.html"), "utf8")
+    .split("__SUBJECT__").join(cfg.title)
+    .replace("<!--EXTRA-->", cfg.figs.map(f => `<script src="${f}"></script>`).join("\n"))
+    .replace("<!--CONTENT-->", fs.readFileSync(path.join(__dirname, cfg.content), "utf8")
+      .replace(/\{\{([^}]+)\}\}/g, '<span class="ov">$1</span>')); // {{A}} = A with a bar (complement)
   const tmp = path.join(__dirname, "_build.html"); fs.writeFileSync(tmp, html);
   const b = await chromium.launch(); const p = await b.newPage();
   const logs = []; p.on("console", m => logs.push(m.type() + ": " + m.text())); p.on("pageerror", e => logs.push("ERROR " + e.message));
-  await p.goto("file://" + tmp); await p.waitForSelector("body[data-ready='1']", { timeout: 60000 });
+  await p.goto("file://" + tmp); await p.waitForSelector("body[data-ready='1']", { timeout: 90000 });
   console.log("pages:", await p.evaluate(() => window.PAGES)); logs.forEach(l => console.log(l));
-  await p.pdf({ path: path.join(out, "circuits-notes.pdf"), preferCSSPageSize: true, printBackground: true });
+  await p.pdf({ path: path.join(out, slug + "-notes.pdf"), preferCSSPageSize: true, printBackground: true });
   await b.close(); fs.unlinkSync(tmp);
 })();

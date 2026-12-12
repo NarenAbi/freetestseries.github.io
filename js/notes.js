@@ -13,7 +13,7 @@
 
   function card(s, i) {
     const ready = s.status === "ready";
-    const done = ready ? Math.min(revised(s.slug).size, s.topics || 0) : 0;
+    const done = ready && s.quick !== false ? Math.min(revised(s.slug).size, s.topics || 0) : 0;
     const pct = ready && s.topics ? done / s.topics : 0;
     const tag = ready && s.book ? `<span class="badge book">📖 Notebook</span>` : ready ? (s.sample ? `<span class="badge sample">Sample</span>` : `<span class="badge free">Ready</span>`) : `<span class="badge soon">Coming soon</span>`;
     const body = `
@@ -25,8 +25,8 @@
         <p class="muted">${esc(s.summary || "")}</p>
         ${ready ? `
         <div class="sc-foot">
-          <ul class="meta">${s.book ? `<li><b>${s.book.pages}</b> pages</li>` : ""}<li><b>${s.topics}</b> topics</li>${s.book ? "" : `<li><b>${s.minutes}</b> min read</li>`}</ul>
-          <div class="ring-wrap" title="${done} of ${s.topics} topics revised">${ring(pct)}</div>
+          <ul class="meta">${s.book ? `<li><b>${s.book.pages}</b> pages</li>` : ""}<li><b>${s.topics}</b> ${s.quick === false ? "chapters" : "topics"}</li>${s.book ? "" : `<li><b>${s.minutes}</b> min read</li>`}</ul>
+          ${s.quick === false ? "" : `<div class="ring-wrap" title="${done} of ${s.topics} topics revised">${ring(pct)}</div>`}
         </div>
         <span class="sc-cta">${s.book ? "Open notebook" : done ? (done >= s.topics ? "Revise again" : "Continue revising") : "Start revising"} →</span>
         ${s.updated ? `<span class="sc-date">Updated ${esc(fmtDate(s.updated))}</span>` : ""}` : `
@@ -48,8 +48,9 @@
 
   function stats() {
     const ready = subjects.filter((s) => s.status === "ready");
-    const topics = ready.reduce((t, s) => t + (s.topics || 0), 0);
-    const done = ready.reduce((t, s) => t + Math.min(revised(s.slug).size, s.topics || 0), 0);
+    const quick = ready.filter((s) => s.quick !== false);
+    const topics = quick.reduce((t, s) => t + (s.topics || 0), 0);
+    const done = quick.reduce((t, s) => t + Math.min(revised(s.slug).size, s.topics || 0), 0);
     document.getElementById("notes-stats").innerHTML = [
       [subjects.length, "Subjects"], [ready.length, "Ready to read"], [topics, "Topics"], [topics ? Math.round(done / topics * 100) + "%" : "0%", "You've revised"]
     ].map(([n, l]) => `<li><b>${n}</b><span>${l}</span></li>`).join("");

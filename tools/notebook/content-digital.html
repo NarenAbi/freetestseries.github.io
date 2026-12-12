@@ -1,0 +1,808 @@
+<!-- Digital Electronics – handwritten-style short notes (theory, formulas, tables, figures; no worked examples).
+     Same block kinds as content.html. {{X}} is turned into X with a bar on top (complement) by build.js. -->
+
+<section class="cover" data-head="">
+  <div class="cv-top">TNPSC AE (Electrical) · TANGEDCO · Analog &amp; Digital Electronics</div>
+  <h1>Digital<br><span>Electronics</span></h1>
+  <div class="cv-sub">Handwritten-style short notes<br>concepts · formulas · tables · circuits · exam traps</div>
+  <div class="fig" data-fig="dcover"></div>
+  <div class="cv-chips"><span class="r">12 chapters</span><span class="g">every table &amp; formula</span><span class="b">circuits sketched</span></div>
+  <div class="cv-foot">FreeTestSeries · free revision notes · edition Dec 2026</div>
+</section>
+
+<section class="key" data-head="How to read these notes">
+  <h2>How to read these notes</h2>
+  <p>Every colour and box has one fixed meaning. Learn the code once, then your eyes find things fast.</p>
+  <div class="box f"><b class="tag">Formula</b>A result you must <b>memorise</b>. Blue ink, boxed.</div>
+  <div class="box star"><b class="tag">★ Frequently asked</b>Asked again and again in TNPSC / TANGEDCO / GATE papers. Revise these the night before.</div>
+  <div class="box der"><b class="tag">Method</b><ol><li>Numbered steps for a procedure.</li><li>Do it once on paper with a pen.</li></ol><div class="res">Final rule written here.</div></div>
+  <p class="rem"><b>Remember:</b> a short point that clears a common doubt.</p>
+  <p class="trap"><b>× Trap:</b> a mistake students make in the exam hall.</p>
+  <p class="tip"><b>Exam tip:</b> a shortcut that saves time.</p>
+  <p><mark>Yellow</mark> = key words in options. <mark class="g">Green</mark> = conditions. <mark class="p">Pink</mark> = numbers to remember. A bar on top, like <span class="ov">A</span>, means <b>NOT A</b> (complement).</p>
+  <h3>The syllabus in one line</h3>
+  <p>Digital half of the <b>Analog &amp; Digital Electronics</b> unit (Code 400 degree paper): number systems &amp; codes, logic gates, Boolean algebra, K-map, combinational circuits (adders, MUX, DEMUX, decoders, encoders), flip-flops, registers, counters, state machines, A/D &amp; D/A converters, sample &amp; hold, memories &amp; PLDs, logic families, multivibrators &amp; Schmitt trigger.</p>
+  <p class="tip"><b>Plan:</b> one chapter per sitting → redraw every circuit and table yourself → take the Electronics mock test → before the exam re-read only the ★ boxes and the formula sheet.</p>
+</section>
+
+<!-- ============================== CHAPTER 1 ============================== -->
+<section class="chap" data-head="1 · Number Systems &amp; Codes">
+  <div class="cn">1</div><h1>Number Systems &amp; Codes</h1>
+  <p class="lead">Binary, octal, hex — conversions, complements, signed numbers, overflow and the codes (BCD, Excess-3, Gray, ASCII, Hamming).</p>
+  <div class="fig" data-fig="weights"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Radix &amp; place value</li><li>Conversions</li><li>Binary arithmetic</li><li>r's &amp; (r−1)'s complement</li><li>Signed numbers &amp; ranges</li><li>Overflow</li><li>BCD, XS-3, Gray</li><li>ASCII, parity, Hamming</li></ol></div>
+  <p class="wt">★ Often asked: base conversion, 2's complement, range of n bits, unknown base, Gray code, BCD addition.</p>
+</section>
+
+<h2>1.1 Radix (base) &amp; place value</h2>
+<p>A number system with radix <b>r</b> uses r symbols <b>0 … r−1</b>. Position weights: r<sup>0</sup>, r<sup>1</sup>, r<sup>2</sup>… left of the radix point and r<sup>−1</sup>, r<sup>−2</sup>… right of it.</p>
+<div class="box f"><b class="tag">Formula</b><div class="eq">(d<sub>n−1</sub>…d<sub>1</sub>d<sub>0</sub>.d<sub>−1</sub>…d<sub>−m</sub>)<sub>r</sub> = Σ d<sub>i</sub> × r<sup>i</sup></div><div class="eq">largest n-digit number = r<sup>n</sup> − 1 &nbsp;&nbsp; total combinations = r<sup>n</sup></div><div class="eq">bits needed for decimal N: n = ⌈log<sub>2</sub>(N + 1)⌉</div></div>
+<table class="keep t"><tr><th>System</th><th>Radix</th><th>Symbols</th><th>Group of bits</th></tr>
+<tr><td>Binary</td><td>2</td><td>0, 1</td><td>1</td></tr>
+<tr><td>Octal</td><td>8</td><td>0 – 7</td><td>3 bits</td></tr>
+<tr><td>Decimal</td><td>10</td><td>0 – 9</td><td>—</td></tr>
+<tr><td>Hexadecimal</td><td>16</td><td>0 – 9, A(10) – F(15)</td><td>4 bits</td></tr></table>
+<p class="rem"><b>Remember:</b> 4 bits = <mark>nibble</mark>, 8 bits = <mark>byte</mark>, 16 bits = word (in 8085/8086 context). Leftmost bit = MSB, rightmost = LSB.</p>
+
+<h2>1.2 Conversions</h2>
+<div class="fig" data-fig="divide"></div>
+<ol class="steps"><li><b>Any base → decimal:</b> multiply each digit by its weight and add.</li>
+<li><b>Decimal integer → base r:</b> divide repeatedly by r; remainders read <mark>bottom → top</mark> (first remainder = LSB).</li>
+<li><b>Decimal fraction → base r:</b> multiply repeatedly by r; integer parts read <mark>top → bottom</mark> (first = MSB). May never end — stop at required accuracy.</li>
+<li><b>Binary ↔ octal:</b> groups of <mark class="p">3</mark> bits; <b>binary ↔ hex:</b> groups of <mark class="p">4</mark> bits — from the point outward (integer part from right, fraction from left), pad with 0s.</li>
+<li><b>Octal ↔ hex:</b> go through binary.</li></ol>
+<table class="t tt"><tr><th>Dec</th><th>Bin</th><th>Oct</th><th>Hex</th><th>Dec</th><th>Bin</th><th>Oct</th><th>Hex</th></tr>
+<tr><td>0</td><td>0000</td><td>0</td><td>0</td><td>8</td><td>1000</td><td>10</td><td>8</td></tr>
+<tr><td>1</td><td>0001</td><td>1</td><td>1</td><td>9</td><td>1001</td><td>11</td><td>9</td></tr>
+<tr><td>2</td><td>0010</td><td>2</td><td>2</td><td>10</td><td>1010</td><td>12</td><td>A</td></tr>
+<tr><td>3</td><td>0011</td><td>3</td><td>3</td><td>11</td><td>1011</td><td>13</td><td>B</td></tr>
+<tr><td>4</td><td>0100</td><td>4</td><td>4</td><td>12</td><td>1100</td><td>14</td><td>C</td></tr>
+<tr><td>5</td><td>0101</td><td>5</td><td>5</td><td>13</td><td>1101</td><td>15</td><td>D</td></tr>
+<tr><td>6</td><td>0110</td><td>6</td><td>6</td><td>14</td><td>1110</td><td>16</td><td>E</td></tr>
+<tr><td>7</td><td>0111</td><td>7</td><td>7</td><td>15</td><td>1111</td><td>17</td><td>F</td></tr></table>
+<div class="box star"><b class="tag">★ Unknown base questions</b>"(121)<sub>b</sub> = (144)<sub>8</sub>, find b" → write both as polynomials: b² + 2b + 1 = 64 + 32 + 4 = 100 → (b + 1)² = 100 → <mark>b = 9</mark>. Also: every digit must be <b>less than the base</b> — a digit 7 means base ≥ 8.</div>
+<p class="tip"><b>Exam tip:</b> powers of 2 to know by heart — 2<sup>8</sup> = 256, 2<sup>10</sup> = 1024 (1 K), 2<sup>16</sup> = 65 536 (64 K), 2<sup>20</sup> = 1 M. (0.1)<sub>10</sub> has <b>no exact</b> binary form.</p>
+
+<h2>1.3 Binary arithmetic</h2>
+<table class="keep t"><tr><th>Addition</th><th>Subtraction</th><th>Multiplication</th></tr>
+<tr><td>0 + 0 = 0</td><td>0 − 0 = 0</td><td>0 × 0 = 0</td></tr>
+<tr><td>0 + 1 = 1</td><td>1 − 0 = 1</td><td>0 × 1 = 0</td></tr>
+<tr><td>1 + 1 = 10 (sum 0, carry 1)</td><td>1 − 1 = 0</td><td>1 × 1 = 1</td></tr>
+<tr><td>1 + 1 + 1 = 11</td><td>0 − 1 = 1, borrow 1</td><td>shift &amp; add</td></tr></table>
+<p class="rem"><b>Remember:</b> shifting a binary number <b>left</b> by one place multiplies it by 2; shifting <b>right</b> divides by 2 (unsigned).</p>
+
+<h2>1.4 Complements</h2>
+<p>Base r has two complements: the <b>r's complement</b> and the <b>(r−1)'s complement</b> (decimal: 10's and 9's; binary: 2's and 1's).</p>
+<div class="box f"><b class="tag">Formula · N has n integer digits</b><div class="eq">(r − 1)'s complement = (r<sup>n</sup> − 1) − N</div><div class="eq">r's complement = r<sup>n</sup> − N = (r − 1)'s complement + 1</div></div>
+<ul><li><b>1's complement</b>: invert every bit (0 ↔ 1).</li>
+<li><b>2's complement</b>: 1's complement + 1. <mark>Shortcut</mark>: copy bits from the LSB up to and including the first 1, invert the rest. 2's comp of 0101 1000 = 1010 1000.</li>
+<li>2's complement of the 2's complement gives the number back.</li></ul>
+<div class="box der"><b class="tag">Method · M − N by complements</b><ol><li>Add M to the r's complement of N.</li><li><b>End carry produced</b> → discard it; result is positive.</li><li><b>No end carry</b> → result is negative; take r's complement of the sum and put a minus sign.</li><li>With the (r−1)'s complement, the end carry is <b>added back</b> to the LSB (<mark>end-around carry</mark>).</li></ol><div class="res">Subtraction becomes addition → one adder does both.</div></div>
+
+<h2>1.5 Signed binary numbers</h2>
+<p>MSB is the <b>sign bit</b>: 0 = positive, 1 = negative. Positive numbers look the same in all three forms; negative numbers differ.</p>
+<table class="keep t"><tr><th>Form</th><th>−5 in 8 bits</th><th>Range (n bits)</th><th>Zeros</th></tr>
+<tr><td>Sign-magnitude</td><td>1000 0101</td><td>−(2<sup>n−1</sup> − 1) … +(2<sup>n−1</sup> − 1)</td><td>two (+0, −0)</td></tr>
+<tr><td>1's complement</td><td>1111 1010</td><td>−(2<sup>n−1</sup> − 1) … +(2<sup>n−1</sup> − 1)</td><td>two</td></tr>
+<tr><td>2's complement</td><td>1111 1011</td><td><mark>−2<sup>n−1</sup> … +(2<sup>n−1</sup> − 1)</mark></td><td>one</td></tr></table>
+<div class="box star"><b class="tag">★ Ranges to remember</b>8 bits: unsigned 0 … 255; sign-magnitude / 1's: −127 … +127; 2's: <mark class="p">−128 … +127</mark>.<br>4 bits, 2's complement: −8 … +7 (1000 = −8). 16 bits: −32 768 … +32 767.</div>
+<ul><li><b>Sign extension</b>: to widen a 2's complement number, copy the sign bit to the left (1011 → 1111 1011, both −5).</li>
+<li>2's complement is used in all computers: <mark>single zero</mark>, and add/subtract with one adder.</li>
+<li>Value of a 2's complement word: −b<sub>n−1</sub>2<sup>n−1</sup> + Σ b<sub>i</sub>2<sup>i</sup> (MSB has a negative weight).</li></ul>
+
+<h2>1.6 Overflow</h2>
+<p>Overflow = the true result is outside the range of n bits. It can happen <mark class="g">only when two numbers of the same sign are added</mark> (never when signs differ).</p>
+<div class="box f"><b class="tag">Formula · overflow flag</b><div class="eq">V = C<sub>in</sub>(into MSB) ⊕ C<sub>out</sub>(out of MSB)</div><div class="eq">or: (+) + (+) gives (−), or (−) + (−) gives (+)</div></div>
+<p class="trap"><b>× Trap:</b> a carry out of the MSB is <b>not</b> overflow in 2's complement. Example: (−3) + (−2) = 1101 + 1110 = 1 1011 → carry out 1, but C<sub>in</sub> = C<sub>out</sub> = 1 → no overflow, answer −5 is correct. Overflow ≠ carry.</p>
+
+<h2>1.7 Binary codes</h2>
+<table class="keep t"><tr><th>Type</th><th>Examples</th><th>Meaning</th></tr>
+<tr><td>Weighted</td><td>8421 BCD, 2421, 5211, 84−2−1</td><td>each bit position has a fixed weight</td></tr>
+<tr><td>Non-weighted</td><td>Excess-3, Gray</td><td>no fixed weights</td></tr>
+<tr><td>Self-complementing</td><td>Excess-3, 2421, 5211, 84−2−1</td><td>code of 9 − N = 1's complement of code of N</td></tr>
+<tr><td>Reflected / cyclic</td><td>Gray, Excess-3 Gray</td><td>adjacent codes differ in one bit</td></tr>
+<tr><td>Alphanumeric</td><td>ASCII, EBCDIC</td><td>letters, digits, symbols</td></tr>
+<tr><td>Error detecting / correcting</td><td>parity, Hamming</td><td>catch / fix bit errors</td></tr></table>
+<h3>BCD (8421)</h3>
+<ul><li>Each decimal digit → its own 4-bit code: 59 = 0101 1001 (not 111011).</li>
+<li><mark>6 invalid codes</mark>: 1010 – 1111. BCD needs more bits than pure binary (less efficient).</li>
+<li><b>BCD addition</b>: add in binary; if a digit sum is <mark>> 9 or produces a carry</mark>, add <mark class="p">0110 (6)</mark> to correct it.</li></ul>
+<h3>Excess-3 (XS-3)</h3>
+<p>XS-3 = BCD + 0011. 0 → 0011, 9 → 1100. Non-weighted and <b>self-complementing</b> (useful for 9's complement arithmetic). No code word is all 0s.</p>
+
+<h2>1.8 Gray code</h2>
+<p>Successive numbers differ in <mark>only one bit</mark> (unit-distance, reflected, cyclic, non-weighted). Used in <b>shaft position encoders</b>, K-map labels, and to avoid glitches in counters.</p>
+<div class="box der"><b class="tag">Method · binary ↔ Gray</b><ol><li>Binary → Gray: G<sub>MSB</sub> = B<sub>MSB</sub>; every next Gray bit = XOR of that binary bit and the binary bit on its left.</li><li>Gray → binary: B<sub>MSB</sub> = G<sub>MSB</sub>; every next binary bit = XOR of the <b>binary bit just found</b> and the next Gray bit.</li></ol><div class="res">G<sub>i</sub> = B<sub>i+1</sub> ⊕ B<sub>i</sub> &nbsp;·&nbsp; B<sub>i</sub> = B<sub>i+1</sub> ⊕ G<sub>i</sub></div></div>
+<table class="keep t tt"><tr><th>Dec</th><th>Binary</th><th>Gray</th><th>Dec</th><th>Binary</th><th>Gray</th></tr>
+<tr><td>0</td><td>000</td><td>000</td><td>4</td><td>100</td><td>110</td></tr>
+<tr><td>1</td><td>001</td><td>001</td><td>5</td><td>101</td><td>111</td></tr>
+<tr><td>2</td><td>010</td><td>011</td><td>6</td><td>110</td><td>101</td></tr>
+<tr><td>3</td><td>011</td><td>010</td><td>7</td><td>111</td><td>100</td></tr></table>
+<p class="tip"><b>Exam tip:</b> binary 1011 → Gray: 1, 1⊕0 = 1, 0⊕1 = 1, 1⊕1 = 0 → <mark>1110</mark>.</p>
+
+<h2>1.9 Alphanumeric &amp; error codes</h2>
+<ul><li><b>ASCII</b>: 7-bit, <mark class="p">128</mark> characters. 'A' = 65 (41H), 'a' = 97 (61H), '0' = 48 (30H). <b>EBCDIC</b>: 8-bit (IBM).</li>
+<li><b>Parity bit</b>: makes the number of 1s even (even parity) or odd (odd parity). Detects any <b>odd</b> number of bit errors; cannot correct.</li>
+<li><b>Hamming distance</b> d<sub>min</sub>: to <b>detect</b> d errors need d<sub>min</sub> = d + 1; to <b>correct</b> t errors need d<sub>min</sub> = 2t + 1.</li></ul>
+<div class="box f"><b class="tag">Formula · Hamming code</b><div class="eq">parity bits p for m data bits: 2<sup>p</sup> ≥ m + p + 1</div><div class="eq">4 data bits → p = 3 → (7, 4) code; parity bits at positions 1, 2, 4, 8…</div></div>
+<p class="rem"><b>Remember:</b> the basic Hamming code corrects <mark>single-bit</mark> errors (d<sub>min</sub> = 3); with an extra overall parity bit it also detects double errors (SEC-DED).</p>
+
+<!-- ============================== CHAPTER 2 ============================== -->
+<section class="chap" data-head="2 · Logic Gates">
+  <div class="cn">2</div><h1>Logic Gates</h1>
+  <p class="lead">The seven gates, their symbols, truth tables and tricks — and why NAND and NOR are "universal".</p>
+  <div class="fig" data-fig="gates"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Basic gates</li><li>Truth tables</li><li>Enable / inhibit</li><li>XOR &amp; XNOR facts</li><li>Universal gates</li><li>Positive / negative logic</li><li>Gate ICs</li></ol></div>
+  <p class="wt">★ Often asked: universal gates, minimum NAND/NOR count, XOR properties, output of gate networks.</p>
+</section>
+
+<h2>2.1 The basic gates</h2>
+<table class="keep t tt"><tr><th>A</th><th>B</th><th>AND</th><th>OR</th><th>NAND</th><th>NOR</th><th>XOR</th><th>XNOR</th></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td></tr></table>
+<table class="keep t"><tr><th>Gate</th><th>Expression</th><th>Output is 1 when…</th></tr>
+<tr><td>AND</td><td>Y = A·B</td><td>all inputs are 1</td></tr>
+<tr><td>OR</td><td>Y = A + B</td><td>any input is 1</td></tr>
+<tr><td>NOT</td><td>Y = {{A}}</td><td>input is 0 (inverter)</td></tr>
+<tr><td>NAND</td><td>Y = {{A·B}}</td><td>any input is 0</td></tr>
+<tr><td>NOR</td><td>Y = {{A + B}}</td><td>all inputs are 0</td></tr>
+<tr><td>XOR</td><td>Y = A{{B}} + {{A}}B = A ⊕ B</td><td>inputs differ (odd number of 1s)</td></tr>
+<tr><td>XNOR</td><td>Y = AB + {{A}}{{B}} = A ⊙ B</td><td>inputs are equal (equality detector)</td></tr></table>
+<p class="rem"><b>Remember:</b> n inputs → <mark class="p">2<sup>n</sup></mark> rows in the truth table. The <b>buffer</b> (Y = A) only boosts drive; a <b>tri-state buffer</b> adds a third, high-impedance state when disabled.</p>
+
+<h2>2.2 Gates as switches (enable / inhibit)</h2>
+<table class="keep t"><tr><th>Gate</th><th>Control input = 1</th><th>Control input = 0</th></tr>
+<tr><td>AND</td><td>passes the other input (enabled)</td><td>output stuck at 0</td></tr>
+<tr><td>OR</td><td>output stuck at 1</td><td>passes the other input</td></tr>
+<tr><td>NAND</td><td>passes the <b>inverted</b> input</td><td>output stuck at 1</td></tr>
+<tr><td>NOR</td><td>output stuck at 0</td><td>passes the inverted input</td></tr>
+<tr><td>XOR</td><td><mark>inverts</mark> the other input</td><td>passes it unchanged</td></tr>
+<tr><td>XNOR</td><td>passes it unchanged</td><td>inverts it</td></tr></table>
+<p class="tip"><b>Exam tip:</b> XOR is a <mark>controlled inverter</mark> — that is how one adder becomes an adder/subtractor (Chapter 5).</p>
+
+<h2>2.3 XOR &amp; XNOR facts</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">A ⊕ 0 = A &nbsp;&nbsp; A ⊕ 1 = {{A}} &nbsp;&nbsp; A ⊕ A = 0 &nbsp;&nbsp; A ⊕ {{A}} = 1</div><div class="eq">A ⊙ B = {{A ⊕ B}} = {{A}} ⊕ B = A ⊕ {{B}}</div><div class="eq">A ⊕ B ⊕ C = A ⊙ B ⊙ C &nbsp; (odd number of variables)</div></div>
+<ul><li>Multi-input XOR = <mark>odd function</mark> (1 when the number of 1s is odd) → parity generator. XNOR = even function.</li>
+<li>XOR, XNOR, AND, OR are <b>commutative and associative</b>. <span class="r">NAND and NOR are commutative but NOT associative.</span></li>
+<li>A ⊕ A ⊕ A ⊕ … (n times) = 0 if n even, A if n odd.</li></ul>
+
+<h2>2.4 Universal gates</h2>
+<p><b>NAND</b> and <b>NOR</b> can each build every other gate → any logic circuit can be made from only NANDs or only NORs.</p>
+<div class="fig" data-fig="nandu"></div>
+<div class="box star"><b class="tag">★ Minimum number of gates</b><table class="t"><tr><th>To make</th><th>NAND gates</th><th>NOR gates</th></tr>
+<tr><td>NOT</td><td>1</td><td>1</td></tr><tr><td>AND</td><td>2</td><td>3</td></tr><tr><td>OR</td><td>3</td><td>2</td></tr>
+<tr><td>NAND</td><td>1</td><td>4</td></tr><tr><td>NOR</td><td>4</td><td>1</td></tr>
+<tr><td>XOR</td><td>4</td><td>5</td></tr><tr><td>XNOR</td><td>5</td><td>4</td></tr>
+<tr><td>Half adder</td><td>5</td><td>5</td></tr><tr><td>Full adder</td><td>9</td><td>9</td></tr></table></div>
+<p class="rem"><b>Remember:</b> AND-OR (SOP) = NAND-NAND. OR-AND (POS) = NOR-NOR. NAND-NAND gives SOP; NOR-NOR gives POS — just replace every gate of a 2-level circuit.</p>
+
+<h2>2.5 Positive &amp; negative logic</h2>
+<p><b>Positive logic</b>: HIGH = 1. <b>Negative logic</b>: HIGH = 0. The same physical gate changes its name:</p>
+<table class="keep t"><tr><th>Positive logic</th><th>Negative logic</th></tr><tr><td>AND</td><td>OR</td></tr><tr><td>OR</td><td>AND</td></tr><tr><td>NAND</td><td>NOR</td></tr><tr><td>NOR</td><td>NAND</td></tr><tr><td>XOR</td><td>XNOR</td></tr></table>
+<h3>Common TTL gate ICs</h3>
+<table class="keep t"><tr><th>IC</th><th>Gate</th><th>IC</th><th>Gate</th></tr>
+<tr><td>7400</td><td>quad 2-input NAND</td><td>7408</td><td>quad 2-input AND</td></tr>
+<tr><td>7402</td><td>quad 2-input NOR</td><td>7432</td><td>quad 2-input OR</td></tr>
+<tr><td>7404</td><td>hex inverter</td><td>7486</td><td>quad 2-input XOR</td></tr></table>
+
+<!-- ============================== CHAPTER 3 ============================== -->
+<section class="chap" data-head="3 · Boolean Algebra">
+  <div class="cn">3</div><h1>Boolean Algebra</h1>
+  <p class="lead">The laws that simplify logic: De Morgan, absorption, consensus, duality — and counting Boolean functions.</p>
+  <div class="fig" data-fig="demorgan"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Postulates</li><li>Basic laws</li><li>Absorption &amp; redundancy</li><li>Consensus</li><li>De Morgan</li><li>Duality &amp; self-dual</li><li>Counting functions</li></ol></div>
+  <p class="wt">★ Often asked: simplify an expression, consensus term, dual, complement, number of functions.</p>
+</section>
+
+<h2>3.1 Laws of Boolean algebra</h2>
+<table class="t"><tr><th>Law</th><th>OR form</th><th>AND form (dual)</th></tr>
+<tr><td>Identity</td><td>A + 0 = A</td><td>A · 1 = A</td></tr>
+<tr><td>Null / dominance</td><td>A + 1 = 1</td><td>A · 0 = 0</td></tr>
+<tr><td>Idempotent</td><td>A + A = A</td><td>A · A = A</td></tr>
+<tr><td>Complement</td><td>A + {{A}} = 1</td><td>A · {{A}} = 0</td></tr>
+<tr><td>Involution</td><td colspan="2">double complement: NOT(NOT A) = A</td></tr>
+<tr><td>Commutative</td><td>A + B = B + A</td><td>AB = BA</td></tr>
+<tr><td>Associative</td><td>A + (B + C) = (A + B) + C</td><td>A(BC) = (AB)C</td></tr>
+<tr><td>Distributive</td><td>A + BC = (A + B)(A + C)</td><td>A(B + C) = AB + AC</td></tr>
+<tr><td>Absorption</td><td>A + AB = A</td><td>A(A + B) = A</td></tr>
+<tr><td>Redundancy</td><td>A + {{A}}B = A + B</td><td>A({{A}} + B) = AB</td></tr>
+<tr><td>De Morgan</td><td>{{A + B}} = {{A}} · {{B}}</td><td>{{A · B}} = {{A}} + {{B}}</td></tr></table>
+<p class="trap"><b>× Trap:</b> ordinary algebra fails here: A + A = A (not 2A), A·A = A (not A²), and <mark>A + BC = (A + B)(A + C)</mark> is TRUE in Boolean algebra. There is no subtraction or division — you cannot "cancel" A from A + B = A + C.</p>
+
+<h2>3.2 Consensus theorem</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">AB + {{A}}C + BC = AB + {{A}}C</div><div class="eq">(A + B)({{A}} + C)(B + C) = (A + B)({{A}} + C)</div><div class="eq">transposition: AB + {{A}}C = (A + C)({{A}} + B)</div></div>
+<p class="rem"><b>Remember:</b> the consensus term (BC) is formed from the two terms that contain a variable in true and complemented form (A and {{A}}); it is <b>redundant</b> — drop it. But it is exactly the term you <b>add back</b> to remove a static hazard (Chapter 5).</p>
+
+<h2>3.3 De Morgan's theorems</h2>
+<div class="box star"><b class="tag">★ De Morgan</b><div class="eq">{{A + B + C}} = {{A}} · {{B}} · {{C}} &nbsp;&nbsp;&nbsp; {{ABC}} = {{A}} + {{B}} + {{C}}</div>"Break the bar, change the sign." NAND = bubbled (inverted-input) OR; NOR = bubbled AND (figure on the chapter page).</div>
+<ul><li><b>Complement of a function</b>: interchange + and ·, complement every variable. F = A + {{B}}C → {{F}} = {{A}}(B + {{C}}).</li>
+<li>Bubble pushing: moving a bubble through a gate changes AND ↔ OR and inverts the other side.</li></ul>
+
+<h2>3.4 Duality</h2>
+<p><b>Dual</b> of an expression: interchange <b>AND ↔ OR</b> and <b>0 ↔ 1</b>; do <span class="r">not</span> complement the variables. If an identity is true, its dual is also true.</p>
+<ul><li>Dual of A + {{A}}B = A + B is A({{A}} + B) = AB.</li>
+<li><b>Self-dual function</b>: F<sup>d</sup> = F. Example: majority function AB + BC + CA; also A ⊕ B ⊕ C.</li>
+<li>Dual ≠ complement: complement also inverts the variables.</li></ul>
+<div class="box f"><b class="tag">Formula · counting functions of n variables</b><div class="eq">rows in truth table = 2<sup>n</sup></div><div class="eq">possible Boolean functions = <mark class="p">2<sup>2<sup>n</sup></sup></mark> &nbsp; (n = 2 → 16)</div><div class="eq">self-dual functions = 2<sup>2<sup>n−1</sup></sup> &nbsp; (n = 2 → 4)</div><div class="eq">neutral functions (equal 0s and 1s) = <sup>2<sup>n</sup></sup>C<sub>2<sup>n−1</sup></sub></div></div>
+<p class="rem"><b>Remember:</b> Shannon's expansion: F = A·F(A = 1) + {{A}}·F(A = 0). This is exactly how a 2:1 MUX implements a function.</p>
+
+<!-- ============================== CHAPTER 4 ============================== -->
+<section class="chap" data-head="4 · SOP, POS &amp; K-map">
+  <div class="cn">4</div><h1>Minimization: SOP, POS &amp; K-map</h1>
+  <p class="lead">Minterms, maxterms and the Karnaugh map — the fastest way to the simplest circuit.</p>
+  <div class="fig" data-fig="kmap3"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>SOP &amp; POS</li><li>Minterms &amp; maxterms</li><li>K-map layout</li><li>Grouping rules</li><li>Don't cares</li><li>PI, EPI</li><li>5-variable &amp; Q-M</li></ol></div>
+  <p class="wt">★ Often asked: simplify from Σm, number of prime implicants, POS from K-map, don't-care groups.</p>
+</section>
+
+<h2>4.1 SOP and POS</h2>
+<ul><li><b>SOP</b> (sum of products): OR of AND terms, e.g. AB + {{B}}C → AND-OR or NAND-NAND.</li>
+<li><b>POS</b> (product of sums): AND of OR terms, e.g. (A + B)({{B}} + C) → OR-AND or NOR-NOR.</li>
+<li><b>Canonical (standard)</b> form: every term contains <b>all</b> the variables.</li></ul>
+<table class="keep t"><tr><th></th><th>Minterm m<sub>i</sub></th><th>Maxterm M<sub>i</sub></th></tr>
+<tr><td>Type</td><td>product term (AND)</td><td>sum term (OR)</td></tr>
+<tr><td>Is 1 / 0 for</td><td>= 1 for its own row only</td><td>= 0 for its own row only</td></tr>
+<tr><td>Variable 0 written as</td><td>complemented ({{A}})</td><td>true (A)</td></tr>
+<tr><td>Row 5 = 101</td><td>m<sub>5</sub> = A{{B}}C</td><td>M<sub>5</sub> = {{A}} + B + {{C}}</td></tr>
+<tr><td>Function</td><td>F = Σm (rows where F = 1)</td><td>F = ΠM (rows where F = 0)</td></tr></table>
+<div class="box f"><b class="tag">Formula</b><div class="eq">M<sub>i</sub> = {{m<sub>i</sub>}} &nbsp;&nbsp; Σm(1, 3, 5) = ΠM(0, 2, 4, 6, 7) &nbsp; (3 variables)</div><div class="eq">{{F}} = Σm (the missing minterms) &nbsp;&nbsp; Σ all minterms = 1 &nbsp;&nbsp; Π all maxterms = 0</div></div>
+
+<h2>4.2 The K-map</h2>
+<p>A K-map has 2<sup>n</sup> cells, one per minterm, labelled in <mark>Gray-code order 00, 01, 11, 10</mark> so that adjacent cells differ in one variable. Left and right edges, and top and bottom edges, are adjacent (the map wraps around).</p>
+<div class="fig" data-fig="kmap4"></div>
+<div class="box der"><b class="tag">Method · grouping rules</b><ol><li>Group 1s (for SOP) or 0s (for POS) in rectangles of <b>1, 2, 4, 8, 16</b> cells (powers of 2).</li><li>Make each group <b>as large as possible</b>; groups may overlap and wrap around edges and corners.</li><li>Cover every 1 using the <b>fewest groups</b>. Start with 1s that can be grouped only one way.</li><li>A group of 2<sup>k</sup> cells <mark>eliminates k variables</mark>; read only the variables that stay constant.</li><li>Don't cares (X / d) may be taken as 1 or 0 — use them only if they make a group bigger.</li></ol><div class="res">n-variable map: group of 2<sup>k</sup> → term with n − k literals</div></div>
+<table class="keep t"><tr><th>Cells in group (4-var map)</th><th>Literals in term</th></tr><tr><td>1</td><td>4</td></tr><tr><td>2 (pair)</td><td>3</td></tr><tr><td>4 (quad)</td><td>2</td></tr><tr><td>8 (octet)</td><td>1</td></tr><tr><td>16</td><td>F = 1</td></tr></table>
+<p class="trap"><b>× Trap:</b> K-map rows/columns go 00, 01, <b>11</b>, 10 — not 10 before 11. Cell numbers in a 4-variable map: row AB = 11 holds m<sub>12</sub>, m<sub>13</sub>, m<sub>15</sub>, m<sub>14</sub>.</p>
+<p class="tip"><b>Exam tip:</b> a <mark>checkerboard</mark> pattern of 1s (no two 1s adjacent) cannot be simplified — it is an XOR/XNOR function. The four corners of a 4-variable map form one quad ({{B}}{{D}} when AB, CD are the labels).</p>
+
+<h2>4.3 Implicants</h2>
+<table class="keep t"><tr><th>Term</th><th>Meaning</th></tr>
+<tr><td>Implicant</td><td>any group of 1s (a product term that implies F)</td></tr>
+<tr><td>Prime implicant (PI)</td><td>a group that cannot be enlarged any further</td></tr>
+<tr><td>Essential PI (EPI)</td><td>a PI that covers at least one 1 that <b>no other PI</b> covers — must be in the answer</td></tr>
+<tr><td>Redundant PI</td><td>every 1 it covers is already covered by EPIs — leave it out</td></tr>
+<tr><td>Selective PI</td><td>neither essential nor redundant — choose among them for minimum cover</td></tr></table>
+<p class="rem"><b>Remember:</b> minimal SOP = all EPIs + the fewest selective PIs. A minimal expression may not be unique.</p>
+
+<h2>4.4 POS from K-map, don't cares, bigger maps</h2>
+<ul><li><b>POS</b>: group the <b>0s</b>; for each group write a sum term with a variable <b>complemented if it is 1</b> in that group. (Or find SOP of {{F}} and apply De Morgan.)</li>
+<li><b>Don't care</b> conditions: input combinations that never occur (e.g. 1010–1111 in BCD). Written F = Σm(…) + d(…).</li>
+<li><b>5-variable</b> map: two 4-variable maps (A = 0 and A = 1) — cells in the same position on both maps are adjacent. 6 variables: four maps.</li>
+<li><b>Quine–McCluskey (tabulation)</b> method: systematic, suits computers and more than 5–6 variables; uses a PI chart.</li></ul>
+<p class="tip"><b>Exam tip:</b> F(A, B, C) = Σm(1–7) → all cells except 000 → <mark>F = A + B + C</mark> (three quads). F = Σm(0, 2, 4, 6) → <mark>{{C}}</mark>.</p>
+
+<!-- ============================== CHAPTER 5 ============================== -->
+<section class="chap" data-head="5 · Combinational Circuits">
+  <div class="cn">5</div><h1>Combinational Circuits</h1>
+  <p class="lead">Output depends only on the present inputs: adders, subtractors, comparators, MUX, DEMUX, decoders, encoders, code converters, parity — and hazards.</p>
+  <div class="fig" data-fig="ha"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Half &amp; full adder</li><li>Subtractors</li><li>Ripple &amp; look-ahead</li><li>BCD adder</li><li>Comparator</li><li>MUX &amp; DEMUX</li><li>Decoder &amp; encoder</li><li>Converters, parity, hazards</li></ol></div>
+  <p class="wt">★ Often asked: full adder equations, MUX as function generator, number of MUX/decoder needed, CLA, priority encoder.</p>
+</section>
+
+<h2>5.1 Combinational vs sequential</h2>
+<table class="keep t"><tr><th>Combinational</th><th>Sequential</th></tr>
+<tr><td>output = f(present inputs)</td><td>output = f(present inputs, past state)</td></tr>
+<tr><td>no memory, no feedback, no clock</td><td>has memory (flip-flops) and feedback</td></tr>
+<tr><td>adder, MUX, decoder, encoder, comparator</td><td>flip-flop, register, counter, FSM</td></tr></table>
+
+<h2>5.2 Adders</h2>
+<table class="t tt"><tr><th>A</th><th>B</th><th>C<sub>in</sub></th><th>S</th><th>C<sub>out</sub></th></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td></tr><tr><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td></tr><tr><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td></tr><tr><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td></tr><tr><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td></tr></table>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Half adder: S = A ⊕ B &nbsp;&nbsp; C = AB</div><div class="eq">Full adder: S = A ⊕ B ⊕ C<sub>in</sub> = Σm(1, 2, 4, 7)</div><div class="eq">C<sub>out</sub> = AB + BC<sub>in</sub> + AC<sub>in</sub> = AB + C<sub>in</sub>(A ⊕ B) = Σm(3, 5, 6, 7)</div></div>
+<ul><li>Full adder = <mark>2 half adders + 1 OR gate</mark>. Sum is the odd (XOR) function; carry is the <b>majority</b> function.</li>
+<li>Gate count: HA = 1 XOR + 1 AND; FA = 2 XOR + 2 AND + 1 OR.</li></ul>
+
+<h2>5.3 Subtractors</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Half subtractor: D = A ⊕ B &nbsp;&nbsp; B<sub>out</sub> = {{A}}B</div><div class="eq">Full subtractor: D = A ⊕ B ⊕ B<sub>in</sub></div><div class="eq">B<sub>out</sub> = {{A}}B + {{A}}B<sub>in</sub> + BB<sub>in</sub> = {{A}}B + B<sub>in</sub>{{(A ⊕ B)}}</div></div>
+<p class="rem"><b>Remember:</b> difference = same as sum (XOR). Borrow = carry with A complemented. Full subtractor = 2 half subtractors + OR.</p>
+<div class="box star"><b class="tag">★ Adder/subtractor with one adder</b>Feed each B bit through an XOR with control M, and make C<sub>0</sub> = M.<br>M = 0 → A + B. &nbsp; M = 1 → A + {{B}} + 1 = <mark>A − B</mark> (2's complement). Overflow = C<sub>n</sub> ⊕ C<sub>n−1</sub>.</div>
+
+<h2>5.4 Ripple-carry &amp; carry look-ahead</h2>
+<div class="fig" data-fig="rca"></div>
+<p><b>Ripple-carry adder</b>: n full adders in a chain; each waits for the carry from the previous stage → slow. Worst-case delay ≈ n × t<sub>carry</sub> (precisely (n − 1)t<sub>c</sub> + t<sub>sum</sub>).</p>
+<div class="box f"><b class="tag">Formula · carry look-ahead (CLA)</b><div class="eq">generate G<sub>i</sub> = A<sub>i</sub>B<sub>i</sub> &nbsp;&nbsp; propagate P<sub>i</sub> = A<sub>i</sub> ⊕ B<sub>i</sub></div><div class="eq">C<sub>i+1</sub> = G<sub>i</sub> + P<sub>i</sub>C<sub>i</sub> &nbsp;&nbsp; S<sub>i</sub> = P<sub>i</sub> ⊕ C<sub>i</sub></div><div class="eq">C<sub>2</sub> = G<sub>1</sub> + P<sub>1</sub>G<sub>0</sub> + P<sub>1</sub>P<sub>0</sub>C<sub>0</sub> … (all carries at once)</div></div>
+<ul><li>CLA delay is <mark>constant</mark> (independent of n): about 4 gate delays — 1 for P, G; 2 for the carry; 1 for the sum.</li>
+<li>Cost: hardware grows fast. n-bit CLA carry logic needs <mark class="p">n(n + 1)/2</mark> AND gates and n OR gates; gate fan-in grows to n + 1.</li>
+<li>ICs: <b>74283</b> 4-bit binary full adder (fast carry), <b>74182</b> look-ahead carry generator.</li></ul>
+<p class="rem"><b>Remember:</b> carry-save adders (multipliers) and carry-select adders are other fast schemes; serial adder = 1 FA + 1 D flip-flop (slowest, least hardware).</p>
+
+<h2>5.5 BCD adder</h2>
+<p>Two 4-bit adders: the first adds the BCD digits; if the binary sum is invalid, a second adder adds <b>0110</b>.</p>
+<div class="box f"><b class="tag">Formula · correction needed when</b><div class="eq">C = K + Z<sub>8</sub>Z<sub>4</sub> + Z<sub>8</sub>Z<sub>2</sub></div><div class="eq">(K = carry of the first adder, Z = its sum bits; i.e. sum > 9)</div></div>
+
+<h2>5.6 Magnitude comparator</h2>
+<div class="box f"><b class="tag">Formula · 1-bit</b><div class="eq">(A > B) = A{{B}} &nbsp;&nbsp; (A &lt; B) = {{A}}B &nbsp;&nbsp; (A = B) = {{A ⊕ B}} = A ⊙ B</div></div>
+<ul><li>n-bit equality: A = B when every x<sub>i</sub> = A<sub>i</sub> ⊙ B<sub>i</sub> = 1 → AND of all XNORs.</li>
+<li>A > B (4 bit) = A<sub>3</sub>{{B<sub>3</sub>}} + x<sub>3</sub>A<sub>2</sub>{{B<sub>2</sub>}} + x<sub>3</sub>x<sub>2</sub>A<sub>1</sub>{{B<sub>1</sub>}} + x<sub>3</sub>x<sub>2</sub>x<sub>1</sub>A<sub>0</sub>{{B<sub>0</sub>}} — compare from the MSB.</li>
+<li>An n-bit comparator has 2n inputs → <mark class="p">2<sup>2n</sup></mark> input combinations. IC <b>7485</b> = 4-bit comparator (cascadable).</li></ul>
+
+<h2>5.7 Multiplexer (MUX) — data selector</h2>
+<div class="fig" data-fig="mux"></div>
+<ul><li>2<sup>n</sup> data inputs, <b>n select lines</b>, 1 output. "Many to one". Also a <b>parallel-to-serial</b> converter.</li>
+<li>2:1 MUX: Y = {{S}}I<sub>0</sub> + SI<sub>1</sub>.</li></ul>
+<div class="box star"><b class="tag">★ MUX as a function generator</b>• Any n-variable function with a <b>2<sup>n</sup>:1</b> MUX: put the variables on the selects and 0/1 on the data inputs.<br>• With a <b>2<sup>n−1</sup>:1</b> MUX: n − 1 variables on the selects; each data input is 0, 1, x or {{x}} of the last variable.<br>• A 2:1 MUX is <mark>universal</mark> (can make NOT, AND, OR).</div>
+<div class="box f"><b class="tag">Formula · building big MUXes</b><div class="eq">2:1 MUXes for a 2<sup>n</sup>:1 MUX = 2<sup>n</sup> − 1 &nbsp; (8:1 → 7)</div><div class="eq">4:1 MUXes for 16:1 = 4 + 1 = 5 &nbsp;&nbsp; for 64:1 = 16 + 4 + 1 = 21</div></div>
+<p class="rem"><b>Remember:</b> MUX ICs — <b>74150</b> 16:1, <b>74151</b> 8:1, <b>74153</b> dual 4:1, <b>74157</b> quad 2:1.</p>
+
+<h2>5.8 Demultiplexer (DEMUX)</h2>
+<ul><li>1 input → one of 2<sup>n</sup> outputs, chosen by n selects. "One to many", <b>serial-to-parallel</b>, data distributor.</li>
+<li>A <mark>decoder with an enable input = a DEMUX</mark> (data goes into the enable).</li>
+<li>1:4 DEMUX: Y<sub>0</sub> = D{{S<sub>1</sub>}}{{S<sub>0</sub>}}, Y<sub>1</sub> = D{{S<sub>1</sub>}}S<sub>0</sub>, Y<sub>2</sub> = DS<sub>1</sub>{{S<sub>0</sub>}}, Y<sub>3</sub> = DS<sub>1</sub>S<sub>0</sub>. ICs: 74155 dual 1:4, 74154 1:16, 74138.</li></ul>
+
+<h2>5.9 Decoder</h2>
+<div class="fig" data-fig="dec"></div>
+<ul><li>n inputs → <mark>2<sup>n</sup> outputs</mark>, exactly one active; each output is one <b>minterm</b>.</li>
+<li>Any n-variable function = n-to-2<sup>n</sup> decoder + OR gate (of the needed minterms). With <b>active-low</b> outputs use a NAND gate.</li>
+<li>Bigger decoders from smaller ones with enables: two 3:8 → one 4:16; five 2:4 → one 4:16.</li>
+<li>ICs: <b>74138</b> 3-to-8 (active-low outputs), 74139 dual 2:4, <b>7442</b> BCD-to-decimal, <b>7447</b> BCD-to-7-segment (active-low, common anode), 7448 (common cathode).</li></ul>
+<div class="fig" data-fig="seg7"></div>
+
+<h2>5.10 Encoder &amp; priority encoder</h2>
+<ul><li>Encoder: 2<sup>n</sup> inputs → n-bit code (reverse of decoder). 8:3 (octal-to-binary), 10:4 (decimal-to-BCD).</li>
+<li>Simple encoder assumes <b>only one</b> input is active. If two are active the output is wrong → use a <mark>priority encoder</mark>: the highest-priority input wins.</li>
+<li>Valid output V = 1 when at least one input is active (tells "all zero" apart from "input 0").</li></ul>
+<div class="box f"><b class="tag">Formula · 4:2 priority encoder (D<sub>3</sub> highest)</b><div class="eq">Y<sub>1</sub> = D<sub>3</sub> + D<sub>2</sub> &nbsp;&nbsp; Y<sub>0</sub> = D<sub>3</sub> + {{D<sub>2</sub>}}D<sub>1</sub> &nbsp;&nbsp; V = D<sub>0</sub> + D<sub>1</sub> + D<sub>2</sub> + D<sub>3</sub></div></div>
+<p class="rem"><b>Remember:</b> <b>74148</b> = 8:3 priority encoder, <b>74147</b> = 10:4 (decimal-to-BCD) priority encoder. Used for keyboards and interrupt priority.</p>
+
+<h2>5.11 Code converters &amp; parity</h2>
+<ul><li>Binary → Gray: n − 1 XOR gates (G<sub>i</sub> = B<sub>i+1</sub> ⊕ B<sub>i</sub>). Gray → binary: n − 1 XOR gates in a chain.</li>
+<li>BCD → Excess-3: a 4-bit adder adding 0011 (or K-map design with don't cares 10–15).</li>
+<li><b>Parity generator</b>: XOR of all data bits gives the <b>even</b>-parity bit P = A ⊕ B ⊕ C; XNOR gives odd parity. <b>Parity checker</b>: XOR of data + parity bit; output 1 = error (even system). ICs 74180, 74280 (9-bit).</li></ul>
+
+<h2>5.12 Hazards &amp; glitches</h2>
+<table class="keep t"><tr><th>Hazard</th><th>What happens</th></tr>
+<tr><td>Static-1</td><td>output should stay 1 but dips to 0 for a moment (SOP circuits)</td></tr>
+<tr><td>Static-0</td><td>output should stay 0 but rises to 1 for a moment (POS circuits)</td></tr>
+<tr><td>Dynamic</td><td>output should change once but changes 3 or more times (multi-level)</td></tr>
+<tr><td>Essential</td><td>in asynchronous sequential circuits (unequal delays in feedback)</td></tr></table>
+<p class="tip"><b>Exam tip:</b> a static hazard appears when two <b>adjacent groups in the K-map do not overlap</b>. Remove it by adding the <mark>redundant (consensus) group</mark> that covers the boundary: F = AB + {{A}}C → add BC.</p>
+<p class="rem"><b>Remember:</b> propagation delay t<sub>pd</sub> = time from an input change to the output change. Total delay of a path = sum of the gate delays on the longest (critical) path.</p>
+
+<!-- ============================== CHAPTER 6 ============================== -->
+<section class="chap" data-head="6 · Latches &amp; Flip-Flops">
+  <div class="cn">6</div><h1>Latches &amp; Flip-Flops</h1>
+  <p class="lead">The 1-bit memory: SR, D, JK and T — truth, characteristic and excitation tables, race-around, master-slave, timing.</p>
+  <div class="fig" data-fig="ffs"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Latch vs flip-flop</li><li>SR latch (NOR, NAND)</li><li>D, JK, T</li><li>Characteristic equations</li><li>Excitation tables</li><li>Race-around, master-slave</li><li>FF conversions</li><li>Timing parameters</li></ol></div>
+  <p class="wt">★ Often asked: JK toggle, characteristic equations, excitation table, race-around condition, conversions, f<sub>max</sub>.</p>
+</section>
+
+<h2>6.1 Latch vs flip-flop</h2>
+<div class="fig" data-fig="trig"></div>
+<table class="keep t"><tr><th>Latch</th><th>Flip-flop</th></tr>
+<tr><td><mark>level</mark>-sensitive (responds while enable is HIGH)</td><td><mark>edge</mark>-triggered (responds only at the clock edge)</td></tr>
+<tr><td>transparent when enabled</td><td>samples the input at one instant</td></tr>
+<tr><td>faster, fewer gates</td><td>safer timing in synchronous systems</td></tr></table>
+<p class="rem"><b>Remember:</b> a flip-flop is a <b>bistable multivibrator</b> — two stable states, stores one bit. Q and {{Q}} are always complementary (except in the invalid state).</p>
+
+<h2>6.2 SR latch</h2>
+<div class="fig" data-fig="srlatch"></div>
+<div class="cols2"><table class="keep t tt"><tr><th>S</th><th>R</th><th>Q<sup>+</sup> (NOR)</th></tr><tr><td>0</td><td>0</td><td>Q (hold)</td></tr><tr><td>0</td><td>1</td><td>0 reset</td></tr><tr><td>1</td><td>0</td><td>1 set</td></tr><tr><td>1</td><td>1</td><td><span class="r">invalid</span> (Q = {{Q}} = 0)</td></tr></table>
+<table class="keep t tt"><tr><th>{{S}}</th><th>{{R}}</th><th>Q<sup>+</sup> (NAND)</th></tr><tr><td>1</td><td>1</td><td>Q (hold)</td></tr><tr><td>1</td><td>0</td><td>0 reset</td></tr><tr><td>0</td><td>1</td><td>1 set</td></tr><tr><td>0</td><td>0</td><td><span class="r">invalid</span> (Q = {{Q}} = 1)</td></tr></table></div>
+<ul><li>NOR latch: inputs <b>active-HIGH</b>, forbidden S = R = 1. NAND latch: inputs <b>active-LOW</b>, forbidden {{S}} = {{R}} = 0.</li>
+<li>Leaving the forbidden state (both inputs released together) gives an <mark>unpredictable</mark> next state (race).</li>
+<li>Use: <b>switch debouncing</b> (removes contact bounce of a mechanical switch).</li>
+<li><b>Gated (clocked) SR latch</b>: two extra NAND gates; responds only when EN = 1. <b>Gated D latch</b>: R = {{S}} = {{D}} → no invalid state; Q follows D while EN = 1 (<mark>transparent latch</mark>, IC 7475).</li></ul>
+
+<h2>6.3 The four flip-flops</h2>
+<div class="cols2"><table class="keep t tt"><tr><th>J</th><th>K</th><th>Q<sup>+</sup></th></tr><tr><td>0</td><td>0</td><td>Q hold</td></tr><tr><td>0</td><td>1</td><td>0 reset</td></tr><tr><td>1</td><td>0</td><td>1 set</td></tr><tr><td>1</td><td>1</td><td>{{Q}} <b>toggle</b></td></tr></table>
+<table class="keep t tt"><tr><th>D</th><th>Q<sup>+</sup></th><th>T</th><th>Q<sup>+</sup></th></tr><tr><td>0</td><td>0</td><td>0</td><td>Q hold</td></tr><tr><td>1</td><td>1</td><td>1</td><td>{{Q}} toggle</td></tr></table></div>
+<div class="box star"><b class="tag">★ Characteristic equations</b><div class="eq">SR: Q<sup>+</sup> = S + {{R}}Q &nbsp; (with SR = 0)</div><div class="eq">JK: Q<sup>+</sup> = J{{Q}} + {{K}}Q</div><div class="eq">D: Q<sup>+</sup> = D &nbsp;&nbsp;&nbsp; T: Q<sup>+</sup> = T ⊕ Q = T{{Q}} + {{T}}Q</div></div>
+<ul><li><b>D</b> (data / delay): output = input delayed by one clock. Used in registers. IC <b>7474</b> (dual, positive-edge, with preset &amp; clear).</li>
+<li><b>JK</b>: the "universal" flip-flop — no invalid state (J = K = 1 toggles). IC <b>7476</b>, 7473, 74112.</li>
+<li><b>T</b> (toggle): JK with J = K = T. With T = 1 the output frequency = f<sub>clk</sub>/2 → <mark>divide-by-2</mark>, the basis of counters.</li>
+<li><b>Preset (PR) and clear (CLR)</b>: asynchronous inputs (usually active-low) that set or reset Q at once, <mark>overriding the clock</mark>.</li></ul>
+
+<h2>6.4 Excitation tables</h2>
+<p>Excitation table = the inputs needed to cause a given change Q → Q<sup>+</sup>. Used to design counters and state machines.</p>
+<table class="keep t tt"><tr><th>Q → Q<sup>+</sup></th><th>S R</th><th>J K</th><th>D</th><th>T</th></tr>
+<tr><td>0 → 0</td><td>0 X</td><td>0 X</td><td>0</td><td>0</td></tr>
+<tr><td>0 → 1</td><td>1 0</td><td>1 X</td><td>1</td><td>1</td></tr>
+<tr><td>1 → 0</td><td>0 1</td><td>X 1</td><td>0</td><td>1</td></tr>
+<tr><td>1 → 1</td><td>X 0</td><td>X 0</td><td>1</td><td>0</td></tr></table>
+<p class="tip"><b>Exam tip:</b> D = Q<sup>+</sup> always; T = Q ⊕ Q<sup>+</sup> (1 whenever the output must change). JK has the most don't cares → simplest counter logic.</p>
+
+<h2>6.5 Race-around &amp; master-slave</h2>
+<p><b>Race-around</b>: in a <b>level-triggered</b> JK flip-flop with J = K = 1, the output keeps toggling as long as the clock is HIGH, so the final state is uncertain.</p>
+<div class="box f"><b class="tag">Formula · race-around occurs when</b><div class="eq">clock pulse width t<sub>p</sub> > propagation delay Δt of the FF</div><div class="eq">to avoid: t<sub>p</sub> &lt; Δt &lt; T (clock period) — hard to achieve</div></div>
+<div class="fig" data-fig="msff"></div>
+<ul><li>Cures: (1) <mark>edge triggering</mark>; (2) <mark>master-slave</mark> JK — two latches; the master follows J, K while CLK = 1, the slave copies the master when CLK = 0. Output changes at the <b>falling edge</b> (pulse-triggered).</li>
+<li>Master-slave JK suffers from <b>1s catching</b> (master can catch a glitch on J/K while CLK = 1) → edge-triggered FFs are preferred.</li>
+<li>Race-around occurs only in JK (and T) — not in SR or D.</li></ul>
+
+<h2>6.6 Flip-flop conversions</h2>
+<table class="t"><tr><th>Wanted</th><th>From</th><th>Connect</th></tr>
+<tr><td>D</td><td>JK</td><td>J = D, K = {{D}}</td></tr>
+<tr><td>T</td><td>JK</td><td>J = K = T</td></tr>
+<tr><td>D</td><td>SR</td><td>S = D, R = {{D}}</td></tr>
+<tr><td>JK</td><td>SR</td><td>S = J{{Q}}, R = KQ</td></tr>
+<tr><td>T</td><td>D</td><td>D = T ⊕ Q</td></tr>
+<tr><td>JK</td><td>D</td><td>D = J{{Q}} + {{K}}Q</td></tr>
+<tr><td>D</td><td>T</td><td>T = D ⊕ Q</td></tr>
+<tr><td>T (toggle)</td><td>D</td><td>D = {{Q}} (divide-by-2)</td></tr></table>
+<div class="box der"><b class="tag">Method · any conversion</b><ol><li>Write the truth table of the wanted FF with Q and Q<sup>+</sup>.</li><li>From the <b>excitation table</b> of the available FF, fill its inputs.</li><li>Simplify each input with a K-map in terms of the wanted inputs and Q.</li></ol><div class="res">Available-FF inputs = f(wanted inputs, Q)</div></div>
+
+<h2>6.7 Timing parameters</h2>
+<table class="keep t"><tr><th>Parameter</th><th>Meaning</th></tr>
+<tr><td>Setup time t<sub>su</sub></td><td>input must be stable this long <b>before</b> the clock edge</td></tr>
+<tr><td>Hold time t<sub>h</sub></td><td>input must stay stable this long <b>after</b> the edge</td></tr>
+<tr><td>Propagation delay t<sub>pd</sub></td><td>clock edge → output change (t<sub>PLH</sub>, t<sub>PHL</sub>)</td></tr>
+<tr><td>Pulse width t<sub>w</sub></td><td>minimum HIGH / LOW clock time</td></tr>
+<tr><td>f<sub>max</sub></td><td>highest clock frequency for reliable operation</td></tr></table>
+<div class="box f"><b class="tag">Formula</b><div class="eq">T<sub>clk</sub> ≥ t<sub>pd(FF)</sub> + t<sub>comb</sub> + t<sub>su</sub> &nbsp;&nbsp; f<sub>max</sub> = 1/(t<sub>pd</sub> + t<sub>comb</sub> + t<sub>su</sub>)</div><div class="eq">hold check: t<sub>pd(FF)</sub> + t<sub>comb(min)</sub> ≥ t<sub>h</sub></div></div>
+<p class="trap"><b>× Trap:</b> violating setup or hold time can leave the FF in a <mark>metastable</mark> state (output in between 0 and 1 for an unpredictable time). Synchronizers (two FFs in series) reduce this risk.</p>
+
+<!-- ============================== CHAPTER 7 ============================== -->
+<section class="chap" data-head="7 · Registers &amp; Counters">
+  <div class="cn">7</div><h1>Registers &amp; Counters</h1>
+  <p class="lead">Groups of flip-flops that store, shift and count: shift registers, ripple and synchronous counters, ring and Johnson counters.</p>
+  <div class="fig" data-fig="ripple"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Shift registers</li><li>Universal register</li><li>Ripple counters</li><li>MOD-N counters</li><li>Synchronous counters</li><li>Ring &amp; Johnson</li><li>Counter ICs</li></ol></div>
+  <p class="wt">★ Often asked: number of FFs for MOD-N, output frequency, ring vs Johnson states, ripple delay &amp; f<sub>max</sub>, clocks to load a register.</p>
+</section>
+
+<h2>7.1 Shift registers</h2>
+<div class="fig" data-fig="shiftreg"></div>
+<p>A register of n flip-flops (usually D) stores n bits. In a <b>shift register</b> each clock moves the data one stage.</p>
+<table class="keep t"><tr><th>Type</th><th>Data in → out</th><th>Clocks</th></tr>
+<tr><td>SISO</td><td>serial in, serial out</td><td>n to load; all n bits out after <mark class="p">2n − 1</mark> clocks in total</td></tr>
+<tr><td>SIPO</td><td>serial in, parallel out</td><td>n (serial → parallel converter)</td></tr>
+<tr><td>PISO</td><td>parallel in, serial out</td><td>1 to load, then n − 1 to shift out</td></tr>
+<tr><td>PIPO</td><td>parallel in, parallel out</td><td>1 (storage / buffer register)</td></tr></table>
+<ul><li>SISO with n stages = a <b>delay line</b> of n clock periods.</li>
+<li>Shift left = × 2, shift right = ÷ 2 (unsigned binary).</li>
+<li><b>Bidirectional</b> register shifts left or right; <b>universal shift register</b> (IC <b>74194</b>, 4-bit) can hold, shift right, shift left and parallel-load: mode S<sub>1</sub>S<sub>0</sub> = 00 hold, 01 shift right, 10 shift left, 11 parallel load.</li>
+<li>Other ICs: 7495 (4-bit), 74164 (8-bit SIPO), 74165 (8-bit PISO).</li></ul>
+
+<h2>7.2 Counters — the basics</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">n flip-flops → maximum 2<sup>n</sup> states (count 0 … 2<sup>n</sup> − 1)</div><div class="eq">MOD-N counter needs n FFs with 2<sup>n</sup> ≥ N &nbsp;&nbsp; (MOD-10 → 4 FFs)</div><div class="eq">output frequency of MOD-N = f<sub>clk</sub>/N &nbsp;&nbsp; cascade MOD-M → MOD-N = MOD-(M×N)</div></div>
+<p class="tip"><b>Exam tip:</b> 1 MHz clock into a MOD-10 then a MOD-5 counter → 1 MHz/50 = <mark>20 kHz</mark>. A MOD-N counter with n FFs has 2<sup>n</sup> − N unused states.</p>
+
+<h2>7.3 Asynchronous (ripple) counter</h2>
+<ul><li>Only the first FF gets the clock; every other FF is clocked by the output of the one before it. All FFs in toggle mode (T = 1 or J = K = 1).</li>
+<li>Each stage divides by 2: Q<sub>0</sub> = f/2, Q<sub>1</sub> = f/4, Q<sub>2</sub> = f/8 (figure on the chapter page).</li></ul>
+<table class="keep t"><tr><th>FF triggers on</th><th>Next clock taken from</th><th>Counts</th></tr>
+<tr><td>negative edge</td><td>Q</td><td><b>up</b></td></tr><tr><td>negative edge</td><td>{{Q}}</td><td>down</td></tr>
+<tr><td>positive edge</td><td>{{Q}}</td><td><b>up</b></td></tr><tr><td>positive edge</td><td>Q</td><td>down</td></tr></table>
+<div class="box f"><b class="tag">Formula · ripple delay</b><div class="eq">total settling delay = n × t<sub>pd</sub></div><div class="eq">f<sub>max</sub> = 1/(n·t<sub>pd</sub> + T<sub>s</sub>) &nbsp; (T<sub>s</sub> = strobe / decoding time; often taken 0)</div></div>
+<ul><li><b>MOD-N ripple counter</b>: decode state N with a NAND gate and drive the <b>asynchronous clear</b>. MOD-10 (decade): clear at 1010 → NAND of Q<sub>3</sub>, Q<sub>1</sub>. MOD-6: clear at 110 → NAND of Q<sub>2</sub>, Q<sub>1</sub>.</li>
+<li>Drawbacks: slow (delays add up), <mark>glitches</mark> (spikes) at the decoder outputs from momentary false states. Advantage: simple, few gates.</li></ul>
+
+<h2>7.4 Synchronous counter</h2>
+<ul><li>All flip-flops share the <b>same clock</b> → all change together. Faster, no ripple glitches, more gates.</li>
+<li>Binary up counter with T FFs: T<sub>0</sub> = 1, T<sub>1</sub> = Q<sub>0</sub>, T<sub>2</sub> = Q<sub>0</sub>Q<sub>1</sub>, T<sub>3</sub> = Q<sub>0</sub>Q<sub>1</sub>Q<sub>2</sub> (a bit toggles when all lower bits are 1). Down counter: use {{Q}}s.</li>
+<li>Delay = one t<sub>pd</sub> + one AND delay, <mark>independent of n</mark>: f<sub>max</sub> = 1/(t<sub>pd</sub> + t<sub>AND</sub> + t<sub>su</sub>).</li></ul>
+<div class="box der"><b class="tag">Method · design any synchronous counter</b><ol><li>Draw the state diagram / count sequence; choose number of FFs (2<sup>n</sup> ≥ states).</li><li>Write the present-state → next-state table.</li><li>From the excitation table fill the FF inputs (unused states = don't cares).</li><li>Simplify each input with a K-map, draw the circuit.</li><li>Check unused states go back into the sequence (<b>self-starting</b>), else lock-out.</li></ol><div class="res">FF inputs = f(present state)</div></div>
+<table class="keep t"><tr><th>Ripple (asynchronous)</th><th>Synchronous</th></tr>
+<tr><td>clocks in a chain</td><td>common clock</td></tr><tr><td>slow: delay n·t<sub>pd</sub></td><td>fast: delay t<sub>pd</sub> + gate</td></tr>
+<tr><td>simple, fewer gates</td><td>more gates</td></tr><tr><td>decoding glitches</td><td>glitch-free decoding</td></tr><tr><td>any sequence hard</td><td>any sequence easy</td></tr></table>
+
+<h2>7.5 Ring &amp; Johnson counters</h2>
+<div class="fig" data-fig="counters"></div>
+<table class="keep t"><tr><th></th><th>Ring counter</th><th>Johnson (twisted ring)</th></tr>
+<tr><td>Feedback</td><td>Q of last FF → D of first</td><td>{{Q}} of last FF → D of first</td></tr>
+<tr><td>States with n FFs</td><td><mark class="p">n</mark></td><td><mark class="p">2n</mark></td></tr>
+<tr><td>Unused states</td><td>2<sup>n</sup> − n</td><td>2<sup>n</sup> − 2n</td></tr>
+<tr><td>Start</td><td>must be preset to 1000</td><td>starts from 0000 (clear)</td></tr>
+<tr><td>Decoding</td><td>none needed (one-hot, self-decoding)</td><td>one 2-input AND per state</td></tr>
+<tr><td>Output frequency</td><td>f/n</td><td>f/2n, 50 % duty square wave</td></tr></table>
+<p class="rem"><b>Remember:</b> Johnson counter = switch-tail / Möbius counter. Both are shift registers with feedback (synchronous). Lock-out: a counter that falls into an unused state and cycles there forever.</p>
+<p class="tip"><b>Exam tip:</b> a <b>linear feedback shift register</b> (LFSR, XOR feedback) with n FFs gives a maximum sequence of <mark>2<sup>n</sup> − 1</mark> states (all-zero excluded) — pseudo-random sequence generator.</p>
+
+<h2>7.6 Counter ICs</h2>
+<table class="keep t"><tr><th>IC</th><th>Function</th></tr>
+<tr><td>7490</td><td>decade (MOD-10 = MOD-2 × MOD-5) ripple counter</td></tr>
+<tr><td>7492</td><td>divide-by-12 (MOD-2 × MOD-6)</td></tr>
+<tr><td>7493</td><td>4-bit binary (MOD-2 × MOD-8 = MOD-16)</td></tr>
+<tr><td>74160 / 74161</td><td>synchronous decade / 4-bit binary (async clear)</td></tr>
+<tr><td>74162 / 74163</td><td>synchronous decade / 4-bit binary (sync clear)</td></tr>
+<tr><td>74190 / 74191</td><td>synchronous up/down decade / binary</td></tr>
+<tr><td>74192 / 74193</td><td>synchronous up/down decade / binary (dual clock)</td></tr></table>
+
+<!-- ============================== CHAPTER 8 ============================== -->
+<section class="chap" data-head="8 · Finite State Machines">
+  <div class="cn">8</div><h1>Finite State Machines</h1>
+  <p class="lead">Moore and Mealy machines, state diagrams, sequence detectors and the design steps of a synchronous sequential circuit.</p>
+  <div class="fig" data-fig="fsm"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Moore machine</li><li>Mealy machine</li><li>Comparison</li><li>State diagram &amp; table</li><li>Sequence detector</li><li>Design steps</li></ol></div>
+  <p class="wt">★ Often asked: Moore vs Mealy, number of states / flip-flops for a sequence detector.</p>
+</section>
+
+<h2>8.1 Moore vs Mealy</h2>
+<table class="keep t"><tr><th></th><th>Moore</th><th>Mealy</th></tr>
+<tr><td>Output depends on</td><td>present <b>state only</b></td><td>present state <b>and present input</b></td></tr>
+<tr><td>Output shown</td><td>inside the state circle</td><td>on the transition arrow (input / output)</td></tr>
+<tr><td>Number of states</td><td>more (often one extra)</td><td><mark>fewer</mark></td></tr>
+<tr><td>Response</td><td>one clock later; synchronous, glitch-free</td><td>immediate (same clock); can glitch with the input</td></tr>
+<tr><td>Output changes</td><td>only at clock edges</td><td>whenever the input changes</td></tr></table>
+<p class="rem"><b>Remember:</b> every Mealy machine has an equivalent Moore machine and vice versa. A counter is a Moore machine with no inputs.</p>
+
+<h2>8.2 Sequence detectors</h2>
+<ul><li>To detect an n-bit sequence: Mealy needs <mark class="p">n</mark> states, Moore needs <mark class="p">n + 1</mark> states.</li>
+<li>Flip-flops needed = ⌈log<sub>2</sub>(number of states)⌉. "1011" detector: Mealy 4 states → 2 FFs; Moore 5 states → 3 FFs.</li>
+<li><b>Overlapping</b> detection: the end of one sequence can be the start of the next (fewer resets). Non-overlapping: return to start after each detection.</li></ul>
+<div class="box der"><b class="tag">Method · design a synchronous sequential circuit</b><ol><li>Word statement → state diagram.</li><li>State table; <b>state reduction</b> (merge equivalent states: same outputs and same next states).</li><li>State assignment (binary, Gray or one-hot) → number of FFs.</li><li>Choose FF type; use its excitation table for the FF inputs.</li><li>K-maps for FF inputs and outputs → draw the logic circuit.</li></ol><div class="res">States → FFs → excitation table → K-maps → circuit</div></div>
+<p class="tip"><b>Exam tip:</b> <b>one-hot</b> assignment uses one FF per state (more FFs, simpler logic — popular in FPGAs).</p>
+
+<!-- ============================== CHAPTER 9 ============================== -->
+<section class="chap" data-head="9 · D/A &amp; A/D Converters">
+  <div class="cn">9</div><h1>D/A &amp; A/D Converters, Sample &amp; Hold</h1>
+  <p class="lead">Bridges between the analog world and digital circuits: resolution, weighted-resistor and R-2R DACs, flash, counter, SAR and dual-slope ADCs.</p>
+  <div class="fig" data-fig="dacstair"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>DAC specifications</li><li>Weighted-resistor DAC</li><li>R-2R ladder DAC</li><li>ADC basics &amp; quantization</li><li>Flash ADC</li><li>Counter &amp; tracking</li><li>Successive approximation</li><li>Dual slope; S/H</li></ol></div>
+  <p class="wt">★ Often asked: resolution / step size, fastest &amp; most accurate ADC, conversion times, comparators in flash ADC, R-2R advantage.</p>
+</section>
+
+<h2>9.1 DAC specifications</h2>
+<div class="box f"><b class="tag">Formula · n-bit DAC</b><div class="eq">step size (resolution) = V<sub>FS</sub>/(2<sup>n</sup> − 1) &nbsp;&nbsp; V<sub>o</sub> = step × (decimal value of input)</div><div class="eq">% resolution = 1/(2<sup>n</sup> − 1) × 100 % &nbsp;&nbsp; number of levels = 2<sup>n</sup></div></div>
+<table class="keep t"><tr><th>Term</th><th>Meaning</th></tr>
+<tr><td>Resolution</td><td>smallest change in output = 1 LSB step; improves with more bits</td></tr>
+<tr><td>Accuracy</td><td>difference between actual and ideal output (typically ±½ LSB)</td></tr>
+<tr><td>Settling time</td><td>time for output to settle within ±½ LSB after an input change</td></tr>
+<tr><td>Linearity</td><td>equal steps; error = deviation from a straight line</td></tr>
+<tr><td>Monotonicity</td><td>output never decreases when the input increases</td></tr>
+<tr><td>Offset error</td><td>output not zero for an all-0 input</td></tr></table>
+<p class="tip"><b>Exam tip:</b> 8-bit DAC, 10 V full scale → step = 10/255 ≈ <mark>39.2 mV</mark>; 10-bit → 1/1023 ≈ <mark>0.1 %</mark>. (Some books use 2<sup>n</sup> instead of 2<sup>n</sup> − 1 — check the options.)</p>
+
+<h2>9.2 Weighted-resistor DAC</h2>
+<div class="fig" data-fig="wdac"></div>
+<ul><li>Resistors R, 2R, 4R … 2<sup>n−1</sup>R into an op-amp summer; the <mark>MSB gets the smallest resistor</mark> (R).</li>
+<li>V<sub>o</sub> = −V<sub>R</sub>(R<sub>f</sub>/R)(b<sub>n−1</sub> + b<sub>n−2</sub>/2 + … + b<sub>0</sub>/2<sup>n−1</sup>).</li>
+<li><span class="r">Drawback</span>: needs a <b>wide range</b> of precise resistor values (ratio 2<sup>n−1</sup> : 1) — impractical beyond ~4–6 bits; switches see different currents.</li></ul>
+
+<h2>9.3 R-2R ladder DAC</h2>
+<div class="fig" data-fig="r2r"></div>
+<ul><li>Uses <mark>only two values</mark>, R and 2R → easy to make accurately (thin-film / IC), easy to expand by adding sections. About 2n resistors for n bits.</li>
+<li>Every node sees R<sub>eq</sub> = R looking towards the LSB end; each bit's current halves stage by stage → V<sub>o</sub> ∝ binary weight: V<sub>o</sub> = −V<sub>R</sub>(R<sub>f</sub>/R)(b<sub>n−1</sub>/2 + b<sub>n−2</sub>/4 + … + b<sub>0</sub>/2<sup>n</sup>).</li>
+<li><b>Inverted R-2R</b> (current mode) is faster — the ladder node voltages do not swing. IC <b>DAC0808</b> (8-bit).</li></ul>
+<p class="rem"><b>Remember:</b> R-2R is preferred over weighted-resistor in practice. A DAC's output is a <b>staircase</b>; it is smoothed with a low-pass filter.</p>
+
+<h2>9.4 ADC basics</h2>
+<div class="box f"><b class="tag">Formula · n-bit ADC</b><div class="eq">quantization step Q = V<sub>FS</sub>/2<sup>n</sup> (1 LSB) &nbsp;&nbsp; quantization error = ±½ LSB (rounding)</div><div class="eq">SQNR ≈ 6.02 n + 1.76 dB &nbsp;&nbsp; (each extra bit ≈ 6 dB)</div><div class="eq">sampling: f<sub>s</sub> ≥ 2 f<sub>max</sub> (Nyquist) — else aliasing</div></div>
+<p>Steps: <b>sample → hold → quantize → encode</b>. Quantization error is the only error that even an ideal ADC has; it is reduced only by using more bits.</p>
+
+<h2>9.5 Types of ADC</h2>
+<div class="fig" data-fig="flash"></div>
+<ul><li><b>Flash (parallel / simultaneous)</b>: <mark class="p">2<sup>n</sup> − 1</mark> comparators, 2<sup>n</sup> equal resistors, a priority encoder. Converts in one step → <mark>fastest</mark>; cost and power double for each extra bit. Used for video, radar. 3-bit → 7 comparators; 8-bit → 255.</li>
+<li><b>Counter (digital ramp)</b>: a counter drives a DAC until the DAC output passes V<sub>in</sub>. Conversion time varies: maximum <mark>2<sup>n</sup></mark> clocks (strictly 2<sup>n</sup> − 1), average 2<sup>n−1</sup>. Slow.</li>
+<li><b>Tracking (servo)</b>: up/down counter follows the input continuously — fast for slowly changing inputs.</li>
+<li><b>Successive approximation (SAR)</b>: binary search — tries the MSB first, keeps or clears it, then the next bit. Exactly <mark>n clocks</mark>, conversion time fixed and independent of V<sub>in</sub>. Most popular general-purpose ADC (ADC0804, ADC0808/0809 are SAR types).</li>
+<li><b>Single-slope / dual-slope (integrating)</b>: integrate V<sub>in</sub> for a fixed time T<sub>1</sub>, then integrate −V<sub>ref</sub> back to zero; count the time T<sub>2</sub>.</li></ul>
+<div class="fig" data-fig="adcw"></div>
+<div class="fig" data-fig="dslope"></div>
+<div class="box f"><b class="tag">Formula · dual slope</b><div class="eq">V<sub>in</sub> = V<sub>ref</sub> × T<sub>2</sub>/T<sub>1</sub> &nbsp;&nbsp; (RC and clock drift cancel)</div><div class="eq">conversion time up to about 2<sup>n+1</sup> clocks (T<sub>1</sub> = 2<sup>n</sup> clocks + T<sub>2</sub>)</div></div>
+<ul><li>Dual slope: <mark>most accurate</mark>, excellent noise rejection (choosing T<sub>1</sub> = a multiple of 20 ms rejects 50 Hz hum), but <mark>slowest</mark> → used in <b>digital voltmeters / multimeters</b> (ICL7106/7107).</li></ul>
+<div class="box star"><b class="tag">★ ADC comparison</b><table class="keep t"><tr><th>ADC</th><th>Conversion time</th><th>Remark</th></tr>
+<tr><td>Flash</td><td>1 clock</td><td>fastest, costliest, 2<sup>n</sup> − 1 comparators</td></tr>
+<tr><td>SAR</td><td>n clocks (fixed)</td><td>speed + cost balance, most used</td></tr>
+<tr><td>Counter ramp</td><td>up to 2<sup>n</sup> clocks</td><td>simple, slow, variable</td></tr>
+<tr><td>Dual slope</td><td>~2<sup>n+1</sup> clocks</td><td>slowest, most accurate, DVMs</td></tr></table>Speed: flash > SAR > counter > dual slope. Accuracy / noise immunity: dual slope best.</div>
+
+<h2>9.6 Sample-and-hold (S/H)</h2>
+<div class="fig" data-fig="sh"></div>
+<ul><li>A switch (MOSFET), a <b>hold capacitor</b> and op-amp buffers. In <b>sample</b> mode the switch is closed and C tracks V<sub>in</sub>; in <b>hold</b> mode it is open and C keeps the voltage.</li>
+<li>Needed because the ADC input must stay constant during conversion (especially SAR, where an input change during conversion causes error).</li>
+<li>Capacitor: low leakage, low dielectric absorption — polystyrene, polypropylene, Teflon. IC <b>LF398</b>.</li></ul>
+<table class="keep t"><tr><th>Parameter</th><th>Meaning</th></tr>
+<tr><td>Acquisition time</td><td>time for C to charge to V<sub>in</sub> after switching to sample</td></tr>
+<tr><td>Aperture time</td><td>delay between the hold command and the switch actually opening</td></tr>
+<tr><td>Droop rate</td><td>fall of the held voltage due to leakage (dV/dt = I<sub>leak</sub>/C)</td></tr>
+<tr><td>Feed-through</td><td>input leaking to the output in hold mode</td></tr></table>
+<p class="rem"><b>Remember:</b> a big C droops less but acquires slower; a small C is fast but droops more — trade-off.</p>
+
+<!-- ============================== CHAPTER 10 ============================== -->
+<section class="chap" data-head="10 · Memories &amp; PLDs">
+  <div class="cn">10</div><h1>Semiconductor Memories &amp; PLDs</h1>
+  <p class="lead">RAM and ROM types, memory size and address lines, and programmable logic: PROM, PAL, PLA, CPLD, FPGA.</p>
+  <div class="fig" data-fig="memorg"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Memory terms</li><li>Size &amp; address lines</li><li>SRAM vs DRAM</li><li>ROM family</li><li>Memory expansion</li><li>PROM, PAL, PLA</li><li>CPLD &amp; FPGA</li></ol></div>
+  <p class="wt">★ Often asked: address lines for a capacity, number of chips, SRAM vs DRAM, EPROM erasing, PAL vs PLA.</p>
+</section>
+
+<h2>10.1 Memory size</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">capacity = 2<sup>k</sup> words × n bits &nbsp; (k address lines, n data lines)</div><div class="eq">1 K = 2<sup>10</sup> = 1024 &nbsp;&nbsp; 64 K → 16 lines &nbsp;&nbsp; 1 M → 20 lines</div><div class="eq">chips needed = (total capacity)/(capacity of one chip)</div></div>
+<p class="tip"><b>Exam tip:</b> 4 K × 8 from 1 K × 4 chips → (4 × 8)/(1 × 4) = <mark>8 chips</mark> (2 in parallel for width × 4 rows for depth). A ROM to make m functions of n variables = 2<sup>n</sup> × m.</p>
+<table class="keep t"><tr><th>Term</th><th>Meaning</th></tr>
+<tr><td>Volatile</td><td>loses data when power is off (RAM)</td></tr>
+<tr><td>Non-volatile</td><td>keeps data without power (ROM, flash)</td></tr>
+<tr><td>Access time</td><td>address given → data available</td></tr>
+<tr><td>Cycle time</td><td>minimum time between two accesses (≥ access time)</td></tr>
+<tr><td>Random access</td><td>any location in the same time (RAM, ROM)</td></tr>
+<tr><td>Sequential access</td><td>time depends on position (tape, shift-register memory)</td></tr>
+<tr><td>CAM</td><td>content-addressable (associative) memory — searched by content</td></tr></table>
+
+<h2>10.2 SRAM vs DRAM</h2>
+<table class="keep t"><tr><th></th><th>SRAM (static)</th><th>DRAM (dynamic)</th></tr>
+<tr><td>Cell</td><td>flip-flop, <mark class="p">6 transistors</mark></td><td><mark class="p">1 transistor + 1 capacitor</mark></td></tr>
+<tr><td>Refresh</td><td>not needed</td><td><mark>needed</mark> every few ms (charge leaks)</td></tr>
+<tr><td>Speed</td><td>faster</td><td>slower</td></tr>
+<tr><td>Density / cost per bit</td><td>low density, costly</td><td>high density, cheap</td></tr>
+<tr><td>Power</td><td>more (per bit)</td><td>less, plus refresh power</td></tr>
+<tr><td>Use</td><td><b>cache</b> memory</td><td><b>main</b> memory (SDRAM, DDR)</td></tr></table>
+<p class="rem"><b>Remember:</b> both are volatile. Memory hierarchy: registers → cache → main memory → secondary storage — speed falls, size rises, cost per bit falls.</p>
+
+<h2>10.3 ROM family</h2>
+<table class="keep t"><tr><th>Type</th><th>Programmed by</th><th>Erased by</th></tr>
+<tr><td>Mask ROM</td><td>manufacturer (mask during fabrication)</td><td>cannot</td></tr>
+<tr><td>PROM</td><td>user, once — fuses blown (OTP)</td><td>cannot</td></tr>
+<tr><td>EPROM</td><td>user, electrically</td><td><mark>UV light</mark> through a quartz window, whole chip, ~15–20 min</td></tr>
+<tr><td>EEPROM (E²PROM)</td><td>user, electrically</td><td>electrically, <b>byte by byte</b>, in circuit</td></tr>
+<tr><td>Flash</td><td>electrically</td><td>electrically, in <b>blocks</b> — fast, dense (pen drives, SSD)</td></tr></table>
+<p class="trap"><b>× Trap:</b> EPROM is <b>not</b> erased electrically — that is EEPROM. Flash is a kind of EEPROM erased in blocks. ROM is non-volatile and is read-mostly, but it is <b>also random access</b>.</p>
+
+<h2>10.4 Programmable logic devices</h2>
+<div class="fig" data-fig="pld"></div>
+<table class="keep t"><tr><th>PLD</th><th>AND array</th><th>OR array</th><th>Remark</th></tr>
+<tr><td>PROM</td><td>fixed (full decoder)</td><td>programmable</td><td>all minterms available</td></tr>
+<tr><td>PAL</td><td>programmable</td><td>fixed</td><td>fast, cheap; limited product terms per output</td></tr>
+<tr><td>PLA</td><td>programmable</td><td>programmable</td><td><mark>most flexible</mark>, product terms shared, slower, costlier</td></tr></table>
+<ul><li>PLA size is given as (inputs × product terms × outputs). Minimize the number of <b>distinct product terms</b> (shared among outputs).</li>
+<li><b>GAL</b>: erasable (EEPROM) PAL. <b>CPLD</b>: many PAL-like blocks + programmable interconnect; non-volatile.</li>
+<li><b>FPGA</b>: array of configurable logic blocks (look-up tables, LUT + flip-flop) with programmable routing; configuration usually stored in SRAM → <mark>volatile</mark>, reloaded at power-up. Highest capacity, used for prototyping and DSP.</li></ul>
+
+<!-- ============================== CHAPTER 11 ============================== -->
+<section class="chap" data-head="11 · Logic Families">
+  <div class="cn">11</div><h1>Logic Families</h1>
+  <p class="lead">How gates are built from transistors: RTL, DTL, TTL, ECL, I²L, MOS and CMOS — and the parameters used to compare them.</p>
+  <div class="fig" data-fig="nm"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Fan-in, fan-out</li><li>Noise margin</li><li>Delay, power, FOM</li><li>RTL, DTL, HTL</li><li>TTL &amp; outputs</li><li>ECL, I²L</li><li>NMOS &amp; CMOS</li><li>Comparison; IC scale</li></ol></div>
+  <p class="wt">★ Often asked: fastest family, lowest power, fan-out calculation, noise margin, TTL floating input, CMOS gate structure, wired-AND.</p>
+</section>
+
+<h2>11.1 Characteristics</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">fan-out = min( I<sub>OL</sub>/I<sub>IL</sub> , I<sub>OH</sub>/I<sub>IH</sub> )</div><div class="eq">NM<sub>H</sub> = V<sub>OH(min)</sub> − V<sub>IH(min)</sub> &nbsp;&nbsp; NM<sub>L</sub> = V<sub>IL(max)</sub> − V<sub>OL(max)</sub></div><div class="eq">t<sub>pd</sub> = (t<sub>PLH</sub> + t<sub>PHL</sub>)/2 &nbsp;&nbsp; P<sub>avg</sub> = V<sub>CC</sub>(I<sub>CCH</sub> + I<sub>CCL</sub>)/2</div><div class="eq">figure of merit = speed-power product = t<sub>pd</sub> × P<sub>D</sub> (pJ) — <mark>lower is better</mark></div></div>
+<table class="keep t"><tr><th>Term</th><th>Meaning</th></tr>
+<tr><td>Fan-in</td><td>number of inputs of a gate</td></tr>
+<tr><td>Fan-out</td><td>number of similar gate inputs one output can drive</td></tr>
+<tr><td>Noise margin</td><td>noise voltage the gate tolerates without a false output (NM = smaller of NM<sub>H</sub>, NM<sub>L</sub>)</td></tr>
+<tr><td>Propagation delay</td><td>input change → output change (speed)</td></tr>
+<tr><td>Power dissipation</td><td>power taken from the supply per gate</td></tr></table>
+<p class="tip"><b>Exam tip:</b> standard TTL: I<sub>OL</sub> = 16 mA, I<sub>IL</sub> = 1.6 mA → 10; I<sub>OH</sub> = 400 μA, I<sub>IH</sub> = 40 μA → 10 → <mark>fan-out 10</mark>.</p>
+
+<h2>11.2 Classification</h2>
+<table class="keep t"><tr><th>Group</th><th>Families</th></tr>
+<tr><td>Bipolar, saturated</td><td>RTL, DCTL, DTL, HTL, TTL, I²L</td></tr>
+<tr><td>Bipolar, non-saturated</td><td>Schottky TTL, ECL</td></tr>
+<tr><td>Unipolar (MOS)</td><td>PMOS, NMOS, CMOS</td></tr></table>
+<ul><li><b>RTL</b> (resistor-transistor): basic gate <b>NOR</b>; poor fan-out (~5), poor noise margin, slow.</li>
+<li><b>DCTL</b> (direct-coupled): no resistors; suffers from <mark>current hogging</mark>.</li>
+<li><b>DTL</b> (diode-transistor): basic gate <b>NAND</b>; fan-out ~8; slow.</li>
+<li><b>HTL / HNIL</b> (high-threshold): DTL with zener, V<sub>CC</sub> ≈ 15 V → <mark>best noise immunity</mark>; used in noisy industrial plants.</li>
+<li><b>I²L</b> (integrated injection logic): no resistors, current injector → <mark>highest packing density</mark>, low power; LSI/VLSI bipolar.</li></ul>
+
+<h2>11.3 TTL</h2>
+<div class="fig" data-fig="totem"></div>
+<ul><li>Basic gate: <b>NAND</b>. Input stage: <mark>multi-emitter transistor</mark>. Output stage: <b>totem-pole</b> (active pull-up) → fast switching of load capacitance, low output impedance.</li>
+<li>V<sub>CC</sub> = 5 V ± 0.25 V (5 %). Standard 74xx: t<sub>pd</sub> ≈ 10 ns, P ≈ 10 mW, FOM ≈ 100 pJ, fan-out 10.</li>
+<li>Logic levels: V<sub>OH(min)</sub> 2.4 V, V<sub>OL(max)</sub> 0.4 V, V<sub>IH(min)</sub> 2.0 V, V<sub>IL(max)</sub> 0.8 V → <mark class="p">NM<sub>H</sub> = NM<sub>L</sub> = 0.4 V</mark>.</li>
+<li>An <mark>unconnected (floating) TTL input behaves as logic 1</mark> (but tie unused inputs properly — floating picks up noise).</li>
+<li>Totem-pole outputs must <b>not</b> be wired together. <b>Open-collector</b> outputs (with an external pull-up R) can be tied → <mark>wired-AND</mark>; also drive LEDs, relays. <b>Tri-state</b> outputs (0, 1, high-Z) share a bus.</li></ul>
+<table class="keep t"><tr><th>TTL series</th><th>Feature</th></tr>
+<tr><td>74 (standard)</td><td>10 ns, 10 mW</td></tr>
+<tr><td>74L</td><td>low power (1 mW), slow (33 ns)</td></tr>
+<tr><td>74H</td><td>high speed (6 ns), 22 mW</td></tr>
+<tr><td>74S (Schottky)</td><td>Schottky clamp stops saturation → 3 ns, 19 mW</td></tr>
+<tr><td>74LS</td><td><mark>low-power Schottky</mark>, 9.5 ns, 2 mW — most popular TTL</td></tr>
+<tr><td>74AS / 74ALS / 74F</td><td>advanced Schottky / advanced low-power / fast</td></tr></table>
+
+<h2>11.4 ECL (emitter-coupled logic)</h2>
+<ul><li>Based on a <b>differential amplifier</b>; transistors never saturate (non-saturated, current-mode logic) → <mark>fastest</mark> logic family (t<sub>pd</sub> ≈ 1 ns or less).</li>
+<li>Gives <b>OR and NOR</b> outputs together (complementary outputs). Emitter-follower outputs → high fan-out (~25), outputs can be <mark>wired-OR</mark>.</li>
+<li>Supply V<sub>EE</sub> = −5.2 V (V<sub>CC</sub> = 0). Levels: logic 1 ≈ −0.9 V, logic 0 ≈ −1.75 V.</li>
+<li>Drawbacks: <span class="r">highest power dissipation</span> (~25–50 mW/gate), <span class="r">small noise margin</span> (~0.3 V), needs level shifters to interface TTL.</li></ul>
+
+<h2>11.5 MOS logic</h2>
+<ul><li><b>NMOS</b> is faster than PMOS (electron mobility ≈ 2–3 × hole mobility); NMOS uses a load transistor as pull-up.</li>
+<li>Rule for NMOS pull-down networks: transistors in <b>series</b> → <mark>NAND</mark>; in <b>parallel</b> → <mark>NOR</mark>.</li>
+<li>MOS inputs draw almost no current → very large fan-out (at DC); speed falls as load capacitance grows.</li></ul>
+<div class="fig" data-fig="cmosinv"></div>
+<h3>CMOS (complementary MOS)</h3>
+<ul><li>PMOS pull-up network + NMOS pull-down network; the PMOS network is the <mark>dual</mark> of the NMOS network (series ↔ parallel).</li>
+<li><b>CMOS NAND</b>: PMOS in <b>parallel</b>, NMOS in <b>series</b>. <b>CMOS NOR</b>: PMOS in series, NMOS in parallel. An n-input CMOS gate uses <mark class="p">2n</mark> transistors (inverter = 2).</li>
+<li>In steady state only one network conducts → static power ≈ 0. Power is consumed only while switching:</li></ul>
+<div class="box f"><b class="tag">Formula · CMOS dynamic power</b><div class="eq">P<sub>D</sub> = C<sub>L</sub> × f × V<sub>DD</sub>² &nbsp;&nbsp; (∝ frequency, ∝ V<sub>DD</sub>²)</div></div>
+<ul><li>Supply 3–15 V (4000 series up to 18 V); noise margin ≈ <mark>30–45 % of V<sub>DD</sub></mark> (excellent); switching threshold ≈ V<sub>DD</sub>/2; output swings rail to rail.</li>
+<li>Very large fan-out (~50), lowest power → used in VLSI, watches, calculators, microprocessors.</li>
+<li>Drawbacks: older 4000 series slow; <span class="r">damaged by static charge</span>; unused inputs must <span class="r">never float</span>; latch-up.</li>
+<li>Series: 4000B, 74HC (high-speed CMOS), <b>74HCT</b> (TTL-compatible inputs), 74AC, 74LVC.</li>
+<li><b>Transmission gate</b>: NMOS ∥ PMOS driven by complementary controls → bidirectional analog/digital switch passing both 0 and 1 well (CD4066).</li></ul>
+<div class="fig" data-fig="vtc"></div>
+
+<h2>11.6 Comparison of families</h2>
+<div class="box star"><b class="tag">★ Family comparison (typical values)</b><table class="keep t"><tr><th>Family</th><th>Basic gate</th><th>Fan-out</th><th>t<sub>pd</sub></th><th>Power/gate</th><th>Noise immunity</th></tr>
+<tr><td>RTL</td><td>NOR</td><td>5</td><td>12 ns</td><td>12 mW</td><td>poor</td></tr>
+<tr><td>DTL</td><td>NAND</td><td>8</td><td>30 ns</td><td>8–12 mW</td><td>good</td></tr>
+<tr><td>HTL</td><td>NAND</td><td>10</td><td>90 ns</td><td>55 mW</td><td><b>excellent</b></td></tr>
+<tr><td>TTL</td><td>NAND</td><td>10</td><td>10 ns</td><td>10 mW</td><td>very good</td></tr>
+<tr><td>ECL</td><td>OR / NOR</td><td>25</td><td><b>1–2 ns</b></td><td><b>40–55 mW</b></td><td>poor</td></tr>
+<tr><td>I²L</td><td>NOR (inverter)</td><td>—</td><td>slow</td><td>very low</td><td>poor</td></tr>
+<tr><td>CMOS</td><td>NAND / NOR</td><td><b>50</b></td><td>25–70 ns (4000)</td><td><b>~0.01 mW</b> static</td><td><b>excellent</b></td></tr></table>Fastest → <mark>ECL</mark>. Lowest power → <mark>CMOS</mark>. Best noise immunity → HTL / CMOS. Highest density → I²L / CMOS. Best speed-power product → CMOS/LS-TTL.</div>
+
+<h2>11.7 Scale of integration</h2>
+<table class="keep t"><tr><th>Scale</th><th>Gates per chip</th><th>Example</th></tr>
+<tr><td>SSI</td><td>&lt; 12</td><td>gates, flip-flops (7400)</td></tr>
+<tr><td>MSI</td><td>12 – 99</td><td>MUX, decoder, counter, adder</td></tr>
+<tr><td>LSI</td><td>100 – 9 999</td><td>memories, 8-bit μP</td></tr>
+<tr><td>VLSI</td><td>10 000 – 99 999</td><td>microprocessors, large memories</td></tr>
+<tr><td>ULSI</td><td>≥ 100 000</td><td>modern processors</td></tr></table>
+
+<!-- ============================== CHAPTER 12 ============================== -->
+<section class="chap" data-head="12 · Multivibrators, Schmitt, 555">
+  <div class="cn">12</div><h1>Multivibrators, Schmitt Trigger &amp; 555 Timer</h1>
+  <p class="lead">Circuits that make and clean up pulses: astable, monostable, bistable, the Schmitt trigger and the 555 timer.</p>
+  <div class="fig" data-fig="astable"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Three multivibrators</li><li>Schmitt trigger</li><li>Hysteresis</li><li>555 internals &amp; pins</li><li>555 astable</li><li>555 monostable</li></ol></div>
+  <p class="wt">★ Often asked: stable states, 555 frequency &amp; duty cycle, monostable pulse width, Schmitt hysteresis, applications.</p>
+</section>
+
+<h2>12.1 Multivibrators</h2>
+<table class="keep t"><tr><th>Type</th><th>Stable states</th><th>Output / use</th></tr>
+<tr><td>Astable (free-running)</td><td><mark>0</mark></td><td>square-wave / clock generator; no trigger needed</td></tr>
+<tr><td>Monostable (one-shot)</td><td><mark>1</mark></td><td>one pulse of fixed width per trigger; timer, delay, pulse stretching</td></tr>
+<tr><td>Bistable (flip-flop)</td><td><mark>2</mark></td><td>memory, counters; needs a trigger to change state</td></tr></table>
+<p class="rem"><b>Remember:</b> astable — both couplings capacitive; monostable — one capacitive, one resistive; bistable — both resistive (DC). Schmitt trigger = emitter-coupled bistable. ICs: 74121 (monostable), 74123 (retriggerable monostable).</p>
+
+<h2>12.2 Schmitt trigger</h2>
+<div class="fig" data-fig="schmitt"></div>
+<ul><li>A comparator with <b>positive feedback</b> (regenerative) → two thresholds: upper trip point (UTP) and lower trip point (LTP).</li>
+<li>Output switches HIGH→LOW at UTP when the input rises, and back at LTP when it falls → <mark>hysteresis</mark> stops false switching (chatter) on noisy, slowly varying inputs.</li>
+<li>Uses: <b>squaring</b> a sine or slow wave, noise-immune input, pulse shaping, level detection, relaxation oscillators.</li></ul>
+<div class="box f"><b class="tag">Formula · op-amp inverting Schmitt</b><div class="eq">β = R<sub>2</sub>/(R<sub>1</sub> + R<sub>2</sub>) &nbsp;&nbsp; UTP = +βV<sub>sat</sub> &nbsp;&nbsp; LTP = −βV<sub>sat</sub></div><div class="eq">hysteresis H = UTP − LTP = 2βV<sub>sat</sub></div></div>
+<p class="tip"><b>Exam tip:</b> TTL Schmitt ICs — <b>7414</b> hex Schmitt inverter (UTP ≈ 1.7 V, LTP ≈ 0.9 V, H ≈ 0.8 V), <b>74132</b> Schmitt NAND. Op-amp astable period: T = 2RC ln[(1 + β)/(1 − β)].</p>
+
+<h2>12.3 The 555 timer</h2>
+<ul><li>Inside: <b>three equal 5 kΩ resistors</b> (divider giving ⅓V<sub>CC</sub> and ⅔V<sub>CC</sub>), <b>two comparators</b>, an <b>SR flip-flop</b>, a discharge transistor and an output buffer (sinks/sources ~200 mA). Supply 4.5–15 V (up to 18 V).</li></ul>
+<table class="keep t"><tr><th>Pin</th><th>Name</th><th>Pin</th><th>Name</th></tr>
+<tr><td>1</td><td>Ground</td><td>5</td><td>Control voltage (⅔V<sub>CC</sub>; bypass with 0.01 μF)</td></tr>
+<tr><td>2</td><td>Trigger (&lt; ⅓V<sub>CC</sub> sets output HIGH)</td><td>6</td><td>Threshold (> ⅔V<sub>CC</sub> resets output LOW)</td></tr>
+<tr><td>3</td><td>Output</td><td>7</td><td>Discharge</td></tr>
+<tr><td>4</td><td>Reset (active-low)</td><td>8</td><td>+V<sub>CC</sub></td></tr></table>
+<h3>Astable mode</h3>
+<p>C charges through R<sub>A</sub> + R<sub>B</sub> and discharges through R<sub>B</sub>, swinging between ⅓V<sub>CC</sub> and ⅔V<sub>CC</sub> (figure on the chapter page).</p>
+<div class="box f"><b class="tag">Formula · 555 astable</b><div class="eq">T<sub>H</sub> = 0.693 (R<sub>A</sub> + R<sub>B</sub>) C &nbsp;&nbsp; T<sub>L</sub> = 0.693 R<sub>B</sub> C</div><div class="eq">T = 0.693 (R<sub>A</sub> + 2R<sub>B</sub>) C &nbsp;&nbsp; f = <mark class="p">1.44 / [(R<sub>A</sub> + 2R<sub>B</sub>) C]</mark></div><div class="eq">duty cycle D = (R<sub>A</sub> + R<sub>B</sub>)/(R<sub>A</sub> + 2R<sub>B</sub>) &nbsp; (> 50 %)</div></div>
+<p class="trap"><b>× Trap:</b> the basic astable can never give exactly 50 % duty (T<sub>H</sub> > T<sub>L</sub>). For ≤ 50 % put a <b>diode across R<sub>B</sub></b> (then T<sub>H</sub> = 0.693 R<sub>A</sub>C; R<sub>A</sub> = R<sub>B</sub> gives 50 %).</p>
+<h3>Monostable mode</h3>
+<div class="box f"><b class="tag">Formula · 555 monostable</b><div class="eq">pulse width T = 1.1 R C</div><div class="eq">(C charges from 0 to ⅔V<sub>CC</sub>: T = RC ln 3)</div></div>
+<ul><li>Triggered by a <b>negative-going</b> pulse on pin 2 (below ⅓V<sub>CC</sub>); the trigger pulse must be shorter than T.</li>
+<li>Uses: timers, missing-pulse detector, frequency divider, pulse-width modulation (control pin), debouncing. Astable uses: clock, flasher, tone generator, PPM.</li></ul>
+
+<!-- ============================== FORMULA SHEET ============================== -->
+<section class="chap fs-open" data-head="Formula Sheet">
+  <div class="cn">★</div><h1>Formula Sheet</h1>
+  <p class="lead">The whole subject in a few pages. Read this on the morning of the exam.</p>
+  <div class="fig" data-fig="dcover"></div>
+</section>
+<table class="t fs"><tr><th>Topic</th><th>Must-know</th></tr>
+<tr><td>Numbers</td><td>n digits base r: r<sup>n</sup> values, max r<sup>n</sup> − 1; bits for N = ⌈log<sub>2</sub>(N + 1)⌉; octal 3 bits, hex 4 bits</td></tr>
+<tr><td>Complements</td><td>(r−1)'s = r<sup>n</sup> − 1 − N; r's = r<sup>n</sup> − N; 2's = 1's + 1; end carry discard (r's), end-around (r−1)'s</td></tr>
+<tr><td>Ranges</td><td>unsigned 0…2<sup>n</sup>−1; SM &amp; 1's ±(2<sup>n−1</sup>−1); 2's −2<sup>n−1</sup>…2<sup>n−1</sup>−1 (8 bit −128…127)</td></tr>
+<tr><td>Overflow</td><td>V = C<sub>in(MSB)</sub> ⊕ C<sub>out(MSB)</sub>; only same-sign addition</td></tr>
+<tr><td>Codes</td><td>XS-3 = BCD + 3; BCD add 6 if > 9; Gray G<sub>i</sub> = B<sub>i+1</sub> ⊕ B<sub>i</sub>; Hamming 2<sup>p</sup> ≥ m + p + 1; d<sub>min</sub> = d + 1 detect, 2t + 1 correct</td></tr>
+<tr><td>Gates</td><td>NAND: NOT 1, AND 2, OR 3, NOR 4, XOR 4, XNOR 5; NOR: NOT 1, OR 2, AND 3, NAND 4, XNOR 4, XOR 5; HA 5, FA 9</td></tr>
+<tr><td>Boolean</td><td>A + AB = A; A + {{A}}B = A + B; A + BC = (A + B)(A + C); consensus AB + {{A}}C + BC = AB + {{A}}C; De Morgan</td></tr>
+<tr><td>Counting</td><td>2<sup>2<sup>n</sup></sup> functions; self-dual 2<sup>2<sup>n−1</sup></sup>; Shannon F = AF<sub>1</sub> + {{A}}F<sub>0</sub></td></tr>
+<tr><td>K-map</td><td>Gray order 00 01 11 10; group 2<sup>k</sup> removes k variables; EPI must be used</td></tr>
+<tr><td>Adders</td><td>S = A ⊕ B ⊕ C; C<sub>o</sub> = AB + C(A ⊕ B); D = A ⊕ B ⊕ B<sub>i</sub>; B<sub>o</sub> = {{A}}B + B<sub>i</sub>{{(A ⊕ B)}}</td></tr>
+<tr><td>CLA</td><td>G = AB, P = A ⊕ B, C<sub>i+1</sub> = G<sub>i</sub> + P<sub>i</sub>C<sub>i</sub>; n(n + 1)/2 AND gates; ripple delay n·t<sub>c</sub></td></tr>
+<tr><td>MUX / decoder</td><td>2<sup>n</sup>:1 has n selects; 2<sup>n</sup> − 1 2:1 MUXes; 16:1 from five 4:1; decoder n → 2<sup>n</sup> minterms; comparator 2<sup>2n</sup> combinations</td></tr>
+<tr><td>Flip-flops</td><td>SR Q<sup>+</sup> = S + {{R}}Q; JK J{{Q}} + {{K}}Q; D Q<sup>+</sup> = D; T T ⊕ Q; race-around t<sub>p</sub> > Δt</td></tr>
+<tr><td>Timing</td><td>f<sub>max</sub> = 1/(t<sub>pd</sub> + t<sub>comb</sub> + t<sub>su</sub>); ripple f<sub>max</sub> = 1/(n t<sub>pd</sub> + T<sub>s</sub>)</td></tr>
+<tr><td>Counters</td><td>MOD-N: 2<sup>n</sup> ≥ N; f<sub>out</sub> = f/N; ring n states; Johnson 2n states; LFSR 2<sup>n</sup> − 1</td></tr>
+<tr><td>Registers</td><td>SISO 2n − 1 clocks; SIPO n; PISO 1 + (n − 1); PIPO 1; 74194 universal</td></tr>
+<tr><td>FSM</td><td>Moore out = f(state); Mealy out = f(state, input); detector n-bit: Mealy n, Moore n + 1 states</td></tr>
+<tr><td>DAC</td><td>step = V<sub>FS</sub>/(2<sup>n</sup> − 1); % res = 100/(2<sup>n</sup> − 1); weighted R…2<sup>n−1</sup>R; R-2R two values</td></tr>
+<tr><td>ADC</td><td>flash 2<sup>n</sup> − 1 comparators, 1 step; SAR n clocks; counter ≤ 2<sup>n</sup>; dual slope V<sub>in</sub> = V<sub>ref</sub>T<sub>2</sub>/T<sub>1</sub>; Q = V<sub>FS</sub>/2<sup>n</sup>, ±½ LSB; SQNR 6.02n + 1.76 dB</td></tr>
+<tr><td>Memory</td><td>2<sup>k</sup> × n: k address, n data lines; chips = total/one; SRAM 6T, DRAM 1T1C + refresh</td></tr>
+<tr><td>PLD</td><td>PROM fixed AND/prog. OR; PAL prog. AND/fixed OR; PLA both programmable</td></tr>
+<tr><td>Families</td><td>fan-out min(I<sub>OL</sub>/I<sub>IL</sub>, I<sub>OH</sub>/I<sub>IH</sub>); NM<sub>H</sub> = V<sub>OH</sub> − V<sub>IH</sub>; NM<sub>L</sub> = V<sub>IL</sub> − V<sub>OL</sub>; FOM = t<sub>pd</sub>P<sub>D</sub>; CMOS P = CfV<sup>2</sup></td></tr>
+<tr><td>TTL</td><td>5 V; 2.4/0.4 out, 2.0/0.8 in → NM 0.4 V; fan-out 10; 10 ns, 10 mW; floating input = 1</td></tr>
+<tr><td>Schmitt</td><td>UTP = +βV<sub>sat</sub>, LTP = −βV<sub>sat</sub>, H = 2βV<sub>sat</sub>, β = R<sub>2</sub>/(R<sub>1</sub> + R<sub>2</sub>)</td></tr>
+<tr><td>555</td><td>astable f = 1.44/(R<sub>A</sub> + 2R<sub>B</sub>)C, D = (R<sub>A</sub> + R<sub>B</sub>)/(R<sub>A</sub> + 2R<sub>B</sub>); monostable T = 1.1RC</td></tr></table>
+
+<h2>Last-day checklist</h2>
+<ol class="steps"><li>2's complement 8-bit range −128 … +127; overflow only for same-sign addition.</li><li>Gray: one bit changes; binary → Gray by XOR of neighbours.</li><li>BCD: add 0110 when a digit sum > 9; XS-3 is self-complementing.</li><li>NAND/NOR universal; NAND and NOR are not associative; XOR is a controlled inverter.</li><li>K-map order 00 01 11 10; corners are adjacent; EPIs first.</li><li>FA: S = A ⊕ B ⊕ C, carry = majority; FA = 2 HA + OR; 9 NAND gates.</li><li>MUX: 2<sup>n</sup> inputs, n selects; decoder + enable = DEMUX; priority encoder has valid bit.</li><li>JK: 11 toggles; race-around in level-triggered JK → master-slave / edge trigger.</li><li>Excitation: D = Q<sup>+</sup>, T = Q ⊕ Q<sup>+</sup>.</li><li>Ring n states, Johnson 2n states; ripple counter slow (n·t<sub>pd</sub>), synchronous fast.</li><li>Moore: state only; Mealy: state + input, fewer states.</li><li>Flash fastest (2<sup>n</sup> − 1 comparators); dual slope most accurate (DVM); SAR n clocks.</li><li>SRAM 6T no refresh (cache); DRAM 1T1C refresh (main); EPROM UV erase.</li><li>ECL fastest &amp; most power; CMOS least power, P = CfV²; TTL floating input = 1.</li><li>555: f = 1.44/(R<sub>A</sub> + 2R<sub>B</sub>)C; monostable 1.1RC; Schmitt has hysteresis.</li></ol>
+<p class="tip end"><b>All the best!</b> Now take the <b>Analog and Digital Electronics – Test 1</b> on FreeTestSeries and check yourself.</p>

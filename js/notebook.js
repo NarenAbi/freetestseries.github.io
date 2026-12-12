@@ -173,7 +173,7 @@
     $("book-sub").textContent = `Handwritten-style short notes · ${total} pages${book.edition ? " · " + book.edition : ""}`;
     $("bb-pdf").href = book.dir + book.pdf;
     $("bb-pdf").setAttribute("download", `${meta.subject} – short notes.pdf`);
-    if (meta.status === "ready") $("quick-link").href = "note.html?s=" + encodeURIComponent(slug);
+    if (meta.status === "ready" && meta.quick !== false) $("quick-link").href = "note.html?s=" + encodeURIComponent(slug);
     else $("quick-link").classList.add("hidden");
     let start = 0;
     try { start = Math.max(0, Math.min(total - 1, parseInt(localStorage.getItem(KEY), 10) || 0)); } catch (e) {}

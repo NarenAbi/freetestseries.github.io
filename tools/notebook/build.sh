@@ -1,16 +1,17 @@
 #!/usr/bin/env bash
-# Build the Electrical Circuits notebook PDF and the page images used by the flipbook.
+# Build a notebook PDF and the page images used by the flipbook.
 # Needs: node + playwright (Chromium), poppler-utils (pdftoppm), python3 + Pillow.
-# Usage: tools/notebook/build.sh   (run from the repository root)
+# Usage: tools/notebook/build.sh [slug]   (run from the repository root; slug: circuits | digital-electronics)
 set -euo pipefail
 here=$(cd "$(dirname "$0")" && pwd)
-out=notes/circuits
+slug=${1:-circuits}
+out=notes/$slug
 tmp=$(mktemp -d)
-node "$here/build.js" "$tmp"
+node "$here/build.js" "$tmp" "$slug"
 mkdir -p "$out/pages"
 rm -f "$out"/pages/*.webp
-cp "$tmp/circuits-notes.pdf" "$out/circuits-notes.pdf"
-pdftoppm -r 150 -png "$tmp/circuits-notes.pdf" "$tmp/p"
+cp "$tmp/$slug-notes.pdf" "$out/$slug-notes.pdf"
+pdftoppm -r 150 -png "$tmp/$slug-notes.pdf" "$tmp/p"
 python3 - "$tmp" "$out/pages" <<'PY'
 import sys, glob, os
 from PIL import Image

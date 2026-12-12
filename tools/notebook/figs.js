@@ -1,4 +1,4 @@
-// Hand-drawn figures for the notebook pages (rough.js, fixed seeds so every build looks the same).
+// Hand-drawn figures for the notebook pages (shared helpers + Electrical Circuits figures) (rough.js, fixed seeds so every build looks the same).
 (function () {
   const NS = "http://www.w3.org/2000/svg";
   const INK = { blue: "#1d3d8f", red: "#d63a2f", green: "#13866f", purple: "#7a2fb5", orange: "#e07b00", black: "#2b2b2b", grey: "#8a8f9e", yellow: "#e0a800" };
@@ -222,6 +222,8 @@
       one(235, "band-pass", t => Math.exp(-((t - .5) ** 2) / .02)); one(345, "band-stop", t => 1 - .95 * Math.exp(-((t - .5) ** 2) / .01)); return g.svg; }
   };
   function svgArc(g, cx, cy, r, a1, a2, c) { g.svg.appendChild(g.rc.arc(cx, cy, 2 * r, 2 * r, a1, a2, false, { stroke: INK[c] || c, strokeWidth: 1.5, roughness: .4, seed: seed++ })); }
+  // Other subjects add their figures with NB.add({ name() {...} }) and reuse the same hand-drawn helpers.
+  window.NB = { mk, INK, arc: svgArc, add(o) { Object.assign(FIGS, o); } };
   window.drawFigs = function () {
     document.querySelectorAll("[data-fig]").forEach((el) => {
       const f = FIGS[el.dataset.fig];

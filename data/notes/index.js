@@ -1,5 +1,6 @@
 // Quick revision notes, one entry per subject, shown on notes.html.
 // status: "ready" (notes file exists in data/notes/<slug>.js) or "soon" (card shows "Coming soon").
+// book: the handwritten-style notebook (flipbook + PDF). quick: false = notebook only, no typed quick notes.
 // To publish a subject: add data/notes/<slug>.js, then set status "ready", topics, minutes and updated here.
 window.NOTES_INDEX = [
   { slug: "circuits", subject: "Electrical Circuits", glyph: "Ω", tone: "r", status: "ready",
@@ -15,8 +16,11 @@ window.NOTES_INDEX = [
     summary: "Transformers, DC machines, induction motors and synchronous machines." },
   { slug: "power-systems", subject: "Power Systems", glyph: "kV", tone: "y", status: "soon",
     summary: "Generation, transmission lines, per-unit, load flow, faults, stability and protection." },
-  { slug: "electronics", subject: "Analog and Digital Electronics", glyph: "▷|", tone: "b", status: "soon",
-    summary: "Diodes, BJTs, FETs, op-amps, oscillators, logic gates, combinational and sequential circuits." },
+  { slug: "digital-electronics", subject: "Digital Electronics", glyph: "01", tone: "b", status: "ready", quick: false,
+    summary: "Number systems & codes, gates, Boolean algebra, K-map, adders, MUX, decoders, flip-flops, counters, state machines, ADC/DAC, memories, logic families, 555.", topics: 12, updated: "2026-12-12",
+    book: { dir: "notes/digital-electronics/", pdf: "digital-electronics-notes.pdf", pages: 68, w: 875, h: 1240, edition: "Dec 2026" } },
+  { slug: "electronics", subject: "Analog Electronics", glyph: "▷|", tone: "t", status: "soon",
+    summary: "Diodes, BJTs, FETs, amplifiers, feedback, op-amps and oscillators." },
   { slug: "power-electronics", subject: "Power Electronics and Drives", glyph: "SCR", tone: "t", status: "soon",
     summary: "Power devices, rectifiers, choppers, inverters, AC controllers and motor drives." },
   { slug: "processors", subject: "Digital Processors and Communication", glyph: "μP", tone: "r", status: "soon",

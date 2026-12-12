@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Electrical Circuits – Handwritten Short Notes</title>
+<title>__SUBJECT__ – Handwritten Short Notes</title>
 <style>
 @font-face { font-family: Kalam; src: url(fonts/Kalam-Regular.ttf); font-weight: 400; }
 @font-face { font-family: Kalam; src: url(fonts/Kalam-Bold.ttf); font-weight: 700; }
@@ -67,6 +67,12 @@ mark.p { background: linear-gradient(100deg, rgba(255,105,170,.12), rgba(255,105
 .box.der .tag { color: var(--green); }
 .box.der ol { margin-bottom: 1mm; }
 .box .res { margin-top: 1mm; padding: 1mm 2.5mm; display: inline-block; font-weight: 700; color: var(--green); border: 1.6px solid var(--green); border-radius: var(--sketch); }
+.ov { display: inline-block; border-top: 1.4px solid currentColor; line-height: 1.02; padding-top: .3px; }
+.cols2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; align-items: start; }
+.cols2 > table.t { margin: 0; }
+table.t.tt { width: auto; margin-left: auto; margin-right: auto; }
+table.t.tt td, table.t.tt th { text-align: center; padding: .6mm 2.4mm; }
+table.t.tt td:first-child { color: inherit; }
 .eq { font-size: 14.4px; text-align: center; margin: .9mm 0; font-weight: 700; letter-spacing: .1px; }
 .box .t { margin: 1mm 0 .5mm; }
 .rem, .trap, .tip { padding: 1.6mm 2.6mm 1.6mm 3.2mm; border-left: 4px solid; border-radius: 2px 9px 9px 2px; }
@@ -128,6 +134,7 @@ section.key .box { margin: 4mm 0 3mm; }
 <div id="book"></div>
 <script src="rough.js"></script>
 <script src="figs.js"></script>
+<!--EXTRA-->
 <script>
 (async function () {
   await document.fonts.load("16px Kalam"); await document.fonts.load("bold 16px Kalam"); await document.fonts.load("16px Caveat");
@@ -139,7 +146,7 @@ section.key .box { margin: 4mm 0 3mm; }
   function newPage() {
     count++;
     const p = document.createElement("div"); p.className = "page";
-    p.innerHTML = `<div class="phead"><span>Electrical Circuits · short notes</span><b>${head}</b></div><div class="pbody"></div><div class="pfoot"><span>${count}</span></div>`;
+    p.innerHTML = `<div class="phead"><span>__SUBJECT__ · short notes</span><b>${head}</b></div><div class="pbody"></div><div class="pfoot"><span>${count}</span></div>`;
     book.appendChild(p); body = p.querySelector(".pbody"); return p;
   }
   const over = () => body.scrollHeight > body.clientHeight + 1;
@@ -183,7 +190,7 @@ section.key .box { margin: 4mm 0 3mm; }
     body.appendChild(el);
     if (!over()) continue;
     body.removeChild(el);
-    if (/^(UL|OL|TABLE)$/.test(el.tagName)) { placeSplittable(el); continue; }
+    if (/^(UL|OL|TABLE)$/.test(el.tagName) && !el.classList.contains("keep")) { placeSplittable(el); continue; }
     const carry = [];
     while (body.lastElementChild && /^H[23]$/.test(body.lastElementChild.tagName)) carry.unshift(body.removeChild(body.lastElementChild));
     newPage(); carry.forEach(c => body.appendChild(c)); body.appendChild(el);
