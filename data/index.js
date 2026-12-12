@@ -12,6 +12,15 @@ window.TEST_INDEX = [
     duration: 180
   },
   {
+    id: "tnpsc-ae-ped-08",
+    exam: "TNPSC AE",
+    title: "TNPSC AE Electrical – Power Electronics and Drives Mock Test PED-08",
+    description: "Full-length Power Electronics and Drives subject test: power devices, rectifiers, choppers, inverters, AC controllers, UPS and electric drives, with circuit diagrams and step-by-step solutions. Five options including (E) Answer not known, no negative marking.",
+    questions: 100,
+    marks: 150,
+    duration: 90
+  },
+  {
     id: "tnpsc-ae-ade-07",
     exam: "TNPSC AE",
     title: "TNPSC AE Electrical – Analog and Digital Electronics Mock Test ADE-07",
