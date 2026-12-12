@@ -1,8 +1,8 @@
-// TNPSC AE (Electrical) Mock Test PSY-06: Power Systems. Converted from the author's mock test page.
-(window.TEST_DATA = window.TEST_DATA || {})["tnpsc-ae-psy-06"] = {
- "id": "tnpsc-ae-psy-06",
+// TNPSC AE (Electrical) – Power Systems. Converted from the author's mock test page.
+(window.TEST_DATA = window.TEST_DATA || {})["tnpsc-ae-power-systems-01"] = {
+ "id": "tnpsc-ae-power-systems-01",
  "exam": "TNPSC AE",
- "title": "TNPSC AE Electrical – Power Systems Mock Test PSY-06",
+ "title": "Power Systems – Test 1",
  "duration": 90,
  "negativeFraction": 0,
  "answerNotKnown": true,

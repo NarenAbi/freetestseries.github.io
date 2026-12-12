@@ -1,8 +1,8 @@
-// TNPSC AE (Electrical) Mock Test EEC-01: Electrical Circuits. Converted from the author's mock test page.
-(window.TEST_DATA = window.TEST_DATA || {})["tnpsc-ae-eec-01"] = {
- "id": "tnpsc-ae-eec-01",
+// TNPSC AE (Electrical) – Electrical Circuits. Converted from the author's mock test page.
+(window.TEST_DATA = window.TEST_DATA || {})["tnpsc-ae-circuits-01"] = {
+ "id": "tnpsc-ae-circuits-01",
  "exam": "TNPSC AE",
- "title": "TNPSC AE Electrical – Electrical Circuits Mock Test EEC-01",
+ "title": "Electrical Circuits – Test 1",
  "duration": 90,
  "negativeFraction": 0,
  "answerNotKnown": true,

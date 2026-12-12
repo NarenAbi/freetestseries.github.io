@@ -1,10 +1,14 @@
 (function () {
   const list = document.getElementById("test-list");
+  const fullList = document.getElementById("full-list");
+  const resolve = window.resolveTestId || ((id) => id);
+  const byId = {};
   const history = document.getElementById("history");
   let filter = "all";
 
   // Hero stats from the test index
   const tests = window.TEST_INDEX;
+  tests.forEach((t) => { byId[t.id] = t; });
   const qCount = tests.reduce((t, x) => t + x.questions, 0);
   document.getElementById("hero-stats").innerHTML = [
     [tests.length, "Mock tests"], [qCount, "Questions"], [11, "Subjects"], ["₹0", "Forever"]
@@ -36,7 +40,14 @@
 
   function renderTests() {
     const shown = tests.filter((t) => filter === "all" || t.exam === filter);
-    list.innerHTML = shown.map((t, i) => {
+    fullList.innerHTML = cards(shown.filter((t) => t.category === "full")) || `<p class="muted">No full mock tests yet.</p>`;
+    list.innerHTML = cards(shown.filter((t) => t.category !== "full")) || `<p class="muted">No subject tests yet.</p>`;
+    FX.bindTilt(fullList);
+    FX.bindTilt(list);
+  }
+
+  function cards(shown) {
+    return shown.map((t, i) => {
       const inProgress = Store.progress(t.id);
       const done = attemptsByTest[t.id];
       const gate = t.exam.startsWith("GATE");
@@ -46,7 +57,7 @@
       return `
         <article class="card test-card tilt reveal in" style="--d:${i * 80}ms">
           <div class="tc-top">
-            <span class="exam-tag ${gate ? "gate" : "tnpsc"}">${esc(t.exam)}</span>
+            <span class="exam-tag ${gate ? "gate" : "tnpsc"}">${esc(t.category === "full" ? "Full mock" : (t.subject || t.exam))}</span>
             ${badge}
           </div>
           <h3>${esc(t.title)}</h3>
@@ -58,8 +69,7 @@
           </ul>
           <a class="btn primary block" href="test.html?id=${encodeURIComponent(t.id)}">${inProgress ? "Resume test" : done ? "Take again" : "Start test"} →</a>
         </article>`;
-    }).join("") || `<p class="muted">No tests yet.</p>`;
-    FX.bindTilt(list);
+    }).join("");
   }
 
   async function renderHistory() {
@@ -67,7 +77,8 @@
     const attempts = await Store.attempts();
     attemptsByTest = {};
     attempts.forEach((a) => {
-      const s = attemptsByTest[a.testId] || (attemptsByTest[a.testId] = { best: a.score, count: 0 });
+      const id = resolve(a.testId);
+      const s = attemptsByTest[id] || (attemptsByTest[id] = { best: a.score, count: 0 });
       s.best = Math.max(s.best, a.score); s.count++;
     });
     renderTests();
@@ -89,11 +100,11 @@
         <tbody>
           ${attempts.map((a) => `
             <tr>
-              <td>${esc(a.title)}</td>
+              <td>${esc((byId[resolve(a.testId)] || a).title)}</td>
               <td class="num"><b>${esc(a.score)}</b> / ${esc(a.maxScore)}</td>
               <td class="num">${esc(a.accuracy)}%</td>
               <td class="nowrap">${new Date(a.at).toLocaleDateString()}</td>
-              <td class="nowrap"><a href="test.html?id=${encodeURIComponent(a.testId)}&attempt=${encodeURIComponent(a.at)}">Result &amp; solutions →</a></td>
+              <td class="nowrap"><a href="test.html?id=${encodeURIComponent(resolve(a.testId))}&attempt=${encodeURIComponent(a.at)}">Result &amp; solutions →</a></td>
             </tr>`).join("")}
         </tbody>
       </table></div>`;

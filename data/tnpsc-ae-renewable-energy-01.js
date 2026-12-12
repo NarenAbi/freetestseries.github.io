@@ -1,8 +1,8 @@
-// TNPSC AE (Electrical) Mock Test RES-10: Renewable Energy Sources and Storage Devices. Converted from the author's question paper and solution bank PDFs.
-(window.TEST_DATA = window.TEST_DATA || {})["tnpsc-ae-res-10"] = {
- "id": "tnpsc-ae-res-10",
+// TNPSC AE (Electrical) – Renewable Energy Sources and Storage Devices. Converted from the author's question paper and solution bank PDFs.
+(window.TEST_DATA = window.TEST_DATA || {})["tnpsc-ae-renewable-energy-01"] = {
+ "id": "tnpsc-ae-renewable-energy-01",
  "exam": "TNPSC AE",
- "title": "TNPSC AE Electrical – Renewable Energy Sources and Storage Devices Mock Test RES-10",
+ "title": "Renewable Energy Sources and Storage Devices – Test 1",
  "duration": 90,
  "negativeFraction": 0,
  "answerNotKnown": true,

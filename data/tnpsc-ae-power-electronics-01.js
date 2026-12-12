@@ -1,8 +1,8 @@
-// TNPSC AE (Electrical) Mock Test PED-08: Power Electronics and Drives. Converted from the author's question paper and solution bank PDFs.
-(window.TEST_DATA = window.TEST_DATA || {})["tnpsc-ae-ped-08"] = {
- "id": "tnpsc-ae-ped-08",
+// TNPSC AE (Electrical) – Power Electronics and Drives. Converted from the author's question paper and solution bank PDFs.
+(window.TEST_DATA = window.TEST_DATA || {})["tnpsc-ae-power-electronics-01"] = {
+ "id": "tnpsc-ae-power-electronics-01",
  "exam": "TNPSC AE",
- "title": "TNPSC AE Electrical – Power Electronics and Drives Mock Test PED-08",
+ "title": "Power Electronics and Drives – Test 1",
  "duration": 90,
  "negativeFraction": 0,
  "answerNotKnown": true,

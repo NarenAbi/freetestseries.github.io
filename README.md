@@ -32,7 +32,14 @@ Raise the `?v=` number on the changed files in `index.html` and `test.html` (e.g
    e.g. `data/gate-ee-mock-02.js`.
 2. Change the key on the first line and the `id` to `gate-ee-mock-02` (lowercase letters, numbers and `-` only).
 3. Edit the questions.
-4. Add an entry for it in `data/index.js` (id, exam, title, questions, marks, duration).
+4. Add an entry for it in `data/index.js` (id, exam, category, subject, number, title, questions, marks, duration).
+
+### Naming tests
+- The home page has two groups: **Full Mock Tests** (`category: "full"`, the 3-hour, 200-question papers) and **Subject-wise Tests** (`category: "subject"`).
+- Name each test `<Subject> – Test <n>` with id `tnpsc-ae-<subject-slug>-<nn>`, for example `Electrical Machines – Test 2` → `tnpsc-ae-machines-02`. Full mocks are `Full Mock Test <n>` → `tnpsc-ae-full-mock-<nn>`.
+- Don't use booklet codes (EMC-05 etc.) in titles.
+- If you rename a test, add `"old-id": "new-id"` to `data/aliases.js` so old links and students' saved results keep working.
+- Tests sent as single-page HTML can be converted with `tools/convert-mock-page.py`.
 
 ### Question formats
 ```js

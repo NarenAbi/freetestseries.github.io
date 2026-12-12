@@ -1,8 +1,8 @@
-// TNPSC AE (Electrical) Mock Test DPC-09: Digital Processors and Communication. Converted from the author's question paper and solution bank PDFs.
-(window.TEST_DATA = window.TEST_DATA || {})["tnpsc-ae-dpc-09"] = {
- "id": "tnpsc-ae-dpc-09",
+// TNPSC AE (Electrical) – Digital Processors and Communication. Converted from the author's question paper and solution bank PDFs.
+(window.TEST_DATA = window.TEST_DATA || {})["tnpsc-ae-processors-01"] = {
+ "id": "tnpsc-ae-processors-01",
  "exam": "TNPSC AE",
- "title": "TNPSC AE Electrical – Digital Processors and Communication Mock Test DPC-09",
+ "title": "Digital Processors and Communication – Test 1",
  "duration": 90,
  "negativeFraction": 0,
  "answerNotKnown": true,

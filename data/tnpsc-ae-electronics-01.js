@@ -1,8 +1,8 @@
-// TNPSC AE (Electrical) Mock Test ADE-07: Analog and Digital Electronics. Converted from the author's question paper and solution bank PDFs.
-(window.TEST_DATA = window.TEST_DATA || {})["tnpsc-ae-ade-07"] = {
- "id": "tnpsc-ae-ade-07",
+// TNPSC AE (Electrical) – Analog and Digital Electronics. Converted from the author's question paper and solution bank PDFs.
+(window.TEST_DATA = window.TEST_DATA || {})["tnpsc-ae-electronics-01"] = {
+ "id": "tnpsc-ae-electronics-01",
  "exam": "TNPSC AE",
- "title": "TNPSC AE Electrical – Analog and Digital Electronics Mock Test ADE-07",
+ "title": "Analog and Digital Electronics – Test 1",
  "duration": 90,
  "negativeFraction": 0,
  "answerNotKnown": true,

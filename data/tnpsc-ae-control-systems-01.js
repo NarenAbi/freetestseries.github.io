@@ -1,8 +1,8 @@
-// TNPSC AE (Electrical) Mock Test CSY-04: Control Systems. Converted from the author's mock test page.
-(window.TEST_DATA = window.TEST_DATA || {})["tnpsc-ae-csy-04"] = {
- "id": "tnpsc-ae-csy-04",
+// TNPSC AE (Electrical) – Control Systems. Converted from the author's mock test page.
+(window.TEST_DATA = window.TEST_DATA || {})["tnpsc-ae-control-systems-01"] = {
+ "id": "tnpsc-ae-control-systems-01",
  "exam": "TNPSC AE",
- "title": "TNPSC AE Electrical – Control Systems Mock Test CSY-04",
+ "title": "Control Systems – Test 1",
  "duration": 90,
  "negativeFraction": 0,
  "answerNotKnown": true,

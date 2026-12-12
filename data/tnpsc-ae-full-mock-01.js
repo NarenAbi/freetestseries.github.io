@@ -3,7 +3,7 @@
 (window.TEST_DATA = window.TEST_DATA || {})["tnpsc-ae-full-mock-01"] = {
  "id": "tnpsc-ae-full-mock-01",
  "exam": "TNPSC AE",
- "title": "TNPSC AE Electrical – Full Mock Test 1 (Paper I)",
+ "title": "Full Mock Test 1",
  "duration": 180,
  "negativeFraction": 0,
  "answerNotKnown": true,

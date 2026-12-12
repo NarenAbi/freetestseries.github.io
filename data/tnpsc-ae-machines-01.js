@@ -1,8 +1,8 @@
-// TNPSC AE (Electrical) Mock Test EMC-05: Electrical Machines. Converted from the author's question paper and solution bank PDFs.
-(window.TEST_DATA = window.TEST_DATA || {})["tnpsc-ae-emc-05"] = {
- "id": "tnpsc-ae-emc-05",
+// TNPSC AE (Electrical) – Electrical Machines. Converted from the author's question paper and solution bank PDFs.
+(window.TEST_DATA = window.TEST_DATA || {})["tnpsc-ae-machines-01"] = {
+ "id": "tnpsc-ae-machines-01",
  "exam": "TNPSC AE",
- "title": "TNPSC AE Electrical – Electrical Machines Mock Test EMC-05",
+ "title": "Electrical Machines – Test 1",
  "duration": 90,
  "negativeFraction": 0,
  "answerNotKnown": true,

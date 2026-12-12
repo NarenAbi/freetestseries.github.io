@@ -1,8 +1,8 @@
 // TNPSC AE (Electrical) – Paper I style sample. All MCQ, 1.5 marks each, no negative marking.
-(window.TEST_DATA = window.TEST_DATA || {})["tnpsc-ae-mock-01"] = {
-  id: "tnpsc-ae-mock-01",
+(window.TEST_DATA = window.TEST_DATA || {})["tnpsc-ae-mixed-practice-01"] = {
+  id: "tnpsc-ae-mixed-practice-01",
   exam: "TNPSC AE",
-  title: "TNPSC AE Electrical – Paper I Mini Mock 1",
+  title: "Mixed Practice – Test 1",
   duration: 20,
   negativeFraction: 0,
   instructions: [

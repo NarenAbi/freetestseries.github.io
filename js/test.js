@@ -11,6 +11,20 @@
 
   // ---------- Load test data (works on file:// and any static host) ----------
   if (!/^[a-z0-9-]+$/.test(testId)) return fail("Test not found.");
+  // Tests were renamed to "<subject> – Test <n>": send old addresses to the new one,
+  // carrying over an unfinished attempt saved in this browser.
+  const currentId = window.resolveTestId ? window.resolveTestId(testId) : testId;
+  if (currentId !== testId) {
+    try {
+      Object.keys(localStorage).filter((k) => k.startsWith("ets:progress:") && k.endsWith(":" + testId)).forEach((k) => {
+        const nk = k.slice(0, -testId.length) + currentId;
+        if (localStorage.getItem(nk) === null) localStorage.setItem(nk, localStorage.getItem(k));
+        localStorage.removeItem(k);
+      });
+    } catch (e) { /* storage blocked */ }
+    location.replace("test.html?id=" + encodeURIComponent(currentId) + (attemptAt ? "&attempt=" + encodeURIComponent(attemptAt) : ""));
+    return;
+  }
   // Students must be signed in before they can see a test (when login is set up).
   Auth.requireLogin().then(() => { Store.sync(); loadTest(); });
 
@@ -60,7 +74,7 @@
 
     if (attemptAt) {
       const a = await Store.getAttempt(attemptAt);
-      if (!a || a.testId !== testId) return fail("Attempt not found.");
+      if (!a || window.resolveTestId(a.testId) !== testId) return fail("Attempt not found.");
       return renderResult(evaluate(a.responses), a.timeTaken, false);
     }
     renderInstructions();

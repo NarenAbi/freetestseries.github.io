@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=8">
+  <link rel="stylesheet" href="css/style.css?v=9">
 </head>
 <body class="home">
   <header class="nav" id="nav">
@@ -99,6 +99,9 @@
           <p class="muted">Pick a test and start right away. Your progress is saved if the page closes.</p>
         </div>
         <div class="filters hidden" id="filters"></div>
+        <h3 class="group-head" id="full-mocks">Full Mock Tests <span class="muted">· full syllabus, exam length</span></h3>
+        <div id="full-list" class="test-grid"></div>
+        <h3 class="group-head" id="subject-tests">Subject-wise Tests <span class="muted">· one subject at a time</span></h3>
         <div id="test-list" class="test-grid"></div>
       </div>
     </section>
@@ -160,9 +163,10 @@
   <script src="vendor/firebase/firebase-firestore-compat.js?v=4"></script>
   <script src="js/firebase-config.js?v=5"></script>
   <script src="js/auth.js?v=5"></script>
+  <script src="data/aliases.js?v=1"></script>
   <script src="js/storage.js?v=5"></script>
   <script src="js/fx.js?v=5"></script>
-  <script src="js/home.js?v=5"></script>
+  <script src="js/home.js?v=6"></script>
   <script src="vendor/three.min.js?v=4" defer></script>
   <script src="js/hero3d.js?v=5" defer></script>
 </body>

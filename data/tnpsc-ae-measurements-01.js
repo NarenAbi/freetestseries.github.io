@@ -1,8 +1,8 @@
-// TNPSC AE (Electrical) Mock Test EMI-03: Measurements and Instrumentation. Converted from the author's question paper and solution bank PDFs.
-(window.TEST_DATA = window.TEST_DATA || {})["tnpsc-ae-emi-03"] = {
- "id": "tnpsc-ae-emi-03",
+// TNPSC AE (Electrical) – Measurements and Instrumentation. Converted from the author's question paper and solution bank PDFs.
+(window.TEST_DATA = window.TEST_DATA || {})["tnpsc-ae-measurements-01"] = {
+ "id": "tnpsc-ae-measurements-01",
  "exam": "TNPSC AE",
- "title": "TNPSC AE Electrical – Measurements and Instrumentation Mock Test EMI-03",
+ "title": "Measurements and Instrumentation – Test 1",
  "duration": 90,
  "negativeFraction": 0,
  "answerNotKnown": true,

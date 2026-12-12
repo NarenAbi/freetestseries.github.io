@@ -1,8 +1,8 @@
-// TNPSC AE (Electrical) Mock Test EMF-02: Electric and Magnetic Fields. Converted from the author's mock test page.
-(window.TEST_DATA = window.TEST_DATA || {})["tnpsc-ae-emf-02"] = {
- "id": "tnpsc-ae-emf-02",
+// TNPSC AE (Electrical) – Electric and Magnetic Fields. Converted from the author's mock test page.
+(window.TEST_DATA = window.TEST_DATA || {})["tnpsc-ae-em-fields-01"] = {
+ "id": "tnpsc-ae-em-fields-01",
  "exam": "TNPSC AE",
- "title": "TNPSC AE Electrical – Electric and Magnetic Fields Mock Test EMF-02",
+ "title": "Electric and Magnetic Fields – Test 1",
  "duration": 90,
  "negativeFraction": 0,
  "answerNotKnown": true,
