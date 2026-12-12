@@ -28,7 +28,7 @@ Open `index.html` in a browser. That's it.
 Raise the `?v=` number on the changed files in `index.html` and `test.html` (e.g. `?v=2` → `?v=3`) so visitors' browsers fetch the new version. The test list and test files always load fresh.
 
 ## Add a new test
-1. Copy `data/gate-ee-mock-01.js` (GATE) or `data/tnpsc-ae-mock-01.js` (TNPSC) to a new file,
+1. Copy `data/gate-ee-mock-01.js` (GATE) or `data/tnpsc-ae-mixed-practice-01.js` (TNPSC) to a new file,
    e.g. `data/gate-ee-mock-02.js`.
 2. Change the key on the first line and the `id` to `gate-ee-mock-02` (lowercase letters, numbers and `-` only).
 3. Edit the questions.
