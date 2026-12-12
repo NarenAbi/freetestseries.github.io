@@ -463,3 +463,8 @@ a { color: var(--primary); }
 .explanation table.routh td { border: 1px solid var(--line); padding: .3rem .75rem; white-space: nowrap; }
 .explanation table.routh td:first-child { font-weight: 700; background: var(--grey); }
 .explanation .sol-fig { display: block; max-width: 100%; height: auto; margin: .5rem auto; background: #fff; border-radius: 8px; }
+
+/* Match the following (List I / List II) */
+table.match { border-collapse: collapse; margin: .7rem 0 .2rem; font-size: .95em; min-width: min(100%, 420px); }
+table.match th, table.match td { border: 1px solid var(--line); padding: .4rem .8rem; text-align: left; }
+table.match th { background: var(--grey); font-weight: 700; }
