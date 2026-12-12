@@ -12,6 +12,15 @@ window.TEST_INDEX = [
     duration: 180
   },
   {
+    id: "tnpsc-ae-res-10",
+    exam: "TNPSC AE",
+    title: "TNPSC AE Electrical – Renewable Energy Sources and Storage Devices Mock Test RES-10",
+    description: "Full-length subject test on solar PV, MPPT, wind, biomass, fuel cells, batteries, energy storage and smart grids, with figures and step-by-step solutions. Five options including (E) Answer not known, no negative marking.",
+    questions: 100,
+    marks: 150,
+    duration: 90
+  },
+  {
     id: "tnpsc-ae-dpc-09",
     exam: "TNPSC AE",
     title: "TNPSC AE Electrical – Digital Processors and Communication Mock Test DPC-09",
