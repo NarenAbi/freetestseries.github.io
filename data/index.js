@@ -40,6 +40,18 @@ window.TEST_INDEX = [
     duration: 180
   },
   {
+    id: "tnpsc-ae-full-mock-04",
+    exam: "TNPSC AE",
+    category: "full",
+    subject: "Full Mock",
+    number: 4,
+    title: "Full Mock Test 4",
+    description: "Modelled on the 2025 Code 400 paper (Electronics first, EM Fields last): 200 questions in the same subjects, counts and style, with 31 diagram and graph questions — circuits, K-map, block diagrams, waveforms and machine curves. 3 hours, worked solutions with a Quick recap of related exam points. No negative marking.",
+    questions: 200,
+    marks: 300,
+    duration: 180
+  },
+  {
     id: "tnpsc-ae-circuits-01",
     exam: "TNPSC AE",
     category: "subject",
