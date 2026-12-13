@@ -8,13 +8,11 @@
  "negativeFraction": 0,
  "answerNotKnown": true,
  "instructions": [
-  "A complete 200-question practice paper covering all 11 subjects of the TNPSC AE (Electrical) syllabus — 300 marks, 3 hours.",
-  "Pace yourself — about 50 seconds a question. Answer the ones you know first, mark the rest for review, and come back to them with a fresh mind.",
-  "All questions carry equal marks (1½ each). There is no negative marking, so attempt every question you can.",
-  "Each question has options (A) to (D) and (E) Answer not known. Choose (E) only if you really cannot work it out.",
-  "Use the section tabs or the question palette to move between subjects. The timer keeps running even if you close the page.",
-  "After you submit, every solution is explained step by step with a Quick recap of related points — reading them is like revising the whole syllabus once more."
- ],
+  "This test series is designed strictly as per the TNPSC AE (Electrical) exam syllabus, to give you the actual exam experience.",
+  "200 questions · 300 marks · 3 hours. Each question carries 1½ marks. There is no negative marking.",
+  "Each question has options (A) to (D) and (E) Answer not known.",
+  "Keep calm and be patient. Read each question carefully, understand it, and then give your answer. All the best!"
+],
  "sections": [
   {
    "name": "Electric Circuits",

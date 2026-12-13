@@ -3,17 +3,15 @@
 (window.TEST_DATA = window.TEST_DATA || {})["tnpsc-ae-full-mock-01"] = {
  "id": "tnpsc-ae-full-mock-01",
  "exam": "TNPSC AE",
- "title": "TNPSC AE Electrical – Full Mock Test 1 (Paper I)",
+ "title": "Full Mock Test 1",
  "duration": 180,
  "negativeFraction": 0,
  "answerNotKnown": true,
  "instructions": [
-  "A complete 200-question practice paper covering all 11 subjects of the TNPSC AE (Electrical) syllabus — 300 marks, 3 hours.",
-  "Treat this like the real exam: sit somewhere quiet, keep a pen and rough paper ready, and give it your full three hours. Every paper you finish makes the exam hall feel more familiar.",
-  "All questions carry equal marks (1½ each). There is no negative marking, so attempt every question you can.",
-  "Each question has options (A) to (D) and (E) Answer not known. Choose (E) only if you really cannot work it out.",
-  "Use the section tabs or the question palette to move between subjects. The timer keeps running even if you close the page.",
-  "After you submit, every solution is explained step by step with a Quick recap of related points — reading them is like revising the whole syllabus once more."
+  "This test series is designed strictly as per the TNPSC AE (Electrical) exam syllabus, to give you the actual exam experience.",
+  "200 questions · 300 marks · 3 hours. Each question carries 1½ marks. There is no negative marking.",
+  "Each question has options (A) to (D) and (E) Answer not known.",
+  "Keep calm and be patient. Read each question carefully, understand it, and then give your answer. All the best!"
 ],
  "sections": [
   {

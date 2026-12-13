@@ -10,7 +10,7 @@ window.TEST_INDEX = [
     subject: "Full Mock",
     number: 1,
     title: "Full Mock Test 1",
-    description: "A complete practice paper covering all 11 subjects, with diagram-based questions and section-wise analysis. Sit it like the real exam — every paper you finish builds speed and confidence. 3 hours, no negative marking.",
+    description: "Designed strictly as per the TNPSC AE (Electrical) exam syllabus to give you the actual exam experience. 200 questions · 300 marks · 3 hours · no negative marking. Keep calm, read each question carefully, understand it and answer. All the best!",
     questions: 200,
     marks: 300,
     duration: 180
@@ -22,7 +22,7 @@ window.TEST_INDEX = [
     subject: "Full Mock",
     number: 2,
     title: "Full Mock Test 2",
-    description: "200 questions across all 11 subjects, with diagram questions and worked solutions with exam tips. Every mistake you learn from here is a mark you gain in the exam. 3 hours, no negative marking.",
+    description: "Designed strictly as per the TNPSC AE (Electrical) exam syllabus to give you the actual exam experience. 200 questions · 300 marks · 3 hours · no negative marking. Keep calm, read each question carefully, understand it and answer. All the best!",
     questions: 200,
     marks: 300,
     duration: 180
@@ -34,7 +34,7 @@ window.TEST_INDEX = [
     subject: "Full Mock",
     number: 3,
     title: "Full Mock Test 3",
-    description: "All 11 subjects in one paper, with circuit diagrams, graphs, a signal flow graph and a flowchart. Turn diagram questions into your strongest area. 3 hours, worked solutions with Quick recaps, no negative marking.",
+    description: "Designed strictly as per the TNPSC AE (Electrical) exam syllabus to give you the actual exam experience. 200 questions · 300 marks · 3 hours · no negative marking. Keep calm, read each question carefully, understand it and answer. All the best!",
     questions: 200,
     marks: 300,
     duration: 180
@@ -46,7 +46,7 @@ window.TEST_INDEX = [
     subject: "Full Mock",
     number: 4,
     title: "Full Mock Test 4",
-    description: "A full 200-question paper with 31 diagram and graph questions — circuits, K-maps, block diagrams, waveforms and machine curves. Read carefully, trust your preparation. 3 hours, Quick recap on every solution, no negative marking.",
+    description: "Designed strictly as per the TNPSC AE (Electrical) exam syllabus to give you the actual exam experience. 200 questions · 300 marks · 3 hours · no negative marking. Keep calm, read each question carefully, understand it and answer. All the best!",
     questions: 200,
     marks: 300,
     duration: 180
@@ -58,7 +58,7 @@ window.TEST_INDEX = [
     subject: "Full Mock",
     number: 5,
     title: "Full Mock Test 5",
-    description: "A complete practice paper covering all 11 subjects, with 16 diagram questions and step-by-step solutions. Pace yourself, stay calm, and finish strong. 3 hours, Quick recap on every solution, no negative marking.",
+    description: "Designed strictly as per the TNPSC AE (Electrical) exam syllabus to give you the actual exam experience. 200 questions · 300 marks · 3 hours · no negative marking. Keep calm, read each question carefully, understand it and answer. All the best!",
     questions: 200,
     marks: 300,
     duration: 180
