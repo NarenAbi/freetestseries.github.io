@@ -1,11 +1,12 @@
 // Build a handwritten-style notebook: content file → paginated book → PDF (+ page images via build.sh).
-// Usage: node build.js <outdir> [slug]      slug: circuits (default) | digital-electronics | control-systems
+// Usage: node build.js <outdir> [slug]      slug: circuits (default) | digital-electronics | control-systems | power-electronics
 const { chromium } = require("playwright");
 const fs = require("fs"), path = require("path");
 const SUBJECTS = {
   "circuits": { title: "Electrical Circuits", content: "content.html", figs: [] },
   "digital-electronics": { title: "Digital Electronics", content: "content-digital.html", figs: ["figs-digital.js"] },
-  "control-systems": { title: "Control Systems", content: "content-control.html", figs: ["figs-control.js"] }
+  "control-systems": { title: "Control Systems", content: "content-control.html", figs: ["figs-control.js"] },
+  "power-electronics": { title: "Power Electronics", content: "content-power.html", figs: ["figs-power.js"] }
 };
 (async () => {
   const out = path.resolve(process.argv[2] || "out"); fs.mkdirSync(out, { recursive: true });

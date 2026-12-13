@@ -1,0 +1,874 @@
+<!-- Power Electronics – handwritten-style short notes (theory, formulas, tables, graphs; no worked examples).
+     Same block kinds as content-control.html. -->
+
+<section class="cover" data-head="">
+  <div class="cv-top">TNPSC AE (Electrical) · TANGEDCO · Power Electronics &amp; Drives</div>
+  <h1>Power<br><span>Electronics</span></h1>
+  <div class="cv-sub">Handwritten-style short notes<br>devices · converters · formulas · waveforms · exam traps</div>
+  <div class="fig" data-fig="pcover"></div>
+  <div class="cv-chips"><span class="r">16 chapters</span><span class="g">every formula &amp; table</span><span class="b">waveforms sketched</span></div>
+  <div class="cv-author">Written by RK Sir · Electrical Nest <small>(RK Electrical Grid) with Kumudhini Ma'am (Asst. Prof.)</small></div>
+  <div class="cv-foot">FreeTestSeries · free revision notes · edition Dec 2026</div>
+</section>
+
+<section class="key" data-head="How to read these notes">
+  <h2>How to read these notes</h2>
+  <p>Every colour and box has one fixed meaning. Learn the code once, then your eyes find things fast.</p>
+  <div class="box f"><b class="tag">Formula</b>A result you must <b>memorise</b>. Blue ink, boxed.</div>
+  <div class="box star"><b class="tag">★ Frequently asked</b>Asked again and again in TNPSC / TANGEDCO / GATE papers. Revise these the night before.</div>
+  <div class="box der"><b class="tag">Method</b><ol><li>Numbered steps for a procedure.</li><li>Do it once on paper with a pen.</li></ol><div class="res">Final rule written here.</div></div>
+  <p class="rem"><b>Remember:</b> a short point that clears a common doubt.</p>
+  <p class="trap"><b>× Trap:</b> a mistake students make in the exam hall.</p>
+  <p class="tip"><b>Exam tip:</b> a shortcut that saves time.</p>
+  <p><mark>Yellow</mark> = key words in options. <mark class="g">Green</mark> = conditions. <mark class="p">Pink</mark> = numbers to remember.</p>
+  <h3>The syllabus in one line</h3>
+  <p>Power Electronics &amp; Drives (Code 400): power diode, BJT, MOSFET, IGBT, SCR, TRIAC, GTO — characteristics, triggering, protection, commutation; single- &amp; three-phase rectifiers, dual converters; choppers &amp; SMPS; inverters &amp; PWM; AC voltage controllers, cycloconverters; DC &amp; AC drives; UPS.</p>
+  <p class="tip"><b>Plan:</b> one chapter per sitting → redraw every waveform yourself → take the Power Electronics test → before the exam re-read only the ★ boxes and the formula sheet.</p>
+</section>
+
+<!-- ============================== CHAPTER 1 ============================== -->
+<section class="chap" data-head="1 · Basics of Power Electronics">
+  <div class="cn">1</div><h1>Basics of Power Electronics</h1>
+  <p class="lead">What power electronics does, the four kinds of converters, where they are used, and the yardsticks — average, rms, form factor, power factor, harmonics.</p>
+  <div class="fig" data-fig="convtypes"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>The three C's</li><li>Converter types</li><li>Applications</li><li>Merits &amp; demerits</li><li>Average &amp; rms</li><li>Form &amp; ripple factor</li><li>Power factor</li><li>Harmonics &amp; THD</li><li>Pulse number</li></ol></div>
+  <p class="wt">★ Often asked: name of each converter, average/rms of standard waves, form factor, true power factor = DF × CDF, THD, ripple frequency.</p>
+</section>
+
+<h2>1.1 What is power electronics?</h2>
+<p>Power electronics = <b>power</b> engineering + <b>electronics</b> + <b>control</b>. It uses semiconductor <mark>switches</mark> (ON or OFF, never in between) to <b>control, convert and condition</b> electric power at high efficiency.</p>
+<ul><li>A switch that is ON has almost zero voltage across it; OFF, almost zero current. So switch loss ≈ 0 ⇒ efficiency 95–99 %.</li>
+<li>Power devices are <b>signal devices built for power</b>: a signal diode is ~5 V, mA; a power diode is kV, kA. The difference is a thick, lightly doped <b>n<sup>−</sup> drift layer</b>.</li>
+<li>Started with the mercury-arc rectifier (1900); the modern era began with the <b>SCR (thyristor)</b>, introduced by GE in <mark class="p">1957</mark>, after the transistor (Bell Labs, 1948).</li></ul>
+
+<p class="rem"><b>Notation:</b> V<sub>m</sub> = peak of the ac supply (phase), V<sub>ml</sub> = peak line voltage = √3 V<sub>mp</sub>, V<sub>s</sub> = rms supply, α = firing angle, I<sub>0</sub> = constant (ripple-free) load current, f = supply frequency.</p>
+
+<h2>1.2 Converter types</h2>
+<table class="keep t"><tr><th>Converter</th><th>Conversion</th><th>Examples / uses</th></tr>
+<tr><td><b>Rectifier</b> (diode or phase-controlled)</td><td>fixed AC → DC (fixed / variable)</td><td>battery charger, DC drives, HVDC, electroplating</td></tr>
+<tr><td><b>Inverter</b></td><td>DC → AC (variable V and f)</td><td>UPS, induction-motor drives, solar PV, induction heating</td></tr>
+<tr><td><b>Chopper</b> / SMPS</td><td>fixed DC → variable DC</td><td>EV &amp; traction, metro, SMPS, battery vehicles</td></tr>
+<tr><td><b>AC voltage controller</b></td><td>fixed AC → variable AC, <mark>same f</mark></td><td>fan regulator, light dimmer, heater, soft starter</td></tr>
+<tr><td><b>Cycloconverter</b></td><td>AC (f<sub>1</sub>) → AC (f<sub>2</sub>), <mark>no DC link</mark></td><td>low-speed big drives (cement mill, ship), induction heating</td></tr></table>
+<p class="rem"><b>Remember:</b> a chopper is the <b>DC equivalent of a transformer</b> (steps DC up or down). An inverter working from a rectifier through a DC link is a <b>two-stage</b> frequency changer; a cycloconverter is <b>single-stage</b>.</p>
+
+<h2>1.3 Applications</h2>
+<table class="keep t"><tr><th>Field</th><th>Applications</th></tr>
+<tr><td>Industrial</td><td>motor drives, arc furnaces, welding, induction heating, electroplating, compressors</td></tr>
+<tr><td>Residential</td><td>fan regulators, dimmers, inverter AC/fridge, induction cooker, SMPS in TV/PC</td></tr>
+<tr><td>Commercial</td><td>UPS, lifts, lighting control, battery chargers</td></tr>
+<tr><td>Transport</td><td>electric traction, metro, EVs, trolley buses</td></tr>
+<tr><td>Utility / power system</td><td><b>HVDC</b>, <b>FACTS</b> (SVC, STATCOM), static VAR compensators, solar &amp; wind converters</td></tr>
+<tr><td>Aerospace / telecom</td><td>satellite &amp; aircraft power supplies, telecom rectifiers</td></tr></table>
+
+<h2>1.4 Merits &amp; demerits</h2>
+<table class="keep t"><tr><th>Advantages</th><th>Disadvantages</th></tr>
+<tr><td>High efficiency (low switch loss)</td><td>Generate <mark>harmonics</mark> in supply &amp; load</td></tr>
+<tr><td>No moving parts → long life, low maintenance</td><td>Poor (low) input power factor at large α</td></tr>
+<tr><td>Fast dynamic response</td><td>Low overload capacity — need protection</td></tr>
+<tr><td>Small size, light weight, cheap</td><td>Regeneration of power is difficult</td></tr>
+<tr><td>Precise &amp; flexible control</td><td>Radio-frequency interference (RFI/EMI)</td></tr></table>
+
+<h2>1.5 Average &amp; rms values</h2>
+<div class="box f"><b class="tag">Formula · definitions (period T)</b><div class="eq">average V<sub>av</sub> = (1/T) ∫<sub>T</sub> v dt &nbsp;&nbsp;&nbsp; rms V<sub>rms</sub> = √[(1/T) ∫<sub>T</sub> v² dt]</div><div class="eq">pulse of height A, width τ, period T: V<sub>av</sub> = A τ/T, &nbsp; V<sub>rms</sub> = A √(τ/T)</div></div>
+<table class="keep t tt"><tr><th>Wave (peak V<sub>m</sub>)</th><th>Average</th><th>RMS</th><th>Form factor</th><th>Peak factor</th></tr>
+<tr><td>Sine (full cycle)</td><td>0</td><td>V<sub>m</sub>/√2</td><td>—</td><td>1.414</td></tr>
+<tr><td>Full-wave rectified sine</td><td>2V<sub>m</sub>/π</td><td>V<sub>m</sub>/√2</td><td>1.11</td><td>1.414</td></tr>
+<tr><td>Half-wave rectified sine</td><td>V<sub>m</sub>/π</td><td>V<sub>m</sub>/2</td><td>1.57</td><td>2</td></tr>
+<tr><td>Square wave ±V<sub>m</sub></td><td>0</td><td>V<sub>m</sub></td><td>1</td><td>1</td></tr>
+<tr><td>Triangle / sawtooth</td><td>V<sub>m</sub>/2 (0 to V<sub>m</sub>)</td><td>V<sub>m</sub>/√3</td><td>1.155</td><td>1.732</td></tr></table>
+<div class="box f"><b class="tag">Formula · output quality</b><div class="eq">form factor FF = V<sub>rms</sub>/V<sub>av</sub> &nbsp;&nbsp; ripple factor RF = V<sub>ac</sub>/V<sub>dc</sub> = √(FF² − 1)</div><div class="eq">efficiency η = P<sub>dc</sub>/P<sub>ac</sub> &nbsp;&nbsp; TUF = P<sub>dc</sub>/(VA rating of transformer secondary)</div><div class="eq">crest (peak) factor CF = I<sub>peak</sub>/I<sub>rms</sub></div></div>
+
+<h2>1.6 Power factor &amp; harmonics</h2>
+<p>When the supply current is non-sinusoidal, only the <b>fundamental</b> current carries real power; harmonics only add rms current (heating).</p>
+<div class="box star"><b class="tag">★ True power factor</b><div class="eq">PF = P/S = (V<sub>s</sub> I<sub>s1</sub> cos φ<sub>1</sub>)/(V<sub>s</sub> I<sub>s</sub>) = (I<sub>s1</sub>/I<sub>s</sub>) · cos φ<sub>1</sub></div><div class="eq">PF = CDF × DF &nbsp;&nbsp; (current distortion factor × displacement factor)</div>DF = cos φ<sub>1</sub> (angle between V<sub>s</sub> and the <b>fundamental</b> of I<sub>s</sub>); CDF = I<sub>s1</sub>/I<sub>s</sub> ≤ 1.</div>
+<div class="box f"><b class="tag">Formula · total harmonic distortion</b><div class="eq">THD = √(I<sub>s</sub>² − I<sub>s1</sub>²)/I<sub>s1</sub> = √(1/CDF² − 1)</div><div class="eq">harmonic factor HF<sub>n</sub> = I<sub>sn</sub>/I<sub>s1</sub></div></div>
+<ul><li>Harmonics are caused by <b>non-linear loads</b> (diodes, SCRs, SMPS). Effects: extra heating, motor torque pulsations, telephone interference, resonance with capacitors, low PF, metering error.</li>
+<li>Waves with <mark>half-wave symmetry</mark> (f(t + T/2) = −f(t)) have <b>no even harmonics</b> and no DC.</li>
+<li>Remedies: passive filters (LC, tuned), active filters, multi-pulse converters (12-, 24-pulse), PWM, PF-correction converters.</li></ul>
+
+<h2>1.7 Pulse number &amp; ripple frequency</h2>
+<div class="box f"><b class="tag">Formula · p-pulse converter</b><div class="eq">ripple (output) frequency = p × f &nbsp;&nbsp; lowest output harmonic = p</div><div class="eq">supply-current harmonics: n = kp ± 1 (k = 1, 2, 3, …)</div></div>
+<table class="keep t tt"><tr><th>Converter</th><th>Pulses p</th><th>Ripple f (50 Hz)</th></tr>
+<tr><td>1φ half wave</td><td>1</td><td>50 Hz</td></tr>
+<tr><td>1φ full wave (mid-point, bridge, semi)</td><td>2</td><td>100 Hz</td></tr>
+<tr><td>3φ half wave</td><td>3</td><td>150 Hz</td></tr>
+<tr><td>3φ full bridge, 6-phase</td><td>6</td><td>300 Hz</td></tr>
+<tr><td>3φ semi-converter</td><td>6 (α &lt; 60°), 3 (α ≥ 60°)</td><td>300 / 150 Hz</td></tr>
+<tr><td>12-pulse (two bridges, Y–Δ)</td><td>12</td><td>600 Hz</td></tr></table>
+<p class="tip"><b>Exam tip:</b> 6-pulse supply current has 5, 7, 11, 13 … (6k ± 1); 12-pulse has 11, 13, 23, 25 … (12k ± 1). More pulses ⇒ smaller filter.</p>
+
+<!-- ============================== CHAPTER 2 ============================== -->
+<section class="chap" data-head="2 · Power Diode, BJT, MOSFET, IGBT">
+  <div class="cn">2</div><h1>Power Diode, BJT, MOSFET, IGBT</h1>
+  <p class="lead">The workhorse switches: their structure, characteristics, switching times and a head-to-head comparison.</p>
+  <div class="fig" data-fig="devsym"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Semiconductor basics</li><li>Power diode</li><li>Reverse recovery</li><li>Diode types</li><li>Power BJT</li><li>Power MOSFET</li><li>IGBT</li><li>SIT</li><li>Comparison</li><li>Switch classification</li></ol></div>
+  <p class="wt">★ Often asked: n<sup>−</sup> drift layer, t<sub>rr</sub> &amp; Q<sub>rr</sub>, Schottky diode, MOSFET voltage-controlled &amp; +ve temp. coefficient, IGBT = MOSFET input + BJT output, secondary breakdown.</p>
+</section>
+
+<h2>2.1 Semiconductor basics</h2>
+<ul><li><b>Intrinsic</b>: pure Si/Ge. <b>Extrinsic</b>: doped. <b>n-type</b>: pentavalent donor (P, As, Sb) — electrons majority. <b>p-type</b>: trivalent acceptor (B, Al, Ga, In) — holes majority.</li>
+<li>A p-n junction has a <b>depletion layer</b> (no free charges) with barrier ≈ <mark class="p">0.7 V (Si)</mark>, 0.3 V (Ge). Forward bias narrows it, reverse bias widens it.</li>
+<li><b>Lightly doped</b> side ⇒ wide depletion ⇒ <b>high breakdown voltage</b>. That is why power devices have a thick n<sup>−</sup> layer.</li></ul>
+
+<h2>2.2 Power diode</h2>
+<p>Structure: <b>p<sup>+</sup> – n<sup>−</sup> – n<sup>+</sup></b> (3 layers, 2 terminals). The n<sup>−</sup> (drift / i) layer absorbs the depletion region in reverse bias; its width sets the breakdown voltage. It also adds <b>ohmic resistance</b>, so on-state drop ≈ 1 V (higher than a signal diode).</p>
+<div class="fig" data-fig="diodeiv"></div>
+<table class="keep t"><tr><th>Signal diode</th><th>Power diode</th></tr>
+<tr><td>2 layers (p-n)</td><td>3 layers p<sup>+</sup>n<sup>−</sup>n<sup>+</sup></td></tr>
+<tr><td>Current rises exponentially after cut-in</td><td>Current rises almost <b>linearly</b> (ohmic n<sup>−</sup> layer)</td></tr>
+<tr><td>Few V, mA–A; drop ≈ 0.7 V</td><td>Up to ~10 kV, 5 kA; drop ≈ 1 V</td></tr>
+<tr><td>t<sub>rr</sub> ≈ ns, high frequency</td><td>t<sub>rr</sub> ≈ µs, power frequency</td></tr></table>
+
+<h2>2.3 Reverse recovery</h2>
+<p>When a conducting diode is reversed, stored charge must be removed first, so a <b>reverse current</b> flows for a short time t<sub>rr</sub>.</p>
+<div class="fig" data-fig="revrec"></div>
+<div class="box f"><b class="tag">Formula · reverse recovery</b><div class="eq">t<sub>rr</sub> = t<sub>a</sub> + t<sub>b</sub> &nbsp;&nbsp; Q<sub>rr</sub> ≈ ½ I<sub>rr</sub> t<sub>rr</sub></div><div class="eq">t<sub>rr</sub> = √(2Q<sub>rr</sub> / (di/dt)) &nbsp;&nbsp; I<sub>rr</sub> = √(2Q<sub>rr</sub> · di/dt)</div><div class="eq">softness factor S = t<sub>b</sub>/t<sub>a</sub> (soft recovery S ≈ 1; abrupt S ≪ 1)</div></div>
+<ul><li>t<sub>a</sub>: charge in the depletion region removed; t<sub>b</sub>: charge in the semiconductor layers removed (current decays to 25 % of I<sub>rr</sub>).</li>
+<li>Small S (abrupt) ⇒ large L·di/dt <b>oscillatory overvoltages</b>. I<sub>rr</sub> itself does not depend on S.</li></ul>
+<table class="keep t"><tr><th>Type</th><th>t<sub>rr</sub></th><th>Rating</th><th>Use</th></tr>
+<tr><td>General purpose (rectifier)</td><td>≈ 25 µs</td><td>to 5 kV, several kA</td><td>line-frequency rectifiers</td></tr>
+<tr><td>Fast recovery (Au/Pt doped)</td><td>≤ 5 µs</td><td>to 3 kV, hundreds of A</td><td>choppers, inverters</td></tr>
+<tr><td><b>Schottky</b> (metal–semiconductor)</td><td>ns (no minority charge)</td><td>≤ 100 V, ≤ 300 A; drop ≈ 0.3 V</td><td>SMPS, low-voltage high-frequency</td></tr></table>
+<p class="rem"><b>Remember:</b> Schottky = <b>majority-carrier</b> device: very fast, low drop, but low reverse voltage and higher leakage.</p>
+
+<h2>2.4 Power BJT</h2>
+<ul><li>Structure n<sup>+</sup>p n<sup>−</sup>n<sup>+</sup> (collector drift region). <b>Current controlled</b>: needs continuous base current I<sub>B</sub> ≥ I<sub>C</sub>/β. NPN preferred (electrons are faster).</li>
+<li>As a switch it works in <b>cut-off (OFF)</b> and <b>saturation (ON)</b>; amplifier = active region.</li>
+<li>Low β (5–20) for power BJT ⇒ Darlington pairs used. Suffers from <mark>second breakdown</mark> (local hot spots) and has <b>negative temperature coefficient</b> → difficult to parallel.</li></ul>
+<div class="box f"><b class="tag">Formula · BJT switching</b><div class="eq">t<sub>on</sub> = t<sub>d</sub> + t<sub>r</sub> &nbsp;&nbsp; t<sub>off</sub> = t<sub>s</sub> + t<sub>f</sub> (t<sub>s</sub> = storage time, largest)</div><div class="eq">I<sub>C</sub> = βI<sub>B</sub> = (V<sub>CC</sub> − V<sub>CE</sub>)/R<sub>C</sub> &nbsp;&nbsp; overdrive factor ODF = I<sub>B</sub>/I<sub>BS</sub></div></div>
+
+<h2>2.5 Power MOSFET</h2>
+<ul><li>n-channel <b>enhancement</b> type normally used; terminals G, D, S. <b>Voltage controlled</b> (gate current ≈ 0), very high input impedance, simple gate drive.</li>
+<li><b>Majority-carrier (unipolar)</b> device ⇒ no storage time ⇒ fastest switch (to ~1 MHz). Turns on when V<sub>GS</sub> > V<sub>GS(th)</sub> (2–4 V).</li>
+<li>R<sub>DS(on)</sub> has <mark>positive temperature coefficient</mark> ⇒ easy parallel operation, no thermal runaway, <b>no second breakdown</b>.</li>
+<li>Conduction loss I<sub>D</sub>²R<sub>DS(on)</sub> rises steeply with voltage rating ⇒ used for low voltage (≤ ~500 V), high frequency (SMPS).</li>
+<li>Has an inherent <b>body diode</b> (anti-parallel) — useful in inverters.</li>
+<li>Output characteristic regions: <b>ohmic</b> (closed switch), saturation/active, cut-off (open switch).</li></ul>
+
+<h2>2.6 IGBT</h2>
+<p>IGBT = <b>MOSFET input + BJT output</b>: insulated gate (voltage drive, high input impedance) with bipolar conduction (low on-state drop). Structure like MOSFET with an extra <b>p<sup>+</sup> injector layer</b> at the collector.</p>
+<ul><li>Terminals: gate, collector, emitter. Turn-on set by V<sub>GE</sub>; no second breakdown; positive temp. coefficient at high current.</li>
+<li>Turn-off has a <b>current tail</b> (minority carriers): t<sub>off</sub> = t<sub>df</sub> + t<sub>f1</sub> + t<sub>f2</sub>. Parasitic <b>latch-up</b> (inner pnpn thyristor) must be avoided by design and current limits.</li>
+<li>Ratings to ~6.5 kV, 3 kA; frequency up to ~20–50 kHz — the most used switch for drives, UPS, EV inverters.</li></ul>
+
+<h2>2.7 SIT (static induction transistor)</h2>
+<p>n<sup>+</sup>n<sup>−</sup>n device with buried p<sup>+</sup> grid gate; a <b>normally-ON</b> majority-carrier device (like a JFET). High power, high frequency, low noise — used in audio, VHF/UHF and microwave amplifiers. High on-state drop limits its use in converters.</p>
+
+<h2>2.8 Comparison of switches</h2>
+<table class="keep t"><tr><th>Feature</th><th>BJT</th><th>MOSFET</th><th>IGBT</th></tr>
+<tr><td>Control</td><td>current</td><td>voltage</td><td>voltage</td></tr>
+<tr><td>Carriers</td><td>bipolar</td><td>unipolar</td><td>bipolar</td></tr>
+<tr><td>Input impedance</td><td>low</td><td>very high</td><td>high</td></tr>
+<tr><td>On-state drop / loss</td><td>low</td><td>high at high V</td><td>low</td></tr>
+<tr><td>Switching speed</td><td>slow (10 kHz)</td><td>fastest (100 kHz–1 MHz)</td><td>medium (20–50 kHz)</td></tr>
+<tr><td>Temp. coefficient</td><td>negative</td><td>positive</td><td>positive (high I)</td></tr>
+<tr><td>Secondary breakdown</td><td>yes</td><td>no</td><td>no</td></tr>
+<tr><td>Paralleling</td><td>difficult</td><td>easy</td><td>easy</td></tr>
+<tr><td>Gate drive</td><td>complex, continuous I<sub>B</sub></td><td>simple</td><td>simple</td></tr></table>
+
+<h2>2.9 Classifying switches</h2>
+<table class="keep t"><tr><th>Basis</th><th>Type</th><th>Examples</th></tr>
+<tr><td>Control</td><td>uncontrolled</td><td>diode</td></tr>
+<tr><td></td><td>semi-controlled (ON only)</td><td>SCR, TRIAC</td></tr>
+<tr><td></td><td>fully controlled (ON and OFF)</td><td>BJT, MOSFET, IGBT, GTO, MCT</td></tr>
+<tr><td>Current direction</td><td>unidirectional</td><td>diode, SCR, GTO, BJT, IGBT</td></tr>
+<tr><td></td><td>bidirectional</td><td>TRIAC, RCT, MOSFET with body diode</td></tr>
+<tr><td>Voltage blocking</td><td>unipolar (one polarity)</td><td>diode, BJT, MOSFET, RCT</td></tr>
+<tr><td></td><td>bipolar (both polarities)</td><td>SCR, TRIAC, symmetrical GTO</td></tr></table>
+<div class="fig" data-fig="swquad"></div>
+<p class="rem"><b>Remember:</b> a <b>4-quadrant switch</b> (TRIAC, or two SCRs anti-parallel, or two IGBTs + two diodes) is bidirectional <b>and</b> bilateral — needed for AC controllers and matrix/cyclo converters.</p>
+
+<!-- ============================== CHAPTER 3 ============================== -->
+<section class="chap" data-head="3 · SCR (Thyristor)">
+  <div class="cn">3</div><h1>SCR (Thyristor)</h1>
+  <p class="lead">Silicon controlled rectifier: four layers, three junctions, three terminals — the heart of phase-controlled converters.</p>
+  <div class="fig" data-fig="scrlayers"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Structure</li><li>Modes of operation</li><li>Static V–I characteristic</li><li>Latching &amp; holding current</li><li>Turn-on methods</li><li>Switching (turn-on)</li><li>Turn-off, t<sub>q</sub> &amp; t<sub>c</sub></li><li>Gate characteristic</li><li>Two-transistor model</li></ol></div>
+  <p class="wt">★ Often asked: J<sub>2</sub> reverse biased in forward blocking, I<sub>L</sub> > I<sub>H</sub>, gate triggering, dv/dt turn-on, t<sub>c</sub> > t<sub>q</sub>, two-transistor condition α<sub>1</sub> + α<sub>2</sub> = 1.</p>
+</section>
+
+<h2>3.1 Structure</h2>
+<ul><li>p-n-p-n, junctions J<sub>1</sub>, J<sub>2</sub>, J<sub>3</sub>; terminals <b>anode (A)</b>, <b>cathode (K)</b>, <b>gate (G)</b> taken from the p-layer near the cathode.</li>
+<li>Silicon is used (low leakage, high temperature); acts like a rectifier that conducts only after a gate signal ⇒ "silicon <b>controlled</b> rectifier".</li>
+<li><b>Unidirectional</b> (current A → K only), <b>bilateral blocking</b> (blocks forward and reverse voltage), <b>semi-controlled</b> (gate can turn it ON but not OFF).</li>
+<li>Ratings available up to about <mark class="p">10 kV, 3–5 kA</mark>; the device with the highest power rating.</li></ul>
+
+<h2>3.2 Modes &amp; static V–I characteristic</h2>
+<table class="keep t"><tr><th>Mode</th><th>Bias</th><th>Junctions</th><th>State</th></tr>
+<tr><td>Reverse blocking</td><td>K +ve w.r.t. A</td><td>J<sub>1</sub>, J<sub>3</sub> reverse; J<sub>2</sub> forward</td><td>OFF, small reverse leakage</td></tr>
+<tr><td>Forward blocking</td><td>A +ve, no gate</td><td>J<sub>1</sub>, J<sub>3</sub> forward; <mark>J<sub>2</sub> reverse</mark></td><td>OFF, small forward leakage</td></tr>
+<tr><td>Forward conduction</td><td>A +ve, after triggering</td><td>all forward</td><td>ON, drop 1–2 V</td></tr></table>
+<div class="fig" data-fig="scriv"></div>
+<ul><li>V<sub>BO</sub> = forward break-over voltage; V<sub>BR</sub> = reverse breakdown voltage. Larger gate current ⇒ <b>lower V<sub>BO</sub></b>.</li>
+<li><b>Latching current I<sub>L</sub></b>: minimum anode current needed <b>just after triggering</b> (while the gate pulse is removed) to keep the SCR ON.</li>
+<li><b>Holding current I<sub>H</sub></b>: minimum anode current below which a conducting SCR turns OFF.</li></ul>
+<div class="box star"><b class="tag">★ Latching vs holding</b><mark class="p">I<sub>L</sub> ≈ 2–3 × I<sub>H</sub></mark> (I<sub>L</sub> > I<sub>H</sub>). The gate pulse must last until i<sub>A</sub> rises above I<sub>L</sub>; in an RL circuit i = (V/R)(1 − e<sup>−Rt/L</sup>) — solve i = I<sub>L</sub> for the minimum pulse width.</div>
+
+<h2>3.3 Turn-on (triggering) methods</h2>
+<table class="keep t"><tr><th>Method</th><th>How</th><th>Remark</th></tr>
+<tr><td><b>Gate triggering</b></td><td>+ve gate–cathode pulse; injects carriers into the inner p layer</td><td>most common, reliable, controlled instant</td></tr>
+<tr><td>Forward voltage</td><td>raise V<sub>AK</sub> above V<sub>BO</sub>; J<sub>2</sub> avalanches</td><td>destructive, never used</td></tr>
+<tr><td><b>dv/dt</b> triggering</td><td>fast rising V<sub>AK</sub>: i = C<sub>j</sub> dv/dt through J<sub>2</sub> capacitance</td><td>unwanted (false) turn-on → snubber</td></tr>
+<tr><td>Thermal</td><td>high temperature raises leakage</td><td>unwanted</td></tr>
+<tr><td>Light (LASCR)</td><td>photons create e–h pairs in J<sub>2</sub></td><td>HVDC valves, isolation</td></tr></table>
+
+<h2>3.4 Switching characteristics</h2>
+<div class="fig" data-fig="scrsw"></div>
+<ul><li><b>Delay time t<sub>d</sub></b>: from 0.9 I<sub>g</sub> to 0.1 I<sub>A</sub> (V<sub>A</sub> falls to 0.9 V<sub>a</sub>). Reduced by a large, steep gate current.</li>
+<li><b>Rise time t<sub>r</sub></b>: I<sub>A</sub> from 10 % to 90 % — largest turn-on loss here.</li>
+<li><b>Spread time t<sub>p</sub></b>: 90 % to 100 %, conduction spreads over the whole cathode. t<sub>on</sub> ≈ 1–4 µs.</li></ul>
+<div class="box star"><b class="tag">★ Turn-off time vs circuit turn-off time</b><div class="eq">t<sub>q</sub> = t<sub>rr</sub> + t<sub>gr</sub> &nbsp;&nbsp; (device property)</div><div class="eq">t<sub>c</sub> = time the circuit keeps the SCR reverse biased &nbsp;&nbsp; need <mark class="g">t<sub>c</sub> > t<sub>q</sub></mark></div>t<sub>rr</sub>: end junctions J<sub>1</sub>, J<sub>3</sub> recover; t<sub>gr</sub> (gate recovery): charge at J<sub>2</sub> decays by recombination. If t<sub>c</sub> &lt; t<sub>q</sub> → <b>commutation failure</b>.</div>
+<p class="rem"><b>Remember:</b> t<sub>q</sub> rises with junction temperature, forward current and di/dt at commutation. Converter-grade SCR t<sub>q</sub> ≈ 50–100 µs; inverter-grade 3–50 µs.</p>
+
+<h2>3.5 Gate characteristic</h2>
+<div class="fig" data-fig="gatechar"></div>
+<ul><li>Gate circuit: E<sub>s</sub> = V<sub>g</sub> + I<sub>g</sub>R<sub>s</sub> (load line). Safe operating area lies between the <b>min</b> and <b>max</b> V<sub>g</sub>–I<sub>g</sub> curves, below V<sub>g,max</sub>, I<sub>g,max</sub> and the <b>P<sub>g,av</sub></b> hyperbola (V<sub>g</sub>I<sub>g</sub> = constant).</li>
+<li>V<sub>ng</sub> = gate non-trigger voltage — noise below this never fires the SCR.</li>
+<li>For pulse triggering, peak gate power may exceed P<sub>g,av</sub>: P<sub>gm</sub> × duty = P<sub>g,av</sub>, i.e. P<sub>gm</sub> ≤ P<sub>g,av</sub>/(f·T<sub>pulse</sub>).</li>
+<li><b>Do not</b> apply gate signal when the SCR is reverse biased — it raises reverse leakage and losses.</li></ul>
+
+<h2>3.6 Two-transistor model</h2>
+<p>Split the pnpn into a pnp (Q<sub>1</sub>: J<sub>1</sub>J<sub>2</sub>) and an npn (Q<sub>2</sub>: J<sub>2</sub>J<sub>3</sub>); the collector of each drives the base of the other — <b>regenerative</b> feedback.</p>
+<div class="fig" data-fig="twotr"></div>
+<p class="tip"><b>Exam tip:</b> any action that raises α<sub>1</sub> + α<sub>2</sub> towards 1 turns the SCR ON — gate current, temperature, light, high V<sub>AK</sub> or dv/dt. Once latched, the gate loses control.</p>
+
+<!-- ============================== CHAPTER 4 ============================== -->
+<section class="chap" data-head="4 · SCR Ratings, Protection &amp; Strings">
+  <div class="cn">4</div><h1>SCR Ratings, Protection &amp; Strings</h1>
+  <p class="lead">Keeping the SCR alive: ratings, di/dt and dv/dt protection, over-voltage and over-current protection, cooling, and series/parallel strings.</p>
+  <div class="fig" data-fig="snubber"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Ratings</li><li>di/dt protection</li><li>dv/dt &amp; snubber</li><li>Over-voltage</li><li>Over-current</li><li>Gate protection</li><li>Heating &amp; cooling</li><li>Series strings</li><li>Parallel strings</li><li>String efficiency</li></ol></div>
+  <p class="wt">★ Often asked: series L for di/dt, RC snubber for dv/dt, fuse I²t, string efficiency &amp; derating factor, static equalising resistor R, dynamic equalising C.</p>
+</section>
+
+<h2>4.1 Ratings</h2>
+<table class="keep t"><tr><th>Rating</th><th>Meaning</th></tr>
+<tr><td>V<sub>DRM</sub> / V<sub>RRM</sub></td><td>peak repetitive forward / reverse blocking voltage</td></tr>
+<tr><td>V<sub>DSM</sub> / V<sub>RSM</sub></td><td>non-repetitive (surge) peak voltages</td></tr>
+<tr><td>I<sub>T(av)</sub>, I<sub>T(rms)</sub></td><td>average / rms on-state current (depends on conduction angle)</td></tr>
+<tr><td>I<sub>TSM</sub></td><td>one-cycle surge current</td></tr>
+<tr><td>I²t</td><td>for fuse co-ordination: fuse I²t must be <b>less</b> than SCR I²t</td></tr>
+<tr><td>di/dt, dv/dt</td><td>max rate of rise of anode current / forward voltage</td></tr>
+<tr><td>Voltage safety factor</td><td>V<sub>f</sub> = peak repetitive voltage / √2 × rms working voltage ≈ 2–2.7</td></tr></table>
+
+<h2>4.2 Protection</h2>
+<table class="keep t"><tr><th>Danger</th><th>Cause</th><th>Protection</th></tr>
+<tr><td><b>High di/dt</b></td><td>current rises faster than conduction spreads → hot spots</td><td><mark>series inductor</mark> L: di/dt = V/L</td></tr>
+<tr><td><b>High dv/dt</b></td><td>false turn-on through C<sub>j</sub></td><td><mark>RC snubber</mark> across the SCR</td></tr>
+<tr><td>Over-voltage (internal)</td><td>L·di/dt at turn-off (reverse recovery)</td><td>snubber, varistor</td></tr>
+<tr><td>Over-voltage (external)</td><td>lightning, switching surges</td><td>MOV / selenium / non-linear resistor (voltage clamp), surge arrester</td></tr>
+<tr><td>Over-current</td><td>faults, short circuit, surge</td><td>fast-acting current-limiting fuse (FACLF), circuit breaker, crowbar</td></tr>
+<tr><td>Gate over-voltage / noise</td><td>spurious signals</td><td>zener across gate, series R<sub>g</sub>, shunt C, shielded leads, pulse transformer</td></tr></table>
+<div class="box f"><b class="tag">Formula · snubber (series RLC with source V<sub>s</sub>)</b><div class="eq">C<sub>s</sub> charges through the load: τ = R<sub>L</sub>C<sub>s</sub>, &nbsp; (dv/dt)<sub>max</sub> ≈ 0.632 V<sub>m</sub>/(R<sub>L</sub>C<sub>s</sub>)</div><div class="eq">R<sub>s</sub> limits the capacitor discharge current at turn-on: I = V<sub>s</sub>/R<sub>s</sub></div><div class="eq">for damping ratio ζ: R<sub>s</sub> = 2ζ √(L/C<sub>s</sub>) (ζ ≈ 0.5–1)</div></div>
+<p class="rem"><b>Remember:</b> the snubber capacitor <b>slows</b> the voltage rise; the snubber resistor <b>limits</b> the capacitor discharge current through the SCR when it turns ON. A diode across R<sub>s</sub> (polarised snubber) gives better dv/dt action.</p>
+
+<h2>4.3 Heating &amp; cooling</h2>
+<p>Losses: forward conduction (largest at power frequency), switching (large at high frequency), gate, leakage. The heat flows junction → case → heat sink → ambient.</p>
+<div class="box f"><b class="tag">Formula · thermal circuit (electrical analogy)</b><div class="eq">T<sub>J</sub> − T<sub>A</sub> = P<sub>av</sub> (θ<sub>JC</sub> + θ<sub>CS</sub> + θ<sub>SA</sub>) &nbsp;&nbsp; θ in °C/W</div></div>
+<table class="keep t tt"><tr><th>Thermal</th><th>Electrical</th></tr><tr><td>heat (J)</td><td>charge</td></tr><tr><td>temperature difference</td><td>voltage</td></tr><tr><td>heat flow (W)</td><td>current</td></tr><tr><td>thermal resistance (°C/W)</td><td>resistance</td></tr><tr><td>thermal capacity</td><td>capacitance</td></tr></table>
+<p>Heat sink: <b>aluminium</b> (gives up heat quickly, light, cheap). Cooling methods: natural air, forced air (fan), liquid (oil/water), heat pipe. Lower θ<sub>SA</sub> ⇒ higher allowed P<sub>av</sub>.</p>
+
+<h2>4.4 Series &amp; parallel strings</h2>
+<div class="box f"><b class="tag">Formula · string</b><div class="eq">string efficiency = string rating / (n × rating of one SCR) &nbsp;&nbsp; (&lt; 1)</div><div class="eq">derating factor DRF = 1 − string efficiency</div></div>
+<table class="keep t"><tr><th>Series (high voltage)</th><th>Parallel (high current)</th></tr>
+<tr><td>Unequal blocking characteristics ⇒ unequal voltage sharing</td><td>Unequal forward drop ⇒ unequal current sharing</td></tr>
+<tr><td><b>Static</b> sharing: resistor R across each SCR, R = (nV<sub>bm</sub> − V<sub>s</sub>)/[(n − 1) ΔI<sub>b</sub>]</td><td>Series resistor or (better) <b>mutually coupled reactor</b> (current-sharing reactor)</td></tr>
+<tr><td><b>Dynamic</b> sharing: C across each SCR, C = (n − 1)ΔQ/(nV<sub>bm</sub> − V<sub>s</sub>), with R<sub>c</sub> + diode to limit discharge</td><td>Mount on a common heat sink, keep leads symmetrical</td></tr>
+<tr><td>Fire all SCRs simultaneously (pulse transformer, multiple secondaries)</td><td>Use matched characteristics (same batch)</td></tr></table>
+<p class="trap"><b>× Trap:</b> the static resistor equalises <b>steady-state</b> (blocking) voltage; the capacitor equalises voltage during <b>turn-on/turn-off transients</b>. Both are needed.</p>
+
+<!-- ============================== CHAPTER 5 ============================== -->
+<section class="chap" data-head="5 · Thyristor Family">
+  <div class="cn">5</div><h1>Thyristor Family</h1>
+  <p class="lead">Relatives of the SCR — devices with three or more junctions and two stable states — and what each is used for.</p>
+  <div class="fig" data-fig="triaciv"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Members</li><li>TRIAC</li><li>TRIAC modes</li><li>DIAC</li><li>GTO</li><li>RCT, ASCR</li><li>LASCR</li><li>PUT, SUS, SCS</li><li>SITH, MCT</li><li>Summary table</li></ol></div>
+  <p class="wt">★ Often asked: TRIAC = two SCRs anti-parallel, most sensitive mode I<sup>+</sup>, GTO turned off by −ve gate (turn-off gain), RCT = SCR + anti-parallel diode, LASCR in HVDC, DIAC triggers TRIAC.</p>
+</section>
+
+<h2>5.1 TRIAC</h2>
+<ul><li>Three-terminal, <b>bidirectional</b> AC switch: MT<sub>1</sub>, MT<sub>2</sub>, gate. Equivalent to <mark>two SCRs in anti-parallel</mark> with one gate.</li>
+<li>Can be triggered by <b>positive or negative</b> gate pulse in both half cycles ⇒ 4 triggering modes.</li>
+<li>Used in fan regulators, lamp dimmers, small AC motor control, heaters (low power, 50 Hz).</li></ul>
+<table class="keep t tt"><tr><th>Mode</th><th>MT<sub>2</sub></th><th>Gate</th><th>Sensitivity</th></tr>
+<tr><td>I<sup>+</sup></td><td>+</td><td>+</td><td><mark>most sensitive</mark></td></tr>
+<tr><td>I<sup>−</sup></td><td>+</td><td>−</td><td>less</td></tr>
+<tr><td>III<sup>−</sup></td><td>−</td><td>−</td><td>sensitive (commonly used)</td></tr>
+<tr><td>III<sup>+</sup></td><td>−</td><td>+</td><td>least sensitive, avoid</td></tr></table>
+<table class="keep t"><tr><th>TRIAC — advantages</th><th>TRIAC — limitations</th></tr>
+<tr><td>One device, one heat sink, one fuse instead of two SCRs</td><td>Lower V, I ratings than SCR</td></tr>
+<tr><td>Simple triggering (one gate, either polarity)</td><td><b>Low dv/dt rating</b> — re-triggering trouble with inductive loads</td></tr>
+<tr><td>Bidirectional — ideal for AC</td><td>Long turn-off time ⇒ only power frequency</td></tr></table>
+
+<h2>5.2 DIAC</h2>
+<p>Two-terminal, bidirectional break-over device (no gate). Conducts in either direction when |V| exceeds its break-over voltage (≈ 30 V) and then snaps back. Used to give a <b>sharp trigger pulse to a TRIAC</b> (fan regulators, dimmers).</p>
+
+<h2>5.3 GTO (gate turn-off thyristor)</h2>
+<ul><li>p<sup>+</sup>n p n<sup>+</sup> SCR that can be turned <b>ON by a +ve</b> gate pulse and <b>OFF by a −ve</b> gate pulse ⇒ fully controlled. Highly inter-digitated (multi-cathode) gate; anode shorts in asymmetric types.</li>
+<li><b>Turn-off gain</b> β<sub>off</sub> = I<sub>A</sub>/|I<sub>g,off</sub>| ≈ <mark class="p">3–5</mark> (small) ⇒ large negative gate current needed.</li>
+<li>No commutation circuit ⇒ smaller, lighter, more efficient choppers and inverters. Ratings ~6 kV, 6 kA.</li></ul>
+<table class="keep t"><tr><th>GTO vs SCR — advantages</th><th>GTO vs SCR — disadvantages</th></tr>
+<tr><td>No forced-commutation circuit</td><td>Higher on-state drop and loss</td></tr>
+<tr><td>Faster switching, higher di/dt rating</td><td>Larger gate trigger current, gate-drive loss</td></tr>
+<tr><td>Higher efficiency of converter</td><td>Lower surge current capability, reverse blocking poor (asymmetric)</td></tr></table>
+
+<h2>5.4 Other members</h2>
+<table class="keep t"><tr><th>Device</th><th>Key feature</th><th>Use</th></tr>
+<tr><td><b>RCT</b> (reverse conducting thyristor)</td><td>SCR + built-in anti-parallel diode; <b>no reverse blocking</b></td><td>inverters, choppers</td></tr>
+<tr><td>ASCR (asymmetrical)</td><td>small reverse blocking, fast t<sub>q</sub></td><td>inverters with feedback diode</td></tr>
+<tr><td><b>LASCR</b> (light activated)</td><td>triggered by light (0.8–1.5 µm) through a window; full electrical isolation</td><td><b>HVDC</b>, SVC strings</td></tr>
+<tr><td><b>PUT</b></td><td>pnpn with gate near the <b>anode</b>; η, V<sub>P</sub> programmed by two resistors</td><td>relaxation oscillator, SCR firing</td></tr>
+<tr><td>SUS</td><td>PUT + built-in avalanche (zener) diode; fixed switching voltage ≈ 8 V</td><td>trigger circuits</td></tr>
+<tr><td>SCS</td><td>four terminals: anode gate + cathode gate (turn-off possible)</td><td>counters, logic, low power</td></tr>
+<tr><td>SITH</td><td>static induction thyristor, normally ON, fast</td><td>high frequency</td></tr>
+<tr><td>MCT</td><td>MOS-controlled thyristor: MOS gate turns it ON and OFF</td><td>medium power</td></tr></table>
+
+<!-- ============================== CHAPTER 6 ============================== -->
+<section class="chap" data-head="6 · Firing (Triggering) Circuits">
+  <div class="cn">6</div><h1>Firing (Triggering) Circuits</h1>
+  <p class="lead">Low-power circuits that decide the instant α at which each SCR receives its gate pulse.</p>
+  <div class="fig" data-fig="ujt"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Requirements</li><li>Resistance firing</li><li>RC firing</li><li>UJT</li><li>UJT oscillator</li><li>Synchronised UJT</li><li>Pulse transformer</li><li>Opto-coupler</li><li>DIAC–TRIAC</li></ol></div>
+  <p class="wt">★ Often asked: R firing limited to 90°, RC firing 0–180°, UJT η and T = RC ln[1/(1 − η)], valley current, pulse transformer isolation.</p>
+</section>
+
+<h2>6.1 Requirements of a firing circuit</h2>
+<ul><li>Produce gate pulses of correct <b>amplitude, width and rise time</b> at the desired α, <b>synchronised</b> with the supply.</li>
+<li>Provide <b>electrical isolation</b> between low-voltage control and high-voltage power circuit (pulse transformer or opto-coupler).</li>
+<li>Fire several SCRs in sequence; drive pulse amplifier when gate power is insufficient.</li></ul>
+<table class="keep t"><tr><th>Circuit</th><th>Range of α</th><th>Remarks</th></tr>
+<tr><td><b>Resistance (R)</b></td><td><mark>0 to 90°</mark> only</td><td>simplest, cheapest; α depends on temperature &amp; SCR; firing on the rising half only</td></tr>
+<tr><td><b>RC</b></td><td><mark>0 to 180°</mark></td><td>capacitor delays the gate voltage; high power dissipation in gate circuit</td></tr>
+<tr><td><b>UJT</b> (ramp)</td><td>wide, precise (≈ 0–150°)</td><td>sharp pulses, low gate loss, synchronised, used with feedback</td></tr>
+<tr><td>Digital / microcontroller</td><td>0–180°</td><td>modern converters</td></tr></table>
+<div class="box f"><b class="tag">Formula · R and RC firing</b><div class="eq">R firing: R<sub>1</sub> ≥ V<sub>m</sub>/I<sub>gm</sub>; &nbsp; α = sin<sup>−1</sup>[V<sub>gt</sub>(R<sub>1</sub> + R<sub>2</sub> + R)/(V<sub>m</sub>R)]</div><div class="eq">RC firing: RC ≥ 1.3 T/2 ≈ 4/ω &nbsp;&nbsp; R ≤ (V<sub>s</sub> − V<sub>gt</sub> − V<sub>D</sub>)/I<sub>gt</sub></div></div>
+
+<h2>6.2 UJT (unijunction transistor)</h2>
+<ul><li>Lightly doped n-type bar with bases B<sub>1</sub>, B<sub>2</sub> and a heavily doped p-type emitter E. Inter-base resistance R<sub>BB</sub> = R<sub>B1</sub> + R<sub>B2</sub> (5–10 kΩ).</li>
+<li>Fires when V<sub>E</sub> reaches the <b>peak point</b> V<sub>P</sub>; then R<sub>B1</sub> falls sharply — <b>negative resistance</b> region — until the <b>valley point</b>.</li></ul>
+<div class="box f"><b class="tag">Formula · UJT</b><div class="eq">intrinsic stand-off ratio η = R<sub>B1</sub>/(R<sub>B1</sub> + R<sub>B2</sub>) &nbsp; (<mark class="p">0.51–0.82</mark>)</div><div class="eq">V<sub>P</sub> = ηV<sub>BB</sub> + V<sub>D</sub> &nbsp;&nbsp; (V<sub>D</sub> ≈ 0.7 V)</div><div class="eq">relaxation oscillator: T = RC ln[1/(1 − η)] &nbsp;&nbsp; f = 1/T</div><div class="eq">R range: (V<sub>BB</sub> − V<sub>V</sub>)/I<sub>V</sub> &lt; R &lt; (V<sub>BB</sub> − V<sub>P</sub>)/I<sub>P</sub></div></div>
+<div class="fig" data-fig="ujtwave"></div>
+<p class="rem"><b>Remember:</b> if R is too large, I &lt; I<sub>P</sub> and the UJT never fires; if R is too small, I > I<sub>V</sub> and the UJT never turns OFF (latches). The pulse across R<sub>1</sub> (B<sub>1</sub>) fires the SCR.</p>
+<ul><li><b>Synchronised UJT (ramp) trigger</b>: bridge rectifier + zener clips the supply to V<sub>z</sub> (trapezoid) → capacitor ramp resets every half cycle, so pulses are locked to the supply zero crossings; α varied by R (open-loop ramp control).</li></ul>
+
+<h2>6.3 Pulse transformer &amp; isolation</h2>
+<ul><li>Turns ratio 1:1 or 2:1:1 (two secondaries) — fires two SCRs together and <b>isolates</b> gate from power circuit.</li>
+<li>Low leakage inductance, low inter-winding capacitance, ferrite core. A short (decaying) pulse is preferred: L/R<sub>0</sub> &lt; 10T gives exponentially decaying pulse — less core saturation, smaller transformer, high initial gate current.</li>
+<li><b>Opto-coupler</b> (LED + phototransistor / photo-SCR) gives isolation without magnetics but needs a separate isolated supply.</li>
+<li><b>TRIAC firing</b>: R–C phase-shift network charges C; when v<sub>C</sub> reaches the <b>DIAC</b> break-over voltage, the DIAC fires and discharges C into the TRIAC gate — same α in both half cycles (fan regulator).</li></ul>
+
+<!-- ============================== CHAPTER 7 ============================== -->
+<section class="chap" data-head="7 · Commutation of SCR">
+  <div class="cn">7</div><h1>Commutation of SCR</h1>
+  <p class="lead">Turning OFF a conducting thyristor: bring its current below I<sub>H</sub> and hold reverse voltage for longer than t<sub>q</sub>.</p>
+  <div class="fig" data-fig="commF"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Natural vs forced</li><li>Class A load</li><li>Class B resonant pulse</li><li>Class C complementary</li><li>Class D impulse</li><li>Class E external pulse</li><li>Class F line</li><li>Tank circuit (LC)</li><li>Summary</li></ol></div>
+  <p class="wt">★ Often asked: which class is used where, underdamped load for class A, t<sub>c</sub> = R<sub>1</sub>C ln 2 (class C), t<sub>c</sub> = CV<sub>s</sub>/I<sub>0</sub> (class D), I<sub>p</sub> > I<sub>0</sub> for class B.</p>
+</section>
+
+<h2>7.1 Natural and forced commutation</h2>
+<ul><li><b>Natural (line / class F)</b>: the AC supply itself reverses — current goes to zero and reverse voltage appears every half cycle. Used in rectifiers, AC voltage controllers, step-down cycloconverters.</li>
+<li><b>Forced</b>: in DC circuits current never falls to zero naturally ⇒ an extra L–C circuit (or a reverse voltage/current pulse) is used — choppers, inverters, step-up cycloconverters.</li>
+<li>Forced commutation by applying a reverse <b>voltage</b> (voltage / impulse commutation) or by passing a reverse <b>current</b> pulse (current / resonant commutation).</li></ul>
+
+<h2>7.2 LC tank circuit basics</h2>
+<div class="box f"><b class="tag">Formula · series LC (C initially uncharged, DC V<sub>s</sub>)</b><div class="eq">i(t) = V<sub>s</sub>√(C/L) sin ω<sub>0</sub>t = I<sub>p</sub> sin ω<sub>0</sub>t &nbsp;&nbsp; ω<sub>0</sub> = 1/√(LC)</div><div class="eq">v<sub>C</sub>(t) = V<sub>s</sub>(1 − cos ω<sub>0</sub>t) → reaches <mark>2V<sub>s</sub></mark> at t = π√(LC)</div><div class="eq">C pre-charged to V<sub>s</sub>, discharged through L: v<sub>C</sub> = V<sub>s</sub> cos ω<sub>0</sub>t → reverses to −V<sub>s</sub> in π√(LC)</div></div>
+
+<h2>7.3 The six classes</h2>
+<table class="keep t"><tr><th>Class</th><th>Name</th><th>How it works</th><th>Key formula / use</th></tr>
+<tr><td><b>A</b></td><td>load (self) commutation</td><td>LC in series with load (or C across R) makes the circuit <mark>underdamped</mark>; current rings to zero</td><td>t<sub>c</sub> = π/ω<sub>r</sub>, ω<sub>r</sub> = √(1/LC − R²/4L²); series inverter, high f</td></tr>
+<tr><td><b>B</b></td><td>resonant pulse (current) commutation</td><td>pre-charged C + L + auxiliary SCR send a reverse current pulse through main SCR</td><td>need I<sub>p</sub> = V<sub>s</sub>√(C/L) > I<sub>0</sub>; t<sub>c</sub> = CV<sub>ab</sub>/I<sub>0</sub>; choppers</td></tr>
+<tr><td><b>C</b></td><td>complementary</td><td>firing one SCR turns OFF the other through a capacitor between them</td><td>t<sub>c</sub> = <mark>R C ln 2</mark> (R of the SCR being turned off); parallel inverter</td></tr>
+<tr><td><b>D</b></td><td>impulse (auxiliary / voltage) commutation</td><td>pre-charged C put across the main SCR by an auxiliary SCR — sudden reverse voltage</td><td>t<sub>c</sub> = <mark>CV<sub>s</sub>/I<sub>0</sub></mark> (depends on load current); choppers, inverters</td></tr>
+<tr><td><b>E</b></td><td>external pulse</td><td>reverse pulse from a separate source / transformer</td><td>needs V<sub>s</sub> &lt; 2V<sub>1</sub>; special circuits</td></tr>
+<tr><td><b>F</b></td><td>line (natural)</td><td>AC supply reverses</td><td>t<sub>c</sub> = π/ω (R load); rectifiers, ACVC</td></tr></table>
+<div class="box star"><b class="tag">★ Quick recognition</b><ul><li>"Commutation depends on the load" or "series inverter" → <b>A</b>.</li><li>"Auxiliary SCR + LC, current pulse" → <b>B</b>; "voltage pulse" → <b>D</b>.</li><li>"Two main SCRs, one capacitor between them, firing one turns off the other" → <b>C</b>.</li><li>"Rectifier / AC supply" → <b>F</b>.</li></ul></div>
+<p class="rem"><b>Remember:</b> in class D the commutation time <b>falls as load current rises</b> (t<sub>c</sub> = CV<sub>s</sub>/I<sub>0</sub>), so it must be designed for maximum load current. Class C: peak capacitor current = 2V<sub>s</sub>/R; peak SCR current = V<sub>s</sub>(1/R<sub>1</sub> + 2/R<sub>2</sub>).</p>
+
+<!-- ============================== CHAPTER 8 ============================== -->
+<section class="chap" data-head="8 · Single-phase Diode Rectifiers">
+  <div class="cn">8</div><h1>Single-phase Diode Rectifiers</h1>
+  <p class="lead">Uncontrolled rectifiers: half wave, centre-tap and bridge with R, L, RL, battery and capacitor loads; free-wheeling diode.</p>
+  <div class="fig" data-fig="hwr"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Half wave R</li><li>Half wave L, RL</li><li>Free-wheeling diode</li><li>Battery charging</li><li>C load</li><li>Centre-tap</li><li>Bridge</li><li>Comparison table</li><li>Filters</li></ol></div>
+  <p class="wt">★ Often asked: comparison table (V<sub>0</sub>, η, RF, TUF, PIV), PIV of centre-tap = 2V<sub>m</sub>, battery charging angle θ<sub>1</sub> = sin<sup>−1</sup>(E/V<sub>m</sub>), FWD advantages.</p>
+</section>
+
+<h2>8.1 Half wave — R, L and RL loads</h2>
+<table class="keep t"><tr><th>Load</th><th>Diode conducts</th><th>Result</th></tr>
+<tr><td>R</td><td>0 to π</td><td>V<sub>0</sub> = V<sub>m</sub>/π, V<sub>or</sub> = V<sub>m</sub>/2, η = 40.5 %, RF = 1.21, TUF = 0.287, PIV = V<sub>m</sub></td></tr>
+<tr><td>pure L</td><td><mark>0 to 2π</mark> (full cycle)</td><td>i<sub>0</sub> = (V<sub>m</sub>/ωL)(1 − cos ωt); I<sub>avg</sub> = V<sub>m</sub>/ωL, I<sub>max</sub> = 2V<sub>m</sub>/ωL; V<sub>0</sub> = 0</td></tr>
+<tr><td>RL</td><td>0 to β (β > π)</td><td>V<sub>0</sub> = (V<sub>m</sub>/2π)(1 − cos β) — negative area lowers V<sub>0</sub></td></tr>
+<tr><td>RL + FWD</td><td>D: 0–π, FWD: π–2π</td><td>V<sub>0</sub> = V<sub>m</sub>/π (as R load), current smoother</td></tr></table>
+<div class="box f"><b class="tag">Formula · RL current (while conducting)</b><div class="eq">i<sub>0</sub> = (V<sub>m</sub>/Z)[sin(ωt − φ) + sin φ · e<sup>−(R/L)t</sup>] &nbsp;&nbsp; Z = √(R² + ω²L²), tan φ = ωL/R</div></div>
+<div class="box star"><b class="tag">★ Free-wheeling (commutating / flywheel) diode</b><ul><li>Connected across an inductive load; carries load current when the supply goes negative.</li><li>Removes the <b>negative part</b> of v<sub>0</sub> ⇒ raises V<sub>0</sub>, P<sub>0</sub>, efficiency and input PF.</li><li>Makes load current more continuous; main diode / SCR turns off (commutated) when FWD takes over.</li><li>Never conducts with a pure R load.</li></ul></div>
+
+<h2>8.2 Battery charging (RE) &amp; capacitor load</h2>
+<div class="box f"><b class="tag">Formula · half wave with battery E</b><div class="eq">diode starts at θ<sub>1</sub> = sin<sup>−1</sup>(E/V<sub>m</sub>), stops at θ<sub>2</sub> = π − θ<sub>1</sub></div><div class="eq">I<sub>0</sub> = (1/2πR)[2V<sub>m</sub> cos θ<sub>1</sub> − E(π − 2θ<sub>1</sub>)] &nbsp;&nbsp; PIV = V<sub>m</sub> + E</div><div class="eq">power to battery = EI<sub>0</sub>; total load power = EI<sub>0</sub> + I<sub>rms</sub>²R</div></div>
+<ul><li>With a pure <b>C</b> load the diode conducts only 0–90°; C charges to V<sub>m</sub> and holds it ⇒ PIV = <mark>2V<sub>m</sub></mark> (half wave with capacitor).</li>
+<li>Battery charging time = Ah capacity / I<sub>0</sub> (or Wh / EI<sub>0</sub>).</li></ul>
+
+<h2>8.3 Full wave — centre-tap and bridge</h2>
+<div class="fig" data-fig="bridge"></div>
+<ul><li><b>Centre-tap (M-2)</b>: 2 diodes, centre-tapped transformer; each diode conducts π; <mark>PIV = 2V<sub>m</sub></mark>; one diode drop in path.</li>
+<li><b>Bridge (B-2)</b>: 4 diodes, no centre tap; two diodes in series in each half; <mark>PIV = V<sub>m</sub></mark>; two diode drops; best TUF.</li>
+<li>With highly inductive load (I<sub>0</sub> constant): source current is a <b>square wave</b> ±I<sub>0</sub>; I<sub>s</sub> = I<sub>0</sub>, each diode I<sub>avg</sub> = I<sub>0</sub>/2, I<sub>rms</sub> = I<sub>0</sub>/√2.</li></ul>
+<table class="keep t"><tr><th>Parameter (R load)</th><th>Half wave</th><th>Centre-tap</th><th>Bridge</th></tr>
+<tr><td>Diodes</td><td>1</td><td>2</td><td>4</td></tr>
+<tr><td>V<sub>dc</sub></td><td>V<sub>m</sub>/π = 0.318V<sub>m</sub></td><td>2V<sub>m</sub>/π = 0.637V<sub>m</sub></td><td>2V<sub>m</sub>/π</td></tr>
+<tr><td>V<sub>rms</sub></td><td>V<sub>m</sub>/2</td><td>V<sub>m</sub>/√2</td><td>V<sub>m</sub>/√2</td></tr>
+<tr><td>Efficiency (max)</td><td>40.5 %</td><td>81.1 %</td><td>81.1 %</td></tr>
+<tr><td>Form factor</td><td>1.57</td><td>1.11</td><td>1.11</td></tr>
+<tr><td>Ripple factor</td><td>1.21</td><td>0.482</td><td>0.482</td></tr>
+<tr><td>TUF</td><td><mark class="p">0.287</mark></td><td><mark class="p">0.672</mark> (avg of 0.812 &amp; 0.572)</td><td><mark class="p">0.812</mark></td></tr>
+<tr><td>PIV</td><td>V<sub>m</sub></td><td>2V<sub>m</sub></td><td>V<sub>m</sub></td></tr>
+<tr><td>Ripple frequency</td><td>f</td><td>2f</td><td>2f</td></tr>
+<tr><td>DC in transformer</td><td>yes (core saturation)</td><td>no</td><td>no</td></tr></table>
+<div class="box f"><b class="tag">Formula · filters (full wave)</b><div class="eq">C filter: RF = 1/(4√3 fCR) (half wave 1/(2√3 fCR)); V<sub>dc</sub> = V<sub>m</sub> − I<sub>dc</sub>/(4fC)</div><div class="eq">L filter: RF = 2R/(3√2 · 2ωL) = R/(3√2 ωL); LC filter: RF = (√2/3)(X<sub>C</sub>/X<sub>L</sub>) at 2ω</div></div>
+<p class="rem"><b>Remember:</b> C-filter ripple falls as R rises (light load good); L-filter ripple falls as R falls (heavy load good); LC filter ripple is independent of load (universal filter); CLC (π) filter is best.</p>
+
+<!-- ============================== CHAPTER 9 ============================== -->
+<section class="chap" data-head="9 · Single-phase Controlled Rectifiers">
+  <div class="cn">9</div><h1>Single-phase Controlled Rectifiers</h1>
+  <p class="lead">Phase control: delaying the firing angle α varies the DC output. Half wave, full converter, semi-converter, dual converter.</p>
+  <div class="fig" data-fig="hwrl"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Terms α, β, γ, t<sub>c</sub></li><li>Half wave R, RL, FWD</li><li>Half wave RE, RLE</li><li>Full converter</li><li>Inversion mode</li><li>Semi-converter</li><li>Quadrants</li><li>Input harmonics &amp; PF</li><li>Source inductance</li><li>Dual converter</li></ol></div>
+  <p class="wt">★ Often asked: V<sub>0</sub> formulas, full converter V<sub>0</sub> = (2V<sub>m</sub>/π) cos α, inverting for α > 90°, semi-converter only Q1, PF = 0.9 cos α, overlap angle μ, dual converter α<sub>1</sub> + α<sub>2</sub> = 180°.</p>
+</section>
+
+<h2>9.1 Terms</h2>
+<ul><li><b>Firing (delay) angle α</b>: angle from the natural turn-on point (where the device would start as a diode) to the gate pulse.</li>
+<li><b>Extinction angle β</b>: angle where current falls to zero. <b>Conduction angle</b> γ = β − α.</li>
+<li><b>Circuit turn-off time</b> t<sub>c</sub>: time the device is reverse biased per cycle; must exceed t<sub>q</sub>.</li>
+<li>Continuous conduction: load current never falls to zero (large L or FWD); discontinuous: i<sub>0</sub> = 0 for some part of the cycle.</li></ul>
+
+<h2>9.2 Half-wave controlled rectifier</h2>
+<table class="keep t"><tr><th>Load</th><th>Average output</th><th>Notes</th></tr>
+<tr><td>R</td><td>V<sub>0</sub> = (V<sub>m</sub>/2π)(1 + cos α)</td><td>V<sub>or</sub> = (V<sub>m</sub>/2)√[(π − α + ½ sin 2α)/π]; PIV = V<sub>m</sub>; t<sub>c</sub> = π/ω</td></tr>
+<tr><td>RL</td><td>V<sub>0</sub> = (V<sub>m</sub>/2π)(cos α − cos β)</td><td>t<sub>c</sub> = (2π − β)/ω; for α = φ no transient; worst transient at α = φ + 90°</td></tr>
+<tr><td>pure L</td><td>V<sub>0</sub> = 0</td><td>β = 2π − α, γ = 2(π − α)</td></tr>
+<tr><td>RL + FWD</td><td>V<sub>0</sub> = (V<sub>m</sub>/2π)(1 + cos α)</td><td>SCR conducts π − α, FWD π + α</td></tr>
+<tr><td>RE (battery)</td><td>I<sub>0</sub> = (1/2πR)∫<sub>α</sub><sup>θ<sub>2</sub></sup>(V<sub>m</sub> sin ωt − E) dωt</td><td>fire only if <mark class="g">α ≥ θ<sub>1</sub> = sin<sup>−1</sup>(E/V<sub>m</sub>)</mark>; PIV = V<sub>m</sub> + E; t<sub>c</sub> = (π + 2θ<sub>1</sub>)/ω</td></tr>
+<tr><td>RLE</td><td>I<sub>0</sub> = [V<sub>m</sub>(cos α − cos β) − E(β − α)]/2πR</td><td>V<sub>0</sub> = E + I<sub>0</sub>R</td></tr></table>
+<ul><li>One pulse, first quadrant only, DC flows in transformer secondary (saturation), pulsating source current, high ripple — so used only for small loads.</li></ul>
+
+<h2>9.3 Single-phase full converter (fully controlled bridge)</h2>
+<p>Four SCRs; T<sub>1</sub>T<sub>2</sub> fired at α, T<sub>3</sub>T<sub>4</sub> at π + α. With a highly inductive (continuous) load each pair conducts for π, even into the negative half.</p>
+<div class="fig" data-fig="fullconv"></div>
+<div class="box star"><b class="tag">★ Full converter formulas</b><div class="eq">continuous: V<sub>0</sub> = (2V<sub>m</sub>/π) cos α &nbsp;&nbsp; V<sub>or</sub> = V<sub>m</sub>/√2 = V<sub>s</sub></div><div class="eq">R load (discontinuous): V<sub>0</sub> = (V<sub>m</sub>/π)(1 + cos α)</div><div class="eq">I<sub>T(avg)</sub> = I<sub>0</sub>/2, I<sub>T(rms)</sub> = I<sub>0</sub>/√2, I<sub>s</sub> = I<sub>0</sub>; t<sub>c</sub> = (π − α)/ω; PIV = V<sub>m</sub></div></div>
+<ul><li><b>Mid-point (centre-tap) version</b>: 2 SCRs, same V<sub>0</sub>, but PIV = 2V<sub>m</sub> and poorer TUF.</li>
+<li>If one SCR opens (fails) in continuous mode, the converter becomes half wave: V<sub>0</sub> = (V<sub>m</sub>/π) cos α.</li></ul>
+<div class="box star"><b class="tag">★ Line-commutated inverter (inversion mode)</b>For 90° &lt; α &lt; 180°, V<sub>0</sub> is <b>negative</b> while I<sub>0</sub> stays positive ⇒ power flows <b>from DC side to AC supply</b>. Conditions: <mark class="g">full converter, continuous conduction, α > 90°, and a DC source (battery / back emf) with reversed polarity</mark>. Then −E + I<sub>0</sub>R = V<sub>0</sub>. Limit α ≤ 180° − μ − δ (overlap + recovery margin).</div>
+
+<h2>9.4 Single-phase semi-converter (half-controlled)</h2>
+<p>Two SCRs + two diodes. <b>Symmetrical</b>: the two SCRs share a common cathode and the two diodes a common anode. <b>Asymmetrical</b>: both SCRs in one leg, both diodes in the other leg. The diodes give <b>inherent free-wheeling</b>.</p>
+<div class="fig" data-fig="semiconv"></div>
+<div class="box f"><b class="tag">Formula · semi-converter (continuous)</b><div class="eq">V<sub>0</sub> = (V<sub>m</sub>/π)(1 + cos α) &nbsp;&nbsp; V<sub>or</sub> = (V<sub>m</sub>/√2)√[(π − α + ½ sin 2α)/π]</div><div class="eq">each SCR conducts π − α (asymmetrical) or π (symmetrical); free-wheeling for α each half</div><div class="eq">I<sub>s</sub> = I<sub>0</sub>√[(π − α)/π]; t<sub>c</sub> = (π − α)/ω (sym.) or π/ω (asym.)</div></div>
+<table class="keep t"><tr><th>Full converter</th><th>Semi-converter</th></tr>
+<tr><td>2 quadrants (Q1, Q4) — rectify and invert</td><td>1 quadrant (Q1) only — no regeneration</td></tr>
+<tr><td>V<sub>0</sub> from +2V<sub>m</sub>/π to −2V<sub>m</sub>/π</td><td>V<sub>0</sub> from 2V<sub>m</sub>/π to 0</td></tr>
+<tr><td>PF = 0.9 cos α (poorer)</td><td>better PF (free-wheeling, DF = cos α/2)</td></tr>
+<tr><td>4 SCRs, costly</td><td>2 SCRs + 2 diodes, cheaper</td></tr></table>
+<div class="fig" data-fig="convquad"></div>
+<p class="tip"><b>Exam tip:</b> "only motoring, cheapest, better PF" → semi-converter. "Regenerative braking" → full converter. "Four-quadrant without contactors" → dual converter.</p>
+
+<h2>9.5 Input harmonics &amp; power factor (constant I<sub>0</sub>)</h2>
+<table class="keep t tt"><tr><th>Quantity</th><th>1φ full converter</th><th>1φ semi-converter</th></tr>
+<tr><td>source current</td><td>square ±I<sub>0</sub></td><td>quasi-square (width π − α)</td></tr>
+<tr><td>I<sub>s</sub> (rms)</td><td>I<sub>0</sub></td><td>I<sub>0</sub>√[(π − α)/π]</td></tr>
+<tr><td>I<sub>s1</sub></td><td>(2√2/π)I<sub>0</sub> = 0.9I<sub>0</sub></td><td>0.9I<sub>0</sub> cos(α/2)</td></tr>
+<tr><td>I<sub>sn</sub></td><td>0.9I<sub>0</sub>/n (n odd)</td><td>(0.9I<sub>0</sub>/n) cos(nα/2)</td></tr>
+<tr><td>DF = cos φ<sub>1</sub></td><td>cos α (φ<sub>1</sub> = α)</td><td>cos(α/2)</td></tr>
+<tr><td>CDF</td><td>0.9</td><td>2√2 cos(α/2)/√[π(π − α)]</td></tr>
+<tr><td>Input PF</td><td><mark>0.9 cos α</mark></td><td>√2(1 + cos α)/√[π(π − α)]</td></tr>
+<tr><td>THD</td><td>48.4 %</td><td>varies with α</td></tr>
+<tr><td>reactive power Q</td><td>V<sub>0</sub>I<sub>0</sub> tan α</td><td>V<sub>0</sub>I<sub>0</sub> tan(α/2)</td></tr></table>
+
+<h2>9.6 Effect of source inductance (overlap)</h2>
+<p>Source (transformer leakage) inductance L<sub>s</sub> does not let current transfer instantly: for an <b>overlap angle μ</b> the outgoing and incoming SCRs conduct together.</p>
+<div class="fig" data-fig="overlap"></div>
+<div class="box star"><b class="tag">★ Source inductance — 1φ full converter</b><div class="eq">V<sub>0</sub> = (2V<sub>m</sub>/π) cos α − (2ωL<sub>s</sub>/π) I<sub>0</sub> = (2V<sub>m</sub>/π) cos α − 4fL<sub>s</sub>I<sub>0</sub></div><div class="eq">V<sub>0</sub> = (V<sub>m</sub>/π)[cos α + cos(α + μ)] &nbsp;&nbsp; cos α − cos(α + μ) = 2ωL<sub>s</sub>I<sub>0</sub>/V<sub>m</sub></div><div class="eq">1-pulse: ΔV = fL<sub>s</sub>I<sub>0</sub>; &nbsp; diode bridge (α = 0): cos μ = 1 − 2ωL<sub>s</sub>I<sub>0</sub>/V<sub>m</sub></div></div>
+<ul><li>Effects: output voltage falls (regulation), conduction angle = π + μ, source current becomes <b>trapezoidal</b>, notches in supply voltage; DF ≈ cos(α + μ/2).</li>
+<li>In 1φ full bridge all <b>four</b> SCRs conduct during μ ⇒ v<sub>0</sub> = 0. In 3φ only three conduct and v<sub>0</sub> = average of two phase voltages.</li>
+<li><b>Load</b> inductance does not cause overlap — only source inductance does. Firing range becomes μ ≤ α ≤ 180° − μ.</li></ul>
+
+<h2>9.7 Dual converter</h2>
+<p>Two full converters in <b>anti-parallel</b> on the same DC load — four-quadrant operation without reversing contactors (reversible DC drives).</p>
+<table class="keep t"><tr><th>Circulating-current mode</th><th>Non-circulating mode</th></tr>
+<tr><td>both converters ON; one rectifies, other inverts</td><td>only one converter ON at a time</td></tr>
+<tr><td><mark>α<sub>1</sub> + α<sub>2</sub> = 180°</mark> (equal average voltages)</td><td>dead time (≈ 10–20 ms) at changeover</td></tr>
+<tr><td>needs centre-tapped <b>reactor</b> to limit circulating current</td><td>no reactor</td></tr>
+<tr><td>fast, smooth reversal; continuous conduction</td><td>slower response; may be discontinuous</td></tr>
+<tr><td>bigger, costlier, lower efficiency (higher rating SCRs)</td><td>smaller, cheaper, efficient</td></tr></table>
+<div class="box f"><b class="tag">Formula · circulating current (1φ)</b><div class="eq">peak i<sub>cp</sub> = 2V<sub>m</sub>(1 − cos α<sub>1</sub>)/(ωL<sub>r</sub>) &nbsp;&nbsp; (3φ: i<sub>cp</sub> = 3V<sub>ml</sub>(1 − sin α<sub>1</sub>)/(ωL<sub>r</sub>), zero at α<sub>1</sub> = 90° )</div></div>
+<p class="rem"><b>Remember:</b> 1φ dual converter = 8 SCRs; 3φ dual converter = 12 SCRs. Only <b>average</b> voltages are equal; instantaneous voltages differ — that difference drives the circulating current.</p>
+
+<!-- ============================== CHAPTER 10 ============================== -->
+<section class="chap" data-head="10 · Three-phase Rectifiers">
+  <div class="cn">10</div><h1>Three-phase Rectifiers</h1>
+  <p class="lead">For loads above ~15 kW: higher DC, less ripple, better TUF and PF. Diode and thyristor versions.</p>
+  <div class="fig" data-fig="threeph"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Why three phase</li><li>3φ half wave diode</li><li>6-phase &amp; bridge diode</li><li>Comparison</li><li>3φ half-wave controlled</li><li>3φ full converter</li><li>3φ semi-converter</li><li>Harmonics &amp; PF</li><li>Source inductance</li><li>12-pulse</li></ol></div>
+  <p class="wt">★ Often asked: V<sub>0</sub> = 3V<sub>ml</sub>/π = 1.35V<sub>L</sub>, each diode conducts 120°, continuous up to α = 60° (bridge, R) and 30° (half wave), PF = 0.955 cos α, TUF 0.954, ripple 6f.</p>
+</section>
+
+<h2>10.1 Why three-phase?</h2>
+<ul><li>Higher DC output, higher ripple frequency (smaller filter), less ripple, better TUF and input PF, balanced loading of the 3φ supply.</li>
+<li>In a <b>common-cathode</b> group the device connected to the <b>most positive</b> phase conducts; in a <b>common-anode</b> group the one on the <b>most negative</b> phase conducts. Each diode conducts <mark>120°</mark>.</li></ul>
+
+<h2>10.2 Diode rectifiers</h2>
+<table class="keep t"><tr><th>Parameter</th><th>3φ half wave (3-pulse)</th><th>6-phase M-6 (6-pulse)</th><th>3φ bridge B-6 (6-pulse)</th></tr>
+<tr><td>V<sub>0</sub></td><td>3√3V<sub>mp</sub>/2π = 0.827V<sub>mp</sub></td><td>3V<sub>mp</sub>/π = 0.955V<sub>mp</sub></td><td><mark>3V<sub>ml</sub>/π = 1.35V<sub>L</sub></mark> = 2.34V<sub>ph</sub></td></tr>
+<tr><td>V<sub>or</sub></td><td>0.841V<sub>mp</sub></td><td>0.956V<sub>mp</sub></td><td>0.956V<sub>ml</sub></td></tr>
+<tr><td>Ripple factor</td><td>18.3 %</td><td>4.2 %</td><td>4.2 %</td></tr>
+<tr><td>Efficiency</td><td>96.8 %</td><td>99.8 %</td><td>99.8 %</td></tr>
+<tr><td>TUF</td><td>0.664</td><td>0.551</td><td><mark class="p">0.954</mark></td></tr>
+<tr><td>PIV</td><td>√3V<sub>mp</sub> = V<sub>ml</sub></td><td>2V<sub>mp</sub></td><td>V<sub>ml</sub></td></tr>
+<tr><td>Diode conduction</td><td>120°</td><td>60°</td><td>120°</td></tr>
+<tr><td>Ripple frequency</td><td>3f</td><td>6f</td><td>6f</td></tr></table>
+<p class="rem"><b>Remember:</b> 3φ bridge output = maximum of the six line voltages; it dips to 0.866V<sub>ml</sub> between peaks. 3φ half wave has DC in transformer secondary (core saturation, zig-zag secondary used).</p>
+<div class="box f"><b class="tag">Formula · p-pulse diode rectifier</b><div class="eq">V<sub>0</sub> = V<sub>mp</sub> (p/π) sin(π/p) &nbsp;&nbsp; V<sub>or</sub> = V<sub>mp</sub> √[½ + (p/4π) sin(2π/p)]</div><div class="eq">12-pulse (two bridges in series, Y and Δ secondaries, 30° shift): V<sub>0</sub> = 2 × 3V<sub>ml</sub>/π</div></div>
+
+<h2>10.3 Three-phase thyristor converters</h2>
+<table class="keep t"><tr><th>Converter</th><th>Average output V<sub>0</sub></th><th>Continuous up to (R load)</th><th>Max α (R)</th></tr>
+<tr><td>3φ half wave (3-pulse)</td><td>continuous: (3V<sub>ml</sub>/2π) cos α; disc.: (3V<sub>mp</sub>/2π)[1 + cos(α + 30°)]</td><td>α = 30°</td><td>150°</td></tr>
+<tr><td><b>3φ full converter</b> (6-pulse)</td><td>continuous: <mark>(3V<sub>ml</sub>/π) cos α</mark>; disc.: (3V<sub>ml</sub>/π)[1 + cos(α + 60°)]</td><td>α = 60°</td><td>120°</td></tr>
+<tr><td>3φ semi-converter</td><td>(3V<sub>ml</sub>/2π)(1 + cos α)</td><td>6-pulse for α &lt; 60°, 3-pulse for α ≥ 60°</td><td>180°</td></tr>
+<tr><td>12-pulse</td><td>(6V<sub>ml</sub>/π) cos α</td><td>α = 75°</td><td>105°</td></tr></table>
+<ul><li>3φ full converter: 6 SCRs fired every <b>60°</b> in sequence T<sub>1</sub>…T<sub>6</sub>; each conducts 120°; needs <b>double pulses</b> (or a wide 60°+ pulse) to start, because two SCRs (one upper, one lower) must be ON together.</li>
+<li>For RL/RLE (continuous) loads, α can be 0–180°; α > 90° ⇒ line-commutated inverter (two quadrants). Circuit turn-off time t<sub>c</sub> = (4π/3 − α)/ω for α ≤ 60°, (π − α)/ω for α > 60°.</li>
+<li>3φ semi-converter: one quadrant, FWD conducts for 3α − π when α > 60°; SCR conducts 120° (α ≤ 60°) or π − α (α > 60°).</li>
+<li>V<sub>or</sub> (3φ full, continuous) = V<sub>ml</sub> √[½ + (3√3/4π) cos 2α].</li></ul>
+
+<h2>10.4 Harmonics, PF &amp; source inductance (3φ)</h2>
+<table class="keep t tt"><tr><th>Quantity</th><th>3φ full converter</th><th>3φ semi-converter (α ≤ 60°)</th></tr>
+<tr><td>I<sub>s</sub></td><td>√(2/3) I<sub>0</sub> = 0.816I<sub>0</sub></td><td>√(2/3) I<sub>0</sub> (α ≥ 60°: I<sub>0</sub>√[(π − α)/π])</td></tr>
+<tr><td>I<sub>s1</sub></td><td>(√6/π) I<sub>0</sub> = 0.78I<sub>0</sub></td><td>(√6/π) I<sub>0</sub> cos(α/2)</td></tr>
+<tr><td>CDF</td><td>3/π = 0.955</td><td>(3/π) cos(α/2)</td></tr>
+<tr><td>DF</td><td>cos α</td><td>cos(α/2)</td></tr>
+<tr><td>Input PF</td><td><mark>(3/π) cos α = 0.955 cos α</mark></td><td>(3/2π)(1 + cos α)</td></tr>
+<tr><td>THD</td><td>31.1 %</td><td>—</td></tr>
+<tr><td>supply harmonics</td><td>5, 7, 11, 13 (6k ± 1)</td><td>even harmonics too (asymmetric)</td></tr></table>
+<p>3φ half-wave (constant I<sub>0</sub>): I<sub>s</sub> = I<sub>0</sub>/√3, input PF = (3/√2π) cos α = 0.675 cos α.</p>
+<div class="box f"><b class="tag">Formula · source inductance (3φ)</b><div class="eq">6-pulse: V<sub>0</sub> = (3V<sub>ml</sub>/π) cos α − (3ωL<sub>s</sub>/π) I<sub>0</sub> = (3V<sub>ml</sub>/π) cos α − 6fL<sub>s</sub>I<sub>0</sub></div><div class="eq">cos α − cos(α + μ) = 2ωL<sub>s</sub>I<sub>0</sub>/V<sub>ml</sub> &nbsp;&nbsp; 3-pulse: drop = (3ωL<sub>s</sub>/2π) I<sub>0</sub></div></div>
+
+<!-- ============================== CHAPTER 11 ============================== -->
+<section class="chap" data-head="11 · DC Choppers">
+  <div class="cn">11</div><h1>DC Choppers</h1>
+  <p class="lead">Fixed DC → variable DC by switching ON and OFF at high frequency. Step-down, step-up, control strategies, quadrant classes and thyristor choppers.</p>
+  <div class="fig" data-fig="chopper"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Principle &amp; duty cycle</li><li>Step-down (R, RL)</li><li>Current ripple</li><li>Step-up</li><li>Step-up/down</li><li>Control strategies</li><li>Classes A–E</li><li>Discontinuous mode</li><li>Thyristor choppers</li><li>Multiphase</li></ol></div>
+  <p class="wt">★ Often asked: V<sub>0</sub> = αV<sub>s</sub>, V<sub>0</sub> = V<sub>s</sub>/(1 − α), maximum ripple at α = 0.5 (ΔI = V<sub>s</sub>/4fL), TRC (PWM vs FM), class A–E quadrants, voltage &amp; current commutated choppers.</p>
+</section>
+
+<h2>11.1 Step-down chopper</h2>
+<div class="box f"><b class="tag">Formula · step-down (buck) chopper</b><div class="eq">duty cycle α = T<sub>on</sub>/T, &nbsp; T = T<sub>on</sub> + T<sub>off</sub> = 1/f</div><div class="eq">V<sub>0</sub> = αV<sub>s</sub> &nbsp;&nbsp; V<sub>or</sub> = √α V<sub>s</sub> &nbsp;&nbsp; I<sub>s(avg)</sub> = αI<sub>0</sub>, I<sub>FD(avg)</sub> = (1 − α)I<sub>0</sub></div><div class="eq">effective input resistance R<sub>in</sub> = R/α &nbsp;&nbsp; with device drop: V<sub>0</sub> = α(V<sub>s</sub> − V<sub>ch</sub>)</div><div class="eq">FF = 1/√α, &nbsp; VRF = √(1/α − 1)</div></div>
+<ul><li>Fourier: v<sub>0</sub>(t) = αV<sub>s</sub> + Σ (2V<sub>s</sub>/nπ) sin(nπα) sin(nωt + θ<sub>n</sub>); the n-th harmonic vanishes when α = 1/n.</li>
+<li>With RL load the inductor keeps current continuous and the FWD carries it during T<sub>off</sub>; current rises exponentially I<sub>min</sub> → I<sub>max</sub> in T<sub>on</sub> and falls in T<sub>off</sub>.</li></ul>
+<div class="box star"><b class="tag">★ Peak-to-peak load-current ripple (RLE, continuous)</b><div class="eq">I<sub>max</sub> = (V<sub>s</sub>/R)(1 − e<sup>−T<sub>on</sub>/T<sub>a</sub></sup>)/(1 − e<sup>−T/T<sub>a</sub></sup>) − E/R &nbsp;&nbsp; I<sub>min</sub> = (V<sub>s</sub>/R)(e<sup>T<sub>on</sub>/T<sub>a</sub></sup> − 1)/(e<sup>T/T<sub>a</sub></sup> − 1) − E/R</div><div class="eq">ripple is <mark>maximum at α = 0.5</mark>: ΔI<sub>max</sub> = (V<sub>s</sub>/R) tanh(R/4fL) ≈ <mark class="p">V<sub>s</sub>/(4fL)</mark> (T<sub>a</sub> = L/R ≫ T)</div></div>
+<p class="tip"><b>Exam tip:</b> ripple is reduced by a larger L or a higher chopping frequency f. Current becomes discontinuous when α &lt; α′ = (T<sub>a</sub>/T) ln[1 + (E/V<sub>s</sub>)(e<sup>T/T<sub>a</sub></sup> − 1)]; then V<sub>0</sub> = αV<sub>s</sub> + E(1 − t<sub>x</sub>/T).</p>
+
+<h2>11.2 Step-up and step-up/down choppers</h2>
+<div class="box f"><b class="tag">Formula · inductor volt-second balance</b><div class="eq">step-up: V<sub>s</sub>T<sub>on</sub> = (V<sub>0</sub> − V<sub>s</sub>)T<sub>off</sub> ⇒ V<sub>0</sub> = V<sub>s</sub>/(1 − α) &nbsp; (output pulse width = T<sub>off</sub>)</div><div class="eq">step-up/down: V<sub>s</sub>T<sub>on</sub> = V<sub>0</sub>T<sub>off</sub> ⇒ V<sub>0</sub> = αV<sub>s</sub>/(1 − α) &nbsp; (α &lt; 0.5 buck, α > 0.5 boost, α = 0.5 V<sub>0</sub> = V<sub>s</sub>)</div></div>
+<p class="rem"><b>Remember:</b> in a step-up chopper a large L is <b>in series with the source</b> and the switch is across the load path; it is used for <b>regenerative braking</b> of DC motors (energy returned to the supply) — a type-B operation.</p>
+
+<h2>11.3 Control strategies</h2>
+<table class="keep t"><tr><th>Strategy</th><th>What is varied</th><th>Remarks</th></tr>
+<tr><td><b>TRC — constant frequency (PWM)</b></td><td>T<sub>on</sub> varied, T fixed</td><td><mark>preferred</mark>: fixed f ⇒ easy filter design, predictable harmonics</td></tr>
+<tr><td>TRC — variable frequency (FM)</td><td>T varied with T<sub>on</sub> or T<sub>off</sub> constant</td><td>wide f range needed; filter design hard; interference</td></tr>
+<tr><td><b>Current-limit control</b> (CLC)</td><td>switch OFF at I<sub>max</sub>, ON at I<sub>min</sub></td><td>needs feedback; f varies; used with energy-storage loads</td></tr></table>
+
+<h2>11.4 Chopper classes (quadrants)</h2>
+<div class="fig" data-fig="chopquad"></div>
+<table class="keep t"><tr><th>Class</th><th>Quadrant(s)</th><th>V<sub>0</sub></th><th>I<sub>0</sub></th><th>Use</th></tr>
+<tr><td>A</td><td>I</td><td>+</td><td>+</td><td>step-down, motoring</td></tr>
+<tr><td>B</td><td>II</td><td>+</td><td>−</td><td>step-up, regenerative braking (load must have E)</td></tr>
+<tr><td>C</td><td>I, II</td><td>+</td><td>±</td><td>A + B in parallel: motoring + braking</td></tr>
+<tr><td>D</td><td>I, IV</td><td>±</td><td>+</td><td>V<sub>0</sub> > 0 if α > 0.5, &lt; 0 if α &lt; 0.5</td></tr>
+<tr><td>E</td><td>I–IV</td><td>±</td><td>±</td><td>4-quadrant (H-bridge), reversible drives</td></tr></table>
+
+<h2>11.5 Thyristor choppers</h2>
+<p>An SCR in a DC circuit needs <b>forced commutation</b>:</p>
+<table class="keep t"><tr><th>Chopper</th><th>Commutation</th><th>Key formulas</th></tr>
+<tr><td><b>Voltage-commutated</b> (impulse, parallel-capacitor, classical)</td><td>pre-charged C put across main SCR by auxiliary SCR (class D)</td><td>t<sub>c</sub> = CV<sub>s</sub>/I<sub>0</sub>; (T<sub>on</sub>)<sub>min</sub> = π√(LC); V<sub>0</sub> = (V<sub>s</sub>/T)(T<sub>on</sub> + 2CV<sub>s</sub>/I<sub>0</sub>); peak main SCR current I<sub>0</sub> + V<sub>s</sub>√(C/L)</td></tr>
+<tr><td><b>Current-commutated</b> (resonant pulse)</td><td>reverse current pulse through main SCR; diode across it gives only ~1 V reverse</td><td>need V<sub>s</sub>√(C/L) > I<sub>0</sub> (×1.4–3); t<sub>c</sub> = (π − 2θ<sub>1</sub>)√(LC), sin θ<sub>1</sub> = I<sub>0</sub>/I<sub>cp</sub></td></tr>
+<tr><td><b>Load-commutated</b></td><td>load current transferred between two SCR pairs via C</td><td>t<sub>c</sub> = CV<sub>s</sub>/I<sub>0</sub>; V<sub>0</sub> = 2CV<sub>s</sub>²f/I<sub>0</sub>; f<sub>max</sub> = I<sub>0</sub>/(2CV<sub>s</sub>)</td></tr></table>
+<p class="rem"><b>Remember:</b> today choppers use MOSFET/IGBT/GTO — no commutation circuit. <b>Multiphase chopper</b>: n choppers in parallel, phase-shifted by T/n ⇒ ripple frequency nf, smaller ripple, smaller filter.</p>
+
+<!-- ============================== CHAPTER 12 ============================== -->
+<section class="chap" data-head="12 · Switching Regulators &amp; SMPS">
+  <div class="cn">12</div><h1>Switching Regulators &amp; SMPS</h1>
+  <p class="lead">Choppers with an LC filter: buck, boost, buck–boost, Ćuk; transformer-isolated converters; resonant converters; SMPS and UPS.</p>
+  <div class="fig" data-fig="vratio"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Buck</li><li>Boost</li><li>Buck–boost</li><li>Ćuk</li><li>Critical L &amp; C</li><li>Discontinuous mode</li><li>Isolated converters</li><li>Resonant (ZVS/ZCS)</li><li>SMPS vs linear</li><li>UPS</li></ol></div>
+  <p class="wt">★ Often asked: V<sub>0</sub>/V<sub>s</sub> of buck, boost, buck–boost (negative), ripple formulas, flyback = isolated buck–boost, forward = isolated buck, ferrite core, online vs offline UPS.</p>
+</section>
+
+<h2>12.1 Buck converter</h2>
+<div class="fig" data-fig="buck"></div>
+<div class="box f"><b class="tag">Formula · buck (continuous conduction)</b><div class="eq">V<sub>0</sub> = αV<sub>s</sub> &nbsp;&nbsp; I<sub>s</sub> = αI<sub>0</sub> &nbsp;&nbsp; I<sub>L(avg)</sub> = I<sub>0</sub></div><div class="eq">ΔI<sub>L</sub> = V<sub>s</sub>α(1 − α)/(fL) &nbsp;&nbsp; ΔV<sub>C</sub> = V<sub>s</sub>α(1 − α)/(8LCf²)</div><div class="eq">critical L<sub>c</sub> = (1 − α)R/(2f) &nbsp;&nbsp; I<sub>max,min</sub> = I<sub>0</sub> ± ΔI<sub>L</sub>/2</div></div>
+
+<h2>12.2 Boost converter</h2>
+<div class="fig" data-fig="boost"></div>
+<div class="box f"><b class="tag">Formula · boost (continuous conduction)</b><div class="eq">V<sub>0</sub> = V<sub>s</sub>/(1 − α) &nbsp;&nbsp; I<sub>s</sub> = I<sub>L</sub> = I<sub>0</sub>/(1 − α)</div><div class="eq">ΔI<sub>L</sub> = V<sub>s</sub>α/(fL) &nbsp;&nbsp; ΔV<sub>C</sub> = αI<sub>0</sub>/(fC)</div><div class="eq">L<sub>c</sub> = α(1 − α)²R/(2f) &nbsp;&nbsp; C<sub>c</sub> = α/(2fR)</div></div>
+
+<h2>12.3 Buck–boost and Ćuk</h2>
+<div class="fig" data-fig="buckboost"></div>
+<div class="box f"><b class="tag">Formula · buck–boost (continuous conduction)</b><div class="eq">V<sub>0</sub> = −αV<sub>s</sub>/(1 − α) (polarity reversed) &nbsp;&nbsp; I<sub>L</sub> = I<sub>0</sub>/(1 − α), I<sub>s</sub> = αI<sub>0</sub>/(1 − α)</div><div class="eq">ΔI<sub>L</sub> = V<sub>s</sub>α/(fL) &nbsp;&nbsp; ΔV<sub>C</sub> = αI<sub>0</sub>/(fC) &nbsp;&nbsp; L<sub>c</sub> = (1 − α)²R/(2f), C<sub>c</sub> = α/(2fR)</div></div>
+<ul><li><b>Ćuk converter</b>: same ratio −α/(1 − α) but energy is transferred through a <b>capacitor</b>; inductors at both input and output ⇒ <mark>continuous input and output currents</mark>, low ripple.</li>
+<li><b>Discontinuous</b> conduction (L &lt; L<sub>c</sub>): inductor current reaches zero at βT (β &lt; 1); V<sub>0</sub> rises above the continuous value: buck V<sub>0</sub> = αV<sub>s</sub>/β; boost V<sub>0</sub> = V<sub>s</sub>/(1 − α/β); buck–boost V<sub>0</sub> = αV<sub>s</sub>/(β − α).</li></ul>
+<table class="keep t tt"><tr><th>Converter</th><th>V<sub>0</sub>/V<sub>s</sub></th><th>Polarity</th><th>Input current</th></tr>
+<tr><td>Buck</td><td>α</td><td>same</td><td>pulsating</td></tr>
+<tr><td>Boost</td><td>1/(1 − α)</td><td>same</td><td>continuous</td></tr>
+<tr><td>Buck–boost</td><td>α/(1 − α)</td><td>reversed</td><td>pulsating</td></tr>
+<tr><td>Ćuk</td><td>α/(1 − α)</td><td>reversed</td><td>continuous</td></tr></table>
+
+<h2>12.4 Transformer-isolated converters</h2>
+<p>A high-frequency <b>ferrite-core</b> transformer gives isolation, voltage scaling and multiple outputs. Turns ratio n = N<sub>s</sub>/N<sub>p</sub>.</p>
+<table class="keep t"><tr><th>Converter</th><th>Derived from</th><th>V<sub>0</sub></th><th>Switches</th><th>Use / note</th></tr>
+<tr><td><b>Flyback</b></td><td>buck–boost</td><td>nV<sub>s</sub>α/(1 − α)</td><td>1</td><td>energy stored in transformer gap; low power (&lt; 150 W), cheapest, multiple outputs</td></tr>
+<tr><td><b>Forward</b></td><td>buck</td><td>nαV<sub>s</sub></td><td>1</td><td>direct transfer; needs reset (demagnetising) winding; output L</td></tr>
+<tr><td><b>Push–pull</b></td><td>buck</td><td>2nαV<sub>s</sub></td><td>2</td><td>switch stress 2V<sub>s</sub>; low-voltage input</td></tr>
+<tr><td><b>Half bridge</b></td><td>buck</td><td>nαV<sub>s</sub></td><td>2</td><td>primary sees V<sub>s</sub>/2; switch stress V<sub>s</sub></td></tr>
+<tr><td><b>Full bridge</b></td><td>buck</td><td>2nαV<sub>s</sub></td><td>4</td><td>highest power; switch stress V<sub>s</sub></td></tr></table>
+<p class="trap"><b>× Trap:</b> in a <b>flyback</b> converter primary and secondary currents never flow together (diode reverse biased while the switch is ON); in a <b>forward</b> converter they flow at the same time.</p>
+
+<h2>12.5 Resonant converters</h2>
+<ul><li>Switch at <b>zero current (ZCS)</b> — inductor in series with the switch — or at <b>zero voltage (ZVS)</b> — capacitor in parallel with the switch. Soft switching ⇒ <mark>very low switching loss</mark>, less EMI, higher frequency possible.</li>
+<li>Series resonant, parallel resonant, quasi-resonant converters; used in induction heating, high-frequency SMPS.</li></ul>
+
+<h2>12.6 SMPS vs linear regulator &amp; UPS</h2>
+<table class="keep t"><tr><th>Linear power supply</th><th>SMPS</th></tr>
+<tr><td>Series transistor in active region — dissipates (V<sub>in</sub> − V<sub>0</sub>)I</td><td>Switch ON/OFF — low loss</td></tr>
+<tr><td>Efficiency 30–60 %</td><td>Efficiency 70–95 %</td></tr>
+<tr><td>50 Hz bulky transformer, heavy</td><td>HF ferrite transformer, small, light</td></tr>
+<tr><td>Very low ripple &amp; noise, fast transient, simple</td><td>EMI/RFI, needs input &amp; output filters, complex</td></tr>
+<tr><td>Step-down only</td><td>Step up/down, multiple isolated outputs, wide input range</td></tr></table>
+<div class="fig" data-fig="ups"></div>
+<table class="keep t"><tr><th>Offline (short-break / standby) UPS</th><th>Online (no-break) UPS</th></tr>
+<tr><td>Load fed directly by mains; inverter starts on failure</td><td>Load always fed through rectifier → inverter</td></tr>
+<tr><td>Transfer break ≈ 4–5 ms (static switch)</td><td>Zero break; battery floats on DC link</td></tr>
+<tr><td>Cheaper, efficient, no conditioning</td><td>Conditioned output, f regulated, protects from surges; costlier</td></tr></table>
+
+<!-- ============================== CHAPTER 13 ============================== -->
+<section class="chap" data-head="13 · Inverters">
+  <div class="cn">13</div><h1>Inverters</h1>
+  <p class="lead">DC → AC: single-phase half and full bridge, effect of load, three-phase bridge in 180° and 120° modes.</p>
+  <div class="fig" data-fig="inv1"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Classification</li><li>1φ half bridge</li><li>1φ full bridge</li><li>Load current shapes</li><li>Feedback diodes</li><li>Load commutation</li><li>3φ 180° mode</li><li>3φ 120° mode</li><li>Comparison</li><li>Performance terms</li></ol></div>
+  <p class="wt">★ Often asked: V<sub>01</sub> = 0.9V<sub>s</sub> (full bridge), V<sub>or</sub> = V<sub>s</sub>/2 (half bridge), THD 48.3 %, 180° mode V<sub>L</sub> = 0.816V<sub>s</sub>, no triplen harmonics, feedback diodes, VSI vs CSI.</p>
+</section>
+
+<h2>13.1 Classification</h2>
+<table class="keep t"><tr><th>Basis</th><th>Types</th></tr>
+<tr><td>Input source</td><td><b>VSI</b> (stiff DC voltage, small source impedance) / <b>CSI</b> (stiff DC current, large series L)</td></tr>
+<tr><td>Circuit</td><td>half bridge, full bridge, series, parallel (push–pull), 3φ bridge</td></tr>
+<tr><td>Commutation</td><td>line-commutated, load-commutated, forced-commutated (auxiliary, complementary)</td></tr>
+<tr><td>Output wave</td><td>square, quasi-square (stepped), PWM (near-sinusoidal)</td></tr></table>
+
+<h2>13.2 Single-phase VSI</h2>
+<div class="box star"><b class="tag">★ Square-wave inverter outputs</b><div class="eq">half bridge (needs centre-tapped DC): v<sub>0</sub> = ±V<sub>s</sub>/2, &nbsp; V<sub>or</sub> = V<sub>s</sub>/2, &nbsp; V<sub>01</sub> = 2V<sub>s</sub>/(π√2) = 0.45V<sub>s</sub></div><div class="eq">full bridge: v<sub>0</sub> = ±V<sub>s</sub>, &nbsp; V<sub>or</sub> = V<sub>s</sub>, &nbsp; V<sub>01</sub> = 4V<sub>s</sub>/(π√2) = <mark>0.9V<sub>s</sub></mark></div><div class="eq">v<sub>0</sub>(t) = Σ<sub>n odd</sub> (4V<sub>dc</sub>/nπ) sin nωt &nbsp;&nbsp; (V<sub>dc</sub> = V<sub>s</sub>/2 or V<sub>s</sub>)</div><div class="eq">DF = V<sub>01</sub>/V<sub>or</sub> = 2√2/π = 0.9 &nbsp;&nbsp; THD = √(π²/8 − 1) = 48.3 %</div></div>
+<ul><li>Switches of one leg must never be ON together (shoot-through short circuit) ⇒ a small <b>dead time</b> is given.</li>
+<li>Full bridge needs only a 2-terminal supply and gives twice the output of the half bridge for the same V<sub>s</sub>.</li>
+<li>Harmonic content: only odd harmonics; amplitude of n-th = (1/n) of fundamental; 3rd harmonic = 33 %.</li></ul>
+<table class="keep t"><tr><th>Load</th><th>Output current</th></tr>
+<tr><td>R</td><td>square, in phase with voltage — no diode conduction</td></tr>
+<tr><td>L</td><td>triangular, lags 90°; peak I<sub>p</sub> = V<sub>s</sub>T/(4L); each diode and switch conducts T/4</td></tr>
+<tr><td>RL</td><td>exponential rise/fall; diodes conduct for θ (= load angle), switches π − θ</td></tr>
+<tr><td>RLC overdamped (X<sub>L</sub> > X<sub>C</sub>)</td><td>current lags — feedback diodes conduct after switches</td></tr>
+<tr><td>RLC underdamped (X<sub>C</sub> > X<sub>L</sub>)</td><td>current <b>leads</b> — current reaches zero before voltage reverses ⇒ <mark>load commutation</mark> of SCRs possible if θ/ω ≥ t<sub>q</sub></td></tr></table>
+<div class="box star"><b class="tag">★ Feedback diodes</b>Diodes connected anti-parallel to each switch in a VSI carry reactive (load) current back to the DC source: when a diode conducts, v<sub>0</sub> and i<sub>0</sub> have opposite signs ⇒ p = v<sub>0</sub>i<sub>0</sub> &lt; 0 ⇒ energy returns to the source. Hence "feedback" diodes. Not needed with a pure R load or in a CSI.</div>
+
+<h2>13.3 Three-phase bridge VSI</h2>
+<p>Six switches; gating sequence 1, 2, 3, 4, 5, 6 at <b>60°</b> intervals; legs a, b, c shifted by 120°.</p>
+<div class="fig" data-fig="inv180"></div>
+<table class="keep t"><tr><th>Quantity</th><th>180° mode</th><th>120° mode</th></tr>
+<tr><td>each switch conducts</td><td>180°</td><td>120°</td></tr>
+<tr><td>switches ON at a time</td><td>3 (2 + 1)</td><td>2 (one upper, one lower)</td></tr>
+<tr><td>phase voltage shape</td><td><b>6-step</b> (V<sub>s</sub>/3, 2V<sub>s</sub>/3)</td><td>quasi-square ±V<sub>s</sub>/2, 120° wide</td></tr>
+<tr><td>line voltage shape</td><td>quasi-square ±V<sub>s</sub>, 120° wide</td><td>6-step (V<sub>s</sub>/2, V<sub>s</sub>)</td></tr>
+<tr><td>V<sub>ph</sub> (rms)</td><td>(√2/3)V<sub>s</sub> = 0.471V<sub>s</sub></td><td>V<sub>s</sub>/√6 = 0.408V<sub>s</sub></td></tr>
+<tr><td>V<sub>L</sub> (rms)</td><td>√(2/3) V<sub>s</sub> = <mark>0.816V<sub>s</sub></mark></td><td>V<sub>s</sub>/√2 = 0.707V<sub>s</sub></td></tr>
+<tr><td>V<sub>L1</sub> (fundamental rms)</td><td>(√6/π)V<sub>s</sub> = 0.78V<sub>s</sub></td><td>(3/√2π)V<sub>s</sub> = 0.675V<sub>s</sub></td></tr>
+<tr><td>V<sub>ph1</sub></td><td>(√2/π)V<sub>s</sub> = 0.45V<sub>s</sub></td><td>(√3/√2π)V<sub>s</sub> = 0.39V<sub>s</sub></td></tr>
+<tr><td>THD</td><td>31.08 %</td><td>31.08 %</td></tr>
+<tr><td>risk</td><td>shoot-through if an incoming switch fires before outgoing one recovers</td><td>60° gap between switches of a leg — <b>safer</b>, but lower output and switch utilisation</td></tr></table>
+<p class="rem"><b>Remember:</b> in both modes the line and phase voltages contain <b>no triplen (3, 9, 15 …) harmonics</b>; harmonics present are 6k ± 1 (5, 7, 11, 13 …). For star R load (180°): I<sub>ph</sub> = (√2/3)V<sub>s</sub>/R, P = 2V<sub>s</sub>²/(3R); I<sub>T(rms)</sub> = I<sub>L</sub>/√2.</p>
+
+<h2>13.4 VSI vs CSI</h2>
+<table class="keep t"><tr><th>VSI</th><th>CSI</th></tr>
+<tr><td>DC voltage source, small internal impedance (large C)</td><td>DC current source — large series inductor</td></tr>
+<tr><td>Output voltage shape fixed; current depends on load</td><td>Output current shape fixed (square); voltage depends on load</td></tr>
+<tr><td>Needs <b>feedback diodes</b></td><td>No feedback diodes; switches must block <b>reverse</b> voltage</td></tr>
+<tr><td>Shoot-through (short circuit) is dangerous</td><td>Inherently short-circuit proof; open circuit dangerous</td></tr>
+<tr><td>Suits inductive loads; complex SCR commutation</td><td>Suits <mark>capacitive</mark> loads; simple commutation (ASCI)</td></tr>
+<tr><td>Switches: FB, FC, RC</td><td>Switches: FB, FC, RB</td></tr></table>
+
+<!-- ============================== CHAPTER 14 ============================== -->
+<section class="chap" data-head="14 · Inverter Voltage Control &amp; PWM">
+  <div class="cn">14</div><h1>Inverter Voltage Control &amp; PWM</h1>
+  <p class="lead">Varying the output voltage and frequency of an inverter: external control and pulse-width modulation; also CSI (ASCI) and series inverter.</p>
+  <div class="fig" data-fig="spwm"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Why control V</li><li>Frequency control</li><li>External control</li><li>Series inverters</li><li>Single-pulse PWM</li><li>Multiple-pulse PWM</li><li>Sinusoidal PWM</li><li>Bipolar &amp; unipolar</li><li>ASCI (CSI)</li><li>Series inverter</li></ol></div>
+  <p class="wt">★ Often asked: single-pulse width 2d = 2π/n removes n-th harmonic, SPWM V<sub>01</sub> = M V<sub>dc</sub>, m<sub>f</sub> = f<sub>c</sub>/f<sub>r</sub>, harmonics near m<sub>f</sub> (bipolar) and 2m<sub>f</sub> (unipolar), ASCI uses class C.</p>
+</section>
+
+<h2>14.1 Need &amp; methods</h2>
+<ul><li>Voltage control is needed to compensate DC input changes and inverter regulation, and to keep <b>V/f constant</b> for induction-motor drives.</li>
+<li><b>Frequency</b> is set simply by the switching period (time each half cycle lasts).</li></ul>
+<table class="keep t"><tr><th>Method</th><th>How</th><th>Drawback</th></tr>
+<tr><td>External AC control</td><td>AC voltage controller after the inverter</td><td>high harmonics at low output voltage</td></tr>
+<tr><td>External DC control</td><td>vary DC input by controlled rectifier or chopper</td><td>extra converter stages, losses, filter, slow</td></tr>
+<tr><td>Series inverters</td><td>two inverters' outputs added via transformers with phase shift θ: V<sub>0</sub> = √(V<sub>1</sub>² + V<sub>2</sub>² + 2V<sub>1</sub>V<sub>2</sub> cos θ)</td><td>bulky, costly</td></tr>
+<tr><td><b>PWM (internal)</b></td><td>vary width of output pulses at fixed DC input</td><td><mark>best</mark> — no extra parts, low-order harmonics removed; needs fast switches, more switching loss</td></tr></table>
+
+<h2>14.2 Single-pulse modulation</h2>
+<p>One pulse of width 2d centred in each half cycle (rectangular reference compared with a triangular carrier).</p>
+<div class="box f"><b class="tag">Formula · single pulse (full bridge)</b><div class="eq">V<sub>or</sub> = V<sub>s</sub>√(2d/π) &nbsp;&nbsp; v<sub>0</sub> = Σ<sub>n odd</sub> (4V<sub>s</sub>/nπ) sin(nd) sin nωt</div><div class="eq">V<sub>01</sub> = (2√2V<sub>s</sub>/π) sin d &nbsp;&nbsp; <mark>n-th harmonic is zero when 2d = 2π/n</mark></div><div class="eq">pulse width 2d = πM (M = A<sub>r</sub>/A<sub>c</sub>, modulation index)</div></div>
+<p class="tip"><b>Exam tip:</b> to eliminate the 3rd harmonic, pulse width = 120° (d = 60°). Single-pulse gives large harmonics at low output — poor at low voltage.</p>
+
+<h2>14.3 Multiple-pulse &amp; sinusoidal PWM</h2>
+<table class="keep t"><tr><th>Multiple-pulse (uniform)</th><th>Sinusoidal PWM (SPWM)</th></tr>
+<tr><td>several equal-width pulses per half cycle; rectangular reference vs triangular carrier</td><td>pulse widths vary as sine of the pulse position; <b>sine</b> reference vs triangular carrier</td></tr>
+<tr><td>pulses per half cycle p = f<sub>c</sub>/(2f<sub>r</sub>) = m<sub>f</sub>/2; width δ = Mπ/p</td><td>output frequency = reference frequency f<sub>r</sub></td></tr>
+<tr><td>low-order harmonics reduced; higher-order raised (easy to filter)</td><td>removes all harmonics below ≈ m<sub>f</sub> − 2; most used</td></tr></table>
+<div class="box star"><b class="tag">★ SPWM relations</b><div class="eq">amplitude modulation index M = V<sub>r</sub>/V<sub>c</sub> &nbsp;&nbsp; frequency modulation ratio m<sub>f</sub> = f<sub>c</sub>/f<sub>r</sub></div><div class="eq">linear range (M ≤ 1): V<sub>01(peak)</sub> = M·V<sub>dc</sub> &nbsp; (V<sub>dc</sub> = V<sub>s</sub> full bridge, V<sub>s</sub>/2 half bridge) &nbsp;&nbsp; V<sub>01(rms)</sub> = MV<sub>dc</sub>/√2</div><div class="eq">bipolar: harmonics at m<sub>f</sub>, m<sub>f</sub> ± 2, m<sub>f</sub> ± 4, 2m<sub>f</sub> ± 1 … &nbsp;&nbsp; unipolar: first harmonics at <mark>2m<sub>f</sub> ± 1</mark></div></div>
+<ul><li>M > 1 ⇒ <b>over-modulation</b>: output rises non-linearly, low-order harmonics return; limit = square wave (4V<sub>dc</sub>/π).</li>
+<li>Choose m<sub>f</sub> as an <b>odd integer</b> (odd multiple of 3 for 3φ) to avoid even and triplen harmonics.</li>
+<li><b>Bipolar</b>: output switches between +V<sub>dc</sub> and −V<sub>dc</sub>; diagonal switches together. <b>Unipolar</b>: output between 0 and ±V<sub>dc</sub>; two legs compared with +v<sub>r</sub> and −v<sub>r</sub> — effective switching frequency doubled, smaller ripple and lower dv/dt (preferred).</li>
+<li>Other techniques: selective harmonic elimination, space-vector PWM (≈ 15 % more DC-bus utilisation), hysteresis current control.</li></ul>
+
+<h2>14.4 Current-source inverter — ASCI</h2>
+<div class="fig" data-fig="csi"></div>
+<ul><li>1φ CSI output current is a square wave ±I<sub>s</sub>: I<sub>01</sub> = 2√2 I<sub>s</sub>/π = 0.9I<sub>s</sub>; harmonic voltage across a capacitive load falls as 1/n² ⇒ CSI suits capacitive loads.</li>
+<li><b>Auto-sequential commutated inverter (ASCI)</b>: SCRs, commutating capacitors and isolating diodes; firing one pair turns off the other (<b>class C complementary</b>). Circuit turn-off time t<sub>c</sub> = RC ln 2 (R load); max frequency ≈ 1/(10RC).</li>
+<li>CSI is rugged (short-circuit proof) — used in large induction &amp; synchronous motor drives, induction heating.</li></ul>
+
+<h2>14.5 Series (resonant) inverter</h2>
+<ul><li>L and C in series with the load R; the RLC circuit is <mark>underdamped</mark> so current oscillates and self-commutates the SCRs (<b>class A</b>).</li>
+<li>ω<sub>r</sub> = √(1/LC − R²/4L²); each SCR conducts π/ω<sub>r</sub>; a dead (delay) time t<sub>d</sub> > t<sub>q</sub> is kept: output f = 1/[2(π/ω<sub>r</sub> + t<sub>d</sub>)] &lt; f<sub>r</sub>.</li>
+<li>Gives near-sinusoidal high-frequency output — induction heating, ultrasonic generators, fluorescent lighting. Drawback: supply current only in one half (high harmonics); limited frequency range.</li></ul>
+
+<!-- ============================== CHAPTER 15 ============================== -->
+<section class="chap" data-head="15 · AC Voltage Controllers &amp; Cycloconverters">
+  <div class="cn">15</div><h1>AC Voltage Controllers &amp; Cycloconverters</h1>
+  <p class="lead">AC → AC: change rms voltage at the same frequency (AC voltage controller), or change frequency directly (cycloconverter).</p>
+  <div class="fig" data-fig="acvc"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Phase vs integral control</li><li>Half-wave controller</li><li>Full-wave, R load</li><li>RL load range</li><li>Integral cycle</li><li>Sequence control</li><li>Cycloconverter basics</li><li>Step-down</li><li>Step-up</li><li>Applications</li></ol></div>
+  <p class="wt">★ Often asked: V<sub>or</sub> formula, RL load control range φ &lt; α &lt; π, integral-cycle V<sub>or</sub> = V<sub>s</sub>√k, step-down cycloconverter needs no forced commutation, f<sub>o</sub> ≤ f<sub>s</sub>/3 practical.</p>
+</section>
+
+<h2>15.1 AC voltage controllers</h2>
+<ul><li>Switches: two SCRs in <b>anti-parallel</b> (or a TRIAC for low power, or SCR + diode for half-wave). Line commutated — no commutation circuit.</li>
+<li><b>Phase control</b>: fire at α in each half cycle. <b>Integral-cycle (on–off) control</b>: whole cycles ON (n) and OFF (m) — for loads with large thermal/mechanical time constant (heaters, ovens); no harmonics of supply frequency but sub-harmonics.</li>
+<li>Uses: fan regulators, light dimmers, heater control, soft starting &amp; speed control of induction motors (fans, pumps), on-load tap changers, static VAR compensators (TCR).</li></ul>
+<div class="box f"><b class="tag">Formula · AC voltage controllers (R load)</b><div class="eq">full wave (bidirectional): V<sub>or</sub> = V<sub>s</sub>√[(1/π)(π − α + ½ sin 2α)]</div><div class="eq">half wave (SCR + diode): V<sub>or</sub> = V<sub>s</sub>√[(1/2π)(2π − α + ½ sin 2α)], &nbsp; V<sub>0(avg)</sub> = (V<sub>m</sub>/2π)(cos α − 1) ≠ 0 (DC component)</div><div class="eq">input PF = V<sub>or</sub>/V<sub>s</sub> &nbsp;&nbsp; I<sub>T(avg)</sub> = (V<sub>m</sub>/2πR)(1 + cos α) &nbsp;&nbsp; t<sub>c</sub> = π/ω</div><div class="eq">integral cycle: V<sub>or</sub> = V<sub>s</sub>√k, k = n/(n + m); &nbsp; PF = √k</div></div>
+<div class="box star"><b class="tag">★ RL load</b>Current lags by φ = tan<sup>−1</sup>(ωL/R). Control range is <mark class="g">φ ≤ α ≤ π</mark>. For α ≤ φ the load behaves as if connected directly to the supply (V<sub>or</sub> = V<sub>s</sub>, no control). With narrow gate pulses and α &lt; φ, only one SCR conducts (DC component!) ⇒ use a <b>continuous gate signal or pulse train</b>. Extinction angle β > π; conduction γ = β − α ≤ π.</div>
+<ul><li>Full-wave (symmetrical) control: no DC and no even harmonics. Half-wave controller injects DC into the supply — not used for motors/transformers.</li>
+<li><b>Sequence (multistage) control</b>: two or more transformer secondaries with SCR pairs — one stage fully ON (α = 0) while the next is phase controlled ⇒ better PF and fewer harmonics over the range. Sinusoidal regulator uses windings in binary ratio 1 : 2 : 4 ….</li></ul>
+
+<h2>15.2 Cycloconverters</h2>
+<div class="fig" data-fig="cyclo"></div>
+<ul><li>Direct AC (f<sub>s</sub>) → AC (f<sub>o</sub>) frequency changer with <b>no intermediate DC link</b>; basically a dual converter whose firing angle is varied continuously. Bidirectional power flow.</li>
+<li>Positive group (P) gives the positive half of the output, negative group (N) the negative half.</li></ul>
+<table class="keep t"><tr><th>Step-down cycloconverter</th><th>Step-up cycloconverter</th></tr>
+<tr><td>f<sub>o</sub> &lt; f<sub>s</sub> (practically f<sub>o</sub> ≤ f<sub>s</sub>/3)</td><td>f<sub>o</sub> > f<sub>s</sub></td></tr>
+<tr><td><mark>natural (line) commutation</mark></td><td>needs <b>forced commutation</b></td></tr>
+<tr><td>widely used — big low-speed drives</td><td>rarely used</td></tr></table>
+<table class="keep t"><tr><th>Advantages</th><th>Disadvantages</th></tr>
+<tr><td>single-stage conversion, regeneration easy, 4-quadrant</td><td>many SCRs (1φ bridge type 8; 3φ–3φ 18 or 36)</td></tr>
+<tr><td>near-sinusoidal output at low f; no DC-link capacitor</td><td>poor input PF, complex control, f<sub>o</sub> limited</td></tr>
+<tr><td>commutation failure does not short the supply (step-down)</td><td>output harmonic content rises as f<sub>o</sub> → f<sub>s</sub></td></tr></table>
+<p class="rem"><b>Uses:</b> cement and ball mill drives, rolling mills, ship propulsion, mine winders, gearless large motors, VSCF aircraft supply, induction heating (step-up).</p>
+
+<!-- ============================== CHAPTER 16 ============================== -->
+<section class="chap" data-head="16 · Electric Drives">
+  <div class="cn">16</div><h1>Electric Drives</h1>
+  <p class="lead">Converters + motors: DC drives fed by rectifiers and choppers, AC drives by voltage, frequency and slip-power control.</p>
+  <div class="fig" data-fig="drivequad"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Drive basics</li><li>DC motor equations</li><li>Speed control regions</li><li>1φ converter drives</li><li>3φ converter drives</li><li>Chopper drives</li><li>Braking</li><li>Induction motor control</li><li>V/f control</li><li>Slip power recovery</li></ol></div>
+  <p class="wt">★ Often asked: armature control below base speed (constant torque), field weakening above (constant power), which converter for 1/2/4 quadrants, V/f constant, static Kramer (sub-synchronous) vs Scherbius (both).</p>
+</section>
+
+<h2>16.1 DC motor relations</h2>
+<div class="box f"><b class="tag">Formula · separately excited DC motor</b><div class="eq">V<sub>t</sub> = E<sub>a</sub> + I<sub>a</sub>R<sub>a</sub> &nbsp;&nbsp; E<sub>a</sub> = K<sub>a</sub>φω = K<sub>m</sub>ω &nbsp;&nbsp; T = K<sub>a</sub>φI<sub>a</sub> = K<sub>m</sub>I<sub>a</sub></div><div class="eq">ω = (V<sub>t</sub> − I<sub>a</sub>R<sub>a</sub>)/(K<sub>a</sub>φ) &nbsp;&nbsp; K<sub>m</sub> (V·s/rad) = K<sub>m</sub> (N·m/A) in SI</div><div class="eq">DC series: φ ∝ I<sub>a</sub> ⇒ T = K I<sub>a</sub>², &nbsp; E = K I<sub>a</sub>ω</div></div>
+<div class="fig" data-fig="tspeed"></div>
+<ul><li><b>Below base speed</b>: vary armature voltage V<sub>t</sub> (via converter α or chopper duty), full field ⇒ <mark>constant torque</mark> region.</li>
+<li><b>Above base speed</b>: weaken field φ (field converter) at rated V<sub>t</sub> ⇒ <mark>constant power</mark> region (torque ∝ 1/ω).</li></ul>
+
+<h2>16.2 Converter-fed DC drives</h2>
+<table class="keep t"><tr><th>Drive</th><th>Armature V<sub>t</sub></th><th>Quadrants</th><th>Supply PF</th></tr>
+<tr><td>1φ half-wave</td><td>(V<sub>m</sub>/2π)(1 + cos α)</td><td>I</td><td>(1 + cos α)/√[π(π − α)]</td></tr>
+<tr><td>1φ semi-converter</td><td>(V<sub>m</sub>/π)(1 + cos α)</td><td>I</td><td>√2(1 + cos α)/√[π(π − α)]</td></tr>
+<tr><td>1φ full converter</td><td>(2V<sub>m</sub>/π) cos α</td><td>I, IV (regeneration)</td><td>(2√2/π) cos α</td></tr>
+<tr><td>1φ dual converter</td><td>(2V<sub>m</sub>/π) cos α<sub>1</sub> = −(2V<sub>m</sub>/π) cos α<sub>2</sub></td><td>all four</td><td>—</td></tr>
+<tr><td>3φ half-wave</td><td>(3V<sub>ml</sub>/2π) cos α</td><td>I, IV</td><td>0.675 cos α</td></tr>
+<tr><td>3φ semi-converter</td><td>(3V<sub>ml</sub>/2π)(1 + cos α)</td><td>I</td><td>(3/2π)(1 + cos α)</td></tr>
+<tr><td>3φ full converter</td><td>(3V<sub>ml</sub>/π) cos α</td><td>I, IV</td><td>(3/π) cos α</td></tr>
+<tr><td>3φ dual converter</td><td>(3V<sub>ml</sub>/π) cos α<sub>1</sub></td><td>all four</td><td>—</td></tr></table>
+<ul><li>Single-phase drives: up to ~15 kW; three-phase drives for larger power (less ripple → less armature heating, better commutation).</li>
+<li><b>Chopper drives</b> (battery vehicles, traction, metro): V<sub>t</sub> = αV<sub>s</sub>; class A for motoring, class B for <b>regenerative braking</b> (E<sub>a</sub> → supply), class C two-quadrant, class E four-quadrant. Fast response, high efficiency, smooth control.</li></ul>
+<table class="keep t"><tr><th>Braking</th><th>How</th></tr>
+<tr><td>Regenerative</td><td>E<sub>a</sub> > V; energy returned to supply (full converter α > 90°, class-B chopper)</td></tr>
+<tr><td>Dynamic (rheostatic)</td><td>armature disconnected and connected across a resistor; energy wasted as heat</td></tr>
+<tr><td>Plugging</td><td>supply reversed; very high current, fast stop; energy wasted</td></tr></table>
+
+<h2>16.3 AC drives — induction motor</h2>
+<table class="keep t"><tr><th>Method</th><th>Converter</th><th>Remarks</th></tr>
+<tr><td>Stator voltage control</td><td>AC voltage controller (TRIAC / anti-parallel SCRs)</td><td>T ∝ V²; narrow speed range, high slip loss; fans, pumps</td></tr>
+<tr><td>Frequency control</td><td>inverter / cycloconverter</td><td>above base f: field weakening (constant power)</td></tr>
+<tr><td><b>V/f control</b></td><td>PWM VSI (or rectifier + inverter)</td><td><mark>constant V/f ⇒ constant flux ⇒ constant T<sub>max</sub></mark>; wide speed range, most used</td></tr>
+<tr><td>Rotor resistance control</td><td>chopper-controlled external R (slip-ring)</td><td>simple, but slip power wasted</td></tr>
+<tr><td>Slip power recovery</td><td>rotor rectifier + line-commutated inverter</td><td>slip power fed back ⇒ efficient</td></tr>
+<tr><td>Vector (field-oriented) control</td><td>PWM inverter + DSP</td><td>DC-motor-like independent flux &amp; torque control</td></tr></table>
+<p class="rem"><b>Remember:</b> at low frequency the stator drop is significant, so V is boosted slightly above the V/f line (voltage boost). Synchronous motors are fed by VSI/CSI or load-commutated inverters (LCI) and cycloconverters.</p>
+<table class="keep t"><tr><th>Static Kramer drive</th><th>Static Scherbius drive</th></tr>
+<tr><td>diode bridge in rotor + line-commutated inverter</td><td>two phase-controlled bridges (DC link) or a cycloconverter in the rotor</td></tr>
+<tr><td>slip power flows only <b>out</b> of the rotor</td><td>slip power flows <b>both</b> ways</td></tr>
+<tr><td>speed control <mark>below synchronous</mark> only</td><td>speed control <mark>below and above</mark> synchronous</td></tr>
+<tr><td>constant-torque drive</td><td>constant-torque drive</td></tr></table>
+<p class="tip"><b>Exam tip:</b> slip ring motor only (rotor terminals needed) for rotor resistance and slip power recovery. Squirrel cage → stator side control (V, f, V/f).</p>
+
+<!-- ============================== FORMULA SHEET ============================== -->
+<section class="chap fs-open" data-head="Formula Sheet">
+  <div class="cn">★</div><h1>Formula Sheet</h1>
+  <p class="lead">The whole subject in a few pages. Read this on the morning of the exam.</p>
+  <div class="fig" data-fig="pcover"></div>
+</section>
+<table class="t fs"><tr><th>Topic</th><th>Must-know</th></tr>
+<tr><td>Basics</td><td>FF = V<sub>rms</sub>/V<sub>av</sub>; RF = √(FF² − 1); PF = (I<sub>s1</sub>/I<sub>s</sub>) cos φ<sub>1</sub> = CDF × DF; THD = √(1/CDF² − 1); ripple f = pf</td></tr>
+<tr><td>Diode</td><td>t<sub>rr</sub> = √(2Q<sub>rr</sub>/(di/dt)); I<sub>rr</sub> = √(2Q<sub>rr</sub> di/dt); S = t<sub>b</sub>/t<sub>a</sub>; Schottky fastest, ≤ 100 V</td></tr>
+<tr><td>Devices</td><td>BJT current-driven, −ve TC; MOSFET voltage-driven, +ve TC, fastest; IGBT = MOS input + BJT output; GTO β<sub>off</sub> 3–5</td></tr>
+<tr><td>SCR</td><td>I<sub>L</sub> ≈ 2–3 I<sub>H</sub>; t<sub>q</sub> = t<sub>rr</sub> + t<sub>gr</sub>; need t<sub>c</sub> > t<sub>q</sub>; I<sub>A</sub> = (α<sub>2</sub>I<sub>g</sub> + I<sub>CBO1</sub> + I<sub>CBO2</sub>)/[1 − (α<sub>1</sub> + α<sub>2</sub>)]</td></tr>
+<tr><td>Protection</td><td>series L for di/dt; RC snubber for dv/dt; MOV for surges; fuse I²t &lt; SCR I²t; T<sub>J</sub> − T<sub>A</sub> = P θ<sub>JA</sub></td></tr>
+<tr><td>Strings</td><td>η<sub>string</sub> = string rating/(n × one); DRF = 1 − η; R = (nV<sub>bm</sub> − V<sub>s</sub>)/[(n − 1)ΔI<sub>b</sub>]; C = (n − 1)ΔQ/(nV<sub>bm</sub> − V<sub>s</sub>)</td></tr>
+<tr><td>Firing</td><td>R: α ≤ 90°; RC: 0–180°, RC ≥ 4/ω; UJT η = R<sub>B1</sub>/R<sub>BB</sub>, V<sub>P</sub> = ηV<sub>BB</sub> + 0.7, T = RC ln[1/(1 − η)]</td></tr>
+<tr><td>Commutation</td><td>A load (underdamped); B I<sub>p</sub> = V<sub>s</sub>√(C/L) > I<sub>0</sub>; C t<sub>c</sub> = RC ln 2; D t<sub>c</sub> = CV<sub>s</sub>/I<sub>0</sub>; E external; F line, t<sub>c</sub> = π/ω</td></tr>
+<tr><td>1φ diode</td><td>HW V<sub>m</sub>/π, η 40.5 %, RF 1.21, TUF 0.287; FW 2V<sub>m</sub>/π, η 81 %, RF 0.482, TUF 0.672 (CT), 0.812 (bridge); PIV CT 2V<sub>m</sub></td></tr>
+<tr><td>1φ controlled</td><td>HW (V<sub>m</sub>/2π)(1 + cos α); full (2V<sub>m</sub>/π) cos α; semi (V<sub>m</sub>/π)(1 + cos α); RL HW (V<sub>m</sub>/2π)(cos α − cos β)</td></tr>
+<tr><td>1φ PF</td><td>full: I<sub>s1</sub> = 0.9I<sub>0</sub>, PF 0.9 cos α, THD 48.4 %; semi: DF cos α/2, PF √2(1 + cos α)/√[π(π − α)]</td></tr>
+<tr><td>Overlap</td><td>1φ: V<sub>0</sub> = (2V<sub>m</sub>/π) cos α − 4fL<sub>s</sub>I<sub>0</sub>; 3φ: (3V<sub>ml</sub>/π) cos α − 6fL<sub>s</sub>I<sub>0</sub>; cos α − cos(α + μ) = 2ωL<sub>s</sub>I<sub>0</sub>/V<sub>m(l)</sub></td></tr>
+<tr><td>Dual</td><td>α<sub>1</sub> + α<sub>2</sub> = 180°; i<sub>cp</sub> = 2V<sub>m</sub>(1 − cos α<sub>1</sub>)/ωL (1φ); 8 / 12 SCRs</td></tr>
+<tr><td>3φ diode</td><td>HW 0.827V<sub>mp</sub>, RF 18.3 %, TUF 0.664; bridge 3V<sub>ml</sub>/π = 1.35V<sub>L</sub>, RF 4.2 %, TUF 0.954, η 99.8 %; 120° each</td></tr>
+<tr><td>3φ controlled</td><td>HW (3V<sub>ml</sub>/2π) cos α (cont. ≤ 30°); full (3V<sub>ml</sub>/π) cos α (cont. ≤ 60°, R max 120°); disc. (3V<sub>ml</sub>/π)[1 + cos(α + 60°)]; semi (3V<sub>ml</sub>/2π)(1 + cos α)</td></tr>
+<tr><td>3φ PF</td><td>full: I<sub>s</sub> = 0.816I<sub>0</sub>, I<sub>s1</sub> = 0.78I<sub>0</sub>, PF 0.955 cos α, THD 31 %; semi (3/2π)(1 + cos α); HW 0.675 cos α</td></tr>
+<tr><td>Chopper</td><td>V<sub>0</sub> = αV<sub>s</sub>; V<sub>or</sub> = √α V<sub>s</sub>; step-up V<sub>s</sub>/(1 − α); step-up/down αV<sub>s</sub>/(1 − α); ΔI<sub>max</sub> = V<sub>s</sub>/4fL at α = 0.5</td></tr>
+<tr><td>Chopper classes</td><td>A: I; B: II; C: I + II; D: I + IV; E: all four; TRC (PWM / FM), CLC</td></tr>
+<tr><td>Thyristor chopper</td><td>voltage-comm. t<sub>c</sub> = CV<sub>s</sub>/I<sub>0</sub>, T<sub>on,min</sub> = π√(LC); current-comm. t<sub>c</sub> = (π − 2θ<sub>1</sub>)√(LC); load-comm. V<sub>0</sub> = 2CV<sub>s</sub>²f/I<sub>0</sub></td></tr>
+<tr><td>Buck</td><td>ΔI<sub>L</sub> = V<sub>s</sub>α(1 − α)/fL; ΔV<sub>C</sub> = V<sub>s</sub>α(1 − α)/(8LCf²); L<sub>c</sub> = (1 − α)R/2f</td></tr>
+<tr><td>Boost / buck–boost</td><td>ΔI<sub>L</sub> = αV<sub>s</sub>/fL; ΔV<sub>C</sub> = αI<sub>0</sub>/fC; L<sub>c</sub> = α(1 − α)²R/2f (boost), (1 − α)²R/2f (b-b); C<sub>c</sub> = α/2fR</td></tr>
+<tr><td>Isolated</td><td>flyback nαV<sub>s</sub>/(1 − α); forward nαV<sub>s</sub>; push–pull &amp; full bridge 2nαV<sub>s</sub>; half bridge nαV<sub>s</sub></td></tr>
+<tr><td>1φ inverter</td><td>HB V<sub>or</sub> = V<sub>s</sub>/2, V<sub>01</sub> = 0.45V<sub>s</sub>; FB V<sub>or</sub> = V<sub>s</sub>, V<sub>01</sub> = 0.9V<sub>s</sub>; v<sub>0</sub> = Σ(4V<sub>dc</sub>/nπ) sin nωt; THD 48.3 %</td></tr>
+<tr><td>3φ inverter</td><td>180°: V<sub>L</sub> = 0.816V<sub>s</sub>, V<sub>ph</sub> = 0.471V<sub>s</sub>, V<sub>L1</sub> = 0.78V<sub>s</sub>; 120°: V<sub>L</sub> = 0.707V<sub>s</sub>, V<sub>ph</sub> = 0.408V<sub>s</sub>; THD 31.08 %, no triplen</td></tr>
+<tr><td>PWM</td><td>single pulse V<sub>01</sub> = (2√2V<sub>s</sub>/π) sin d, 2d = 2π/n kills n-th; SPWM V<sub>01</sub> = MV<sub>dc</sub>; m<sub>f</sub> = f<sub>c</sub>/f<sub>r</sub>; unipolar harmonics 2m<sub>f</sub> ± 1</td></tr>
+<tr><td>CSI / series inv.</td><td>CSI I<sub>01</sub> = 0.9I<sub>s</sub>, capacitive load, no feedback diode; ASCI t<sub>c</sub> = RC ln 2; series inverter class A, ω<sub>r</sub> = √(1/LC − R²/4L²)</td></tr>
+<tr><td>AC controller</td><td>V<sub>or</sub> = V<sub>s</sub>√[(π − α + ½ sin 2α)/π]; RL: φ ≤ α ≤ π; integral V<sub>or</sub> = V<sub>s</sub>√k, PF = √k</td></tr>
+<tr><td>Cyclo</td><td>step-down natural commutation, f<sub>o</sub> ≤ f<sub>s</sub>/3; step-up forced commutation; no DC link</td></tr>
+<tr><td>DC drives</td><td>E = K<sub>m</sub>ω, T = K<sub>m</sub>I<sub>a</sub>; below base: armature V (const. T); above: field weakening (const. P); semi Q1, full Q1+Q4, dual 4Q</td></tr>
+<tr><td>AC drives</td><td>V/f constant ⇒ constant flux &amp; T<sub>max</sub>; stator V control T ∝ V²; Kramer sub-synchronous; Scherbius sub + super</td></tr></table>
+
+<h2>Last-day checklist</h2>
+<ol class="steps"><li>PF = CDF × DF; harmonics of a p-pulse converter: kp ± 1.</li><li>Power diode p<sup>+</sup>n<sup>−</sup>n<sup>+</sup>; Schottky fastest; t<sub>rr</sub> = √(2Q<sub>rr</sub>/(di/dt)).</li><li>MOSFET: voltage-driven, +ve TC, no second breakdown; IGBT = MOS + BJT.</li><li>SCR: J<sub>2</sub> reverse in forward blocking; I<sub>L</sub> > I<sub>H</sub>; t<sub>c</sub> > t<sub>q</sub>.</li><li>di/dt → series L; dv/dt → RC snubber; fuse I²t below SCR I²t.</li><li>TRIAC most sensitive in I<sup>+</sup>; GTO off by −ve gate; LASCR for HVDC; RCT = SCR + diode.</li><li>R firing ≤ 90°, RC 0–180°, UJT T = RC ln[1/(1 − η)].</li><li>Class C t<sub>c</sub> = RC ln 2, class D t<sub>c</sub> = CV<sub>s</sub>/I<sub>0</sub>, class F = line.</li><li>Bridge TUF 0.812 (1φ), 0.954 (3φ); CT PIV 2V<sub>m</sub>.</li><li>Full converter (2V<sub>m</sub>/π) cos α, inverts for α > 90°; semi only Q1.</li><li>3φ full converter (3V<sub>ml</sub>/π) cos α; continuous up to 60° with R load; PF 0.955 cos α.</li><li>Source inductance: overlap μ, V<sub>0</sub> drops by 4fL<sub>s</sub>I<sub>0</sub> (1φ), 6fL<sub>s</sub>I<sub>0</sub> (3φ).</li><li>Chopper αV<sub>s</sub>, V<sub>s</sub>/(1 − α), αV<sub>s</sub>/(1 − α); ripple max at α = 0.5.</li><li>Flyback = isolated buck–boost; forward = isolated buck; online UPS = no break.</li><li>Full-bridge square inverter V<sub>01</sub> = 0.9V<sub>s</sub>; 3φ 180° V<sub>L</sub> = 0.816V<sub>s</sub>; no triplen harmonics.</li><li>SPWM V<sub>01</sub> = MV<sub>dc</sub>; ACVC RL range φ to π; DC drive below base = const. torque.</li></ol>
+<p class="tip end"><b>All the best!</b> Now take the <b>Power Electronics and Drives – Test 1</b> on FreeTestSeries and check yourself.</p>
