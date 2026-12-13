@@ -179,5 +179,6 @@
     let start = 0;
     try { start = Math.max(0, Math.min(total - 1, parseInt(localStorage.getItem(KEY), 10) || 0)); } catch (e) {}
     build(start);
+    if (window.FTS && FTS.ready) FTS.ready("notes"); else document.body.dataset.readyKind = "notes";
   });
 })();

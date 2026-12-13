@@ -75,6 +75,7 @@
     ["view-instructions", "view-exam", "view-result", "view-solutions"].forEach((v) => $(v).classList.toggle("hidden", v !== id));
     $("timer").classList.toggle("hidden", id !== "view-exam");
     document.body.classList.toggle("in-exam", id === "view-exam");
+    if (id !== "view-exam") { const k = id === "view-instructions" ? "test" : "none"; if (window.FTS && FTS.ready) FTS.ready(k); else document.body.dataset.readyKind = k; }
     window.scrollTo(0, 0);
   }
 
