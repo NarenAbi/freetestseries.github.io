@@ -48,11 +48,10 @@
 
   function stats() {
     const ready = subjects.filter((s) => s.status === "ready");
-    const quick = ready.filter((s) => s.quick !== false);
-    const topics = quick.reduce((t, s) => t + (s.topics || 0), 0);
-    const done = quick.reduce((t, s) => t + Math.min(revised(s.slug).size, s.topics || 0), 0);
+    const chapters = ready.reduce((t, s) => t + (s.topics || 0), 0);
+    const pages = ready.reduce((t, s) => t + (s.book ? s.book.pages || 0 : 0), 0);
     document.getElementById("notes-stats").innerHTML = [
-      [subjects.length, "Subjects"], [ready.length, "Ready to read"], [topics, "Topics"], [topics ? Math.round(done / topics * 100) + "%" : "0%", "You've revised"]
+      [subjects.length, "Subjects"], [ready.length, "Ready to read"], [chapters, "Chapters"], [pages, "Notebook pages"]
     ].map(([n, l]) => `<li><b>${n}</b><span>${l}</span></li>`).join("");
   }
 

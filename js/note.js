@@ -4,6 +4,8 @@
   const slug = new URLSearchParams(location.search).get("s") || "";
   const subjects = window.NOTES_INDEX || [];
   const meta = subjects.find((s) => s.slug === slug);
+  // Subjects without typed quick notes: send old links to the notebook instead.
+  if (meta && meta.quick === false && meta.book) { location.replace("notebook.html?s=" + encodeURIComponent(slug)); return; }
   const body = document.getElementById("note-body");
   const head = document.getElementById("note-head");
   const toc = document.getElementById("toc");
