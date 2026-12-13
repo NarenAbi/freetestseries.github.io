@@ -32,6 +32,10 @@ body { font-family: var(--hand); color: var(--ink); -webkit-print-color-adjust: 
 .phead { position: absolute; top: 5mm; left: 15mm; right: 9mm; font: 600 13px/1 var(--title); color: #8a8fa6; display: flex; justify-content: space-between; }
 .phead b { color: var(--purple); font-weight: 700; }
 .pfoot { position: absolute; bottom: 4.2mm; left: 0; right: 0; text-align: center; font: 700 15px/1 var(--title); color: var(--blue); }
+.pfoot .au { position: absolute; bottom: 1px; font: 600 11.5px/1 var(--title); color: #8a8fa6; letter-spacing: .2px; }
+.pfoot .au.l { left: 15mm; } .pfoot .au.r { right: 9mm; }
+.cv-author { position: absolute; bottom: 11mm; left: 0; right: 0; font: 700 17px/1.45 var(--title); color: var(--blue); }
+.cv-author small { display: block; font-size: 13px; font-weight: 600; color: #8a8fa6; }
 .pfoot span { display: inline-block; min-width: 8mm; padding: 1px 6px; border: 1.6px solid var(--blue); border-radius: 50% 44% 52% 46% / 48% 54% 46% 52%; }
 .pbody { position: absolute; top: 11mm; bottom: 12mm; left: 15mm; right: 8.5mm; font-size: 13.6px; line-height: 1.42; }
 .pbody > *:first-child { margin-top: 0; }
@@ -146,7 +150,7 @@ section.key .box { margin: 4mm 0 3mm; }
   function newPage() {
     count++;
     const p = document.createElement("div"); p.className = "page";
-    p.innerHTML = `<div class="phead"><span>__SUBJECT__ · short notes</span><b>${head}</b></div><div class="pbody"></div><div class="pfoot"><span>${count}</span></div>`;
+    p.innerHTML = `<div class="phead"><span>__SUBJECT__ · short notes</span><b>${head}</b></div><div class="pbody"></div><div class="pfoot"><i class="au l">RK Sir · Electrical Nest (RK Electrical Grid)</i><span>${count}</span><i class="au r">with Kumudhini Ma'am</i></div>`;
     book.appendChild(p); body = p.querySelector(".pbody"); return p;
   }
   const over = () => body.scrollHeight > body.clientHeight + 1;
