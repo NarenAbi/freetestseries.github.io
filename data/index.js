@@ -52,6 +52,18 @@ window.TEST_INDEX = [
     duration: 180
   },
   {
+    id: "tnpsc-ae-full-mock-05",
+    exam: "TNPSC AE",
+    category: "full",
+    subject: "Full Mock",
+    number: 5,
+    title: "Full Mock Test 5",
+    description: "Modelled question by question on the TNMAWS 2024 Electrical Engineering (Degree) paper: the same 200 questions in the same order with the same 16 diagrams. Theory questions keep their concepts; numerical questions use new values, each answer worked step by step with a Quick recap. 3 hours, no negative marking.",
+    questions: 200,
+    marks: 300,
+    duration: 180
+  },
+  {
     id: "tnpsc-ae-circuits-01",
     exam: "TNPSC AE",
     category: "subject",
