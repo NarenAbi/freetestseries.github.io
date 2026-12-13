@@ -706,12 +706,12 @@ test = {
   "title": "Full Mock Test 4",
   "duration": 180, "negativeFraction": 0, "answerNotKnown": True,
   "instructions": [
-    "Full-length model test on the TNPSC AE (Electrical) Code 400 pattern, the paper also used for TNEB (TNPDCL) Assistant Engineer posts: 200 questions, 300 marks, 3 hours.",
-    "Questions follow the subjects, order and style of the 2025 question paper (it starts with Electronics and ends with Electromagnetic Fields), with new numbers and twists and 31 diagram and graph questions — circuits, K-map, block diagrams, waveforms and characteristic curves.",
-    "All questions carry equal marks (1½ each). There is no negative marking.",
-    "Each question has options (A) to (D) and (E) Answer not known. Choose (E) if you do not know the answer.",
+    "A complete 200-question practice paper covering all 11 subjects of the TNPSC AE (Electrical) syllabus — 300 marks, 3 hours.",
+    "This paper has many diagram and graph questions. Read each figure carefully, work step by step, and trust your preparation — you know more than you think.",
+    "All questions carry equal marks (1½ each). There is no negative marking, so attempt every question you can.",
+    "Each question has options (A) to (D) and (E) Answer not known. Choose (E) only if you really cannot work it out.",
     "Use the section tabs or the question palette to move between subjects. The timer keeps running even if you close the page.",
-    "After you submit, every solution shows the worked answer and a short Quick recap of related exam points."
+    "After you submit, every solution is explained step by step with a Quick recap of related points — reading them is like revising the whole syllabus once more."
   ],
   "sections": sections
 }

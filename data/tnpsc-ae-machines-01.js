@@ -7,12 +7,12 @@
  "negativeFraction": 0,
  "answerNotKnown": true,
  "instructions": [
-  "100 questions on Electrical Machines. Each question carries 1½ marks (total 150 marks).",
-  "Each question has five options, (A) to (E). Choose (E) Answer not known if you do not know the answer.",
-  "There is no negative marking for wrong answers.",
+  "100 questions on Electrical Machines, covering DC machines, transformers, induction, synchronous and special machines. 90 minutes.",
+  "Machines carries a big share of the marks. Strong preparation here gives you a real lead.",
+  "Each question carries 1½ marks (150 marks in all) and has five options, (A) to (E). Choose (E) Answer not known only if you really cannot work it out. There is no negative marking.",
   "The timer keeps running even if you close the page. The test submits itself when the time is over.",
-  "Your marks, the answer key and the solutions appear after you submit."
- ],
+  "After you submit, read the solutions carefully — they explain every step and turn each question into quick revision."
+],
  "sections": [
   {
    "name": "Electrical Machines",

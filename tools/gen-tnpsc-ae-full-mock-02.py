@@ -704,12 +704,12 @@ test = {
   "title": "Full Mock Test 2",
   "duration": 180, "negativeFraction": 0, "answerNotKnown": True,
   "instructions": [
-    "Full-length model test on the latest TNPSC AE (Electrical) Code 400 pattern: 200 questions, 300 marks, 3 hours.",
-    "Questions follow the same subjects, order and style as the recent question paper, with new numbers and new twists.",
-    "All questions carry equal marks (1½ each). There is no negative marking.",
-    "Each question has options (A) to (D) and (E) Answer not known. Choose (E) if you do not know the answer.",
+    "A complete 200-question practice paper covering all 11 subjects of the TNPSC AE (Electrical) syllabus — 300 marks, 3 hours.",
+    "Don't worry about your score on the first attempt — every mistake you understand here is one you will never make in the exam hall.",
+    "All questions carry equal marks (1½ each). There is no negative marking, so attempt every question you can.",
+    "Each question has options (A) to (D) and (E) Answer not known. Choose (E) only if you really cannot work it out.",
     "Use the section tabs or the question palette to move between subjects. The timer keeps running even if you close the page.",
-    "The test submits itself when the time is over. Your score, section-wise analysis and full worked solutions appear after you submit."
+    "After you submit, every solution is explained step by step with a Quick recap of related points — reading them is like revising the whole syllabus once more."
   ],
   "sections": sections
 }

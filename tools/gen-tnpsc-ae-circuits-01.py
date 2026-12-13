@@ -381,11 +381,11 @@ test = {
   "title": "Electrical Circuits – Test 1",
   "duration": 90, "negativeFraction": 0, "answerNotKnown": True,
   "instructions": [
-    "100 questions on Electrical Circuits, the subject of Unit I of the TNPSC AE (Electrical) Code 400 paper, also used for TNEB (TNPDCL) Assistant Engineer posts. Each question carries 1½ marks (total 150 marks); 90 minutes.",
-    "About half the questions are diagram questions, as in the real paper: study the circuit or graph and find the resistance, voltage, current, power or equivalent asked for.",
-    "Each question has five options, (A) to (E). Choose (E) Answer not known if you do not know the answer. There is no negative marking.",
+    "100 questions on Electrical Circuits, covering circuit laws, network theorems, transients, AC circuits, resonance, three-phase systems, coupled circuits and two-port networks — with 51 diagram questions. 90 minutes.",
+    "Circuits is the foundation of the whole paper. Master it here and every other subject becomes easier.",
+    "Each question carries 1½ marks (150 marks in all) and has five options, (A) to (E). Choose (E) Answer not known only if you really cannot work it out. There is no negative marking.",
     "The timer keeps running even if you close the page. The test submits itself when the time is over.",
-    "After you submit, every solution shows the worked steps and a short Quick recap of related exam points."
+    "After you submit, read the solutions carefully — they explain every step and turn each question into quick revision."
   ],
   "sections": sections
 }

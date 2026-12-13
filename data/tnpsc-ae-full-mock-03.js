@@ -8,13 +8,13 @@
  "negativeFraction": 0,
  "answerNotKnown": true,
  "instructions": [
-  "Full-length model test on the TNPSC AE (Electrical) Code 400 pattern, the paper also used for TNEB (TNPDCL) Assistant Engineer posts: 200 questions, 300 marks, 3 hours.",
-  "Questions follow the subjects, order and style of the 2025 question paper — including circuit diagrams, graphs, a signal flow graph and a flowchart — with new numbers and twists.",
-  "All questions carry equal marks (1½ each). There is no negative marking.",
-  "Each question has options (A) to (D) and (E) Answer not known. Choose (E) if you do not know the answer.",
+  "A complete 200-question practice paper covering all 11 subjects of the TNPSC AE (Electrical) syllabus — 300 marks, 3 hours.",
+  "Circuit diagrams, graphs and flowcharts are where many candidates lose marks. Practise them calmly here and they will become your strength.",
+  "All questions carry equal marks (1½ each). There is no negative marking, so attempt every question you can.",
+  "Each question has options (A) to (D) and (E) Answer not known. Choose (E) only if you really cannot work it out.",
   "Use the section tabs or the question palette to move between subjects. The timer keeps running even if you close the page.",
-  "After you submit, every solution shows the worked answer and a short Quick recap of related exam points."
- ],
+  "After you submit, every solution is explained step by step with a Quick recap of related points — reading them is like revising the whole syllabus once more."
+],
  "sections": [
   {
    "name": "DSP & Communication",

@@ -8,12 +8,12 @@
  "negativeFraction": 0,
  "answerNotKnown": true,
  "instructions": [
-  "Full-length model test on the TNPSC AE (Electrical) Code 400 pattern, the paper also used for TNEB (TNPDCL) Assistant Engineer posts: 200 questions, 300 marks, 3 hours.",
-  "This paper follows the TNMAWS 2024 Electrical Engineering (Degree standard) question paper question by question, in the same order and with the same diagrams. Theory questions keep the same concepts; numerical questions use new values.",
-  "All questions carry equal marks (1½ each). There is no negative marking.",
-  "Each question has options (A) to (D) and (E) Answer not known. Choose (E) if you do not know the answer.",
+  "A complete 200-question practice paper covering all 11 subjects of the TNPSC AE (Electrical) syllabus — 300 marks, 3 hours.",
+  "Pace yourself — about 50 seconds a question. Answer the ones you know first, mark the rest for review, and come back to them with a fresh mind.",
+  "All questions carry equal marks (1½ each). There is no negative marking, so attempt every question you can.",
+  "Each question has options (A) to (D) and (E) Answer not known. Choose (E) only if you really cannot work it out.",
   "Use the section tabs or the question palette to move between subjects. The timer keeps running even if you close the page.",
-  "After you submit, every solution shows the worked answer and a short Quick recap of related exam points."
+  "After you submit, every solution is explained step by step with a Quick recap of related points — reading them is like revising the whole syllabus once more."
  ],
  "sections": [
   {
@@ -82,7 +82,7 @@
       "The circuit becomes critically damped regardless of component values"
      ],
      "answer": 2,
-     "explanation": "In a series loop the order of elements does not matter: R, L and C carry the same current and the characteristic equation s<sup>2</sup> + (R/L)s + 1/(LC) = 0 is unchanged. So <mark class=\"key\">the response is the same</mark>.<br>Note: the key printed with the source paper marked 'settling time increases'. That is not correct for a series circuit, so the option has been corrected here.<div class=\"pts\"><b>📌 Quick recap</b><ul><li>Damping depends only on R, L and C values: ζ = (R/2)√(C/L).</li></ul></div>"
+     "explanation": "In a series loop the order of elements does not matter: R, L and C carry the same current and the characteristic equation s<sup>2</sup> + (R/L)s + 1/(LC) = 0 is unchanged. So <mark class=\"key\">the response is the same</mark>.<div class=\"pts\"><b>📌 Quick recap</b><ul><li>Damping depends only on R, L and C values: ζ = (R/2)√(C/L).</li></ul></div>"
     },
     {
      "type": "mcq",
@@ -307,7 +307,7 @@
       "It remains the same"
      ],
      "answer": 0,
-     "explanation": "Each positive charge now feels repulsion from the other (kq<sup>2</sup>/d<sup>2</sup>) and attraction towards the centre charge (kqQ/(d/2)<sup>2</sup> = 4kqQ/d<sup>2</sup>). With Q &lt; q/4 the net force is still outward but <mark class=\"key\">smaller</mark>.<br>Note: the force between the two positive charges themselves is unchanged (superposition); the question has been worded to ask for the net force, which is what the original key intended.<div class=\"pts\"><b>📌 Quick recap</b><ul><li>Coulomb: F = Q<sub>1</sub>Q<sub>2</sub>/(4πε<sub>0</sub>ε<sub>r</sub>r<sup>2</sup>).</li><li>If Q = q/4 exactly, the net force on each positive charge is zero.</li></ul></div>"
+     "explanation": "Each positive charge now feels repulsion from the other (kq<sup>2</sup>/d<sup>2</sup>) and attraction towards the centre charge (kqQ/(d/2)<sup>2</sup> = 4kqQ/d<sup>2</sup>). With Q &lt; q/4 the net force is still outward but <mark class=\"key\">smaller</mark>.<div class=\"pts\"><b>📌 Quick recap</b><ul><li>Coulomb: F = Q<sub>1</sub>Q<sub>2</sub>/(4πε<sub>0</sub>ε<sub>r</sub>r<sup>2</sup>).</li><li>If Q = q/4 exactly, the net force on each positive charge is zero.</li></ul></div>"
     },
     {
      "type": "mcq",
@@ -320,7 +320,7 @@
       "Points directly away from the sheet and has a magnitude proportional to σ and d"
      ],
      "answer": 0,
-     "explanation": "By Gauss's law, <mark class=\"key\">E = σ/(2ε<sub>0</sub>)</mark>, normal to the sheet and pointing away from it (σ &gt; 0). It does not depend on the distance d.<br>Note: the source key chose 'proportional to σ and d'; the field of an infinite sheet is independent of d, so the options have been corrected.<div class=\"pts\"><b>📌 Quick recap</b><ul><li>Between two oppositely charged plates: E = σ/ε<sub>0</sub>.</li><li>Line charge: E = λ/(2πε<sub>0</sub>r); point charge: E = Q/(4πε<sub>0</sub>r<sup>2</sup>).</li></ul></div>"
+     "explanation": "By Gauss's law, <mark class=\"key\">E = σ/(2ε<sub>0</sub>)</mark>, normal to the sheet and pointing away from it (σ &gt; 0). It does not depend on the distance d.<div class=\"pts\"><b>📌 Quick recap</b><ul><li>Between two oppositely charged plates: E = σ/ε<sub>0</sub>.</li><li>Line charge: E = λ/(2πε<sub>0</sub>r); point charge: E = Q/(4πε<sub>0</sub>r<sup>2</sup>).</li></ul></div>"
     },
     {
      "type": "mcq",
@@ -705,7 +705,7 @@
       "500 pF"
      ],
      "answer": 0,
-     "explanation": "Schering bridge balance: C<sub>x</sub> = C<sub>2</sub> × R<sub>4</sub>/R<sub>3</sub> = 200 × 4/10 = <mark class=\"key\">80 pF</mark> (and r<sub>x</sub> = R<sub>3</sub>C<sub>4</sub>/C<sub>2</sub>).<br>Note: the source question gave a 'detector resistance', which does not appear in the balance equation; the arm values have been stated correctly here.<div class=\"pts\"><b>📌 Quick recap</b><ul><li>Dissipation factor D = ωC<sub>4</sub>R<sub>4</sub>.</li><li>Used for capacitors, insulating materials and bushings at high voltage.</li></ul></div>"
+     "explanation": "Schering bridge balance: C<sub>x</sub> = C<sub>2</sub> × R<sub>4</sub>/R<sub>3</sub> = 200 × 4/10 = <mark class=\"key\">80 pF</mark> (and r<sub>x</sub> = R<sub>3</sub>C<sub>4</sub>/C<sub>2</sub>).<div class=\"pts\"><b>📌 Quick recap</b><ul><li>Dissipation factor D = ωC<sub>4</sub>R<sub>4</sub>.</li><li>Used for capacitors, insulating materials and bushings at high voltage.</li></ul></div>"
     },
     {
      "type": "mcq",
@@ -770,7 +770,7 @@
       "Only a current coil"
      ],
      "answer": 2,
-     "explanation": "A power factor meter compares the phase of voltage and current, so it has <mark class=\"key\">a fixed current coil and two moving pressure (voltage) coils</mark> at right angles.<br>Note: the key printed with the source paper said 'only current coil'; that is not correct, so the answer here follows the standard construction.<div class=\"pts\"><b>📌 Quick recap</b><ul><li>No controlling spring is used — the pointer stays where it was when disconnected.</li></ul></div>"
+     "explanation": "A power factor meter compares the phase of voltage and current, so it has <mark class=\"key\">a fixed current coil and two moving pressure (voltage) coils</mark> at right angles.<div class=\"pts\"><b>📌 Quick recap</b><ul><li>No controlling spring is used — the pointer stays where it was when disconnected.</li></ul></div>"
     },
     {
      "type": "mcq",
@@ -853,7 +853,7 @@
       "Stable"
      ],
      "answer": 0,
-     "explanation": "A zero row means roots symmetric about the origin (on the jω-axis or in mirror pairs). Repeated jω-axis roots give responses like t sin ωt that grow → <mark class=\"key\">unstable</mark>.<br>Note: the condition 'repeated roots' has been added to the source wording so that a single answer is correct (with simple, non-repeated jω roots the system is marginally stable).<div class=\"pts\"><b>📌 Quick recap</b><ul><li>Form the auxiliary equation from the row above, differentiate it and continue the array.</li></ul></div>"
+     "explanation": "A zero row means roots symmetric about the origin (on the jω-axis or in mirror pairs). Repeated jω-axis roots give responses like t sin ωt that grow → <mark class=\"key\">unstable</mark>.<div class=\"pts\"><b>📌 Quick recap</b><ul><li>Form the auxiliary equation from the row above, differentiate it and continue the array.</li></ul></div>"
     },
     {
      "type": "mcq",
@@ -1124,7 +1124,7 @@
       "Reverse and build up normally"
      ],
      "answer": 1,
-     "explanation": "The reversed field current opposes the residual magnetism, so the flux and the emf <mark class=\"key\">collapse to almost zero</mark> — the generator fails to build up.<br>Note: for a separately excited machine, reversing the field would just reverse the polarity; the question has been worded for a self-excited machine to make the answer definite.<div class=\"pts\"><b>📌 Quick recap</b><ul><li>Build-up needs residual flux, correct field polarity and R<sub>f</sub> below the critical resistance.</li></ul></div>"
+     "explanation": "The reversed field current opposes the residual magnetism, so the flux and the emf <mark class=\"key\">collapse to almost zero</mark> — the generator fails to build up.<div class=\"pts\"><b>📌 Quick recap</b><ul><li>Build-up needs residual flux, correct field polarity and R<sub>f</sub> below the critical resistance.</li></ul></div>"
     },
     {
      "type": "mcq",
@@ -1982,7 +1982,7 @@
       "1.0 mH"
      ],
      "answer": 1,
-     "explanation": "V<sub>m</sub> = 230√2 = 325.3 V; V<sub>do</sub> = 2V<sub>m</sub>/π = 207.1 V. cos α = 180/207.1 = 0.869 → α = 29.6°.<br>Overlap (current reverses from +I<sub>d</sub> to −I<sub>d</sub>): cos α − cos(α + μ) = 2ωL<sub>s</sub>I<sub>d</sub>/V<sub>m</sub>.<br>cos 29.6° − cos 34.6° = 0.869 − 0.823 = 0.0463.<br>L<sub>s</sub> = 0.0463 × 325.3/(2 × 314.16 × 12) = <mark class=\"key\">2.0 mH</mark>.<br>Note: the source key used I<sub>d</sub> instead of 2I<sub>d</sub> (giving twice the value); in a single-phase bridge the source current changes by 2I<sub>d</sub> during overlap.<div class=\"pts\"><b>📌 Quick recap</b><ul><li>Voltage drop due to overlap ΔV = 2ωL<sub>s</sub>I<sub>d</sub>/π.</li></ul></div>"
+     "explanation": "V<sub>m</sub> = 230√2 = 325.3 V; V<sub>do</sub> = 2V<sub>m</sub>/π = 207.1 V. cos α = 180/207.1 = 0.869 → α = 29.6°.<br>Overlap (current reverses from +I<sub>d</sub> to −I<sub>d</sub>): cos α − cos(α + μ) = 2ωL<sub>s</sub>I<sub>d</sub>/V<sub>m</sub>.<br>cos 29.6° − cos 34.6° = 0.869 − 0.823 = 0.0463.<br>L<sub>s</sub> = 0.0463 × 325.3/(2 × 314.16 × 12) = <mark class=\"key\">2.0 mH</mark>.<div class=\"pts\"><b>📌 Quick recap</b><ul><li>Voltage drop due to overlap ΔV = 2ωL<sub>s</sub>I<sub>d</sub>/π.</li></ul></div>"
     },
     {
      "type": "mcq",
@@ -2008,7 +2008,7 @@
       "100 μH"
      ],
      "answer": 1,
-     "explanation": "D = V<sub>o</sub>/V<sub>s</sub> = 0.5. ΔI = (V<sub>s</sub> − V<sub>o</sub>)D/(fL) → L = (24 − 12) × 0.5/(20 000 × 1.5) = <mark class=\"key\">200 μH</mark>.<br>Note: the source key value (66.67 μH) does not satisfy this formula; the answer here is worked from first principles.<div class=\"pts\"><b>📌 Quick recap</b><ul><li>For a 30 mV output ripple: C = ΔI/(8fΔV) = 1.5/(8 × 20 000 × 0.03) = 312.5 μF.</li><li>Ripple current is largest at D = 0.5.</li></ul></div>"
+     "explanation": "D = V<sub>o</sub>/V<sub>s</sub> = 0.5. ΔI = (V<sub>s</sub> − V<sub>o</sub>)D/(fL) → L = (24 − 12) × 0.5/(20 000 × 1.5) = <mark class=\"key\">200 μH</mark>.<div class=\"pts\"><b>📌 Quick recap</b><ul><li>For a 30 mV output ripple: C = ΔI/(8fΔV) = 1.5/(8 × 20 000 × 0.03) = 312.5 μF.</li><li>Ripple current is largest at D = 0.5.</li></ul></div>"
     },
     {
      "type": "mcq",
@@ -2021,7 +2021,7 @@
       "230 V"
      ],
      "answer": 0,
-     "explanation": "With sine PWM (linear range) the peak of the fundamental = m<sub>a</sub>V<sub>dc</sub> ≤ V<sub>dc</sub>. So V<sub>dc</sub> ≥ 230√2 = <mark class=\"key\">325 V</mark>.<br>Note: the source question did not state the inverter type, which makes its answer ambiguous; it has been specified here.<div class=\"pts\"><b>📌 Quick recap</b><ul><li>Square-wave full bridge: V<sub>1,rms</sub> = 0.9V<sub>dc</sub>; half bridge gives half of a full bridge.</li></ul></div>"
+     "explanation": "With sine PWM (linear range) the peak of the fundamental = m<sub>a</sub>V<sub>dc</sub> ≤ V<sub>dc</sub>. So V<sub>dc</sub> ≥ 230√2 = <mark class=\"key\">325 V</mark>.<div class=\"pts\"><b>📌 Quick recap</b><ul><li>Square-wave full bridge: V<sub>1,rms</sub> = 0.9V<sub>dc</sub>; half bridge gives half of a full bridge.</li></ul></div>"
     },
     {
      "type": "mcq",
@@ -2195,7 +2195,7 @@
       "64 KB and 256"
      ],
      "answer": 3,
-     "explanation": "16 address lines → 2<sup>16</sup> = 65 536 bytes = <mark class=\"key\">64 KB</mark>. IN/OUT use an 8-bit port address → <mark class=\"key\">256 input and 256 output ports</mark> (the 8-bit address appears on both A<sub>15</sub>–A<sub>8</sub> and AD<sub>7</sub>–AD<sub>0</sub>).<br>Note: the source question was garbled; it has been rewritten to test the same addressing idea.<div class=\"pts\"><b>📌 Quick recap</b><ul><li>AD<sub>7</sub>–AD<sub>0</sub> is multiplexed (address/data), separated using ALE.</li></ul></div>"
+     "explanation": "16 address lines → 2<sup>16</sup> = 65 536 bytes = <mark class=\"key\">64 KB</mark>. IN/OUT use an 8-bit port address → <mark class=\"key\">256 input and 256 output ports</mark> (the 8-bit address appears on both A<sub>15</sub>–A<sub>8</sub> and AD<sub>7</sub>–AD<sub>0</sub>).<div class=\"pts\"><b>📌 Quick recap</b><ul><li>AD<sub>7</sub>–AD<sub>0</sub> is multiplexed (address/data), separated using ALE.</li></ul></div>"
     },
     {
      "type": "mcq",
@@ -2208,7 +2208,7 @@
       "18 cycles"
      ],
      "answer": 0,
-     "explanation": "The first fetch takes 4 cycles; after that each fetch overlaps the previous execution (6 ≥ 4).<br>Total = 4 + 3 × 6 = <mark class=\"key\">22 cycles</mark> (without overlap: 3 × 10 = 30).<br>Note: the source key for the two-instruction version (13 cycles) ignored the second execution; the question has been re-worked with correct pipelining.<div class=\"pts\"><b>📌 Quick recap</b><ul><li>8086 has a 6-byte instruction queue (8088: 4 bytes).</li></ul></div>"
+     "explanation": "The first fetch takes 4 cycles; after that each fetch overlaps the previous execution (6 ≥ 4).<br>Total = 4 + 3 × 6 = <mark class=\"key\">22 cycles</mark> (without overlap: 3 × 10 = 30).<div class=\"pts\"><b>📌 Quick recap</b><ul><li>8086 has a 6-byte instruction queue (8088: 4 bytes).</li></ul></div>"
     },
     {
      "type": "mcq",
@@ -2221,7 +2221,7 @@
       "Always reduces clock cycles for every operation"
      ],
      "answer": 1,
-     "explanation": "Accumulator-based architecture keeps instructions short and simple, but <mark class=\"key\">every operation must pass through A</mark>, adding extra moves (less flexible).<br>Note: the source said '16-bit accumulator'; the 8051 accumulator is 8-bit (DPTR is the 16-bit register).<div class=\"pts\"><b>📌 Quick recap</b><ul><li>8051 has 4 register banks of R0–R7.</li></ul></div>"
+     "explanation": "Accumulator-based architecture keeps instructions short and simple, but <mark class=\"key\">every operation must pass through A</mark>, adding extra moves (less flexible).<div class=\"pts\"><b>📌 Quick recap</b><ul><li>8051 has 4 register banks of R0–R7.</li></ul></div>"
     },
     {
      "type": "mcq",
@@ -2234,7 +2234,7 @@
       "It is incremented to point to the next instruction only"
      ],
      "answer": 1,
-     "explanation": "CALL pushes the return address (address of the next instruction) onto the stack and <mark class=\"key\">loads PC with the subroutine address</mark>; RET pops the return address back into PC.<br>Note: the source key chose 'loaded with the return address' — that happens at RET, not at CALL.<div class=\"pts\"><b>📌 Quick recap</b><ul><li>CALL takes 18 T-states; SP decreases by 2.</li></ul></div>"
+     "explanation": "CALL pushes the return address (address of the next instruction) onto the stack and <mark class=\"key\">loads PC with the subroutine address</mark>; RET pops the return address back into PC.<div class=\"pts\"><b>📌 Quick recap</b><ul><li>CALL takes 18 T-states; SP decreases by 2.</li></ul></div>"
     },
     {
      "type": "mcq",
@@ -2247,7 +2247,7 @@
       "The data at that location is silently corrupted"
      ],
      "answer": 1,
-     "explanation": "The segment-limit check raises a <mark class=\"key\">general protection fault (exception 13)</mark>, handled by the OS.<br>Note: the basic 8086 (real mode) has no memory protection; the question has been specified for protected mode.<div class=\"pts\"><b>📌 Quick recap</b><ul><li>8086 segments are 64 KB, with no limit checking.</li></ul></div>"
+     "explanation": "The segment-limit check raises a <mark class=\"key\">general protection fault (exception 13)</mark>, handled by the OS.<div class=\"pts\"><b>📌 Quick recap</b><ul><li>8086 segments are 64 KB, with no limit checking.</li></ul></div>"
     },
     {
      "type": "mcq",
@@ -2286,7 +2286,7 @@
       "SETB C"
      ],
      "answer": 0,
-     "explanation": "8051: <mark class=\"key\">DA A</mark> (decimal adjust accumulator after ADD/ADDC).<br>Note: DAA is the 8085/8086 mnemonic; the key printed with the source paper chose 'DAA', but for the 8051 the instruction is DA A.<div class=\"pts\"><b>📌 Quick recap</b><ul><li>It adds 06H/60H when a nibble exceeds 9 or a carry/auxiliary carry occurs.</li></ul></div>"
+     "explanation": "8051: <mark class=\"key\">DA A</mark> (decimal adjust accumulator after ADD/ADDC).<div class=\"pts\"><b>📌 Quick recap</b><ul><li>It adds 06H/60H when a nibble exceeds 9 or a carry/auxiliary carry occurs.</li></ul></div>"
     },
     {
      "type": "mcq",
@@ -2481,7 +2481,7 @@
       "175 GW"
      ],
      "answer": 2,
-     "explanation": "India aims for <mark class=\"key\">500 GW of non-fossil capacity by 2030</mark> and net-zero emissions by 2070.<br>Note: the source question asked for the current installed RE capacity, a figure that changes every month; it has been replaced with the fixed national target.<div class=\"pts\"><b>📌 Quick recap</b><ul><li>Earlier target: 175 GW renewables by 2022 (100 GW solar, 60 GW wind).</li></ul></div>"
+     "explanation": "India aims for <mark class=\"key\">500 GW of non-fossil capacity by 2030</mark> and net-zero emissions by 2070.<div class=\"pts\"><b>📌 Quick recap</b><ul><li>Earlier target: 175 GW renewables by 2022 (100 GW solar, 60 GW wind).</li></ul></div>"
     },
     {
      "type": "mcq",

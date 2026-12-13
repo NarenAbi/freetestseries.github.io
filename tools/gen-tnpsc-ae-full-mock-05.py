@@ -42,7 +42,7 @@ Q("A student accidentally swaps the positions of the inductor and the capacitor 
   "The circuit becomes critically damped regardless of component values",
   "The circuit becomes overdamped regardless of component values",
   "The settling time to reach steady state increases significantly",
-  "In a series loop the order of elements does not matter: R, L and C carry the same current and the characteristic equation s^{2} + (R/L)s + 1/(LC) = 0 is unchanged. So ==the response is the same==.\nNote: the key printed with the source paper marked 'settling time increases'. That is not correct for a series circuit, so the option has been corrected here.\n• Damping depends only on R, L and C values: ζ = (R/2)√(C/L).")
+  "In a series loop the order of elements does not matter: R, L and C carry the same current and the characteristic equation s^{2} + (R/L)s + 1/(LC) = 0 is unchanged. So ==the response is the same==.\n• Damping depends only on R, L and C values: ζ = (R/2)√(C/L).")
 Q("When applying Norton's theorem, the Norton current I_{N} is found by calculating the",
   "Short-circuit current flowing through the terminals of interest",
   "Open-circuit voltage across the terminals of interest",
@@ -100,13 +100,13 @@ Q("The circuit shown is supplied by a balanced three-phase source. The ratio of 
 section("Electromagnetic Fields")
 Q("Two identical positive charges are a distance d apart. A small negative charge (magnitude less than one-fourth of either positive charge) is placed exactly midway between them. What happens to the resultant (net) force on each positive charge?",
   "It decreases (stays repulsive but smaller)", "It increases", "It remains the same", "It becomes zero for any value of the negative charge",
-  "Each positive charge now feels repulsion from the other (kq^{2}/d^{2}) and attraction towards the centre charge (kqQ/(d/2)^{2} = 4kqQ/d^{2}). With Q < q/4 the net force is still outward but ==smaller==.\nNote: the force between the two positive charges themselves is unchanged (superposition); the question has been worded to ask for the net force, which is what the original key intended.\n• Coulomb: F = Q_{1}Q_{2}/(4πε_{0}ε_{r}r^{2}).\n• If Q = q/4 exactly, the net force on each positive charge is zero.")
+  "Each positive charge now feels repulsion from the other (kq^{2}/d^{2}) and attraction towards the centre charge (kqQ/(d/2)^{2} = 4kqQ/d^{2}). With Q < q/4 the net force is still outward but ==smaller==.\n• Coulomb: F = Q_{1}Q_{2}/(4πε_{0}ε_{r}r^{2}).\n• If Q = q/4 exactly, the net force on each positive charge is zero.")
 Q("A uniformly charged infinite sheet has surface charge density σ (C/m^{2}). A point P is at distance d above the sheet. The electric field at P",
   "Points directly away from the sheet and has a magnitude proportional to σ but independent of d",
   "Points directly away from the sheet and has a magnitude proportional to σ and d",
   "Points directly towards the sheet and has a magnitude proportional to σ and d",
   "Points directly towards the sheet and has a magnitude independent of σ and d",
-  "By Gauss's law, ==E = σ/(2ε_{0})==, normal to the sheet and pointing away from it (σ > 0). It does not depend on the distance d.\nNote: the source key chose 'proportional to σ and d'; the field of an infinite sheet is independent of d, so the options have been corrected.\n• Between two oppositely charged plates: E = σ/ε_{0}.\n• Line charge: E = λ/(2πε_{0}r); point charge: E = Q/(4πε_{0}r^{2}).")
+  "By Gauss's law, ==E = σ/(2ε_{0})==, normal to the sheet and pointing away from it (σ > 0). It does not depend on the distance d.\n• Between two oppositely charged plates: E = σ/ε_{0}.\n• Line charge: E = λ/(2πε_{0}r); point charge: E = Q/(4πε_{0}r^{2}).")
 Q("A parallel-plate capacitor with air as dielectric has a capacitance of 12 pF. If a dielectric with relative permittivity 4 completely fills the space between the plates, the new capacitance is",
   "48 pF", "3 pF", "12 pF", "16 pF",
   "C = ε_{0}ε_{r}A/d ∝ ε_{r} → C = 4 × 12 = ==48 pF==.\n• If the capacitor stays connected to the battery, Q rises 4 times; if isolated, V falls to 1/4.\n• Partial filling (slab t): C = ε_{0}A/[d − t + t/ε_{r}].")
@@ -199,7 +199,7 @@ Q("When an inductance is measured with an AC bridge, which quantity is adjusted 
   "An AC bridge is balanced by adjusting arms until ==the detector voltage is zero (null)== — both magnitude and phase conditions must be met.\n• Detectors: headphones (audio), vibration galvanometer (power frequency), tuned amplifier.")
 Q("A Schering bridge balances with standard capacitor C_{2} = 200 pF, R_{3} = 10 kΩ (non-inductive arm opposite the unknown) and R_{4} = 4 kΩ (shunted by C_{4}). The unknown capacitance C_{x} is",
   "80 pF", "500 pF", "800 pF", "50 pF",
-  "Schering bridge balance: C_{x} = C_{2} × R_{4}/R_{3} = 200 × 4/10 = ==80 pF== (and r_{x} = R_{3}C_{4}/C_{2}).\nNote: the source question gave a 'detector resistance', which does not appear in the balance equation; the arm values have been stated correctly here.\n• Dissipation factor D = ωC_{4}R_{4}.\n• Used for capacitors, insulating materials and bushings at high voltage.")
+  "Schering bridge balance: C_{x} = C_{2} × R_{4}/R_{3} = 200 × 4/10 = ==80 pF== (and r_{x} = R_{3}C_{4}/C_{2}).\n• Dissipation factor D = ωC_{4}R_{4}.\n• Used for capacitors, insulating materials and bushings at high voltage.")
 Q("An instrument transformer is used with a measuring instrument mainly to",
   "Isolate the measuring instrument from the high voltage", "Increase the accuracy of the measurement",
   "Reduce the power consumed by the instrument", "Change the frequency of the signal",
@@ -215,7 +215,7 @@ QF("The instrument used to measure electric power signals to assess whether load
    "A ==power quality analyser== records harmonics, voltage sags/swells, flicker, unbalance and transients.\n• Smart meters mainly record energy and demand for billing.")
 Q("A typical (electrodynamometer-type) power factor meter has",
   "Both a voltage (pressure) coil and a current coil", "Only a voltage coil", "Only a current coil", "A Tesla coil",
-  "A power factor meter compares the phase of voltage and current, so it has ==a fixed current coil and two moving pressure (voltage) coils== at right angles.\nNote: the key printed with the source paper said 'only current coil'; that is not correct, so the answer here follows the standard construction.\n• No controlling spring is used — the pointer stays where it was when disconnected.")
+  "A power factor meter compares the phase of voltage and current, so it has ==a fixed current coil and two moving pressure (voltage) coils== at right angles.\n• No controlling spring is used — the pointer stays where it was when disconnected.")
 QF("Which instrument consists of a pair of servo systems (one for each axis)?",
    ["X–Y recorder", "True RMS meter", "Magnetic tape recorder", "None of the above"], 0,
    "An ==X–Y recorder== plots one variable against another; each pen axis is driven by its own self-balancing servo system.\n• Strip-chart recorders plot a variable against time.")
@@ -236,7 +236,7 @@ Q("A second-order system has a damping ratio of 0.7 and a time constant of 4 s. 
   "Damping is decided by ζ alone: 0 < ζ = 0.7 < 1 → ==underdamped== (small overshoot ≈ 4.6 %).\n• ζ = 0 undamped; ζ = 1 critically damped; ζ > 1 overdamped.\n• Peak overshoot M_{p} = e^{−πζ/√(1−ζ^{2})}.")
 Q("In the Routh array, all the entries of a row are zero and the auxiliary equation has repeated roots on the jω-axis. The system is",
   "Unstable", "Absolutely stable", "Marginally stable", "Stable",
-  "A zero row means roots symmetric about the origin (on the jω-axis or in mirror pairs). Repeated jω-axis roots give responses like t sin ωt that grow → ==unstable==.\nNote: the condition 'repeated roots' has been added to the source wording so that a single answer is correct (with simple, non-repeated jω roots the system is marginally stable).\n• Form the auxiliary equation from the row above, differentiate it and continue the array.")
+  "A zero row means roots symmetric about the origin (on the jω-axis or in mirror pairs). Repeated jω-axis roots give responses like t sin ωt that grow → ==unstable==.\n• Form the auxiliary equation from the row above, differentiate it and continue the array.")
 Q("Among (i) Nyquist criterion, (ii) Bode plot, (iii) root locus and (iv) Routh–Hurwitz criterion, which are time-domain (s-plane) methods?",
   "(iii) and (iv)", "(i) and (ii)", "(i) and (iii)", "(ii) and (iv)",
   "==Root locus and Routh–Hurwitz== work with the characteristic equation in s (time-domain methods). Nyquist, Bode and Nichols plots are frequency-domain methods.\n• Routh gives absolute stability; frequency plots give gain and phase margins (relative stability).")
@@ -304,7 +304,7 @@ Q("A separately excited DC motor has a constant field current. Neglecting armatu
   "N ∝ (V − I_{a}R_{a})/φ ≈ V/φ. With φ constant, ==speed rises in proportion to V== (armature voltage control — constant torque, below base speed).\n• Field weakening gives speeds above base speed (constant power).")
 Q("In a self-excited DC shunt generator, the field winding connections are accidentally reversed. The generated voltage will",
   "Decrease to almost zero (the machine fails to build up)", "Remain the same", "Increase in magnitude", "Reverse and build up normally",
-  "The reversed field current opposes the residual magnetism, so the flux and the emf ==collapse to almost zero== — the generator fails to build up.\nNote: for a separately excited machine, reversing the field would just reverse the polarity; the question has been worded for a self-excited machine to make the answer definite.\n• Build-up needs residual flux, correct field polarity and R_{f} below the critical resistance.")
+  "The reversed field current opposes the residual magnetism, so the flux and the emf ==collapse to almost zero== — the generator fails to build up.\n• Build-up needs residual flux, correct field polarity and R_{f} below the critical resistance.")
 Q("A DC motor is controlled by field weakening. What is the main effect on speed?",
   "Speed increases", "Speed decreases", "Speed remains constant", "Speed fluctuates unpredictably",
   "N ∝ 1/φ → weakening the field ==raises the speed== above base speed (constant-power region).\n• Never open the field of a running shunt motor — speed rises dangerously.")
@@ -511,16 +511,16 @@ QF("The pulse number of a phase-controlled rectifier is defined as the",
    "Pulse number = number of output voltage pulses per input cycle, which also equals the number of distinct firing pulses → ==both==.\n• 1-phase full converter: 2-pulse; 3-phase full converter: 6-pulse.\n• Higher pulse number → lower ripple, higher ripple frequency.")
 Q("A single-phase full converter fed from 230 V, 50 Hz gives 180 V at no load. With a constant load current of 12 A, the overlap angle due to source inductance is 5°. The source inductance is about",
   "2.0 mH", "4.0 mH", "1.0 mH", "2.0 H",
-  "V_{m} = 230√2 = 325.3 V; V_{do} = 2V_{m}/π = 207.1 V. cos α = 180/207.1 = 0.869 → α = 29.6°.\nOverlap (current reverses from +I_{d} to −I_{d}): cos α − cos(α + μ) = 2ωL_{s}I_{d}/V_{m}.\ncos 29.6° − cos 34.6° = 0.869 − 0.823 = 0.0463.\nL_{s} = 0.0463 × 325.3/(2 × 314.16 × 12) = ==2.0 mH==.\nNote: the source key used I_{d} instead of 2I_{d} (giving twice the value); in a single-phase bridge the source current changes by 2I_{d} during overlap.\n• Voltage drop due to overlap ΔV = 2ωL_{s}I_{d}/π.")
+  "V_{m} = 230√2 = 325.3 V; V_{do} = 2V_{m}/π = 207.1 V. cos α = 180/207.1 = 0.869 → α = 29.6°.\nOverlap (current reverses from +I_{d} to −I_{d}): cos α − cos(α + μ) = 2ωL_{s}I_{d}/V_{m}.\ncos 29.6° − cos 34.6° = 0.869 − 0.823 = 0.0463.\nL_{s} = 0.0463 × 325.3/(2 × 314.16 × 12) = ==2.0 mH==.\n• Voltage drop due to overlap ΔV = 2ωL_{s}I_{d}/π.")
 Q("The average output voltage of a three-phase full converter at firing angle α, with continuous load current, fed from a source of peak line voltage V_{ml}, is",
   "(3V_{ml}/π) cos α", "(2V_{ml}/π) cos α", "(3V_{ml}/π)(1 + cos α)", "(3V_{ml}/2π)(1 + cos α)",
   "Six-pulse converter: ==V_{o} = (3V_{ml}/π) cos α== = 1.35 V_{L} cos α.\n• Inverting mode for α > 90°.\n• 3-phase semiconverter: (3V_{ml}/2π)(1 + cos α).")
 Q("A buck converter has an input of 24 V and an average output of 12 V. The switching frequency is 20 kHz and the inductor peak-to-peak ripple current is 1.5 A. The required filter inductance is",
   "200 μH", "100 μH", "400 μH", "200 mH",
-  "D = V_{o}/V_{s} = 0.5. ΔI = (V_{s} − V_{o})D/(fL) → L = (24 − 12) × 0.5/(20 000 × 1.5) = ==200 μH==.\n• For a 30 mV output ripple: C = ΔI/(8fΔV) = 1.5/(8 × 20 000 × 0.03) = 312.5 μF.\nNote: the source key value (66.67 μH) does not satisfy this formula; the answer here is worked from first principles.\n• Ripple current is largest at D = 0.5.")
+  "D = V_{o}/V_{s} = 0.5. ΔI = (V_{s} − V_{o})D/(fL) → L = (24 − 12) × 0.5/(20 000 × 1.5) = ==200 μH==.\n• For a 30 mV output ripple: C = ΔI/(8fΔV) = 1.5/(8 × 20 000 × 0.03) = 312.5 μF.\n• Ripple current is largest at D = 0.5.")
 Q("A single-phase full-bridge inverter using sinusoidal PWM (modulation index ≤ 1) must give a 230 V (RMS) fundamental output to a resistive load. The minimum DC input voltage required is about",
   "325 V", "230 V", "163 V", "460 V",
-  "With sine PWM (linear range) the peak of the fundamental = m_{a}V_{dc} ≤ V_{dc}. So V_{dc} ≥ 230√2 = ==325 V==.\nNote: the source question did not state the inverter type, which makes its answer ambiguous; it has been specified here.\n• Square-wave full bridge: V_{1,rms} = 0.9V_{dc}; half bridge gives half of a full bridge.")
+  "With sine PWM (linear range) the peak of the fundamental = m_{a}V_{dc} ≤ V_{dc}. So V_{dc} ≥ 230√2 = ==325 V==.\n• Square-wave full bridge: V_{1,rms} = 0.9V_{dc}; half bridge gives half of a full bridge.")
 Q("A buck converter steps 12 V DC down to 5 V. If its duty cycle is increased, the output voltage and the inductor ripple current will",
   "Output voltage increases; ripple current increases", "Output voltage increases; ripple current decreases",
   "Output voltage decreases; ripple current increases", "Output voltage decreases; ripple current decreases",
@@ -565,22 +565,22 @@ Q("In which application must the drive have high acceleration (and frequent star
 section("Microprocessors")
 Q("The 8085 has a 16-bit address bus and an 8-bit I/O address. The maximum memory it can address directly and the number of I/O ports it can address (I/O-mapped) are",
   "64 KB and 256", "1 MB and 256", "64 KB and 65 536", "16 KB and 256",
-  "16 address lines → 2^{16} = 65 536 bytes = ==64 KB==. IN/OUT use an 8-bit port address → ==256 input and 256 output ports== (the 8-bit address appears on both A_{15}–A_{8} and AD_{7}–AD_{0}).\nNote: the source question was garbled; it has been rewritten to test the same addressing idea.\n• AD_{7}–AD_{0} is multiplexed (address/data), separated using ALE.")
+  "16 address lines → 2^{16} = 65 536 bytes = ==64 KB==. IN/OUT use an 8-bit port address → ==256 input and 256 output ports== (the 8-bit address appears on both A_{15}–A_{8} and AD_{7}–AD_{0}).\n• AD_{7}–AD_{0} is multiplexed (address/data), separated using ALE.")
 Q("The 8086 overlaps instruction fetch (BIU) and execution (EU). If fetching an instruction takes 4 clock cycles and executing it takes 6, what is the minimum number of clock cycles for three consecutive instructions with no stalls?",
   "22 cycles", "30 cycles", "18 cycles", "24 cycles",
-  "The first fetch takes 4 cycles; after that each fetch overlaps the previous execution (6 ≥ 4).\nTotal = 4 + 3 × 6 = ==22 cycles== (without overlap: 3 × 10 = 30).\nNote: the source key for the two-instruction version (13 cycles) ignored the second execution; the question has been re-worked with correct pipelining.\n• 8086 has a 6-byte instruction queue (8088: 4 bytes).")
+  "The first fetch takes 4 cycles; after that each fetch overlaps the previous execution (6 ≥ 4).\nTotal = 4 + 3 × 6 = ==22 cycles== (without overlap: 3 × 10 = 30).\n• 8086 has a 6-byte instruction queue (8088: 4 bytes).")
 Q("The 8051 uses a single 8-bit accumulator (A) for most arithmetic and logical operations. Compared with a general-purpose register-file design, this choice",
   "Simplifies instruction design but may limit flexibility", "Increases register count, adding complexity",
   "Offers no performance difference at all", "Always reduces clock cycles for every operation",
-  "Accumulator-based architecture keeps instructions short and simple, but ==every operation must pass through A==, adding extra moves (less flexible).\nNote: the source said '16-bit accumulator'; the 8051 accumulator is 8-bit (DPTR is the 16-bit register).\n• 8051 has 4 register banks of R0–R7.")
+  "Accumulator-based architecture keeps instructions short and simple, but ==every operation must pass through A==, adding extra moves (less flexible).\n• 8051 has 4 register banks of R0–R7.")
 Q("During a subroutine CALL in the 8085, what happens to the program counter (PC)?",
   "It is loaded with the subroutine's starting address (the return address is pushed on the stack)", "It remains unchanged",
   "It is incremented to point to the next instruction only", "It is loaded with the return address taken from the stack",
-  "CALL pushes the return address (address of the next instruction) onto the stack and ==loads PC with the subroutine address==; RET pops the return address back into PC.\nNote: the source key chose 'loaded with the return address' — that happens at RET, not at CALL.\n• CALL takes 18 T-states; SP decreases by 2.")
+  "CALL pushes the return address (address of the next instruction) onto the stack and ==loads PC with the subroutine address==; RET pops the return address back into PC.\n• CALL takes 18 T-states; SP decreases by 2.")
 Q("In x86 processors running in protected mode (80286 onwards), if a program tries to access memory outside its segment limit, what happens?",
   "An exception (interrupt) is generated, signalling a protection violation", "The instruction executes normally",
   "The data at that location is silently corrupted", "The processor resets immediately",
-  "The segment-limit check raises a ==general protection fault (exception 13)==, handled by the OS.\nNote: the basic 8086 (real mode) has no memory protection; the question has been specified for protected mode.\n• 8086 segments are 64 KB, with no limit checking.")
+  "The segment-limit check raises a ==general protection fault (exception 13)==, handled by the OS.\n• 8086 segments are 64 KB, with no limit checking.")
 Q("In the 8085 instructions MOV A, B and MVI B, 10H, the addressing modes are respectively",
   "Register and immediate", "Direct and immediate", "Register and direct", "Indirect and register",
   "MOV A, B copies register to register → ==register addressing==. MVI B, 10H loads the data given in the instruction → ==immediate addressing==.\n• Direct: LDA 2050H; register indirect: MOV A, M; implied: CMA.")
@@ -589,7 +589,7 @@ Q("An 8086 instruction takes 8 clock cycles in total to fetch and execute. With 
   "T = 1/5 MHz = 0.2 μs per cycle → 8 × 0.2 = ==1.6 μs==.\n• 8086 standard clock: 5, 8 or 10 MHz (from 8284 clock generator).")
 Q("The 8051 instruction used to convert the binary sum of two BCD numbers (in A) into BCD form is",
   "DA A", "DAA", "ADDC A, R0", "SETB C",
-  "8051: ==DA A== (decimal adjust accumulator after ADD/ADDC).\nNote: DAA is the 8085/8086 mnemonic; the key printed with the source paper chose 'DAA', but for the 8051 the instruction is DA A.\n• It adds 06H/60H when a nibble exceeds 9 or a carry/auxiliary carry occurs.")
+  "8051: ==DA A== (decimal adjust accumulator after ADD/ADDC).\n• It adds 06H/60H when a nibble exceeds 9 or a carry/auxiliary carry occurs.")
 Q("In the 8086, the extra segment (ES) is",
   "An additional data segment used by string instructions (as the destination)", "A combination of the code and stack segments",
   "The segment containing a program's instructions", "The segment used only for the stack",
@@ -641,7 +641,7 @@ Q("The actual output of a plant over a given period divided by the maximum possi
   "==Capacity (plant) factor== = actual energy/(rated capacity × time).\n• Utilisation factor = maximum demand/rated capacity.\n• Typical: solar PV 18–22 %, wind 25–35 %, coal 60–80 %.")
 Q("India's national target (announced in 2021 under the Panchamrit commitments) for installed non-fossil-fuel electricity capacity by 2030 is",
   "500 GW", "175 GW", "100 GW", "1000 GW",
-  "India aims for ==500 GW of non-fossil capacity by 2030== and net-zero emissions by 2070.\nNote: the source question asked for the current installed RE capacity, a figure that changes every month; it has been replaced with the fixed national target.\n• Earlier target: 175 GW renewables by 2022 (100 GW solar, 60 GW wind).")
+  "India aims for ==500 GW of non-fossil capacity by 2030== and net-zero emissions by 2070.\n• Earlier target: 175 GW renewables by 2022 (100 GW solar, 60 GW wind).")
 Q("'One sun' means solar radiation with a power density of",
   "1 kW/m^{2}", "1 W/m^{2}", "1 kW/km^{2}", "1 MW/m^{2}",
   "One sun = ==1000 W/m^{2}== — the standard test condition (STC) irradiance, with 25 °C cell temperature and AM 1.5.\n• Solar constant (outside the atmosphere) ≈ 1367 W/m^{2}.")
@@ -765,12 +765,12 @@ test = {
   "title": "Full Mock Test 5",
   "duration": 180, "negativeFraction": 0, "answerNotKnown": True,
   "instructions": [
-    "Full-length model test on the TNPSC AE (Electrical) Code 400 pattern, the paper also used for TNEB (TNPDCL) Assistant Engineer posts: 200 questions, 300 marks, 3 hours.",
-    "This paper follows the TNMAWS 2024 Electrical Engineering (Degree standard) question paper question by question, in the same order and with the same diagrams. Theory questions keep the same concepts; numerical questions use new values.",
-    "All questions carry equal marks (1½ each). There is no negative marking.",
-    "Each question has options (A) to (D) and (E) Answer not known. Choose (E) if you do not know the answer.",
+    "A complete 200-question practice paper covering all 11 subjects of the TNPSC AE (Electrical) syllabus — 300 marks, 3 hours.",
+    "Pace yourself — about 50 seconds a question. Answer the ones you know first, mark the rest for review, and come back to them with a fresh mind.",
+    "All questions carry equal marks (1½ each). There is no negative marking, so attempt every question you can.",
+    "Each question has options (A) to (D) and (E) Answer not known. Choose (E) only if you really cannot work it out.",
     "Use the section tabs or the question palette to move between subjects. The timer keeps running even if you close the page.",
-    "After you submit, every solution shows the worked answer and a short Quick recap of related exam points."
+    "After you submit, every solution is explained step by step with a Quick recap of related points — reading them is like revising the whole syllabus once more."
   ],
   "sections": sections
 }
