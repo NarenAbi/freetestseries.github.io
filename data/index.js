@@ -46,7 +46,7 @@ window.TEST_INDEX = [
     subject: "Electrical Circuits",
     number: 1,
     title: "Electrical Circuits – Test 1",
-    description: "Full-length subject test with detailed solutions. Five options including (E) Answer not known, no negative marking.",
+    description: "100 questions in the TNPSC / TNEB style — 51 diagram questions: find the resistance, voltage, current, Thevenin equivalent, power or response from the circuit or graph. Worked solutions with Quick recaps. No negative marking.",
     questions: 100,
     marks: 150,
     duration: 90

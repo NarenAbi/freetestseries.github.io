@@ -41,6 +41,16 @@
   document.body.appendChild(s);
   }
 
+  function loadScript(id) {
+    return new Promise((resolve) => {
+      const s = document.createElement("script");
+      s.src = `data/${id}.js?v=${Date.now().toString(36)}`;
+      s.onload = () => resolve(window.TEST_DATA && window.TEST_DATA[id]);
+      s.onerror = () => resolve(null);
+      document.body.appendChild(s);
+    });
+  }
+
   function fail(msg) {
     const v = $("view-instructions");
     v.innerHTML = `<div class="card empty"><h2>${esc(msg)}</h2><a class="btn primary" href="index.html">Back to tests</a></div>`;
@@ -75,6 +85,12 @@
     if (attemptAt) {
       const a = await Store.getAttempt(attemptAt);
       if (!a || window.resolveTestId(a.testId) !== testId) return fail("Attempt not found.");
+      // Attempt taken before the questions were rebuilt: show it with the old question set.
+      const arch = window.archiveFor && window.archiveFor(testId, a.at || Number(attemptAt));
+      if (arch) {
+        const old = await loadScript(arch.archive);
+        if (old) { test = old; flat = []; test.sections.forEach((sec, si) => sec.questions.forEach((q) => flat.push({ q, si }))); }
+      }
       return renderResult(evaluate(a.responses), a.timeTaken, false);
     }
     renderInstructions();
@@ -82,7 +98,9 @@
 
   // ---------- Instructions ----------
   function renderInstructions() {
-    const saved = Store.progress(testId);
+    let saved = Store.progress(testId);
+    // An unfinished attempt begun on an older question set cannot be resumed.
+    if (saved && window.archiveFor && window.archiveFor(testId, saved.startedAt || 0)) { Store.clearProgress(testId); saved = null; }
     const total = flat.reduce((t, f) => t + f.q.marks, 0);
     const v = $("view-instructions");
     v.innerHTML = `
