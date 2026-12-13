@@ -1,0 +1,886 @@
+<!-- Analog Electronics – handwritten-style short notes (theory, formulas, tables, graphs; no worked examples).
+     Same block kinds as content-power.html. -->
+
+<section class="cover" data-head="">
+  <div class="cv-top">TNPSC AE (Electrical) · TANGEDCO · Analog Electronics</div>
+  <h1>Analog<br><span>Electronics</span></h1>
+  <div class="cv-sub">Handwritten-style short notes<br>devices · amplifiers · op-amps · oscillators · formulas · exam traps</div>
+  <div class="fig" data-fig="acover"></div>
+  <div class="cv-chips"><span class="r">18 chapters</span><span class="g">every formula &amp; table</span><span class="b">circuits &amp; graphs sketched</span></div>
+  <div class="cv-copy"><b>© 2026 · All rights reserved</b><span>RK Sir · Electrical Nest (RK Electrical Grid) with Kumudhini Ma'am (Asst. Prof.)</span><small>These notes — text, formulas, figures and layout — are our original work. No part may be copied, printed, reproduced, uploaded or shared in any form without our written permission.</small></div>
+  <div class="cv-author">Written by RK Sir · Electrical Nest <small>(RK Electrical Grid) with Kumudhini Ma'am (Asst. Prof.)</small></div>
+  <div class="cv-foot">FreeTestSeries · free revision notes · edition Dec 2026</div>
+</section>
+
+<section class="key" data-head="How to read these notes">
+  <h2>How to read these notes</h2>
+  <p>Every colour and box has one fixed meaning. Learn the code once, then your eyes find things fast.</p>
+  <div class="box f"><b class="tag">Formula</b>A result you must <b>memorise</b>. Blue ink, boxed.</div>
+  <div class="box star"><b class="tag">★ Frequently asked</b>Asked again and again in TNPSC / TANGEDCO / GATE papers. Revise these the night before.</div>
+  <div class="box der"><b class="tag">Method</b><ol><li>Numbered steps for a procedure.</li><li>Do it once on paper with a pen.</li></ol><div class="res">Final rule written here.</div></div>
+  <p class="rem"><b>Remember:</b> a short point that clears a common doubt.</p>
+  <p class="trap"><b>× Trap:</b> a mistake students make in the exam hall.</p>
+  <p class="tip"><b>Exam tip:</b> a shortcut that saves time.</p>
+  <p><mark>Yellow</mark> = key words in options. <mark class="g">Green</mark> = conditions. <mark class="p">Pink</mark> = numbers to remember.</p>
+  <h3>The syllabus in one line</h3>
+  <p>Analog Electronics (Code 400): diodes &amp; special diodes; rectifiers, filters, clippers, clampers, regulators; BJT, JFET, MOSFET — biasing &amp; small-signal amplifiers; multistage, feedback, power &amp; differential amplifiers; op-amps &amp; active filters; oscillators; 555 timer.</p>
+  <p class="tip"><b>Plan:</b> one chapter per sitting → redraw every circuit and graph yourself → take the Analog Electronics test → before the exam re-read only the ★ boxes and the formula sheet.</p>
+</section>
+
+<!-- ============================== CHAPTER 1 ============================== -->
+<section class="chap" data-head="1 · Semiconductors &amp; the PN Diode">
+  <div class="cn">1</div><h1>Semiconductors &amp; the PN Diode</h1>
+  <p class="lead">Where every device starts: carriers, doping, the p-n junction, the diode equation, breakdown, capacitances and the special-purpose diodes.</p>
+  <div class="fig" data-fig="pnjunc"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Intrinsic &amp; extrinsic</li><li>Mass-action law</li><li>Drift &amp; diffusion</li><li>The p-n junction</li><li>Diode equation</li><li>Temperature effects</li><li>Diode models &amp; r<sub>d</sub></li><li>Breakdown</li><li>Capacitances</li><li>Special diodes</li></ol></div>
+  <p class="wt">★ Often asked: donor/acceptor impurities, n·p = n<sub>i</sub>², barrier 0.7/0.3 V, I = I<sub>s</sub>(e<sup>V/ηV<sub>T</sub></sup> − 1), I<sub>s</sub> doubles per 10 °C, r<sub>d</sub> = ηV<sub>T</sub>/I, Zener vs avalanche, LED/photodiode/varactor bias.</p>
+</section>
+
+<p class="rem"><b>Notation:</b> V<sub>T</sub> = kT/q ≈ <mark class="p">26 mV</mark> at 300 K (thermal voltage), η = ideality factor, β = h<sub>fe</sub> (CE current gain), α = h<sub>fb</sub> magnitude (CB gain), ‖ = "in parallel with", V<sub>m</sub> = peak of ac input.</p>
+
+<h2>1.1 Intrinsic &amp; extrinsic semiconductors</h2>
+<ul><li><b>Intrinsic</b> = pure Si or Ge (4 valence electrons, covalent bonds). n = p = n<sub>i</sub>. At 0 K it is a perfect <b>insulator</b>; resistivity <mark>falls</mark> as temperature rises (negative temperature coefficient of resistance).</li>
+<li>n<sub>i</sub>² = A<sub>0</sub>T³ e<sup>−E<sub>G0</sub>/kT</sup> — n<sub>i</sub> rises very fast with T. Band gap E<sub>G</sub> ≈ <mark class="p">1.1 eV (Si), 0.72 eV (Ge)</mark>, 1.43 eV (GaAs).</li>
+<li><b>Extrinsic</b> = doped. <b>n-type</b>: pentavalent <b>donor</b> (P, As, Sb, Bi) — electrons majority, fixed +ve ions. <b>p-type</b>: trivalent <b>acceptor</b> (B, Al, Ga, In) — holes majority, fixed −ve ions.</li>
+<li>Both types are <mark>electrically neutral</mark>. A hole is not a particle — it is a vacancy that behaves like a +ve charge.</li></ul>
+<div class="box star"><b class="tag">★ Mass-action law</b><div class="eq">n · p = n<sub>i</sub>² (in any semiconductor in equilibrium)</div><div class="eq">n-type: n ≈ N<sub>D</sub>, p = n<sub>i</sub>²/N<sub>D</sub> &nbsp;&nbsp; p-type: p ≈ N<sub>A</sub>, n = n<sub>i</sub>²/N<sub>A</sub></div>More doping ⇒ more majority, <b>fewer</b> minority carriers. Conductivity σ = q(nμ<sub>n</sub> + pμ<sub>p</sub>).</div>
+<table class="keep t"><tr><th>Current</th><th>Cause</th><th>Formula</th></tr>
+<tr><td>Drift</td><td>electric field</td><td>J = q(nμ<sub>n</sub> + pμ<sub>p</sub>)E</td></tr>
+<tr><td>Diffusion</td><td>concentration gradient</td><td>J<sub>n</sub> = qD<sub>n</sub> dn/dx</td></tr></table>
+<p class="rem"><b>Remember:</b> Einstein relation D/μ = V<sub>T</sub>. Electron mobility μ<sub>n</sub> ≈ 2–3 × μ<sub>p</sub> — that is why npn BJTs and n-channel FETs are faster and preferred.</p>
+
+<h2>1.2 The p-n junction</h2>
+<ul><li>At the junction, carriers <b>diffuse</b> across and recombine, leaving immobile ions — the <b>depletion (space-charge) layer</b>, with no free carriers.</li>
+<li>The ions create a field and a <b>barrier potential</b> V<sub>0</sub> ≈ <mark class="p">0.7 V (Si), 0.3 V (Ge)</mark>. At equilibrium, diffusion current = drift current.</li>
+<li>V<sub>0</sub> = V<sub>T</sub> ln(N<sub>A</sub>N<sub>D</sub>/n<sub>i</sub>²): more doping ⇒ higher barrier, <b>thinner</b> depletion layer. The layer extends <b>more into the lightly doped side</b>.</li></ul>
+<table class="keep t"><tr><th></th><th>Forward bias (p to +)</th><th>Reverse bias (p to −)</th></tr>
+<tr><td>Depletion layer</td><td>narrows</td><td>widens</td></tr>
+<tr><td>Barrier</td><td>reduced (V<sub>0</sub> − V)</td><td>increased (V<sub>0</sub> + V)</td></tr>
+<tr><td>Current</td><td>large, majority carriers, rises exponentially</td><td>tiny I<sub>s</sub>, minority carriers (drift)</td></tr>
+<tr><td>Resistance</td><td>low (10–100 Ω)</td><td>very high (MΩ)</td></tr>
+<tr><td>Capacitance</td><td>diffusion C<sub>D</sub> dominates</td><td>transition C<sub>T</sub> dominates</td></tr></table>
+
+<h2>1.3 Diode equation &amp; V–I curve</h2>
+<div class="fig" data-fig="diodeiv"></div>
+<div class="box star"><b class="tag">★ Shockley diode equation</b><div class="eq">I = I<sub>s</sub> (e<sup>V/ηV<sub>T</sub></sup> − 1) &nbsp;&nbsp;&nbsp; V<sub>T</sub> = kT/q = T/11600 ≈ 26 mV at 300 K</div><div class="eq">large forward V: V = ηV<sub>T</sub> ln(I/I<sub>s</sub>) &nbsp;&nbsp; reverse (V ≪ 0): I = −I<sub>s</sub></div>η = 1 for Ge, ≈ 2 for Si (small currents); modern texts use η ≈ 1 for Si too. Every <mark class="p">10× current</mark> needs only ≈ 60 mV (η = 1) more voltage.</div>
+<ul><li><b>Cut-in (threshold, knee, offset) voltage</b> V<sub>γ</sub>: 0.5–0.7 V (Si), 0.2–0.3 V (Ge). Below it, current is negligible.</li>
+<li>Si has much smaller I<sub>s</sub> (nA) than Ge (µA) ⇒ Si works at higher temperature (up to ~175 °C vs ~75 °C for Ge) — Si is preferred.</li></ul>
+<div class="box f"><b class="tag">Formula · temperature effects</b><div class="eq">I<sub>s</sub> doubles every 10 °C: I<sub>s2</sub> = I<sub>s1</sub> · 2<sup>(T<sub>2</sub> − T<sub>1</sub>)/10</sup></div><div class="eq">dV/dT ≈ −2.5 mV/°C (cut-in / V<sub>BE</sub> falls with temperature)</div></div>
+
+<h2>1.4 Diode models &amp; resistances</h2>
+<div class="fig" data-fig="diodemodels"></div>
+<div class="box f"><b class="tag">Formula · resistances</b><div class="eq">static (dc) R<sub>F</sub> = V/I &nbsp;&nbsp;&nbsp; dynamic (ac) r<sub>d</sub> = dV/dI = ηV<sub>T</sub>/I<sub>D</sub></div><div class="eq">e.g. I<sub>D</sub> = 1 mA, η = 1 ⇒ r<sub>d</sub> = 26 Ω &nbsp;&nbsp; (r<sub>d</sub> ∝ 1/I)</div></div>
+<table class="keep t"><tr><th>Ideal diode</th><th>Practical diode</th></tr>
+<tr><td>Zero forward drop, zero R<sub>F</sub></td><td>V<sub>γ</sub> ≈ 0.7 V, finite r<sub>d</sub></td></tr>
+<tr><td>Zero reverse current</td><td>leakage I<sub>s</sub> (rises with T)</td></tr>
+<tr><td>Infinite reverse voltage</td><td>breaks down at V<sub>BR</sub> (PIV rating)</td></tr>
+<tr><td>Acts as a perfect switch</td><td>has capacitance, recovery time</td></tr></table>
+<div class="box der"><b class="tag">Method · which diodes are ON?</b><ol><li>Assume a state for each diode (ON = short or V<sub>γ</sub>; OFF = open).</li><li>Solve the circuit. ON diode must carry <b>forward</b> current (I &gt; 0).</li><li>OFF diode must have V<sub>AK</sub> &lt; V<sub>γ</sub>.</li><li>If a check fails, change that diode's state and repeat.</li></ol><div class="res">Diodes with common cathodes → the highest anode voltage wins (output = max of inputs − V<sub>γ</sub>); common anodes → lowest cathode wins.</div></div>
+
+<h2>1.5 Breakdown — Zener vs avalanche</h2>
+<table class="keep t"><tr><th>Zener breakdown</th><th>Avalanche breakdown</th></tr>
+<tr><td><b>Heavily</b> doped, thin depletion layer</td><td><b>Lightly</b> doped, wide depletion layer</td></tr>
+<tr><td>High field (~3×10<sup>7</sup> V/m) pulls electrons out of bonds — <b>tunnelling</b></td><td>Accelerated carriers knock out more carriers — <b>impact ionisation</b> (multiplication)</td></tr>
+<tr><td>Occurs below ≈ <mark class="p">5–6 V</mark></td><td>Occurs above ≈ 6–8 V</td></tr>
+<tr><td><mark>Negative</mark> temperature coefficient (V<sub>Z</sub> falls as T rises)</td><td><mark>Positive</mark> temperature coefficient</td></tr>
+<tr><td>Sharp knee</td><td>Less sharp knee</td></tr></table>
+<p class="tip"><b>Exam tip:</b> a ≈ 5–6 V Zener has nearly <b>zero</b> temperature coefficient (the two effects cancel) — used as a stable reference.</p>
+
+<h2>1.6 Diode capacitances</h2>
+<div class="box f"><b class="tag">Formula · two capacitances</b><div class="eq">transition (depletion) C<sub>T</sub> = εA/W = C<sub>T0</sub>/(1 + V<sub>R</sub>/V<sub>0</sub>)<sup>m</sup></div><div class="eq">m = ½ abrupt (step) junction, ⅓ linearly graded &nbsp;&nbsp; ⇒ C<sub>T</sub> ∝ 1/√V<sub>R</sub> (abrupt)</div><div class="eq">diffusion (storage) C<sub>D</sub> = τI/(ηV<sub>T</sub>) &nbsp;&nbsp; (∝ forward current, nF range)</div></div>
+<ul><li>Reverse bias: only C<sub>T</sub> (pF) — falls as V<sub>R</sub> rises (used in the <b>varactor</b>).</li>
+<li>Forward bias: C<sub>D</sub> ≫ C<sub>T</sub>; C<sub>D</sub> rises with current and falls with temperature.</li>
+<li>Stored minority charge gives a <b>reverse recovery time</b> t<sub>rr</sub> = storage time + transition time when switched OFF.</li></ul>
+
+<h2>1.7 Special-purpose diodes</h2>
+<table class="keep t"><tr><th>Diode</th><th>Bias</th><th>Key point / use</th></tr>
+<tr><td><b>Zener</b></td><td>reverse (breakdown)</td><td>constant voltage; regulator, reference</td></tr>
+<tr><td><b>LED</b></td><td>forward</td><td>direct band-gap (GaAs, GaAsP, GaP); recombination emits light; drop 1.5–3 V; colour depends on E<sub>G</sub></td></tr>
+<tr><td><b>Photodiode</b></td><td>reverse</td><td>light creates minority carriers; reverse current ∝ light intensity</td></tr>
+<tr><td><b>Solar cell</b></td><td>none (photovoltaic)</td><td>generates voltage (~0.5 V/cell) from light</td></tr>
+<tr><td><b>Varactor (varicap)</b></td><td>reverse</td><td>C<sub>T</sub> varies with V<sub>R</sub>; tuning, FM, VCO</td></tr>
+<tr><td><b>Schottky</b></td><td>forward</td><td>metal–semiconductor, <mark>majority carriers only</mark>, drop 0.2–0.3 V, no storage ⇒ very fast switching</td></tr>
+<tr><td><b>Tunnel (Esaki)</b></td><td>forward (small)</td><td>very heavily doped; <mark>negative resistance</mark> region; microwave oscillator</td></tr>
+<tr><td><b>PIN</b></td><td>both</td><td>intrinsic layer; RF switch, attenuator, fast photodetector</td></tr>
+<tr><td><b>Laser diode</b></td><td>forward</td><td>stimulated emission; coherent light; fibre optics</td></tr></table>
+<p class="trap"><b>× Trap:</b> LED is forward biased but the <b>photodiode is reverse biased</b>. Silicon is <b>indirect</b> band-gap ⇒ not used for LEDs.</p>
+
+<!-- ============================== CHAPTER 2 ============================== -->
+<section class="chap" data-head="2 · Rectifiers &amp; Filters">
+  <div class="cn">2</div><h1>Rectifiers &amp; Filters</h1>
+  <p class="lead">AC to pulsating DC with diodes, the comparison table every exam uses, and the filters that smooth the ripple.</p>
+  <div class="fig" data-fig="hwr"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>DC power supply blocks</li><li>Half-wave rectifier</li><li>Centre-tap full wave</li><li>Bridge rectifier</li><li>Comparison table</li><li>Effect of diode drop</li><li>Capacitor filter</li><li>Inductor filter</li><li>LC &amp; π filters</li><li>Regulation</li></ol></div>
+  <p class="wt">★ Often asked: V<sub>dc</sub>, ripple factor 1.21/0.482, efficiency 40.6/81.2 %, PIV V<sub>m</sub>/2V<sub>m</sub>, TUF 0.287/0.693/0.812, ripple frequency, C-filter ripple 1/(4√3 fCR).</p>
+</section>
+
+<h2>2.1 Linear DC power supply</h2>
+<p><b>Transformer</b> (step down, isolate) → <b>rectifier</b> (ac → pulsating dc) → <b>filter</b> (removes ripple) → <b>regulator</b> (constant V against line &amp; load changes).</p>
+<div class="box f"><b class="tag">Formula · figures of merit</b><div class="eq">ripple factor r = V<sub>ac,rms</sub>/V<sub>dc</sub> = √(FF² − 1) &nbsp;&nbsp; FF = V<sub>rms</sub>/V<sub>dc</sub></div><div class="eq">efficiency η = P<sub>dc</sub>/P<sub>ac,in</sub> &nbsp;&nbsp; TUF = P<sub>dc</sub>/(VA rating of transformer)</div><div class="eq">PIV = max reverse voltage across a diode &nbsp;&nbsp; % regulation = (V<sub>NL</sub> − V<sub>FL</sub>)/V<sub>FL</sub> × 100</div></div>
+
+<h2>2.2 Half-wave rectifier</h2>
+<p>One diode in series with R<sub>L</sub>; conducts only in the positive half (conduction angle 180°).</p>
+<div class="box f"><b class="tag">Formula · HWR (I<sub>m</sub> = V<sub>m</sub>/(R<sub>F</sub> + R<sub>L</sub>))</b><div class="eq">I<sub>dc</sub> = I<sub>m</sub>/π &nbsp;&nbsp; I<sub>rms</sub> = I<sub>m</sub>/2 &nbsp;&nbsp; V<sub>dc</sub> = V<sub>m</sub>/π = 0.318V<sub>m</sub></div><div class="eq">η = 40.6 %/(1 + R<sub>F</sub>/R<sub>L</sub>) &nbsp;&nbsp; FF = 1.57 &nbsp;&nbsp; PF (peak) = 2 &nbsp;&nbsp; r = 1.21</div><div class="eq">PIV = V<sub>m</sub> &nbsp;&nbsp; TUF = 0.287 &nbsp;&nbsp; ripple frequency = f</div></div>
+<p class="rem"><b>Demerits of HWR:</b> low efficiency and TUF, high ripple (needs big filter), <b>dc current in transformer secondary ⇒ core saturation</b>.</p>
+
+<h2>2.3 Full-wave: centre-tap &amp; bridge</h2>
+<div class="fig" data-fig="fwr"></div>
+<ul><li><b>Centre-tap (2 diodes)</b>: each half of the secondary feeds one diode; one diode conducts per half cycle. Non-conducting diode sees <mark>2V<sub>m</sub></mark>.</li>
+<li><b>Bridge (4 diodes)</b>: two diodes conduct in series each half (D<sub>1</sub>, D<sub>2</sub> in +, D<sub>3</sub>, D<sub>4</sub> in −). PIV only V<sub>m</sub>; no centre tap; best TUF; but two diode drops.</li></ul>
+<div class="box f"><b class="tag">Formula · full wave</b><div class="eq">I<sub>dc</sub> = 2I<sub>m</sub>/π &nbsp;&nbsp; I<sub>rms</sub> = I<sub>m</sub>/√2 &nbsp;&nbsp; V<sub>dc</sub> = 2V<sub>m</sub>/π = 0.636V<sub>m</sub></div><div class="eq">η = 81.2 %/(1 + R<sub>F</sub>/R<sub>L</sub>) (CT); bridge uses 2R<sub>F</sub> &nbsp;&nbsp; FF = 1.11 &nbsp;&nbsp; r = 0.482</div><div class="eq">ripple frequency = 2f (100 Hz for 50 Hz mains)</div></div>
+
+<h2>2.4 The comparison table ★</h2>
+<table class="keep t tt"><tr><th>Parameter</th><th>Half wave</th><th>Centre tap</th><th>Bridge</th></tr>
+<tr><td>Diodes</td><td>1</td><td>2</td><td>4</td></tr>
+<tr><td>V<sub>dc</sub> (no load)</td><td>V<sub>m</sub>/π</td><td>2V<sub>m</sub>/π</td><td>2V<sub>m</sub>/π</td></tr>
+<tr><td>I<sub>rms</sub></td><td>I<sub>m</sub>/2</td><td>I<sub>m</sub>/√2</td><td>I<sub>m</sub>/√2</td></tr>
+<tr><td>Form factor</td><td>1.57</td><td>1.11</td><td>1.11</td></tr>
+<tr><td>Peak factor</td><td>2</td><td>√2</td><td>√2</td></tr>
+<tr><td>Ripple factor</td><td><mark class="p">1.21</mark></td><td><mark class="p">0.482</mark></td><td>0.482</td></tr>
+<tr><td>Max efficiency</td><td>40.6 %</td><td>81.2 %</td><td>81.2 %</td></tr>
+<tr><td>PIV</td><td>V<sub>m</sub></td><td><mark>2V<sub>m</sub></mark></td><td>V<sub>m</sub></td></tr>
+<tr><td>TUF</td><td>0.287</td><td>0.693</td><td><mark>0.812</mark></td></tr>
+<tr><td>Ripple frequency</td><td>f</td><td>2f</td><td>2f</td></tr>
+<tr><td>Centre tap needed?</td><td>no</td><td>yes</td><td>no</td></tr></table>
+<p class="rem"><b>Remember:</b> TUF of centre-tap = average of primary (0.812) and secondary (0.574) = 0.693. For <b>same dc output</b>, bridge needs half the transformer voltage of the centre-tap circuit.</p>
+<div class="box f"><b class="tag">Formula · with diode drop V<sub>γ</sub></b><div class="eq">HWR: V<sub>dc</sub> = (V<sub>m</sub> − V<sub>γ</sub>)/π &nbsp;&nbsp; CT: 2(V<sub>m</sub> − V<sub>γ</sub>)/π, PIV = 2V<sub>m</sub> − V<sub>γ</sub></div><div class="eq">bridge: V<sub>dc</sub> = 2(V<sub>m</sub> − 2V<sub>γ</sub>)/π, PIV = V<sub>m</sub> − V<sub>γ</sub></div></div>
+
+<h2>2.5 Filters</h2>
+<div class="fig" data-fig="cfilter"></div>
+<p>A filter passes the dc and blocks the ac ripple. <b>Capacitor in shunt</b> (bypasses ac), <b>inductor in series</b> (opposes ac).</p>
+<div class="box star"><b class="tag">★ Capacitor (shunt) filter</b><div class="eq">HW: r = 1/(2√3 fCR<sub>L</sub>) &nbsp;&nbsp; V<sub>r(p-p)</sub> = I<sub>dc</sub>/(fC) &nbsp;&nbsp; V<sub>dc</sub> = V<sub>m</sub> − I<sub>dc</sub>/(2fC)</div><div class="eq">FW: r = 1/(4√3 fCR<sub>L</sub>) &nbsp;&nbsp; V<sub>r(p-p)</sub> = I<sub>dc</sub>/(2fC) &nbsp;&nbsp; V<sub>dc</sub> = V<sub>m</sub> − I<sub>dc</sub>/(4fC)</div><div class="eq">V<sub>r,rms</sub> = V<sub>r(p-p)</sub>/(2√3) (triangular ripple)</div>Ripple ∝ 1/(C R<sub>L</sub>) ⇒ good for <mark>light loads (large R<sub>L</sub>)</mark>.</div>
+<ul><li>C charges to V<sub>m</sub> at each peak and discharges into R<sub>L</sub> between peaks. Diode conducts only near the peaks ⇒ <b>large surge (peak) current</b> and poor regulation; PIV in HWR with C filter = 2V<sub>m</sub>.</li>
+<li>A <b>bleeder resistor</b> across the output discharges C when power is off (safety) and keeps a minimum load.</li></ul>
+<table class="keep t"><tr><th>Filter</th><th>Ripple factor (FW, ω = 2πf)</th><th>Best for</th></tr>
+<tr><td>Inductor (series L)</td><td>r = R<sub>L</sub>/(3√2 ωL)</td><td>heavy loads (low R<sub>L</sub>); r ∝ R<sub>L</sub></td></tr>
+<tr><td>Capacitor (shunt C)</td><td>r = 1/(4√3 fCR<sub>L</sub>)</td><td>light loads; r ∝ 1/R<sub>L</sub></td></tr>
+<tr><td>L-section (choke input) LC</td><td>r = √2/(12ω²LC) = 1/(6√2 ω²LC)</td><td>independent of load — "universal"</td></tr>
+<tr><td>π-section (CLC)</td><td>r = √2 X<sub>C1</sub>X<sub>C2</sub>/(R<sub>L</sub>X<sub>L</sub>) (at 2ω)</td><td>very low ripple, high V<sub>dc</sub>, poor regulation</td></tr></table>
+<div class="box f"><b class="tag">Formula · LC filter design</b><div class="eq">critical (minimum) inductance L<sub>C</sub> = R<sub>L</sub>/(3ω) — keeps the choke current continuous</div><div class="eq">LC filter output V<sub>dc</sub> = 2V<sub>m</sub>/π (no load dependence, good regulation)</div></div>
+<p class="tip"><b>Exam tip:</b> L-filter ripple <b>increases</b> with R<sub>L</sub>; C-filter ripple <b>decreases</b> with R<sub>L</sub>. Combine them (LC) and the ripple becomes independent of load.</p>
+
+<!-- ============================== CHAPTER 3 ============================== -->
+<section class="chap" data-head="3 · Clippers, Clampers &amp; Multipliers">
+  <div class="cn">3</div><h1>Clippers, Clampers &amp; Multipliers</h1>
+  <p class="lead">Non-linear wave shaping with diodes: cut off part of a wave, shift it up or down, or multiply its peak.</p>
+  <div class="fig" data-fig="clipper"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Clipper types</li><li>Series &amp; shunt clippers</li><li>Biased clippers</li><li>Two-level clipper</li><li>Transfer characteristic</li><li>Clampers</li><li>Clamper rules</li><li>Voltage multipliers</li></ol></div>
+  <p class="wt">★ Often asked: identify clipper/clamper from circuit, output levels with bias V<sub>R</sub> and V<sub>γ</sub>, clamper adds ±V<sub>m</sub>, doubler output 2V<sub>m</sub>, PIV 2V<sub>m</sub>.</p>
+</section>
+
+<h2>3.1 Clippers (limiters)</h2>
+<p>A clipper removes the part of the input above (or below) a level, without distorting the rest. Needs diode + resistor (+ battery for bias). The HWR itself is a clipper.</p>
+<table class="keep t"><tr><th>Type</th><th>Diode position</th><th>Clipping happens when</th></tr>
+<tr><td>Series clipper</td><td>diode in series with load</td><td>diode is <b>OFF</b> (output = bias or 0)</td></tr>
+<tr><td>Shunt (parallel) clipper</td><td>diode across output</td><td>diode is <b>ON</b> (output held at V<sub>R</sub> ± V<sub>γ</sub>)</td></tr>
+<tr><td>Positive clipper</td><td>—</td><td>removes the part above a level</td></tr>
+<tr><td>Negative clipper</td><td>—</td><td>removes the part below a level</td></tr>
+<tr><td>Biased clipper</td><td>battery in series with diode</td><td>clipping level shifted to V<sub>R</sub></td></tr>
+<tr><td>Two-level (slicer)</td><td>two diodes, two batteries</td><td>clips above V<sub>1</sub> and below −V<sub>2</sub> → near square wave</td></tr></table>
+<div class="box der"><b class="tag">Method · solve any clipper</b><ol><li>Replace a practical diode by ideal diode + battery V<sub>γ</sub>.</li><li>Find the input level at which the diode just changes state (V<sub>AK</sub> = 0).</li><li>Above/below that level write v<sub>o</sub> for ON and OFF states.</li><li>Draw the transfer characteristic v<sub>o</sub> vs v<sub>i</sub>: slope 1 where output follows input, flat where clipped.</li></ol><div class="res">Shunt clipper with diode (anode at output) + V<sub>R</sub>: clips above V<sub>R</sub> + V<sub>γ</sub>.</div></div>
+<p class="rem"><b>Uses:</b> amplitude limiting, protecting circuits from over-voltage, noise removal from pulses, wave shaping (sine → near-square).</p>
+
+<h2>3.2 Clampers (dc restorers)</h2>
+<div class="fig" data-fig="clamper"></div>
+<p>A clamper adds a <b>dc level</b> to the signal <b>without changing its shape or peak-to-peak value</b>. Needs C + diode (+ R; RC ≫ T so C does not discharge between cycles).</p>
+<div class="box star"><b class="tag">★ Clamper rules</b><div class="eq">positive clamper: output from 0 to +2V<sub>m</sub> (adds +V<sub>m</sub>)</div><div class="eq">negative clamper: output from 0 to −2V<sub>m</sub> (adds −V<sub>m</sub>)</div><div class="eq">biased: positive clamper with V<sub>R</sub> ⇒ v<sub>o</sub> = v<sub>i</sub> + (V<sub>m</sub> ± V<sub>R</sub>)</div>Shunt diode with its arrow pointing <b>away from ground</b> (up) ⇒ wave pushed <b>up</b>; arrow toward ground ⇒ pushed down.</div>
+<ul><li>Peak-to-peak value is unchanged (2V<sub>m</sub>). Only the dc (average) level changes.</li>
+<li>Use: TV receivers (restore the dc level of the video signal), comparators.</li></ul>
+<p class="trap"><b>× Trap:</b> clipper changes the <b>shape</b>; clamper changes only the <b>dc level</b>. A clamper needs a capacitor, a clipper does not.</p>
+
+<h2>3.3 Voltage multipliers</h2>
+<div class="fig" data-fig="doubler"></div>
+<ul><li><b>Half-wave doubler</b>: clamper (C<sub>1</sub>, D<sub>1</sub>) + peak detector (D<sub>2</sub>, C<sub>2</sub>). C<sub>1</sub> charges to V<sub>m</sub>, C<sub>2</sub> to 2V<sub>m</sub>.</li>
+<li><b>Full-wave doubler</b>: two capacitors charged on alternate halves, in series ⇒ 2V<sub>m</sub>; ripple at 2f.</li>
+<li>Tripler (3V<sub>m</sub>), quadrupler (4V<sub>m</sub>): add more stages (Cockcroft–Walton). Each diode PIV = 2V<sub>m</sub>.</li>
+<li>Used where high voltage, <b>low current</b> is needed: CRT, X-ray, photocopier, insulation testers. Regulation is poor.</li></ul>
+
+<!-- ============================== CHAPTER 4 ============================== -->
+<section class="chap" data-head="4 · Zener Diode &amp; Voltage Regulators">
+  <div class="cn">4</div><h1>Zener Diode &amp; Voltage Regulators</h1>
+  <p class="lead">Keeping the output voltage constant against changes in input voltage and load — from a single Zener to IC regulators.</p>
+  <div class="fig" data-fig="zener"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Zener diode</li><li>Zener model</li><li>Zener regulator</li><li>Design limits of R</li><li>Line &amp; load regulation</li><li>Transistor series regulator</li><li>Shunt regulator</li><li>Op-amp regulator</li><li>IC regulators</li><li>SMPS vs linear</li></ol></div>
+  <p class="wt">★ Often asked: I = I<sub>Z</sub> + I<sub>L</sub>, condition for breakdown V<sub>s</sub>R<sub>L</sub>/(R + R<sub>L</sub>) ≥ V<sub>Z</sub>, P<sub>Z</sub> = V<sub>Z</sub>I<sub>Z(max)</sub>, series regulator V<sub>o</sub> = V<sub>Z</sub> − V<sub>BE</sub>, 78xx/79xx.</p>
+</section>
+
+<h2>4.1 The Zener diode</h2>
+<ul><li>Heavily doped Si diode with a <b>sharp, controlled</b> reverse breakdown V<sub>Z</sub> (≈ 1.8 V to 200 V). Always used in <mark>reverse bias</mark> as a regulator.</li>
+<li>In breakdown, voltage stays ≈ V<sub>Z</sub> while current varies from I<sub>Z(min)</sub> (knee current) to I<sub>Z(max)</sub> (set by power rating).</li>
+<li>Model: forward → normal diode; reverse below V<sub>Z</sub> → open; in breakdown → battery V<sub>Z</sub> in series with small r<sub>Z</sub> (ideal r<sub>Z</sub> = 0).</li></ul>
+<div class="box f"><b class="tag">Formula · Zener</b><div class="eq">r<sub>Z</sub> = ΔV<sub>Z</sub>/ΔI<sub>Z</sub> &nbsp;&nbsp; P<sub>Z(max)</sub> = V<sub>Z</sub> I<sub>Z(max)</sub> &nbsp;&nbsp; temperature coefficient = ΔV<sub>Z</sub>/(V<sub>Z</sub> ΔT)</div></div>
+
+<h2>4.2 Zener shunt regulator</h2>
+<div class="box star"><b class="tag">★ Zener regulator equations</b><div class="eq">I = (V<sub>s</sub> − V<sub>Z</sub>)/R &nbsp;&nbsp; I<sub>L</sub> = V<sub>Z</sub>/R<sub>L</sub> &nbsp;&nbsp; I<sub>Z</sub> = I − I<sub>L</sub></div><div class="eq">Zener is in breakdown only if V<sub>s</sub>R<sub>L</sub>/(R + R<sub>L</sub>) ≥ V<sub>Z</sub> (open the Zener and check)</div><div class="eq">R<sub>max</sub> = (V<sub>s(min)</sub> − V<sub>Z</sub>)/(I<sub>Z(min)</sub> + I<sub>L(max)</sub>) &nbsp;&nbsp; R<sub>min</sub> = (V<sub>s(max)</sub> − V<sub>Z</sub>)/(I<sub>Z(max)</sub> + I<sub>L(min)</sub>)</div></div>
+<table class="keep t"><tr><th>Case</th><th>What varies</th><th>Worst case to check</th></tr>
+<tr><td>V<sub>s</sub> &amp; R<sub>L</sub> fixed</td><td>nothing</td><td>I<sub>Z(min)</sub> &lt; I<sub>Z</sub> &lt; I<sub>Z(max)</sub></td></tr>
+<tr><td>V<sub>s</sub> varies, R<sub>L</sub> fixed</td><td>I and I<sub>Z</sub></td><td>V<sub>s(max)</sub> → I<sub>Z(max)</sub>; V<sub>s(min)</sub> → I<sub>Z(min)</sub></td></tr>
+<tr><td>V<sub>s</sub> fixed, R<sub>L</sub> varies</td><td>I<sub>L</sub> and I<sub>Z</sub></td><td>R<sub>L(min)</sub> (max I<sub>L</sub>) → I<sub>Z(min)</sub>; open load → I<sub>Z(max)</sub> = I</td></tr></table>
+<p class="trap"><b>× Trap:</b> if the open-circuit voltage across the Zener is below V<sub>Z</sub>, the Zener is OFF (open) — its current is zero, not negative. A forward-biased Zener behaves as an ordinary diode (0.7 V).</p>
+<div class="box f"><b class="tag">Formula · regulation quality</b><div class="eq">line regulation = ΔV<sub>o</sub>/ΔV<sub>in</sub> (or %/V) &nbsp;&nbsp; load regulation = (V<sub>NL</sub> − V<sub>FL</sub>)/V<sub>FL</sub> × 100 %</div><div class="eq">ripple rejection = 20 log(V<sub>r,in</sub>/V<sub>r,out</sub>) dB &nbsp;&nbsp; ideal regulator: output resistance R<sub>o</sub> = 0</div></div>
+<p class="rem"><b>Drawbacks of a Zener regulator:</b> poor efficiency (power wasted in R and Zener), only for low current/low power, output changes slightly with r<sub>Z</sub> and temperature.</p>
+
+<h2>4.3 Transistor regulators</h2>
+<div class="fig" data-fig="seriesreg"></div>
+<table class="keep t"><tr><th>Series (emitter-follower) regulator</th><th>Shunt regulator</th></tr>
+<tr><td>Pass transistor in <b>series</b> with load; Zener fixes base</td><td>Transistor in <b>parallel</b> with load; series R drops excess voltage</td></tr>
+<tr><td>V<sub>o</sub> = V<sub>Z</sub> − V<sub>BE</sub></td><td>V<sub>o</sub> = V<sub>Z</sub> + V<sub>BE</sub></td></tr>
+<tr><td>V<sub>o</sub> rises → V<sub>BE</sub> falls → I<sub>C</sub> falls → V<sub>o</sub> back down</td><td>V<sub>o</sub> rises → V<sub>BE</sub> rises → more shunt current → more drop in R</td></tr>
+<tr><td>Higher efficiency; P<sub>D</sub> = (V<sub>in</sub> − V<sub>o</sub>)I<sub>L</sub></td><td>Lower efficiency, but <b>short-circuit proof</b></td></tr>
+<tr><td>Needs overload/short-circuit protection</td><td>Suited to small, constant loads</td></tr></table>
+<ul><li><b>Op-amp (feedback) series regulator</b>: reference (Zener), sampling divider (R<sub>2</sub>, R<sub>3</sub>), error amplifier (op-amp), control element (pass transistor). V<sub>o</sub> = V<sub>Z</sub>(1 + R<sub>2</sub>/R<sub>3</sub>) — adjustable and far better regulated.</li>
+<li>Protection: <b>current limiting</b> (sense resistor + transistor), <b>fold-back</b> limiting (current reduces as overload grows), thermal shutdown.</li></ul>
+
+<h2>4.4 IC regulators</h2>
+<table class="keep t"><tr><th>IC</th><th>Output</th><th>Notes</th></tr>
+<tr><td><b>78xx</b> (7805, 7812, 7815)</td><td>fixed <mark>+xx V</mark></td><td>3 pins: in, ground, out; needs V<sub>in</sub> ≥ V<sub>o</sub> + 2–3 V (dropout); ~1 A</td></tr>
+<tr><td><b>79xx</b> (7905, 7912)</td><td>fixed <mark>−xx V</mark></td><td>negative supply</td></tr>
+<tr><td>LM317 / LM337</td><td>adjustable 1.25–37 V</td><td>V<sub>o</sub> = 1.25(1 + R<sub>2</sub>/R<sub>1</sub>) + I<sub>adj</sub>R<sub>2</sub></td></tr>
+<tr><td>723</td><td>general-purpose adjustable</td><td>internal reference ≈ 7.15 V; 2–37 V</td></tr></table>
+<p class="rem"><b>Remember:</b> input and output capacitors (≈ 0.33 µF, 0.1 µF) near the IC prevent oscillation and filter noise. "05" in 7805 = 5 V output.</p>
+<table class="keep t"><tr><th>Linear regulator</th><th>Switching regulator (SMPS)</th></tr>
+<tr><td>Pass device works in <b>active</b> region</td><td>Switch works ON/OFF (saturation–cut-off)</td></tr>
+<tr><td>Efficiency 30–60 %, heavy heat sink</td><td>Efficiency 80–95 %, small &amp; light</td></tr>
+<tr><td>Low noise, simple, fast response</td><td>Switching noise/EMI, complex</td></tr>
+<tr><td>Only step-down</td><td>Step-down, step-up, inverting</td></tr></table>
+
+<!-- ============================== CHAPTER 5 ============================== -->
+<section class="chap" data-head="5 · BJT Fundamentals">
+  <div class="cn">5</div><h1>BJT Fundamentals</h1>
+  <p class="lead">Structure, the current relations, α and β, the four regions, the three configurations and the characteristic curves.</p>
+  <div class="fig" data-fig="bjtsym"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Structure &amp; doping</li><li>Transistor action</li><li>α, β, γ</li><li>Leakage currents</li><li>Regions of operation</li><li>CB, CE, CC</li><li>Characteristics</li><li>Early effect</li><li>Breakdown &amp; ratings</li><li>BJT as switch</li></ol></div>
+  <p class="wt">★ Often asked: emitter heavily doped, base thin &amp; lightly doped, α = β/(1 + β), I<sub>CEO</sub> = (1 + β)I<sub>CBO</sub>, active region bias, CE/CB/CC comparison, Early effect, punch-through.</p>
+</section>
+
+<h2>5.1 Structure &amp; transistor action</h2>
+<ul><li>Two p-n junctions, three regions: <b>emitter</b> (heavily doped, emits carriers), <b>base</b> (very thin, lightly doped — few recombinations), <b>collector</b> (moderately doped, largest — dissipates heat).</li>
+<li><b>Bipolar</b> = both electrons and holes carry current. Current-controlled device (I<sub>B</sub> controls I<sub>C</sub>).</li>
+<li>Active mode: EBJ forward biased injects carriers into the base; almost all diffuse across the thin base and are swept into the collector by the reverse-biased CBJ.</li>
+<li>Arrow on the emitter shows conventional emitter current: <b>npn — arrow out</b> ("Not Pointing iN"), pnp — arrow in.</li></ul>
+<p class="trap"><b>× Trap:</b> emitter and collector are <b>not interchangeable</b> — doping and size differ, so reverse-active β is very small.</p>
+<div class="box star"><b class="tag">★ Current relations</b><div class="eq">I<sub>E</sub> = I<sub>B</sub> + I<sub>C</sub> &nbsp;&nbsp; I<sub>C</sub> = αI<sub>E</sub> + I<sub>CBO</sub> &nbsp;&nbsp; I<sub>C</sub> = βI<sub>B</sub> + (1 + β)I<sub>CBO</sub></div><div class="eq">α = β/(1 + β) &nbsp;&nbsp; β = α/(1 − α) &nbsp;&nbsp; γ = I<sub>E</sub>/I<sub>B</sub> = 1 + β = 1/(1 − α)</div><div class="eq">I<sub>CEO</sub> = I<sub>CBO</sub>/(1 − α) = (1 + β)I<sub>CBO</sub></div>Typical α = 0.95–0.995, β = 20–500. α = γ<sub>E</sub> × β* (emitter injection efficiency × base transport factor).</div>
+<ul><li>I<sub>CBO</sub> (collector–base leakage, emitter open) is in nA for Si, µA for Ge; <mark>doubles every 10 °C</mark>.</li>
+<li>β (h<sub>FE</sub>) rises with temperature and varies widely between transistors of the same type.</li></ul>
+
+<h2>5.2 Regions of operation</h2>
+<table class="keep t"><tr><th>Region</th><th>EBJ</th><th>CBJ</th><th>Use</th></tr>
+<tr><td><b>Active (forward active)</b></td><td>forward</td><td>reverse</td><td><mark>amplifier</mark></td></tr>
+<tr><td><b>Saturation</b></td><td>forward</td><td>forward</td><td>ON switch (V<sub>CE(sat)</sub> ≈ 0.2 V Si)</td></tr>
+<tr><td><b>Cut-off</b></td><td>reverse</td><td>reverse</td><td>OFF switch (I<sub>C</sub> ≈ 0)</td></tr>
+<tr><td>Reverse active (inverted)</td><td>reverse</td><td>forward</td><td>rarely used (β very low)</td></tr></table>
+<div class="box der"><b class="tag">Method · active or saturated?</b><ol><li>Assume active: find I<sub>B</sub>, then I<sub>C</sub> = βI<sub>B</sub> and V<sub>CE</sub>.</li><li>If V<sub>CE</sub> &gt; V<sub>CE(sat)</sub> (≈ 0.2 V) → active is correct.</li><li>If V<sub>CE</sub> comes out negative/too small → saturated: set V<sub>CE</sub> = 0.2 V and find I<sub>C(sat)</sub> from the circuit.</li></ol><div class="res">Saturation condition: βI<sub>B</sub> &gt; I<sub>C(sat)</sub>, i.e. I<sub>B</sub> &gt; I<sub>C(sat)</sub>/β.</div></div>
+<p class="rem"><b>Typical Si values:</b> V<sub>BE(active)</sub> ≈ 0.7 V, V<sub>BE(sat)</sub> ≈ 0.8 V, V<sub>CE(sat)</sub> ≈ 0.2 V, cut-in ≈ 0.5 V. (Ge: 0.3 V, 0.1 V.)</p>
+
+<h2>5.3 The three configurations ★</h2>
+<table class="keep t tt"><tr><th>Property</th><th>CB</th><th>CE</th><th>CC (emitter follower)</th></tr>
+<tr><td>Input / output</td><td>E in, C out</td><td>B in, C out</td><td>B in, E out</td></tr>
+<tr><td>Input resistance</td><td>lowest (~20–50 Ω)</td><td>medium (~1 kΩ)</td><td>highest (~100 kΩ+)</td></tr>
+<tr><td>Output resistance</td><td>highest (~1 MΩ)</td><td>medium (~50 kΩ)</td><td>lowest (~25 Ω)</td></tr>
+<tr><td>Current gain</td><td>α &lt; 1</td><td>β (high)</td><td>1 + β (high)</td></tr>
+<tr><td>Voltage gain</td><td>high</td><td>high</td><td>&lt; 1 (≈ 1)</td></tr>
+<tr><td>Power gain</td><td>medium</td><td><mark>highest</mark></td><td>low</td></tr>
+<tr><td>Phase shift</td><td>0°</td><td><mark>180°</mark></td><td>0°</td></tr>
+<tr><td>Use</td><td>HF amplifier, current buffer</td><td>general amplifier (most used)</td><td><b>buffer</b>, impedance matching</td></tr></table>
+
+<h2>5.4 Characteristics &amp; Early effect</h2>
+<div class="fig" data-fig="bjtout"></div>
+<ul><li><b>CE input</b>: I<sub>B</sub> vs V<sub>BE</sub> (like a diode); with larger V<sub>CE</sub> the curve shifts right (less I<sub>B</sub>) due to base-width modulation.</li>
+<li><b>CE output</b>: I<sub>C</sub> vs V<sub>CE</sub> for fixed I<sub>B</sub> — saturation (steep, V<sub>CE</sub> &lt; 0.2 V), active (nearly flat, slight slope), cut-off (I<sub>B</sub> = 0, I<sub>C</sub> = I<sub>CEO</sub>).</li>
+<li><b>CB output</b>: I<sub>C</sub> ≈ I<sub>E</sub>, flat; I<sub>C</sub> exists even at V<sub>CB</sub> = 0 (must reverse V<sub>CB</sub> slightly to cut it off).</li></ul>
+<div class="box star"><b class="tag">★ Early effect (base-width modulation)</b>Higher |V<sub>CB</sub>| widens the CB depletion layer → effective base width <b>decreases</b> → less recombination → α, β and I<sub>C</sub> <b>increase</b>; output curves slope up and, extended back, meet at −V<sub>A</sub> (Early voltage, 50–200 V).<div class="eq">r<sub>o</sub> = V<sub>A</sub>/I<sub>C</sub> &nbsp;&nbsp; I<sub>C</sub> = I<sub>S</sub>e<sup>V<sub>BE</sub>/V<sub>T</sub></sup>(1 + V<sub>CE</sub>/V<sub>A</sub>)</div>Extreme case: base width → 0 = <mark>punch-through (reach-through)</mark> breakdown.</div>
+<table class="keep t"><tr><th>Rating / breakdown</th><th>Meaning</th></tr>
+<tr><td>BV<sub>CBO</sub>, BV<sub>CEO</sub></td><td>breakdown with emitter / base open; BV<sub>CEO</sub> &lt; BV<sub>CBO</sub></td></tr>
+<tr><td>P<sub>D(max)</sub> = V<sub>CE</sub>I<sub>C</sub></td><td>maximum power hyperbola; heat sink raises it</td></tr>
+<tr><td>Second breakdown</td><td>local hot spots in power BJTs — safe operating area (SOA)</td></tr>
+<tr><td>f<sub>T</sub></td><td>frequency where β = 1 (gain-bandwidth product)</td></tr></table>
+<p class="tip"><b>Exam tip:</b> BJT as a switch — ON = saturation, OFF = cut-off. Switching time t<sub>on</sub> = t<sub>d</sub> + t<sub>r</sub>, t<sub>off</sub> = t<sub>s</sub> + t<sub>f</sub>; storage time t<sub>s</sub> (removing saturation charge) is the largest. Schottky clamping avoids deep saturation.</p>
+
+<!-- ============================== CHAPTER 6 ============================== -->
+<section class="chap" data-head="6 · BJT Biasing &amp; Stabilisation">
+  <div class="cn">6</div><h1>BJT Biasing &amp; Stabilisation</h1>
+  <p class="lead">Fixing the Q-point on the load line and keeping it there against β, I<sub>CO</sub>, V<sub>BE</sub> and temperature changes.</p>
+  <div class="fig" data-fig="biasckts"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Need for biasing</li><li>DC load line &amp; Q-point</li><li>Causes of Q-point shift</li><li>Stability factors</li><li>Fixed bias</li><li>Collector feedback</li><li>Emitter bias</li><li>Voltage-divider bias</li><li>Thermal runaway</li><li>Compensation</li></ol></div>
+  <p class="wt">★ Often asked: S = (1 + β)/(1 − β dI<sub>B</sub>/dI<sub>C</sub>), fixed bias S = 1 + β, voltage divider most stable, Q-point at middle of load line, thermal runaway condition, thermistor/diode compensation.</p>
+</section>
+
+<h2>6.1 Load line &amp; Q-point</h2>
+<div class="box f"><b class="tag">Formula · DC load line (CE)</b><div class="eq">V<sub>CE</sub> = V<sub>CC</sub> − I<sub>C</sub>(R<sub>C</sub> + R<sub>E</sub>)</div><div class="eq">end points: I<sub>C</sub> = 0 → V<sub>CE</sub> = V<sub>CC</sub> (cut-off); V<sub>CE</sub> = 0 → I<sub>C(sat)</sub> = V<sub>CC</sub>/(R<sub>C</sub> + R<sub>E</sub>)</div><div class="eq">AC load line slope = −1/R<sub>ac</sub>, R<sub>ac</sub> = R<sub>C</sub> ‖ R<sub>L</sub> (steeper than dc line; both pass through Q)</div></div>
+<ul><li><b>Biasing</b> = setting dc I<sub>C</sub> and V<sub>CE</sub> (the Q or operating point) so the transistor stays in the active region for the full signal swing.</li>
+<li>Q at the <mark>middle of the load line</mark> (V<sub>CE</sub> ≈ V<sub>CC</sub>/2) gives maximum undistorted symmetrical swing. Near saturation → clipping of one half; near cut-off → clipping of the other.</li>
+<li>Q-point drifts because of: replacement of the transistor (spread in β), I<sub>CBO</sub> doubling per 10 °C, V<sub>BE</sub> falling 2.5 mV/°C, β rising with T.</li></ul>
+
+<h2>6.2 Stability factors</h2>
+<div class="box star"><b class="tag">★ Stability factor</b><div class="eq">S = ∂I<sub>C</sub>/∂I<sub>CO</sub> = (1 + β)/(1 − β ∂I<sub>B</sub>/∂I<sub>C</sub>)</div><div class="eq">S′ = ∂I<sub>C</sub>/∂V<sub>BE</sub> &nbsp;&nbsp; S″ = ∂I<sub>C</sub>/∂β</div>Ideal S = 1 (minimum possible); large S ⇒ poor stability. Practical aim: S &lt; 25.</div>
+<table class="keep t tt"><tr><th>Bias circuit</th><th>Base current</th><th>Stability factor S</th></tr>
+<tr><td>Fixed bias</td><td>I<sub>B</sub> = (V<sub>CC</sub> − V<sub>BE</sub>)/R<sub>B</sub></td><td><mark>1 + β</mark> (worst)</td></tr>
+<tr><td>Collector-to-base feedback</td><td>I<sub>B</sub> = (V<sub>CC</sub> − V<sub>BE</sub>)/[R<sub>B</sub> + (1 + β)R<sub>C</sub>]</td><td>(1 + β)/[1 + βR<sub>C</sub>/(R<sub>C</sub> + R<sub>B</sub>)]</td></tr>
+<tr><td>Emitter bias (fixed + R<sub>E</sub>)</td><td>I<sub>B</sub> = (V<sub>CC</sub> − V<sub>BE</sub>)/[R<sub>B</sub> + (1 + β)R<sub>E</sub>]</td><td>(1 + β)/[1 + βR<sub>E</sub>/(R<sub>E</sub> + R<sub>B</sub>)]</td></tr>
+<tr><td><b>Voltage divider (self) bias</b></td><td>I<sub>B</sub> = (V<sub>Th</sub> − V<sub>BE</sub>)/[R<sub>Th</sub> + (1 + β)R<sub>E</sub>]</td><td>(1 + β)(1 + R<sub>Th</sub>/R<sub>E</sub>)/(1 + β + R<sub>Th</sub>/R<sub>E</sub>) — <mark>best, ≈ 1</mark></td></tr></table>
+<div class="box f"><b class="tag">Formula · voltage-divider bias</b><div class="eq">V<sub>Th</sub> = V<sub>CC</sub>R<sub>2</sub>/(R<sub>1</sub> + R<sub>2</sub>) &nbsp;&nbsp; R<sub>Th</sub> = R<sub>1</sub> ‖ R<sub>2</sub></div><div class="eq">if βR<sub>E</sub> ≥ 10R<sub>2</sub>: I<sub>C</sub> ≈ I<sub>E</sub> = (V<sub>Th</sub> − V<sub>BE</sub>)/R<sub>E</sub> — independent of β</div><div class="eq">S → 1 when R<sub>Th</sub>/R<sub>E</sub> → 0 (small R<sub>Th</sub>, large R<sub>E</sub>)</div></div>
+<ul><li><b>Collector feedback</b>: if I<sub>C</sub> rises, V<sub>C</sub> falls, I<sub>B</sub> falls — negative feedback. Also gives ac (Miller) feedback that reduces gain.</li>
+<li><b>Emitter resistor R<sub>E</sub></b>: I<sub>C</sub>↑ → V<sub>E</sub>↑ → V<sub>BE</sub>↓ → I<sub>B</sub>↓. A bypass capacitor C<sub>E</sub> removes the ac feedback so gain is not lost.</li>
+<li>Fixed bias: simple, but Q-point depends directly on β ⇒ thermal runaway risk.</li></ul>
+
+<h2>6.3 Thermal runaway &amp; compensation</h2>
+<p><b>Thermal runaway</b>: I<sub>C</sub>↑ → power V<sub>CE</sub>I<sub>C</sub>↑ → junction temperature↑ → I<sub>CBO</sub>↑ → I<sub>C</sub>↑ … cumulative, can destroy the transistor.</p>
+<div class="box star"><b class="tag">★ Thermal stability</b><div class="eq">T<sub>J</sub> − T<sub>A</sub> = θ P<sub>D</sub> &nbsp;&nbsp; (θ = thermal resistance, °C/W)</div><div class="eq">condition: ∂P<sub>C</sub>/∂T<sub>J</sub> &lt; 1/θ</div><div class="eq">circuit with R<sub>C</sub>, R<sub>E</sub>: thermally stable if V<sub>CE</sub> &lt; V<sub>CC</sub>/2</div></div>
+<table class="keep t"><tr><th>Stabilisation</th><th>Compensation</th></tr>
+<tr><td>Resistive bias networks (R<sub>E</sub>, feedback) let I<sub>B</sub> change to hold I<sub>C</sub></td><td>Temperature-sensitive devices cancel the drift</td></tr>
+<tr><td>Reduces effect of β, I<sub>CO</sub>, V<sub>BE</sub></td><td><b>Diode</b> in base circuit (tracks V<sub>BE</sub>, −2.5 mV/°C); reverse-biased diode (tracks I<sub>CO</sub>)</td></tr>
+<tr><td>Costs some gain (feedback)</td><td><b>Thermistor</b> (NTC) or <b>sensistor</b> (PTC) in the bias network</td></tr></table>
+<p class="rem"><b>Remember:</b> heat sinks lower θ; FETs and MOSFETs are <b>free from thermal runaway</b> (their drain current falls as temperature rises at normal currents).</p>
+
+<!-- ============================== CHAPTER 7 ============================== -->
+<section class="chap" data-head="7 · Current Mirrors">
+  <div class="cn">7</div><h1>Current Mirrors</h1>
+  <p class="lead">Constant-current sources built from matched transistors — the biasing workhorse inside every IC and op-amp.</p>
+  <div class="fig" data-fig="mirror"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Basic mirror</li><li>Effect of finite β</li><li>Output resistance</li><li>Buffered mirror</li><li>Current repeater</li><li>Widlar source</li><li>Wilson mirror</li><li>MOSFET mirror</li><li>Uses</li></ol></div>
+  <p class="wt">★ Often asked: I<sub>o</sub> = I<sub>ref</sub>/(1 + 2/β), n outputs, Widlar for small currents (I<sub>o</sub>R<sub>E</sub> = V<sub>T</sub> ln(I<sub>ref</sub>/I<sub>o</sub>)), Wilson highest R<sub>o</sub>, MOS mirror ratio (W/L)<sub>2</sub>/(W/L)<sub>1</sub>.</p>
+</section>
+
+<h2>7.1 Basic two-transistor mirror</h2>
+<p>Q<sub>1</sub> is diode-connected (collector tied to base). Q<sub>1</sub>, Q<sub>2</sub> are matched and have the same V<sub>BE</sub>, so they carry the same collector current: the output current "mirrors" I<sub>ref</sub>.</p>
+<div class="box star"><b class="tag">★ Mirror formulas</b><div class="eq">I<sub>ref</sub> = (V<sub>CC</sub> − V<sub>BE</sub>)/R &nbsp;&nbsp; I<sub>o</sub> = I<sub>ref</sub>/(1 + 2/β) ≈ I<sub>ref</sub></div><div class="eq">N output transistors sharing one Q<sub>1</sub>: I<sub>o</sub> = I<sub>ref</sub>/[1 + (N + 1)/β]</div><div class="eq">output resistance R<sub>o</sub> = r<sub>o2</sub> = V<sub>A</sub>/I<sub>o</sub></div></div>
+<ul><li>Advantages: high output resistance (current independent of load), low input resistance, few components, ideal for ICs (transistors cheaper than resistors).</li>
+<li>Limits: β error, mismatch of V<sub>BE</sub>, Early effect; large R needed for µA currents.</li></ul>
+
+<h2>7.2 Improved mirrors</h2>
+<table class="keep t"><tr><th>Mirror</th><th>Idea</th><th>Result</th></tr>
+<tr><td><b>Buffered (β-helper)</b></td><td>extra transistor Q<sub>3</sub> supplies the base currents</td><td>I<sub>o</sub> = I<sub>ref</sub>/[1 + 2/(β(1 + β))] — error ÷ β</td></tr>
+<tr><td><b>Current repeater</b></td><td>one reference, many outputs</td><td>I<sub>o</sub> = βI<sub>ref</sub>/(β + 1 + N)</td></tr>
+<tr><td><b>Widlar</b></td><td>emitter resistor R<sub>E</sub> in output transistor</td><td>small currents (µA) with small resistors: I<sub>o</sub>R<sub>E</sub> = V<sub>T</sub> ln(I<sub>ref</sub>/I<sub>o</sub>); higher R<sub>o</sub></td></tr>
+<tr><td><b>Wilson</b></td><td>3 transistors with feedback</td><td>I<sub>o</sub> = I<sub>ref</sub>[1 − 2/(β² + 2β + 2)]; R<sub>o</sub> ≈ βr<sub>o</sub>/2 (very high)</td></tr>
+<tr><td><b>Cascode</b></td><td>stack a CB stage on the output</td><td>R<sub>o</sub> ≈ βr<sub>o</sub></td></tr></table>
+<div class="box f"><b class="tag">Formula · MOSFET mirror</b><div class="eq">I<sub>o</sub> = I<sub>ref</sub> × (W/L)<sub>2</sub>/(W/L)<sub>1</sub> &nbsp;&nbsp; (both in saturation, same V<sub>GS</sub>; no gate current ⇒ no β error)</div></div>
+<p class="rem"><b>Uses:</b> biasing IC stages, constant tail current of a differential amplifier (raises CMRR), <b>active load</b> (gives very high gain), DAC current sources.</p>
+
+<!-- ============================== CHAPTER 8 ============================== -->
+<section class="chap" data-head="8 · BJT Small-Signal Amplifiers">
+  <div class="cn">8</div><h1>BJT Small-Signal Amplifiers</h1>
+  <p class="lead">Replace the transistor by a linear model (h-parameter, hybrid-π or r<sub>e</sub>) and read off gains and impedances; then see how gain falls at low and high frequency.</p>
+  <div class="fig" data-fig="hmodel"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>DC + AC analysis</li><li>h-parameters</li><li>Exact h formulas</li><li>Approximate CE/CC/CB</li><li>Unbypassed R<sub>E</sub></li><li>Hybrid-π &amp; r<sub>e</sub> model</li><li>Frequency response</li><li>Low-frequency cut-offs</li><li>Miller theorem</li><li>f<sub>β</sub>, f<sub>T</sub></li></ol></div>
+  <p class="wt">★ Often asked: h<sub>ie</sub>, h<sub>fe</sub> meanings &amp; units, A<sub>v</sub> = −h<sub>fe</sub>R<sub>L</sub>/h<sub>ie</sub>, emitter follower gain ≈ 1, unbypassed R<sub>E</sub> ⇒ A<sub>v</sub> ≈ −R<sub>C</sub>/R<sub>E</sub>, g<sub>m</sub> = I<sub>C</sub>/V<sub>T</sub>, Miller capacitance, f<sub>T</sub> = βf<sub>β</sub>.</p>
+</section>
+
+<h2>8.1 Method</h2>
+<div class="box der"><b class="tag">Method · analyse any amplifier</b><ol><li><b>DC</b>: open all capacitors; find the Q-point (I<sub>C</sub>, V<sub>CE</sub>).</li><li>From I<sub>C</sub> find small-signal parameters: g<sub>m</sub>, r<sub>π</sub>, r<sub>e</sub>, r<sub>o</sub>.</li><li><b>AC</b>: short coupling &amp; bypass capacitors, ground V<sub>CC</sub>, replace the BJT by its model.</li><li>Solve for A<sub>v</sub>, A<sub>i</sub>, Z<sub>i</sub>, Z<sub>o</sub>.</li></ol><div class="res">Superposition is allowed because the small-signal circuit is linear.</div></div>
+
+<h2>8.2 h-parameters</h2>
+<div class="box star"><b class="tag">★ h-parameter definitions</b><div class="eq">v<sub>1</sub> = h<sub>i</sub>i<sub>1</sub> + h<sub>r</sub>v<sub>2</sub> &nbsp;&nbsp;&nbsp; i<sub>2</sub> = h<sub>f</sub>i<sub>1</sub> + h<sub>o</sub>v<sub>2</sub></div><div class="eq">h<sub>i</sub> = v<sub>1</sub>/i<sub>1</sub>|<sub>v2=0</sub> (Ω) · h<sub>f</sub> = i<sub>2</sub>/i<sub>1</sub>|<sub>v2=0</sub> · h<sub>r</sub> = v<sub>1</sub>/v<sub>2</sub>|<sub>i1=0</sub> · h<sub>o</sub> = i<sub>2</sub>/v<sub>2</sub>|<sub>i1=0</sub> (S)</div>h<sub>i</sub>, h<sub>f</sub>: output <b>short</b>-circuited; h<sub>r</sub>, h<sub>o</sub>: input <b>open</b>-circuited. Second subscript e/b/c = configuration.</div>
+<table class="keep t tt"><tr><th>Parameter</th><th>CE</th><th>CC</th><th>CB</th></tr>
+<tr><td>h<sub>i</sub></td><td>1.1 kΩ</td><td>1.1 kΩ</td><td>21.6 Ω</td></tr>
+<tr><td>h<sub>r</sub></td><td>2.5×10<sup>−4</sup></td><td>≈ 1</td><td>2.9×10<sup>−4</sup></td></tr>
+<tr><td>h<sub>f</sub></td><td>50</td><td>−51</td><td>−0.98</td></tr>
+<tr><td>h<sub>o</sub></td><td>25 µA/V</td><td>25 µA/V</td><td>0.49 µA/V</td></tr></table>
+<p class="rem"><b>Conversions:</b> h<sub>ib</sub> = h<sub>ie</sub>/(1 + h<sub>fe</sub>), h<sub>fb</sub> = −h<sub>fe</sub>/(1 + h<sub>fe</sub>) = −α, h<sub>fc</sub> = −(1 + h<sub>fe</sub>), h<sub>ic</sub> = h<sub>ie</sub>, h<sub>rc</sub> ≈ 1.</p>
+<div class="box f"><b class="tag">Formula · exact analysis (load Z<sub>L</sub>, source R<sub>s</sub>)</b><div class="eq">A<sub>i</sub> = −h<sub>f</sub>/(1 + h<sub>o</sub>Z<sub>L</sub>) &nbsp;&nbsp; Z<sub>i</sub> = h<sub>i</sub> + h<sub>r</sub>A<sub>i</sub>Z<sub>L</sub></div><div class="eq">A<sub>v</sub> = A<sub>i</sub>Z<sub>L</sub>/Z<sub>i</sub> &nbsp;&nbsp; Y<sub>o</sub> = h<sub>o</sub> − h<sub>f</sub>h<sub>r</sub>/(h<sub>i</sub> + R<sub>s</sub>)</div><div class="eq">A<sub>vs</sub> = A<sub>v</sub>Z<sub>i</sub>/(Z<sub>i</sub> + R<sub>s</sub>) &nbsp;&nbsp; A<sub>is</sub> = A<sub>i</sub>R<sub>s</sub>/(Z<sub>i</sub> + R<sub>s</sub>) &nbsp;&nbsp; A<sub>p</sub> = A<sub>v</sub>A<sub>i</sub></div></div>
+
+<h2>8.3 Approximate formulas (h<sub>re</sub>, h<sub>oe</sub> neglected) ★</h2>
+<table class="keep t tt"><tr><th></th><th>CE (R<sub>E</sub> bypassed)</th><th>CE, unbypassed R<sub>E</sub></th><th>CC (emitter follower)</th><th>CB</th></tr>
+<tr><td>A<sub>i</sub></td><td>−h<sub>fe</sub></td><td>−h<sub>fe</sub></td><td>1 + h<sub>fe</sub></td><td>α ≈ 1</td></tr>
+<tr><td>Z<sub>i</sub></td><td>h<sub>ie</sub></td><td>h<sub>ie</sub> + (1 + h<sub>fe</sub>)R<sub>E</sub></td><td>h<sub>ie</sub> + (1 + h<sub>fe</sub>)R<sub>E</sub></td><td>h<sub>ib</sub> = h<sub>ie</sub>/(1 + h<sub>fe</sub>)</td></tr>
+<tr><td>A<sub>v</sub></td><td>−h<sub>fe</sub>R<sub>L</sub>/h<sub>ie</sub></td><td>≈ −R<sub>L</sub>/R<sub>E</sub></td><td>1 − h<sub>ie</sub>/Z<sub>i</sub> ≈ 1</td><td>h<sub>fe</sub>R<sub>L</sub>/h<sub>ie</sub></td></tr>
+<tr><td>Z<sub>o</sub></td><td>∞ (R<sub>C</sub> in parallel)</td><td>very high</td><td>(h<sub>ie</sub> + R<sub>s</sub>)/(1 + h<sub>fe</sub>) — low</td><td>∞</td></tr></table>
+<p class="rem"><b>Unbypassed R<sub>E</sub></b> (current-series feedback): gain falls to ≈ −R<sub>C</sub>/R<sub>E</sub> but becomes stable (independent of β), input impedance rises, bandwidth rises. Here R<sub>L</sub> means the ac load R<sub>C</sub> ‖ R<sub>L</sub>; the bias resistors R<sub>B</sub> = R<sub>1</sub> ‖ R<sub>2</sub> appear in parallel with Z<sub>i</sub>.</p>
+
+<h2>8.4 Hybrid-π &amp; r<sub>e</sub> models</h2>
+<div class="fig" data-fig="hybridpi"></div>
+<div class="box star"><b class="tag">★ Small-signal parameters</b><div class="eq">g<sub>m</sub> = I<sub>C</sub>/V<sub>T</sub> ≈ 40 I<sub>C</sub> (mS, I<sub>C</sub> in mA) &nbsp;&nbsp; r<sub>π</sub> = β/g<sub>m</sub> = h<sub>ie</sub></div><div class="eq">r<sub>e</sub> = V<sub>T</sub>/I<sub>E</sub> = α/g<sub>m</sub> ≈ 26 mV/I<sub>E</sub> &nbsp;&nbsp; r<sub>π</sub> = (1 + β)r<sub>e</sub> &nbsp;&nbsp; r<sub>o</sub> = V<sub>A</sub>/I<sub>C</sub> = 1/h<sub>oe</sub></div><div class="eq">CE: A<sub>v</sub> = −g<sub>m</sub>(R<sub>C</sub> ‖ R<sub>L</sub> ‖ r<sub>o</sub>) = −R<sub>C</sub>′/r<sub>e</sub> &nbsp;&nbsp; with R<sub>E</sub>: A<sub>v</sub> = −R<sub>C</sub>′/(r<sub>e</sub> + R<sub>E</sub>)</div></div>
+<ul><li>C<sub>π</sub> (= C<sub>b′e</sub>): diffusion capacitance of the forward-biased EBJ (large). C<sub>µ</sub> (= C<sub>b′c</sub>): transition capacitance of the reverse-biased CBJ (small, a few pF) — but multiplied by the Miller effect.</li>
+<li>r<sub>bb′</sub> (base spreading resistance, ≈ 100 Ω) is often neglected.</li>
+<li>CB input resistance = r<sub>e</sub> (tens of ohms); CB voltage gain = g<sub>m</sub>R<sub>C</sub>′ (non-inverting).</li></ul>
+
+<h2>8.5 Frequency response</h2>
+<div class="fig" data-fig="freqresp"></div>
+<table class="keep t"><tr><th>Band</th><th>Gain falls because of</th><th>Behaves like</th></tr>
+<tr><td>Low (&lt; f<sub>L</sub>)</td><td>coupling C<sub>1</sub>, C<sub>2</sub> and bypass C<sub>E</sub> (reactance not negligible)</td><td>high-pass filter, +20 dB/dec per C</td></tr>
+<tr><td>Mid band</td><td>all external C short, internal C open</td><td>flat gain A<sub>mid</sub></td></tr>
+<tr><td>High (&gt; f<sub>H</sub>)</td><td>junction C<sub>π</sub>, C<sub>µ</sub> (Miller), stray/wiring C</td><td>low-pass filter, −20 dB/dec</td></tr></table>
+<div class="box f"><b class="tag">Formula · cut-offs</b><div class="eq">A<sub>L</sub> = A<sub>mid</sub>/√(1 + (f<sub>L</sub>/f)²) &nbsp;&nbsp; A<sub>H</sub> = A<sub>mid</sub>/√(1 + (f/f<sub>H</sub>)²) &nbsp;&nbsp; BW = f<sub>H</sub> − f<sub>L</sub> ≈ f<sub>H</sub></div><div class="eq">each C: f = 1/(2πR<sub>Th</sub>C), R<sub>Th</sub> = resistance seen by that C (others shorted)</div><div class="eq">C<sub>1</sub>: R<sub>s</sub> + (R<sub>B</sub> ‖ r<sub>π</sub>); C<sub>2</sub>: R<sub>C</sub> + R<sub>L</sub>; C<sub>E</sub>: R<sub>E</sub> ‖ [r<sub>e</sub> + (R<sub>s</sub> ‖ R<sub>B</sub>)/β] (smallest R ⇒ C<sub>E</sub> usually sets f<sub>L</sub>)</div><div class="eq">gain–bandwidth product A<sub>mid</sub> × BW = constant</div></div>
+<p class="rem"><b>At f<sub>L</sub>, f<sub>H</sub>:</b> gain = 0.707 A<sub>mid</sub> (−3 dB), power = half (half-power points). Overall f<sub>L</sub> ≈ the highest of the individual low cut-offs; overall f<sub>H</sub> ≈ the lowest of the high cut-offs.</p>
+
+<h2>8.6 Miller effect &amp; transistor frequencies</h2>
+<div class="box star"><b class="tag">★ Miller's theorem</b>An impedance Z between input and output of an amplifier with gain A<sub>v</sub> splits into<div class="eq">Z<sub>1</sub> = Z/(1 − A<sub>v</sub>) at input &nbsp;&nbsp; Z<sub>2</sub> = Z/(1 − 1/A<sub>v</sub>) at output</div><div class="eq">capacitor C: C<sub>in</sub> = C(1 − A<sub>v</sub>) = C(1 + g<sub>m</sub>R<sub>L</sub>′) &nbsp;&nbsp; C<sub>out</sub> ≈ C</div>For an inverting CE stage C<sub>µ</sub> appears <mark>multiplied by (1 + |A<sub>v</sub>|)</mark> at the input — the main cause of the low f<sub>H</sub> of CE amplifiers.</div>
+<div class="box f"><b class="tag">Formula · BJT frequency limits</b><div class="eq">f<sub>β</sub> = 1/[2πr<sub>π</sub>(C<sub>π</sub> + C<sub>µ</sub>)] (β falls to β<sub>0</sub>/√2)</div><div class="eq">f<sub>T</sub> = β<sub>0</sub>f<sub>β</sub> = g<sub>m</sub>/[2π(C<sub>π</sub> + C<sub>µ</sub>)] (β = 1, unity-gain frequency)</div><div class="eq">f<sub>α</sub> = (1 + β<sub>0</sub>)f<sub>β</sub> ≈ f<sub>T</sub> &nbsp;&nbsp; order: f<sub>β</sub> ≪ f<sub>T</sub> &lt; f<sub>α</sub></div></div>
+<p class="tip"><b>Exam tip:</b> CB and CC (no Miller multiplication) have much wider bandwidth than CE; the <b>cascode</b> (CE + CB) gets CE gain with CB bandwidth.</p>
+
+<!-- ============================== CHAPTER 9 ============================== -->
+<section class="chap" data-head="9 · JFET">
+  <div class="cn">9</div><h1>JFET — Junction Field-Effect Transistor</h1>
+  <p class="lead">A voltage-controlled, unipolar device with very high input resistance: characteristics, Shockley's equation, biasing and amplifiers.</p>
+  <div class="fig" data-fig="fetsym"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Construction &amp; symbols</li><li>Operation &amp; pinch-off</li><li>Shockley equation</li><li>Characteristics &amp; regions</li><li>g<sub>m</sub>, r<sub>d</sub>, µ</li><li>FET vs BJT</li><li>Biasing</li><li>CS, CD, CG amplifiers</li><li>Frequency response</li></ol></div>
+  <p class="wt">★ Often asked: I<sub>D</sub> = I<sub>DSS</sub>(1 − V<sub>GS</sub>/V<sub>P</sub>)², g<sub>m0</sub> = 2I<sub>DSS</sub>/|V<sub>P</sub>|, µ = g<sub>m</sub>r<sub>d</sub>, gate junction reverse biased, no thermal runaway, source follower gain &lt; 1, CS gain −g<sub>m</sub>R<sub>D</sub>.</p>
+</section>
+
+<h2>9.1 Construction &amp; operation</h2>
+<ul><li>n-channel JFET: an n-type bar (channel) with heavily doped p<sup>+</sup> regions on both sides forming the <b>gate</b>. Terminals: source (carriers enter), drain (carriers leave), gate.</li>
+<li>Gate–channel junction is always <mark>reverse biased</mark> ⇒ I<sub>G</sub> ≈ 0, input resistance ≈ 10<sup>8</sup>–10<sup>10</sup> Ω.</li>
+<li>More negative V<sub>GS</sub> widens the depletion layers and narrows the channel → less I<sub>D</sub>. At V<sub>GS</sub> = V<sub>P</sub> (= V<sub>GS(off)</sub>) the channel is fully closed, I<sub>D</sub> = 0.</li>
+<li><b>Unipolar</b> (only majority carriers), voltage-controlled, square-law device. Arrow on gate points <b>in</b> for n-channel, out for p-channel.</li></ul>
+
+<h2>9.2 Characteristics</h2>
+<div class="fig" data-fig="jfetchar"></div>
+<div class="box star"><b class="tag">★ JFET equations</b><div class="eq">I<sub>D</sub> = I<sub>DSS</sub>(1 − V<sub>GS</sub>/V<sub>P</sub>)² &nbsp;&nbsp; (Shockley, saturation region)</div><div class="eq">saturation (pinch-off) when V<sub>DS</sub> ≥ V<sub>GS</sub> − V<sub>P</sub></div><div class="eq">g<sub>m</sub> = ∂I<sub>D</sub>/∂V<sub>GS</sub> = g<sub>m0</sub>(1 − V<sub>GS</sub>/V<sub>P</sub>) = g<sub>m0</sub>√(I<sub>D</sub>/I<sub>DSS</sub>) &nbsp;&nbsp; g<sub>m0</sub> = 2I<sub>DSS</sub>/|V<sub>P</sub>|</div><div class="eq">r<sub>d</sub> = ∂V<sub>DS</sub>/∂I<sub>D</sub> = 1/(λI<sub>D</sub>) &nbsp;&nbsp; µ = g<sub>m</sub>r<sub>d</sub> (amplification factor)</div></div>
+<table class="keep t"><tr><th>Region</th><th>Condition</th><th>Behaviour</th></tr>
+<tr><td>Ohmic (linear)</td><td>V<sub>DS</sub> &lt; V<sub>GS</sub> − V<sub>P</sub></td><td>voltage-controlled resistor (VCR)</td></tr>
+<tr><td>Saturation (pinch-off, active)</td><td>V<sub>DS</sub> ≥ V<sub>GS</sub> − V<sub>P</sub></td><td>I<sub>D</sub> nearly constant — <mark>amplifier region</mark></td></tr>
+<tr><td>Cut-off</td><td>V<sub>GS</sub> ≤ V<sub>P</sub></td><td>I<sub>D</sub> = 0</td></tr>
+<tr><td>Breakdown</td><td>V<sub>DS</sub> too large</td><td>avalanche at gate–drain end; occurs at lower V<sub>DS</sub> for more negative V<sub>GS</sub></td></tr></table>
+<p class="rem"><b>Remember:</b> I<sub>DSS</sub> = maximum drain current (V<sub>GS</sub> = 0). Pinch-off voltage V<sub>P</sub> (at V<sub>GS</sub> = 0) and V<sub>GS(off)</sub> are equal in magnitude. For n-JFET V<sub>P</sub> is negative.</p>
+
+<h2>9.3 FET vs BJT</h2>
+<table class="keep t"><tr><th>FET</th><th>BJT</th></tr>
+<tr><td>Unipolar (majority carriers)</td><td>Bipolar (both carriers)</td></tr>
+<tr><td>Voltage-controlled</td><td>Current-controlled</td></tr>
+<tr><td>Very high input resistance</td><td>Low–medium input resistance</td></tr>
+<tr><td>Less noise, better thermal stability, <b>no thermal runaway</b></td><td>More noise; thermal runaway possible</td></tr>
+<tr><td>Square-law; lower gain–bandwidth</td><td>Exponential; higher g<sub>m</sub> and gain</td></tr>
+<tr><td>Smaller, simpler to fabricate (ICs)</td><td>Larger area</td></tr>
+<tr><td>Zero offset at I<sub>D</sub> = 0 ⇒ good chopper / analog switch</td><td>V<sub>CE(sat)</sub> offset</td></tr></table>
+
+<h2>9.4 Biasing JFETs</h2>
+<table class="keep t"><tr><th>Bias</th><th>Gate–source voltage</th><th>Remark</th></tr>
+<tr><td>Fixed (gate) bias</td><td>V<sub>GS</sub> = −V<sub>GG</sub></td><td>needs negative supply; Q-point varies widely with device spread</td></tr>
+<tr><td>Self bias</td><td>V<sub>GS</sub> = −I<sub>D</sub>R<sub>S</sub></td><td>one supply; R<sub>S</sub> gives feedback</td></tr>
+<tr><td>Voltage divider</td><td>V<sub>GS</sub> = V<sub>G</sub> − I<sub>D</sub>R<sub>S</sub>, V<sub>G</sub> = V<sub>DD</sub>R<sub>2</sub>/(R<sub>1</sub> + R<sub>2</sub>)</td><td>most stable (larger R<sub>S</sub> possible)</td></tr></table>
+<div class="box der"><b class="tag">Method · find the Q-point</b><ol><li>Write the bias line, e.g. V<sub>GS</sub> = −I<sub>D</sub>R<sub>S</sub>.</li><li>Substitute in Shockley's equation → quadratic in I<sub>D</sub> (or intersect graphically).</li><li>Reject the root that gives |V<sub>GS</sub>| &gt; |V<sub>P</sub>| or a negative V<sub>DS</sub>.</li><li>V<sub>DS</sub> = V<sub>DD</sub> − I<sub>D</sub>(R<sub>D</sub> + R<sub>S</sub>); check V<sub>DS</sub> ≥ V<sub>GS</sub> − V<sub>P</sub>.</li></ol></div>
+
+<h2>9.5 JFET amplifiers ★</h2>
+<table class="keep t tt"><tr><th></th><th>Common source</th><th>Common drain (source follower)</th><th>Common gate</th></tr>
+<tr><td>Voltage gain</td><td>−g<sub>m</sub>(r<sub>d</sub> ‖ R<sub>D</sub>) ≈ −g<sub>m</sub>R<sub>D</sub></td><td>g<sub>m</sub>R<sub>S</sub>/(1 + g<sub>m</sub>R<sub>S</sub>) &lt; 1</td><td>≈ g<sub>m</sub>R<sub>D</sub> (non-inverting)</td></tr>
+<tr><td>Input impedance</td><td>R<sub>G</sub> (very high)</td><td>R<sub>G</sub> (very high)</td><td>R<sub>S</sub> ‖ 1/g<sub>m</sub> (low)</td></tr>
+<tr><td>Output impedance</td><td>r<sub>d</sub> ‖ R<sub>D</sub></td><td>R<sub>S</sub> ‖ 1/g<sub>m</sub> (low)</td><td>r<sub>d</sub> ‖ R<sub>D</sub></td></tr>
+<tr><td>Phase</td><td>180°</td><td>0°</td><td>0°</td></tr>
+<tr><td>BJT twin</td><td>CE</td><td>CC</td><td>CB</td></tr></table>
+<p class="rem"><b>Unbypassed R<sub>S</sub>:</b> CS gain becomes −g<sub>m</sub>R<sub>D</sub>/(1 + g<sub>m</sub>R<sub>S</sub>). High-frequency gain falls due to C<sub>gs</sub>, C<sub>gd</sub> (Miller: C<sub>in</sub> = C<sub>gs</sub> + C<sub>gd</sub>(1 + g<sub>m</sub>R<sub>L</sub>′)); low-frequency due to coupling and bypass capacitors.</p>
+
+<!-- ============================== CHAPTER 10 ============================== -->
+<section class="chap" data-head="10 · MOSFET &amp; CMOS">
+  <div class="cn">10</div><h1>MOSFET &amp; CMOS</h1>
+  <p class="lead">The insulated-gate transistor that runs every chip: enhancement and depletion types, equations, biasing, amplifiers and the CMOS inverter.</p>
+  <div class="fig" data-fig="mosfetchar"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Structure (MOS)</li><li>Enhancement vs depletion</li><li>Threshold &amp; channel</li><li>Triode &amp; saturation equations</li><li>g<sub>m</sub>, r<sub>o</sub>, λ</li><li>Biasing</li><li>CS, CD, CG</li><li>Active loads</li><li>CMOS inverter</li><li>Handling precautions</li></ol></div>
+  <p class="wt">★ Often asked: E-MOSFET conducts only for V<sub>GS</sub> &gt; V<sub>T</sub>, D-MOSFET works in both modes, I<sub>D</sub> = (k<sub>n</sub>/2)(V<sub>GS</sub> − V<sub>T</sub>)², g<sub>m</sub> = √(2k<sub>n</sub>I<sub>D</sub>), self-bias not for E-MOSFET, CMOS static power ≈ 0, V<sub>M</sub> = V<sub>DD</sub>/2.</p>
+</section>
+
+<h2>10.1 Structure &amp; types</h2>
+<ul><li>Metal (gate) – Oxide (SiO<sub>2</sub>, insulator) – Semiconductor (substrate/body). Also called <b>IGFET</b>. Gate is insulated ⇒ input resistance 10<sup>10</sup>–10<sup>15</sup> Ω, I<sub>G</sub> = 0 even with +ve or −ve V<sub>GS</sub>.</li>
+<li><b>Enhancement (E-MOSFET)</b>: no channel at V<sub>GS</sub> = 0 (<b>normally OFF</b>); a channel is <b>induced</b> (inversion layer) when V<sub>GS</sub> &gt; V<sub>T</sub>. Symbol: broken channel line.</li>
+<li><b>Depletion (D-MOSFET)</b>: channel built in (<b>normally ON</b>); works in depletion (V<sub>GS</sub> &lt; 0, n-channel) and enhancement (V<sub>GS</sub> &gt; 0) modes. Symbol: solid channel line. Obeys I<sub>D</sub> = I<sub>DSS</sub>(1 − V<sub>GS</sub>/V<sub>P</sub>)².</li>
+<li>n-channel preferred: electron mobility ≈ 2–3× hole mobility ⇒ higher g<sub>m</sub>, faster.</li></ul>
+<table class="keep t"><tr><th>n-channel E-MOSFET</th><th>p-channel E-MOSFET</th></tr>
+<tr><td>ON when V<sub>GS</sub> ≥ V<sub>TN</sub> (+ve)</td><td>ON when V<sub>SG</sub> ≥ |V<sub>TP</sub>|</td></tr>
+<tr><td>Triode: V<sub>DS</sub> &lt; V<sub>GS</sub> − V<sub>TN</sub></td><td>Triode: V<sub>SD</sub> &lt; V<sub>SG</sub> − |V<sub>TP</sub>|</td></tr>
+<tr><td>Saturation: V<sub>DS</sub> ≥ V<sub>GS</sub> − V<sub>TN</sub></td><td>Saturation: V<sub>SD</sub> ≥ V<sub>SG</sub> − |V<sub>TP</sub>|</td></tr>
+<tr><td>Arrow (body) points in</td><td>Arrow points out</td></tr></table>
+
+<h2>10.2 Equations ★</h2>
+<div class="box star"><b class="tag">★ n-MOSFET (k<sub>n</sub> = µ<sub>n</sub>C<sub>ox</sub>W/L)</b><div class="eq">triode: I<sub>D</sub> = k<sub>n</sub>[(V<sub>GS</sub> − V<sub>T</sub>)V<sub>DS</sub> − V<sub>DS</sub>²/2] ≈ k<sub>n</sub>(V<sub>GS</sub> − V<sub>T</sub>)V<sub>DS</sub> (small V<sub>DS</sub> → resistor)</div><div class="eq">saturation: I<sub>D</sub> = (k<sub>n</sub>/2)(V<sub>GS</sub> − V<sub>T</sub>)²(1 + λV<sub>DS</sub>)</div><div class="eq">g<sub>m</sub> = k<sub>n</sub>(V<sub>GS</sub> − V<sub>T</sub>) = √(2k<sub>n</sub>I<sub>D</sub>) = 2I<sub>D</sub>/(V<sub>GS</sub> − V<sub>T</sub>) &nbsp;&nbsp; r<sub>o</sub> = 1/(λI<sub>D</sub>)</div><div class="eq">on-resistance (deep triode): r<sub>DS(on)</sub> = 1/[k<sub>n</sub>(V<sub>GS</sub> − V<sub>T</sub>)]</div></div>
+<ul><li>(V<sub>GS</sub> − V<sub>T</sub>) is the <b>overdrive voltage</b> V<sub>ov</sub>. λ = channel-length modulation (MOS version of the Early effect); λ = 0 ⇒ flat saturation curves.</li>
+<li>Body effect: a source–body voltage raises V<sub>T</sub>.</li></ul>
+
+<h2>10.3 Biasing &amp; amplifiers</h2>
+<table class="keep t"><tr><th>Bias</th><th>Notes</th></tr>
+<tr><td>Gate (fixed) bias</td><td>V<sub>GS</sub> = V<sub>GG</sub>; check V<sub>DS</sub> ≥ V<sub>GS</sub> − V<sub>T</sub></td></tr>
+<tr><td>Drain-to-gate feedback</td><td>I<sub>G</sub> = 0 ⇒ V<sub>GS</sub> = V<sub>DS</sub> ⇒ <mark>always in saturation</mark> (E-MOSFET)</td></tr>
+<tr><td>Voltage divider + R<sub>S</sub></td><td>V<sub>GS</sub> = V<sub>DD</sub>R<sub>2</sub>/(R<sub>1</sub> + R<sub>2</sub>) − I<sub>D</sub>R<sub>S</sub>; most used</td></tr>
+<tr><td>Self bias (V<sub>GS</sub> = −I<sub>D</sub>R<sub>S</sub>)</td><td>works for JFET &amp; D-MOSFET only — <b>not for E-MOSFET</b> (needs +V<sub>GS</sub>)</td></tr></table>
+<table class="keep t tt"><tr><th></th><th>CS (bypassed)</th><th>CD (source follower)</th><th>CG</th></tr>
+<tr><td>A<sub>v</sub></td><td>−g<sub>m</sub>(R<sub>D</sub> ‖ r<sub>o</sub>)</td><td>g<sub>m</sub>R<sub>S</sub>/(1 + g<sub>m</sub>R<sub>S</sub>) ≈ 1</td><td>+g<sub>m</sub>R<sub>D</sub></td></tr>
+<tr><td>Z<sub>i</sub></td><td>R<sub>G</sub> = R<sub>1</sub> ‖ R<sub>2</sub></td><td>R<sub>G</sub></td><td>R<sub>S</sub> ‖ 1/g<sub>m</sub></td></tr>
+<tr><td>Z<sub>o</sub></td><td>R<sub>D</sub> ‖ r<sub>o</sub></td><td>R<sub>S</sub> ‖ 1/g<sub>m</sub></td><td>R<sub>D</sub> ‖ r<sub>o</sub></td></tr>
+<tr><td>Use</td><td>voltage amplifier</td><td>voltage buffer</td><td>current buffer, HF amp</td></tr></table>
+<ul><li><b>Active loads</b> in ICs: diode-connected MOSFET (R = 1/g<sub>m</sub> ‖ r<sub>o</sub>), depletion MOSFET with V<sub>GS</sub> = 0 (R = r<sub>o</sub>), or a <b>current mirror</b> (R = r<sub>o</sub>). With a PMOS mirror load, CS gain = −g<sub>m</sub>(r<sub>on</sub> ‖ r<sub>op</sub>) — very high.</li>
+<li>Handling: the thin oxide is destroyed by static charge — keep leads shorted, use grounded wrist straps; many MOSFETs have gate-protection Zeners.</li></ul>
+
+<h2>10.4 CMOS inverter</h2>
+<div class="fig" data-fig="cmos"></div>
+<ul><li>PMOS (pull-up) and NMOS (pull-down) in series, gates joined (input), drains joined (output). For any steady input one device is OFF ⇒ <mark>static power ≈ 0</mark>; power is drawn only while switching (P = CV<sub>DD</sub>²f).</li>
+<li>Output swings rail to rail (0 to V<sub>DD</sub>); very high noise margins; very high fan-out.</li></ul>
+<table class="keep t"><tr><th>Region</th><th>Input</th><th>NMOS</th><th>PMOS</th></tr>
+<tr><td>1</td><td>v<sub>i</sub> &lt; V<sub>TN</sub></td><td>OFF</td><td>triode (v<sub>o</sub> = V<sub>DD</sub>)</td></tr>
+<tr><td>2</td><td>just above V<sub>TN</sub></td><td>saturation</td><td>triode</td></tr>
+<tr><td>3</td><td>v<sub>i</sub> = V<sub>M</sub></td><td>saturation</td><td>saturation (steepest, high gain — amplifier)</td></tr>
+<tr><td>4</td><td>just below V<sub>DD</sub> − |V<sub>TP</sub>|</td><td>triode</td><td>saturation</td></tr>
+<tr><td>5</td><td>v<sub>i</sub> &gt; V<sub>DD</sub> − |V<sub>TP</sub>|</td><td>triode (v<sub>o</sub> = 0)</td><td>OFF</td></tr></table>
+<div class="box f"><b class="tag">Formula · switching threshold</b><div class="eq">V<sub>M</sub> = [V<sub>DD</sub> − |V<sub>TP</sub>| + V<sub>TN</sub>√(k<sub>n</sub>/k<sub>p</sub>)]/[1 + √(k<sub>n</sub>/k<sub>p</sub>)]</div><div class="eq">matched (k<sub>n</sub> = k<sub>p</sub>, V<sub>TN</sub> = |V<sub>TP</sub>|): V<sub>M</sub> = V<sub>DD</sub>/2 ⇒ make (W/L)<sub>p</sub> ≈ 2–3 (W/L)<sub>n</sub></div></div>
+<p class="tip"><b>Exam tip:</b> two MOSFETs in series — the one with the larger overdrive is in triode, the other in saturation. If v<sub>i</sub> &gt; V<sub>DD</sub>/2 (matched), NMOS is in triode.</p>
+
+<!-- ============================== CHAPTER 11 ============================== -->
+<section class="chap" data-head="11 · Multistage &amp; Tuned Amplifiers">
+  <div class="cn">11</div><h1>Multistage &amp; Tuned Amplifiers</h1>
+  <p class="lead">Cascading stages for more gain, the effect on bandwidth, Darlington and cascode pairs, coupling methods, and LC-tuned amplifiers.</p>
+  <div class="fig" data-fig="darlington"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Why cascade</li><li>Overall gain (dB)</li><li>Loading effect</li><li>Bandwidth shrinkage</li><li>Darlington pair</li><li>Bootstrapping</li><li>Cascode</li><li>RC, direct, transformer coupling</li><li>Tuned amplifiers</li></ol></div>
+  <p class="wt">★ Often asked: A<sub>v</sub> = A<sub>1</sub>A<sub>2</sub>…, dB add, f<sub>H(n)</sub> = f<sub>H</sub>√(2<sup>1/n</sup> − 1), Darlington β ≈ β<sub>1</sub>β<sub>2</sub>, cascode = CE + CB, coupling comparison, tuned amp f<sub>0</sub>, BW = f<sub>0</sub>/Q.</p>
+</section>
+
+<h2>11.1 Cascading</h2>
+<div class="box f"><b class="tag">Formula · n stages</b><div class="eq">A<sub>v</sub> = A<sub>v1</sub> × A<sub>v2</sub> × … × A<sub>vn</sub> &nbsp;&nbsp; A<sub>v</sub>(dB) = A<sub>v1</sub>(dB) + A<sub>v2</sub>(dB) + …</div><div class="eq">Z<sub>in</sub> = Z<sub>in</sub> of the first stage &nbsp;&nbsp; Z<sub>out</sub> = Z<sub>out</sub> of the last stage</div><div class="eq">identical non-interacting stages: f<sub>L(n)</sub> = f<sub>L</sub>/√(2<sup>1/n</sup> − 1) &nbsp;&nbsp; f<sub>H(n)</sub> = f<sub>H</sub>√(2<sup>1/n</sup> − 1)</div></div>
+<ul><li><b>Loading effect</b>: the input impedance of stage 2 is the load of stage 1 (R<sub>L1</sub> = R<sub>C1</sub> ‖ Z<sub>in2</sub>) — reduces stage-1 gain. Always compute each gain with the next stage connected.</li>
+<li>Cascading <mark>raises f<sub>L</sub> and lowers f<sub>H</sub></mark> ⇒ bandwidth shrinks. Two stages: f<sub>H(2)</sub> = 0.643 f<sub>H</sub>; three: 0.51 f<sub>H</sub>.</li>
+<li>Typical chain for high gain with good impedances: CC (high Z<sub>in</sub>) → CE → CE (gain) → CC (low Z<sub>out</sub>).</li></ul>
+
+<h2>11.2 Darlington, bootstrap &amp; cascode</h2>
+<table class="keep t"><tr><th>Darlington pair (CC–CC)</th><th>Cascode (CE–CB)</th></tr>
+<tr><td>Emitter of Q<sub>1</sub> drives base of Q<sub>2</sub>, collectors joined</td><td>CE stage feeds a CB stage stacked above it</td></tr>
+<tr><td>β<sub>D</sub> = β<sub>1</sub> + β<sub>2</sub> + β<sub>1</sub>β<sub>2</sub> ≈ β<sub>1</sub>β<sub>2</sub>; A<sub>i</sub> ≈ (1 + h<sub>fe</sub>)²</td><td>A<sub>v</sub> ≈ −g<sub>m</sub>R<sub>L</sub> (like CE)</td></tr>
+<tr><td>Z<sub>in</sub> ≈ β²R<sub>E</sub> (MΩ), A<sub>v</sub> ≈ 1, low Z<sub>out</sub></td><td>CE sees gain ≈ −1 ⇒ <mark>no Miller multiplication</mark> ⇒ wide bandwidth</td></tr>
+<tr><td>V<sub>BE</sub> ≈ 1.4 V; high leakage (I<sub>CEO</sub> amplified); slower</td><td>very high output resistance; good isolation (low reverse gain)</td></tr>
+<tr><td>Uses: buffer, power regulators, "super-β" transistor</td><td>Uses: RF/video amplifiers, tuners</td></tr></table>
+<p class="rem"><b>Bootstrapping:</b> a capacitor feeds the (≈ unity) emitter signal back to the bias resistor, so almost no ac voltage appears across it — its effective value becomes very large (R/(1 − A<sub>v</sub>), Miller). Used with Darlingtons to keep the bias network from lowering the input impedance.</p>
+
+<h2>11.3 Coupling methods</h2>
+<table class="keep t tt"><tr><th></th><th>RC coupled</th><th>Direct coupled</th><th>Transformer coupled</th></tr>
+<tr><td>Link</td><td>coupling capacitor</td><td>wire</td><td>transformer</td></tr>
+<tr><td>Frequency response</td><td>flat over audio band; falls at low &amp; high f</td><td>down to <mark>dc</mark>; falls at high f</td><td>poor (resonance peak at high f)</td></tr>
+<tr><td>Impedance matching</td><td>no</td><td>no</td><td><mark>yes</mark> (n² rule) ⇒ max power</td></tr>
+<tr><td>DC isolation</td><td>yes</td><td>no (drift problem)</td><td>yes</td></tr>
+<tr><td>Size / cost</td><td>small, cheap</td><td>smallest, IC-friendly</td><td>bulky, costly</td></tr>
+<tr><td>Use</td><td>voltage amplifiers (audio, video)</td><td>dc amplifiers, ICs, op-amps</td><td>power amplifiers, RF</td></tr></table>
+<p class="rem"><b>Transformer matching:</b> reflected load R<sub>L</sub>′ = n²R<sub>L</sub> (n = N<sub>1</sub>/N<sub>2</sub>); choose n = √(R<sub>o</sub>/R<sub>L</sub>) for maximum power transfer.</p>
+
+<h2>11.4 Tuned amplifiers</h2>
+<ul><li>Load is a <b>parallel LC tank</b> — gain is maximum (load impedance maximum, purely resistive) at resonance f<sub>0</sub> = 1/(2π√LC); used as <b>narrow-band</b> RF/IF amplifiers in radio, TV, communication.</li>
+<li><b>Single tuned</b>: one tank; bandwidth BW = f<sub>0</sub>/Q<sub>e</sub> (Q<sub>e</sub> = effective Q including loading). Narrow-band amplifier ⇒ BW ≤ 10 % of f<sub>0</sub>.</li>
+<li><b>Double tuned</b>: two mutually coupled tanks tuned to the same f<sub>0</sub> — flatter top, steeper sides (critical coupling k<sub>c</sub> = 1/Q).</li>
+<li><b>Stagger tuned</b>: stages tuned to slightly different frequencies — wide, flat response.</li>
+<li>Instability: the CB/CE junction capacitance feeds output back to input → may oscillate; cured by <b>neutralisation</b> (Hazeltine, Neutrodyne).</li></ul>
+<div class="box f"><b class="tag">Formula · tuned circuit</b><div class="eq">f<sub>0</sub> = 1/(2π√LC) &nbsp;&nbsp; Q = ω<sub>0</sub>L/r = R<sub>D</sub>/(ω<sub>0</sub>L) &nbsp;&nbsp; BW = f<sub>0</sub>/Q &nbsp;&nbsp; dynamic resistance R<sub>D</sub> = L/(Cr)</div><div class="eq">A<sub>v</sub> = A<sub>max</sub>/√(1 + 4Q<sub>e</sub>²δ²), δ = (f − f<sub>0</sub>)/f<sub>0</sub></div></div>
+
+<!-- ============================== CHAPTER 12 ============================== -->
+<section class="chap" data-head="12 · Feedback Amplifiers">
+  <div class="cn">12</div><h1>Feedback Amplifiers</h1>
+  <p class="lead">Feeding part of the output back: what negative feedback buys (stable gain, wide bandwidth, low distortion) and how the four topologies change input and output impedance.</p>
+  <div class="fig" data-fig="fbblock"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Four amplifier types</li><li>Positive vs negative</li><li>Gain with feedback</li><li>Desensitivity</li><li>Bandwidth</li><li>Distortion &amp; noise</li><li>Four topologies</li><li>Effect on Z<sub>in</sub>, Z<sub>out</sub></li><li>Identify the type</li></ol></div>
+  <p class="wt">★ Often asked: A<sub>f</sub> = A/(1 + Aβ), D = 1 + Aβ, GBW constant, voltage-series raises R<sub>in</sub> and lowers R<sub>out</sub>, emitter follower = voltage-series, unbypassed R<sub>E</sub> = current-series, collector–base R<sub>F</sub> = voltage-shunt.</p>
+</section>
+
+<h2>12.1 The four basic amplifiers</h2>
+<table class="keep t tt"><tr><th>Amplifier</th><th>Input → output</th><th>Gain unit</th><th>Ideal R<sub>i</sub></th><th>Ideal R<sub>o</sub></th></tr>
+<tr><td>Voltage</td><td>V → V</td><td>V/V</td><td>∞</td><td>0</td></tr>
+<tr><td>Current</td><td>I → I</td><td>A/A</td><td>0</td><td>∞</td></tr>
+<tr><td>Transconductance</td><td>V → I</td><td>S (A/V)</td><td>∞</td><td>∞</td></tr>
+<tr><td>Transresistance</td><td>I → V</td><td>Ω (V/A)</td><td>0</td><td>0</td></tr></table>
+<p class="rem"><b>Remember:</b> voltage input/output → impedance at that side should be ∞ at input / 0 at output; current input/output → 0 at input / ∞ at output.</p>
+
+<h2>12.2 Effects of negative feedback ★</h2>
+<div class="box star"><b class="tag">★ Feedback formulas</b><div class="eq">A<sub>f</sub> = A/(1 + Aβ) &nbsp;&nbsp; (positive feedback: A/(1 − Aβ))</div><div class="eq">if Aβ ≫ 1: A<sub>f</sub> ≈ 1/β — set only by the passive feedback network</div><div class="eq">desensitivity D = 1 + Aβ &nbsp;&nbsp; dA<sub>f</sub>/A<sub>f</sub> = (dA/A)/(1 + Aβ) &nbsp;&nbsp; sensitivity S = 1/D</div><div class="eq">f<sub>Hf</sub> = f<sub>H</sub>(1 + Aβ) &nbsp;&nbsp; f<sub>Lf</sub> = f<sub>L</sub>/(1 + Aβ) &nbsp;&nbsp; A<sub>f</sub> × BW<sub>f</sub> = A × BW</div><div class="eq">distortion &amp; noise (generated inside): D<sub>f</sub> = D/(1 + Aβ)</div><div class="eq">amount of feedback = 20 log|1 + Aβ| dB (= reduction of gain in dB)</div></div>
+<table class="keep t"><tr><th>Negative feedback</th><th>Positive feedback</th></tr>
+<tr><td>X<sub>f</sub> opposes X<sub>s</sub>: X<sub>i</sub> = X<sub>s</sub> − X<sub>f</sub></td><td>X<sub>f</sub> aids X<sub>s</sub></td></tr>
+<tr><td>Gain reduced but <b>stable</b></td><td>Gain increased, unstable</td></tr>
+<tr><td>BW ↑, distortion ↓, noise ↓, Z<sub>i</sub>/Z<sub>o</sub> controlled</td><td>Used in <b>oscillators</b>, Schmitt trigger, multivibrators</td></tr></table>
+<p class="trap"><b>× Trap:</b> negative feedback reduces noise and distortion produced <b>inside</b> the loop only — not noise already present in the input signal.</p>
+
+<h2>12.3 The four topologies ★</h2>
+<p>Name = <b>sampling</b> at output (voltage = shunt, current = series) + <b>mixing</b> at input (series or shunt).</p>
+<table class="keep t tt"><tr><th>Topology</th><th>Amplifier stabilised</th><th>β unit</th><th>R<sub>if</sub></th><th>R<sub>of</sub></th></tr>
+<tr><td><b>Voltage-series</b> (series–shunt)</td><td>voltage amp</td><td>V/V</td><td>R<sub>i</sub>(1 + Aβ) ↑</td><td>R<sub>o</sub>/(1 + Aβ) ↓</td></tr>
+<tr><td><b>Current-series</b> (series–series)</td><td>transconductance</td><td>Ω</td><td>R<sub>i</sub>(1 + Aβ) ↑</td><td>R<sub>o</sub>(1 + Aβ) ↑</td></tr>
+<tr><td><b>Voltage-shunt</b> (shunt–shunt)</td><td>transresistance</td><td>S</td><td>R<sub>i</sub>/(1 + Aβ) ↓</td><td>R<sub>o</sub>/(1 + Aβ) ↓</td></tr>
+<tr><td><b>Current-shunt</b> (shunt–series)</td><td>current amp</td><td>A/A</td><td>R<sub>i</sub>/(1 + Aβ) ↓</td><td>R<sub>o</sub>(1 + Aβ) ↑</td></tr></table>
+<div class="box der"><b class="tag">Method · identify the feedback type</b><ol><li>Find the element(s) carrying the signal from output back to input.</li><li>Feedback element touches the <b>output node</b> directly → voltage sampling; otherwise (e.g. in the emitter) → current sampling.</li><li>Feedback element touches the <b>input node</b> (base/gate/inverting input) directly → shunt mixing; otherwise (emitter) → series mixing.</li></ol><div class="res">Series mixing ↑ R<sub>in</sub>, shunt mixing ↓ R<sub>in</sub>; voltage sampling ↓ R<sub>out</sub>, current sampling ↑ R<sub>out</sub>.</div></div>
+<table class="keep t"><tr><th>Circuit</th><th>Feedback type</th></tr>
+<tr><td>Emitter follower / source follower, non-inverting op-amp</td><td>voltage-series</td></tr>
+<tr><td>CE with unbypassed R<sub>E</sub></td><td>current-series</td></tr>
+<tr><td>Collector-to-base resistor R<sub>F</sub>, inverting op-amp</td><td>voltage-shunt</td></tr>
+<tr><td>Two-stage with feedback from emitter of Q<sub>2</sub> to base of Q<sub>1</sub></td><td>current-shunt</td></tr></table>
+
+<!-- ============================== CHAPTER 13 ============================== -->
+<section class="chap" data-head="13 · Power Amplifiers">
+  <div class="cn">13</div><h1>Power Amplifiers</h1>
+  <p class="lead">Large-signal output stages that deliver power to a speaker or motor: classes A, B, AB, C, D, their efficiency and distortion.</p>
+  <div class="fig" data-fig="classes"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Voltage vs power amplifier</li><li>Efficiency &amp; figure of merit</li><li>Class A (series &amp; transformer)</li><li>Class B push–pull</li><li>Crossover distortion</li><li>Class AB</li><li>Class C</li><li>Class D</li><li>Harmonic distortion</li><li>Heat sinks</li></ol></div>
+  <p class="wt">★ Often asked: Q-point &amp; conduction angle of each class, η<sub>max</sub> 25 % / 50 % / 78.5 %, class B P<sub>D(max)</sub> = 0.4 P<sub>o(max)</sub>, crossover distortion cure, class C tuned, push–pull cancels even harmonics.</p>
+</section>
+
+<h2>13.1 Basics</h2>
+<table class="keep t"><tr><th>Voltage (small-signal) amplifier</th><th>Power (large-signal) amplifier</th></tr>
+<tr><td>Raises voltage; low power</td><td>Delivers large power to load</td></tr>
+<tr><td>High β, thin base, small device</td><td>Big power transistor, thick base, low β, <b>heat sink</b></td></tr>
+<tr><td>RC coupling, high R<sub>o</sub></td><td>Transformer / OTL coupling, low R<sub>o</sub></td></tr>
+<tr><td>Linear (h-parameter) analysis</td><td>Graphical analysis, distortion important</td></tr></table>
+<div class="box f"><b class="tag">Formula · yardsticks</b><div class="eq">conversion efficiency η = P<sub>ac(load)</sub>/P<sub>dc(supply)</sub> × 100 %</div><div class="eq">figure of merit F = P<sub>D(max)</sub> in transistor / P<sub>ac(max)</sub> &nbsp;&nbsp; (ideal 0)</div><div class="eq">P<sub>ac</sub> = V<sub>m</sub>I<sub>m</sub>/2 = (V<sub>max</sub> − V<sub>min</sub>)(I<sub>max</sub> − I<sub>min</sub>)/8</div></div>
+
+<h2>13.2 Classes compared ★</h2>
+<table class="keep t tt"><tr><th>Class</th><th>Q-point</th><th>Conduction</th><th>η<sub>max</sub></th><th>Distortion / use</th></tr>
+<tr><td>A</td><td>middle of load line</td><td>360°</td><td>25 % (series fed), 50 % (transformer)</td><td>lowest distortion, high standby loss; hi-fi, driver</td></tr>
+<tr><td>B</td><td>at cut-off</td><td>180°</td><td><mark>78.5 % (π/4)</mark></td><td>push–pull needed; crossover distortion; audio output</td></tr>
+<tr><td>AB</td><td>just above cut-off</td><td>180°–360°</td><td>50–78.5 %</td><td>removes crossover; most audio amplifiers</td></tr>
+<tr><td>C</td><td>below cut-off</td><td>&lt; 180°</td><td>&gt; 90 %</td><td>highly distorted — needs tuned (LC) load; RF transmitters</td></tr>
+<tr><td>D</td><td>switching (PWM)</td><td>ON/OFF</td><td>≈ 90–95 %</td><td>switching amplifier, needs LC filter; high-power audio</td></tr></table>
+<div class="box star"><b class="tag">★ Class A</b><div class="eq">series fed (R<sub>C</sub> load): η<sub>max</sub> = 25 % &nbsp;&nbsp; P<sub>dc</sub> = V<sub>CC</sub>I<sub>CQ</sub></div><div class="eq">transformer coupled: η<sub>max</sub> = 50 %, F = 2 (transistor dissipates most at <b>no signal</b>)</div>Class A dissipation is maximum with <b>zero</b> input — it runs cooler when the signal is large.</div>
+<div class="fig" data-fig="pushpull"></div>
+<div class="box star"><b class="tag">★ Class B push–pull</b><div class="eq">P<sub>dc</sub> = 2V<sub>CC</sub>I<sub>m</sub>/π &nbsp;&nbsp; P<sub>ac</sub> = V<sub>m</sub>I<sub>m</sub>/2 &nbsp;&nbsp; η = (π/4)(V<sub>m</sub>/V<sub>CC</sub>)</div><div class="eq">η<sub>max</sub> = π/4 = 78.5 % at V<sub>m</sub> = V<sub>CC</sub></div><div class="eq">total P<sub>D(max)</sub> = 2V<sub>CC</sub>²/(π²R<sub>L</sub>) at V<sub>m</sub> = 2V<sub>CC</sub>/π ≈ 0.636V<sub>CC</sub> &nbsp;&nbsp; = 0.4 P<sub>o(max)</sub> (0.2 per transistor)</div></div>
+<ul><li><b>Push–pull</b> (transformer or complementary npn/pnp): each transistor amplifies one half; zero standby current; <mark>even harmonics cancel</mark> and dc core saturation is avoided.</li>
+<li><b>Crossover distortion</b>: neither transistor conducts while |v<sub>i</sub>| &lt; 0.7 V (dead zone) — seen at every zero crossing. Cure: small forward bias with two diodes or a V<sub>BE</sub> multiplier ⇒ class AB.</li>
+<li><b>Complementary symmetry</b> needs no transformer (OTL); quasi-complementary uses Darlington + same-type output transistors.</li></ul>
+<div class="box f"><b class="tag">Formula · harmonic distortion</b><div class="eq">D<sub>n</sub> = B<sub>n</sub>/B<sub>1</sub> &nbsp;&nbsp; THD D = √(D<sub>2</sub>² + D<sub>3</sub>² + …)</div><div class="eq">total power P = P<sub>1</sub>(1 + D²) &nbsp;&nbsp; second harmonic (three-point method) D<sub>2</sub> = |(I<sub>max</sub> + I<sub>min</sub> − 2I<sub>Q</sub>)/(2(I<sub>max</sub> − I<sub>min</sub>))|</div></div>
+<p class="rem"><b>Heat sinks:</b> T<sub>J</sub> − T<sub>A</sub> = P<sub>D</sub>(θ<sub>JC</sub> + θ<sub>CS</sub> + θ<sub>SA</sub>); aluminium (black anodised fins) is used because it releases heat quickly and is light. Derating: allowed P<sub>D</sub> falls linearly above 25 °C.</p>
+
+<!-- ============================== CHAPTER 14 ============================== -->
+<section class="chap" data-head="14 · Differential Amplifier">
+  <div class="cn">14</div><h1>Differential Amplifier</h1>
+  <p class="lead">The input stage of every op-amp: amplifies the difference of two signals and rejects what is common to both.</p>
+  <div class="fig" data-fig="diffamp"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Configurations</li><li>Differential &amp; common-mode signals</li><li>Differential gain</li><li>Common-mode gain</li><li>CMRR</li><li>Input &amp; output resistance</li><li>Constant-current tail</li></ol></div>
+  <p class="wt">★ Often asked: v<sub>d</sub> = v<sub>1</sub> − v<sub>2</sub>, v<sub>cm</sub> = (v<sub>1</sub> + v<sub>2</sub>)/2, A<sub>d</sub> = g<sub>m</sub>R<sub>C</sub> (balanced), half for unbalanced, A<sub>cm</sub> = R<sub>C</sub>/2R<sub>E</sub>, CMRR = g<sub>m</sub>R<sub>E</sub>, R<sub>id</sub> = 2r<sub>π</sub>.</p>
+</section>
+
+<h2>14.1 Configurations &amp; signals</h2>
+<ul><li>Matched pair Q<sub>1</sub>, Q<sub>2</sub>, equal R<sub>C</sub>, common emitter resistor R<sub>E</sub> (or current source), dual supply ±V.</li>
+<li><b>Dual input</b> (both v<sub>1</sub>, v<sub>2</sub>) or <b>single input</b>; <b>balanced output</b> (between collectors, dc cancels) or <b>unbalanced</b> (one collector to ground). Four configurations: DIBO, DIUO, SIBO, SIUO.</li></ul>
+<div class="box star"><b class="tag">★ Differential amplifier</b><div class="eq">v<sub>d</sub> = v<sub>1</sub> − v<sub>2</sub> &nbsp;&nbsp; v<sub>cm</sub> = (v<sub>1</sub> + v<sub>2</sub>)/2 &nbsp;&nbsp; v<sub>o</sub> = A<sub>d</sub>v<sub>d</sub> + A<sub>cm</sub>v<sub>cm</sub></div><div class="eq">balanced (double-ended) output: |A<sub>d</sub>| = g<sub>m</sub>R<sub>C</sub> = h<sub>fe</sub>R<sub>C</sub>/h<sub>ie</sub> = R<sub>C</sub>/r<sub>e</sub></div><div class="eq">unbalanced (single-ended) output: |A<sub>d</sub>| = g<sub>m</sub>R<sub>C</sub>/2</div><div class="eq">single-ended common-mode gain |A<sub>cm</sub>| = R<sub>C</sub>/(2R<sub>E</sub>) (ideal balanced output: A<sub>cm</sub> = 0)</div><div class="eq">CMRR = |A<sub>d</sub>/A<sub>cm</sub>| = g<sub>m</sub>R<sub>E</sub> &nbsp;&nbsp; CMRR(dB) = 20 log|A<sub>d</sub>/A<sub>cm</sub>|</div></div>
+<table class="keep t"><tr><th>Quantity</th><th>Value</th></tr>
+<tr><td>Differential input resistance</td><td>R<sub>id</sub> = 2h<sub>ie</sub> = 2r<sub>π</sub> = 2(1 + β)r<sub>e</sub></td></tr>
+<tr><td>Output resistance</td><td>R<sub>o</sub> = R<sub>C</sub> (each side)</td></tr>
+<tr><td>Ideal CMRR</td><td>∞ (needs R<sub>E</sub> → ∞)</td></tr>
+<tr><td>Q-point</td><td>I<sub>E</sub> = (V<sub>EE</sub> − V<sub>BE</sub>)/(2R<sub>E</sub>) per transistor (R<sub>B</sub> small)</td></tr></table>
+<ul><li>A large R<sub>E</sub> raises CMRR but needs a large −V<sub>EE</sub>; a <b>constant-current source</b> (current mirror) in the tail gives a very large effective R<sub>E</sub> ⇒ very high CMRR.</li>
+<li>Common-mode signals are noise/hum picked up equally on both inputs — rejecting them is the main purpose.</li>
+<li>Same gain as a CE stage but needs no bypass capacitor ⇒ ideal for ICs and dc amplification.</li></ul>
+<p class="tip"><b>Exam tip:</b> to find A<sub>cm</sub>, apply equal inputs and split R<sub>E</sub> into 2R<sub>E</sub> for each half; each half is then a CE stage with unbypassed 2R<sub>E</sub>: A<sub>cm</sub> ≈ −R<sub>C</sub>/(2R<sub>E</sub>).</p>
+
+<!-- ============================== CHAPTER 15 ============================== -->
+<section class="chap" data-head="15 · Op-Amp &amp; Linear Applications">
+  <div class="cn">15</div><h1>Op-Amp: Characteristics &amp; Linear Applications</h1>
+  <p class="lead">The universal analog building block — ideal and practical parameters, virtual ground, and the standard circuits every exam asks.</p>
+  <div class="fig" data-fig="opblock"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Internal stages</li><li>Ideal vs IC 741</li><li>DC errors</li><li>Slew rate &amp; bandwidth</li><li>Virtual short</li><li>Inverting / non-inverting</li><li>Follower, summer, difference</li><li>Instrumentation amp</li><li>Integrator &amp; differentiator</li><li>V–I, I–V, log, antilog, precision rectifier</li></ol></div>
+  <p class="wt">★ Often asked: ideal values, 741 slew rate 0.5 V/µs &amp; GBW 1 MHz, f<sub>max</sub> = SR/2πV<sub>m</sub>, −R<sub>f</sub>/R<sub>1</sub>, 1 + R<sub>f</sub>/R<sub>1</sub>, summing/difference outputs, integrator −1/RC∫, CMRR, offset current/bias current definitions.</p>
+</section>
+
+<h2>15.1 Op-amp basics</h2>
+<ul><li>High-gain, <b>direct-coupled</b> differential amplifier with one output: v<sub>o</sub> = A(v<sub>+</sub> − v<sub>−</sub>). Works with ac and dc. Usually dual supply ±V<sub>CC</sub> (±15 V).</li>
+<li>Internal stages: dual-input balanced-output diff amp (sets R<sub>in</sub>, most gain) → dual-input unbalanced diff amp → <b>level shifter</b> (brings dc to 0 V) → complementary push–pull output (low R<sub>o</sub>).</li>
+<li>Output cannot exceed the saturation levels ±V<sub>sat</sub> ≈ ±(V<sub>CC</sub> − 1 to 2 V).</li></ul>
+<div class="fig" data-fig="opeq"></div>
+<table class="keep t tt"><tr><th>Parameter</th><th>Ideal</th><th>IC 741 (typical)</th></tr>
+<tr><td>Open-loop gain A</td><td>∞</td><td><mark class="p">2 × 10<sup>5</sup></mark> (106 dB)</td></tr>
+<tr><td>Input resistance</td><td>∞</td><td>2 MΩ</td></tr>
+<tr><td>Output resistance</td><td>0</td><td>75 Ω</td></tr>
+<tr><td>Bandwidth</td><td>∞</td><td>unity-gain BW (GBW) 1 MHz; open-loop f<sub>c</sub> ≈ 5–10 Hz</td></tr>
+<tr><td>CMRR</td><td>∞</td><td>90 dB</td></tr>
+<tr><td>Slew rate</td><td>∞</td><td><mark class="p">0.5 V/µs</mark></td></tr>
+<tr><td>Input offset voltage</td><td>0</td><td>1 mV (max 6 mV)</td></tr>
+<tr><td>Input bias current</td><td>0</td><td>80 nA</td></tr>
+<tr><td>Input offset current</td><td>0</td><td>20 nA</td></tr>
+<tr><td>PSRR (SVRR)</td><td>∞ (0 µV/V)</td><td>30 µV/V</td></tr>
+<tr><td>Drift</td><td>0</td><td>small, nonzero</td></tr></table>
+
+<h2>15.2 DC &amp; AC characteristics</h2>
+<div class="box f"><b class="tag">Formula · dc errors</b><div class="eq">input bias current I<sub>B</sub> = (I<sub>B1</sub> + I<sub>B2</sub>)/2 &nbsp;&nbsp; input offset current I<sub>io</sub> = |I<sub>B1</sub> − I<sub>B2</sub>|</div><div class="eq">input offset voltage V<sub>io</sub> = differential input needed to make v<sub>o</sub> = 0</div><div class="eq">bias-current compensation: R<sub>comp</sub> = R<sub>1</sub> ‖ R<sub>f</sub> in the + input</div><div class="eq">CMRR = A<sub>d</sub>/A<sub>cm</sub> &nbsp;&nbsp; PSRR = ΔV<sub>io</sub>/ΔV<sub>supply</sub></div></div>
+<div class="box star"><b class="tag">★ Slew rate &amp; bandwidth</b><div class="eq">SR = (dv<sub>o</sub>/dt)<sub>max</sub> (V/µs) &nbsp;&nbsp; for v<sub>o</sub> = V<sub>m</sub> sin ωt: SR ≥ 2πfV<sub>m</sub></div><div class="eq">full-power bandwidth f<sub>max</sub> = SR/(2πV<sub>m</sub>)</div><div class="eq">closed-loop bandwidth f<sub>CL</sub> = GBW/A<sub>CL</sub> (A<sub>CL</sub> = noise gain 1 + R<sub>f</sub>/R<sub>1</sub>)</div><div class="eq">open-loop response: A(f) = A<sub>OL</sub>/(1 + jf/f<sub>c</sub>), falls −20 dB/decade</div>Slew rate limits large signals (sine → triangle); GBW limits small signals. Internal compensation capacitor (30 pF in 741) causes both.</div>
+
+<h2>15.3 Virtual ground &amp; basic amplifiers</h2>
+<div class="box star"><b class="tag">★ Golden rules (negative feedback, ideal op-amp)</b><ol style="margin:1mm 0 0 5mm"><li>No current enters either input (R<sub>in</sub> = ∞).</li><li>v<sub>+</sub> = v<sub>−</sub> (A = ∞ ⇒ "virtual short"). If v<sub>+</sub> is grounded, v<sub>−</sub> is a <b>virtual ground</b> — at 0 V but carries no current to ground.</li></ol></div>
+<div class="fig" data-fig="invnon"></div>
+<div class="box f"><b class="tag">Formula · amplifiers</b><div class="eq">inverting: A<sub>v</sub> = −R<sub>f</sub>/R<sub>1</sub>, R<sub>in</sub> = R<sub>1</sub> &nbsp;&nbsp; finite A: A<sub>v</sub> = −(R<sub>f</sub>/R<sub>1</sub>)/[1 + (1 + R<sub>f</sub>/R<sub>1</sub>)/A]</div><div class="eq">non-inverting: A<sub>v</sub> = 1 + R<sub>f</sub>/R<sub>1</sub> (≥ 1), R<sub>in</sub> very high</div><div class="eq">voltage follower (R<sub>f</sub> = 0, R<sub>1</sub> = ∞): A<sub>v</sub> = 1 — buffer (voltage-series feedback)</div><div class="eq">T-network in feedback: A<sub>v</sub> = −(R<sub>2</sub>/R<sub>1</sub>)(1 + R<sub>3</sub>/R<sub>2</sub> + R<sub>3</sub>/R<sub>4</sub>) (high gain, small R)</div></div>
+<div class="fig" data-fig="sumdiff"></div>
+<div class="box f"><b class="tag">Formula · summer, difference &amp; instrumentation</b><div class="eq">inverting summer: v<sub>o</sub> = −R<sub>f</sub>(v<sub>1</sub>/R<sub>1</sub> + v<sub>2</sub>/R<sub>2</sub> + …); all R equal ⇒ −(v<sub>1</sub> + v<sub>2</sub> + …); R<sub>f</sub> = R/n ⇒ averager</div><div class="eq">difference amp: v<sub>o</sub> = (R<sub>f</sub>/R<sub>1</sub>)(v<sub>2</sub> − v<sub>1</sub>) when R<sub>f</sub>/R<sub>1</sub> = R<sub>3</sub>/R<sub>2</sub> (subtractor if all equal)</div><div class="eq">general: v<sub>o</sub> = −(R<sub>f</sub>/R<sub>1</sub>)v<sub>1</sub> + (1 + R<sub>f</sub>/R<sub>1</sub>)[R<sub>3</sub>/(R<sub>2</sub> + R<sub>3</sub>)]v<sub>2</sub> (superposition)</div><div class="eq">3-op-amp instrumentation amp: v<sub>o</sub> = (R<sub>2</sub>/R<sub>1</sub>)(1 + 2R′/R<sub>G</sub>)(v<sub>2</sub> − v<sub>1</sub>)</div></div>
+<p class="rem"><b>Instrumentation amplifier:</b> two non-inverting buffers + difference amp; very high input resistance on both inputs, very high CMRR, gain set by a single resistor R<sub>G</sub>. Used with transducers / bridges.</p>
+
+<h2>15.4 Integrator, differentiator &amp; converters</h2>
+<div class="fig" data-fig="intdiff"></div>
+<table class="keep t"><tr><th>Integrator (C in feedback)</th><th>Differentiator (C at input)</th></tr>
+<tr><td>v<sub>o</sub> = −(1/RC)∫v<sub>i</sub> dt + v<sub>o</sub>(0)</td><td>v<sub>o</sub> = −RC dv<sub>i</sub>/dt</td></tr>
+<tr><td>square → triangle; step → ramp; sine → −cos</td><td>triangle → square; ramp → step</td></tr>
+<tr><td>Gain falls with f (−20 dB/dec): |A| = 1/(ωRC) — a low-pass</td><td>Gain rises with f (+20 dB/dec): |A| = ωRC — amplifies noise</td></tr>
+<tr><td>Practical: R<sub>f</sub> across C (stops dc saturation); works as integrator for f ≫ f<sub>a</sub> = 1/(2πR<sub>f</sub>C)</td><td>Practical: R<sub>1</sub> in series with C, C<sub>f</sub> across R (stability, noise)</td></tr></table>
+<table class="keep t"><tr><th>Circuit</th><th>Output</th><th>Notes</th></tr>
+<tr><td>Voltage-to-current (floating load in feedback)</td><td>i<sub>L</sub> = v<sub>i</sub>/R<sub>1</sub></td><td>independent of load (grounded-load: Howland)</td></tr>
+<tr><td>Current-to-voltage (transresistance)</td><td>v<sub>o</sub> = −i<sub>s</sub>R<sub>f</sub></td><td>photodiode amplifier</td></tr>
+<tr><td>Log amplifier (diode/BJT in feedback)</td><td>v<sub>o</sub> = −ηV<sub>T</sub> ln[v<sub>i</sub>/(I<sub>s</sub>R)]</td><td>v<sub>i</sub> must be +ve; temperature sensitive</td></tr>
+<tr><td>Antilog (diode at input)</td><td>v<sub>o</sub> = −RI<sub>s</sub> e<sup>v<sub>i</sub>/ηV<sub>T</sub></sup></td><td>log + add + antilog = multiplier</td></tr>
+<tr><td>Precision (super) diode</td><td>rectifies mV signals</td><td>effective cut-in = V<sub>γ</sub>/A ≈ 0</td></tr>
+<tr><td>Precision full-wave (absolute value)</td><td>v<sub>o</sub> = |v<sub>i</sub>|</td><td>two op-amps</td></tr></table>
+<p class="trap"><b>× Trap:</b> the inverting amplifier's input resistance is R<sub>1</sub> (not ∞) — because of the virtual ground. The non-inverting amplifier's gain can never be less than 1.</p>
+
+<!-- ============================== CHAPTER 16 ============================== -->
+<section class="chap" data-head="16 · Active Filters, Comparators &amp; Waveform Generators">
+  <div class="cn">16</div><h1>Active Filters, Comparators &amp; Waveform Generators</h1>
+  <p class="lead">Op-amps with RC networks that select frequencies, and op-amps without negative feedback that switch: comparators, Schmitt triggers and multivibrators.</p>
+  <div class="fig" data-fig="afilt"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Why active filters</li><li>First-order LPF &amp; HPF</li><li>Order &amp; roll-off</li><li>Butterworth, Chebyshev, Bessel</li><li>Sallen–Key</li><li>BPF, BSF, all-pass</li><li>Comparator &amp; ZCD</li><li>Schmitt trigger</li><li>Astable, monostable, bistable</li><li>Triangle &amp; sawtooth</li></ol></div>
+  <p class="wt">★ Often asked: f<sub>c</sub> = 1/2πRC, pass-band gain 1 + R<sub>f</sub>/R<sub>1</sub>, roll-off −20n dB/dec, Butterworth maximally flat, Sallen–Key A = 1.586, Schmitt hysteresis 2βV<sub>sat</sub>, astable T = 2RC ln[(1 + β)/(1 − β)].</p>
+</section>
+
+<h2>16.1 Active filters</h2>
+<ul><li><b>Active</b> filter = op-amp + R + C (no inductors). Advantages over passive: pass-band <b>gain</b>, no loading (high Z<sub>in</sub>, low Z<sub>out</sub>), easy tuning, small and cheap at low frequencies. Limits: needs a supply, limited by op-amp bandwidth (not for RF).</li>
+<li>Cut-off f<sub>c</sub>: gain = 0.707 × pass-band gain (−3 dB).</li></ul>
+<div class="box star"><b class="tag">★ First-order filters</b><div class="eq">LPF (R in series, C to ground, then non-inverting amp): A = A<sub>F</sub>/(1 + jf/f<sub>H</sub>), f<sub>H</sub> = 1/(2πRC)</div><div class="eq">HPF (C in series, R to ground): A = A<sub>F</sub>(jf/f<sub>L</sub>)/(1 + jf/f<sub>L</sub>), f<sub>L</sub> = 1/(2πRC)</div><div class="eq">pass-band gain A<sub>F</sub> = 1 + R<sub>f</sub>/R<sub>1</sub> &nbsp;&nbsp; phase at f<sub>c</sub>: −45° (LPF), +45° (HPF)</div><div class="eq">n-th order: roll-off −20n dB/decade (−6n dB/octave)</div></div>
+<div class="fig" data-fig="butcheb"></div>
+<table class="keep t"><tr><th>Response</th><th>Pass band</th><th>Transition</th><th>Phase</th></tr>
+<tr><td><b>Butterworth</b></td><td><mark>maximally flat</mark>, no ripple: |A| = 1/√(1 + (f/f<sub>c</sub>)<sup>2n</sup>)</td><td>moderate</td><td>moderate</td></tr>
+<tr><td><b>Chebyshev</b></td><td>ripple in pass band</td><td>sharper (steeper) than Butterworth</td><td>poor</td></tr>
+<tr><td><b>Bessel</b></td><td>flat-ish</td><td>slowest</td><td><mark>linear phase</mark> (constant delay) — no waveform distortion</td></tr>
+<tr><td><b>Elliptic (Cauer)</b></td><td>ripple in pass &amp; stop band</td><td>sharpest</td><td>worst</td></tr></table>
+<ul><li><b>Second-order Sallen–Key (VCVS)</b> Butterworth: equal R, equal C ⇒ f<sub>c</sub> = 1/(2πRC) and pass-band gain must be <mark class="p">1.586</mark> (Q = 0.707, damping α = 1.414). Higher orders: cascade first- and second-order sections.</li>
+<li><b>Band-pass</b>: HPF (f<sub>L</sub>) in cascade with LPF (f<sub>H</sub>), f<sub>H</sub> &gt; f<sub>L</sub> (wide-band); narrow-band uses multiple feedback. f<sub>0</sub> = √(f<sub>L</sub>f<sub>H</sub>), BW = f<sub>H</sub> − f<sub>L</sub>, Q = f<sub>0</sub>/BW (Q &lt; 10 wide band, &gt; 10 narrow band).</li>
+<li><b>Band-stop (band-reject)</b>: HPF and LPF in parallel + summing amp, with f<sub>H(LPF)</sub> &lt; f<sub>L(HPF)</sub>. Narrow version = <b>notch</b> filter (twin-T), e.g. removing 50 Hz hum.</li>
+<li><b>All-pass</b>: gain constant (|A| = 1) at all f; only phase changes: φ = −2 tan<sup>−1</sup>(2πfRC) — used for phase/delay correction.</li></ul>
+
+<h2>16.2 Comparators &amp; Schmitt trigger</h2>
+<ul><li><b>Comparator</b>: open loop (no feedback). v<sub>i</sub> &gt; V<sub>ref</sub> → +V<sub>sat</sub> (non-inverting type) else −V<sub>sat</sub>. With V<sub>ref</sub> = 0 → <b>zero-crossing detector</b> (sine → square).</li>
+<li>Problem: a noisy input near V<sub>ref</sub> causes many false transitions — cured by <b>hysteresis</b> (positive feedback) ⇒ Schmitt trigger.</li></ul>
+<div class="fig" data-fig="schmitt"></div>
+<div class="box star"><b class="tag">★ Schmitt trigger (regenerative comparator)</b><div class="eq">inverting type: β = R<sub>1</sub>/(R<sub>1</sub> + R<sub>2</sub>) &nbsp;&nbsp; V<sub>UT</sub> = +βV<sub>sat</sub> &nbsp;&nbsp; V<sub>LT</sub> = −βV<sub>sat</sub></div><div class="eq">hysteresis width V<sub>H</sub> = V<sub>UT</sub> − V<sub>LT</sub> = 2βV<sub>sat</sub> = 2R<sub>1</sub>V<sub>sat</sub>/(R<sub>1</sub> + R<sub>2</sub>)</div><div class="eq">non-inverting type (input via R<sub>1</sub> to + input, R<sub>2</sub> feedback): V<sub>UT,LT</sub> = ±(R<sub>1</sub>/R<sub>2</sub>)V<sub>sat</sub></div><div class="eq">with reference V<sub>ref</sub> on R<sub>1</sub>: centre of the loop = V<sub>ref</sub>R<sub>2</sub>/(R<sub>1</sub> + R<sub>2</sub>)</div></div>
+<p class="rem"><b>Uses:</b> squaring circuit, noise immunity, sine → square, threshold detector, part of square/triangle generators. Larger hysteresis ⇒ more noise immunity but less sensitivity.</p>
+
+<h2>16.3 Multivibrators &amp; generators</h2>
+<div class="fig" data-fig="astable"></div>
+<table class="keep t"><tr><th>Multivibrator</th><th>Stable states</th><th>Op-amp result</th><th>Also called</th></tr>
+<tr><td><b>Astable</b></td><td>0 (two quasi-stable)</td><td>T = 2RC ln[(1 + β)/(1 − β)]; R<sub>1</sub> = R<sub>2</sub> ⇒ T = 2RC ln 3 = 2.2RC; R<sub>2</sub> = 1.16R<sub>1</sub> ⇒ T = 2RC</td><td>free-running, square-wave generator, relaxation oscillator</td></tr>
+<tr><td><b>Monostable</b></td><td>1 stable + 1 quasi-stable</td><td>pulse width T = RC ln[1/(1 − β)] (diode drop neglected); β = 0.5 ⇒ T = 0.69RC</td><td>one-shot, pulse stretcher, timer</td></tr>
+<tr><td><b>Bistable</b></td><td>2</td><td>changes state only on a trigger</td><td>flip-flop, memory, Schmitt-like</td></tr></table>
+<ul><li><b>Triangle generator</b>: Schmitt trigger (square) → integrator (triangle) in a loop. Peak triangle = ±(R<sub>2</sub>/R<sub>3</sub>)V<sub>sat</sub> (Schmitt divider), f = R<sub>3</sub>/(4R<sub>1</sub>CR<sub>2</sub>) for integrator R<sub>1</sub>, C.</li>
+<li><b>Sawtooth</b>: unequal charge/discharge times (add a dc reference at the integrator's + input, or a diode path) — rise time ≠ fall time.</li>
+<li><b>Voltage-to-frequency converter</b>: an astable whose charging current is set by an input voltage (VCO).</li></ul>
+
+<!-- ============================== CHAPTER 17 ============================== -->
+<section class="chap" data-head="17 · Oscillators">
+  <div class="cn">17</div><h1>Oscillators</h1>
+  <p class="lead">An amplifier with frequency-selective positive feedback produces a steady sine wave with no input — RC types for audio, LC and crystal types for radio frequencies.</p>
+  <div class="fig" data-fig="barkhausen"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Barkhausen criterion</li><li>Start-up &amp; amplitude</li><li>Classification &amp; ranges</li><li>RC phase-shift</li><li>Wien bridge</li><li>General LC oscillator</li><li>Colpitts, Hartley, Clapp</li><li>Crystal oscillator</li><li>Frequency stability</li><li>Negative-resistance oscillators</li></ol></div>
+  <p class="wt">★ Often asked: |Aβ| = 1 and ∠Aβ = 0°/360°, phase-shift f = 1/(2πRC√6) with A = 29, Wien f = 1/2πRC with A = 3, Colpitts/Hartley formulas, crystal f<sub>s</sub> &lt; f<sub>p</sub>, most stable = crystal.</p>
+</section>
+
+<h2>17.1 Barkhausen criterion</h2>
+<div class="box star"><b class="tag">★ Conditions for sustained oscillation</b><div class="eq">|Aβ| = 1 &nbsp;&nbsp; and &nbsp;&nbsp; ∠Aβ = 0° or 360° (positive feedback)</div><div class="eq">closed-loop gain A<sub>f</sub> = A/(1 − Aβ) → ∞ when Aβ = 1</div>At start-up |Aβ| is made <b>slightly greater than 1</b> so noise builds up; non-linearity (or AGC, thermistor, lamp, diodes) then reduces it to exactly 1. |Aβ| &lt; 1 → dies out; &gt; 1 → grows and clips (distorted).</div>
+<ul><li>An oscillator is an <b>energy converter</b> (dc → ac); it does not create energy. No input signal is needed.</li>
+<li>Essentials: amplifier, frequency-determining (tank/RC) network, positive feedback, dc supply.</li></ul>
+<table class="keep t"><tr><th>Oscillator</th><th>Typical range</th><th>Feedback network</th></tr>
+<tr><td>RC phase-shift</td><td>1 Hz – 10 MHz (audio)</td><td>3 RC sections (180°)</td></tr>
+<tr><td>Wien bridge</td><td>1 Hz – 1 MHz (audio, signal generators)</td><td>lead–lag RC bridge (0°)</td></tr>
+<tr><td>Colpitts, Hartley</td><td>10 kHz – 100 MHz (RF)</td><td>LC tank</td></tr>
+<tr><td>Clapp</td><td>RF, more stable than Colpitts</td><td>LC + series C<sub>3</sub></td></tr>
+<tr><td>Crystal</td><td>fixed frequency (kHz – tens of MHz)</td><td>quartz crystal</td></tr></table>
+<p class="tip"><b>Exam tip:</b> RC oscillators for <b>low (audio)</b> frequencies (L would be huge); LC for <b>high (RF)</b> frequencies (R and C would be tiny). Crystal for <b>best frequency stability</b>.</p>
+
+<h2>17.2 RC phase-shift oscillator</h2>
+<div class="fig" data-fig="rcphase"></div>
+<div class="box f"><b class="tag">Formula · phase-shift oscillator (3 identical RC sections)</b><div class="eq">op-amp / FET (R to ground): f = 1/(2πRC√6) &nbsp;&nbsp; β = 1/29 ⇒ |A| ≥ 29 (R<sub>f</sub> = 29R<sub>1</sub>)</div><div class="eq">BJT version (k = R<sub>C</sub>/R): f = 1/[2πRC√(6 + 4k)] &nbsp;&nbsp; h<sub>fe</sub> ≥ 23 + 29/k + 4k (min 44.5 at k = 2.7)</div></div>
+<ul><li>Each RC section gives 60° at f<sub>0</sub> (three give 180°); the inverting amplifier gives the other 180° ⇒ 360°.</li>
+<li>At least 3 sections are needed (one section can give at most 90°). Frequency is hard to vary (all three R or C must change together).</li></ul>
+
+<h2>17.3 Wien bridge oscillator</h2>
+<div class="fig" data-fig="wien"></div>
+<div class="box star"><b class="tag">★ Wien bridge</b><div class="eq">f<sub>0</sub> = 1/(2πRC) &nbsp;&nbsp; (general: 1/[2π√(R<sub>1</sub>R<sub>2</sub>C<sub>1</sub>C<sub>2</sub>)])</div><div class="eq">β = 1/3 and phase 0° at f<sub>0</sub> ⇒ non-inverting gain A ≥ 3 ⇒ R<sub>f</sub> = 2R<sub>1</sub></div></div>
+<ul><li>Series RC + parallel RC = lead–lag network; the amplifier must be <b>non-inverting</b> (0°). BJT version uses two CE stages (360°).</li>
+<li>Easy frequency tuning with a ganged capacitor or resistor; low distortion; amplitude stabilised with a lamp/thermistor/diodes in R<sub>1</sub>/R<sub>f</sub>. Not suited above ~1 MHz.</li></ul>
+
+<h2>17.4 LC oscillators</h2>
+<div class="fig" data-fig="lctank"></div>
+<p>General form: amplifier with Z<sub>1</sub> (output side), Z<sub>2</sub> (input side) to ground and Z<sub>3</sub> between them. Condition: X<sub>1</sub> + X<sub>2</sub> + X<sub>3</sub> = 0 (X<sub>1</sub>, X<sub>2</sub> same type, X<sub>3</sub> opposite type).</p>
+<table class="keep t tt"><tr><th>Oscillator</th><th>Tank</th><th>Frequency</th><th>Gain condition</th></tr>
+<tr><td><b>Colpitts</b></td><td>split C (C<sub>1</sub>, C<sub>2</sub>) + one L</td><td>f = 1/(2π√(LC<sub>eq</sub>)), C<sub>eq</sub> = C<sub>1</sub>C<sub>2</sub>/(C<sub>1</sub> + C<sub>2</sub>)</td><td>h<sub>fe</sub> ≥ C<sub>2</sub>/C<sub>1</sub> (β = C<sub>1</sub>/C<sub>2</sub>)</td></tr>
+<tr><td><b>Hartley</b></td><td>tapped L (L<sub>1</sub>, L<sub>2</sub>) + one C</td><td>f = 1/(2π√(L<sub>eq</sub>C)), L<sub>eq</sub> = L<sub>1</sub> + L<sub>2</sub> + 2M</td><td>h<sub>fe</sub> ≥ (L<sub>1</sub> + M)/(L<sub>2</sub> + M)</td></tr>
+<tr><td><b>Clapp</b></td><td>Colpitts + C<sub>3</sub> in series with L</td><td>1/C<sub>eq</sub> = 1/C<sub>1</sub> + 1/C<sub>2</sub> + 1/C<sub>3</sub>; C<sub>3</sub> ≪ ⇒ f ≈ 1/(2π√(LC<sub>3</sub>))</td><td>as Colpitts</td></tr></table>
+<p class="rem"><b>Remember:</b> (C<sub>1</sub>/L<sub>1</sub> = element across the amplifier output, C<sub>2</sub>/L<sub>2</sub> = across its input.) Clapp is <b>more stable</b> than Colpitts — transistor and stray capacitances (in parallel with large C<sub>1</sub>, C<sub>2</sub>) hardly affect f. RF choke (RFC) feeds dc to the collector while blocking RF. Armstrong (tickler) oscillator uses transformer feedback.</p>
+
+<h2>17.5 Crystal oscillator</h2>
+<div class="fig" data-fig="crystal"></div>
+<ul><li>Quartz shows the <b>piezoelectric effect</b>: mechanical stress ⇔ voltage. Electrically it is a series L–C–R branch (motional arm) in parallel with the mounting capacitance C<sub>M</sub>.</li>
+<li>Q is very high (10<sup>4</sup>–10<sup>6</sup>) ⇒ excellent frequency stability (drift ~ 1 ppm/°C; better with temperature-controlled oven). Frequency ∝ 1/thickness.</li>
+<li>Between f<sub>s</sub> and f<sub>p</sub> the crystal is <b>inductive</b> — it replaces L in Colpitts/Pierce oscillators. Series mode uses f<sub>s</sub> (crystal behaves as a low resistance).</li>
+<li>Limits: low power, fixed frequency (only fine trimming), fragile; overtone mode for &gt; 30 MHz.</li></ul>
+<div class="box f"><b class="tag">Formula · crystal</b><div class="eq">series resonance f<sub>s</sub> = 1/(2π√(LC)) &nbsp;&nbsp; parallel (anti-) resonance f<sub>p</sub> = f<sub>s</sub>√(1 + C/C<sub>M</sub>)</div><div class="eq">f<sub>p</sub> &gt; f<sub>s</sub>, very close (C ≪ C<sub>M</sub>): f<sub>p</sub> − f<sub>s</sub> ≈ f<sub>s</sub>C/(2C<sub>M</sub>)</div></div>
+<table class="keep t"><tr><th>Frequency stability depends on</th><th>Improve by</th></tr>
+<tr><td>temperature, supply voltage, transistor parameters, stray C, load</td><td>crystal, high-Q tank, regulated supply, buffer stage (isolate load), Clapp circuit, temperature-compensated components</td></tr></table>
+<p class="rem"><b>Negative-resistance oscillators:</b> tunnel diode, UJT (relaxation), Gunn diode — a negative-resistance device cancels the tank loss so oscillations sustain.</p>
+
+<!-- ============================== CHAPTER 18 ============================== -->
+<section class="chap" data-head="18 · 555 Timer &amp; VCO">
+  <div class="cn">18</div><h1>555 Timer &amp; VCO</h1>
+  <p class="lead">The most popular timing IC: pins, the 1/3–2/3 internal divider, astable and monostable formulas, and its many uses.</p>
+  <div class="fig" data-fig="pin555"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Pins</li><li>Internal block diagram</li><li>Astable mode</li><li>Duty cycle</li><li>Monostable mode</li><li>Bistable &amp; Schmitt</li><li>Applications</li><li>VCO &amp; PLL basics</li></ol></div>
+  <p class="wt">★ Often asked: name from three 5 kΩ resistors, thresholds 2/3 V<sub>CC</sub> and 1/3 V<sub>CC</sub>, astable f = 1.44/[(R<sub>A</sub> + 2R<sub>B</sub>)C], duty cycle &gt; 50 %, monostable T = 1.1RC, reset pin 4 active low, control pin 5.</p>
+</section>
+
+<h2>18.1 Inside the 555</h2>
+<div class="fig" data-fig="b555"></div>
+<ul><li>Three equal <b>5 kΩ</b> resistors (hence "555") divide V<sub>CC</sub> into <mark>2/3 V<sub>CC</sub></mark> (threshold comparator C1 reference) and <mark>1/3 V<sub>CC</sub></mark> (trigger comparator C2 reference).</li>
+<li>C1: threshold (pin 6) &gt; 2/3 V<sub>CC</sub> → <b>resets</b> the flip-flop → output LOW, discharge transistor ON.</li>
+<li>C2: trigger (pin 2) &lt; 1/3 V<sub>CC</sub> → <b>sets</b> the flip-flop → output HIGH, discharge transistor OFF.</li>
+<li>Supply 4.5–15 V (up to 18 V); output sinks/sources about <mark class="p">200 mA</mark> (drives relays, LEDs directly); TTL compatible.</li></ul>
+<table class="keep t"><tr><th>Pin</th><th>Name</th><th>Function</th></tr>
+<tr><td>1</td><td>Ground</td><td>0 V</td></tr>
+<tr><td>2</td><td>Trigger</td><td>&lt; 1/3 V<sub>CC</sub> starts timing (output HIGH)</td></tr>
+<tr><td>3</td><td>Output</td><td>HIGH ≈ V<sub>CC</sub> − 1.7 V or LOW</td></tr>
+<tr><td>4</td><td>Reset</td><td><b>active LOW</b>; tie to V<sub>CC</sub> when unused</td></tr>
+<tr><td>5</td><td>Control voltage</td><td>access to 2/3 V<sub>CC</sub> point; changes thresholds (PWM/FM); else 0.01 µF to ground</td></tr>
+<tr><td>6</td><td>Threshold</td><td>&gt; 2/3 V<sub>CC</sub> ends timing (output LOW)</td></tr>
+<tr><td>7</td><td>Discharge</td><td>open-collector transistor discharges the timing C</td></tr>
+<tr><td>8</td><td>V<sub>CC</sub></td><td>+ supply</td></tr></table>
+
+<h2>18.2 Astable mode</h2>
+<div class="fig" data-fig="ast555"></div>
+<div class="box star"><b class="tag">★ 555 astable</b><div class="eq">C charges through R<sub>A</sub> + R<sub>B</sub> (1/3 → 2/3 V<sub>CC</sub>): t<sub>H</sub> = 0.693(R<sub>A</sub> + R<sub>B</sub>)C</div><div class="eq">C discharges through R<sub>B</sub> (2/3 → 1/3 V<sub>CC</sub>): t<sub>L</sub> = 0.693R<sub>B</sub>C</div><div class="eq">T = 0.693(R<sub>A</sub> + 2R<sub>B</sub>)C &nbsp;&nbsp; f = 1.44/[(R<sub>A</sub> + 2R<sub>B</sub>)C]</div><div class="eq">duty cycle D = t<sub>H</sub>/T = (R<sub>A</sub> + R<sub>B</sub>)/(R<sub>A</sub> + 2R<sub>B</sub>) — always &gt; 50 %</div></div>
+<ul><li>0.693 = ln 2 — the time for C to move halfway between its start and its target (1/3 → 2/3 of the way).</li>
+<li>For duty cycle ≤ 50 %: put a diode across R<sub>B</sub> (charge through R<sub>A</sub> only): t<sub>H</sub> = 0.693R<sub>A</sub>C; R<sub>A</sub> = R<sub>B</sub> ⇒ 50 %.</li>
+<li>The first cycle is longer (C starts from 0 V: t = 1.1(R<sub>A</sub> + R<sub>B</sub>)C).</li></ul>
+
+<h2>18.3 Monostable &amp; other modes</h2>
+<div class="fig" data-fig="mono555"></div>
+<div class="box f"><b class="tag">Formula · 555 monostable</b><div class="eq">pulse width T = 1.1 RC &nbsp;&nbsp; (C charges 0 → 2/3 V<sub>CC</sub>: T = RC ln 3)</div><div class="eq">trigger: negative-going pulse below 1/3 V<sub>CC</sub>, narrower than T</div></div>
+<ul><li>Stable state: output LOW, C shorted by the discharge transistor. A trigger makes the output HIGH for T, then it returns by itself. Retriggering during T has no effect (non-retriggerable).</li>
+<li><b>Bistable</b>: trigger (pin 2) sets HIGH, reset (pin 4) sets LOW — no R or C timing.</li>
+<li><b>Schmitt trigger</b>: pins 2 and 6 joined: UTP = 2/3 V<sub>CC</sub>, LTP = 1/3 V<sub>CC</sub>, hysteresis = V<sub>CC</sub>/3.</li></ul>
+<table class="keep t"><tr><th>Mode</th><th>Applications</th></tr>
+<tr><td>Astable</td><td>square-wave/clock generator, LED flasher, tone generator, <b>pulse-position modulator</b> (control voltage on pin 5), FSK generator, voltage-to-frequency converter</td></tr>
+<tr><td>Monostable</td><td>timer, delay, missing-pulse detector, frequency divider, <b>pulse-width modulator</b> (modulating signal on pin 5), debounce, linear ramp (constant-current charging)</td></tr></table>
+
+<h2>18.4 VCO &amp; PLL (outline)</h2>
+<ul><li><b>VCO</b> (voltage-controlled oscillator, e.g. NE/SE 566): output frequency proportional to a control voltage. 566: f<sub>0</sub> = 2(V<sup>+</sup> − V<sub>C</sub>)/(R<sub>1</sub>C<sub>1</sub>V<sup>+</sup>); gives square and triangle outputs. Also called voltage-to-frequency converter. Uses: FM, FSK, function generators.</li>
+<li><b>PLL</b> (e.g. 565) = phase detector + low-pass filter + error amplifier + VCO in a loop. Locks the VCO to the input frequency. <b>Lock range</b> (can stay locked) &gt; <b>capture range</b> (can acquire lock). Uses: FM demodulation, frequency synthesis/multiplication, FSK decoding, tracking filters.</li></ul>
+
+<!-- ============================== FORMULA SHEET ============================== -->
+<section class="chap fs-open" data-head="Formula Sheet">
+  <div class="cn">★</div><h1>Formula Sheet</h1>
+  <p class="lead">The whole subject in a few pages. Read this on the morning of the exam.</p>
+  <div class="fig" data-fig="acover"></div>
+</section>
+<table class="t fs"><tr><th>Topic</th><th>Must-know</th></tr>
+<tr><td>Semiconductor</td><td>np = n<sub>i</sub>²; σ = q(nµ<sub>n</sub> + pµ<sub>p</sub>); D/µ = V<sub>T</sub>; E<sub>G</sub> Si 1.1 eV, Ge 0.72 eV; donor P/As/Sb, acceptor B/Al/Ga/In</td></tr>
+<tr><td>Diode</td><td>I = I<sub>s</sub>(e<sup>V/ηV<sub>T</sub></sup> − 1); V<sub>T</sub> = 26 mV; r<sub>d</sub> = ηV<sub>T</sub>/I; I<sub>s</sub> ×2 per 10 °C; dV/dT = −2.5 mV/°C; V<sub>γ</sub> 0.7/0.3 V</td></tr>
+<tr><td>Breakdown, C</td><td>Zener &lt; 5 V (−ve TC, heavy doping); avalanche &gt; 6 V (+ve TC); C<sub>T</sub> ∝ (V<sub>0</sub> + V<sub>R</sub>)<sup>−1/2</sup>; C<sub>D</sub> = τI/ηV<sub>T</sub></td></tr>
+<tr><td>Rectifiers</td><td>HW V<sub>m</sub>/π, r 1.21, η 40.6 %, TUF 0.287, PIV V<sub>m</sub>; FW 2V<sub>m</sub>/π, r 0.482, η 81.2 %, TUF 0.693 (CT)/0.812 (bridge), PIV 2V<sub>m</sub> (CT)/V<sub>m</sub> (bridge); FF 1.57/1.11</td></tr>
+<tr><td>Filters</td><td>C: r = 1/(4√3 fCR<sub>L</sub>) FW, 1/(2√3 fCR<sub>L</sub>) HW, V<sub>dc</sub> = V<sub>m</sub> − I<sub>dc</sub>/4fC; L: r = R<sub>L</sub>/(3√2 ωL); LC: 1/(6√2 ω²LC), L<sub>C</sub> = R<sub>L</sub>/3ω</td></tr>
+<tr><td>Wave shaping</td><td>clipper cuts shape; clamper adds ±V<sub>m</sub> (p-p unchanged); doubler 2V<sub>m</sub>, PIV 2V<sub>m</sub></td></tr>
+<tr><td>Zener reg.</td><td>I = I<sub>Z</sub> + I<sub>L</sub>; ON if V<sub>s</sub>R<sub>L</sub>/(R + R<sub>L</sub>) ≥ V<sub>Z</sub>; R<sub>max</sub> = (V<sub>s,min</sub> − V<sub>Z</sub>)/(I<sub>Z,min</sub> + I<sub>L,max</sub>); P<sub>Z</sub> = V<sub>Z</sub>I<sub>Z,max</sub></td></tr>
+<tr><td>Regulators</td><td>series V<sub>o</sub> = V<sub>Z</sub> − V<sub>BE</sub>; shunt V<sub>Z</sub> + V<sub>BE</sub>; op-amp V<sub>Z</sub>(1 + R<sub>2</sub>/R<sub>3</sub>); 78xx +, 79xx −; LM317 1.25(1 + R<sub>2</sub>/R<sub>1</sub>)</td></tr>
+<tr><td>BJT</td><td>I<sub>E</sub> = I<sub>B</sub> + I<sub>C</sub>; α = β/(1 + β); I<sub>CEO</sub> = (1 + β)I<sub>CBO</sub>; active: EBJ F, CBJ R; V<sub>CE(sat)</sub> 0.2 V; r<sub>o</sub> = V<sub>A</sub>/I<sub>C</sub></td></tr>
+<tr><td>Configurations</td><td>CE: 180°, max power gain; CB: R<sub>i</sub> lowest, A<sub>i</sub> = α, HF; CC: R<sub>i</sub> highest, R<sub>o</sub> lowest, A<sub>v</sub> ≈ 1</td></tr>
+<tr><td>Biasing</td><td>S = (1 + β)/(1 − β∂I<sub>B</sub>/∂I<sub>C</sub>); fixed 1 + β; VD (1 + β)(1 + R<sub>Th</sub>/R<sub>E</sub>)/(1 + β + R<sub>Th</sub>/R<sub>E</sub>); stable if V<sub>CE</sub> &lt; V<sub>CC</sub>/2; T<sub>J</sub> − T<sub>A</sub> = θP<sub>D</sub></td></tr>
+<tr><td>Mirrors</td><td>I<sub>o</sub> = I<sub>ref</sub>/(1 + 2/β); N outputs I<sub>ref</sub>/[1 + (N + 1)/β]; Widlar I<sub>o</sub>R<sub>E</sub> = V<sub>T</sub> ln(I<sub>ref</sub>/I<sub>o</sub>); Wilson R<sub>o</sub> ≈ βr<sub>o</sub>/2; MOS ratio of W/L</td></tr>
+<tr><td>h-model</td><td>A<sub>i</sub> = −h<sub>f</sub>/(1 + h<sub>o</sub>Z<sub>L</sub>); Z<sub>i</sub> = h<sub>i</sub> + h<sub>r</sub>A<sub>i</sub>Z<sub>L</sub>; A<sub>v</sub> = A<sub>i</sub>Z<sub>L</sub>/Z<sub>i</sub>; CE A<sub>v</sub> = −h<sub>fe</sub>R<sub>L</sub>/h<sub>ie</sub>; R<sub>E</sub>: Z<sub>i</sub> = h<sub>ie</sub> + (1 + h<sub>fe</sub>)R<sub>E</sub>, A<sub>v</sub> ≈ −R<sub>L</sub>/R<sub>E</sub></td></tr>
+<tr><td>Hybrid-π</td><td>g<sub>m</sub> = I<sub>C</sub>/V<sub>T</sub>; r<sub>π</sub> = β/g<sub>m</sub>; r<sub>e</sub> = V<sub>T</sub>/I<sub>E</sub>; f<sub>β</sub> = 1/2πr<sub>π</sub>(C<sub>π</sub> + C<sub>µ</sub>); f<sub>T</sub> = βf<sub>β</sub> = g<sub>m</sub>/2π(C<sub>π</sub> + C<sub>µ</sub>)</td></tr>
+<tr><td>Frequency</td><td>f = 1/2πR<sub>Th</sub>C per capacitor; Miller C<sub>in</sub> = C(1 + |A<sub>v</sub>|); GBW constant; −3 dB = 0.707</td></tr>
+<tr><td>JFET</td><td>I<sub>D</sub> = I<sub>DSS</sub>(1 − V<sub>GS</sub>/V<sub>P</sub>)²; g<sub>m</sub> = (2I<sub>DSS</sub>/|V<sub>P</sub>|)(1 − V<sub>GS</sub>/V<sub>P</sub>); µ = g<sub>m</sub>r<sub>d</sub>; sat if V<sub>DS</sub> ≥ V<sub>GS</sub> − V<sub>P</sub>; self bias V<sub>GS</sub> = −I<sub>D</sub>R<sub>S</sub></td></tr>
+<tr><td>MOSFET</td><td>sat I<sub>D</sub> = (k<sub>n</sub>/2)(V<sub>GS</sub> − V<sub>T</sub>)²(1 + λV<sub>DS</sub>); triode k<sub>n</sub>[(V<sub>GS</sub> − V<sub>T</sub>)V<sub>DS</sub> − V<sub>DS</sub>²/2]; g<sub>m</sub> = √(2k<sub>n</sub>I<sub>D</sub>); r<sub>o</sub> = 1/λI<sub>D</sub></td></tr>
+<tr><td>FET amps</td><td>CS −g<sub>m</sub>R<sub>D</sub> (with R<sub>S</sub>: ÷(1 + g<sub>m</sub>R<sub>S</sub>)); CD g<sub>m</sub>R<sub>S</sub>/(1 + g<sub>m</sub>R<sub>S</sub>), Z<sub>o</sub> = R<sub>S</sub> ‖ 1/g<sub>m</sub>; CG g<sub>m</sub>R<sub>D</sub>, Z<sub>i</sub> = 1/g<sub>m</sub></td></tr>
+<tr><td>CMOS</td><td>static P ≈ 0; dynamic P = CV<sub>DD</sub>²f; V<sub>M</sub> = V<sub>DD</sub>/2 when matched</td></tr>
+<tr><td>Multistage</td><td>A = A<sub>1</sub>A<sub>2</sub>…; dB add; f<sub>H(n)</sub> = f<sub>H</sub>√(2<sup>1/n</sup> − 1); Darlington β<sub>1</sub>β<sub>2</sub>, Z<sub>i</sub> ≈ β²R<sub>E</sub>; cascode = CE + CB; R<sub>L</sub>′ = n²R<sub>L</sub></td></tr>
+<tr><td>Tuned</td><td>f<sub>0</sub> = 1/2π√LC; BW = f<sub>0</sub>/Q; R<sub>D</sub> = L/Cr</td></tr>
+<tr><td>Feedback</td><td>A<sub>f</sub> = A/(1 + Aβ) ≈ 1/β; D = 1 + Aβ; BW × D; distortion ÷ D; series mixing ×D R<sub>i</sub>; voltage sampling ÷D R<sub>o</sub></td></tr>
+<tr><td>Power amps</td><td>A 25 %/50 %; B π/4 = 78.5 %, P<sub>D,max</sub> = 2V<sub>CC</sub>²/π²R<sub>L</sub> = 0.4P<sub>o,max</sub>; AB 50–78.5 %; C &gt; 90 %; THD = √(ΣD<sub>n</sub>²); P = P<sub>1</sub>(1 + D²)</td></tr>
+<tr><td>Diff amp</td><td>A<sub>d</sub> = g<sub>m</sub>R<sub>C</sub> (balanced), /2 single-ended; A<sub>cm</sub> = R<sub>C</sub>/2R<sub>E</sub>; CMRR = g<sub>m</sub>R<sub>E</sub>; R<sub>id</sub> = 2r<sub>π</sub></td></tr>
+<tr><td>Op-amp</td><td>741: A 2×10<sup>5</sup>, R<sub>i</sub> 2 MΩ, R<sub>o</sub> 75 Ω, SR 0.5 V/µs, GBW 1 MHz, CMRR 90 dB; f<sub>max</sub> = SR/2πV<sub>m</sub>; f<sub>CL</sub> = GBW/A<sub>CL</sub></td></tr>
+<tr><td>Op-amp circuits</td><td>−R<sub>f</sub>/R<sub>1</sub>; 1 + R<sub>f</sub>/R<sub>1</sub>; follower 1; summer −R<sub>f</sub>Σv/R; difference (R<sub>f</sub>/R<sub>1</sub>)(v<sub>2</sub> − v<sub>1</sub>); inst. (R<sub>2</sub>/R<sub>1</sub>)(1 + 2R′/R<sub>G</sub>); ∫: −(1/RC)∫v; d/dt: −RC dv/dt</td></tr>
+<tr><td>Filters</td><td>f<sub>c</sub> = 1/2πRC; A<sub>F</sub> = 1 + R<sub>f</sub>/R<sub>1</sub>; −20n dB/dec; Butterworth flat, Chebyshev ripple, Bessel linear phase; Sallen–Key A = 1.586; f<sub>0</sub> = √(f<sub>L</sub>f<sub>H</sub>)</td></tr>
+<tr><td>Schmitt, MV</td><td>V<sub>UT,LT</sub> = ±βV<sub>sat</sub>, V<sub>H</sub> = 2βV<sub>sat</sub>; astable T = 2RC ln[(1 + β)/(1 − β)] (2.2RC at β = ½); mono T = RC ln[1/(1 − β)]</td></tr>
+<tr><td>Oscillators</td><td>|Aβ| = 1, ∠ = 0°; phase-shift 1/(2πRC√6), A ≥ 29; Wien 1/2πRC, A ≥ 3; Colpitts C<sub>eq</sub> = C<sub>1</sub>C<sub>2</sub>/(C<sub>1</sub> + C<sub>2</sub>); Hartley L<sub>1</sub> + L<sub>2</sub> + 2M; crystal f<sub>p</sub> = f<sub>s</sub>√(1 + C/C<sub>M</sub>)</td></tr>
+<tr><td>555</td><td>thresholds 1/3, 2/3 V<sub>CC</sub>; astable t<sub>H</sub> = 0.693(R<sub>A</sub> + R<sub>B</sub>)C, t<sub>L</sub> = 0.693R<sub>B</sub>C, f = 1.44/(R<sub>A</sub> + 2R<sub>B</sub>)C, D &gt; 50 %; mono T = 1.1RC; reset pin 4 active low</td></tr></table>
+
+<h2>Last-day checklist</h2>
+<ol class="steps"><li>Donor = pentavalent (n-type), acceptor = trivalent (p-type); np = n<sub>i</sub>²; Si E<sub>G</sub> 1.1 eV.</li><li>I = I<sub>s</sub>(e<sup>V/ηV<sub>T</sub></sup> − 1); V<sub>T</sub> = 26 mV; r<sub>d</sub> = 26 mV/I; I<sub>s</sub> doubles per 10 °C.</li><li>Zener breakdown: heavy doping, &lt; 5 V, −ve TC. Avalanche: light doping, +ve TC.</li><li>LED forward, photodiode &amp; varactor reverse; Schottky fastest (majority carriers); tunnel = negative resistance.</li><li>Rectifier table: r 1.21/0.482, η 40.6/81.2 %, PIV V<sub>m</sub>/2V<sub>m</sub>/V<sub>m</sub>, TUF 0.287/0.693/0.812, ripple f/2f.</li><li>C-filter for light loads, L-filter for heavy loads, LC independent of load.</li><li>Clamper shifts dc (p-p same), clipper cuts; doubler 2V<sub>m</sub>.</li><li>Zener ON check with Zener removed; series regulator V<sub>Z</sub> − V<sub>BE</sub>; 7805 = +5 V.</li><li>Emitter heavily doped, base thin/light, collector widest; α = β/(1 + β); active = EBJ F, CBJ R.</li><li>Voltage-divider bias most stable; fixed bias S = 1 + β; thermal runaway → keep V<sub>CE</sub> &lt; V<sub>CC</sub>/2.</li><li>CE 180°, CC buffer A<sub>v</sub> ≈ 1, CB lowest R<sub>in</sub>; g<sub>m</sub> = I<sub>C</sub>/V<sub>T</sub>; Miller C(1 + |A|).</li><li>JFET I<sub>DSS</sub>(1 − V<sub>GS</sub>/V<sub>P</sub>)²; E-MOSFET needs V<sub>GS</sub> &gt; V<sub>T</sub>, cannot self-bias; FETs no thermal runaway.</li><li>Cascading narrows bandwidth; Darlington β<sub>1</sub>β<sub>2</sub>; cascode has no Miller effect.</li><li>A<sub>f</sub> = A/(1 + Aβ); voltage-series ↑R<sub>i</sub> ↓R<sub>o</sub>; emitter follower = voltage-series.</li><li>Class B 78.5 % with crossover distortion; class C needs tuned load; class A transformer 50 %.</li><li>Op-amp: −R<sub>f</sub>/R<sub>1</sub>, 1 + R<sub>f</sub>/R<sub>1</sub>, SR = 2πfV<sub>m</sub>, 741 SR 0.5 V/µs, CMRR = A<sub>d</sub>/A<sub>cm</sub>.</li><li>Butterworth flat, Chebyshev ripple; Schmitt V<sub>H</sub> = 2βV<sub>sat</sub>; astable 2.2RC (R<sub>1</sub> = R<sub>2</sub>).</li><li>Barkhausen |Aβ| = 1, 0°; phase-shift A ≥ 29; Wien A ≥ 3; crystal most stable; 555 f = 1.44/(R<sub>A</sub> + 2R<sub>B</sub>)C, mono 1.1RC.</li></ol>
+<p class="tip end"><b>All the best!</b> Now take the <b>Analog and Digital Electronics – Test 1</b> on FreeTestSeries and check yourself.</p>
