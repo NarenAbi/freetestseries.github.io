@@ -16,6 +16,18 @@ window.TEST_INDEX = [
     duration: 180
   },
   {
+    id: "tnpsc-ae-full-mock-02",
+    exam: "TNPSC AE",
+    category: "full",
+    subject: "Full Mock",
+    number: 2,
+    title: "Full Mock Test 2",
+    description: "Latest-pattern model paper: 200 questions in the same subjects, order and style as the recent Code 400 paper, with new numbers and twists. 3 hours, worked solutions with highlighted answers and exam tips. No negative marking.",
+    questions: 200,
+    marks: 300,
+    duration: 180
+  },
+  {
     id: "tnpsc-ae-circuits-01",
     exam: "TNPSC AE",
     category: "subject",

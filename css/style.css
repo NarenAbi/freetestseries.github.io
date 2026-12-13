@@ -780,3 +780,7 @@ body.zoom-open { overflow: hidden; }
 .book-banner span { font-size: .9rem; opacity: .9; }
 .book-banner .go { margin-left: auto; font: 700 .95rem var(--head); white-space: nowrap; background: rgba(255,255,255,.18); padding: .5rem .9rem; border-radius: 999px; }
 .badge.book { background: #fff3c4; color: #8a5a00; }
+
+/* Highlighted answer and exam tip inside worked solutions */
+.explanation mark.key { background: linear-gradient(transparent 35%, #ffe58a 35%); color: inherit; font-weight: 700; padding: 0 .15em; border-radius: 3px; }
+.explanation .tip { display: block; margin-top: .45rem; padding: .35rem .6rem; background: #eafaf1; border-left: 3px solid #1f9d55; border-radius: 6px; color: #14532d; }
