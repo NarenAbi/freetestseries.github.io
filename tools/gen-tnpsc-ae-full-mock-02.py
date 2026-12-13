@@ -9,8 +9,8 @@ from collections import Counter
 
 SECTIONS = []
 def section(name): SECTIONS.append((name, []))
-def Q(q, c, w1, w2, w3, e): SECTIONS[-1][1].append(("shuffle", q, [c, w1, w2, w3], 0, e))
-def K(q, opts, a, e): SECTIONS[-1][1].append(("keep", q, opts, a, e))
+def Q(q, c, w1, w2, w3, e, fig=None): SECTIONS[-1][1].append(("shuffle", q, [c, w1, w2, w3], 0, e, fig))
+def K(q, opts, a, e, fig=None): SECTIONS[-1][1].append(("keep", q, opts, a, e, fig))
 
 # ============================================================ 1. Renewable Energy (23)
 section("Renewable Energy")
@@ -142,9 +142,9 @@ Q("A Programmable Logic Controller (PLC) executes its program by",
 
 # ============================================================ 4. Power Electronics & Drives (15)
 section("Power Electronics & Drives")
-K("For constant V/f control of an induction motor below base speed, which statements are correct?\n1. Air-gap flux is kept nearly constant.\n2. Maximum torque remains nearly constant.\n3. Maximum torque falls in direct proportion to frequency.\n4. Stator voltage is reduced in proportion to frequency.",
-  ["1, 2 and 4", "1 and 3 only", "2 and 3 only", "3 and 4 only"], 0,
-  "V/f constant → flux constant → T_{max} nearly constant (at very low f the stator drop reduces it, so a voltage boost is added).\nCorrect: ==1, 2 and 4==.")
+K("The figure shows the stator voltage V versus supply frequency f of an induction-motor drive. Which statements are correct?\n1. Between O and A, the ratio V/f is kept constant.\n2. Beyond A, the ratio V/f is kept constant.\n3. Beyond A, V is held at its rated value.\n4. Beyond A, the air-gap flux falls (field-weakening region).",
+  ["1, 3 and 4", "1 and 2 only", "2 and 3 only", "2, 3 and 4"], 0,
+  "O → A (below base frequency): V/f constant → flux constant → constant-torque region.\nBeyond A: V cannot exceed its rating, so V is held constant while f rises → V/f and flux fall → constant-power (field-weakening) region.\nCorrect: ==1, 3 and 4==.", fig="vf_curve")
 Q("A 4-pole synchronous motor runs on 60 Hz. It is rewound for 6 poles and fed at 50 Hz. Its new speed is",
   "1000 rpm", "1800 rpm", "1500 rpm", "1200 rpm",
   "Old speed = 120 × 60/4 = 1800 rpm. New N_{s} = 120f/P = 120 × 50/6 = ==1000 rpm==.")
@@ -228,9 +228,9 @@ Q("A second-order system has ω_{n} = 10 rad/s and ζ = 0.6. Its damped natural 
 Q("For a type-1 unity-feedback system, the steady-state errors for step, ramp and parabolic inputs are respectively",
   "0, finite, ∞", "finite, ∞, ∞", "0, 0, finite", "0, 0, 0",
   "Type 1: K_{p} = ∞ → e = 0 for step; K_{v} finite → ==finite ramp error 1/K_{v}==; K_{a} = 0 → ∞ for parabola.")
-Q("A signal flow graph has one forward path of gain 10 and two non-touching loops of gains −2 and −3. The forward path touches both loops. The overall gain is",
+Q("Using Mason's gain formula, the transfer function x_{6}/x_{1} of the signal flow graph shown is",
   "0.833", "1.67", "10", "2",
-  "Δ = 1 − (L_{1} + L_{2}) + L_{1}L_{2} = 1 − (−5) + 6 = 12. Δ_{1} = 1 (path touches both loops).\nT = P_{1}Δ_{1}/Δ = 10/12 = ==0.833==.")
+  "Forward path P_{1} = 1 × 2 × 5 × 1 × 1 = 10.\nLoops: L_{1} = 2 × (−1) = −2 (x_{2}–x_{3}), L_{2} = 1 × (−3) = −3 (x_{4}–x_{5}). They do not touch.\nΔ = 1 − (L_{1} + L_{2}) + L_{1}L_{2} = 1 + 5 + 6 = 12. Δ_{1} = 1 (P_{1} touches both loops).\nT = P_{1}Δ_{1}/Δ = 10/12 = ==0.833==.", fig="sfg_mason")
 Q("The number of roots of s^{3} + s^{2} + 2s + 8 = 0 in the right half of the s-plane is",
   "2", "0", "1", "3",
   "Routh first column: 1, 1, (1×2 − 8)/1 = −6, 8 → signs +, +, −, + → two sign changes → ==2 roots in the RHP==.")
@@ -438,9 +438,9 @@ Q("The transformer utilisation factor (TUF) of a half-wave rectifier is",
 Q("The dynamic (AC) resistance of a silicon diode carrying 10 mA at room temperature is about",
   "2.6 Ω", "26 Ω", "0.26 Ω", "260 Ω",
   "r_{d} = V_{T}/I_{D} = 26 mV/10 mA = ==2.6 Ω==.")
-Q("Light with a photon flux of 2 × 10^{18} photons/(m^{2}·s) falls on a photodiode of area 1 cm^{2}. With quantum efficiency 1, the photocurrent is",
+Q("In the photodiode circuit shown, light with a photon flux of 2 × 10^{18} photons/(m^{2}·s) falls on the reverse-biased diode of area 1 cm^{2}. With quantum efficiency 1, the photocurrent I_{ph} is",
   "32 μA", "3.2 mA", "0.32 μA", "320 μA",
-  "I = q × Φ × A = 1.6 × 10^{−19} × 2 × 10^{18} × 10^{−4} = 3.2 × 10^{−5} A = ==32 μA==.")
+  "I = q × Φ × A = 1.6 × 10^{−19} × 2 × 10^{18} × 10^{−4} = 3.2 × 10^{−5} A = ==32 μA==.\nThe photodiode is reverse-biased; the reverse (photo) current is proportional to light intensity.", fig="photodiode")
 Q("For minority holes with diffusion constant D_{p} = 25 cm^{2}/s and lifetime τ_{p} = 1 μs, the diffusion length is",
   "50 μm", "5 μm", "25 μm", "500 μm",
   "L_{p} = √(D_{p}τ_{p}) = √(25 × 10^{−6}) cm = 5 × 10^{−3} cm = ==50 μm==. Excess minority carriers decay as e^{−x/L_{p}}.")
@@ -456,9 +456,9 @@ Q("For elements connected in PARALLEL in an AC circuit,",
 Q("In an unbalanced 4-wire star-connected load, the neutral current is",
   "The phasor sum of the three line currents", "Always zero", "The arithmetic sum of the three line currents", "Equal to the largest line current",
   "KCL at the star point: I_{N} = I_{a} + I_{b} + I_{c} as ==phasors==. It is zero only for a balanced load.")
-Q("A two-port network has z_{11} = 10 Ω, z_{12} = z_{21} = 4 Ω and z_{22} = 6 Ω. With a 2 Ω load across port 2, the input impedance at port 1 is",
-  "8 Ω", "10 Ω", "12 Ω", "6 Ω",
-  "Z_{in} = z_{11} − z_{12}z_{21}/(z_{22} + Z_{L}) = 10 − 16/8 = ==8 Ω==.")
+Q("For the π network shown, the open-circuit input impedance z_{11} is",
+  "3.6 Ω", "6 Ω", "9 Ω", "2.4 Ω",
+  "z_{11} = V_{1}/I_{1} with port 2 open. Looking in at port 1: 6 Ω in parallel with (3 Ω + 6 Ω).\nz_{11} = 6 ∥ 9 = 54/15 = ==3.6 Ω==. (By symmetry z_{22} = 3.6 Ω too, so the network is symmetrical.)", fig="pi_net")
 Q("A load takes 6 kW and 8 kVAR (lagging). Its apparent power and power factor are",
   "10 kVA, 0.6 lagging", "14 kVA, 0.43 lagging", "10 kVA, 0.8 lagging", "2 kVA, 0.75 lagging",
   "S = √(P^{2} + Q^{2}) = √(36 + 64) = ==10 kVA==. p.f. = P/S = 0.6 lagging.")
@@ -502,12 +502,12 @@ Q("A network has an open-circuit voltage of 12 V and a short-circuit current of 
 Q("Capacitors of 2 μF and 6 μF are connected in series across 120 V DC. The voltages across them are respectively",
   "90 V and 30 V", "30 V and 90 V", "60 V and 60 V", "40 V and 80 V",
   "Series capacitors carry the same charge, so V ∝ 1/C.\nV_{2μF} = 120 × 6/(2 + 6) = ==90 V==, V_{6μF} = 30 V. (The smaller capacitor takes the larger voltage.)")
-Q("A 20 V source feeds 5 kΩ and 15 kΩ resistors in series. The power dissipated in the 5 kΩ resistor is",
-  "5 mW", "15 mW", "20 mW", "80 mW",
-  "I = 20/20k = 1 mA. P_{5k} = I^{2}R = (10^{−3})^{2} × 5000 = ==5 mW== (15 mW in the 15 kΩ).")
-Q("A capacitor of 50 μF is charged through a 20 kΩ resistor. It is practically fully charged after about",
-  "5 s", "1 s", "0.2 s", "50 s",
-  "τ = RC = 20000 × 50 × 10^{−6} = 1 s. Practically full charge (99.3 %) takes 5τ = ==5 s==. After 1τ it reaches 63.2 %.")
+Q("In the circuit shown, the current through the 4.7 kΩ resistor and the current drawn from the 12 V battery are respectively",
+  "0 and 4 mA", "1.2 mA and 4 mA", "0 and 2 mA", "2.55 mA and 6.55 mA",
+  "All four arms are 3 kΩ, so the bridge is balanced (3/3 = 3/3): both ends of the 4.7 kΩ are at the same potential → ==no current in it==.\nRemove it: (3 + 3) ∥ (3 + 3) = 3 kΩ → I = 12/3k = ==4 mA==.", fig="bridge")
+Q("For the circuit shown (capacitor initially uncharged), the time constant and the final capacitor voltage are",
+  "0.06 s and 18 V", "0.32 s and 24 V", "0.08 s and 18 V", "0.24 s and 6 V",
+  "Thevenin across C: V_{th} = 24 × 60/(20 + 60) = 18 V; R_{th} = 20 ∥ 60 = 15 Ω.\nτ = R_{th}C = 15 × 0.004 = ==0.06 s==; final v_{C} = V_{th} = ==18 V== (reached after about 5τ = 0.3 s).", fig="rc_net")
 Q("The superposition theorem CANNOT be used directly to calculate",
   "Power", "Current", "Voltage", "Currents due to AC sources of the same frequency",
   "Power ∝ I^{2} is non-linear, so ==powers do not superpose==. Find the total current by superposition first, then compute power.")
@@ -521,9 +521,9 @@ Q("A 3-wire star load that is UNBALANCED is supplied from balanced line voltages
   "The load star point shifts from the supply neutral (neutral shift)", "All phase voltages of the load remain equal",
   "The line currents add to a non-zero value", "The line voltages become unbalanced",
   "The unequal impedances make the load star point float away from the supply neutral → ==neutral shift==, giving unequal load phase voltages. KCL still gives I_{a} + I_{b} + I_{c} = 0.")
-Q("A current of 2 A flows from node a to ground through a 4 Ω resistor. Node b is connected to ground through a 3 V source with its positive terminal at b. The voltage V_{ab} is",
+Q("In the circuit shown, the voltage V_{ab} is",
   "+5 V", "−5 V", "+11 V", "−11 V",
-  "V_{a} = 2 × 4 = 8 V (current flows from higher to lower potential). V_{b} = +3 V.\nV_{ab} = V_{a} − V_{b} = 8 − 3 = ==+5 V==.")
+  "All 2 A of the source flows down through the 4 Ω, so V_{a} = 2 × 4 = 8 V. V_{b} = +3 V (positive terminal at b).\nV_{ab} = V_{a} − V_{b} = 8 − 3 = ==+5 V==.\n(The 2 A source can flow only through the 4 Ω; terminals a and b are open.)", fig="vab")
 Q("In a purely capacitive circuit, the voltage –––––– the current by 90°.",
   "Lags", "Leads", "Is in phase with", "Is opposite to",
   "Capacitor: current leads voltage → ==voltage lags current== by 90°. Memory aid: CIVIL — in C, I before V; V before I in L.")
@@ -666,12 +666,18 @@ def rich(s):
     s = re.sub(r'(^|\n)Tip: ([^\n]*)', r'\1<span class="tip">💡 Tip: \2</span>', s)
     return s.replace("\n", "<br>")
 
+import os, importlib.util
+_here = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, _here)
+_spec = importlib.util.spec_from_file_location("figs02", os.path.join(_here, "figs-full-mock-02.py"))
+_m = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(_m)
+from mockfig import render
+FIG = render(_m.figs(), _here, os.path.join(_here, ".figcache"))
 seed = int(sys.argv[2]) if len(sys.argv) > 2 else 55
 rng = random.Random(seed)
 sections, answers, total = [], Counter(), 0
 for name, items in SECTIONS:
     qs = []
-    for kind, q, opts, a, e in items:
+    for kind, q, opts, a, e, fig in items:
         assert len(opts) == 4 and len(set(opts)) == 4, q
         assert "==" in e, ("no highlight", q)
         if True:  # every option list here is self-contained, so all are shuffled
@@ -680,6 +686,7 @@ for name, items in SECTIONS:
         answers["ABCD"[a]] += 1
         qs.append({"type": "mcq", "marks": 1.5, "text": rich(q), "options": [rich(o) for o in opts],
                    "answer": a, "explanation": rich(e)})
+        if fig: qs[-1]["figures"] = [FIG[fig]]
     total += len(qs)
     sections.append({"name": name, "questions": qs})
     print(f"{name:34s} {len(qs)}")
