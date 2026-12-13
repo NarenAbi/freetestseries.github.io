@@ -150,7 +150,7 @@ section.key .box { margin: 4mm 0 3mm; }
   function newPage() {
     count++;
     const p = document.createElement("div"); p.className = "page";
-    p.innerHTML = `<div class="phead"><span>__SUBJECT__ · short notes</span><b>${head}</b></div><div class="pbody"></div><div class="pfoot"><i class="au l">RK Sir · Electrical Nest (RK Electrical Grid)</i><span>${count}</span><i class="au r">with Kumudhini Ma'am</i></div>`;
+    p.innerHTML = `<div class="phead"><span>__SUBJECT__ · short notes</span><b>${head}</b></div><div class="pbody"></div><div class="pfoot"><i class="au l">RK Sir · Electrical Nest (RK Electrical Grid)</i><span>${count}</span><i class="au r">with Kumudhini Ma'am (Asst. Prof.)</i></div>`;
     book.appendChild(p); body = p.querySelector(".pbody"); return p;
   }
   const over = () => body.scrollHeight > body.clientHeight + 1;
