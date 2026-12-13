@@ -16,7 +16,9 @@ window.TEST_ALIASES = {
 // Tests whose questions were rebuilt: attempts taken before "since" (ms) are shown
 // with the archived question set, so old results and solutions still match.
 window.TEST_REVISIONS = {
-  "tnpsc-ae-circuits-01": [{ since: 1797139506979, archive: "tnpsc-ae-circuits-01-r1" }]
+  "tnpsc-ae-circuits-01": [{ since: 1797139506979, archive: "tnpsc-ae-circuits-01-r1" }],
+  "tnpsc-ae-full-mock-01": [{ since: 1797141455770, archive: "tnpsc-ae-full-mock-01-r1" }],
+  "tnpsc-ae-full-mock-02": [{ since: 1797141455770, archive: "tnpsc-ae-full-mock-02-r1" }]
 };
 window.archiveFor = function (id, at) {
   const r = (window.TEST_REVISIONS || {})[id] || [];

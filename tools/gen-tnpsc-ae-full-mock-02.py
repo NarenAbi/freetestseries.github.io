@@ -237,10 +237,9 @@ Q("The number of roots of s^{3} + s^{2} + 2s + 8 = 0 in the right half of the s-
 Q("The impulse response of a system is e^{−2t}u(t). Its transfer function is",
   "1/(s + 2)", "1/(s − 2)", "s/(s + 2)", "2/(s + 2)",
   "Transfer function = Laplace transform of the impulse response: L{e^{−2t}} = ==1/(s + 2)==.")
-Q("In a second-order system, the peak overshoot is 16.3 %. The damping ratio is about",
-  "0.5", "0.707", "0.3", "0",
-  "M_{p} = e^{−πζ/√(1−ζ^{2})}. For ζ = 0.5: π(0.5)/0.866 = 1.814 → e^{−1.814} = 0.163 = ==16.3 %==.\n(100 % overshoot means ζ = 0.)")
-
+Q("The unit-step response of a standard second-order system is shown (peak 1.163 at t = 0.363 s). The damping ratio ζ and natural frequency ω_{n} are",
+  "ζ = 0.5, ω_{n} = 10 rad/s", "ζ = 0.5, ω_{n} = 8.66 rad/s", "ζ = 0.707, ω_{n} = 10 rad/s", "ζ = 0.163, ω_{n} = 10 rad/s",
+  "M_{p} = 16.3 % = e^{−πζ/√(1−ζ^{2})} → ==ζ = 0.5==.\nt_{p} = π/ω_{d} → ω_{d} = π/0.363 = 8.66 rad/s; ω_{n} = ω_{d}/√(1 − ζ^{2}) = 8.66/0.866 = ==10 rad/s==.\n• Memory values: ζ = 0.5 → 16.3 %; ζ = 0.6 → 9.5 %; ζ = 0.707 → 4.3 %.", fig="step")
 # ============================================================ 6. Power Systems (30)
 section("Power Systems")
 Q("The main protection used for internal phase-to-phase and earth faults in a large power transformer is",
@@ -404,9 +403,9 @@ section("Electronics")
 Q("A logic gate has a propagation delay of 3 ns and a power dissipation of 10 mW. Its speed-power product is",
   "30 pJ", "3.3 pJ", "13 pJ", "300 pJ",
   "Speed-power product = t_{pd} × P_{D} = 3 × 10^{−9} × 10 × 10^{−3} = 3 × 10^{−11} J = ==30 pJ==.")
-Q("In Schottky TTL, a Schottky diode is connected",
-  "Between the base and collector of each transistor", "Between the emitter and ground", "In series with the output", "Across the power supply",
-  "The ==base–collector Schottky clamp== diverts excess base current so the transistor never enters deep saturation → faster switching.")
+Q("A 10 V peak sine wave is applied to the clipper shown (silicon diode, 0.7 V). The maximum output voltage v_{o} is about",
+  "3.7 V", "3 V", "10 V", "2.3 V",
+  "The diode conducts when v_{i} exceeds 3 + 0.7 V, so the positive half is clipped at ==3.7 V==. The negative half passes unchanged (−10 V).\n• Shunt diode with a battery → biased clipper; clipping level = V_{battery} + V_{γ}.", fig="clipper")
 K("Which of the following statements about ECL (emitter-coupled logic) are correct?\n1. It is the fastest of the common logic families.\n2. Its transistors operate in the non-saturated (active) region.\n3. It has the lowest power dissipation.\n4. It has a high noise margin.",
   ["1 and 2 only", "1, 2 and 3", "3 and 4 only", "2 and 4 only"], 0,
   "ECL is fastest because the transistors ==never saturate==. But it has high power dissipation and a low noise margin.\nCorrect: ==1 and 2==.")
@@ -416,9 +415,9 @@ Q("The minimum number of flip-flops needed for a MOD-50 counter is",
 Q("Which of the following is a SEQUENTIAL circuit?",
   "Shift register", "Multiplexer", "Decoder", "Full subtractor",
   "Sequential circuits have memory (flip-flops): ==registers, counters==. MUX, decoder, adders and subtractors are combinational.")
-Q("A VCO has a free-running frequency of 100 kHz and a conversion gain of 20 kHz/V. To lock at 110 kHz, the change in control voltage needed is",
-  "0.5 V", "2 V", "5 V", "0.2 V",
-  "ΔV_{c} = Δf/K_{v} = (110 − 100)/20 = ==0.5 V==.")
+Q("For the op-amp circuit shown, an input v_{i} = 0.3 V gives an output v_{o} of",
+  "1.5 V", "1.2 V", "−1.2 V", "0.3 V",
+  "Non-inverting amplifier: gain = 1 + R_{f}/R_{1} = 1 + 40/10 = 5.\nv_{o} = 5 × 0.3 = ==1.5 V== (in phase with v_{i}).\n• Inverting gain = −R_{f}/R_{1}; a voltage follower has gain 1.", fig="noninv")
 Q("In a PAL (Programmable Array Logic) device,",
   "The AND array is programmable and the OR array is fixed", "The OR array is programmable and the AND array is fixed",
   "Both AND and OR arrays are programmable", "Neither array is programmable",
@@ -435,19 +434,18 @@ Q("A class-B complementary push-pull amplifier works from V_{CC} = 20 V into an 
 Q("The transformer utilisation factor (TUF) of a half-wave rectifier is",
   "0.287", "0.812", "0.693", "0.482",
   "Half-wave TUF = ==0.287==. Bridge rectifier: 0.812; centre-tap: 0.693.")
-Q("The dynamic (AC) resistance of a silicon diode carrying 10 mA at room temperature is about",
-  "2.6 Ω", "26 Ω", "0.26 Ω", "260 Ω",
-  "r_{d} = V_{T}/I_{D} = 26 mV/10 mA = ==2.6 Ω==.")
+Q("In the circuit shown, both diodes are silicon (cut-in 0.7 V). The current I is",
+  "3.6 mA", "4.3 mA", "5 mA", "1.4 mA",
+  "Both diodes are forward-biased: I = (5 − 0.7 − 0.7)/1 kΩ = ==3.6 mA==.\n• Use 0.7 V for Si and 0.3 V for Ge; a reverse-biased diode in series makes I = 0.", fig="diodes2")
 Q("In the photodiode circuit shown, light with a photon flux of 2 × 10^{18} photons/(m^{2}·s) falls on the reverse-biased diode of area 1 cm^{2}. With quantum efficiency 1, the photocurrent I_{ph} is",
   "32 μA", "3.2 mA", "0.32 μA", "320 μA",
   "I = q × Φ × A = 1.6 × 10^{−19} × 2 × 10^{18} × 10^{−4} = 3.2 × 10^{−5} A = ==32 μA==.\nThe photodiode is reverse-biased; the reverse (photo) current is proportional to light intensity.", fig="photodiode")
-Q("For minority holes with diffusion constant D_{p} = 25 cm^{2}/s and lifetime τ_{p} = 1 μs, the diffusion length is",
-  "50 μm", "5 μm", "25 μm", "500 μm",
-  "L_{p} = √(D_{p}τ_{p}) = √(25 × 10^{−6}) cm = 5 × 10^{−3} cm = ==50 μm==. Excess minority carriers decay as e^{−x/L_{p}}.")
-Q("The maximum efficiency of a series-fed (resistive load) class-A amplifier is",
-  "25 %", "50 %", "78.5 %", "100 %",
-  "Series-fed class A: ==25 %==. Transformer-coupled class A: 50 %. Class B push-pull: 78.5 %.")
-
+Q("For the half-wave rectifier shown (ideal diode, 20 V peak input), the DC voltage across R_{L} is about",
+  "6.37 V", "12.73 V", "10 V", "14.14 V",
+  "Half-wave: V_{dc} = V_{m}/π = 20/π = ==6.37 V==.\n• Full-wave: V_{dc} = 2V_{m}/π; ripple factor 1.21 (half-wave) vs 0.48 (full-wave); PIV = V_{m} (half-wave).", fig="halfwave")
+Q("For the voltage-divider bias circuit shown (β large, V_{BE} = 0.7 V), the collector current I_{C} is about",
+  "1.7 mA", "2.4 mA", "1.2 mA", "3.4 mA",
+  "V_{B} = 12 × 10/(40 + 10) = 2.4 V → V_{E} = 2.4 − 0.7 = 1.7 V.\nI_{C} ≈ I_{E} = V_{E}/R_{E} = 1.7/1 kΩ = ==1.7 mA== (V_{CE} = 12 − 1.7 × 3 = 6.9 V).\n• Voltage-divider bias is the most stable bias: I_{C} hardly depends on β.", fig="vdb")
 # ============================================================ 9. Electric Circuits (25)
 section("Electric Circuits")
 Q("For elements connected in PARALLEL in an AC circuit,",
@@ -484,24 +482,24 @@ Q("A circuit has an impedance Z = 6 − j8 Ω. Its power factor is",
 Q("For any 3-phase, 3-wire star-connected load (balanced or unbalanced),",
   "I_{a} + I_{b} + I_{c} = 0", "V_{an} = V_{bn} = V_{cn} always", "The neutral current is maximum", "The line voltages are always unequal",
   "With no neutral wire, KCL at the star point forces the phasor sum of line currents to be ==zero==.")
-Q("A coil stores 4 J of energy when carrying 2 A and dissipates 16 W at that current. Its time constant is",
-  "0.5 s", "2 s", "0.25 s", "4 s",
-  "W = ½LI^{2} → L = 2W/I^{2} = 8/4 = 2 H. P = I^{2}R → R = 16/4 = 4 Ω.\nτ = L/R = 2/4 = ==0.5 s==.")
+Q("The switch in the circuit shown closes at t = 0 (no initial current). The time constant and the current at t = τ are",
+  "0.5 s and 1.26 A", "2 s and 1.26 A", "0.5 s and 2 A", "0.5 s and 0.74 A",
+  "τ = L/R = 3/6 = 0.5 s; final current = 12/6 = 2 A.\ni(τ) = 2(1 − e^{−1}) = 2 × 0.632 = ==1.26 A==.\n• In one time constant a rising response reaches 63.2 % of its final value; a decaying one falls to 36.8 %.", fig="rl6")
 Q("Which of the following signals is NOT periodic?",
   "sin 2t + sin πt", "sin 2t + cos 3t", "cos 4t + sin 6t", "e^{j5t}",
   "A sum is periodic only if the ratio of the frequencies is rational. 2 : π is ==irrational → not periodic==. The others have rational ratios.")
-Q("A 3 Ω resistor is in series with a parallel combination of 6 Ω and 12 Ω. The total resistance is",
-  "7 Ω", "21 Ω", "2.57 Ω", "4 Ω",
-  "6 ∥ 12 = 72/18 = 4 Ω. Total = 3 + 4 = ==7 Ω==.")
+Q("In the circuit shown, the current I_{12} through the 12 Ω resistor is",
+  "1.33 A", "2.67 A", "4 A", "2.33 A",
+  "6 ∥ 12 = 4 Ω → R_{eq} = 3 + 4 = 7 Ω; I = 28/7 = 4 A.\nCurrent divider: I_{12} = 4 × 6/(6 + 12) = ==1.33 A== (the 6 Ω takes 2.67 A).\n• Current divider: the current in one branch = I × (other resistance)/(sum of both).", fig="sp28")
 Q("The Thevenin equivalent of a network consists of",
   "A voltage source in series with a resistance", "A current source in parallel with a resistance", "A voltage source in parallel with a resistance", "A current source in series with a resistance",
   "Thevenin: ==V_{th} in series with R_{th}==. Norton: I_{N} in parallel with R_{N} (= R_{th}).")
-Q("A network has an open-circuit voltage of 12 V and a short-circuit current of 3 A at its terminals. Its Thevenin resistance is",
-  "4 Ω", "36 Ω", "0.25 Ω", "15 Ω",
-  "R_{th} = V_{oc}/I_{sc} = 12/3 = ==4 Ω==.")
-Q("Capacitors of 2 μF and 6 μF are connected in series across 120 V DC. The voltages across them are respectively",
-  "90 V and 30 V", "30 V and 90 V", "60 V and 60 V", "40 V and 80 V",
-  "Series capacitors carry the same charge, so V ∝ 1/C.\nV_{2μF} = 120 × 6/(2 + 6) = ==90 V==, V_{6μF} = 30 V. (The smaller capacitor takes the larger voltage.)")
+Q("For the network shown, the open-circuit voltage V_{oc} and the short-circuit current I_{sc} at terminals a–b are",
+  "12 V and 3 A", "12 V and 6 A", "24 V and 3 A", "12 V and 2 A",
+  "Open circuit: no current in 2 Ω, so V_{oc} = 24 × 4/(4 + 4) = ==12 V==.\nR_{th} = (4 ∥ 4) + 2 = 4 Ω → I_{sc} = V_{oc}/R_{th} = 12/4 = ==3 A==.\n• Norton: I_{N} = I_{sc}, R_{N} = R_{th} = V_{oc}/I_{sc}.", fig="voc_isc")
+Q("In the circuit shown (initially uncharged capacitors), the steady voltage across the 6 μF capacitor is",
+  "40 V", "80 V", "60 V", "30 V",
+  "6 μF ∥ 2 μF = 8 μF, in series with 4 μF.\nIn series the charge is the same, so voltage divides inversely as C: V_{8μF} = 120 × 4/(4 + 8) = ==40 V== (the 4 μF has 80 V).\nThe 6 μF is part of the 8 μF combination, so it also has 40 V.\n• Series capacitors: the smaller capacitor takes the larger voltage.", fig="caps3")
 Q("In the circuit shown, the current through the 4.7 kΩ resistor and the current drawn from the 12 V battery are respectively",
   "0 and 4 mA", "1.2 mA and 4 mA", "0 and 2 mA", "2.55 mA and 6.55 mA",
   "All four arms are 3 kΩ, so the bridge is balanced (3/3 = 3/3): both ends of the 4.7 kΩ are at the same potential → ==no current in it==.\nRemove it: (3 + 3) ∥ (3 + 3) = 3 kΩ → I = 12/3k = ==4 mA==.", fig="bridge")
@@ -548,9 +546,9 @@ Q("Compared with LED displays, LCDs have",
 Q("The instrument that directly measures the RMS value of a high AC voltage is the",
   "Electrostatic voltmeter", "Sphere gap", "Peak voltmeter", "Spark gap",
   "Electrostatic force ∝ V^{2} → ==electrostatic voltmeter reads rms==. Sphere gaps and peak voltmeters measure the peak value.")
-Q("A cathode ray oscilloscope (CRO) displays a signal in the",
-  "Time domain (amplitude versus time)", "Frequency domain", "Phase domain only", "Power domain",
-  "CRO → ==amplitude vs time==. Spectrum analyser → amplitude vs frequency (frequency spectrum).")
+Q("A sine wave is displayed on a CRO as shown, with Time/div = 0.5 ms and Volts/div = 2 V. Its frequency and peak-to-peak voltage are",
+  "500 Hz and 12 V", "500 Hz and 6 V", "250 Hz and 12 V", "2 kHz and 12 V",
+  "One cycle = 4 divisions → T = 4 × 0.5 ms = 2 ms → f = ==500 Hz==.\nPeak-to-peak = 6 divisions → 6 × 2 = ==12 V== (peak 6 V, rms 4.24 V).\n• CRO shows amplitude vs time; a spectrum analyser shows amplitude vs frequency.", fig="cro")
 Q("Damping in a PMMC (D'Arsonval) instrument is provided by",
   "Eddy currents in the aluminium former", "Air friction vanes", "Fluid friction", "Gravity",
   "The moving coil is wound on an ==aluminium former==; eddy currents induced in it give electromagnetic damping.")
@@ -570,9 +568,9 @@ Q("The secondary of a current transformer must never be open-circuited while the
 Q("The Schering bridge is used to measure",
   "Capacitance and the dielectric loss angle (tan δ)", "Frequency", "Low resistance", "Self-inductance with a standard inductor",
   "==Schering → capacitance and tan δ== of insulation (HV). Wien → frequency. Maxwell/Anderson → inductance. Kelvin double → low resistance.")
-Q("A Wheatstone bridge gives a galvanometer deflection of 15 mm for a change of 5 Ω in the unknown arm. Its sensitivity is",
-  "3 mm/Ω", "0.33 mm/Ω", "75 mm/Ω", "10 mm/Ω",
-  "Sensitivity = deflection/change in resistance = 15/5 = ==3 mm/Ω==.")
+Q("The Wheatstone bridge shown is balanced (galvanometer reads zero). The unknown resistance R is",
+  "60 Ω", "240 Ω", "250 Ω", "30 Ω",
+  "At balance the ratio of arms on each side is equal: P/R = Q/S → R = P × S/Q = 500 × 120/1000 = ==60 Ω==.\n• Wheatstone bridge suits medium resistances (1 Ω to 100 kΩ); Kelvin double bridge for low (< 1 Ω); megger/loss-of-charge for high.", fig="wheat")
 Q("A voltmeter reads 101 V when the true value is 100 V. The static correction is",
   "−1 V", "+1 V", "+1 %", "−1 %",
   "Static error δA = A_{m} − A_{t} = +1 V. Static correction δC = A_{t} − A_{m} = ==−1 V== (the correction is the negative of the error).")
@@ -666,6 +664,14 @@ def rich(s):
     s = re.sub(r'(^|\n)Tip: ([^\n]*)', r'\1<span class="tip">💡 Tip: \2</span>', s)
     return s.replace("\n", "<br>")
 
+def expl(e):
+    body = [l for l in e.split("\n") if not l.startswith("• ")]
+    pts = [l[2:] for l in e.split("\n") if l.startswith("• ")]
+    out = rich("\n".join(body))
+    if pts:
+        out += '<div class="pts"><b>📌 Quick recap</b><ul>' + "".join("<li>%s</li>" % rich(p) for p in pts) + "</ul></div>"
+    return out
+
 import os, importlib.util
 _here = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, _here)
 _spec = importlib.util.spec_from_file_location("figs02", os.path.join(_here, "figs-full-mock-02.py"))
@@ -685,7 +691,7 @@ for name, items in SECTIONS:
             opts = [opts[i] for i in order]; a = order.index(0)
         answers["ABCD"[a]] += 1
         qs.append({"type": "mcq", "marks": 1.5, "text": rich(q), "options": [rich(o) for o in opts],
-                   "answer": a, "explanation": rich(e)})
+                   "answer": a, "explanation": expl(e)})
         if fig: qs[-1]["figures"] = [FIG[fig]]
     total += len(qs)
     sections.append({"name": name, "questions": qs})

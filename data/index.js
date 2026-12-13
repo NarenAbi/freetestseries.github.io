@@ -10,7 +10,7 @@ window.TEST_INDEX = [
     subject: "Full Mock",
     number: 1,
     title: "Full Mock Test 1",
-    description: "Full-length model paper: 200 questions across all 11 subjects, 3 hours, with section-wise analysis and worked solutions. No negative marking.",
+    description: "Full-length model paper: 200 questions across all 11 subjects, including 18 diagram-based questions, 3 hours, with section-wise analysis and worked solutions. No negative marking.",
     questions: 200,
     marks: 300,
     duration: 180
@@ -22,7 +22,7 @@ window.TEST_INDEX = [
     subject: "Full Mock",
     number: 2,
     title: "Full Mock Test 2",
-    description: "Latest-pattern model paper: 200 questions in the same subjects, order and style as the recent Code 400 paper, with new numbers and twists. 3 hours, worked solutions with highlighted answers and exam tips. No negative marking.",
+    description: "Latest-pattern model paper: 200 questions in the same subjects, order and style as the recent Code 400 paper, with new numbers and twists, including 19 diagram-based questions. 3 hours, worked solutions with highlighted answers and exam tips. No negative marking.",
     questions: 200,
     marks: 300,
     duration: 180

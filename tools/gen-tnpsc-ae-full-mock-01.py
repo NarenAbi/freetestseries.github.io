@@ -2,16 +2,16 @@
 # Q(question, correct, wrong1, wrong2, wrong3, explanation)  -> options are shuffled (seeded).
 # K(question, [A, B, C, D], answer_index, explanation)        -> order kept (match / statement / A-R types).
 # _{x} = subscript, ^{x} = superscript, \n = line break.
-import json, random, re, html, sys
+import json, random, re, html, sys, os, importlib.util
 from collections import Counter
 
 SECTIONS = []
 def section(name):
     SECTIONS.append((name, []))
-def Q(q, c, w1, w2, w3, e):
-    SECTIONS[-1][1].append(("shuffle", q, [c, w1, w2, w3], 0, e))
-def K(q, opts, a, e):
-    SECTIONS[-1][1].append(("keep", q, opts, a, e))
+def Q(q, c, w1, w2, w3, e, fig=None):
+    SECTIONS[-1][1].append(("shuffle", q, [c, w1, w2, w3], 0, e, fig))
+def K(q, opts, a, e, fig=None):
+    SECTIONS[-1][1].append(("keep", q, opts, a, e, fig))
 
 AR = ["Both (A) and (R) are true and (R) is the correct explanation of (A)",
       "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
@@ -20,34 +20,34 @@ AR = ["Both (A) and (R) are true and (R) is the correct explanation of (A)",
 
 # ---------------------------------------------------------------- 1. Electric Circuits (20)
 section("Electric Circuits")
-Q("A 12 V source has an internal resistance of 2 Ω. The maximum power it can deliver to a load is",
-  "18 W", "36 W", "72 W", "9 W",
-  "Maximum power transfer occurs when R_{L} = R_{s} = 2 Ω. P_{max} = V^{2}/(4R_{s}) = 144/8 = 18 W.")
-Q("Resistors of 3 Ω, 6 Ω and 9 Ω are connected in series across a 36 V supply. The voltage across the 6 Ω resistor is",
-  "12 V", "18 V", "6 V", "24 V",
-  "Current I = 36/(3 + 6 + 9) = 2 A. Voltage across 6 Ω = 2 × 6 = 12 V (voltage division).")
-Q("Three equal resistors of 9 Ω each are connected in delta. The equivalent star resistance per arm is",
-  "3 Ω", "27 Ω", "9 Ω", "4.5 Ω",
-  "For a balanced network R_{Y} = R_{Δ}/3 = 9/3 = 3 Ω.")
+Q("For the circuit shown, the value of R_{L} for maximum power transfer and the maximum power delivered to it are",
+  "3 Ω and 6.75 W", "4 Ω and 9 W", "3 Ω and 27 W", "16 Ω and 2.25 W",
+  "Thevenin across R_{L}: V_{th} = 12 × 12/(4 + 12) = 9 V; R_{th} = 4 ∥ 12 = 3 Ω.\nR_{L} = R_{th} = ==3 Ω==; P_{max} = V_{th}^{2}/(4R_{th}) = 81/12 = ==6.75 W==.\n• Efficiency at maximum power transfer is only 50 %.\n• AC source: Z_{L} = Z_{th}* (complex conjugate).", fig="mpt")
+Q("In the circuit shown, the voltage between points X and Y is",
+  "30 V", "12 V", "18 V", "6 V",
+  "I = 36/(3 + 6 + 9) = 2 A. X–Y spans the 6 Ω and 9 Ω resistors: V_{XY} = 2 × (6 + 9) = ==30 V== (equivalently 36 − drop in 3 Ω = 36 − 6).\n• Voltage division: V_{k} = V × R_{k}/ΣR.", fig="series_xy")
+Q("The star network shown is converted into an equivalent delta network. Each arm of the delta is",
+  "9 Ω", "1 Ω", "3 Ω", "6 Ω",
+  "Balanced star → delta: R_{Δ} = 3R_{Y} = 3 × 3 = ==9 Ω==. (General: R_{AB} = R_{A} + R_{B} + R_{A}R_{B}/R_{C} = 3 + 3 + 3 = 9 Ω.)\n• Delta → star: R_{Y} = R_{Δ}/3.", fig="star3")
 Q("A series RLC circuit has L = 10 mH and C = 1 μF. Its resonant frequency is approximately",
   "1.59 kHz", "15.9 kHz", "159 Hz", "10 kHz",
   "f_{r} = 1/(2π√(LC)) = 1/(2π√(10^{−2} × 10^{−6})) = 1/(2π × 10^{−4}) ≈ 1592 Hz ≈ 1.59 kHz.")
 Q("A series RLC circuit has R = 10 Ω, L = 0.1 H and C = 10 μF. The quality factor at resonance is",
   "10", "100", "1", "0.1",
   "Q = (1/R)√(L/C) = (1/10)√(0.1/10^{−5}) = 0.1 × √10000 = 0.1 × 100 = 10.")
-Q("The superposition theorem is applicable only to",
-  "Linear networks", "Non-linear networks", "Both linear and non-linear networks", "Networks containing only DC sources",
-  "Superposition needs linearity (proportionality and additivity). It gives currents and voltages, but not power directly, because power is a square function.")
+Q("Using the superposition theorem, the voltage V across the middle 10 Ω resistor in the circuit shown is",
+  "15 V", "10 V", "5 V", "20 V",
+  "20 V source alone (1 A source open): V' = 20 × 10/(10 + 10) = 10 V.\n1 A source alone (20 V source shorted): the two 10 Ω are in parallel (5 Ω) → V'' = 1 × 5 = 5 V.\nV = 10 + 5 = ==15 V==.\n• Superposition applies only to linear networks and cannot add powers directly.", fig="superpos")
 Q("The Norton equivalent current of a network is the",
   "Current through the short-circuited output terminals", "Open-circuit voltage divided by the load resistance",
   "Current through the load resistance", "Current drawn from the source with the load removed",
   "I_{N} is the short-circuit current at the terminals; R_{N} = R_{Th} is the resistance seen with all independent sources set to zero.")
-Q("A 100 μF capacitor is charged through a 1 kΩ resistor. The time constant of the circuit is",
-  "0.1 s", "1 s", "0.01 s", "10 s",
-  "τ = RC = 1000 × 100 × 10^{−6} = 0.1 s. In one time constant the capacitor reaches 63.2% of its final voltage.")
-Q("A series circuit has R = 3 Ω and X_{L} = 4 Ω. Its power factor is",
-  "0.6 lagging", "0.8 lagging", "0.6 leading", "0.75 lagging",
-  "|Z| = √(3^{2} + 4^{2}) = 5 Ω. cos φ = R/|Z| = 3/5 = 0.6, lagging because the circuit is inductive.")
+Q("The switch in the circuit shown closes at t = 0 (no initial current). The current i(t) for t ≥ 0 is",
+  "3(1 − e^{−2t}) A", "3(1 − e^{−0.5t}) A", "3e^{−2t} A", "6(1 − e^{−2t}) A",
+  "Final current = 12/4 = 3 A; τ = L/R = 2/4 = 0.5 s.\ni(t) = ==3(1 − e^{−2t}) A==.\n• RC circuit: τ = RC; in one τ the response completes 63.2 % of its change.", fig="rl_step")
+Q("For the circuit shown, the current and the power factor are",
+  "20 A and 0.6 lagging", "20 A and 0.8 lagging", "14.3 A and 0.6 lagging", "20 A and 0.6 leading",
+  "|Z| = √(3^{2} + 4^{2}) = 5 Ω → I = 100/5 = ==20 A==; cos φ = R/|Z| = ==0.6 lagging== (inductive).\n• P = I^{2}R = 1200 W; Q = I^{2}X_{L} = 1600 VAR; S = 2000 VA.", fig="rl_series")
 Q("For a reciprocal two-port network, the Z-parameters satisfy",
   "Z_{12} = Z_{21}", "Z_{11} = Z_{22}", "Z_{12} = −Z_{21}", "Z_{11}Z_{22} − Z_{12}Z_{21} = 1",
   "Reciprocity gives Z_{12} = Z_{21} (equivalently Y_{12} = Y_{21}, AD − BC = 1, h_{12} = −h_{21}). Z_{11} = Z_{22} is the condition for symmetry.")
@@ -57,12 +57,12 @@ Q("In a balanced star-connected system the line voltage is 400 V. The phase volt
 Q("In the two-wattmeter method of measuring three-phase power, one wattmeter reads zero. The power factor of the load is",
   "0.5", "Zero", "Unity", "0.866",
   "W_{1} = V_{L}I_{L} cos(30° + φ). It is zero when 30° + φ = 90°, i.e. φ = 60°, so cos φ = 0.5.")
-Q("The RMS value of a symmetrical square wave of amplitude ±V_{m} is",
-  "V_{m}", "V_{m}/√2", "V_{m}/2", "2V_{m}/π",
-  "The square of the wave is V_{m}^{2} at every instant, so the mean square is V_{m}^{2} and the RMS value is V_{m}.")
-Q("A network graph has 8 branches and 5 nodes. The number of independent loop (mesh) equations is",
-  "4", "3", "13", "5",
-  "Independent loops = b − n + 1 = 8 − 5 + 1 = 4. Independent node equations = n − 1 = 4.")
+Q("For the square wave shown, the RMS value and the average value over a full cycle are respectively",
+  "10 V and 0 V", "7.07 V and 0 V", "10 V and 6.37 V", "7.07 V and 6.37 V",
+  "v^{2} = 100 at every instant → V_{rms} = ==10 V==; equal positive and negative areas → average over a full cycle = ==0 V==.\n• Form factor and peak factor of a square wave are both 1 (half-cycle average = 10 V).", fig="square")
+Q("For the network graph shown, the number of independent loop (mesh) equations is",
+  "4", "5", "3", "6",
+  "Nodes n = 6, branches b = 9. Independent loops = links = b − n + 1 = 9 − 6 + 1 = ==4==; twigs = n − 1 = 5.", fig="graph6")
 Q("At t = 0^{+}, an inductor with zero initial current behaves as",
   "An open circuit", "A short circuit", "A voltage source", "A resistor",
   "Current through an inductor cannot change instantaneously, so it stays zero at t = 0^{+}: the inductor acts as an open circuit. (An uncharged capacitor acts as a short circuit.)")
@@ -135,9 +135,9 @@ Q("A permanent magnet moving coil (PMMC) instrument can be used to measure",
 Q("Moving iron instruments can be used for",
   "Both AC and DC", "DC only", "AC only", "Only radio frequencies",
   "The deflecting torque is proportional to I^{2}, so it acts in the same direction for either polarity. The scale is non-uniform (square law).")
-Q("A meter of internal resistance 10 Ω gives full-scale deflection at 1 mA. The shunt needed to extend its range to 1 A is approximately",
-  "0.01 Ω", "0.1 Ω", "1 Ω", "9.99 Ω",
-  "R_{sh} = R_{m}I_{m}/(I − I_{m}) = 10 × 0.001/(1 − 0.001) ≈ 0.01 Ω, connected in parallel with the meter.")
+Q("The galvanometer shown (10 Ω, 1 mA full-scale) is to be used as an ammeter of range 1 A. The shunt resistance required is about",
+  "0.01 Ω", "0.1 Ω", "9.99 Ω", "1 Ω",
+  "R_{sh} = I_{m}R_{m}/(I − I_{m}) = (0.001 × 10)/(1 − 0.001) ≈ ==0.01 Ω== (a low resistance in parallel).\n• Voltmeter: a high multiplier resistance in series, R_{s} = V/I_{m} − R_{m}.", fig="shunt")
 Q("The Kelvin double bridge is used for measuring",
   "Low resistances (below 1 Ω)", "Medium resistances", "High resistances", "Insulation resistance",
   "The double bridge eliminates the effect of lead and contact resistances, which would otherwise swamp a very low resistance. Wheatstone's bridge is for medium resistances.")
@@ -156,9 +156,9 @@ Q("An energy meter has a constant of 1200 revolutions per kWh. A load of 2 kW is
 Q("The secondary of a current transformer should never be left open-circuited while the primary carries current, because",
   "A very high voltage is induced in the secondary", "The primary current will become zero", "The CT ratio will change permanently", "The secondary current becomes very large",
   "With the secondary open there is no demagnetising ampere-turns, so the whole primary current magnetises the core. The flux rises to saturation, inducing a dangerously high voltage and overheating the core.")
-Q("Lissajous patterns on a CRO are used to measure",
-  "Frequency and phase difference", "Voltage only", "Current only", "Power",
-  "Two signals are applied to the X and Y plates. The shape of the figure gives the frequency ratio (from the tangency points) and the phase difference (from the ellipse).")
+Q("The Lissajous pattern shown is obtained on a CRO with a 1 kHz signal applied to the horizontal plates. The frequency of the signal on the vertical plates is",
+  "2 kHz", "500 Hz", "1 kHz", "4 kHz",
+  "f_{y}/f_{x} = (points touching a horizontal line)/(points touching a vertical line) = 2/1 → f_{y} = ==2 kHz==.\n• Lissajous patterns measure frequency ratio and phase difference: sin φ = Y_{intercept}/Y_{max}.", fig="lissajous")
 Q("A thermocouple works on the principle of",
   "Seebeck effect", "Peltier effect", "Hall effect", "Piezoelectric effect",
   "When two dissimilar metals are joined and the junctions are at different temperatures, an EMF is produced (Seebeck effect).")
@@ -180,9 +180,9 @@ Q("An LVDT is a transducer used to measure",
 
 # ---------------------------------------------------------------- 4. Control Systems (16)
 section("Control Systems")
-Q("The transfer function of a system is defined assuming",
-  "Zero initial conditions", "Non-zero initial conditions", "A step input only", "A non-linear system",
-  "Transfer function = Laplace transform of output/Laplace transform of input, with all initial conditions zero. It applies to linear time-invariant systems.")
+Q("The closed-loop transfer function C(s)/R(s) of the block diagram shown is",
+  "G_{1}G_{2}/(1 + G_{1}G_{2}H)", "G_{1}G_{2}/(1 − G_{1}G_{2}H)", "(G_{1} + G_{2})/(1 + G_{1}G_{2}H)", "G_{1}G_{2}H/(1 + G_{1}G_{2})",
+  "Cascade blocks multiply: G = G_{1}G_{2}. Negative feedback: C/R = ==G/(1 + GH) = G_{1}G_{2}/(1 + G_{1}G_{2}H)==.\n• A transfer function is defined with zero initial conditions.\n• Moving a take-off point or summing point needs a compensating block.", fig="block")
 Q("The type of the system with open-loop transfer function G(s)H(s) = 10/(s^{2}(s + 2)) is",
   "2", "3", "1", "0",
   "Type = number of poles at the origin of G(s)H(s) = 2. (The order is 3.)")
@@ -213,9 +213,9 @@ Q("The open-loop transfer function of a system is G(s)H(s) = K(s + 1)/(s(s + 2)(
 Q("For a root locus with two more poles than zeros (P − Z = 2), the asymptotes make angles of",
   "±90°", "±60° and 180°", "0° and 180°", "±45°",
   "Asymptote angles = (2q + 1)180°/(P − Z) = 180°/2 = 90° and 3 × 180°/2 = 270° (i.e. ±90°).")
-Q("In a Bode magnitude plot, a pole at the origin contributes a slope of",
-  "−20 dB/decade", "+20 dB/decade", "−40 dB/decade", "0 dB/decade",
-  "1/(jω) has magnitude −20 log ω dB, a straight line of −20 dB/decade passing through 0 dB at ω = 1 rad/s.")
+Q("The straight-line (asymptotic) Bode magnitude plot of an open-loop system is shown. Its transfer function is",
+  "10/[s(1 + 0.1s)]", "10/[s(1 + 10s)]", "1/[s(1 + 0.1s)]", "10/[s^{2}(1 + 0.1s)]",
+  "Initial slope −20 dB/dec → one pole at the origin. Corner at ω = 10 (slope becomes −40) → factor (1 + s/10) = (1 + 0.1s).\nAt ω = 1 the magnitude is 20 dB → K = 10. So G(s) = ==10/[s(1 + 0.1s)]==.\n• Each pole at the origin: −20 dB/dec; each zero: +20 dB/dec.", fig="bode")
 Q("A second-order system has ζ = 0.5 and ω_{n} = 4 rad/s. Its settling time for the 2% tolerance band is",
   "2 s", "1 s", "4 s", "0.5 s",
   "t_{s} = 4/(ζω_{n}) = 4/(0.5 × 4) = 2 s. (For the 5% band, t_{s} = 3/(ζω_{n}) = 1.5 s.)")
@@ -405,18 +405,18 @@ Q("The Ferranti effect is reduced by connecting",
 
 # ---------------------------------------------------------------- 7. Analog and Digital Electronics (24)
 section("Analog & Digital Electronics")
-Q("The cut-in (knee) voltage of a silicon diode is approximately",
-  "0.7 V", "0.3 V", "1.5 V", "0.1 V",
-  "A silicon diode starts conducting appreciably at about 0.6–0.7 V; a germanium diode at about 0.2–0.3 V.")
-Q("The ripple factor of a full-wave rectifier without a filter is",
-  "0.482", "1.21", "0.0", "1.11",
-  "γ = √(F^{2} − 1) with form factor F = 1.11, giving 0.482. For a half-wave rectifier γ = 1.21.")
-Q("A Zener diode used as a voltage regulator is operated in the",
-  "Reverse breakdown region", "Forward bias region", "Cut-off region", "Saturation region",
-  "In reverse breakdown the voltage across the Zener stays nearly constant over a wide range of current, which gives voltage regulation.")
-Q("A transistor has a current gain β of 100. When the base current is 20 μA, the collector current is",
-  "2 mA", "0.2 mA", "20 mA", "2 A",
-  "I_{C} = βI_{B} = 100 × 20 μA = 2 mA. (α = β/(1 + β) ≈ 0.99.)")
+Q("In the circuit shown, the silicon diode is forward biased. The current I is about",
+  "9.3 mA", "10 mA", "0.93 mA", "7 mA",
+  "Using the constant-drop model (V_{γ} = 0.7 V for Si): I = (10 − 0.7)/1 kΩ = ==9.3 mA==.\n• Cut-in voltage: Si ≈ 0.7 V, Ge ≈ 0.3 V.", fig="diode_series")
+Q("For the bridge rectifier shown (ideal diodes, 20 V peak input), the average output voltage across R_{L} is about",
+  "12.7 V", "6.37 V", "14.1 V", "20 V",
+  "Full-wave: V_{dc} = 2V_{m}/π = 2 × 20/π ≈ ==12.7 V== (half-wave would give V_{m}/π = 6.37 V).\n• Ripple factor of full-wave = 0.482; ripple frequency = 2f.\n• PIV per diode in a bridge = V_{m}.", fig="bridge_rect")
+Q("In the Zener regulator shown, the current through the Zener diode is",
+  "15 mA", "20 mA", "5 mA", "10 mA",
+  "Series current I_{S} = (20 − 10)/500 = 20 mA; load current I_{L} = 10/2 kΩ = 5 mA.\nI_{Z} = I_{S} − I_{L} = ==15 mA==.\n• The Zener works in the reverse breakdown region, holding V_{L} = V_{Z}.", fig="zener")
+Q("For the fixed-bias circuit shown, the collector–emitter voltage V_{CE} is",
+  "6 V", "4 V", "10 V", "8 V",
+  "I_{B} = (10 − 0.7)/465 kΩ = 20 μA → I_{C} = βI_{B} = 2 mA.\nV_{CE} = V_{CC} − I_{C}R_{C} = 10 − 2 × 2 = ==6 V== (active region).\n• Fixed bias is unstable with β changes; voltage-divider bias is preferred.", fig="bjt_fixed")
 Q("A common-emitter amplifier produces a phase shift between input and output of",
   "180°", "0°", "90°", "270°",
   "An increase in base current increases the collector current and the drop across R_{C}, so the collector voltage falls: the output is inverted.")
@@ -432,18 +432,18 @@ Q("According to the Barkhausen criterion, sustained oscillations require a loop 
 Q("In an op-amp RC phase-shift oscillator with three identical RC sections, the minimum gain of the amplifier must be",
   "29", "3", "1/29", "8",
   "At the oscillation frequency f = 1/(2πRC√6), the three-section RC network attenuates by 1/29 and adds 180°, so the amplifier gain must be at least 29.")
-Q("A non-inverting amplifier uses R_{f} = 90 kΩ and R_{1} = 10 kΩ. Its voltage gain is",
-  "10", "9", "−9", "11",
-  "A_{v} = 1 + R_{f}/R_{1} = 1 + 90/10 = 10.")
+Q("For the op-amp circuit shown with v_{i} = 0.5 V, the output voltage is",
+  "−5 V", "+5 V", "−5.5 V", "+5.5 V",
+  "Inverting amplifier: v_{o} = −(R_{f}/R_{1})v_{i} = −(100/10) × 0.5 = ==−5 V==.\n• Non-inverting amplifier: gain = 1 + R_{f}/R_{1}.", fig="inverting")
 Q("An op-amp has a slew rate of 0.5 V/μs. The maximum frequency of a 10 V peak sine wave it can reproduce without distortion is approximately",
   "7.96 kHz", "50 kHz", "796 Hz", "79.6 kHz",
   "f_{max} = SR/(2πV_{m}) = 0.5 × 10^{6}/(2π × 10) ≈ 7958 Hz ≈ 7.96 kHz.")
 Q("A 555 timer in astable mode has R_{A} = R_{B} = 10 kΩ and C = 0.1 μF. The output frequency is approximately",
   "480 Hz", "720 Hz", "1.44 kHz", "240 Hz",
   "f = 1.44/((R_{A} + 2R_{B})C) = 1.44/(30 × 10^{3} × 0.1 × 10^{−6}) = 1.44/0.003 = 480 Hz.")
-Q("An op-amp circuit with a resistor at the input and a capacitor in the feedback path works as",
-  "An integrator", "A differentiator", "A comparator", "A voltage follower",
-  "V_{o} = −(1/RC)∫v_{i} dt. With the capacitor at the input and the resistor in feedback, the circuit is a differentiator.")
+Q("The output voltage v_{o} of the op-amp circuit shown is",
+  "−6 V", "+6 V", "−3 V", "−1.5 V",
+  "Summing amplifier: v_{o} = −R_{f}(v_{1}/R_{1} + v_{2}/R_{2}) = −20k(1/10k + 2/10k) = ==−6 V==.\n• R at the input and C in feedback → integrator; C at the input and R in feedback → differentiator.", fig="summing")
 Q("The decimal equivalent of the binary number 1101.1 is",
   "13.5", "13.1", "11.5", "27",
   "1101 = 8 + 4 + 0 + 1 = 13, and .1 = 1/2 = 0.5, so the value is 13.5.")
@@ -653,23 +653,41 @@ Q("A 60 W incandescent lamp is replaced by a 9 W LED lamp. Both are used for 5 h
   "Saving = (60 − 9) W × 5 h × 30 days = 51 × 150 = 7650 Wh = 7.65 kWh.")
 
 # ---------------------------------------------------------------- build
-def rich(s):
+_here = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, _here)
+_spec = importlib.util.spec_from_file_location("figs01", os.path.join(_here, "figs-full-mock-01.py"))
+_m = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(_m)
+from mockfig import render
+FIG = render(_m.figs(), _here, os.path.join(_here, ".figcache"))
+
+def inline(s):
     s = html.escape(s, quote=False)
     s = re.sub(r'([_^])\{([^}]*)\}', lambda m: ('<sub>%s</sub>' if m.group(1) == '_' else '<sup>%s</sup>') % m.group(2), s)
-    return s.replace("\n", "<br>")
+    return re.sub(r'==(.+?)==', r'<mark class="key">\1</mark>', s)
+def rich(s):
+    return inline(s).replace("\n", "<br>")
+def expl(s):
+    body, pts = [], []
+    for line in s.split("\n"):
+        if line.startswith("• "): pts.append(line[2:])
+        else: body.append(inline(line))
+    out = "<br>".join(body)
+    if pts:
+        out += '<div class="pts"><b>📌 Quick recap</b><ul>' + "".join("<li>%s</li>" % inline(p) for p in pts) + "</ul></div>"
+    return out
 
 rng = random.Random(74)
 sections, answers, total = [], Counter(), 0
 for name, items in SECTIONS:
     qs = []
-    for kind, q, opts, a, e in items:
+    for kind, q, opts, a, e, fig in items:
         assert len(opts) == 4 and len(set(opts)) == 4, q
         if kind == "shuffle":
             order = [0, 1, 2, 3]; rng.shuffle(order)
             new = [opts[i] for i in order]; a = order.index(0); opts = new
         answers["ABCD"[a]] += 1
         qs.append({"type": "mcq", "marks": 1.5, "text": rich(q), "options": [rich(o) for o in opts],
-                   "answer": a, "explanation": rich(e)})
+                   "answer": a, "explanation": expl(e)})
+        if fig: qs[-1]["figures"] = [FIG[fig]]
     total += len(qs)
     sections.append({"name": name, "questions": qs})
     print(f"{name:40s} {len(qs)}")
