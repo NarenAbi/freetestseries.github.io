@@ -1,0 +1,724 @@
+<!-- Control Systems – handwritten-style short notes (theory, formulas, tables, graphs; no worked examples).
+     Same block kinds as content-digital.html. -->
+
+<section class="cover" data-head="">
+  <div class="cv-top">TNPSC AE (Electrical) · TANGEDCO · Control Systems</div>
+  <h1>Control<br><span>Systems</span></h1>
+  <div class="cv-sub">Handwritten-style short notes<br>concepts · formulas · graphs · tables · exam traps</div>
+  <div class="fig" data-fig="ccover"></div>
+  <div class="cv-chips"><span class="r">15 chapters</span><span class="g">every formula &amp; table</span><span class="b">plots sketched</span></div>
+  <div class="cv-foot">FreeTestSeries · free revision notes · edition Dec 2026</div>
+</section>
+
+<section class="key" data-head="How to read these notes">
+  <h2>How to read these notes</h2>
+  <p>Every colour and box has one fixed meaning. Learn the code once, then your eyes find things fast.</p>
+  <div class="box f"><b class="tag">Formula</b>A result you must <b>memorise</b>. Blue ink, boxed.</div>
+  <div class="box star"><b class="tag">★ Frequently asked</b>Asked again and again in TNPSC / TANGEDCO / GATE papers. Revise these the night before.</div>
+  <div class="box der"><b class="tag">Method</b><ol><li>Numbered steps for a procedure.</li><li>Do it once on paper with a pen.</li></ol><div class="res">Final rule written here.</div></div>
+  <p class="rem"><b>Remember:</b> a short point that clears a common doubt.</p>
+  <p class="trap"><b>× Trap:</b> a mistake students make in the exam hall.</p>
+  <p class="tip"><b>Exam tip:</b> a shortcut that saves time.</p>
+  <p><mark>Yellow</mark> = key words in options. <mark class="g">Green</mark> = conditions. <mark class="p">Pink</mark> = numbers to remember.</p>
+  <h3>The syllabus in one line</h3>
+  <p>Control Systems unit (Code 400): open &amp; closed loop, feedback, transfer function, modelling &amp; analogies, block diagrams, SFG, time response, steady-state error, Routh–Hurwitz, root locus, frequency response, polar, Nyquist &amp; Bode plots, margins, P/PI/PID, compensators, state space, controllability &amp; observability, control components.</p>
+  <p class="tip"><b>Plan:</b> one chapter per sitting → redraw every graph and plot yourself → take the Control Systems test → before the exam re-read only the ★ boxes and the formula sheet.</p>
+</section>
+
+<!-- ============================== CHAPTER 1 ============================== -->
+<section class="chap" data-head="1 · Basics, Laplace &amp; Modelling">
+  <div class="cn">1</div><h1>Basics, Laplace &amp; Modelling</h1>
+  <p class="lead">What a control system is, open vs closed loop, what feedback does, the transfer function, and modelling of electrical and mechanical systems.</p>
+  <div class="fig" data-fig="loops"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Laplace transform</li><li>Open &amp; closed loop</li><li>Effects of feedback</li><li>Sensitivity</li><li>Transfer function</li><li>Poles, zeros, order, type</li><li>Electrical networks</li><li>Mechanical systems</li><li>Analogies</li><li>Gear trains</li></ol></div>
+  <p class="wt">★ Often asked: closed-loop TF, sensitivity, effect of negative feedback, force–voltage analogy, TF of RC/RLC network, initial &amp; final value theorems.</p>
+</section>
+
+<h2>1.1 Laplace transform</h2>
+<div class="box f"><b class="tag">Formula · definition</b><div class="eq">F(s) = L{f(t)} = ∫<sub>0</sub><sup>∞</sup> f(t) e<sup>−st</sup> dt &nbsp;&nbsp; s = σ + jω</div></div>
+<table class="keep t"><tr><th>Property</th><th>Time domain</th><th>s-domain</th></tr>
+<tr><td>Linearity</td><td>a f<sub>1</sub> + b f<sub>2</sub></td><td>a F<sub>1</sub>(s) + b F<sub>2</sub>(s)</td></tr>
+<tr><td>Differentiation</td><td>df/dt</td><td>sF(s) − f(0<sup>+</sup>)</td></tr>
+<tr><td>2nd derivative</td><td>d²f/dt²</td><td>s²F(s) − s f(0<sup>+</sup>) − f′(0<sup>+</sup>)</td></tr>
+<tr><td>Integration</td><td>∫ f dt</td><td>F(s)/s + f<sup>−1</sup>(0<sup>+</sup>)/s</td></tr>
+<tr><td>Frequency shift</td><td>e<sup>−at</sup> f(t)</td><td>F(s + a)</td></tr>
+<tr><td>Time shift (delay)</td><td>f(t − T) u(t − T)</td><td>e<sup>−sT</sup> F(s)</td></tr>
+<tr><td>Multiply by t</td><td>t f(t)</td><td>−dF(s)/ds</td></tr>
+<tr><td>Convolution</td><td>x(t) * y(t)</td><td>X(s) · Y(s)</td></tr></table>
+<table class="keep t tt"><tr><th>f(t)</th><th>F(s)</th><th>f(t)</th><th>F(s)</th></tr>
+<tr><td>δ(t)</td><td>1</td><td>sin bt</td><td>b/(s² + b²)</td></tr>
+<tr><td>u(t)</td><td>1/s</td><td>cos bt</td><td>s/(s² + b²)</td></tr>
+<tr><td>t</td><td>1/s²</td><td>e<sup>−at</sup> sin bt</td><td>b/[(s + a)² + b²]</td></tr>
+<tr><td>t<sup>n</sup></td><td>n!/s<sup>n+1</sup></td><td>e<sup>−at</sup> cos bt</td><td>(s + a)/[(s + a)² + b²]</td></tr>
+<tr><td>e<sup>−at</sup></td><td>1/(s + a)</td><td>t e<sup>−at</sup></td><td>1/(s + a)²</td></tr></table>
+<div class="box star"><b class="tag">★ Initial &amp; final value theorems</b><div class="eq">f(0<sup>+</sup>) = lim<sub>s→∞</sub> sF(s) &nbsp;&nbsp;&nbsp; f(∞) = lim<sub>s→0</sub> sF(s)</div>FVT is valid only if <mark class="g">all poles of sF(s) lie in the left half of the s-plane</mark> (system stable). For a sinusoid or an unstable output, FVT gives a wrong answer.</div>
+
+<h2>1.2 Control system &amp; its parts</h2>
+<p>A <b>control system</b> is an arrangement of components that regulates, directs or commands a quantity so that the output follows the desired value (reference).</p>
+<div class="fig" data-fig="blockcl"></div>
+<table class="keep t"><tr><th>Signal / block</th><th>Meaning</th></tr>
+<tr><td>R(s)</td><td>reference input (command, set point)</td></tr>
+<tr><td>C(s)</td><td>controlled output</td></tr>
+<tr><td>E(s) = R − B</td><td>error / actuating signal</td></tr>
+<tr><td>B(s) = H·C</td><td>feedback signal</td></tr>
+<tr><td>G(s)</td><td>forward path (controller + plant)</td></tr>
+<tr><td>H(s)</td><td>feedback path (sensor, transducer)</td></tr>
+<tr><td>G(s)H(s)</td><td>open-loop TF / loop gain</td></tr></table>
+
+<h2>1.3 Open loop vs closed loop</h2>
+<table class="keep t"><tr><th>Open loop</th><th>Closed loop (feedback)</th></tr>
+<tr><td>Output has no effect on the control action</td><td>Output is measured and fed back</td></tr>
+<tr><td>No sensor, no feedback element</td><td>Sensor + feedback element present</td></tr>
+<tr><td>Accuracy depends on <b>calibration</b></td><td>Accurate — error is corrected continuously</td></tr>
+<tr><td>Cannot correct disturbances</td><td>Rejects disturbances</td></tr>
+<tr><td>More sensitive to parameter changes</td><td><mark>Less sensitive</mark> (by factor 1 + GH)</td></tr>
+<tr><td>Generally stable</td><td>May become unstable (oscillate) if gain is high</td></tr>
+<tr><td>Simple, cheap, easy maintenance</td><td>Complex, costly</td></tr>
+<tr><td>Ex: toaster, washing machine (timer), traffic light (fixed time), electric hand drier, immersion rod</td><td>Ex: AC with thermostat, servo, voltage regulator, automatic iron, missile guidance, human body temperature</td></tr></table>
+<div class="box f"><b class="tag">Formula · closed-loop TF</b><div class="eq">T(s) = C(s)/R(s) = G(s) / [1 ± G(s)H(s)] &nbsp;&nbsp; (+ for negative feedback)</div><div class="eq">unity feedback (H = 1): T = G/(1 + G)</div><div class="eq">characteristic equation: 1 + G(s)H(s) = 0</div></div>
+<p class="tip"><b>Exam tip:</b> with unity feedback, OLTF = N/D ⇒ CLTF = N/(D + N); and CLTF = N/D ⇒ OLTF = N/(D − N).</p>
+
+<h2>1.4 Effects of (negative) feedback</h2>
+<table class="keep t"><tr><th>Quantity</th><th>Effect of negative feedback</th></tr>
+<tr><td>Overall gain</td><td><mark>reduces</mark> by factor (1 + GH)</td></tr>
+<tr><td>Sensitivity to G</td><td>reduces by 1/(1 + GH)</td></tr>
+<tr><td>Bandwidth</td><td><mark>increases</mark> (gain × bandwidth ≈ constant)</td></tr>
+<tr><td>Speed of response</td><td>increases (time constant reduces)</td></tr>
+<tr><td>Disturbance / noise</td><td>reduced (for noise entering the forward path)</td></tr>
+<tr><td>Stability</td><td>can improve or worsen — high gain may cause oscillation</td></tr>
+<tr><td>Non-linearity, distortion</td><td>reduced</td></tr></table>
+<p class="rem"><b>Remember:</b> <b>positive</b> feedback increases gain, G/(1 − GH), and tends to instability — used in oscillators and Schmitt triggers, not in control loops.</p>
+
+<h2>1.5 Sensitivity</h2>
+<p>Sensitivity = % change in T for a 1 % change in a parameter.</p>
+<div class="box f"><b class="tag">Formula · sensitivity</b><div class="eq">S<sub>G</sub><sup>T</sup> = (∂T/T)/(∂G/G) = (G/T)(∂T/∂G)</div><div class="eq">open loop: S<sub>G</sub><sup>T</sup> = 1</div><div class="eq">closed loop: S<sub>G</sub><sup>T</sup> = 1/(1 + GH) &nbsp;&nbsp; S<sub>H</sub><sup>T</sup> = −GH/(1 + GH) ≈ −1</div></div>
+<div class="box star"><b class="tag">★ Key idea</b>Feedback makes the system almost <mark>insensitive to the forward path G</mark>, but <b>fully sensitive to the feedback path H</b>. So the sensor (H) must be accurate and stable.</div>
+
+<h2>1.6 Transfer function</h2>
+<p>TF = Laplace of output / Laplace of input, with <mark class="g">all initial conditions zero</mark>. TF = Laplace transform of the <b>impulse response</b>.</p>
+<div class="box f"><b class="tag">Formula · pole–zero form</b><div class="eq">G(s) = K (s − z<sub>1</sub>)(s − z<sub>2</sub>)… / [(s − p<sub>1</sub>)(s − p<sub>2</sub>)…]</div></div>
+<ul><li><b>Zeros</b>: values of s that make G(s) = 0 (shown ○). <b>Poles</b>: values that make G(s) = ∞ (shown ×).</li>
+<li><b>Order</b> = highest power of s in the denominator (number of poles). <b>Type</b> = number of poles at the origin (in the open-loop TF).</li>
+<li>Characteristic equation: denominator of the CLTF = 0 → its roots are the <b>closed-loop poles</b>.</li>
+<li>Proper TF: poles ≥ zeros; strictly proper: poles > zeros; improper: zeros > poles (not physically realisable).</li>
+<li>Complex poles / zeros always appear in <b>conjugate pairs</b>. If P > Z, (P − Z) zeros lie at infinity.</li></ul>
+<table class="keep t"><tr><th>TF approach (classical)</th><th>State-variable approach (modern)</th></tr>
+<tr><td>Only LTI systems</td><td>Linear, non-linear, time-varying</td></tr>
+<tr><td>Initial conditions ignored</td><td>Initial conditions included</td></tr>
+<tr><td>Mostly SISO</td><td>MIMO easily</td></tr>
+<tr><td>No internal-state information</td><td>Gives internal states</td></tr>
+<tr><td>Frequency domain, simple</td><td>Time domain, needs matrix computation</td></tr></table>
+<p class="rem"><b>Remember:</b> minimum-phase system — all poles <b>and zeros</b> in the left half s-plane. A zero (or pole) in the right half → non-minimum phase.</p>
+
+<h2>1.7 Electrical systems</h2>
+<table class="keep t"><tr><th>Element</th><th>v–i relation</th><th>Impedance Z(s)</th></tr>
+<tr><td>R</td><td>v = Ri</td><td>R</td></tr>
+<tr><td>L</td><td>v = L di/dt</td><td>sL</td></tr>
+<tr><td>C</td><td>v = (1/C)∫ i dt</td><td>1/sC</td></tr></table>
+<div class="fig" data-fig="rcnet"></div>
+<div class="box f"><b class="tag">Formula · standard networks</b><div class="eq">RC (output across C): V<sub>o</sub>/V<sub>i</sub> = 1/(1 + sRC) — low pass, lag</div><div class="eq">RC (output across R): V<sub>o</sub>/V<sub>i</sub> = sRC/(1 + sRC) — high pass, lead</div><div class="eq">RL (output across R): R/(R + sL) = 1/(1 + sL/R)</div><div class="eq">series RLC (output across C): 1/(LCs² + RCs + 1)</div></div>
+
+<h2>1.8 Mechanical systems</h2>
+<table class="keep t"><tr><th>Translational</th><th>Force equation</th><th>Rotational</th><th>Torque equation</th></tr>
+<tr><td>Mass M</td><td>F = M d²x/dt²</td><td>Inertia J</td><td>T = J d²θ/dt²</td></tr>
+<tr><td>Damper (friction) B</td><td>F = B dx/dt</td><td>Damper B</td><td>T = B dθ/dt</td></tr>
+<tr><td>Spring K</td><td>F = K x</td><td>Torsional spring K</td><td>T = K θ</td></tr></table>
+<div class="fig" data-fig="mbk"></div>
+<div class="box f"><b class="tag">Formula · mass–spring–damper</b><div class="eq">F = M ẍ + B ẋ + K x &nbsp;&nbsp;⇒&nbsp;&nbsp; X(s)/F(s) = 1/(Ms² + Bs + K)</div><div class="eq">ω<sub>n</sub> = √(K/M) &nbsp;&nbsp; ζ = B / (2√(KM))</div></div>
+
+<h2>1.9 Electrical analogies</h2>
+<table class="keep t"><tr><th>Mechanical (translational)</th><th>Rotational</th><th>Force–Voltage (loop)</th><th>Force–Current (node)</th></tr>
+<tr><td>Force F</td><td>Torque T</td><td><mark>Voltage V</mark></td><td><mark>Current I</mark></td></tr>
+<tr><td>Mass M</td><td>Inertia J</td><td>Inductance L</td><td>Capacitance C</td></tr>
+<tr><td>Friction B</td><td>Friction B</td><td>Resistance R</td><td>Conductance 1/R</td></tr>
+<tr><td>Spring K</td><td>Spring K</td><td>Elastance 1/C</td><td>Reciprocal inductance 1/L</td></tr>
+<tr><td>Displacement x</td><td>Angle θ</td><td>Charge q</td><td>Flux linkage ψ</td></tr>
+<tr><td>Velocity v</td><td>Angular velocity ω</td><td>Current i</td><td>Voltage v</td></tr></table>
+<p class="tip"><b>Exam tip:</b> force–voltage analogy is also called the <b>loop / mesh</b> (series) analogy; force–current is the <b>node / mobility</b> (parallel) analogy. In F–V, M ↔ L; in F–I, M ↔ C.</p>
+
+<h2>1.10 Gear train &amp; other models</h2>
+<div class="box f"><b class="tag">Formula · gear train (N = number of teeth)</b><div class="eq">θ<sub>1</sub>/θ<sub>2</sub> = ω<sub>1</sub>/ω<sub>2</sub> = N<sub>2</sub>/N<sub>1</sub> &nbsp;&nbsp; T<sub>1</sub>/T<sub>2</sub> = N<sub>1</sub>/N<sub>2</sub></div><div class="eq">referred to shaft 1: J<sub>eq</sub> = J<sub>1</sub> + (N<sub>1</sub>/N<sub>2</sub>)² J<sub>2</sub> &nbsp; (same for B and K)</div></div>
+<ul><li>Gears act like a <b>transformer</b> for mechanical systems: power is conserved (T<sub>1</sub>ω<sub>1</sub> = T<sub>2</sub>ω<sub>2</sub>).</li>
+<li><b>Armature-controlled DC motor</b>: θ(s)/V<sub>a</sub>(s) = K<sub>t</sub> / { s [(R<sub>a</sub> + sL<sub>a</sub>)(Js + B) + K<sub>t</sub>K<sub>b</sub>] } — type 1, back emf gives inherent feedback (closed loop).</li>
+<li><b>Field-controlled DC motor</b>: θ(s)/V<sub>f</sub>(s) = K<sub>t</sub> / [ s (R<sub>f</sub> + sL<sub>f</sub>)(Js + B) ] — open loop, used for small motors.</li></ul>
+
+<!-- ============================== CHAPTER 2 ============================== -->
+<section class="chap" data-head="2 · Block Diagram Reduction">
+  <div class="cn">2</div><h1>Block Diagram Reduction</h1>
+  <p class="lead">Blocks, summing points and take-off points — and the rules to shrink any diagram to one block.</p>
+  <div class="fig" data-fig="bdrules"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Elements of a block diagram</li><li>Series, parallel, feedback</li><li>Moving summing points</li><li>Moving take-off points</li><li>Reduction procedure</li><li>Multiple inputs</li></ol></div>
+  <p class="wt">★ Often asked: overall TF of a given block diagram, effect of moving a take-off point, disturbance input.</p>
+</section>
+
+<h2>2.1 Elements</h2>
+<ul><li><b>Block</b>: a box with the TF; output = TF × input. Signals flow in <b>one direction</b> (unilateral).</li>
+<li><b>Summing point</b> (circle with signs): adds / subtracts signals.</li>
+<li><b>Take-off (branch) point</b>: the same signal is sent to more than one place — the signal is <mark>not divided</mark>.</li></ul>
+
+<h2>2.2 The reduction rules</h2>
+<table class="keep t"><tr><th>Rule</th><th>Before</th><th>After</th></tr>
+<tr><td>1. Blocks in cascade</td><td>G<sub>1</sub> → G<sub>2</sub></td><td>G<sub>1</sub>G<sub>2</sub></td></tr>
+<tr><td>2. Blocks in parallel</td><td>G<sub>1</sub> and G<sub>2</sub> to one summer</td><td>G<sub>1</sub> ± G<sub>2</sub></td></tr>
+<tr><td>3. Feedback loop</td><td>G with feedback H</td><td>G/(1 ± GH)</td></tr>
+<tr><td>4. Summing point <b>ahead</b> of block (move before G)</td><td>G then summer (+X)</td><td>X passes through <b>1/G</b></td></tr>
+<tr><td>5. Summing point <b>behind</b> block (move after G)</td><td>summer then G</td><td>X passes through <b>G</b></td></tr>
+<tr><td>6. Take-off point <b>ahead</b> (move after G)</td><td>take-off before G</td><td>branch gets <b>1/G</b></td></tr>
+<tr><td>7. Take-off point <b>behind</b> (move before G)</td><td>take-off after G</td><td>branch gets <b>G</b></td></tr>
+<tr><td>8. Interchange summing points</td><td>two adjacent summers</td><td>order can be swapped</td></tr>
+<tr><td>9. Non-unity to unity feedback</td><td>G with H</td><td>1/H before a loop G·H with unity feedback</td></tr></table>
+<p class="trap"><b>× Trap:</b> a summing point and a take-off point <b>cannot be interchanged</b> directly. Adjacent summing points can be swapped; adjacent take-off points can be swapped.</p>
+<div class="box der"><b class="tag">Method · reduce a block diagram</b><ol><li>Combine all cascade blocks.</li><li>Combine all parallel blocks.</li><li>Remove the minor (inner) feedback loops.</li><li>Shift summing points left and take-off points right to separate interlocked loops.</li><li>Repeat until one block is left.</li></ol><div class="res">For several inputs: superposition — find C for each input with the others zero, then add.</div></div>
+<div class="box f"><b class="tag">Formula · disturbance D entering between G<sub>1</sub> and G<sub>2</sub></b><div class="eq">C = [G<sub>1</sub>G<sub>2</sub> R + G<sub>2</sub> D] / (1 + G<sub>1</sub>G<sub>2</sub>H)</div><div class="eq">large G<sub>1</sub>H ⇒ effect of D becomes very small (disturbance rejection)</div></div>
+
+<!-- ============================== CHAPTER 3 ============================== -->
+<section class="chap" data-head="3 · Signal Flow Graph">
+  <div class="cn">3</div><h1>Signal Flow Graph</h1>
+  <p class="lead">Nodes and branches instead of boxes — and Mason's gain formula to get the TF in one step.</p>
+  <div class="fig" data-fig="sfg"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Terms</li><li>Properties</li><li>Mason's gain formula</li><li>Block diagram → SFG</li><li>SFG vs block diagram</li></ol></div>
+  <p class="wt">★ Often asked: Mason's formula, number of loops / non-touching loops, Δ, forward path gains.</p>
+</section>
+
+<h2>3.1 Terms</h2>
+<table class="keep t"><tr><th>Term</th><th>Meaning</th></tr>
+<tr><td>Node</td><td>a point representing a variable (signal)</td></tr>
+<tr><td>Branch</td><td>directed line between nodes, with a gain (transmittance)</td></tr>
+<tr><td>Source (input) node</td><td>only outgoing branches</td></tr>
+<tr><td>Sink (output) node</td><td>only incoming branches</td></tr>
+<tr><td>Mixed node</td><td>both incoming and outgoing</td></tr>
+<tr><td>Forward path</td><td>path from input to output; no node is met twice</td></tr>
+<tr><td>Loop</td><td>path that starts and ends at the same node; no other node met twice</td></tr>
+<tr><td>Self loop</td><td>loop with a single branch on one node</td></tr>
+<tr><td>Non-touching loops</td><td>loops with no common node</td></tr>
+<tr><td>Path / loop gain</td><td>product of branch gains along it</td></tr></table>
+<ul><li>A node's value = sum of all incoming signals. An SFG applies only to <b>linear</b> systems.</li>
+<li>A mixed node can be made an output node by adding a branch of gain 1 going out of it. A node <b>cannot</b> be made an input node this way.</li>
+<li>For a given system the SFG is <b>not unique</b>.</li></ul>
+
+<h2>3.2 Mason's gain formula</h2>
+<div class="box f"><b class="tag">Formula · Mason</b><div class="eq">T = C/R = (1/Δ) Σ P<sub>k</sub> Δ<sub>k</sub></div><div class="eq">Δ = 1 − ΣL<sub>1</sub> + ΣL<sub>2</sub> − ΣL<sub>3</sub> + …</div></div>
+<ul><li>P<sub>k</sub> = gain of the k-th forward path.</li>
+<li>ΣL<sub>1</sub> = sum of all individual loop gains; ΣL<sub>2</sub> = sum of gain products of all pairs of <b>non-touching</b> loops; ΣL<sub>3</sub> = triples, and so on.</li>
+<li>Δ<sub>k</sub> = Δ of the part of the graph <b>not touching</b> the k-th forward path (remove the loops that touch it). If every loop touches path k, Δ<sub>k</sub> = 1.</li></ul>
+<div class="box star"><b class="tag">★ Quick checks</b>Single loop G with feedback −H: P<sub>1</sub> = G, L = −GH, Δ = 1 + GH → T = G/(1 + GH). Δ is the <mark>same for all forward paths</mark>; it is the characteristic equation (Δ = 0).</div>
+<p class="tip"><b>Exam tip:</b> to convert a block diagram to an SFG — every summing point and take-off point becomes a node; every block becomes a branch; a subtraction becomes a branch gain with a minus sign.</p>
+<table class="keep t"><tr><th>Block diagram</th><th>Signal flow graph</th></tr>
+<tr><td>Blocks, summers, take-off points</td><td>Only nodes and branches</td></tr>
+<tr><td>Reduction step by step</td><td>Mason's formula — direct answer</td></tr>
+<tr><td>Can be used for non-linear blocks too</td><td>Linear systems only</td></tr>
+<tr><td>Time consuming for big systems</td><td>Faster for complex systems</td></tr></table>
+
+<!-- ============================== CHAPTER 4 ============================== -->
+<section class="chap" data-head="4 · Time Response">
+  <div class="cn">4</div><h1>Time Response</h1>
+  <p class="lead">How first- and second-order systems respond to test signals — damping, pole positions and the time-domain specifications.</p>
+  <div class="fig" data-fig="specs"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Test signals</li><li>Transient &amp; steady state</li><li>First-order system</li><li>Second-order system</li><li>Damping cases</li><li>Poles &amp; response</li><li>Time specifications</li><li>Effect of adding poles / zeros</li><li>Dominant poles</li></ol></div>
+  <p class="wt">★ Often asked: ζ and ω<sub>n</sub> from the characteristic equation, peak overshoot, settling time, peak time, damping cases from pole positions, τ of first order.</p>
+</section>
+
+<h2>4.1 Standard test signals</h2>
+<div class="fig" data-fig="testsig"></div>
+<table class="keep t"><tr><th>Signal</th><th>r(t)</th><th>R(s)</th><th>Tests</th></tr>
+<tr><td>Impulse</td><td>δ(t)</td><td>1</td><td>natural response; impulse response = L<sup>−1</sup>[TF]</td></tr>
+<tr><td>Step</td><td>A u(t)</td><td>A/s</td><td>sudden change (most used)</td></tr>
+<tr><td>Ramp (velocity)</td><td>A t</td><td>A/s²</td><td>constant-velocity input</td></tr>
+<tr><td>Parabolic (acceleration)</td><td>A t²/2</td><td>A/s³</td><td>constant-acceleration input</td></tr>
+<tr><td>Sinusoid</td><td>A sin ωt</td><td>Aω/(s² + ω²)</td><td>frequency response</td></tr></table>
+<p class="rem"><b>Remember:</b> derivative of parabolic = ramp; derivative of ramp = step; derivative of step = impulse. The response follows the same rule (for LTI systems).</p>
+<p>Total response = <b>transient</b> part (dies out; decided by poles) + <b>steady-state</b> part (remains as t → ∞).</p>
+
+<h2>4.2 First-order system</h2>
+<div class="box f"><b class="tag">Formula · C/R = 1/(1 + sT)</b><div class="eq">unit impulse: c(t) = (1/T) e<sup>−t/T</sup></div><div class="eq">unit step: c(t) = 1 − e<sup>−t/T</sup> &nbsp;&nbsp; (e<sub>ss</sub> = 0)</div><div class="eq">unit ramp: c(t) = t − T + T e<sup>−t/T</sup> &nbsp;&nbsp; (e<sub>ss</sub> = T)</div><div class="eq">pole at s = −1/T; bandwidth = 1/T rad/s</div></div>
+<div class="fig" data-fig="first"></div>
+<table class="keep t tt"><tr><th>t</th><th>T</th><th>2T</th><th>3T</th><th>4T</th><th>5T</th></tr>
+<tr><td>c(t) %</td><td><mark class="p">63.2</mark></td><td>86.5</td><td>95</td><td>98.2</td><td>99.3</td></tr></table>
+<ul><li>Time constant T = time to reach <b>63.2 %</b> of final value; initial slope = 1/T.</li>
+<li>Rise time (10–90 %) t<sub>r</sub> = 2.2T; settling time t<sub>s</sub> = 4T (2 %) or 3T (5 %). No overshoot ever.</li>
+<li>Smaller T → faster system, larger bandwidth.</li></ul>
+
+<h2>4.3 Second-order system</h2>
+<div class="box f"><b class="tag">Formula · standard form</b><div class="eq">C(s)/R(s) = ω<sub>n</sub>² / (s² + 2ζω<sub>n</sub>s + ω<sub>n</sub>²)</div><div class="eq">poles: s = −ζω<sub>n</sub> ± jω<sub>n</sub>√(1 − ζ²) = −σ ± jω<sub>d</sub></div><div class="eq">ω<sub>d</sub> = ω<sub>n</sub>√(1 − ζ²) &nbsp;&nbsp; σ = ζω<sub>n</sub> &nbsp;&nbsp; cos θ = ζ</div></div>
+<ul><li>ω<sub>n</sub> = natural (undamped) frequency; ζ = damping ratio = actual damping / critical damping; σ = ζω<sub>n</sub> = damping factor (1/σ = time constant of the envelope); ω<sub>d</sub> = damped frequency.</li>
+<li>Unity feedback with G = ω<sub>n</sub>²/[s(s + 2ζω<sub>n</sub>)] gives this CLTF. Compare coefficients to read ω<sub>n</sub>² and 2ζω<sub>n</sub>.</li></ul>
+<div class="fig" data-fig="damping"></div>
+<table class="keep t"><tr><th>ζ</th><th>Case</th><th>Poles</th><th>Step response</th></tr>
+<tr><td>ζ = 0</td><td>Undamped</td><td>±jω<sub>n</sub> (on jω axis)</td><td>sustained oscillation 1 − cos ω<sub>n</sub>t</td></tr>
+<tr><td>0 &lt; ζ &lt; 1</td><td><mark>Underdamped</mark></td><td>complex conjugate, LHP</td><td>decaying oscillation, overshoot</td></tr>
+<tr><td>ζ = 1</td><td>Critically damped</td><td>real, equal (−ω<sub>n</sub>, −ω<sub>n</sub>)</td><td>fastest without overshoot</td></tr>
+<tr><td>ζ > 1</td><td>Overdamped</td><td>real, unequal, LHP</td><td>slow, no overshoot</td></tr>
+<tr><td>ζ &lt; 0</td><td>Negative damping</td><td>RHP</td><td>growing — unstable</td></tr></table>
+<div class="box f"><b class="tag">Formula · underdamped unit-step response</b><div class="eq">c(t) = 1 − [e<sup>−ζω<sub>n</sub>t</sup> / √(1 − ζ²)] sin(ω<sub>d</sub>t + θ), &nbsp; θ = cos<sup>−1</sup>ζ</div><div class="eq">critically damped: c(t) = 1 − e<sup>−ω<sub>n</sub>t</sup>(1 + ω<sub>n</sub>t)</div></div>
+<div class="fig" data-fig="splane"></div>
+<ul><li>Poles moving <b>left</b> (larger σ) → faster decay. Poles moving <b>away from the real axis</b> (larger ω<sub>d</sub>) → faster oscillation.</li>
+<li>On a radial line from the origin, ζ is <b>constant</b> (cos θ = ζ) → same % overshoot. On a circle about the origin, ω<sub>n</sub> is constant.</li>
+<li>Vertical line → constant σ → same settling time. Horizontal line → constant ω<sub>d</sub> → same peak time.</li></ul>
+
+<h2>4.4 Time-domain specifications (underdamped, unit step)</h2>
+<div class="box star"><b class="tag">★ Must memorise</b><div class="eq">delay time t<sub>d</sub> ≈ (1 + 0.7ζ)/ω<sub>n</sub> &nbsp;(to 50 %)</div><div class="eq">rise time t<sub>r</sub> = (π − θ)/ω<sub>d</sub>, θ = cos<sup>−1</sup>ζ &nbsp;(0 → 100 %)</div><div class="eq">peak time t<sub>p</sub> = π/ω<sub>d</sub></div><div class="eq">peak overshoot M<sub>p</sub> = e<sup>−πζ/√(1−ζ²)</sup> × 100 %</div><div class="eq">settling time t<sub>s</sub> = 4/ζω<sub>n</sub> (2 %) &nbsp;&nbsp; 3/ζω<sub>n</sub> (5 %)</div><div class="eq">period of oscillation = 2π/ω<sub>d</sub>; number of oscillations to settle = t<sub>s</sub>ω<sub>d</sub>/2π</div></div>
+<table class="keep t tt"><tr><th>ζ</th><th>0</th><th>0.2</th><th>0.4</th><th>0.5</th><th>0.6</th><th>0.707</th><th>0.8</th><th>1</th></tr>
+<tr><td>M<sub>p</sub> %</td><td>100</td><td>52.7</td><td>25.4</td><td><mark class="p">16.3</mark></td><td>9.5</td><td><mark class="p">4.3</mark></td><td>1.5</td><td>0</td></tr></table>
+<ul><li>M<sub>p</sub> depends <b>only on ζ</b>. t<sub>p</sub>, t<sub>r</sub>, t<sub>s</sub> depend on both ζ and ω<sub>n</sub>.</li>
+<li>Increasing ζ: M<sub>p</sub> ↓, t<sub>r</sub> ↑, t<sub>p</sub> ↑. Increasing ω<sub>n</sub> (same ζ): all times ↓, M<sub>p</sub> same.</li>
+<li>Practical design: <mark>0.4 &lt; ζ &lt; 0.8</mark> (good speed with small overshoot). ζ = 0.707 is a common compromise.</li>
+<li>For a unity-feedback type-1 system, increasing gain K → ω<sub>n</sub> ↑, ζ ↓ → more overshoot.</li></ul>
+<p class="trap"><b>× Trap:</b> rise time is 0 → 100 % for underdamped systems but 10 → 90 % for overdamped and first-order systems. Steady-state value of c(t) may not be 1 if the DC gain of the TF is not 1 — find it with the final value theorem first.</p>
+
+<h2>4.5 Adding poles and zeros, dominant poles</h2>
+<ul><li><b>Adding a LHP zero</b> to the forward path: response becomes <b>faster</b>, rise time ↓, but overshoot ↑ (derivative-like action).</li>
+<li><b>Adding a LHP pole</b>: response becomes <b>slower</b>, rise time ↑, overshoot ↑ for closed loop, stability margin ↓.</li>
+<li>A RHP zero (non-minimum phase) gives an initial <b>undershoot</b> (response first goes the wrong way).</li>
+<li><b>Dominant poles</b>: closed-loop poles nearest the jω axis decide the response. Other poles can be neglected if they are ≥ <mark class="p">5 times</mark> farther from the jω axis (their transient dies quickly). Keep the DC gain the same when neglecting a pole.</li></ul>
+
+<!-- ============================== CHAPTER 5 ============================== -->
+<section class="chap" data-head="5 · Steady-State Error">
+  <div class="cn">5</div><h1>Steady-State Error</h1>
+  <p class="lead">How much error is left after the transient dies — system type, error constants and the big table.</p>
+  <div class="fig" data-fig="esserr"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Error formula</li><li>Type of a system</li><li>K<sub>p</sub>, K<sub>v</sub>, K<sub>a</sub></li><li>Error table</li><li>Non-unity feedback</li><li>Generalised error series</li></ol></div>
+  <p class="wt">★ Often asked: e<sub>ss</sub> for step / ramp / parabolic inputs, type and error constants, effect of adding an integrator.</p>
+</section>
+
+<h2>5.1 Error and system type</h2>
+<div class="box f"><b class="tag">Formula · unity feedback</b><div class="eq">E(s) = R(s) / [1 + G(s)] &nbsp;&nbsp; e<sub>ss</sub> = lim<sub>s→0</sub> s R(s) / [1 + G(s)]</div><div class="eq">non-unity: E(s) = R(s)/(1 + GH) (actuating error); use FVT only if the closed loop is stable</div></div>
+<p>Write G(s)H(s) = K(1 + sT<sub>a</sub>)(1 + sT<sub>b</sub>)… / [ s<sup>N</sup> (1 + sT<sub>1</sub>)(1 + sT<sub>2</sub>)… ]. <b>N = type</b> of the system (number of integrators / poles at origin in the open loop).</p>
+<div class="box f"><b class="tag">Formula · static error constants</b><div class="eq">position K<sub>p</sub> = lim<sub>s→0</sub> GH &nbsp;&nbsp; e<sub>ss</sub>(step A) = A/(1 + K<sub>p</sub>)</div><div class="eq">velocity K<sub>v</sub> = lim<sub>s→0</sub> s GH &nbsp;&nbsp; e<sub>ss</sub>(ramp A) = A/K<sub>v</sub></div><div class="eq">acceleration K<sub>a</sub> = lim<sub>s→0</sub> s² GH &nbsp;&nbsp; e<sub>ss</sub>(parabola A) = A/K<sub>a</sub></div></div>
+
+<h2>5.2 The error table</h2>
+<div class="box star"><b class="tag">★ The most-asked table</b><table class="keep t"><tr><th>Type</th><th>K<sub>p</sub></th><th>K<sub>v</sub></th><th>K<sub>a</sub></th><th>Step</th><th>Ramp</th><th>Parabolic</th></tr>
+<tr><td>0</td><td>K</td><td>0</td><td>0</td><td>A/(1 + K)</td><td>∞</td><td>∞</td></tr>
+<tr><td>1</td><td>∞</td><td>K</td><td>0</td><td><mark>0</mark></td><td>A/K</td><td>∞</td></tr>
+<tr><td>2</td><td>∞</td><td>∞</td><td>K</td><td>0</td><td>0</td><td>A/K</td></tr>
+<tr><td>3</td><td>∞</td><td>∞</td><td>∞</td><td>0</td><td>0</td><td>0</td></tr></table></div>
+<ul><li>Higher type → better steady-state accuracy, but <b>poorer relative stability</b> (each integrator adds −90° phase).</li>
+<li>Increasing gain K reduces finite e<sub>ss</sub> but makes the system more oscillatory.</li>
+<li>Error constants apply only to the three standard inputs. For r = a + bt + ct²/2, add the errors (superposition).</li>
+<li>Steady-state error depends only on the <b>type</b>, the open-loop <b>gain</b> (error constant) and the <b>input</b>. Transient specs depend on the closed-loop poles.</li></ul>
+<p class="trap"><b>× Trap:</b> "type" is counted on the <b>open-loop</b> TF G(s)H(s), "order" on the closed-loop characteristic equation. For a type-0 system with a step input, e<sub>ss</sub> is never zero.</p>
+<h3>Generalised (dynamic) error coefficients</h3>
+<p>e<sub>ss</sub>(t) = C<sub>0</sub>r(t) + C<sub>1</sub>ṙ(t) + (C<sub>2</sub>/2!) r̈(t) + … where C<sub>0</sub>, C<sub>1</sub>, C<sub>2</sub> come from expanding E(s)/R(s) = 1/(1 + G) as a power series in s. Use it when the input is any time function (e.g. a sinusoid or polynomial); it gives the error as a <b>function of time</b>.</p>
+<p class="rem"><b>Remember:</b> static constants give a single number; dynamic coefficients give how the error varies with time. C<sub>0</sub> = 1/(1 + K<sub>p</sub>), C<sub>1</sub> = 1/K<sub>v</sub>, C<sub>2</sub> = 1/K<sub>a</sub>.</p>
+
+<!-- ============================== CHAPTER 6 ============================== -->
+<section class="chap" data-head="6 · Stability &amp; Routh–Hurwitz">
+  <div class="cn">6</div><h1>Stability &amp; Routh–Hurwitz</h1>
+  <p class="lead">Where the closed-loop poles sit decides stability — and Routh's array tells you without solving the equation.</p>
+  <div class="fig" data-fig="stabzones"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>BIBO stability</li><li>Pole location &amp; stability</li><li>Absolute, relative, conditional</li><li>Hurwitz criterion</li><li>Routh array</li><li>Special cases</li><li>Range of K</li><li>Relative stability by shifting axis</li></ol></div>
+  <p class="wt">★ Often asked: number of RHP roots, range of K for stability, K for sustained oscillation and its frequency, row of zeros, necessary conditions.</p>
+</section>
+
+<h2>6.1 What is stability?</h2>
+<ul><li><b>BIBO stable</b>: every bounded input gives a bounded output. Equivalently the impulse response is absolutely integrable, ∫|h(t)| dt &lt; ∞, and it decays to zero.</li>
+<li><b>Absolute stability</b>: is it stable or not (yes / no). <b>Relative stability</b>: <b>how</b> stable — measured by gain margin, phase margin, or how far the poles are from the jω axis.</li>
+<li><b>Conditionally stable</b>: stable only for a range of gain (unstable both for too low and too high K).</li></ul>
+<table class="keep t"><tr><th>Closed-loop poles</th><th>Impulse response</th><th>System</th></tr>
+<tr><td>All in the left half (LHP)</td><td>decays to 0</td><td><mark>Stable</mark></td></tr>
+<tr><td>Any pole in the right half (RHP)</td><td>grows</td><td>Unstable</td></tr>
+<tr><td>Simple (non-repeated) poles on jω axis, rest LHP</td><td>constant / sustained oscillation</td><td>Marginally stable (BIBO unstable)</td></tr>
+<tr><td>Repeated poles on jω axis (or repeated at origin)</td><td>grows (t sin ωt, t)</td><td>Unstable</td></tr></table>
+<p class="rem"><b>Remember:</b> stability is a property of the system only (closed-loop poles) — it does not depend on the input. Zeros do not affect stability.</p>
+
+<h2>6.2 Hurwitz criterion</h2>
+<p>For a<sub>0</sub>s<sup>n</sup> + a<sub>1</sub>s<sup>n−1</sup> + … + a<sub>n</sub> = 0:</p>
+<ul><li><b>Necessary</b> (not sufficient) conditions: all coefficients present (none missing) and of the <mark>same sign</mark>. If any coefficient is zero or negative → not stable (for n ≥ 1).</li>
+<li><b>Hurwitz</b>: all the leading principal minors (Hurwitz determinants Δ<sub>1</sub>, Δ<sub>2</sub>, …, Δ<sub>n</sub>) must be positive. Δ<sub>1</sub> = a<sub>1</sub>, Δ<sub>2</sub> = a<sub>1</sub>a<sub>2</sub> − a<sub>0</sub>a<sub>3</sub>, …</li></ul>
+<p class="tip"><b>Exam tip:</b> for first and second order, "all coefficients positive" is also <b>sufficient</b>. For third order a<sub>0</sub>s³ + a<sub>1</sub>s² + a<sub>2</sub>s + a<sub>3</sub>: stable ⇔ all positive and <mark>a<sub>1</sub>a<sub>2</sub> > a<sub>0</sub>a<sub>3</sub></mark>.</p>
+
+<h2>6.3 Routh array</h2>
+<div class="fig" data-fig="routh"></div>
+<div class="box der"><b class="tag">Method · build the array</b><ol><li>Row s<sup>n</sup>: a<sub>0</sub>, a<sub>2</sub>, a<sub>4</sub>…; row s<sup>n−1</sup>: a<sub>1</sub>, a<sub>3</sub>, a<sub>5</sub>…</li><li>Each new element: b<sub>1</sub> = (a<sub>1</sub>a<sub>2</sub> − a<sub>0</sub>a<sub>3</sub>)/a<sub>1</sub>, b<sub>2</sub> = (a<sub>1</sub>a<sub>4</sub> − a<sub>0</sub>a<sub>5</sub>)/a<sub>1</sub> … (cross-multiply, divide by the pivot).</li><li>Continue down to the s<sup>0</sup> row. A whole row may be multiplied by a positive number to simplify.</li></ol><div class="res">Number of sign changes in the first column = number of roots in the RHP. No sign change ⇒ stable.</div></div>
+
+<h2>6.4 Special cases</h2>
+<table class="keep t"><tr><th>Case</th><th>What to do</th><th>Meaning</th></tr>
+<tr><td>1. First element of a row is zero (rest not all zero)</td><td>Replace 0 by small <b>ε > 0</b> and continue; let ε → 0. (Or substitute s = 1/z.)</td><td>A sign change ⇒ unstable</td></tr>
+<tr><td>2. Entire row of zeros</td><td>Form the <b>auxiliary equation</b> A(s) from the row above; replace the zero row by the coefficients of dA/ds</td><td>Roots symmetric about the origin: ±σ, ±jω or quadrantal pairs</td></tr></table>
+<div class="box star"><b class="tag">★ Row of zeros</b><ul><li>Auxiliary equation is always of <b>even</b> order; its roots are also roots of the characteristic equation.</li><li>If no sign change and a zero row → roots on the jω axis → <mark>marginally stable</mark>, sustained oscillations at ω given by A(s) = 0.</li><li><b>K<sub>marginal</sub></b>: the K that makes a row zero (usually the s<sup>1</sup> row). Frequency of oscillation from the s<sup>2</sup> row: A(s) = b s² + K = 0 → ω = √(K/b).</li></ul></div>
+<ul><li>Sign changes below the zero row count RHP roots; the rest of the auxiliary roots lie on the jω axis.</li>
+<li><b>Relative stability</b> by Routh: substitute s = z − σ to shift the axis to −σ, then apply Routh; sign changes = roots to the right of s = −σ.</li></ul>
+<table class="keep t"><tr><th>Advantages of Routh</th><th>Limitations</th></tr>
+<tr><td>No need to solve for roots</td><td>Only for polynomials with real coefficients</td></tr>
+<tr><td>Gives the number of RHP roots</td><td>Does not give exact root locations</td></tr>
+<tr><td>Gives range of K and frequency of oscillation</td><td>Little information on relative stability</td></tr>
+<tr><td>Fast</td><td>Not valid for transport lag e<sup>−sT</sup> (exponential terms)</td></tr></table>
+
+<!-- ============================== CHAPTER 7 ============================== -->
+<section class="chap" data-head="7 · Root Locus">
+  <div class="cn">7</div><h1>Root Locus</h1>
+  <p class="lead">The path of the closed-loop poles as gain K goes from 0 to ∞ — drawn quickly with a handful of rules.</p>
+  <div class="fig" data-fig="rlocus"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Angle &amp; magnitude criteria</li><li>Construction rules</li><li>Asymptotes &amp; centroid</li><li>Break-away / break-in</li><li>jω-axis crossing</li><li>Angles of departure &amp; arrival</li><li>Effect of adding poles &amp; zeros</li><li>Typical shapes</li></ol></div>
+  <p class="wt">★ Often asked: number of branches, asymptote angles, centroid, breakaway point, real-axis segments, effect of adding a pole or zero.</p>
+</section>
+
+<h2>7.1 The two criteria</h2>
+<p>Characteristic equation 1 + KG(s)H(s) = 0 ⇒ K G(s)H(s) = −1.</p>
+<div class="box f"><b class="tag">Formula · criteria</b><div class="eq">angle criterion: ∠G(s)H(s) = ±(2q + 1)180° &nbsp;(decides whether s lies on the locus)</div><div class="eq">magnitude criterion: |K G(s)H(s)| = 1 &nbsp;⇒&nbsp; K = Π(distances to poles) / Π(distances to zeros)</div></div>
+
+<h2>7.2 Construction rules</h2>
+<ol class="steps"><li><b>Symmetry</b>: the locus is symmetric about the real axis.</li>
+<li><b>Branches</b>: number of branches N = P if P ≥ Z (P = open-loop poles, Z = zeros).</li>
+<li><b>Start &amp; end</b>: branches <mark>start at the open-loop poles</mark> (K = 0) and <mark>end at the zeros</mark> (K = ∞); P − Z branches go to infinity.</li>
+<li><b>Real axis</b>: a point on the real axis is on the locus if the number of poles + zeros to its <b>right</b> is <b>odd</b>.</li>
+<li><b>Asymptotes</b>: P − Z of them (formula below).</li><li><b>Break-away / break-in points</b>: solve <mark>dK/ds = 0</mark> (write K = −1/GH); keep only roots that lie on the locus. Break-away lies between two adjacent poles on a locus segment; break-in between two zeros. Branches leave / meet at ±90° (for two branches; 180°/r for r branches).</li>
+<li><b>jω-axis crossing</b>: from Routh — K<sub>marginal</sub> from the zero row, ω from the auxiliary equation (or put s = jω in the char. equation and equate real and imaginary parts to zero).</li>
+<li><b>Angle of departure</b> from a complex pole: φ<sub>d</sub> = 180° − (Σ angles from other poles) + (Σ angles from zeros). <b>Angle of arrival</b> at a complex zero: φ<sub>a</sub> = 180° − (Σ angles from other zeros) + (Σ angles from poles).</li>
+<li><b>Gain at a point</b>: magnitude criterion.</li></ol>
+<div class="box f"><b class="tag">Formula · asymptotes</b><div class="eq">angle θ<sub>q</sub> = (2q + 1)180° / (P − Z), &nbsp; q = 0, 1, … , P − Z − 1</div><div class="eq">centroid σ<sub>A</sub> = [Σ real parts of poles − Σ real parts of zeros] / (P − Z)</div></div>
+<table class="keep t tt"><tr><th>P − Z</th><th>1</th><th>2</th><th>3</th><th>4</th></tr>
+<tr><td>Asymptote angles</td><td>180°</td><td>±90°</td><td>±60°, 180°</td><td>±45°, ±135°</td></tr></table>
+
+<p class="rem"><b>Remember:</b> if P − Z ≥ 2, the sum of the closed-loop poles is constant (= sum of open-loop poles): as some branches move left, others move right.</p>
+
+<h2>7.3 Typical root loci</h2>
+<div class="fig" data-fig="rltypes"></div>
+<ul><li>K/[s(s + a)]: break-away at −a/2, asymptotes ±90° — stable for all K > 0 (but more oscillatory as K rises).</li>
+<li>K/[s(s + a)(s + b)]: three asymptotes ±60°, 180° — crosses the jω axis → <b>unstable</b> beyond K<sub>marginal</sub>.</li>
+<li>Adding a zero pulls the locus to the left; locus becomes a circle around the zero for K(s + z)/[s(s + p)] with z > p.</li></ul>
+
+<h2>7.4 Effect of adding poles and zeros</h2>
+<table class="keep t"><tr><th>Add to open loop</th><th>Effect on root locus</th><th>Effect on system</th></tr>
+<tr><td>A <b>pole</b> (LHP)</td><td>locus shifts to the <mark>right</mark> (towards jω axis); more asymptotes</td><td>less stable, slower, more overshoot</td></tr>
+<tr><td>A <b>zero</b> (LHP)</td><td>locus shifts to the <mark>left</mark></td><td>more stable, faster, less settling time</td></tr>
+<tr><td>Pole at origin (integrator)</td><td>strong shift right</td><td>e<sub>ss</sub> improves, stability worsens</td></tr></table>
+<ul><li><b>Root contour</b>: locus when a parameter other than K varies. <b>Complementary root locus</b>: K from 0 to −∞ (positive feedback); real-axis segments with an <b>even</b> count to the right, asymptotes at q·360°/(P − Z).</li>
+<li>Root locus works with the <b>open-loop</b> poles &amp; zeros but shows the <b>closed-loop</b> poles.</li></ul>
+
+<!-- ============================== CHAPTER 8 ============================== -->
+<section class="chap" data-head="8 · Frequency Response">
+  <div class="cn">8</div><h1>Frequency Response</h1>
+  <p class="lead">Steady-state response to sinusoids: resonant peak, bandwidth and how they link to time-domain behaviour.</p>
+  <div class="fig" data-fig="mrfig"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Why frequency response</li><li>Sinusoidal TF</li><li>Specifications</li><li>M<sub>r</sub>, ω<sub>r</sub>, bandwidth</li><li>Time ↔ frequency correlation</li><li>Plots used</li></ol></div>
+  <p class="wt">★ Often asked: M<sub>r</sub> and ω<sub>r</sub> formulas, no resonance for ζ > 0.707, bandwidth vs speed, PM ≈ 100ζ.</p>
+</section>
+
+<h2>8.1 Basics</h2>
+<p>An LTI system driven by sin ωt gives (in steady state) a sinusoid of the <b>same frequency</b>, with magnitude scaled by |G(jω)| and phase shifted by ∠G(jω). Put <b>s = jω</b> in the TF.</p>
+<table class="keep t"><tr><th>Advantages</th><th>Disadvantages</th></tr>
+<tr><td>Easy to measure experimentally (signal generator + meter)</td><td>Indirect link to time response (except 2nd order)</td></tr>
+<tr><td>No need to know the TF; system can be identified from the plot</td><td>Slow for very low-frequency (large time constant) systems</td></tr>
+<tr><td>Handles transport lag (dead time) easily</td><td>Not convenient for non-linear systems</td></tr>
+<tr><td>Stability (Nyquist) from open-loop data</td><td>Plotting is time-consuming without computers</td></tr>
+<tr><td>Design for noise rejection, bandwidth</td><td></td></tr></table>
+
+<h2>8.2 Frequency-domain specifications</h2>
+<ul><li><b>Resonant peak M<sub>r</sub></b>: maximum value of |T(jω)| — measures relative stability (larger M<sub>r</sub> → larger overshoot). Good design: 1.1 &lt; M<sub>r</sub> &lt; 1.5.</li>
+<li><b>Resonant frequency ω<sub>r</sub></b>: frequency at which M<sub>r</sub> occurs.</li>
+<li><b>Bandwidth ω<sub>b</sub></b>: range where |T| ≥ 0.707 of its zero-frequency value (−3 dB). Larger BW → <mark>faster</mark> response (smaller rise time) but more noise.</li>
+<li><b>Cut-off rate</b>: slope of the magnitude curve near ω<sub>b</sub> — ability to separate signal from noise.</li>
+<li><b>Gain margin, phase margin</b> (chapter 10).</li></ul>
+<div class="box star"><b class="tag">★ Second-order formulas</b><div class="eq">M<sub>r</sub> = 1 / (2ζ√(1 − ζ²)) &nbsp;&nbsp; ω<sub>r</sub> = ω<sub>n</sub>√(1 − 2ζ²) &nbsp;&nbsp; (valid for ζ ≤ 0.707)</div><div class="eq">ω<sub>b</sub> = ω<sub>n</sub> √[1 − 2ζ² + √(4ζ⁴ − 4ζ² + 2)]</div><div class="eq">ζ > 0.707 ⇒ no resonant peak (M<sub>r</sub> = 1 at ω = 0); ζ = 0 ⇒ M<sub>r</sub> = ∞</div><div class="eq">ω<sub>r</sub> &lt; ω<sub>d</sub> &lt; ω<sub>n</sub> (for 0 &lt; ζ &lt; 0.707)</div></div>
+
+<h2>8.3 Time ↔ frequency correlation</h2>
+<table class="keep t"><tr><th>Time domain</th><th>Frequency domain</th></tr>
+<tr><td>Peak overshoot M<sub>p</sub> ↑</td><td>Resonant peak M<sub>r</sub> ↑ (both depend only on ζ)</td></tr>
+<tr><td>Rise time t<sub>r</sub> ↓ (faster)</td><td>Bandwidth ω<sub>b</sub> ↑ — t<sub>r</sub> ∝ 1/ω<sub>b</sub></td></tr>
+<tr><td>ζ ↑</td><td>Phase margin ↑ — <mark>PM ≈ 100ζ</mark> degrees (ζ &lt; 0.7)</td></tr>
+<tr><td>Settling time t<sub>s</sub> = 4/ζω<sub>n</sub></td><td>ω<sub>gc</sub> and PM together</td></tr>
+<tr><td>Steady-state error</td><td>Low-frequency gain (initial slope of Bode)</td></tr></table>
+<div class="box f"><b class="tag">Formula · phase margin of standard 2nd order (unity feedback)</b><div class="eq">PM = tan<sup>−1</sup> [ 2ζ / √(√(1 + 4ζ⁴) − 2ζ²) ]</div><div class="eq">ω<sub>gc</sub> = ω<sub>n</sub> √(√(1 + 4ζ⁴) − 2ζ²)</div></div>
+<p class="rem"><b>Remember:</b> the frequency plots — <b>Bode</b> (magnitude &amp; phase vs log ω), <b>polar / Nyquist</b> (|G| and ∠G on one plane), <b>Nichols chart</b> (dB vs phase, with M and N circles to read closed-loop values from the open-loop plot).</p>
+<p class="tip"><b>Exam tip:</b> M-circles (constant closed-loop magnitude) and N-circles (constant closed-loop phase) are drawn on the G-plane; M = 1 is the straight line x = −½. The Nichols chart is the same idea on a dB–phase plane.</p>
+
+<!-- ============================== CHAPTER 9 ============================== -->
+<section class="chap" data-head="9 · Polar &amp; Nyquist Plots">
+  <div class="cn">9</div><h1>Polar &amp; Nyquist Plots</h1>
+  <p class="lead">Plot G(jω)H(jω) as ω goes 0 → ∞, then use the encirclements of −1 to judge closed-loop stability.</p>
+  <div class="fig" data-fig="polar"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Polar plot</li><li>Start &amp; end points by type</li><li>Standard shapes</li><li>Principle of argument</li><li>Nyquist contour</li><li>Nyquist criterion N = P − Z</li><li>GM &amp; PM on the polar plot</li></ol></div>
+  <p class="wt">★ Often asked: N = P − Z (or Z = P − N), number of encirclements of −1 + j0, start/end of polar plot, GM from the real-axis crossing.</p>
+</section>
+
+<h2>9.1 Polar plot</h2>
+<p>Locus of the tip of the vector G(jω)H(jω) as ω varies from 0 to ∞ — magnitude and phase on one plane.</p>
+<div class="box star"><b class="tag">★ Start and end points</b><table class="keep t"><tr><th>OLTF</th><th>at ω = 0</th><th>at ω = ∞</th></tr>
+<tr><td>Type 0 (no pole at 0)</td><td>finite K at 0°</td><td>0 at −90° × (P − Z)</td></tr>
+<tr><td>Type 1</td><td>∞ at −90°</td><td>0 at −90°(P − Z)</td></tr>
+<tr><td>Type 2</td><td>∞ at −180°</td><td>0 at −90°(P − Z)</td></tr>
+<tr><td>Type N</td><td>∞ at −90°N</td><td>0 at −90°(P − Z)</td></tr></table></div>
+<div class="fig" data-fig="polartypes"></div>
+<ul><li>Each pole adds a lag of up to −90° (from 0° at ω = 0 to −90° at ω = ∞); each zero adds a lead of up to +90°.</li>
+<li>Crossing of the <b>negative real axis</b> → phase −180° → <b>phase crossover frequency ω<sub>pc</sub></b>. Crossing of the unit circle → <b>gain crossover ω<sub>gc</sub></b>.</li></ul>
+<div class="box f"><b class="tag">Formula · margins from the polar plot</b><div class="eq">if the plot crosses the negative real axis at −a: GM = 1/a &nbsp; (GM in dB = 20 log(1/a))</div><div class="eq">PM = 180° + ∠GH at the point where |GH| = 1</div><div class="eq">a &lt; 1 ⇒ stable; a = 1 ⇒ marginal; a > 1 ⇒ unstable (minimum-phase)</div></div>
+
+<h2>9.2 Principle of argument &amp; Nyquist criterion</h2>
+<p>If a closed contour in the s-plane encloses Z zeros and P poles of F(s) (clockwise), the mapped contour in the F-plane encircles the origin <b>N = Z − P</b> times clockwise (or N = P − Z counter-clockwise).</p>
+<p>Take F(s) = 1 + G(s)H(s). Its zeros = closed-loop poles; its poles = open-loop poles. Encircling the origin of F is the same as encircling <mark>−1 + j0</mark> in the GH-plane.</p>
+<div class="fig" data-fig="nycontour"></div>
+<div class="box star"><b class="tag">★ Nyquist stability criterion</b><div class="eq">N = P − Z &nbsp;&nbsp; (N = counter-clockwise encirclements of −1 + j0)</div><ul><li>P = open-loop poles in the RHP (known from GH).</li><li>Z = closed-loop poles in the RHP. For stability <mark>Z = 0</mark> ⇒ N = P.</li><li>If the open loop is stable (P = 0): the closed loop is stable if the Nyquist plot does <b>not encircle</b> −1 + j0.</li><li>Clockwise encirclements count as negative N.</li></ul></div>
+<ul><li><b>Nyquist contour</b>: the whole right half of the s-plane — the jω axis from −j∞ to +j∞ plus a semicircle of infinite radius.</li>
+<li>Open-loop poles on the jω axis (e.g. at the origin): the contour is <b>indented</b> around them with a small semicircle of radius ε → 0, which maps into a large arc (radius ∞) — N poles at origin give N half-circles, clockwise, at infinity.</li>
+<li>The plot for −∞ &lt; ω &lt; 0 is the mirror image (about the real axis) of the plot for 0 &lt; ω &lt; ∞.</li></ul>
+<table class="keep t"><tr><th>Nyquist advantages</th><th>Notes</th></tr>
+<tr><td>Gives absolute and relative stability (GM, PM)</td><td>Uses only the open-loop frequency response</td></tr>
+<tr><td>Works for transport lag and for unstable open loop</td><td>Works for non-minimum phase systems (Bode does not)</td></tr>
+<tr><td>Can use experimental data</td><td>Needs careful counting of encirclements</td></tr></table>
+
+<!-- ============================== CHAPTER 10 ============================== -->
+<section class="chap" data-head="10 · Gain &amp; Phase Margins">
+  <div class="cn">10</div><h1>Gain &amp; Phase Margins</h1>
+  <p class="lead">How far the system is from instability — measured in dB and in degrees. Plus dead time and minimum phase.</p>
+  <div class="fig" data-fig="gmpm"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Gain crossover &amp; phase crossover</li><li>Gain margin</li><li>Phase margin</li><li>Stability from ω<sub>gc</sub>, ω<sub>pc</sub></li><li>Transport lag</li><li>Minimum, non-minimum, all-pass</li></ol></div>
+  <p class="wt">★ Often asked: GM and PM definitions and values, ω<sub>gc</sub> vs ω<sub>pc</sub> for stability, phase of e<sup>−sT</sup>, GM of first/second order systems is ∞.</p>
+</section>
+
+<h2>10.1 Definitions</h2>
+<div class="box f"><b class="tag">Formula · margins</b><div class="eq">gain crossover ω<sub>gc</sub>: |G(jω)H(jω)| = 1 (0 dB)</div><div class="eq">phase crossover ω<sub>pc</sub>: ∠G(jω)H(jω) = −180°</div><div class="eq">GM = 1/|GH(jω<sub>pc</sub>)| &nbsp;&nbsp; GM(dB) = −20 log |GH(jω<sub>pc</sub>)|</div><div class="eq">PM = 180° + ∠GH(jω<sub>gc</sub>)</div></div>
+<ul><li><b>GM</b>: how much the gain can be increased (in dB) before the system becomes unstable.</li>
+<li><b>PM</b>: how much extra phase lag can be added at ω<sub>gc</sub> before instability.</li>
+<li>Good design: <mark>GM ≥ 6 dB</mark> (often 6–10 dB), <mark>PM ≈ 30°–60°</mark> (45° typical).</li></ul>
+<div class="box star"><b class="tag">★ Stability from crossovers (minimum-phase systems)</b><table class="keep t"><tr><th>Condition</th><th>GM, PM</th><th>Closed loop</th></tr>
+<tr><td>ω<sub>gc</sub> &lt; ω<sub>pc</sub></td><td>both positive</td><td><mark>Stable</mark></td></tr>
+<tr><td>ω<sub>gc</sub> = ω<sub>pc</sub></td><td>both zero</td><td>Marginally stable</td></tr>
+<tr><td>ω<sub>gc</sub> > ω<sub>pc</sub></td><td>both negative</td><td>Unstable</td></tr></table></div>
+<ul><li>First-order and second-order systems (no dead time) never reach −180° at finite ω → <b>GM = ∞</b>; they are stable for all positive K.</li>
+<li>Type-1 third order K/[s(s + a)(s + b)]: ω<sub>pc</sub> = √(ab); K<sub>marginal</sub> = ab(a + b). Phase crossover is independent of K; gain crossover moves right as K rises.</li>
+<li>Increasing K: GM and PM both <b>decrease</b>. A gain change shifts the Bode magnitude plot up/down; the phase plot does not change.</li></ul>
+
+<h2>10.2 Transport lag (dead time)</h2>
+<div class="box f"><b class="tag">Formula · e<sup>−sT</sup></b><div class="eq">|e<sup>−jωT</sup>| = 1 (0 dB) &nbsp;&nbsp; ∠e<sup>−jωT</sup> = −ωT rad = −57.3 ωT degrees</div><div class="eq">Padé approximation: e<sup>−sT</sup> ≈ (1 − sT/2)/(1 + sT/2)</div></div>
+<ul><li>Dead time adds phase lag that grows with frequency but does <b>not</b> change the magnitude ⇒ reduces PM and GM ⇒ <mark>destabilising</mark>.</li>
+<li>Typical in process control (conveyors, pipes, chemical plants). Routh cannot be used directly (not a polynomial).</li></ul>
+
+<h2>10.3 Minimum phase, non-minimum phase, all-pass</h2>
+<table class="keep t"><tr><th>Type</th><th>Poles &amp; zeros</th><th>Property</th></tr>
+<tr><td>Minimum phase</td><td>all poles and zeros in LHP</td><td>least phase change for a given magnitude; magnitude decides phase uniquely (Bode works)</td></tr>
+<tr><td>Non-minimum phase</td><td>at least one zero (or pole) in RHP, or dead time</td><td>more phase lag; initial undershoot; Bode alone can mislead</td></tr>
+<tr><td>All-pass</td><td>poles in LHP, zeros mirror images in RHP, e.g. (1 − sT)/(1 + sT)</td><td>|G| = 1 at all ω; phase = −2 tan<sup>−1</sup>ωT</td></tr></table>
+<p class="rem"><b>Remember:</b> any non-minimum-phase TF = minimum-phase TF × all-pass TF. For a minimum-phase system, phase at ω = ∞ is −90°(P − Z).</p>
+
+<!-- ============================== CHAPTER 11 ============================== -->
+<section class="chap" data-head="11 · Bode Plots">
+  <div class="cn">11</div><h1>Bode Plots</h1>
+  <p class="lead">Magnitude in dB and phase in degrees against log ω — built from straight-line asymptotes of each factor.</p>
+  <div class="fig" data-fig="bodefirst"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Decade &amp; octave</li><li>Gain K</li><li>Poles &amp; zeros at origin</li><li>First-order factors</li><li>Quadratic factor</li><li>Drawing procedure</li><li>Reading K, type, error constants</li><li>Advantages</li></ol></div>
+  <p class="wt">★ Often asked: slope change at corner frequencies, find TF from Bode plot, K<sub>v</sub> from the initial slope, error at the corner (3 dB), phase at the corner (45°).</p>
+</section>
+
+<h2>11.1 Units</h2>
+<ul><li>Magnitude in decibels: |G|<sub>dB</sub> = <mark>20 log<sub>10</sub>|G|</mark>. ×10 → +20 dB; ×2 → +6 dB; ×√2 → +3 dB; ×1 → 0 dB.</li>
+<li><b>Decade</b>: ω<sub>2</sub>/ω<sub>1</sub> = 10. <b>Octave</b>: ω<sub>2</sub>/ω<sub>1</sub> = 2. Number of decades = log<sub>10</sub>(ω<sub>2</sub>/ω<sub>1</sub>).</li>
+<li><mark class="p">20 dB/decade = 6 dB/octave</mark>; 40 dB/dec = 12 dB/oct.</li></ul>
+
+<h2>11.2 The factors</h2>
+<table class="keep t"><tr><th>Factor</th><th>Magnitude</th><th>Phase</th></tr>
+<tr><td>K</td><td>flat line at 20 log K</td><td>0° (K > 0), −180° (K &lt; 0)</td></tr>
+<tr><td>1/s<sup>N</sup> (poles at 0)</td><td>slope <b>−20N dB/dec</b>, passes 0 dB at ω = 1</td><td>−90°N (constant)</td></tr>
+<tr><td>s<sup>N</sup> (zeros at 0)</td><td>slope +20N dB/dec through ω = 1</td><td>+90°N</td></tr>
+<tr><td>1/(1 + sT) simple pole</td><td>0 dB up to ω<sub>c</sub> = 1/T, then −20 dB/dec</td><td>0 → −90°; <mark>−45° at ω<sub>c</sub></mark></td></tr>
+<tr><td>(1 + sT) simple zero</td><td>0 dB, then +20 dB/dec after 1/T</td><td>0 → +90°; +45° at ω<sub>c</sub></td></tr>
+<tr><td>ω<sub>n</sub>²/(s² + 2ζω<sub>n</sub>s + ω<sub>n</sub>²)</td><td>0 dB, then −40 dB/dec after ω<sub>n</sub>; peak near ω<sub>n</sub> if ζ &lt; 0.707</td><td>0 → −180°; −90° at ω<sub>n</sub></td></tr>
+<tr><td>e<sup>−sT</sup></td><td>0 dB</td><td>−ωT rad</td></tr></table>
+<div class="box star"><b class="tag">★ Asymptote errors</b><ul><li>Simple pole: true curve is <mark class="p">3 dB below</mark> the asymptote at the corner, 1 dB below one octave either side. Simple zero: 3 dB above.</li><li>Phase of a simple pole: −5.7° at 0.1ω<sub>c</sub>, −45° at ω<sub>c</sub>, −84.3° at 10ω<sub>c</sub> (straight-line approx: 0° to −90° over two decades).</li><li>Quadratic: error at ω<sub>n</sub> = −20 log(2ζ) dB (positive peak for small ζ; ζ = 0.5 gives 0 dB error).</li></ul></div>
+<div class="fig" data-fig="bodequad"></div>
+
+<h2>11.3 Drawing a Bode plot</h2>
+<div class="box der"><b class="tag">Method · magnitude plot</b><ol><li>Write GH in <b>time-constant form</b>: K(1 + sT<sub>a</sub>)… / [s<sup>N</sup>(1 + sT<sub>1</sub>)…].</li><li>List the corner frequencies 1/T in increasing order.</li><li>Start below the lowest corner with the line of slope −20N dB/dec that passes through 20 log K at ω = 1 (or 0 dB at ω = K<sup>1/N</sup>).</li><li>At each corner change the slope: −20 for a pole, +20 for a zero, ±40 for a quadratic (or a double pole).</li><li>Phase: add the phase of every factor point by point.</li></ol><div class="res">Final slope = −20(P − Z) dB/dec; final phase = −90°(P − Z) (minimum phase).</div></div>
+
+<h2>11.4 Reading a Bode plot</h2>
+<table class="keep t"><tr><th>Initial slope</th><th>Type</th><th>Error constant from plot</th></tr>
+<tr><td>0 dB/dec</td><td>0</td><td>low-frequency level = 20 log K<sub>p</sub></td></tr>
+<tr><td>−20 dB/dec</td><td>1</td><td>K<sub>v</sub> = ω where the initial line (extended) cuts 0 dB</td></tr>
+<tr><td>−40 dB/dec</td><td>2</td><td>K<sub>a</sub> = (ω at 0 dB crossing of initial line)²</td></tr></table>
+<p class="tip"><b>Exam tip:</b> to find the TF from a plot — read the corner frequencies where the slope changes, the size of each change tells you pole (−20), zero (+20) or quadratic (±40); then find K from the initial line.</p>
+<table class="keep t"><tr><th>Advantages of Bode</th><th>Limitations</th></tr>
+<tr><td>Multiplication becomes addition (log scale)</td><td>Valid exactly for <b>minimum-phase</b> systems</td></tr>
+<tr><td>Quick straight-line sketch</td><td>Asymptotic plot is approximate near corners</td></tr>
+<tr><td>Wide frequency range on one sheet</td><td>Two plots needed (magnitude + phase)</td></tr>
+<tr><td>GM, PM, ω<sub>gc</sub>, ω<sub>pc</sub> read directly; good for compensator design</td><td>Does not show closed-loop response directly</td></tr>
+<tr><td>Gain changes just shift the magnitude curve</td><td></td></tr></table>
+
+<!-- ============================== CHAPTER 12 ============================== -->
+<section class="chap" data-head="12 · Controllers: P, I, D, PID">
+  <div class="cn">12</div><h1>Controllers: P, I, D, PID</h1>
+  <p class="lead">The industrial control actions — what each one does to speed, overshoot, stability and steady-state error.</p>
+  <div class="fig" data-fig="pidfig"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Classification of controllers</li><li>ON–OFF</li><li>Proportional (P)</li><li>Integral (I)</li><li>Derivative (D)</li><li>PI &amp; PD</li><li>PID</li><li>Effect of K<sub>p</sub>, K<sub>i</sub>, K<sub>d</sub></li><li>Tuning</li></ol></div>
+  <p class="wt">★ Often asked: PI removes offset, PD improves stability / damping, D is never used alone, proportional band, TF of PID, PI ≈ lag and PD ≈ lead.</p>
+</section>
+
+<h2>12.1 Types of controller</h2>
+<ul><li><b>Discontinuous</b>: ON–OFF (two-position), multi-position, floating.</li>
+<li><b>Continuous</b>: proportional (P), integral (I), derivative (D) and the combinations PI, PD, PID.</li>
+<li>Realised with: electronic (op-amp), pneumatic, hydraulic, digital (microcontroller / PLC).</li></ul>
+<h3>ON–OFF (two-position) controller</h3>
+<p>Output is fully ON or fully OFF depending on the sign of the error. A <b>differential gap</b> (dead zone / hysteresis) is kept to avoid rapid chattering. The controlled variable <mark>oscillates</mark> continuously about the set point. Cheap and simple — thermostats in irons, refrigerators, water heaters, water-level control.</p>
+
+<h2>12.2 The three actions</h2>
+<div class="box f"><b class="tag">Formula · controller outputs</b><div class="eq">P: u = K<sub>p</sub> e &nbsp;&nbsp; G<sub>c</sub> = K<sub>p</sub></div><div class="eq">I: u = K<sub>i</sub>∫e dt &nbsp;&nbsp; G<sub>c</sub> = K<sub>i</sub>/s</div><div class="eq">D: u = K<sub>d</sub> de/dt &nbsp;&nbsp; G<sub>c</sub> = K<sub>d</sub>s</div><div class="eq">PID: G<sub>c</sub>(s) = K<sub>p</sub> + K<sub>i</sub>/s + K<sub>d</sub>s = K<sub>p</sub>(1 + 1/(T<sub>i</sub>s) + T<sub>d</sub>s)</div><div class="eq">proportional band PB = 100/K<sub>p</sub> %</div></div>
+<table class="keep t"><tr><th>Action</th><th>Effect</th><th>Drawback</th></tr>
+<tr><td><b>P</b></td><td>faster response, reduces (not removes) e<sub>ss</sub>; acts on present error</td><td>leaves <mark>offset</mark> for type-0; high K<sub>p</sub> → overshoot, instability</td></tr>
+<tr><td><b>I</b></td><td>adds a pole at origin → type ↑ by 1 → <mark>removes offset</mark>; acts on past error</td><td>slower, more overshoot, less stable; integral wind-up</td></tr>
+<tr><td><b>D</b></td><td>anticipates (acts on rate of change / future error) → more damping, less overshoot, better stability</td><td>no effect on e<sub>ss</sub>; amplifies <b>noise</b>; useless on constant error ⇒ <mark>never used alone</mark></td></tr></table>
+
+<h2>12.3 PI, PD and PID</h2>
+<table class="keep t"><tr><th>Controller</th><th>Adds</th><th>Main effects</th><th>Like a</th></tr>
+<tr><td>PI: K<sub>p</sub> + K<sub>i</sub>/s</td><td>pole at origin + zero at −K<sub>i</sub>/K<sub>p</sub></td><td>type ↑, e<sub>ss</sub> ↓ (zero for step), damping ↓, more overshoot, longer settling, BW ↓, stability ↓</td><td><mark>lag</mark> compensator (low-pass)</td></tr>
+<tr><td>PD: K<sub>p</sub> + K<sub>d</sub>s</td><td>zero at −K<sub>p</sub>/K<sub>d</sub></td><td>damping ↑, overshoot ↓, rise &amp; settling time ↓, BW ↑, stability ↑, e<sub>ss</sub> almost unchanged, noise ↑</td><td><mark>lead</mark> compensator (high-pass)</td></tr>
+<tr><td>PID</td><td>pole at origin + two zeros</td><td>both: zero e<sub>ss</sub> for step and good transient</td><td>lag–lead compensator</td></tr></table>
+<div class="box star"><b class="tag">★ Effect of increasing each gain (closed loop)</b><table class="keep t"><tr><th>Increase</th><th>Rise time</th><th>Overshoot</th><th>Settling time</th><th>e<sub>ss</sub></th><th>Stability</th></tr>
+<tr><td>K<sub>p</sub></td><td>decreases</td><td>increases</td><td>small change</td><td>decreases</td><td>degrades</td></tr>
+<tr><td>K<sub>i</sub></td><td>decreases</td><td>increases</td><td>increases</td><td><mark>eliminated</mark></td><td>degrades</td></tr>
+<tr><td>K<sub>d</sub></td><td>small change</td><td>decreases</td><td>decreases</td><td>no effect</td><td>improves (if K<sub>d</sub> small)</td></tr></table></div>
+<ul><li>Applications — P: level and simple pressure loops; PI: flow, pressure, speed loops (most common in industry); PD: position servos with large inertia; PID: temperature, chemical processes, motor drives.</li>
+<li><b>Ziegler–Nichols</b> ultimate-gain tuning: find K<sub>u</sub> (sustained oscillation) and period P<sub>u</sub>; then PID: K<sub>p</sub> = 0.6K<sub>u</sub>, T<sub>i</sub> = 0.5P<sub>u</sub>, T<sub>d</sub> = 0.125P<sub>u</sub> (P only: 0.5K<sub>u</sub>; PI: 0.45K<sub>u</sub>, T<sub>i</sub> = P<sub>u</sub>/1.2).</li></ul>
+<p class="trap"><b>× Trap:</b> wide proportional band = <b>small</b> gain. PB = 50 % means K<sub>p</sub> = 2. Derivative action improves the transient, integral action improves the steady state — don't swap them.</p>
+
+<!-- ============================== CHAPTER 13 ============================== -->
+<section class="chap" data-head="13 · Compensators">
+  <div class="cn">13</div><h1>Compensators</h1>
+  <p class="lead">Lead, lag and lag–lead networks — a pole and a zero placed to reshape the response.</p>
+  <div class="fig" data-fig="leadlagpz"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Need for compensation</li><li>Series &amp; feedback compensation</li><li>Lead compensator</li><li>Lag compensator</li><li>Lag–lead compensator</li><li>RC and op-amp circuits</li><li>Comparison</li></ol></div>
+  <p class="wt">★ Often asked: maximum phase lead φ<sub>m</sub> and ω<sub>m</sub>, α of the lead network, lead = high-pass / lag = low-pass, which one improves e<sub>ss</sub> and which the transient.</p>
+</section>
+
+<h2>13.1 Why compensate?</h2>
+<p>When gain adjustment alone cannot meet both the transient and steady-state specs, a <b>compensator</b> (extra network) is added. <b>Series (cascade)</b>: in the forward path before the plant. <b>Feedback (parallel)</b>: in a minor feedback loop (e.g. tachogenerator feedback). <b>Feed-forward</b>, <b>load</b> compensation are other forms.</p>
+
+<h2>13.2 Lead compensator</h2>
+<div class="box f"><b class="tag">Formula · lead</b><div class="eq">G<sub>c</sub>(s) = (1 + sT)/(1 + αsT), &nbsp; α &lt; 1 &nbsp;&nbsp; zero at −1/T, pole at −1/(αT) (zero nearer origin)</div><div class="eq">ω<sub>m</sub> = 1/(T√α) &nbsp; (geometric mean of the two corners)</div><div class="eq">sin φ<sub>m</sub> = (1 − α)/(1 + α) &nbsp;&nbsp; α = (1 − sin φ<sub>m</sub>)/(1 + sin φ<sub>m</sub>)</div><div class="eq">gain at ω<sub>m</sub> = 1/√α (= −10 log α dB above the low-frequency level)</div></div>
+<div class="fig" data-fig="leadckt"></div>
+<ul><li>RC lead network (R<sub>1</sub>∥C in series, R<sub>2</sub> shunt): V<sub>o</sub>/V<sub>i</sub> = α(1 + sT)/(1 + αsT) with <b>T = R<sub>1</sub>C</b>, <b>α = R<sub>2</sub>/(R<sub>1</sub> + R<sub>2</sub>)</b> — has an attenuation α, made up by an amplifier.</li>
+<li>Acts as a <mark>high-pass filter</mark> (like PD). Practical limit: φ<sub>m</sub> ≤ 60° per stage.</li>
+<li>Effects: PM ↑, damping ↑, overshoot ↓, <b>bandwidth ↑</b>, rise and settling time ↓ (faster), stability ↑; e<sub>ss</sub> not improved much; more noise.</li></ul>
+
+<h2>13.3 Lag compensator</h2>
+<div class="box f"><b class="tag">Formula · lag</b><div class="eq">G<sub>c</sub>(s) = (1 + sT)/(1 + βsT), &nbsp; β > 1 &nbsp;&nbsp; pole at −1/(βT) nearer origin than the zero at −1/T</div><div class="eq">RC lag network: T = R<sub>2</sub>C, β = (R<sub>1</sub> + R<sub>2</sub>)/R<sub>2</sub></div><div class="eq">high-frequency attenuation = 20 log β dB</div></div>
+<ul><li>Acts as a <mark>low-pass filter</mark> (like PI). Pole and zero placed close together, near the origin.</li>
+<li>Effects: low-frequency gain ↑ → <b>e<sub>ss</sub> ↓</b> (error constants ↑ by β); bandwidth ↓; response slower (rise time ↑); noise reduced; PM can be improved by reducing high-frequency gain (moves ω<sub>gc</sub> left).</li></ul>
+
+<h2>13.4 Lag–lead compensator</h2>
+<div class="box f"><b class="tag">Formula · lag–lead</b><div class="eq">G<sub>c</sub>(s) = [(1 + sT<sub>1</sub>)/(1 + βsT<sub>1</sub>)] × [(1 + sT<sub>2</sub>)/(1 + αsT<sub>2</sub>)], &nbsp; β > 1, α &lt; 1, usually αβ = 1</div></div>
+<ul><li>Lag part (low frequency) improves steady state; lead part (higher frequency) improves transient. Acts like a <b>band-stop</b> (notch-like) at mid frequencies — similar to PID.</li></ul>
+<table class="keep t"><tr><th>Feature</th><th>Lead</th><th>Lag</th></tr>
+<tr><td>Pole–zero</td><td>zero closer to origin</td><td>pole closer to origin</td></tr>
+<tr><td>Phase</td><td>positive (lead)</td><td>negative (lag)</td></tr>
+<tr><td>Filter</td><td>high-pass</td><td>low-pass</td></tr>
+<tr><td>Bandwidth</td><td>increases</td><td>decreases</td></tr>
+<tr><td>Speed</td><td>faster</td><td>slower</td></tr>
+<tr><td>Main use</td><td>transient response, PM</td><td>steady-state accuracy</td></tr>
+<tr><td>Noise</td><td>more</td><td>less</td></tr>
+<tr><td>Similar controller</td><td>PD</td><td>PI</td></tr></table>
+<p class="rem"><b>Remember:</b> op-amp compensator: two inverting stages, G<sub>c</sub> = (R<sub>2</sub>R<sub>4</sub>/R<sub>1</sub>R<sub>3</sub>)(R<sub>1</sub>C<sub>1</sub>s + 1)/(R<sub>2</sub>C<sub>2</sub>s + 1); lead if R<sub>1</sub>C<sub>1</sub> > R<sub>2</sub>C<sub>2</sub>, lag if R<sub>1</sub>C<sub>1</sub> &lt; R<sub>2</sub>C<sub>2</sub>.</p>
+
+<!-- ============================== CHAPTER 14 ============================== -->
+<section class="chap" data-head="14 · State-Space Analysis">
+  <div class="cn">14</div><h1>State-Space Analysis</h1>
+  <p class="lead">The modern, matrix way: state equations, transfer function from A, B, C, D, the state transition matrix, controllability and observability.</p>
+  <div class="fig" data-fig="statediag"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Terms</li><li>State model</li><li>State diagram</li><li>TF from state model</li><li>Eigenvalues</li><li>Canonical forms</li><li>State transition matrix</li><li>Controllability</li><li>Observability</li></ol></div>
+  <p class="wt">★ Often asked: TF = C(sI − A)<sup>−1</sup>B + D, eigenvalues = poles, φ(t) = L<sup>−1</sup>[(sI − A)<sup>−1</sup>], properties of STM, Kalman rank tests.</p>
+</section>
+
+<h2>14.1 Terms</h2>
+<table class="keep t"><tr><th>Term</th><th>Meaning</th></tr>
+<tr><td>State</td><td>smallest set of variables that, with the input, fully decides future behaviour</td></tr>
+<tr><td>State variables x<sub>1</sub>…x<sub>n</sub></td><td>the variables forming the state (usually outputs of integrators / energy stores: i<sub>L</sub>, v<sub>C</sub>, position, velocity)</td></tr>
+<tr><td>State vector</td><td>column vector x = [x<sub>1</sub> … x<sub>n</sub>]<sup>T</sup></td></tr>
+<tr><td>State space</td><td>n-dimensional space whose axes are the state variables</td></tr>
+<tr><td>State trajectory</td><td>path traced by x(t) in state space</td></tr></table>
+<ul><li>Number of state variables = <b>order</b> of the system = number of independent energy-storing elements. The choice of state variables is <mark>not unique</mark>; the TF is unique.</li>
+<li>Advantages: MIMO, non-linear and time-varying systems; initial conditions included; internal states visible; suited to computers and optimal control. Disadvantage: heavy matrix computation, less intuitive.</li></ul>
+
+<h2>14.2 State model</h2>
+<div class="box f"><b class="tag">Formula · state equations</b><div class="eq">ẋ(t) = A x(t) + B u(t) &nbsp;&nbsp; (state equation)</div><div class="eq">y(t) = C x(t) + D u(t) &nbsp;&nbsp; (output equation)</div><div class="eq">n states, m inputs, p outputs: A n×n, B n×m, C p×n, D p×m</div></div>
+<p>A = system (state) matrix, B = input matrix, C = output matrix, D = direct transmission (feed-through) matrix — D = 0 for strictly proper systems. State diagram uses only three elements: <b>scalar gain, adder, integrator</b> (1/s).</p>
+
+<h2>14.3 Transfer function &amp; eigenvalues</h2>
+<div class="box star"><b class="tag">★ TF from state model</b><div class="eq">G(s) = Y(s)/U(s) = C (sI − A)<sup>−1</sup> B + D</div><div class="eq">(sI − A)<sup>−1</sup> = adj(sI − A) / |sI − A|</div><div class="eq">characteristic equation: |sI − A| = 0 &nbsp;⇒&nbsp; eigenvalues of A = poles of G(s)</div></div>
+<ul><li>Sum of eigenvalues = <b>trace</b> of A (sum of diagonal elements); product of eigenvalues = <b>|A|</b>.</li>
+<li>Eigenvalues of A<sup>−1</sup> are 1/λ; of A<sup>k</sup> are λ<sup>k</sup>; of A<sup>T</sup> are the same as of A. A triangular or diagonal matrix has eigenvalues = diagonal elements.</li>
+<li>A similarity transformation (x = Pz) changes A to P<sup>−1</sup>AP but <b>does not change</b> the eigenvalues or the TF.</li>
+<li>Stable ⇔ all eigenvalues of A have negative real parts. If pole–zero cancellation occurs, the system is not completely controllable or observable.</li></ul>
+
+<h2>14.4 Canonical forms</h2>
+<table class="keep t"><tr><th>Form</th><th>A matrix</th><th>Comes from</th></tr>
+<tr><td>Phase-variable / controllable canonical (CCF)</td><td>companion form: 1s on the super-diagonal, last row = −a<sub>n</sub> … −a<sub>1</sub>; B = [0 … 0 1]<sup>T</sup></td><td>differential equation / TF denominator</td></tr>
+<tr><td>Observable canonical (OCF)</td><td>transpose of CCF (A<sub>o</sub> = A<sub>c</sub><sup>T</sup>, B<sub>o</sub> = C<sub>c</sub><sup>T</sup>, C<sub>o</sub> = B<sub>c</sub><sup>T</sup>)</td><td>dual of CCF</td></tr>
+<tr><td>Diagonal canonical (DCF)</td><td>poles on the diagonal</td><td>partial fractions, distinct poles</td></tr>
+<tr><td>Jordan canonical (JCF)</td><td>Jordan blocks (1 above repeated pole)</td><td>repeated poles</td></tr></table>
+<p class="rem"><b>Remember:</b> for y⁽ⁿ⁾ + a<sub>1</sub>y⁽ⁿ⁻¹⁾ + … + a<sub>n</sub>y = u, choose x<sub>1</sub> = y, x<sub>2</sub> = ẏ, … (phase variables) — gives the companion matrix directly.</p>
+
+<h2>14.5 State transition matrix (STM)</h2>
+<div class="box f"><b class="tag">Formula · solution of state equation</b><div class="eq">φ(t) = e<sup>At</sup> = L<sup>−1</sup>[(sI − A)<sup>−1</sup>] = I + At + A²t²/2! + …</div><div class="eq">zero input: x(t) = φ(t) x(0)</div><div class="eq">complete: x(t) = φ(t)x(0) + ∫<sub>0</sub><sup>t</sup> φ(t − τ) B u(τ) dτ</div></div>
+<div class="box star"><b class="tag">★ Properties of φ(t)</b><ul><li>φ(0) = I (identity)</li><li>φ<sup>−1</sup>(t) = φ(−t)</li><li>φ(t<sub>1</sub> + t<sub>2</sub>) = φ(t<sub>1</sub>) φ(t<sub>2</sub>); φ(t<sub>2</sub> − t<sub>0</sub>) = φ(t<sub>2</sub> − t<sub>1</sub>)φ(t<sub>1</sub> − t<sub>0</sub>)</li><li>[φ(t)]<sup>k</sup> = φ(kt)</li><li>dφ/dt = Aφ(t) ⇒ A = dφ/dt at t = 0</li><li>for diagonal A: φ(t) = diag(e<sup>λ<sub>1</sub>t</sup>, e<sup>λ<sub>2</sub>t</sup>, …)</li></ul></div>
+<p class="tip"><b>Exam tip:</b> (sI − A)<sup>−1</sup> is called the <b>resolvent matrix</b>. To check whether a given matrix can be an STM, put t = 0 — it must give I.</p>
+
+<h2>14.6 Controllability &amp; observability (Kalman)</h2>
+<ul><li><b>Controllable</b>: the input can move every state from any initial value to any final value in finite time.</li>
+<li><b>Observable</b>: every initial state can be found from the output measured over a finite time.</li></ul>
+<div class="box f"><b class="tag">Formula · Kalman tests (n states)</b><div class="eq">Q<sub>c</sub> = [B &nbsp; AB &nbsp; A²B &nbsp; … &nbsp; A<sup>n−1</sup>B] &nbsp;&nbsp; controllable ⇔ rank Q<sub>c</sub> = n (|Q<sub>c</sub>| ≠ 0 for single input)</div><div class="eq">Q<sub>o</sub> = [C<sup>T</sup> &nbsp; A<sup>T</sup>C<sup>T</sup> &nbsp; … &nbsp; (A<sup>T</sup>)<sup>n−1</sup>C<sup>T</sup>] &nbsp;&nbsp; observable ⇔ rank Q<sub>o</sub> = n</div></div>
+<ul><li><b>Gilbert's test</b> (diagonal / Jordan form): controllable if no row of B (transformed) is all zero; observable if no column of C is all zero (for distinct eigenvalues).</li>
+<li><b>Duality</b> (Kalman): (A, B) controllable ⇔ (A<sup>T</sup>, B<sup>T</sup>) observable.</li>
+<li>A TF with a pole–zero cancellation describes a system that is uncontrollable, unobservable or both.</li>
+<li><b>State feedback</b> u = −Kx (pole placement) can place the closed-loop poles anywhere <mark class="g">only if the system is completely controllable</mark>. An <b>observer</b> (state estimator) can be built only if it is observable.</li></ul>
+
+<!-- ============================== CHAPTER 15 ============================== -->
+<section class="chap" data-head="15 · Control Components">
+  <div class="cn">15</div><h1>Control Components</h1>
+  <p class="lead">The hardware of a servo loop: error detectors, servomotors, tachogenerators and stepper motors.</p>
+  <div class="fig" data-fig="servo"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Potentiometer error detector</li><li>Synchro pair</li><li>AC servomotor</li><li>DC servomotor</li><li>Tachogenerator</li><li>Stepper motor</li></ol></div>
+  <p class="wt">★ Often asked: synchro transmitter–control transformer as error detector, AC servomotor high R/X rotor, tachogenerator as derivative feedback, stepper step angle.</p>
+</section>
+
+<h2>15.1 Error detectors</h2>
+<ul><li><b>Potentiometer pair</b>: two pots in a bridge; output v = K<sub>s</sub>(θ<sub>r</sub> − θ<sub>c</sub>). Simple, but contact wear and limited rotation.</li>
+<li><b>Synchro</b>: an AC rotary transformer (rotor single-phase, stator three windings 120° apart, star-connected). <b>Synchro transmitter (TX) + control transformer (CT)</b> = error detector: output voltage e = K sin(θ<sub>1</sub> − θ<sub>2</sub>) ≈ K(θ<sub>1</sub> − θ<sub>2</sub>) for small errors.</li>
+<li>CT rotor is <b>cylindrical</b> (uniform air gap) and has high impedance; it is set at 90° to the TX rotor at the null (electrical zero). Synchro TX + synchro receiver = remote angle transmission (torque transmitter).</li></ul>
+
+<h2>15.2 Servomotors</h2>
+<table class="keep t"><tr><th>AC servomotor (2-phase induction)</th><th>DC servomotor</th></tr>
+<tr><td>Reference winding (fixed V) + control winding (variable), 90° apart in space and time</td><td>Armature or field controlled; separately excited / PM</td></tr>
+<tr><td>Rotor with <mark>high R/X ratio</mark> (thin, high-resistance bars or drag cup) → linear torque–speed curve with negative slope → stable, no single-phasing run</td><td>Linear torque–speed; high starting torque</td></tr>
+<tr><td>Low power (few W to ~100 W), rugged, no brushes</td><td>Higher power, fast response, but brushes / commutator</td></tr>
+<tr><td>Low inertia rotor, small diameter, long length</td><td>Armature control: closed loop via back emf, used for large motors</td></tr></table>
+<p class="rem"><b>Remember:</b> AC servomotor TF ≈ K<sub>m</sub>/[s(1 + sτ<sub>m</sub>)]; torque reverses when the control-winding phase reverses. High rotor resistance gives a <b>negative slope</b> (positive damping) over the whole speed range.</p>
+
+<h2>15.3 Tachogenerator &amp; stepper motor</h2>
+<ul><li><b>Tachogenerator</b>: small generator giving output voltage ∝ speed, e = K<sub>t</sub> dθ/dt ⇒ TF = K<sub>t</sub>s. Used as <mark>derivative (rate) feedback</mark>: increases damping (ζ) without changing ω<sub>n</sub>, but increases the steady-state error for a ramp. DC tacho (PM) or AC tacho (drag-cup, two windings).</li>
+<li><b>Stepper motor</b>: rotates in discrete steps for each input pulse — <b>open-loop</b> position control (printers, CNC, disk drives). Types: variable reluctance, permanent magnet, hybrid.</li></ul>
+<div class="box f"><b class="tag">Formula · stepper motor</b><div class="eq">step angle β = 360° / (m × N<sub>r</sub>) &nbsp;(m = stator phases, N<sub>r</sub> = rotor teeth)</div><div class="eq">VR type: β = (N<sub>s</sub> − N<sub>r</sub>) × 360° / (N<sub>s</sub>N<sub>r</sub>) &nbsp;&nbsp; speed n = β f / 360 rps (f = pulse rate)</div><div class="eq">resolution = steps per revolution = 360°/β</div></div>
+<p class="tip"><b>Exam tip:</b> half-stepping halves the step angle. Stepper motors need no feedback but can lose steps (miss pulses) at high load or high stepping rate.</p>
+
+<!-- ============================== FORMULA SHEET ============================== -->
+<section class="chap fs-open" data-head="Formula Sheet">
+  <div class="cn">★</div><h1>Formula Sheet</h1>
+  <p class="lead">The whole subject in a few pages. Read this on the morning of the exam.</p>
+  <div class="fig" data-fig="ccover"></div>
+</section>
+<table class="t fs"><tr><th>Topic</th><th>Must-know</th></tr>
+<tr><td>Laplace</td><td>u → 1/s; t → 1/s²; e<sup>−at</sup> → 1/(s + a); sin bt → b/(s² + b²); delay → e<sup>−sT</sup>; f(0<sup>+</sup>) = lim<sub>s→∞</sub> sF; f(∞) = lim<sub>s→0</sub> sF</td></tr>
+<tr><td>Closed loop</td><td>T = G/(1 + GH); unity OLTF N/D → CLTF N/(D + N); char. eq. 1 + GH = 0</td></tr>
+<tr><td>Sensitivity</td><td>S<sub>G</sub> = 1/(1 + GH); S<sub>H</sub> = −GH/(1 + GH); open loop S = 1</td></tr>
+<tr><td>Networks</td><td>RC lag 1/(1 + sRC); RC lead sRC/(1 + sRC); RLC 1/(LCs² + RCs + 1)</td></tr>
+<tr><td>Mechanical</td><td>F = Mẍ + Bẋ + Kx; 1/(Ms² + Bs + K); gear θ<sub>1</sub>/θ<sub>2</sub> = N<sub>2</sub>/N<sub>1</sub>, J<sub>eq</sub> = J<sub>1</sub> + (N<sub>1</sub>/N<sub>2</sub>)²J<sub>2</sub></td></tr>
+<tr><td>Analogy</td><td>F–V: M↔L, B↔R, K↔1/C, x↔q, v↔i; F–I: M↔C, B↔1/R, K↔1/L, v↔v</td></tr>
+<tr><td>Mason</td><td>T = ΣP<sub>k</sub>Δ<sub>k</sub>/Δ; Δ = 1 − ΣL<sub>1</sub> + ΣL<sub>2</sub> − ΣL<sub>3</sub></td></tr>
+<tr><td>1st order</td><td>1 − e<sup>−t/T</sup>; 63.2 % at T; t<sub>r</sub> = 2.2T; t<sub>s</sub> = 4T; ramp e<sub>ss</sub> = T; BW = 1/T</td></tr>
+<tr><td>2nd order</td><td>ω<sub>n</sub>²/(s² + 2ζω<sub>n</sub>s + ω<sub>n</sub>²); ω<sub>d</sub> = ω<sub>n</sub>√(1 − ζ²); cos θ = ζ</td></tr>
+<tr><td>Time specs</td><td>t<sub>r</sub> = (π − θ)/ω<sub>d</sub>; t<sub>p</sub> = π/ω<sub>d</sub>; M<sub>p</sub> = e<sup>−πζ/√(1−ζ²)</sup>; t<sub>s</sub> = 4/ζω<sub>n</sub> (2 %), 3/ζω<sub>n</sub> (5 %); t<sub>d</sub> = (1 + 0.7ζ)/ω<sub>n</sub></td></tr>
+<tr><td>Damping</td><td>ζ = 0 undamped; &lt; 1 under; = 1 critical; > 1 over; M<sub>p</sub>: ζ 0.5 → 16.3 %, 0.707 → 4.3 %</td></tr>
+<tr><td>Errors</td><td>K<sub>p</sub> = lim GH, K<sub>v</sub> = lim sGH, K<sub>a</sub> = lim s²GH; e<sub>ss</sub> = A/(1 + K<sub>p</sub>), A/K<sub>v</sub>, A/K<sub>a</sub></td></tr>
+<tr><td>Routh</td><td>sign changes in 1st column = RHP roots; zero element → ε; zero row → aux. eq. dA/ds; 3rd order a<sub>1</sub>a<sub>2</sub> > a<sub>0</sub>a<sub>3</sub></td></tr>
+<tr><td>Root locus</td><td>angles (2q + 1)180/(P − Z); centroid (Σp − Σz)/(P − Z); dK/ds = 0; odd count to the right; φ<sub>d</sub> = 180 − Σφ<sub>p</sub> + Σφ<sub>z</sub></td></tr>
+<tr><td>Freq. specs</td><td>M<sub>r</sub> = 1/(2ζ√(1 − ζ²)); ω<sub>r</sub> = ω<sub>n</sub>√(1 − 2ζ²); no peak for ζ > 0.707; PM ≈ 100ζ</td></tr>
+<tr><td>Nyquist</td><td>N = P − Z (CCW about −1); stable ⇔ Z = 0; P = 0 → no encirclement of −1</td></tr>
+<tr><td>Margins</td><td>GM = 1/|GH(jω<sub>pc</sub>)|; PM = 180° + ∠GH(jω<sub>gc</sub>); stable if ω<sub>gc</sub> &lt; ω<sub>pc</sub>; dead time ∠ = −ωT</td></tr>
+<tr><td>Bode</td><td>20 dB/dec = 6 dB/oct; pole −20, zero +20, quadratic −40; −3 dB, −45° at corner; type-1 K<sub>v</sub> = 0 dB crossing</td></tr>
+<tr><td>Controllers</td><td>PID K<sub>p</sub> + K<sub>i</sub>/s + K<sub>d</sub>s; PB = 100/K<sub>p</sub>; I kills offset; D adds damping; PI ≈ lag, PD ≈ lead</td></tr>
+<tr><td>Lead</td><td>(1 + sT)/(1 + αsT), α &lt; 1; ω<sub>m</sub> = 1/(T√α); sin φ<sub>m</sub> = (1 − α)/(1 + α); RC: T = R<sub>1</sub>C, α = R<sub>2</sub>/(R<sub>1</sub> + R<sub>2</sub>)</td></tr>
+<tr><td>Lag</td><td>(1 + sT)/(1 + βsT), β > 1; RC: T = R<sub>2</sub>C, β = (R<sub>1</sub> + R<sub>2</sub>)/R<sub>2</sub>; lag–lead αβ = 1</td></tr>
+<tr><td>State space</td><td>ẋ = Ax + Bu, y = Cx + Du; G = C(sI − A)<sup>−1</sup>B + D; |sI − A| = 0; Σλ = trace A</td></tr>
+<tr><td>STM</td><td>φ = e<sup>At</sup> = L<sup>−1</sup>(sI − A)<sup>−1</sup>; φ(0) = I; φ<sup>−1</sup>(t) = φ(−t); x = φx(0) + ∫φ(t − τ)Bu dτ</td></tr>
+<tr><td>Kalman</td><td>rank[B AB … A<sup>n−1</sup>B] = n controllable; rank[C<sup>T</sup> A<sup>T</sup>C<sup>T</sup> …] = n observable</td></tr>
+<tr><td>Components</td><td>synchro e = K sin(θ<sub>1</sub> − θ<sub>2</sub>); tacho K<sub>t</sub>s; stepper β = 360°/(mN<sub>r</sub>); AC servo high R/X rotor</td></tr></table>
+
+<h2>Last-day checklist</h2>
+<ol class="steps"><li>Closed loop G/(1 + GH); feedback lowers gain and sensitivity, raises bandwidth and speed.</li><li>TF needs zero initial conditions; TF = Laplace of impulse response; only for LTI.</li><li>F–V analogy: mass ↔ L, spring ↔ 1/C, friction ↔ R.</li><li>Mason: Δ = 1 − ΣL<sub>1</sub> + ΣL<sub>2</sub> − …; Δ<sub>k</sub> removes loops touching path k.</li><li>First order: 63.2 % at T; no overshoot; ramp error T.</li><li>M<sub>p</sub> depends only on ζ; t<sub>p</sub> = π/ω<sub>d</sub>; t<sub>s</sub> = 4/ζω<sub>n</sub>.</li><li>Type N ⇒ zero error for inputs below order N; type-1: step error 0, ramp 1/K<sub>v</sub>.</li><li>Routh: sign changes = RHP roots; zero row ⇒ symmetric roots, oscillation at aux.-equation ω.</li><li>Root locus starts at poles, ends at zeros; adding a pole pushes it right, a zero pulls it left.</li><li>M<sub>r</sub> = 1/(2ζ√(1 − ζ²)), no peak above ζ = 0.707; BW ↑ ⇒ faster.</li><li>Nyquist N = P − Z; for open-loop stable, no encirclement of −1 + j0.</li><li>Stable if ω<sub>gc</sub> &lt; ω<sub>pc</sub>; dead time cuts phase, not magnitude.</li><li>Bode: −20 dB/dec per pole, 3 dB error and −45° at the corner.</li><li>PI removes offset (lag-like); PD improves damping (lead-like); D never alone.</li><li>Lead: high-pass, φ<sub>m</sub> at ω<sub>m</sub> = 1/(T√α); lag: low-pass, improves e<sub>ss</sub>.</li><li>G = C(sI − A)<sup>−1</sup>B + D; eigenvalues = poles; φ(0) = I; Kalman rank n.</li></ol>
+<p class="tip end"><b>All the best!</b> Now take the <b>Control Systems – Test 1</b> on FreeTestSeries and check yourself.</p>
