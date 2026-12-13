@@ -74,6 +74,7 @@
   function show(id) {
     ["view-instructions", "view-exam", "view-result", "view-solutions"].forEach((v) => $(v).classList.toggle("hidden", v !== id));
     $("timer").classList.toggle("hidden", id !== "view-exam");
+    document.body.classList.toggle("in-exam", id === "view-exam");
     window.scrollTo(0, 0);
   }
 
