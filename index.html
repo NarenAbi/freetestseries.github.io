@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=16">
+  <link rel="stylesheet" href="css/style.css?v=17">
 </head>
 <body class="home">
   <header class="nav" id="nav">
@@ -25,7 +25,7 @@
     </nav>
     <nav class="nav-links">
       <a href="#features">Features</a>
-      <a href="#how">How it works</a>
+      <a href="#how">Study plan</a>
       <a href="#history-band">My attempts</a>
     </nav>
     <div class="user-chip hidden" id="user-chip">
@@ -44,8 +44,7 @@
         <h1>Crack <span class="grad">TNPSC AE Electrical</span> with real exam practice</h1>
         <p class="lead">Timed mock tests in an exam-hall interface, with instant scores, section-wise analysis and step-by-step solutions for every question.</p>
         <div class="hero-cta">
-          <a class="btn primary lg" href="#tests">Take a free mock test</a>
-          <a class="btn glass lg" href="#how">How it works</a>
+          <a class="btn primary lg cta-main" href="#tests">Take a free mock test →</a>
         </div>
         <ul class="hero-stats" id="hero-stats"></ul>
       </div>
@@ -115,8 +114,8 @@
         <div class="nt-copy">
           <p class="note-kicker">New · Quick revision</p>
           <h2>Short notes &amp; formula sheets for every subject</h2>
-          <p class="muted">Key formulas, exam tips and common mistakes on one clean page per subject. Tick topics as you revise and track your progress.</p>
-          <a class="btn primary lg" href="notes.html">Open revision notes →</a>
+          <p class="muted">Handwritten-style notebooks with every formula, graph, table and exam trap. Flip through them page by page, on any device.</p>
+          <a class="btn primary lg cta-main" href="notes.html">Open revision notes →</a>
         </div>
         <div class="nt-art" aria-hidden="true">
           <span class="glyph big tone-r">Ω</span><span class="glyph big tone-y">∇</span><span class="glyph big tone-b">G(s)</span>
@@ -136,16 +135,47 @@
       </div>
     </section>
 
-    <!-- HOW -->
-    <section class="band dark" id="how">
+    <!-- HOW: study plan -->
+    <section class="band plan-band" id="how">
       <div class="wrap">
         <div class="section-head reveal">
+          <p class="plan-kicker">Your study plan</p>
           <h2>Three steps to a better score</h2>
+          <p class="muted">Follow them in this order and every test you take will count.</p>
         </div>
-        <ol class="steps">
-          <li class="step reveal"><span class="step-n">1</span><h3>Pick a mock</h3><p>Choose a full mock or a subject test and read the marking scheme.</p></li>
-          <li class="step reveal"><span class="step-n">2</span><h3>Beat the clock</h3><p>Answer, mark for review and jump around with the palette, just like the real exam.</p></li>
-          <li class="step reveal"><span class="step-n">3</span><h3>Learn from every mistake</h3><p>See your score, section analysis and a worked solution for every question.</p></li>
+        <ol class="plan">
+          <li class="plan-step s1 tilt reveal" style="--d:0ms">
+            <div class="plan-top"><span class="plan-n">1</span><span class="plan-tag">Notes first</span></div>
+            <h3>Prepare before you practise</h3>
+            <ul class="plan-list">
+              <li>Read the study material and short notes <b>thoroughly</b>.</li>
+              <li>Revise the important <b>facts, concepts and formulas</b>.</li>
+              <li>Attempt a test only after your preparation for that subject is <b>complete</b>.</li>
+            </ul>
+            <a class="plan-link" href="notes.html">Open the notes <span aria-hidden="true">→</span></a>
+          </li>
+          <li class="plan-step s2 tilt reveal" style="--d:120ms">
+            <div class="plan-top"><span class="plan-n">2</span><span class="plan-tag">Subject-wise tests</span></div>
+            <h3>Practise subject by subject</h3>
+            <ul class="plan-list">
+              <li>Start with <b>one subject at a time</b>.</li>
+              <li>Answer the <b>familiar questions first</b>, then try the remaining ones.</li>
+              <li>Manage your time wisely — <b>don't spend too long</b> on a single question.</li>
+              <li>Correct your mistakes, then <b>repeat</b> for the next subject.</li>
+            </ul>
+            <a class="plan-link" href="#subject-tests">Subject-wise tests <span aria-hidden="true">→</span></a>
+          </li>
+          <li class="plan-step s3 tilt reveal" style="--d:240ms">
+            <div class="plan-top"><span class="plan-n">3</span><span class="plan-tag">Full mock tests</span></div>
+            <h3>Analyse, improve, then go full length</h3>
+            <ul class="plan-list">
+              <li>After each test, <b>review every question</b> carefully.</li>
+              <li>Find your <b>wrong and unanswered</b> questions — they show your weak areas.</li>
+              <li>Revisit the related notes, formulas and theory; practise until you feel <b>confident</b>.</li>
+              <li>Done for every subject? Take the <b>full mock tests</b> for the real exam experience.</li>
+            </ul>
+            <a class="plan-link" href="#full-mocks">Full mock tests <span aria-hidden="true">→</span></a>
+          </li>
         </ol>
       </div>
     </section>
