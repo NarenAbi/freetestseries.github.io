@@ -1,0 +1,1034 @@
+<!-- Measurements & Instrumentation – handwritten-style short notes (theory, formulas, tables, graphs; no worked examples).
+     Same block kinds as content-em.html. -->
+
+<section class="cover" data-head="">
+  <div class="cv-top">TNPSC AE (Electrical) · TANGEDCO · Measurements &amp; Instrumentation</div>
+  <h1>Measurements &amp;<br><span>Instrumentation</span></h1>
+  <div class="cv-sub">Handwritten-style short notes<br>concepts · formulas · circuits · tables · exam traps</div>
+  <div class="fig" data-fig="mcover"></div>
+  <div class="cv-chips"><span class="r">17 chapters</span><span class="g">every bridge &amp; meter</span><span class="b">transducers sketched</span></div>
+  <div class="cv-copy"><b>© 2026 · All rights reserved</b><span>RK Sir · Electrical Nest (RK Electrical Grid) with Kumudhini Ma'am (Asst. Prof.)</span><small>These notes — text, formulas, figures and layout — are our original work. No part may be copied, printed, reproduced, uploaded or shared in any form without our written permission.</small></div>
+  <div class="cv-author">Written by RK Sir · Electrical Nest <small>(RK Electrical Grid) with Kumudhini Ma'am (Asst. Prof.)</small></div>
+  <div class="cv-foot">FreeTestSeries · free revision notes · edition Dec 2026</div>
+</section>
+
+<section class="key" data-head="How to read these notes">
+  <h2>How to read these notes</h2>
+  <p>Every colour and box has one fixed meaning. Learn the code once, then your eyes find things fast.</p>
+  <div class="box f"><b class="tag">Formula</b>A result you must <b>memorise</b>. Blue ink, boxed.</div>
+  <div class="box star"><b class="tag">★ Frequently asked</b>Asked again and again in TNPSC / TANGEDCO / GATE papers. Revise these the night before.</div>
+  <div class="box der"><b class="tag">Method</b><ol><li>Numbered steps for a procedure.</li><li>Do it once on paper with a pen.</li></ol><div class="res">Final rule written here.</div></div>
+  <p class="rem"><b>Remember:</b> a short point that clears a common doubt.</p>
+  <p class="trap"><b>× Trap:</b> a mistake students make in the exam hall.</p>
+  <p class="tip"><b>Exam tip:</b> a shortcut that saves time.</p>
+  <p><mark>Yellow</mark> = key words in options. <mark class="g">Green</mark> = conditions. <mark class="p">Pink</mark> = numbers to remember.</p>
+  <h3>The syllabus in one line</h3>
+  <p>Measurement unit: units &amp; standards, errors &amp; statistics, PMMC / MI / dynamometer / induction instruments, extension of range, power &amp; energy measurement, potentiometers, DC &amp; AC bridges, CT &amp; PT, digital meters, CRO / DSO, Q-meter, transducers (resistive, inductive, capacitive, piezo, strain gauge, temperature, pressure, flow, speed, vibration) and data acquisition.</p>
+  <p class="tip"><b>Plan:</b> one chapter per sitting → redraw every bridge and meter yourself → take the Measurements and Instrumentation test → before the exam re-read only the ★ boxes and the formula sheet.</p>
+</section>
+
+<!-- ============================== CHAPTER 1 ============================== -->
+<section class="chap" data-head="1 · Measurement Basics &amp; Errors">
+  <div class="cn">1</div><h1>Measurement Basics &amp; Errors</h1>
+  <p class="lead">Units and standards, what makes an instrument good (static and dynamic characteristics), the three kinds of error, combining errors and the statistics of readings.</p>
+  <div class="fig" data-fig="accprec"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>SI units &amp; dimensions</li><li>Standards &amp; standard cells</li><li>Methods &amp; classification</li><li>Static characteristics</li><li>Dynamic characteristics</li><li>Types of error</li><li>Limiting error</li><li>Combination of errors</li><li>Statistics &amp; Gaussian curve</li><li>Loading effect</li></ol></div>
+  <p class="wt">★ Often asked: accuracy vs precision, limiting error at part scale, error in P = I²R, standard deviation, probable error 0.6745σ, Weston cell 1.0186 V, manganin.</p>
+</section>
+
+<h2>1.1 SI units &amp; dimensions</h2>
+<table class="keep t"><tr><th>Base quantity</th><th>Unit</th><th>Base quantity</th><th>Unit</th></tr>
+<tr><td>Length</td><td>metre (m)</td><td>Temperature</td><td>kelvin (K)</td></tr>
+<tr><td>Mass</td><td>kilogram (kg)</td><td>Amount of substance</td><td>mole (mol)</td></tr>
+<tr><td>Time</td><td>second (s)</td><td>Luminous intensity</td><td>candela (cd)</td></tr>
+<tr><td>Electric current</td><td>ampere (A)</td><td colspan="2"><mark>Volt, ohm, coulomb, watt are derived</mark> — not base units</td></tr></table>
+<div class="box f"><b class="tag">Formula · dimensions (M L T I)</b><div class="eq">Power [ML²T<sup>−3</sup>] &nbsp; V [ML²T<sup>−3</sup>I<sup>−1</sup>] &nbsp; <b>R [ML²T<sup>−3</sup>I<sup>−2</sup>]</b></div><div class="eq">L [ML²T<sup>−2</sup>I<sup>−2</sup>] &nbsp; C [M<sup>−1</sup>L<sup>−2</sup>T<sup>4</sup>I²] &nbsp; Q [TI] &nbsp; φ [ML²T<sup>−2</sup>I<sup>−1</sup>] &nbsp; B [MT<sup>−2</sup>I<sup>−1</sup>]</div></div>
+<p class="tip"><b>Trick:</b> start from P = VI = I²R ⇒ R = P/I²; L = V·t/I; C = Q/V. Any dimension follows from these.</p>
+
+<h2>1.2 Standards</h2>
+<table class="keep t"><tr><th>Standard</th><th>Kept at</th><th>Use</th></tr>
+<tr><td><b>International</b></td><td>International Bureau (BIPM)</td><td>highest accuracy; not for routine use</td></tr>
+<tr><td><b>Primary</b></td><td>national labs (NPL India)</td><td>verify &amp; calibrate secondary standards</td></tr>
+<tr><td><b>Secondary</b></td><td>industrial measurement labs</td><td>reference for working standards</td></tr>
+<tr><td><b>Working</b></td><td>every lab / workshop</td><td><mark>routine checking &amp; calibration</mark> of lab and industrial instruments</td></tr></table>
+<ul><li><b>Weston (cadmium) standard cell</b>: saturated type emf <mark class="p">1.01864 V at 20 °C</mark> (≈ 1.0186 V); unsaturated type 1.0190–1.0194 V, smaller temperature coefficient. Draw no more than ~100 µA; internal resistance 500–800 Ω. Today's primary voltage standard: <b>Josephson junction</b>.</li>
+<li><b>Standard resistor</b>: <mark>manganin</mark> (Cu 84 %, Mn 12 %, Ni 4 %) — very <mark class="g">low temperature coefficient</mark>, high resistivity, <mark class="g">low thermo-emf against copper</mark>, stable with age. Bifilar winding = non-inductive. Primary resistance standard: quantum Hall effect.</li>
+<li>Constantan (Cu–Ni) also has low temperature coefficient but <b>high thermo-emf with copper</b> → used in thermocouples and strain gauges, not in standards.</li>
+<li>Standard inductor: wound on marble/porcelain former; standard capacitor: air or mica dielectric.</li></ul>
+
+<h2>1.3 Methods &amp; classification of instruments</h2>
+<ul><li><b>Direct method</b>: compare with a standard directly (metre scale). <b>Indirect</b>: calculate from other measurements (P = VI).</li>
+<li><b>Deflection type</b>: the quantity produces a deflection (PMMC ammeter) — fast, less accurate. <b>Null type</b>: a balance is obtained, detector reads zero (bridges, potentiometer) — <mark>more accurate</mark>, no loading at balance, slower.</li>
+<li><b>Absolute instruments</b>: answer from constants of the instrument (tangent galvanometer, Rayleigh current balance) — no calibration needed. <b>Secondary instruments</b>: must be calibrated against an absolute one (all practical meters).</li>
+<li>Secondary instruments: <b>indicating</b> (ammeter, voltmeter, wattmeter — show the present value), <b>recording</b> (chart recorder — continuous record), <b>integrating</b> (energy meter, ampere-hour meter — total over time).</li></ul>
+
+<h2>1.4 Static characteristics</h2>
+<div class="fig" data-fig="statchar"></div>
+<table class="t"><tr><th>Term</th><th>Meaning</th></tr>
+<tr><td><b>Accuracy</b></td><td>closeness of the reading to the <mark>true value</mark>. Given as % of full scale, % of reading or % of span.</td></tr>
+<tr><td><b>Precision</b></td><td>closeness of repeated readings <mark>to each other</mark> (consistency / reproducibility). Precise ≠ accurate.</td></tr>
+<tr><td><b>Sensitivity</b></td><td>change in output / change in input (e.g. mm per Ω, divisions per µA). <b>Deflection factor</b> (inverse sensitivity) = input/output.</td></tr>
+<tr><td><b>Resolution</b></td><td><mark>smallest change</mark> in input that produces a detectable change in output (discrimination).</td></tr>
+<tr><td><b>Threshold</b></td><td>smallest input <b>starting from zero</b> that gives a detectable output.</td></tr>
+<tr><td><b>Dead zone</b></td><td>largest input range for which there is no output (friction, backlash). <b>Dead time</b>: delay before the output starts to respond.</td></tr>
+<tr><td><b>Hysteresis</b></td><td>different readings for increasing and decreasing input (friction, magnetic hysteresis, elastic after-effect).</td></tr>
+<tr><td><b>Linearity</b></td><td>max deviation of the calibration curve from a straight line, as % of full scale.</td></tr>
+<tr><td><b>Drift</b></td><td>slow change of reading with time for a constant input. <b>Zero drift</b> (whole curve shifts), <b>span (sensitivity) drift</b> (slope changes), <b>zonal drift</b> (part of range).</td></tr>
+<tr><td><b>Repeatability / Reproducibility</b></td><td>same reading, same conditions, short time / same reading after a long time or changed conditions.</td></tr>
+<tr><td><b>Range / Span</b></td><td>range = lowest to highest value (e.g. −10 to 50 °C); span = difference (60 °C).</td></tr>
+<tr><td><b>Static error</b></td><td>measured value − true value.</td></tr></table>
+<p class="trap"><b>× Trap:</b> resolution is the smallest <i>change</i> the meter can respond to; threshold is the smallest value <i>from zero</i>. Sensitivity is a ratio (output/input).</p>
+
+<h2>1.5 Dynamic characteristics</h2>
+<div class="fig" data-fig="order"></div>
+<ul><li><b>Speed of response</b> — how fast it responds; <b>measuring lag</b> — delay in response (retardation or time-delay type); <b>fidelity</b> — reproduces the input waveform without dynamic error; <b>dynamic error</b> — difference between true and indicated value of a changing quantity.</li>
+<li><b>Zero order</b>: output follows input instantly (potentiometer). <b>First order</b>: one energy store, time constant τ (thermometer, RC). <b>Second order</b>: two energy stores — natural frequency ω<sub>n</sub> and damping ratio ζ (galvanometer, spring–mass, moving-coil instruments).</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq">1st order step: y = 1 − e<sup>−t/τ</sup> → 63.2 % at t = τ; settles in ≈ 4τ to 5τ</div><div class="eq">2nd order: ω<sub>n</sub> = √(K/J) ; ζ = D/(2√(KJ)) ; best instruments use ζ ≈ 0.6 – 0.7</div></div>
+
+<h2>1.6 Types of error</h2>
+<table class="t"><tr><th>Type</th><th>Cause</th><th>Cure</th></tr>
+<tr><td><b>Gross errors</b></td><td>human mistakes — misreading, <mark>wrong range</mark>, wrong scale, improper connection, wrong calculation</td><td>care; take 3 or more readings, preferably by different people</td></tr>
+<tr><td><b>Systematic — instrumental</b></td><td>defects in the instrument: <mark>friction in bearings</mark>, irregular spring tension, stretched spring, wrong calibration, loading effect</td><td>calibrate, correction factors, careful selection</td></tr>
+<tr><td><b>Systematic — environmental</b></td><td>temperature, humidity, pressure, stray magnetic / electric fields, dust</td><td>air-conditioning, shielding, compensation, hermetic sealing</td></tr>
+<tr><td><b>Systematic — observational</b></td><td><mark>parallax</mark>, individual bias of the observer</td><td>mirror scale (knife-edge pointer), digital display</td></tr>
+<tr><td><b>Random (residual)</b></td><td>unknown, small, varying causes left after all others are removed</td><td><mark>statistical treatment</mark> — many readings, mean &amp; standard deviation</td></tr></table>
+<div class="box f"><b class="tag">Formula · error</b><div class="eq">Absolute (static) error δA = A<sub>m</sub> − A<sub>t</sub> ; static correction = −δA = A<sub>t</sub> − A<sub>m</sub></div><div class="eq">Relative error ε<sub>r</sub> = δA/A<sub>t</sub> ; % error = (A<sub>m</sub> − A<sub>t</sub>)/A<sub>t</sub> × 100 ; accuracy = 1 − |ε<sub>r</sub>|</div></div>
+
+<h2>1.7 Limiting (guarantee) error</h2>
+<div class="box star"><b class="tag">★ Frequently asked</b>Accuracy is guaranteed as ± x % of <b>full-scale</b>. The absolute error δA = x % × FS is the same everywhere on the scale, so the % error at a lower reading is larger.
+<div class="eq">% limiting error at reading A = (FS / A) × (x %)</div><div class="res">Always use the upper part of the scale (above ½ – ⅔ of FS).</div></div>
+
+<h2>1.8 Combination of errors</h2>
+<table class="keep t"><tr><th>Result</th><th>Limiting error</th></tr>
+<tr><td>X = A + B or A − B</td><td><b>absolute</b> errors add: δX = ±(δA + δB); relative = (δA + δB)/(A ± B) — a difference of nearly equal values gives a <mark>huge</mark> relative error</td></tr>
+<tr><td>X = AB or A/B</td><td><b>relative (%)</b> errors add: δX/X = ±(δA/A + δB/B)</td></tr>
+<tr><td>X = A<sup>n</sup></td><td>δX/X = ±n (δA/A)</td></tr>
+<tr><td>X = A<sup>m</sup>B<sup>n</sup>/C<sup>p</sup></td><td>δX/X = ±(m δA/A + n δB/B + p δC/C) — signs always add for limiting error</td></tr>
+<tr><td>Standard (probable) error of combination</td><td>root-sum-square: δX/X = √[(m δA/A)² + (n δB/B)² + …]</td></tr></table>
+<p class="tip"><b>Quick:</b> P = I²R → %P = 2(%I) + %R. P = V²/R → 2(%V) + %R. R = V/I → %V + %I.</p>
+
+<h2>1.9 Statistics of readings</h2>
+<div class="fig" data-fig="gauss"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Mean x̄ = Σx/n ; deviation d = x − x̄ (Σd = 0) ; average deviation D = Σ|d|/n</div><div class="eq">Standard deviation σ = √(Σd²/n) for n ≥ 20 ; <b>s = √(Σd²/(n − 1)) for small n</b> ; variance V = σ²</div><div class="eq">Probable error of one reading r<sub>1</sub> = <mark class="p">0.6745 σ</mark> ; of the mean r<sub>m</sub> = r<sub>1</sub>/√(n − 1) ; standard deviation of mean σ<sub>m</sub> = σ/√n</div></div>
+<table class="keep t"><tr><th>Band about the mean</th><th>±0.6745σ</th><th>±σ</th><th>±2σ</th><th>±3σ</th></tr>
+<tr><td>% of readings inside</td><td>50 %</td><td>68.27 %</td><td>95.45 %</td><td>99.73 %</td></tr></table>
+<ul><li>Random errors follow the <b>normal (Gaussian)</b> law: small errors more likely than large, + and − equally likely.</li>
+<li>Average deviation shows precision; a small σ = high precision (sharp, tall curve).</li></ul>
+
+<h2>1.10 Loading effect &amp; calibration</h2>
+<ul><li>Connecting a meter <b>changes</b> the circuit: a voltmeter in parallel draws current (reads low if its resistance is not ≫ the circuit's Thevenin resistance); an ammeter in series adds resistance.</li>
+<li>Voltmeter loading: V<sub>read</sub> = V<sub>th</sub> × R<sub>v</sub>/(R<sub>v</sub> + R<sub>th</sub>). Use high sensitivity (Ω/V) meters or electronic (FET-input) voltmeters.</li>
+<li><b>Calibration</b>: compare with a standard of higher accuracy (at least 4–10 times better) and draw a calibration (correction) curve. Traceability: working → secondary → primary → international.</li></ul>
+
+<!-- ============================== CHAPTER 2 ============================== -->
+<section class="chap" data-head="2 · Analog Indicating Instruments">
+  <div class="cn">2</div><h1>Analog Indicating Instruments</h1>
+  <p class="lead">Every pointer instrument needs three torques — deflecting, controlling and damping. Know how each is produced and why critical damping is chosen.</p>
+  <div class="fig" data-fig="damping"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Effects used</li><li>Deflecting torque</li><li>Controlling torque: spring &amp; gravity</li><li>Damping torque &amp; methods</li><li>Supporting the moving system</li><li>Ammeter vs voltmeter</li></ol></div>
+  <p class="wt">★ Often asked: which torque brings the pointer quickly to rest, damping method of PMMC / MI, spring vs gravity control, ammeter low resistance in series.</p>
+</section>
+
+<h2>2.1 Effects used in instruments</h2>
+<table class="keep t"><tr><th>Effect</th><th>Instruments</th></tr>
+<tr><td>Magnetic</td><td>PMMC, moving iron, electrodynamometer</td></tr>
+<tr><td>Heating</td><td>hot-wire, thermocouple instruments</td></tr>
+<tr><td>Electrostatic</td><td>electrostatic voltmeters (only voltage)</td></tr>
+<tr><td>Induction</td><td>induction ammeter/voltmeter, <mark>energy meter</mark> (AC only)</td></tr>
+<tr><td>Hall effect</td><td>flux meter, clamp-on DC meter, Poynting wattmeter</td></tr>
+<tr><td>Chemical (electrolytic)</td><td>DC ampere-hour meters</td></tr></table>
+
+<h2>2.2 The three torques</h2>
+<ol class="steps"><li><b>Deflecting (operating) torque T<sub>d</sub></b>: produced by the quantity being measured; moves the pointer from zero.</li>
+<li><b>Controlling (restoring) torque T<sub>c</sub></b>: opposes T<sub>d</sub>, increases with deflection; pointer stops where T<sub>c</sub> = T<sub>d</sub>; brings pointer back to <b>zero</b> when the quantity is removed.</li>
+<li><b>Damping torque</b>: acts <mark>only while the pointer moves</mark> (∝ velocity); brings the pointer to its final position quickly without oscillation. Zero at rest → it does not change the final reading.</li></ol>
+<div class="box f"><b class="tag">Formula · controlling torque</b><div class="eq">Spring control: T<sub>c</sub> = Kθ, K = Ebt³/12l → with T<sub>d</sub> ∝ I: θ ∝ I (uniform scale)</div><div class="eq">Gravity control: T<sub>c</sub> = Wl sin θ → θ ∝ sin<sup>−1</sup>(I) (cramped scale; must be <b>vertical</b>)</div></div>
+<table class="keep t"><tr><th>Spring control</th><th>Gravity control</th></tr>
+<tr><td>two spiral hair-springs wound opposite (cancel temperature effect); phosphor-bronze — non-magnetic, low resistivity, low temperature coefficient</td><td>small adjustable weight on the moving system</td></tr>
+<tr><td>any position; uniform scale for T<sub>d</sub> ∝ I</td><td>vertical position only; non-uniform scale; cheap; no fatigue / temperature effect</td></tr>
+<tr><td>springs also lead current into the moving coil (PMMC)</td><td>rarely used now</td></tr></table>
+
+<h2>2.3 Damping</h2>
+<ul><li><b>Under-damped</b>: pointer oscillates before rest. <b>Over-damped</b>: sluggish. <b>Critically damped</b>: fastest without overshoot. Practical meters are kept <mark>slightly under-damped</mark> (ζ ≈ 0.6–0.8) so the pointer reaches the reading quickly.</li></ul>
+<table class="keep t"><tr><th>Method</th><th>How</th><th>Used in</th></tr>
+<tr><td><b>Air friction</b></td><td>light vane / piston in a closed chamber</td><td><mark>MI, electrodynamometer</mark>, hot-wire (weak fields)</td></tr>
+<tr><td><b>Fluid friction</b></td><td>vanes in oil — also gives buoyancy</td><td>electrostatic (Kelvin) voltmeters, some relays</td></tr>
+<tr><td><b>Eddy current</b></td><td>conducting (Al) former / disc moving in a magnet field</td><td><mark>PMMC</mark> (Al former), <mark>energy meter</mark> (brake magnet), galvanometers</td></tr>
+<tr><td>Electromagnetic</td><td>current induced in the moving coil itself</td><td>galvanometers (choose external R)</td></tr></table>
+<p class="trap"><b>× Trap:</b> eddy-current damping is NOT used in MI and dynamometer instruments — a damping magnet would distort their weak operating field. They use air friction.</p>
+
+<h2>2.4 Moving-system support &amp; ammeter vs voltmeter</h2>
+<ul><li>Supports: jewel bearings with pivots, taut-band suspension (no friction, used in sensitive meters), suspension (galvanometers). Want high <b>torque/weight</b> ratio to reduce frictional error.</li>
+<li>Pointer: knife-edge with a mirror below scale to avoid parallax. Balance weights so the reading is the same in any position.</li></ul>
+<table class="keep t"><tr><th>Ammeter</th><th>Voltmeter</th></tr>
+<tr><td>in <mark>series</mark> with load</td><td>in <mark>parallel</mark> with load</td></tr>
+<tr><td>very <mark>low</mark> resistance (ideal 0)</td><td>very <mark>high</mark> resistance (ideal ∞)</td></tr>
+<tr><td>range extended by <b>shunt</b> (parallel R)</td><td>range extended by <b>multiplier</b> (series R)</td></tr>
+<tr><td>connecting in parallel by mistake → short circuit, burns out</td><td>in series by mistake → reads ≈ supply, little current, no damage</td></tr></table>
+
+<!-- ============================== CHAPTER 3 ============================== -->
+<section class="chap" data-head="3 · PMMC Instruments">
+  <div class="cn">3</div><h1>PMMC Instruments</h1>
+  <p class="lead">The permanent-magnet moving-coil (D'Arsonval) movement: the most accurate analog meter for DC, the heart of multimeters, and the basis of galvanometers.</p>
+  <div class="fig" data-fig="pmmc"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Construction &amp; torque</li><li>Merits &amp; demerits</li><li>Errors &amp; swamping</li><li>Shunts — ammeter</li><li>Ayrton shunt</li><li>Multipliers — voltmeter</li><li>Sensitivity (Ω/V)</li><li>Galvanometers</li></ol></div>
+  <p class="wt">★ Often asked: why PMMC is DC only, uniform scale, eddy-current damping, swamping resistance, shunt / multiplier values, sensitivity = 1/I<sub>fs</sub>.</p>
+</section>
+
+<h2>3.1 Construction &amp; torque</h2>
+<ul><li><b>Permanent magnet</b> (Alnico, Alcomax; now rare-earth) with soft-iron pole shoes and a fixed cylindrical soft-iron <b>core</b> → uniform <mark>radial</mark> field in the air gap.</li>
+<li>Rectangular <b>coil</b> of fine copper wire wound on a light <b>aluminium former</b> → eddy currents in the former give <mark>damping</mark>.</li>
+<li>Two phosphor-bronze <b>spiral springs</b> give <mark>control</mark> and also carry current to the coil. Taut-band versions for high sensitivity.</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq">T<sub>d</sub> = NBAI = G I &nbsp;(G = NBA, displacement constant) ; T<sub>c</sub> = Kθ</div><div class="eq">θ = (NBA/K) I = (G/K) I → <b>linear (uniform) scale</b></div></div>
+<div class="box star"><b class="tag">★ PMMC on AC</b>On AC the torque reverses every half-cycle; the heavy moving system follows the <b>average</b> torque, which is <b>zero</b> for sinusoidal AC. So it reads zero (it may vibrate at 2f only at very low frequency). It responds to the <mark>average (DC) value</mark> → AC needs a rectifier.</div>
+
+<h2>3.2 Merits &amp; demerits</h2>
+<table class="keep t"><tr><th>Advantages</th><th>Disadvantages</th></tr>
+<tr><td>uniform scale; long scale (up to 270°)</td><td><mark>DC only</mark> (without rectifier)</td></tr>
+<tr><td>very high sensitivity, low power (25 µW – 200 µW)</td><td>costlier than MI</td></tr>
+<tr><td>high accuracy (0.1 – 2 %), no hysteresis loss</td><td>ageing of magnet &amp; springs → errors</td></tr>
+<tr><td>efficient eddy-current damping</td><td>friction from jewel bearings</td></tr>
+<tr><td>strong own field → little stray-field error</td><td>overload burns the delicate coil / springs</td></tr>
+<tr><td>range easily extended with shunts / multipliers</td><td></td></tr></table>
+
+<h2>3.3 Errors &amp; swamping resistance</h2>
+<ul><li>Weakening of magnet (reads low), weakening of springs (reads high) — the two partly cancel; <b>temperature</b>: copper coil resistance rises ≈ 0.4 %/°C.</li>
+<li><b>Swamping resistance</b>: a <mark>manganin</mark> resistor (zero temperature coefficient) <b>in series</b> with the copper coil, usually ≈ 3 times (up to 20–30 times) the coil resistance, so that the total resistance hardly changes with temperature → reduces <mark>temperature error</mark>. Price: lower sensitivity (needs more voltage for full scale).</li>
+<li>For ammeters with shunts: the shunt (manganin) and coil (copper) have different coefficients → use swamping resistor or a Swinburne compensation network.</li></ul>
+
+<h2>3.4 Extension of range</h2>
+<div class="fig" data-fig="shuntmult"></div>
+<div class="box f"><b class="tag">Formula · shunt (ammeter)</b><div class="eq">I<sub>m</sub>R<sub>m</sub> = (I − I<sub>m</sub>)R<sub>sh</sub> ⇒ <b>R<sub>sh</sub> = R<sub>m</sub>/(m − 1)</b> , m = I/I<sub>m</sub> (multiplying power)</div></div>
+<div class="box f"><b class="tag">Formula · multiplier (voltmeter)</b><div class="eq">V = I<sub>m</sub>(R<sub>m</sub> + R<sub>se</sub>) ⇒ <b>R<sub>se</sub> = V/I<sub>m</sub> − R<sub>m</sub> = R<sub>m</sub>(m − 1)</b> , m = V/v = V/(I<sub>m</sub>R<sub>m</sub>)</div></div>
+<ul><li>Shunt requirements: manganin, low temperature coefficient, low thermo-emf with copper, 4-terminal (current + potential terminals) for large currents; shunts are used up to ≈ 100–200 A (CTs for AC above that).</li>
+<li>Multiplier requirements: manganin/constantan, non-inductive (bifilar), stable; mounted inside up to ≈ 500 V, external for higher voltages.</li></ul>
+<div class="fig" data-fig="ayrton"></div>
+<p class="rem"><b>Ayrton (universal) shunt:</b> one tapped resistor string gives several ranges. On the highest range only the smallest section shunts the meter. Its make-before-break switching never leaves the meter without a shunt.</p>
+
+<h2>3.5 Voltmeter sensitivity</h2>
+<div class="box star"><b class="tag">★ Frequently asked</b><div class="eq">Sensitivity S = 1/I<sub>fs</sub> (Ω/V) &nbsp; ; &nbsp; R<sub>v</sub> = S × range</div><div class="res">50 µA meter → 20 kΩ/V; 1 mA meter → 1 kΩ/V. Higher Ω/V = less loading.</div></div>
+<ul><li>Multi-range voltmeter: individual multipliers or a series string (potential divider). Total R<sub>v</sub> on each range = S × that range.</li>
+<li>On AC (rectifier) ranges the sensitivity is lower: ≈ 0.9 × DC sensitivity for a full-wave rectifier, 0.45 × DC for half-wave.</li></ul>
+
+<h2>3.6 Galvanometers</h2>
+<table class="t"><tr><th>Type</th><th>Key points</th></tr>
+<tr><td><b>D'Arsonval</b> (moving coil)</td><td>detects small DC currents / null in DC bridges and potentiometers. Current sensitivity S<sub>i</sub> = θ/I (mm/µA at 1 m); voltage sensitivity S<sub>v</sub> = θ/V; megohm sensitivity = R (MΩ) giving 1 division per 1 V. Critical-damping resistance external (CDRX).</td></tr>
+<tr><td><b>Ballistic</b></td><td>measures a <mark>charge</mark> (or flux) passing in a short time: moving system with large moment of inertia, very little damping; first throw θ<sub>1</sub> ∝ Q: Q = K<sub>q</sub>θ<sub>1</sub>. Used for magnetic measurements (flux, B–H).</td></tr>
+<tr><td><b>Vibration</b></td><td>AC <mark>null detector at power frequency</mark> (5 Hz–1 kHz); its natural frequency is tuned (by tension / length) to the supply frequency → resonance → large vibration of the light spot.</td></tr>
+<tr><td><b>Flux meter</b></td><td>a ballistic galvanometer with very small control torque and heavy electromagnetic damping; deflection ∝ change in flux linkage, independent of time.</td></tr></table>
+
+<!-- ============================== CHAPTER 4 ============================== -->
+<section class="chap" data-head="4 · MI, Dynamometer &amp; Other Instruments">
+  <div class="cn">4</div><h1>MI, Dynamometer &amp; Other Instruments</h1>
+  <p class="lead">Moving-iron, electrodynamometer, electrostatic, rectifier, thermal and induction instruments — what each responds to, their scales and where they are used.</p>
+  <div class="fig" data-fig="mitype"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Moving iron</li><li>MI errors</li><li>Electrodynamometer</li><li>Electrostatic</li><li>Rectifier instruments</li><li>Thermal (RF) instruments</li><li>Induction instruments</li><li>Master comparison table</li></ol></div>
+  <p class="wt">★ Often asked: MI square-law scale, MI reads RMS on AC &amp; DC, transfer instrument, electrostatic = voltmeter only, rectifier meter reading on square wave, thermocouple for RF.</p>
+</section>
+
+<h2>4.1 Moving-iron (MI) instruments</h2>
+<ul><li><b>Attraction type</b>: a soft-iron disc / vane is drawn into the field of a coil.</li>
+<li><b>Repulsion type</b>: two iron vanes inside the coil are magnetised alike and <mark>repel</mark> — <b>radial vane</b> (more sensitive, nearly linear) and <b>co-axial (concentric) vane</b> (long scale, uniform with vane shaping).</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq">T<sub>d</sub> = ½ I² dL/dθ ; spring control ⇒ <b>θ = (I²/2K) dL/dθ</b></div><div class="res">θ ∝ I² (if dL/dθ const) → square-law scale, cramped at the start. Torque ∝ I² ⇒ same direction on AC and DC ⇒ reads <mark>true RMS</mark>.</div></div>
+<div class="fig" data-fig="scales"></div>
+<table class="keep t"><tr><th>Advantages</th><th>Disadvantages</th></tr>
+<tr><td>works on <mark>AC and DC</mark></td><td>non-uniform scale (crowded at start)</td></tr>
+<tr><td>cheap, robust, simple; no current in moving parts</td><td>errors from hysteresis, eddy currents, frequency, stray fields</td></tr>
+<tr><td>high torque/weight; withstands overload</td><td>more power consumption; accuracy ≈ 1–2 %</td></tr>
+<tr><td>used as <b>panel</b> ammeter / voltmeter at power frequency</td><td>cannot be calibrated on DC to use on AC with high precision</td></tr></table>
+
+<h2>4.2 Errors in MI instruments</h2>
+<ul><li><b>Hysteresis</b> (DC): reads higher on descending readings → use nickel-iron alloy, small iron.</li>
+<li><b>Eddy currents</b> in iron parts (AC) → reduce field; minimised by laminated / high-resistivity iron.</li>
+<li><b>Frequency error</b> (voltmeter): coil reactance ωL rises with f → reads <mark>low at higher frequency</mark>; cure: <b>capacitor across part of the multiplier</b> (C = 0.41 L/R²).</li>
+<li><b>Stray magnetic fields</b>: weak operating field → shield with an iron case. <b>Temperature</b>: swamping resistor in voltmeters.</li>
+<li>Waveform error: torque ∝ I² but L varies with I → small error for distorted waves.</li></ul>
+
+<h2>4.3 Electrodynamometer (EDM) instruments</h2>
+<div class="fig" data-fig="edm"></div>
+<ul><li>Two <b>fixed coils</b> (air-cored, carry the main current) and a <b>moving coil</b> between them; <mark>no iron</mark> → no hysteresis / eddy-current error → same calibration on AC and DC.</li>
+<li>Spring control; <mark>air-friction damping</mark>; the moving coil is light → low torque/weight → readings affected by friction.</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq">DC: T<sub>d</sub> = I<sub>1</sub>I<sub>2</sub> dM/dθ ; AC: T<sub>d</sub> = I<sub>1</sub>I<sub>2</sub> cos φ dM/dθ (RMS values)</div><div class="eq">ammeter/voltmeter (coils in series): θ ∝ I² dM/dθ → RMS, square-law scale; wattmeter: θ ∝ VI cos φ → uniform scale</div></div>
+<div class="box star"><b class="tag">★ Transfer instrument</b>Calibrated on DC (against a potentiometer) and then used to measure AC with the same accuracy: <mark>electrodynamometer</mark> (and electrostatic / thermal instruments). Used as standards for calibrating AC meters.</div>
+<ul><li>Disadvantages: low sensitivity, high power consumption, costly, needs magnetic shielding (weak field), frequency error from coil inductance.</li></ul>
+
+<h2>4.4 Electrostatic instruments</h2>
+<ul><li>Force between charged plates: <b>attracted-disc</b> type (absolute, high voltage) and <b>quadrant</b> type (lower voltage, Kelvin multicellular).</li>
+<li>T<sub>d</sub> = ½ V² dC/dθ → <b>θ = (V²/2K) dC/dθ</b> → square law, reads RMS on AC, works on AC/DC.</li>
+<li>Used only as <mark>voltmeters</mark> — mainly for <b>high voltage</b>; extremely low power on DC (no current), no waveform/frequency error; range extended by <b>capacitor potential dividers</b> on AC.</li>
+<li>Disadvantages: small torque, non-uniform scale, costly, large size.</li></ul>
+<p class="trap"><b>× Trap:</b> an electrostatic instrument cannot be made into an ammeter.</p>
+
+<h2>4.5 Rectifier instruments</h2>
+<div class="fig" data-fig="rectmeter"></div>
+<div class="box star"><b class="tag">★ Rectifier meter reading</b>PMMC + bridge rectifier responds to the <b>average</b> of |v|; the scale is marked in RMS of a <b>sine</b>, i.e. reading = 1.11 × V<sub>avg</sub> (form factor of sine = 1.11).
+<div class="eq">full-wave: V<sub>avg</sub> = 0.637V<sub>m</sub> ; half-wave: 0.318V<sub>m</sub> ; reading = 1.11 × V<sub>avg</sub> (full-wave scale)</div><div class="res">Square wave ±10 V: true RMS meter → 10 V; average-responding meter → 1.11 × 10 = 11.1 V.</div></div>
+<ul><li>Non-sinusoidal input → <b>waveform error</b>; true reading = indicated × (actual form factor/1.11).</li>
+<li>Errors from rectifier resistance changing with temperature and current; capacitance of diodes at high frequency. Used in multimeters (AC ranges), as audio-frequency meters.</li>
+<li>Half-wave rectifier meters use a shunting diode to block reverse current (reverse-leakage) through the meter.</li></ul>
+
+<h2>4.6 Thermal &amp; induction instruments</h2>
+<ul><li><b>Thermocouple instrument</b>: heater wire carries the current; a thermocouple on it drives a PMMC. Heating ∝ I² → reads <mark>true RMS</mark>, independent of waveform and frequency → used for <mark>radio-frequency (RF)</mark> currents (up to ≈ 50 MHz). Square-law scale; slow; poor overload capacity.</li>
+<li><b>Hot-wire</b> (expansion of a wire) — obsolete: sluggish, zero shift.</li>
+<li><b>Induction instruments</b>: work only on <mark>AC</mark> (eddy currents in a disc/drum from two phase-displaced fluxes — Ferraris / shaded-pole principle). Long scale (300°), good damping, but frequency and temperature errors, high power — mostly used as <b>energy meters</b>.</li>
+<li><b>Hall-effect</b> instruments: V<sub>H</sub> = R<sub>H</sub>BI/t — clamp-on DC/AC current meters, gaussmeters, wattmeters.</li></ul>
+
+<h2>4.7 Master comparison</h2>
+<table class="t"><tr><th>Instrument</th><th>Use on</th><th>Reads</th><th>Scale</th><th>Damping</th><th>Main use</th></tr>
+<tr><td>PMMC</td><td>DC</td><td>average</td><td>uniform</td><td>eddy current</td><td>DC A, V, Ω, galvanometer</td></tr>
+<tr><td>Moving iron</td><td>AC &amp; DC</td><td>RMS</td><td>square law (non-uniform)</td><td>air friction</td><td>panel A, V (50 Hz)</td></tr>
+<tr><td>Electrodynamometer</td><td>AC &amp; DC</td><td>RMS</td><td>square law (A, V); uniform (W)</td><td>air friction</td><td>wattmeter, transfer standard</td></tr>
+<tr><td>Electrostatic</td><td>AC &amp; DC</td><td>RMS</td><td>square law</td><td>air / fluid</td><td>high-voltage voltmeter</td></tr>
+<tr><td>Thermocouple</td><td>AC &amp; DC</td><td>RMS</td><td>square law</td><td>eddy (PMMC)</td><td>RF current</td></tr>
+<tr><td>Rectifier</td><td>AC</td><td>avg × 1.11</td><td>nearly uniform</td><td>eddy (PMMC)</td><td>multimeter AC ranges</td></tr>
+<tr><td>Induction</td><td>AC only</td><td>RMS</td><td>uniform/long</td><td>eddy current</td><td>energy meter</td></tr></table>
+
+<!-- ============================== CHAPTER 5 ============================== -->
+<section class="chap" data-head="5 · Potentiometers">
+  <div class="cn">5</div><h1>Potentiometers</h1>
+  <p class="lead">A null method for voltage: compare the unknown with a known fall of potential along a uniform wire. At balance no current is drawn, so it is the most accurate DC voltage instrument.</p>
+  <div class="fig" data-fig="pot"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Principle &amp; standardisation</li><li>Crompton DC potentiometer</li><li>Volt-ratio box</li><li>Applications</li><li>AC potentiometers</li></ol></div>
+  <p class="wt">★ Often asked: why potentiometer is accurate (zero current at balance), standardising with Weston cell, calibration of ammeter/voltmeter, polar vs coordinate AC types.</p>
+</section>
+
+<h2>5.1 Principle &amp; standardisation</h2>
+<ul><li>A steady current from a driver battery flows through a <b>uniform slide wire</b>; the voltage per unit length k is constant.</li>
+<li><b>Standardisation</b>: set the slider at the length matching the standard cell emf (e.g. 1.0186 V) and adjust the rheostat until the galvanometer shows null. Now the dial reads volts directly.</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq">E<sub>s</sub> = k l<sub>s</sub> ; E = k l ⇒ <b>E = E<sub>s</sub> (l / l<sub>s</sub>)</b></div></div>
+<ul><li>Advantages: <mark>no current drawn</mark> at balance → no loading, lead resistance irrelevant, infinite input impedance; accuracy depends only on the standard cell and wire uniformity; can be standardised any time.</li>
+<li><b>Crompton (laboratory) potentiometer</b>: 15 fixed coils (0.1 V each) + a circular slide wire (0.1 V with 200 divisions) → reads to 0.1 mV; range ≈ 1.6 V. Driver ≈ 2 V.</li>
+<li>Higher voltages: <b>volt-ratio box</b> (precision potential divider, 1.5 V output, ratios like 1:10, 1:100). Currents: measure drop across a <b>standard resistance</b>: I = V/R<sub>s</sub>.</li></ul>
+<table class="keep t"><tr><th>Application</th><th>How</th></tr>
+<tr><td>Calibrate voltmeter</td><td>voltmeter reading vs potentiometer reading (through volt-ratio box)</td></tr>
+<tr><td>Calibrate ammeter</td><td>potentiometer measures V across standard R in series with ammeter → I = V/R</td></tr>
+<tr><td>Measure resistance</td><td>compare drops across unknown and standard R carrying the same current: R<sub>x</sub> = R<sub>s</sub> V<sub>x</sub>/V<sub>s</sub></td></tr>
+<tr><td>Measure power</td><td>V via ratio box, I via standard R</td></tr></table>
+
+<h2>5.2 AC potentiometers</h2>
+<ul><li>Must match <b>magnitude and phase</b>; supply from the same source; standardised using a transfer instrument (electrodynamometer) or thermal converter; detector = vibration galvanometer or headphones.</li></ul>
+<table class="keep t"><tr><th>Polar type (Drysdale–Tinsley)</th><th>Coordinate type (Gall–Tinsley)</th></tr>
+<tr><td>reads magnitude on one scale and phase angle on another (phase-shifting transformer)</td><td>two slide wires fed by currents in quadrature → in-phase and quadrature components V<sub>1</sub>, V<sub>2</sub></td></tr>
+<tr><td>V∠θ directly</td><td>V = √(V<sub>1</sub>² + V<sub>2</sub>²), θ = tan<sup>−1</sup>(V<sub>2</sub>/V<sub>1</sub>)</td></tr></table>
+<p class="rem"><b>Uses of AC potentiometers:</b> calibration of AC meters, testing of CTs (ratio and phase errors), measurement of self-inductance and iron loss, magnetic testing.</p>
+
+<!-- ============================== CHAPTER 6 ============================== -->
+<section class="chap" data-head="6 · Measurement of Power">
+  <div class="cn">6</div><h1>Measurement of Power</h1>
+  <p class="lead">The electrodynamometer wattmeter, its errors and their cures, low-power-factor wattmeters, Blondel's theorem and the two-wattmeter method.</p>
+  <div class="fig" data-fig="wattconn"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>DC power &amp; connections</li><li>EDM wattmeter</li><li>Errors: PC inductance, connections</li><li>LPF wattmeter</li><li>Blondel's theorem</li><li>Two-wattmeter method</li><li>One-wattmeter methods &amp; VAR</li></ol></div>
+  <p class="wt">★ Often asked: W1, W2 at different pf, pf from readings, negative reading, number of wattmeters for 3φ4w, LPF wattmeter features, PC inductance error, VAR with one wattmeter.</p>
+</section>
+
+<h2>6.1 DC power &amp; the wattmeter</h2>
+<ul><li>DC: P = VI using A and V; with the voltmeter on the load side the ammeter reads I<sub>load</sub> + I<sub>v</sub> (error = V²/R<sub>v</sub>); with the voltmeter on the supply side it includes the ammeter drop (error = I²R<sub>a</sub>).</li>
+<li><b>Electrodynamometer wattmeter</b>: <mark>current coil (CC)</mark> = fixed coils, thick wire, few turns, in <b>series</b> with load; <mark>pressure coil (PC)</mark> = moving coil + high non-inductive series resistance R<sub>p</sub>, across the load.</li>
+<li>Deflection θ ∝ VI cos φ (average power) → <b>uniform scale</b>; works on AC and DC; air damping; spring control.</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq">T<sub>d</sub> = (V/R<sub>p</sub>) I cos φ dM/dθ ⇒ θ = (VI cos φ/KR<sub>p</sub>) dM/dθ ∝ P</div></div>
+
+<h2>6.2 Wattmeter errors</h2>
+<div class="fig" data-fig="beta"></div>
+<div class="box star"><b class="tag">★ Pressure-coil inductance error</b>The PC current lags V by β = tan<sup>−1</sup>(ωL<sub>p</sub>/R<sub>p</sub>).
+<div class="eq">reading = VI cos β cos(φ − β) ; true power = VI cos φ</div><div class="eq">true power = <b>[cos φ / (cos β cos(φ − β))] × reading</b> ; error ≈ VI sin φ tan β</div><div class="res">Lagging pf → wattmeter reads high; leading pf → reads low. Error grows at low pf. Cure: a capacitor across part of R<sub>p</sub>.</div></div>
+<table class="keep t"><tr><th>Error</th><th>Cause</th><th>Cure</th></tr>
+<tr><td>Connection — PC on load side</td><td>CC current includes PC current → reads load power + PC loss V²/R<sub>p</sub></td><td><b>compensating coil</b> (in series with PC, wound with CC, opposite)</td></tr>
+<tr><td>Connection — PC on supply side</td><td>PC voltage includes CC drop → reads load + I²R<sub>c</sub></td><td>use this connection only when the load current is small (CC drop negligible)</td></tr>
+<tr><td>PC inductance</td><td>Ip lags V by β</td><td>capacitor across part of series R</td></tr>
+<tr><td>PC capacitance</td><td>Ip leads (opposite of above)</td><td>—</td></tr>
+<tr><td>Eddy currents</td><td>in metal parts, lag</td><td>non-metallic parts, stranded CC</td></tr>
+<tr><td>Stray fields</td><td>weak field</td><td>shielding, astatic construction</td></tr></table>
+<p class="tip"><b>Which connection?</b> PC on <mark>supply side</mark> for <b>low current / high-impedance load</b> (CC drop negligible); PC on <mark>load side</mark> for <b>high current / low-impedance load</b> (PC current negligible) — and the compensating coil removes even that.</p>
+
+<h2>6.3 Low-power-factor (LPF) wattmeter</h2>
+<ul><li>At low pf (0.1–0.3) the torque is small even at full current and voltage and errors (β, friction) are large in comparison.</li>
+<li>Features: <mark>PC of low resistance</mark> (larger PC current → more torque), <b>compensating coil</b> for PC current, <b>compensation for PC inductance</b> (capacitor), small control torque (light springs), light moving system, full-scale at low pf (e.g. 0.2). Used in open-circuit tests of transformers/motors.</li></ul>
+
+<h2>6.4 Three-phase power — Blondel's theorem</h2>
+<div class="box star"><b class="tag">★ Blondel's theorem</b>In an <b>n-wire</b> system the total power is measured by <b>(n − 1)</b> wattmeters, all PCs returning to the wire without a CC.<div class="res">3-φ 4-wire (unbalanced) → <mark>3 wattmeters</mark>; 3-φ 3-wire (balanced or unbalanced, star or delta) → <mark>2 wattmeters</mark>.</div></div>
+
+<h2>6.5 Two-wattmeter method</h2>
+<div class="fig" data-fig="twowatt"></div>
+<div class="box f"><b class="tag">Formula (balanced, lagging φ)</b><div class="eq">W<sub>1</sub> = V<sub>L</sub>I<sub>L</sub> cos(30° − φ) ; W<sub>2</sub> = V<sub>L</sub>I<sub>L</sub> cos(30° + φ)</div><div class="eq">P = W<sub>1</sub> + W<sub>2</sub> ; W<sub>1</sub> − W<sub>2</sub> = V<sub>L</sub>I<sub>L</sub> sin φ ; Q = √3(W<sub>1</sub> − W<sub>2</sub>)</div><div class="eq"><b>tan φ = √3 (W<sub>1</sub> − W<sub>2</sub>)/(W<sub>1</sub> + W<sub>2</sub>)</b></div></div>
+<div class="fig" data-fig="twowattpf"></div>
+<table class="keep t"><tr><th>pf (cos φ)</th><th>φ</th><th>Readings</th></tr>
+<tr><td>1</td><td>0°</td><td>W<sub>1</sub> = W<sub>2</sub> (each P/2)</td></tr>
+<tr><td>0.866</td><td>30°</td><td>W<sub>2</sub> = W<sub>1</sub>/2</td></tr>
+<tr><td>0.5</td><td>60°</td><td><mark>W<sub>2</sub> = 0</mark>, W<sub>1</sub> = total P</td></tr>
+<tr><td>&lt; 0.5</td><td>&gt; 60°</td><td><mark>W<sub>2</sub> negative</mark> — reverse its PC (or CC) connection to read, then P = W<sub>1</sub> − |W<sub>2</sub>|</td></tr>
+<tr><td>0</td><td>90°</td><td>W<sub>1</sub> = −W<sub>2</sub> (P = 0)</td></tr></table>
+<p class="trap"><b>× Trap:</b> when one reading is negative, put it in the formulas with its minus sign: P = W<sub>1</sub> + W<sub>2</sub> = W<sub>1</sub> − |W<sub>2</sub>|; tan φ uses W<sub>1</sub> − (−|W<sub>2</sub>|) = W<sub>1</sub> + |W<sub>2</sub>|.</p>
+<p class="rem"><b>Leading pf:</b> the roles swap — W<sub>2</sub> becomes the higher reading. The two readings alone cannot tell lag from lead (need to know the phase sequence).</p>
+
+<h2>6.6 One-wattmeter methods &amp; reactive power</h2>
+<ul><li><b>Balanced load, neutral available</b>: one wattmeter in one phase → P = 3W.</li>
+<li><b>Balanced, no neutral</b>: artificial star point with two resistors equal to the PC resistance → P = 3W.</li>
+<li><b>Two-way switch method</b>: one wattmeter switched between the two positions of the two-wattmeter method (balanced loads only).</li></ul>
+<div class="box star"><b class="tag">★ Reactive power with one wattmeter</b>CC in line R, PC across lines Y and B: reading W = V<sub>L</sub>I<sub>L</sub> sin φ (quadrature voltage).<div class="eq">total reactive power Q = √3 W = √3 V<sub>L</sub>I<sub>L</sub> sin φ</div></div>
+<ul><li>Varmeters: an electrodynamometer wattmeter with the PC voltage shifted 90° (highly inductive PC). Three-phase: two-element meters, trivector meter (kWh, kVArh, kVAh).</li>
+<li>With instrument transformers: true P = wattmeter reading × CT ratio × PT ratio.</li></ul>
+
+<!-- ============================== CHAPTER 7 ============================== -->
+<section class="chap" data-head="7 · Energy, PF &amp; Frequency Meters">
+  <div class="cn">7</div><h1>Energy, PF &amp; Frequency Meters</h1>
+  <p class="lead">The induction energy meter — construction, theory, errors and adjustments, testing — then electronic &amp; smart meters, power-factor meters, frequency meters and synchroscopes.</p>
+  <div class="fig" data-fig="emeter"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Induction energy meter</li><li>Theory &amp; meter constant</li><li>Errors &amp; adjustments</li><li>Creeping</li><li>Testing &amp; phantom loading</li><li>Static &amp; smart meters</li><li>Power-factor meters</li><li>Frequency meters &amp; synchroscope</li></ol></div>
+  <p class="wt">★ Often asked: creeping and its cure, phantom loading, meter constant &amp; revolutions, energy meter is an integrating instrument, braking magnet, 90° lag of shunt flux, pf meter has no control spring.</p>
+</section>
+
+<h2>7.1 Single-phase induction energy meter</h2>
+<ul><li>An <mark>integrating</mark> instrument (records kWh). Four systems:
+<ol><li><b>Driving system</b>: <b>shunt magnet</b> (pressure coil, many turns of fine wire, highly inductive — flux φ<sub>p</sub> ∝ V, lagging V by nearly 90°) and <b>series magnet</b> (current coil, few turns, φ<sub>s</sub> ∝ I, in phase with I).</li>
+<li><b>Moving system</b>: light <b>aluminium disc</b> on a spindle — eddy currents induced by the two fluxes give torque.</li>
+<li><b>Braking system</b>: permanent <b>brake magnet</b> near the disc edge → eddy-current braking torque ∝ speed. Moving the magnet radially adjusts the speed (full-load adjustment).</li>
+<li><b>Registering (counting) system</b>: gear train to dials / cyclometer.</li></ol></li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq">T<sub>d</sub> ∝ φ<sub>p</sub>φ<sub>s</sub> sin Δ ∝ VI sin(Δ − φ) ; with Δ = 90°: T<sub>d</sub> ∝ VI cos φ = power</div><div class="eq">T<sub>B</sub> ∝ N (speed) ⇒ N ∝ P ⇒ revolutions ∝ ∫P dt = energy</div><div class="eq"><b>Meter constant K</b> (rev/kWh) ; revolutions = K × kWh ; registered energy = revolutions / K</div><div class="eq">% error = (registered − true)/true × 100</div></div>
+<p class="rem"><b>Why Δ = 90°?</b> The shunt-magnet flux must lag the voltage by exactly 90°. The coil's resistance and iron loss make it slightly less, so <b>lag adjustment</b> (shading bands / copper loop with adjustable resistance on the shunt magnet) is provided.</p>
+
+<h2>7.2 Errors &amp; adjustments</h2>
+<table class="t"><tr><th>Error</th><th>Adjustment</th></tr>
+<tr><td>Speed wrong at full load</td><td><b>full-load (main speed) adjustment</b>: move the brake magnet radially (or its magnetic shunt)</td></tr>
+<tr><td>Friction at light load</td><td><b>light-load (friction) compensation</b>: small shading loop / vane under the shunt magnet gives a small extra forward torque (set at ≈ 5–10 % load)</td></tr>
+<tr><td>Phase error (Δ ≠ 90°) → errors at low pf</td><td><b>lag (pf) adjustment</b>: shading bands / copper ring, adjust at 0.5 pf lagging</td></tr>
+<tr><td>Creeping</td><td>two diametrically opposite <b>holes in the disc</b>, or a small iron <b>hook / tongue</b> on the spindle attracted by the brake magnet</td></tr>
+<tr><td>Overload error (self-braking by series flux)</td><td>magnetic shunts on series magnet; make series flux small vs brake flux</td></tr>
+<tr><td>Voltage, frequency, temperature</td><td>design: high resistivity paths, saturable shunts, temperature-compensating shunt on brake magnet</td></tr></table>
+<div class="box star"><b class="tag">★ Creeping</b>Slow, <mark>continuous rotation of the disc when only the pressure coil is energised and no load current flows</mark>. Causes: over-compensation for friction, excessive supply voltage, vibration, stray fields. Cure: holes in the disc on opposite sides, or an iron hook on the spindle.</div>
+
+<h2>7.3 Testing of energy meters</h2>
+<ul><li>Compare with a <b>rotating sub-standard</b> or standard wattmeter + stopwatch; check at various loads and pf.</li>
+<li><b>Phantom (fictitious) loading</b>: the pressure circuit gets normal voltage from one source; the current circuit gets rated current from a separate <b>low-voltage</b> source (via a phase-shifter for pf). Because the current circuit needs only a few volts, <mark>very little power is used</mark> for testing large-capacity meters.</li></ul>
+
+<h2>7.4 Other energy meters</h2>
+<ul><li><b>Three-phase meters</b>: two-element (3-φ 3-wire, Blondel) or three-element (3-φ 4-wire) on one spindle or two discs.</li>
+<li><b>DC meters</b>: mercury-motor meter (ampere-hour), Elihu-Thomson commutator motor meter.</li>
+<li><b>Maximum-demand indicator</b> (Merz–Price) — highest average kW over a demand interval (15/30 min). <b>Trivector meter</b>: kWh, kVArh and kVAh.</li>
+<li><b>Electronic (static) energy meter</b>: voltage &amp; current sensors (resistive divider, CT/shunt/Rogowski) → ADC → multiplier (DSP) → pulse output, LCD, LED pulses for testing; no moving parts, accurate (class 1, 0.5S), tamper detection, multi-tariff.</li>
+<li><b>Smart meter</b>: electronic meter + <mark>two-way communication</mark> (AMI/AMR) — remote reading, remote connect/disconnect, time-of-day tariff, prepaid, load profile, outage and tamper alerts, net-metering for rooftop solar.</li></ul>
+
+<h2>7.5 Power-factor meters</h2>
+<ul><li><b>Electrodynamometer (single-phase)</b>: two crossed moving coils (one through R, one through L, 90° apart in space) in the field of the current coil; <mark>no controlling spring</mark> — the pointer settles where the two torques balance; θ = φ.</li>
+<li><b>Three-phase EDM pf meter</b>: two/three moving coils fed from different phases (120°).</li>
+<li><b>Moving-iron pf meters</b>: rotating-field (3-φ) and alternating-field types — cheaper, robust, 360° scale possible.</li></ul>
+<p class="trap"><b>× Trap:</b> pf meters, frequency meters (ratio type), megger, synchroscope are <b>ratio-meters</b> — no control spring; the pointer stays anywhere when switched off.</p>
+
+<h2>7.6 Frequency meters &amp; synchroscope</h2>
+<ul><li><b>Vibrating-reed (Frahm)</b>: steel reeds of graded natural frequencies; the reed in resonance with the supply vibrates most. (Each reed vibrates at twice the supply frequency unless a polarising magnet is used — marked accordingly.)</li>
+<li><b>Electrical resonance type</b> (ferrodynamic), <b>Weston</b> frequency meter (two coils, L and R branches — ratio meter), digital counters (most accurate).</li>
+<li><b>Synchroscope</b>: shows the phase and frequency difference between incoming machine and bus — pointer rotates "fast/slow", close the breaker at 12 o'clock (in phase). <b>Phase-sequence indicator</b>: rotating disc type or two lamps + capacitor/inductor.</li></ul>
+
+<!-- ============================== CHAPTER 8 ============================== -->
+<section class="chap" data-head="8 · AC Bridges &amp; Q-meter">
+  <div class="cn">8</div><h1>AC Bridges &amp; Q-meter</h1>
+  <p class="lead">General balance equation, the inductance bridges (Maxwell, Hay, Anderson, Owen), capacitance bridges (De Sauty, Schering), the Wien frequency bridge, detectors and the Q-meter.</p>
+  <div class="fig" data-fig="maxhay"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Balance conditions</li><li>Detectors &amp; errors</li><li>Maxwell bridges</li><li>Hay's bridge</li><li>Anderson &amp; Owen</li><li>De Sauty &amp; Schering</li><li>Wien bridge</li><li>Mutual-inductance bridges</li><li>Summary table</li><li>Q-meter</li></ol></div>
+  <p class="wt">★ Often asked: which bridge for low/medium/high Q, Schering for dielectric loss, Wien for frequency, Anderson, balance formulas, vibration galvanometer detector, Q-meter principle.</p>
+</section>
+
+<h2>8.1 General balance</h2>
+<div class="box f"><b class="tag">Formula · Z1 opposite Z4, Z2 opposite Z3</b><div class="eq">Balance: <b>Z<sub>1</sub>Z<sub>4</sub> = Z<sub>2</sub>Z<sub>3</sub></b> (products of opposite arms equal)</div><div class="eq">magnitude: |Z<sub>1</sub>||Z<sub>4</sub>| = |Z<sub>2</sub>||Z<sub>3</sub>| &nbsp; and &nbsp; angle: θ<sub>1</sub> + θ<sub>4</sub> = θ<sub>2</sub> + θ<sub>3</sub></div><div class="res">Two conditions → two independent adjustments (real and imaginary parts). Both must hold.</div></div>
+<p class="tip"><b>Quick check:</b> if two adjacent arms are pure resistors, the other two adjacent arms must have the <b>same kind</b> of reactance (both inductive or both capacitive). If two <b>opposite</b> arms are resistors, the other pair must have <b>opposite</b> kinds (one L-type, one C-type) — that is why Maxwell L–C and Hay use a capacitor opposite the inductor.</p>
+<ul><li><b>Detectors</b>: headphones (250 Hz – 4 kHz, most sensitive ≈ 1 kHz), <mark>vibration galvanometer</mark> (power and low audio frequencies, 5 Hz – 1 kHz), tuned amplifier / electronic null detector (wide range).</li>
+<li><b>Sources of error</b>: stray capacitance and leakage to earth, mutual inductance between arms, residuals in components, eddy currents. Cures: shielding, <b>Wagner earth device</b> (puts the detector at earth potential without connecting it to earth), standard components with small residuals.</li>
+<li><b>Sliding balance</b>: when the two balance adjustments interact (low-Q coils in Maxwell bridge), many alternate adjustments are needed → slow convergence.</li></ul>
+
+<h2>8.2 Maxwell's bridges</h2>
+<ul><li><b>Maxwell inductance bridge</b> (L–L comparison): unknown L<sub>1</sub>, R<sub>1</sub> compared with a standard variable inductor L<sub>2</sub>, R<sub>2</sub>: L<sub>1</sub> = (R<sub>3</sub>/R<sub>4</sub>)L<sub>2</sub>, R<sub>1</sub> = (R<sub>3</sub>/R<sub>4</sub>)R<sub>2</sub>.</li></ul>
+<div class="box star"><b class="tag">★ Maxwell inductance–capacitance (Maxwell–Wien) bridge</b>Arm 1: L<sub>x</sub>, R<sub>x</sub>; arms 2, 3: R<sub>2</sub>, R<sub>3</sub>; arm 4 (opposite): R<sub>4</sub> ∥ C<sub>4</sub>.
+<div class="eq">L<sub>x</sub> = R<sub>2</sub>R<sub>3</sub>C<sub>4</sub> ; R<sub>x</sub> = R<sub>2</sub>R<sub>3</sub>/R<sub>4</sub> ; Q = ωL<sub>x</sub>/R<sub>x</sub> = ωC<sub>4</sub>R<sub>4</sub></div><div class="res">Independent of frequency; L measured with a standard capacitor (cheap, accurate). Suited to <mark>medium-Q coils, 1 &lt; Q &lt; 10</mark>.</div></div>
+<ul><li>Not for high Q (needs huge R<sub>4</sub>) or very low Q (sliding balance). Two balance equations independent if R<sub>4</sub> and C<sub>4</sub> are the variables.</li></ul>
+
+<h2>8.3 Hay's bridge</h2>
+<div class="box star"><b class="tag">★ Hay's bridge</b>Like Maxwell L–C but arm 4 has R<sub>4</sub> in <b>series</b> with C<sub>4</sub>.
+<div class="eq">L<sub>x</sub> = R<sub>2</sub>R<sub>3</sub>C<sub>4</sub>/(1 + ω²C<sub>4</sub>²R<sub>4</sub>²) = R<sub>2</sub>R<sub>3</sub>C<sub>4</sub>/(1 + 1/Q²)</div><div class="eq">R<sub>x</sub> = ω²R<sub>2</sub>R<sub>3</sub>R<sub>4</sub>C<sub>4</sub>²/(1 + ω²C<sub>4</sub>²R<sub>4</sub>²) ; Q = 1/(ωC<sub>4</sub>R<sub>4</sub>)</div><div class="res">For <mark>high-Q coils, Q &gt; 10</mark>: 1/Q² negligible ⇒ L<sub>x</sub> ≈ R<sub>2</sub>R<sub>3</sub>C<sub>4</sub> (frequency drops out). Balance is frequency dependent in general.</div></div>
+
+<h2>8.4 Anderson &amp; Owen bridges</h2>
+<ul><li><b>Anderson bridge</b>: a modified Maxwell bridge (extra resistor r and fixed capacitor C feeding the detector). Used for <mark>low-Q coils</mark> and a very wide range of inductance (few µH to H); balance by r and R — converges easily; frequency independent. Disadvantage: more components, more complex equations, extra junction (shielding hard).</li></ul>
+<div class="box f"><b class="tag">Formula · Anderson</b><div class="eq">R<sub>1</sub> = R<sub>2</sub>R<sub>3</sub>/R<sub>4</sub> ; L<sub>1</sub> = C (R<sub>3</sub>/R<sub>4</sub>) [r(R<sub>4</sub> + R<sub>2</sub>) + R<sub>2</sub>R<sub>4</sub>]</div></div>
+<ul><li><b>Owen bridge</b>: two standard capacitors (arm 2: C<sub>2</sub>; arm 3: R<sub>3</sub> + C<sub>3</sub>; arm 4: R<sub>4</sub>); L<sub>1</sub> = C<sub>2</sub>R<sub>3</sub>R<sub>4</sub>, R<sub>1</sub> = R<sub>4</sub>C<sub>2</sub>/C<sub>3</sub>; wide range, frequency independent — used for <b>incremental inductance</b> (iron-cored coils with DC).</li></ul>
+
+<h2>8.5 Capacitance bridges</h2>
+<div class="fig" data-fig="schwien"></div>
+<ul><li><b>De Sauty bridge</b>: simplest; C<sub>1</sub> = C<sub>2</sub>R<sub>4</sub>/R<sub>3</sub>; only for <b>perfect (lossless)</b> capacitors — cannot balance a lossy one. Modified De Sauty adds series R.</li></ul>
+<div class="box star"><b class="tag">★ Schering bridge</b>Arm 1: unknown C<sub>1</sub> with loss r<sub>1</sub>; arm 2: standard lossless C<sub>2</sub>; arm 3: R<sub>3</sub>; arm 4: R<sub>4</sub> ∥ C<sub>4</sub>.
+<div class="eq">C<sub>1</sub> = C<sub>2</sub>(R<sub>4</sub>/R<sub>3</sub>) ; r<sub>1</sub> = R<sub>3</sub>(C<sub>4</sub>/C<sub>2</sub>)</div><div class="eq">dissipation factor D = tan δ = ωC<sub>1</sub>r<sub>1</sub> = <b>ωC<sub>4</sub>R<sub>4</sub></b></div><div class="res">Measures capacitance, <mark>dielectric loss, tan δ, insulation quality</mark> of cables, bushings, insulators. High-voltage Schering: HV on the capacitor arms, low-voltage arms near earth (safe), with earthed screens and Wagner earth.</div></div>
+<p class="rem"><b>Power factor of a dielectric</b> = sin δ ≈ tan δ = D (small δ). Loss angle δ = 90° − φ. A perfect capacitor has D = 0.</p>
+
+<h2>8.6 Wien bridge</h2>
+<div class="box star"><b class="tag">★ Wien bridge — frequency</b>Arm 1: R<sub>1</sub> series C<sub>1</sub>; arm 2: R<sub>2</sub> ∥ C<sub>2</sub>; arms 3, 4: R<sub>3</sub>, R<sub>4</sub>.
+<div class="eq"><b>f = 1/(2π√(R<sub>1</sub>R<sub>2</sub>C<sub>1</sub>C<sub>2</sub>))</b> ; R<sub>3</sub>/R<sub>4</sub> = R<sub>1</sub>/R<sub>2</sub> + C<sub>2</sub>/C<sub>1</sub></div><div class="eq">R<sub>1</sub> = R<sub>2</sub> = R, C<sub>1</sub> = C<sub>2</sub> = C ⇒ f = 1/2πRC and R<sub>3</sub> = 2R<sub>4</sub></div><div class="res">Used for frequency measurement (audio range), <mark>harmonic distortion analysers</mark> (notch filter) and the <b>Wien-bridge oscillator</b>. Sensitive to waveform — harmonics prevent a perfect null.</div></div>
+
+<h2>8.7 Mutual-inductance &amp; other bridges</h2>
+<ul><li><b>Heaviside–Campbell</b> (M by comparison with a standard variable mutual inductor), <b>Campbell</b> (M with standard M), <b>Carey Foster (Heydweiller)</b> bridge — M in terms of capacitance, also used for C.</li>
+<li><b>Resonance bridge</b> (series LC in one arm): f = 1/2π√(LC) at balance — measures L, C or f.</li>
+<li><b>Universal impedance bridge</b> / LCR meter: one instrument switched for R, L, C, Q, D.</li></ul>
+
+<h2>8.8 Summary of AC bridges</h2>
+<table class="t"><tr><th>Bridge</th><th>Measures</th><th>Key result</th><th>Notes</th></tr>
+<tr><td>Maxwell L–L</td><td>L by comparison with standard L</td><td>L<sub>1</sub> = (R<sub>3</sub>/R<sub>4</sub>)L<sub>2</sub></td><td>needs variable standard L</td></tr>
+<tr><td>Maxwell L–C</td><td>L, medium Q (1–10)</td><td>L = R<sub>2</sub>R<sub>3</sub>C<sub>4</sub></td><td>f-independent</td></tr>
+<tr><td>Hay</td><td>L, high Q (&gt;10)</td><td>L ≈ R<sub>2</sub>R<sub>3</sub>C<sub>4</sub></td><td>f-dependent; R<sub>4</sub> series C<sub>4</sub></td></tr>
+<tr><td>Anderson</td><td>L, low Q, wide range</td><td>see formula</td><td>easy convergence</td></tr>
+<tr><td>Owen</td><td>L, incremental L</td><td>L = C<sub>2</sub>R<sub>3</sub>R<sub>4</sub></td><td>two capacitors</td></tr>
+<tr><td>De Sauty</td><td>C (lossless)</td><td>C<sub>1</sub> = C<sub>2</sub>R<sub>4</sub>/R<sub>3</sub></td><td>no loss balance</td></tr>
+<tr><td>Schering</td><td>C, tan δ, dielectric loss</td><td>C<sub>1</sub> = C<sub>2</sub>R<sub>4</sub>/R<sub>3</sub>, D = ωC<sub>4</sub>R<sub>4</sub></td><td>HV insulation testing</td></tr>
+<tr><td>Wien</td><td>frequency</td><td>f = 1/2π√(R<sub>1</sub>R<sub>2</sub>C<sub>1</sub>C<sub>2</sub>)</td><td>distortion analyser, oscillator</td></tr>
+<tr><td>Wheatstone</td><td>medium R (DC)</td><td>R = PS/Q</td><td>1 Ω – 100 kΩ</td></tr>
+<tr><td>Kelvin double</td><td>low R (DC)</td><td>R = (P/Q)S</td><td>&lt; 1 Ω</td></tr>
+<tr><td>Carey Foster / Campbell</td><td>mutual inductance</td><td>—</td><td>—</td></tr></table>
+
+<h2>8.9 Q-meter</h2>
+<div class="fig" data-fig="qmeter"></div>
+<ul><li>Works on <mark>series resonance</mark>: a small known voltage e is injected across a tiny shunt (≈ 0.02 Ω) into a series circuit of the test coil and a calibrated variable capacitor; at resonance the capacitor voltage E<sub>c</sub> = Qe → the voltmeter is marked directly in Q.</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Q = E<sub>c</sub>/e = ωL/R = 1/(ωCR) ; L = 1/(4π²f²C)</div><div class="eq">distributed (self) capacitance: tune C<sub>1</sub> at f<sub>1</sub> and C<sub>2</sub> at f<sub>2</sub> = nf<sub>1</sub> ⇒ <b>C<sub>d</sub> = (C<sub>1</sub> − n²C<sub>2</sub>)/(n² − 1)</b> ; n = 2: C<sub>d</sub> = (C<sub>1</sub> − 4C<sub>2</sub>)/3</div><div class="eq">true Q = Q<sub>meas</sub>(1 + C<sub>d</sub>/C) ; the shunt resistance makes Q<sub>meas</sub> slightly low</div></div>
+<ul><li>Also measures small/large capacitance and inductance by <b>series or parallel substitution</b> (insertion) methods, effective resistance and dielectric properties at radio frequencies (50 kHz – 50 MHz).</li></ul>
+
+<!-- ============================== CHAPTER 9 ============================== -->
+<section class="chap" data-head="9 · Measurement of Resistance">
+  <div class="cn">9</div><h1>Measurement of Resistance</h1>
+  <p class="lead">Low, medium and high resistances need different methods. Kelvin double bridge for low, Wheatstone for medium, megger and loss-of-charge for high — plus ohmmeters and earth resistance.</p>
+  <div class="fig" data-fig="wheat"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Classification</li><li>Ammeter–voltmeter method</li><li>Wheatstone bridge</li><li>Kelvin double bridge &amp; 4-terminal R</li><li>Ohmmeters</li><li>High R: megger, loss of charge</li><li>Earth resistance</li></ol></div>
+  <p class="wt">★ Often asked: Kelvin bridge for &lt; 1 Ω, Wheatstone balance, megger &amp; guard terminal, series ohmmeter zero at right, earth tester, AV method errors, loss of charge formula.</p>
+</section>
+
+<h2>9.1 Classification</h2>
+<table class="keep t"><tr><th>Low (&lt; 1 Ω)</th><th>Medium (1 Ω – 0.1 MΩ)</th><th>High (&gt; 0.1 MΩ)</th></tr>
+<tr><td>armature &amp; series-field windings, ammeter shunts, contacts, cable lengths</td><td>most resistors, coils</td><td>insulation resistance, cable insulation, very high value resistors</td></tr>
+<tr><td><mark>Kelvin double bridge</mark>, potentiometer, AV method, ducter</td><td><mark>Wheatstone bridge</mark>, AV method, substitution, ohmmeter</td><td><mark>megger</mark>, loss of charge, direct deflection, megohm bridge</td></tr></table>
+<p class="rem"><b>Why low R is hard:</b> lead and contact resistances (≈ mΩ) are comparable to the unknown. Solution: <b>four-terminal</b> resistors — two current terminals and two potential terminals; the measured value is between the potential terminals only.</p>
+
+<h2>9.2 Ammeter–voltmeter method</h2>
+<table class="keep t"><tr><th>Voltmeter across R only (ammeter outside)</th><th>Ammeter in series with R, voltmeter across both</th></tr>
+<tr><td>R<sub>meas</sub> = R ∥ R<sub>v</sub> → reads <mark>low</mark></td><td>R<sub>meas</sub> = R + R<sub>a</sub> → reads <mark>high</mark></td></tr>
+<tr><td>good for <b>low R</b> (R ≪ R<sub>v</sub>)</td><td>good for <b>high R</b> (R ≫ R<sub>a</sub>)</td></tr></table>
+<p class="tip"><b>Rule:</b> the two methods give equal error when R = √(R<sub>a</sub>R<sub>v</sub>). Below that use the first, above it the second. True R = R<sub>m</sub>R<sub>v</sub>/(R<sub>v</sub> − R<sub>m</sub>) for the first connection.</p>
+
+<h2>9.3 Wheatstone bridge</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Balance (no galvanometer current): P/Q = R/S ⇒ <b>R = (P/Q) S</b> &nbsp; (PS = QR)</div><div class="eq">galvanometer current near balance: Thevenin — E<sub>th</sub> = E[R/(R + S) − P/(P + Q)] , R<sub>th</sub> = (P∥Q) + (R∥S)</div></div>
+<ul><li>Range ≈ 1 Ω – 100 kΩ (to MΩ with sensitive detectors). Accuracy limited by the standard arms (0.05 %), galvanometer sensitivity, thermo-emfs, lead &amp; contact resistance (bad below 1 Ω), leakage (bad for very high R).</li>
+<li>Best sensitivity when all arms are nearly equal. The galvanometer and battery may be interchanged without changing the balance condition.</li>
+<li>Variants: <b>Carey Foster slide-wire bridge</b> (difference of two nearly equal resistances), <b>post-office box</b>, <b>Murray and Varley loop tests</b> (cable fault location).</li></ul>
+
+<h2>9.4 Kelvin double bridge</h2>
+<div class="fig" data-fig="kelvin"></div>
+<div class="box star"><b class="tag">★ Kelvin double bridge — low resistance</b>A second (inner) set of ratio arms p, q is connected across the link r joining R and S, with p/q = P/Q. The effect of the link and lead resistance cancels.
+<div class="eq">R = (P/Q)S + [qr/(p + q + r)] (P/Q − p/q) &nbsp; ⇒ with P/Q = p/q: <b>R = (P/Q) S</b></div><div class="res">Measures 1 µΩ – 1 Ω (≈ 0.1 µΩ with care) with ± 0.05 – 0.2 % accuracy. Use four-terminal R and S; reverse the current to cancel thermo-emfs.</div></div>
+
+<h2>9.5 Ohmmeters</h2>
+<div class="fig" data-fig="ohmm"></div>
+<table class="keep t"><tr><th>Series ohmmeter</th><th>Shunt ohmmeter</th></tr>
+<tr><td>R<sub>x</sub> in series with battery, R<sub>1</sub>, meter</td><td>R<sub>x</sub> connected across (in parallel with) the meter</td></tr>
+<tr><td>R<sub>x</sub> = 0 → full-scale ⇒ <mark>zero at right</mark>, ∞ at left</td><td>R<sub>x</sub> = 0 → no meter current ⇒ <mark>zero at left</mark>, ∞ at right</td></tr>
+<tr><td>for medium/high R; half-scale reading at R<sub>x</sub> = R<sub>h</sub> (internal resistance)</td><td>for <b>low</b> R; switch off when not in use (battery drains)</td></tr>
+<tr><td>zero-adjust by shunt R<sub>2</sub> across meter (battery ageing)</td><td>—</td></tr></table>
+<p class="rem"><b>Ohmmeter scales are non-linear</b> (crowded at high R). In a multimeter the battery polarity on the Ω range is often reversed at the terminals (red lead = negative) in analog meters.</p>
+
+<h2>9.6 High resistance &amp; insulation</h2>
+<ul><li><b>Megger</b> (insulation tester): hand-driven (or electronic) DC generator 500 V / 1 kV / 2.5 kV / 5 kV + a <mark>crossed-coil ratio meter</mark>: current (deflecting) coil in series with R<sub>x</sub>, pressure (control) coil across the generator. <b>No control spring</b>; deflection depends on the ratio of the two currents → <mark>independent of generator voltage/speed</mark>. Terminals: Line, Earth, <b>Guard</b>.</li></ul>
+<div class="fig" data-fig="megger"></div>
+<div class="box star"><b class="tag">★ Guard terminal / guard wire</b>Surface <mark>leakage current</mark> over the insulation surface is collected by a guard ring/wire and returned directly to the generator, <b>bypassing</b> the measuring (current) coil → only the volume (true insulation) resistance is measured.</div>
+<ul><li>Pointer rests anywhere when not driven (no spring). Insulation resistance falls with temperature &amp; moisture. <b>Polarisation index</b> PI = IR(10 min)/IR(1 min); PI &gt; 2 good. Dielectric absorption ratio = IR(60 s)/IR(30 s).</li>
+<li><b>Direct deflection method</b>: sensitive galvanometer + high voltage — insulation of cables (guarded).</li>
+<li><b>Loss-of-charge method</b>: a charged capacitor C discharges through R<sub>x</sub>.</li></ul>
+<div class="fig" data-fig="loc"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq">v = V e<sup>−t/RC</sup> ⇒ <b>R = t / [C ln(V/v)] = 0.4343 t / [C log<sub>10</sub>(V/v)]</b></div><div class="eq">leakage of C itself: R' measured with C alone; R<sub>x</sub> = R<sub>1</sub>R'/(R' − R<sub>1</sub>)</div><div class="eq">insulation resistance of a cable: R = (ρ/2πl) ln(R<sub>2</sub>/R<sub>1</sub>)</div></div>
+<ul><li><b>Megohm bridge</b>: a Wheatstone bridge with high-voltage supply and guard — up to 10<sup>6</sup> MΩ.</li></ul>
+
+<h2>9.7 Earth resistance</h2>
+<div class="fig" data-fig="earth"></div>
+<ul><li><b>Fall-of-potential method</b>: current I passes between the earth electrode E and a current spike C; the potential spike P is moved along E–C. The flat part of the R = V/I curve gives the true earth resistance — at about <mark>62 % of the E–C distance</mark>.</li>
+<li><b>Earth tester (megger earth tester)</b>: hand generator + <mark>current reverser and rectifier</mark> (rotating commutators) → <b>AC flows through the soil</b> (avoids electrolytic back-emf and polarisation) while the ohmmeter coils get DC. Reads ohms directly.</li>
+<li>Typical earth resistance targets: large substations &lt; 1 Ω, small substations &lt; 2 Ω, distribution poles &lt; 10 Ω. Lowered by more electrodes in parallel, deeper rods, salt + charcoal (treated earth pit), watering.</li></ul>
+
+<!-- ============================== CHAPTER 10 ============================== -->
+<section class="chap" data-head="10 · Instrument Transformers">
+  <div class="cn">10</div><h1>Instrument Transformers</h1>
+  <p class="lead">CTs and PTs step large currents and voltages down to 5 A (1 A) and 110 V so that standard low-range meters and relays can be used safely. Know their errors and the open-secondary danger.</p>
+  <div class="fig" data-fig="ctpt"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Why instrument transformers</li><li>Ratios &amp; burden</li><li>CT theory &amp; errors</li><li>Open-circuited CT</li><li>Reducing CT errors</li><li>PT &amp; CVT</li><li>CT vs PT table</li></ol></div>
+  <p class="wt">★ Often asked: CT secondary must never be open, CT core material, ratio error definition, burden in VA, primary current from reading, power through CT and PT.</p>
+</section>
+
+<h2>10.1 Why &amp; basic terms</h2>
+<ul><li>Advantages: <mark>isolation</mark> of meters/relays from high voltage (safety), standard 5 A / 110 V meters for any range, low power, meters can be placed remotely, one CT/PT feeds several instruments. Disadvantage: they work only on AC.</li>
+<li>Secondary ratings: CT <mark class="p">5 A or 1 A</mark> (1 A for long leads); PT <mark class="p">110 V</mark> (line-to-line) or 110/√3 V.</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq">nominal ratio K<sub>n</sub> = rated primary / rated secondary ; actual ratio R = primary / secondary (actual)</div><div class="eq"><b>% ratio error = (K<sub>n</sub> − R)/R × 100</b> ; ratio correction factor RCF = R/K<sub>n</sub></div><div class="eq">primary quantity = K<sub>n</sub> × meter reading ; P = W × K<sub>CT</sub> × K<sub>PT</sub></div><div class="eq">burden = VA consumed by the secondary load at rated secondary current/voltage = I<sub>s</sub>²Z<sub>b</sub> (CT)</div></div>
+<ul><li><b>Phase-angle error</b> θ: angle between the primary phasor and the reversed secondary phasor. Positive when the reversed secondary leads. Matters for wattmeters, energy meters and pf meters (not for ammeters/voltmeters).</li>
+<li>Burden is stated in <mark>VA</mark> (e.g. 15 VA) — often also as impedance in Ω at rated current.</li></ul>
+
+<h2>10.2 Current transformer (CT)</h2>
+<ul><li>Primary (one or few turns, or a bar / the line itself) in <b>series</b> with the line; current set by the load, not by the CT. Secondary has many turns and feeds low-impedance meters → works almost <mark>short-circuited</mark>.</li>
+<li>Types: wound, bar-primary, ring/window (through-type), bushing CT, clamp-on CT (tong tester).</li></ul>
+<div class="box f"><b class="tag">Formula · CT errors</b><div class="eq">n = N<sub>s</sub>/N<sub>p</sub> ; δ = phase angle of secondary circuit ; I<sub>m</sub>, I<sub>w</sub> = magnetising &amp; loss components of I<sub>0</sub></div><div class="eq">actual ratio R ≈ n + (I<sub>m</sub> sin δ + I<sub>w</sub> cos δ)/I<sub>s</sub></div><div class="eq">phase angle θ ≈ (180/π)(I<sub>m</sub> cos δ − I<sub>w</sub> sin δ)/(n I<sub>s</sub>) degrees</div><div class="res">Errors come from the exciting current I<sub>0</sub> — keep it small.</div></div>
+<div class="box star"><b class="tag">★ Never open the CT secondary on load</b>With the secondary open there is no back-ampere-turn; the whole primary current magnetises the core:
+<ol><li>flux rises enormously → core <mark>saturates</mark>, large core loss → overheating;</li><li><mark>very high voltage</mark> induced across the open secondary → insulation breakdown, danger to life;</li><li>residual magnetism left in the core → later ratio and phase errors.</li></ol><div class="res">Always <b>short the secondary</b> (shorting switch) before removing an instrument.</div></div>
+<ul><li>Reducing CT errors: core of <mark>high permeability, low loss</mark> material — nickel–iron alloys (mumetal, permalloy) or CRGO steel; low flux density; short magnetic path (ring/toroidal core, no joints); low secondary burden; windings close together (low leakage); <b>turns compensation</b> (reduce secondary turns by 1 or 2 to correct ratio error).</li>
+<li>Accuracy classes: metering 0.1, 0.2, 0.5, 1 (and 0.2S, 0.5S); protection 5P10, 10P20 (composite error 5 %/10 % at 10/20 × rated current). <b>Knee-point voltage</b> matters for protection CTs; metering CTs should saturate early to protect meters.</li></ul>
+
+<h2>10.3 Potential transformer (PT / VT)</h2>
+<ul><li>A precise step-down transformer connected <b>across</b> the line; secondary feeds high-impedance voltmeters/PCs → works almost <mark>open-circuited</mark>. Never short its secondary (huge current); fuse the primary.</li>
+<li>Errors from winding resistance and leakage reactance (series drops) and exciting current. Reduced by: low flux density core, thick conductors, low leakage, turns compensation.</li>
+<li>Types: electromagnetic (up to ≈ 132 kV), <b>capacitor voltage transformer (CVT)</b> — capacitor divider + small IVT, cheaper at EHV, also used for power-line-carrier communication. Two PTs in open delta, three single-phase in star.</li></ul>
+<table class="keep t"><tr><th>CT</th><th>PT</th></tr>
+<tr><td>primary in series with line</td><td>primary across the line</td></tr>
+<tr><td>primary current independent of secondary burden</td><td>primary current depends on secondary load</td></tr>
+<tr><td>secondary nearly short-circuited</td><td>secondary nearly open-circuited</td></tr>
+<tr><td>never open secondary</td><td>never short secondary</td></tr>
+<tr><td>flux density varies widely with line current</td><td>flux density nearly constant</td></tr>
+<tr><td>rated 5 A / 1 A secondary</td><td>rated 110 V secondary</td></tr></table>
+<p class="tip"><b>Quick:</b> 500/5 A CT, ammeter reads 3.5 A → I<sub>p</sub> = 100 × 3.5 = 350 A. 11 kV/110 V PT, voltmeter 105 V → V = 100 × 105 = 10.5 kV.</p>
+
+<!-- ============================== CHAPTER 11 ============================== -->
+<section class="chap" data-head="11 · Digital Instruments &amp; Data Acquisition">
+  <div class="cn">11</div><h1>Digital Instruments &amp; Data Acquisition</h1>
+  <p class="lead">Digital voltmeters and the ADCs inside them, digits and resolution, DMMs and true RMS, frequency counters, electronic instruments, recorders, displays, DACs, data acquisition and PLCs.</p>
+  <div class="fig" data-fig="dualslope"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Digital vs analog</li><li>DVM / ADC types</li><li>Digits &amp; resolution</li><li>DMM &amp; true RMS</li><li>Frequency counter</li><li>Electronic instruments &amp; analysers</li><li>Recorders &amp; displays</li><li>DAC &amp; ADC basics</li><li>Data acquisition</li><li>4–20 mA, PLC, SCADA</li></ol></div>
+  <p class="wt">★ Often asked: dual-slope ADC in DMMs, 3½ digit max 1999, true RMS, flash ADC comparators 2ⁿ − 1, ADC resolution, R-2R ladder, S/H function, 4–20 mA, LCD vs LED, GaAsP.</p>
+</section>
+
+<h2>11.1 Why digital</h2>
+<ul><li>Advantages: no parallax/observational error, high accuracy &amp; resolution, high input impedance (≈ 10 MΩ) → negligible loading, automatic ranging and polarity, digital output to computers, fast readings.</li>
+<li>Disadvantages: needs power, trends (slowly changing values) are harder to follow than a moving pointer, sampling/aliasing, costlier for simple uses.</li></ul>
+
+<h2>11.2 Types of DVM (ADC used)</h2>
+<table class="t"><tr><th>Type</th><th>How it works</th><th>Features</th></tr>
+<tr><td><b>Ramp (single-slope)</b></td><td>time for a linear ramp to go from V<sub>in</sub> to 0 is counted</td><td>simple; accuracy depends on ramp linearity, RC, clock; noise-sensitive</td></tr>
+<tr><td><b>Staircase ramp</b></td><td>DAC staircase compared with input</td><td>simple; slow (2ⁿ steps)</td></tr>
+<tr><td><b>Dual-slope integrating</b></td><td>integrate V<sub>in</sub> for fixed time T<sub>1</sub>, then integrate −V<sub>ref</sub> until zero (T<sub>2</sub>): <b>V<sub>in</sub> = V<sub>ref</sub>T<sub>2</sub>/T<sub>1</sub></b></td><td><mark>used in DMMs</mark>; accuracy independent of R, C and clock drift; <mark>rejects noise / 50 Hz hum</mark> (T<sub>1</sub> = multiple of 20 ms); slow</td></tr>
+<tr><td><b>Successive approximation</b></td><td>binary search, one bit per clock (MSB first)</td><td>fast (n clocks), medium cost; most data-acquisition ADCs</td></tr>
+<tr><td><b>Flash (parallel)</b></td><td>2ⁿ − 1 comparators at once</td><td><mark>fastest</mark>; costly; 4-bit → 15, 8-bit → 255 comparators</td></tr>
+<tr><td><b>Voltage-to-frequency (integrating)</b></td><td>V<sub>in</sub> → pulse frequency, counted in a fixed time</td><td>good noise rejection</td></tr>
+<tr><td><b>Counter / tracking</b>, <b>sigma–delta</b></td><td>up/down counter; oversampling + filter</td><td>sigma-delta: very high resolution (audio, energy meters)</td></tr></table>
+
+<h2>11.3 Digits &amp; resolution</h2>
+<div class="box star"><b class="tag">★ n½-digit display</b>"½ digit" = a leading digit that can only be 0 or 1.
+<div class="eq">3½ digit: max reading <b>1999</b> (± ; "2000 counts") ; 4½ digit: 19999 ; 3¾ digit: 3999</div><div class="eq">resolution R = 1/10<sup>n</sup> (n = full digits) ; 3½ digit on 1 V range → 0.001 V ; 4½ on 1 V → 0.0001 V</div><div class="res">Accuracy is stated as ±(% of reading + number of counts (least significant digits)).</div></div>
+<p class="rem"><b>Over-range:</b> the half digit allows 100 % over-range — a 3½ digit meter on its "1 V" range reads up to 1.999 V.</p>
+
+<h2>11.4 Digital multimeter &amp; true RMS</h2>
+<ul><li>DMM blocks: input attenuator / shunts / ohms current source → AC-to-DC converter → dual-slope ADC → decoder → LCD. Measures V, I, R, diode, continuity, C, f, temperature.</li>
+<li><b>Average-responding</b> AC meters read 1.11 × average — correct only for sine waves.</li>
+<li><b>True RMS meter</b>: gives the correct RMS (heating value) for <mark>any waveform</mark> (non-sinusoidal, distorted, harmonics) within its bandwidth and <b>crest factor</b> (peak/RMS) limit. Methods: thermal converter (thermocouple pair), analog computing (squarer–averager–square-root), digital sampling.</li>
+<li>Crest factor: sine 1.414, square 1, triangle 1.732. Form factor: sine 1.11, square 1, triangle 1.155.</li></ul>
+
+<h2>11.5 Frequency counter &amp; timer</h2>
+<div class="fig" data-fig="counter"></div>
+<ul><li>Input → amplifier + <b>Schmitt trigger</b> (pulses) → main gate opened for a precise time T by the <b>crystal time base</b> (oven-controlled for accuracy) → decade counters → display. <b>f = N/T</b>.</li>
+<li><b>Gating error ±1 count</b> → relative error 1/N, large at low frequency → use <b>period mode</b> (count time-base pulses during one or many periods of the input) for low frequencies. Other errors: time-base error, trigger-level error.</li>
+<li>Modes: frequency, period, ratio (f<sub>1</sub>/f<sub>2</sub>), time interval, totalising (events). Prescalers extend the range to GHz.</li></ul>
+
+<h2>11.6 Electronic instruments &amp; analysers</h2>
+<ul><li><b>Electronic voltmeter</b> (VTVM/FET-VM): amplifier ahead of the meter → <mark>very high input impedance</mark> (10 MΩ and more), high sensitivity, wide frequency range, low loading. Types: average, peak, true RMS responding; differential voltmeter (null method, very high accuracy).</li>
+<li><b>Wave analyser</b>: narrow-band tuned voltmeter — amplitude of each frequency component one at a time.</li>
+<li><b>Spectrum analyser</b>: displays <mark>amplitude versus frequency</mark> on a screen (swept superheterodyne or FFT). Used for harmonics, noise, modulation, RF signals. (CRO = amplitude vs time.)</li>
+<li><b>Harmonic distortion analyser</b>: removes the fundamental (Wien-bridge notch) and measures the rest → THD = √(ΣV<sub>h</sub>²)/V<sub>1</sub>.</li>
+<li><b>Logic analyser</b>: many digital channels, timing and state analysis. <b>Network analyser</b>: gain/phase vs frequency of networks.</li>
+<li><b>Power-quality analyser</b>: measures <mark>harmonics (THD)</mark>, voltage sags/swells, interruptions, flicker, transients, unbalance, pf, kW/kVAr/kVA, energy — for distribution networks and industrial loads.</li></ul>
+
+<h2>11.7 Recorders &amp; displays</h2>
+<ul><li><b>Strip-chart recorder</b>: variable vs time (galvanometric or self-balancing potentiometric). <b>X–Y recorder</b>: plots <mark>one variable against another</mark> (B–H loops, characteristics of devices, V–I curves) using two servo systems.</li>
+<li><b>Magnetic tape recording</b>: <b>direct recording</b> — wide bandwidth (≈ 50 Hz – 2 MHz) but <mark>cannot record DC</mark> or very low frequency (output ∝ dφ/dt); <b>FM recording</b> — signal frequency-modulates a carrier → records <mark>DC</mark> and low frequencies accurately, insensitive to amplitude variations; <b>PDM / digital recording</b> — highest accuracy.</li>
+<li><b>Data logger</b>: <mark>multiplexer</mark> (scanner) selects channels one after another → ADC → memory/printer; unattended long-term recording.</li></ul>
+<table class="keep t"><tr><th>LED display</th><th>LCD</th></tr>
+<tr><td>emits own light — visible in dark</td><td>does not emit — needs ambient/back light</td></tr>
+<tr><td>higher power (≈ 10–20 mA per segment)</td><td><mark>very low power</mark> (µW) — best for battery meters</td></tr>
+<tr><td>fast, rugged, wide temperature range</td><td>slow response, limited temperature range, needs AC drive</td></tr>
+<tr><td>colours: <mark>GaAsP red</mark> (also yellow), GaP green, GaAs infrared, GaN blue</td><td>twisted-nematic liquid crystal, dynamic scattering / field effect</td></tr></table>
+<p class="rem">Other displays: seven-segment (digits), 5 × 7 dot matrix (letters), Nixie tube (gas discharge, obsolete), VFD, OLED.</p>
+
+<h2>11.8 DAC &amp; ADC basics</h2>
+<div class="fig" data-fig="r2r"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq">DAC output V<sub>o</sub> = V<sub>ref</sub> × D/2ⁿ (D = decimal value of input) ; resolution = V<sub>ref</sub>/2ⁿ (one LSB)</div><div class="eq">ADC resolution (quantisation step) = V<sub>FS</sub>/2ⁿ (≈ V<sub>FS</sub>/(2ⁿ − 1)) ; % resolution = 100/2ⁿ ; 8-bit, 10 V → ≈ 39 mV</div><div class="eq">quantisation error = ±½ LSB ; SNR ≈ 6.02n + 1.76 dB</div></div>
+<ul><li><b>Binary-weighted resistor DAC</b>: R, 2R, 4R … 2<sup>n−1</sup>R — needs a <mark>wide range</mark> of precise resistors (hard for large n).</li>
+<li><b>R-2R ladder DAC</b>: only <mark>two resistor values</mark> → easy to make accurately; most popular.</li>
+<li>DAC specifications: resolution, accuracy, linearity, settling time, monotonicity, offset.</li></ul>
+
+<h2>11.9 Data acquisition system</h2>
+<div class="fig" data-fig="das"></div>
+<ul><li>Transducer → <b>signal conditioning</b> (amplify, filter, isolate, linearise, excite bridges) → <b>multiplexer</b> (selects channels) → <b>sample-and-hold</b> → ADC → processor / display / storage / transmission.</li>
+<li><b>Sample-and-hold</b>: takes a sample and <mark>holds it constant during the ADC conversion time</mark> so the input does not change while converting. Terms: acquisition time, aperture time, droop rate (hold capacitor discharging).</li>
+<li><b>Sampling theorem</b>: f<sub>s</sub> ≥ 2f<sub>max</sub> (Nyquist); else <b>aliasing</b> — prevented by an anti-aliasing low-pass filter.</li>
+<li>Analog DAS vs digital DAS; telemetry (land line / radio) for remote data.</li></ul>
+
+<h2>11.10 Industrial signals, PLC &amp; SCADA</h2>
+<ul><li><b>4–20 mA current loop</b>: standard analog transmission of process values. 4 mA = 0 % ("<mark>live zero</mark>": 0 mA means a broken wire/fault), 20 mA = 100 %; a current signal is <mark>immune to line resistance and noise</mark>, the transmitter can be loop-powered. Pneumatic standard: 3–15 psi (0.2–1 bar). Voltage: 1–5 V, 0–10 V.</li>
+<li><b>PLC</b>: input module → CPU (scan: read inputs → execute program → update outputs) → output module. <b>Ladder logic</b>: contacts in <mark>series = AND</mark>, in <mark>parallel = OR</mark>, normally-closed contact = NOT; coil = output; latching (seal-in) contact for start/stop circuits. Also timers, counters.</li>
+<li><b>SCADA</b>: supervisory control and data acquisition — RTUs/PLCs in the field, communication, master station with HMI; used in grid substations, load dispatch centres. <b>DCS</b>: distributed control in plants.</li>
+<li><b>Smart sensors</b>: sensor + processor + communication (HART, Fieldbus, Profibus, Modbus).</li></ul>
+
+<!-- ============================== CHAPTER 12 ============================== -->
+<section class="chap" data-head="12 · CRO &amp; DSO">
+  <div class="cn">12</div><h1>Cathode-Ray &amp; Digital Oscilloscopes</h1>
+  <p class="lead">The CRT, deflection sensitivity, the time base, measurements of voltage, time, frequency and phase, Lissajous figures, dual-trace scopes, DSOs and probes.</p>
+  <div class="fig" data-fig="crt"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>CRT construction</li><li>Electron velocity &amp; deflection</li><li>Time base &amp; triggering</li><li>Block diagram</li><li>Measurements</li><li>Lissajous figures</li><li>Dual trace / dual beam</li><li>Storage, DSO &amp; sampling scopes</li><li>Probes</li></ol></div>
+  <p class="wt">★ Often asked: sawtooth on X plates, Lissajous frequency ratio &amp; phase, V<sub>pp</sub> from divisions, deflection sensitivity, DSO Nyquist, aquadag, intensity control by grid.</p>
+</section>
+
+<h2>12.1 CRT construction</h2>
+<ul><li><b>Electron gun</b>: heater → <b>cathode</b> (emits electrons) → <b>control grid</b> (negative; controls the number of electrons → <mark>intensity / brightness</mark>) → pre-accelerating anode → <b>focusing anode</b> (electrostatic lens → <mark>focus</mark>) → accelerating anode.</li>
+<li><b>Deflection plates</b>: vertical (Y) pair first — nearer the gun, longer lever arm → more sensitive; then horizontal (X) pair.</li>
+<li><b>Screen</b>: glass coated with <b>phosphor</b> (P31 green etc.) — fluorescence (glow while hit) and phosphorescence (afterglow → persistence). <b>Aquadag</b> (graphite coating inside the funnel) collects the secondary-emission electrons and shields the beam.</li>
+<li>CROs use <mark>electrostatic</mark> deflection (fast, low power, wide bandwidth). TV/radar CRTs used <b>magnetic</b> deflection (large deflection, short tube).</li></ul>
+
+<h2>12.2 Electron velocity &amp; deflection</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">½mv² = eE<sub>a</sub> ⇒ v = √(2eE<sub>a</sub>/m) ≈ 5.93 × 10<sup>5</sup> √E<sub>a</sub> m/s</div><div class="eq">electrostatic deflection on screen: <b>D = L l<sub>d</sub> E<sub>d</sub> / (2 d E<sub>a</sub>)</b></div><div class="eq">deflection sensitivity S = D/E<sub>d</sub> = L l<sub>d</sub>/(2dE<sub>a</sub>) (m/V) ; deflection factor G = 1/S (V/m)</div><div class="eq">magnetic deflection D = L l B √(e/(2mE<sub>a</sub>))</div><div class="res">L = plate-centre to screen distance, l<sub>d</sub> = plate length, d = plate spacing, E<sub>a</sub> = accelerating voltage, E<sub>d</sub> = deflecting voltage. Higher E<sub>a</sub> → brighter but <mark>less sensitive</mark>.</div></div>
+<ul><li>Electrostatic sensitivity ∝ 1/E<sub>a</sub>; magnetic sensitivity ∝ 1/√E<sub>a</sub> → magnetic deflection preferred for high-voltage (bright) tubes.</li></ul>
+
+<h2>12.3 Time base, triggering &amp; block diagram</h2>
+<div class="fig" data-fig="sweep"></div>
+<ul><li>A <mark>sawtooth (ramp) voltage</mark> on the <b>horizontal (X) plates</b> sweeps the spot left → right at constant speed (trace), then returns quickly (<b>retrace / flyback</b>, blanked). With the signal on the Y plates, the screen shows <b>v versus t</b>.</li>
+<li>Stationary picture: sweep frequency = signal frequency / n. <b>Triggering</b>: the sweep starts at a chosen level and slope of the signal (internal, external, line trigger); <b>synchronisation</b> locks the time base to the signal.</li>
+<li>Block diagram: input attenuator → vertical amplifier → <b>delay line</b> (so the leading edge of the triggering signal is seen) → Y plates; trigger circuit → time-base generator → horizontal amplifier → X plates; HV/LV power supply; Z-axis (intensity) modulation input.</li></ul>
+
+<h2>12.4 Measurements with a CRO</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">V<sub>pp</sub> = (vertical divisions) × (V/div) ; V<sub>m</sub> = V<sub>pp</sub>/2 ; V<sub>rms</sub> = V<sub>m</sub>/√2 (sine)</div><div class="eq">T = (horizontal divisions per cycle) × (time/div) ; f = 1/T</div><div class="eq">phase (dual trace) φ = (Δt / T) × 360°</div></div>
+<ul><li>Also: rise time (10 %–90 %), pulse width, modulation index (trapezoid / envelope), B–H loop (X–Y mode), diode/transistor characteristics, component testing.</li>
+<li>Rise time of scope t<sub>r</sub> ≈ 0.35/BW ; measured t<sub>r</sub>² = t<sub>signal</sub>² + t<sub>scope</sub>².</li></ul>
+
+<h2>12.5 Lissajous figures</h2>
+<div class="fig" data-fig="lissa"></div>
+<div class="box star"><b class="tag">★ Lissajous (X–Y mode, no time base)</b>Two sine waves on X and Y plates.
+<div class="eq"><b>f<sub>y</sub>/f<sub>x</sub> = (number of tangencies on a horizontal line) / (number on a vertical line)</b></div><div class="eq">same frequency: <b>sin φ = Y<sub>1</sub>/Y<sub>2</sub></b> = (Y-intercept)/(Y maximum) = (minor/major intercepts)</div><div class="res">0° → straight line (+ slope) · 90° (equal amplitudes) → circle · 180° → straight line (− slope) · other angles → ellipse.</div></div>
+<p class="tip"><b>Count tangency points carefully</b> — or count the loops. A figure with 2 loops side by side touching the top line twice and the side line once → f<sub>y</sub> : f<sub>x</sub> = 2 : 1.</p>
+
+<h2>12.6 Multi-trace, storage &amp; digital scopes</h2>
+<table class="keep t"><tr><th>Dual trace</th><th>Dual beam</th></tr>
+<tr><td>one electron gun; an <b>electronic switch</b> feeds the two inputs alternately</td><td>two separate electron guns / beams (or a split beam)</td></tr>
+<tr><td>modes: <b>alternate</b> (one sweep each, for high f) and <b>chopped</b> (switch fast during each sweep, for low f)</td><td>truly simultaneous — can catch two single-shot events</td></tr>
+<tr><td>cheaper</td><td>costly</td></tr></table>
+<ul><li><b>Analog storage CRO</b>: bistable / variable-persistence storage mesh — holds a single-shot trace.</li>
+<li><b>Digital storage oscilloscope (DSO)</b>: input → attenuator/amplifier → <b>ADC samples</b> → memory → processor → display (LCD). Stores waveforms indefinitely, pre-trigger viewing, automatic measurements (V<sub>pp</sub>, f, rise time), FFT, PC interface.</li></ul>
+<div class="box star"><b class="tag">★ DSO sampling</b><div class="eq">Nyquist: f<sub>max</sub> ≤ f<sub>s</sub>/2 ; 100 MSa/s → at most 50 MHz (practically f<sub>s</sub> ≈ 5–10 × f<sub>max</sub> for a good picture)</div><div class="res">Under-sampling causes <mark>aliasing</mark> — a false lower-frequency waveform.</div></div>
+<ul><li><b>Sampling oscilloscope</b>: for very high-frequency <b>repetitive</b> signals — takes one sample per cycle at a slowly shifting point (equivalent-time sampling) to rebuild the waveform with a low-bandwidth system.</li></ul>
+
+<h2>12.7 Probes</h2>
+<div class="fig" data-fig="probe"></div>
+<ul><li>Scope input ≈ 1 MΩ ∥ 15–30 pF. A <b>10 : 1 passive probe</b> (9 MΩ ∥ C<sub>1</sub>) gives 10 MΩ input, lower capacitive loading and wide bandwidth.</li>
+<li><b>Compensation</b>: R<sub>1</sub>C<sub>1</sub> = R<sub>2</sub>C<sub>2</sub> → the divider is frequency-independent; adjust C<sub>1</sub> using the scope's square-wave calibrator (flat top = correct; over/undershoot = over/under-compensated).</li>
+<li>Active (FET) probes, current probes (Hall / CT), high-voltage (100 : 1, 1000 : 1) and differential probes.</li></ul>
+
+<!-- ============================== CHAPTER 13 ============================== -->
+<section class="chap" data-head="13 · Transducers — Basics, R, L, C, Piezo">
+  <div class="cn">13</div><h1>Transducers: Basics, R, L, C, Piezo</h1>
+  <p class="lead">Classification of transducers, the resistive potentiometer and its loading, inductive transducers and the LVDT, capacitive transducers, piezoelectric, Hall-effect and photoelectric devices.</p>
+  <div class="fig" data-fig="lvdt"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Definitions &amp; classification</li><li>Selection criteria</li><li>Resistive potentiometer</li><li>Inductive transducers</li><li>LVDT &amp; RVDT</li><li>Capacitive transducers</li><li>Piezoelectric</li><li>Hall effect</li><li>Photoelectric &amp; encoders</li></ol></div>
+  <p class="wt">★ Often asked: active vs passive examples, LVDT — measures displacement, series opposition, null, phase; piezo not for static; capacitive guard ring; inverse transducer; match transducer with quantity.</p>
+</section>
+
+<h2>13.1 Definitions &amp; classification</h2>
+<ul><li><b>Transducer</b>: converts energy from one form to another — usually a non-electrical quantity into an electrical signal. Transducer = <b>sensing element</b> (responds to the physical quantity) + <b>transduction element</b> (converts that output into an electrical signal).</li>
+<li><b>Primary transducer</b>: physical quantity → mechanical displacement (Bourdon tube, bellows, diaphragm). <b>Secondary transducer</b>: displacement → electrical signal (LVDT, strain gauge, potentiometer). E.g. Bourdon tube + LVDT.</li>
+<li><b>Inverse transducer</b>: electrical → non-electrical (loudspeaker, piezo crystal used as ultrasonic generator, actuators, pen of a recorder).</li></ul>
+<table class="keep t"><tr><th>Active (self-generating)</th><th>Passive (externally powered)</th></tr>
+<tr><td>no external power; energy taken from the measurand</td><td>need an auxiliary supply (excitation)</td></tr>
+<tr><td><mark>thermocouple</mark>, <mark>piezoelectric crystal</mark>, <mark>photovoltaic cell</mark>, tachogenerator, moving-coil (velocity) pickup, electromagnetic flowmeter</td><td>potentiometer, strain gauge, RTD, thermistor, LVDT, capacitive, inductive, LDR (photoconductive), Hall-effect, differential-pressure cells</td></tr></table>
+<ul><li><b>Analog</b> (continuous output) vs <b>digital</b> (shaft encoders, counting). By principle: resistive, inductive, capacitive, piezoelectric, photoelectric, thermoelectric, magnetic, Hall effect.</li>
+<li>Output behaviour: if R<sub>load</sub> ≫ R<sub>out</sub> the transducer acts as a constant-<b>voltage</b> source; if R<sub>out</sub> ≫ R<sub>load</sub> as a constant-<b>current</b> source.</li></ul>
+<p class="tip"><b>Selection:</b> range, sensitivity, accuracy, linearity, frequency response, loading, environment (temperature, vibration), size, cost, output type, stability, ruggedness.</p>
+
+<h2>13.2 Resistive potentiometer (POT)</h2>
+<ul><li>Sliding contact on a resistance element (wire-wound, cermet, conductive plastic); translational, rotary or <b>helipot</b> (multi-turn). e<sub>o</sub> = e<sub>i</sub>(x<sub>i</sub>/x<sub>t</sub>) — ideal linear output.</li>
+<li>Resolution of a wire-wound POT = 1 turn (step) → 1/N; continuous for conductive plastic.</li></ul>
+<div class="fig" data-fig="potload"></div>
+<div class="box f"><b class="tag">Formula · loading by meter R<sub>m</sub> (x = x<sub>i</sub>/x<sub>t</sub>)</b><div class="eq">e<sub>o</sub>/e<sub>i</sub> = x / [1 + (R<sub>p</sub>/R<sub>m</sub>) x(1 − x)]</div><div class="eq">error ≈ e<sub>i</sub>(R<sub>p</sub>/R<sub>m</sub>) x²(1 − x) ; maximum at <b>x = 2/3</b> ≈ 15 (R<sub>p</sub>/R<sub>m</sub>) % of full scale</div></div>
+<ul><li>Low R<sub>p</sub> reduces loading but increases power dissipation (heating) → choose R<sub>p</sub>/R<sub>m</sub> ≤ 0.1. Sensitivity limited by P<sub>max</sub>: e<sub>i</sub> = √(PR<sub>p</sub>).</li>
+<li>Merits: cheap, simple, large output, AC/DC. Demerits: friction, wear, noise ("contact noise"), limited life, needs large force, low frequency response.</li></ul>
+
+<h2>13.3 Inductive transducers</h2>
+<ul><li>Change of <b>self-inductance</b> (L = N²/S — vary the air gap/reluctance, or core position), change of <b>mutual inductance</b> (LVDT, RVDT, synchros), and <b>eddy-current</b> proximity sensors. Used for displacement, pressure, force, vibration, thickness.</li>
+<li>Air-cored: high frequency, larger size. Iron-cored: low frequency, smaller, more immune to external fields. Variable-reluctance (single/push-pull) — output non-linear unless differential.</li></ul>
+
+<h2>13.4 LVDT</h2>
+<div class="box star"><b class="tag">★ Linear Variable Differential Transformer</b><ol><li>One <b>primary</b> and two identical <b>secondaries</b> on either side, connected in <mark>series opposition</mark>; a movable soft-iron (<mark>nickel–iron</mark>, permalloy) <b>core</b>.</li><li>Output e<sub>o</sub> = e<sub>s1</sub> − e<sub>s2</sub>: zero at the central (<b>null</b>) position; magnitude ∝ displacement; <mark>phase changes by 180°</mark> on crossing null → tells direction.</li><li>Linear only over a limited range (≈ ±5 % of coil length); excitation 50 Hz – 20 kHz, 3–15 V; demodulated by a phase-sensitive detector.</li></ol><div class="res">Measures <mark>linear displacement</mark> (µm to ±25 cm) — and with a primary element, force, pressure (Bourdon + LVDT), weight, acceleration.</div></div>
+<table class="keep t"><tr><th>Advantages</th><th>Disadvantages</th></tr>
+<tr><td>frictionless (core does not touch) → long life, infinite resolution</td><td>large displacement needed for appreciable output vs strain gauge</td></tr>
+<tr><td>high output, high sensitivity (≈ mV/mm/V), low hysteresis</td><td>sensitive to stray magnetic fields (shielding)</td></tr>
+<tr><td>rugged, tolerates shock/vibration; low power</td><td>temperature affects performance; dynamic response limited by core mass &amp; carrier frequency</td></tr>
+<tr><td>electrical isolation between core and coils</td><td>small <b>residual voltage at null</b> (harmonics, stray capacitance)</td></tr></table>
+<ul><li><b>RVDT</b>: rotary version, linear up to ≈ ±40°. Sensitivity ∝ excitation voltage and frequency (within limits).</li></ul>
+
+<h2>13.5 Capacitive transducers</h2>
+<div class="fig" data-fig="capx"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq">C = ε<sub>0</sub>ε<sub>r</sub>A/d ; vary d: sensitivity dC/dd = −ε A/d² (non-linear, very sensitive) ; vary A or ε: linear</div><div class="eq">differential (push–pull) arrangement: output ∝ x (linear)</div></div>
+<ul><li>Uses: displacement, thickness, <mark>liquid level</mark> (change of ε), pressure (diaphragm), humidity, <b>condenser microphone</b> (sound), proximity sensors.</li>
+<li>Merits: very sensitive, small force needed, good frequency response, high resolution, low power. Demerits: <mark>high output impedance</mark> → loading, needs short screened cables; sensitive to temperature, humidity, dirt; <b>fringing</b> → reduced with a <mark>guard ring</mark> kept at the same potential (usually earth).</li></ul>
+
+<h2>13.6 Piezoelectric transducers</h2>
+<ul><li><b>Piezoelectric effect</b>: mechanical stress on certain crystals produces an electric charge; inverse effect: voltage produces deformation (ultrasonic generators, buzzers, quartz oscillators).</li>
+<li>Materials: natural — <b>quartz</b> (most stable), <b>Rochelle salt</b> (highest output, but humidity-sensitive); synthetic — <b>barium titanate</b>, <b>PZT</b> (lead zirconate titanate), lithium sulphate, ADP, KDP, PVDF polymer.</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq">charge Q = d F (d = charge sensitivity, C/N) ; output voltage e<sub>o</sub> = g t p (g = voltage sensitivity Vm/N, t = thickness, p = pressure)</div><div class="eq">g = d/(ε<sub>0</sub>ε<sub>r</sub>) ; crystal capacitance C<sub>p</sub> = ε A/t ; e<sub>o</sub> = Q/C<sub>p</sub></div></div>
+<div class="box star"><b class="tag">★ Piezo cannot measure static quantities</b>The charge leaks away through the crystal and amplifier input resistance (time constant RC) → output decays to zero for a steady force. Used only for <mark>dynamic</mark> force, pressure, vibration, acceleration, shock, sound, ultrasonics. Use a <b>charge amplifier</b> (high input impedance) — long cables add capacitance and reduce voltage sensitivity.</div>
+<ul><li>Merits: active (no supply), very high frequency response, small, rugged, high sensitivity. Demerits: no static response, temperature sensitive, high output impedance, small output (needs amplifier).</li></ul>
+
+<h2>13.7 Hall effect, photoelectric &amp; digital transducers</h2>
+<div class="box f"><b class="tag">Formula · Hall effect</b><div class="eq">V<sub>H</sub> = R<sub>H</sub> B I / t ; R<sub>H</sub> = 1/(nq) — larger in semiconductors (InSb, InAs, Ge)</div></div>
+<ul><li>Hall uses: <b>magnetic field</b> (gaussmeter), <b>current</b> without breaking the circuit (clamp meters, DC CTs), power (V<sub>H</sub> ∝ B × I ∝ VI), proximity/position, brushless-motor commutation, speed sensing. Passive — needs a bias current.</li></ul>
+<table class="keep t"><tr><th>Photo device</th><th>Principle</th><th>Example / use</th></tr>
+<tr><td>Photo-emissive</td><td>light ejects electrons from a cathode</td><td>phototube, photomultiplier (very weak light)</td></tr>
+<tr><td>Photo-conductive</td><td>resistance falls with light</td><td>LDR (CdS, CdSe) — passive; slow</td></tr>
+<tr><td>Photo-voltaic</td><td>light generates emf</td><td>solar cell (Si, Se) — active; light meters</td></tr>
+<tr><td>Junction devices</td><td>light-controlled current</td><td>photodiode (fast), phototransistor (more gain), opto-couplers</td></tr></table>
+<ul><li><b>Optical shaft encoders</b>: <b>incremental</b> (pulses counted → position/speed, needs reference) and <b>absolute</b> (unique code per position, usually Gray code to avoid errors at transitions).</li>
+<li>Other: synchros (angle transmission), resolvers, tachogenerators, magnetostrictive, ultrasonic (distance by echo time), radar level, proximity switches (inductive — metals; capacitive — any material).</li></ul>
+
+<!-- ============================== CHAPTER 14 ============================== -->
+<section class="chap" data-head="14 · Strain Gauges &amp; Load Cells">
+  <div class="cn">14</div><h1>Strain Gauges &amp; Load Cells</h1>
+  <p class="lead">The resistance of a stretched conductor changes with strain. Gauge factor, gauge types and materials, bridge circuits with temperature compensation, rosettes and load cells.</p>
+  <div class="fig" data-fig="sgauge"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Strain &amp; gauge factor</li><li>Types &amp; materials</li><li>Bridge circuits</li><li>Temperature compensation</li><li>Rosettes &amp; load cells</li></ol></div>
+  <p class="wt">★ Often asked: gauge factor definition &amp; value, ΔR = GF·R·ε, semiconductor gauge high GF, dummy gauge, quarter/half/full bridge output.</p>
+</section>
+
+<h2>14.1 Strain &amp; gauge factor</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">strain ε = Δl/l (unit: microstrain µε = 10<sup>−6</sup>) ; stress σ = Eε ; Poisson's ratio ν = −(lateral strain)/(longitudinal strain)</div><div class="eq"><b>GF = (ΔR/R)/(Δl/l) = 1 + 2ν + (Δρ/ρ)/ε</b> &nbsp;(dimension change + piezo-resistive term)</div><div class="eq"><b>ΔR = GF × R × ε</b></div></div>
+<ul><li>Metals: ν ≈ 0.3 → dimensional part ≈ 1.6; total GF ≈ 2 (constantan/advance 2.0–2.1; nichrome ≈ 2.5; platinum alloys ≈ 4–6). Semiconductor (p- or n-type Si): GF <mark class="p">50 – 200</mark> (n-type negative) — piezo-resistive effect dominates.</li>
+<li>Typical gauge resistance <mark class="p">120 Ω</mark>, 350 Ω, 1000 Ω; gauge current limited to avoid self-heating (≈ 25 mA).</li></ul>
+
+<h2>14.2 Types &amp; materials</h2>
+<table class="keep t"><tr><th>Type</th><th>Description</th></tr>
+<tr><td><b>Unbonded</b></td><td>fine wires stretched between frame points — used in force/pressure transducers</td></tr>
+<tr><td><b>Bonded wire / foil</b></td><td>grid cemented on the test surface (with a carrier/backing); foil gauges (etched) — better heat dissipation, can be made in any pattern, most common</td></tr>
+<tr><td><b>Semiconductor</b></td><td>very high GF, small, high output; but <mark>non-linear, temperature-sensitive</mark>, costly, fragile</td></tr>
+<tr><td><b>Thin-film / diffused</b></td><td>deposited/diffused on diaphragms — pressure sensors</td></tr></table>
+<ul><li>Desirable gauge material: high GF, high resistivity, <mark>low temperature coefficient of resistance</mark>, low thermo-emf, linear, good fatigue life → <b>constantan (advance)</b> most used; isoelastic for dynamic; Karma for high temperature.</li>
+<li>Bonding cement: epoxy, nitro-cellulose, ceramic (high temperature). The gauge must be mounted along the direction of strain; it is sensitive mainly along its axis (small transverse sensitivity).</li></ul>
+
+<h2>14.3 Bridge circuits &amp; compensation</h2>
+<div class="box star"><b class="tag">★ Bridge output (excitation V, all arms R, GF = G)</b><div class="eq">quarter bridge (1 active): e<sub>o</sub> ≈ VGε/4</div><div class="eq">half bridge (2 active, opposite strains in adjacent arms): e<sub>o</sub> = VGε/2</div><div class="eq">full bridge (4 active): e<sub>o</sub> = VGε</div><div class="res">More active arms → more output, automatic temperature compensation, linearity.</div></div>
+<ul><li><b>Temperature compensation</b>: a <mark>dummy gauge</mark> (identical, mounted on unstrained material at the same temperature) in an <b>adjacent arm</b> — temperature changes cancel; strain does not. Also self-temperature-compensated gauges (matched to the metal's expansion).</li>
+<li>Lead-wire effects: three-wire connection for quarter bridges. Bridge excitation DC or AC (carrier) with amplifiers.</li></ul>
+
+<h2>14.4 Rosettes &amp; load cells</h2>
+<ul><li><b>Rosette</b>: 2 or 3 gauges at 0°/45°/90° or 0°/60°/120° (delta) → principal strains and their directions when the stress direction is unknown.</li>
+<li><b>Load cell</b>: elastic member (column, ring, beam, S-type) + strain gauges in a full bridge — weighing machines, force, torque. Other load cells: <b>hydraulic</b> (pressure in a fluid chamber read by a Bourdon gauge), <b>pneumatic</b> (flapper–nozzle balance), <b>proving ring</b> (deflection measured by micrometer/LVDT — force standard), piezo (dynamic).</li>
+<li><b>Torque</b>: gauges at <mark>45° to the shaft axis</mark> (principal strain directions) in a full bridge; signal taken out by slip rings or telemetry. Bending/axial effects cancel.</li></ul>
+
+<!-- ============================== CHAPTER 15 ============================== -->
+<section class="chap" data-head="15 · Temperature Measurement">
+  <div class="cn">15</div><h1>Temperature Measurement</h1>
+  <p class="lead">Resistance thermometers (RTD), thermistors, thermocouples and pyrometers — principles, materials, ranges and a comparison that is asked every year.</p>
+  <div class="fig" data-fig="tcurves"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Scales &amp; non-electrical thermometers</li><li>RTD</li><li>Thermistor</li><li>Thermocouple &amp; laws</li><li>Thermocouple types</li><li>Pyrometers</li><li>Comparison table</li></ol></div>
+  <p class="wt">★ Often asked: Pt RTD α = 0.00385/°C, R = R<sub>0</sub>(1 + αT), NTC thermistor resistance falls, thermocouple works on Seebeck effect, cold-junction compensation, optical pyrometer for high temperature.</p>
+</section>
+
+<h2>15.1 Scales &amp; non-electrical thermometers</h2>
+<ul><li>K = °C + 273.15 ; °F = 1.8 °C + 32. ITS-90 fixed points (triple point of water 0.01 °C, etc.).</li>
+<li>Non-electrical: liquid-in-glass (mercury −39 to 357 °C, alcohol for low), <b>bimetallic strip</b> (two metals of different expansion — thermostats), <b>pressure (filled-system) thermometers</b> (liquid, gas, vapour — Bourdon reading), thermal paints / crayons.</li></ul>
+
+<h2>15.2 Resistance temperature detector (RTD)</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">R<sub>T</sub> = R<sub>0</sub>(1 + αT) (linear approx.) ; Callendar–Van Dusen: R<sub>T</sub> = R<sub>0</sub>(1 + AT + BT²)</div><div class="eq">Pt100: R<sub>0</sub> = 100 Ω, <b>α = <mark class="p">0.00385 /°C</mark></b> (IEC) → R<sub>100</sub> = 138.5 Ω ; pure Pt 0.00392</div></div>
+<ul><li><b>Platinum</b> — standard (most stable, accurate, linear, wide range <mark>−200 to 850 °C</mark>, resists oxidation); nickel (−80 to 320 °C, higher α, non-linear); copper (−200 to 150 °C, very linear, low resistivity).</li>
+<li>RTD has a <b>positive</b> temperature coefficient. Requirements of material: high α, high resistivity, stability, linearity, purity.</li>
+<li><b>Lead compensation</b>: 3-wire connection (lead resistances fall in adjacent bridge arms) or 4-wire (current + potential leads — most accurate). <b>Self-heating error</b> from measuring current — keep current small.</li>
+<li>Merits: accurate (±0.1 °C), linear, stable, interchangeable. Demerits: costly, slower, needs excitation, lower sensitivity than thermistor, self-heating, bigger.</li></ul>
+
+<h2>15.3 Thermistor</h2>
+<ul><li>Semiconductor of sintered <b>metal oxides</b> (Mn, Ni, Co, Cu, Fe, U). Mostly <mark>NTC</mark>: resistance <b>falls</b> steeply (≈ −4 %/°C) as temperature rises. PTC (barium titanate) — resistance rises sharply above a switching temperature → motor/transformer winding protection, self-resetting fuses.</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq">R<sub>T</sub> = R<sub>0</sub> exp[β(1/T − 1/T<sub>0</sub>)] (T in kelvin, β ≈ 3000–5000 K)</div><div class="eq">α = −β/T² (negative, temperature dependent)</div></div>
+<ul><li>Merits: <mark>highest sensitivity</mark>, small size, fast response, cheap, high resistance (lead resistance negligible). Demerits: <mark>very non-linear</mark>, narrow range (≈ −100 to 300 °C), self-heating, less stable, not interchangeable. Uses: small temperature spans, temperature compensation of circuits, inrush-current limiting, liquid level, vacuum (thermal conductivity) gauges.</li></ul>
+
+<h2>15.4 Thermocouple</h2>
+<div class="fig" data-fig="tcouple"></div>
+<ul><li><b>Seebeck effect</b>: two dissimilar metals with junctions at different temperatures produce an emf → <mark>active</mark> transducer. e = a(ΔT) + b(ΔT)²; sensitivity only tens of µV/°C (K ≈ 41 µV/°C).</li>
+<li>Related: <b>Peltier effect</b> (heat absorbed/released at a junction when current flows), <b>Thomson effect</b> (emf along a single conductor with a temperature gradient).</li>
+<li><b>Law of intermediate metals</b>: a third metal inserted with both its junctions at the same temperature adds no emf → copper leads and meters can be connected. <b>Law of intermediate temperatures</b>: E(T<sub>1</sub>, T<sub>3</sub>) = E(T<sub>1</sub>, T<sub>2</sub>) + E(T<sub>2</sub>, T<sub>3</sub>) → correct for a reference junction not at 0 °C.</li>
+<li><b>Reference (cold) junction</b>: ice bath at 0 °C, or <b>cold-junction compensation</b> (a thermistor/RTD senses the terminal temperature and adds the equivalent emf). <b>Compensating / extension cables</b> of similar thermoelectric properties carry the signal.</li>
+<li><b>Thermopile</b>: many thermocouples in series → larger emf (radiation pyrometers). Thermocouples in parallel give the average temperature.</li></ul>
+<table class="keep t"><tr><th>Type</th><th>Metals (+ / −)</th><th>Range (approx.)</th><th>Note</th></tr>
+<tr><td>T</td><td>copper / constantan</td><td>−200 to 350 °C</td><td>low temperature, accurate</td></tr>
+<tr><td>J</td><td>iron / constantan</td><td>−40 to 750 °C</td><td>cheap, reducing atmospheres</td></tr>
+<tr><td>E</td><td>chromel / constantan</td><td>−200 to 900 °C</td><td><mark>highest emf</mark> (≈ 68 µV/°C)</td></tr>
+<tr><td>K</td><td>chromel / alumel</td><td>−200 to 1250 °C</td><td>most common general purpose</td></tr>
+<tr><td>N</td><td>nicrosil / nisil</td><td>up to 1300 °C</td><td>stable K replacement</td></tr>
+<tr><td>R / S</td><td>Pt–13 % Rh / Pt ; Pt–10 % Rh / Pt</td><td>0 to 1600 °C</td><td>noble metal, standard for high T, low emf</td></tr>
+<tr><td>B</td><td>Pt–30 % Rh / Pt–6 % Rh</td><td>up to 1800 °C</td><td>highest range</td></tr></table>
+<ul><li>Merits: widest range, cheap, rugged, small, fast, self-powered, point measurement. Demerits: low output (needs amplifier), non-linear, needs reference junction, less accurate than RTD, ageing/contamination.</li></ul>
+
+<h2>15.5 Pyrometers (non-contact)</h2>
+<ul><li>For very high temperatures, moving bodies, or where contact is impossible (furnaces, molten metal).</li>
+<li><b>Total radiation pyrometer</b>: Stefan–Boltzmann law E = σεT⁴ — radiation focused (mirror/lens) on a thermopile.</li>
+<li><b>Optical (disappearing-filament) pyrometer</b>: brightness of the hot body at one wavelength (red filter) compared with a calibrated lamp filament; the filament current is adjusted until it "disappears" against the image. Above ≈ <mark>700 °C</mark> (visible glow) up to ≈ 3000 °C.</li>
+<li><b>Infrared thermometers / thermal imagers</b>: lower temperatures too; emissivity setting needed. <b>Ratio (two-colour) pyrometer</b> — less dependent on emissivity.</li></ul>
+
+<h2>15.6 Comparison of electrical thermometers</h2>
+<table class="t"><tr><th>Property</th><th>RTD (Pt)</th><th>Thermistor (NTC)</th><th>Thermocouple</th></tr>
+<tr><td>Principle</td><td>R ↑ with T (PTC)</td><td>R ↓ with T</td><td>Seebeck emf</td></tr>
+<tr><td>Active / passive</td><td>passive</td><td>passive</td><td><b>active</b></td></tr>
+<tr><td>Range</td><td>−200 to 850 °C</td><td>−100 to 300 °C (narrow)</td><td>−200 to 1800 °C (<b>widest</b>)</td></tr>
+<tr><td>Sensitivity</td><td>medium (0.385 Ω/°C)</td><td><b>highest</b></td><td>lowest (µV/°C)</td></tr>
+<tr><td>Linearity</td><td><b>best</b></td><td>worst (exponential)</td><td>fair</td></tr>
+<tr><td>Accuracy / stability</td><td><b>best</b></td><td>fair</td><td>fair</td></tr>
+<tr><td>Response</td><td>slow</td><td>fast</td><td>fast (small junction)</td></tr></table>
+<p class="tip"><b>Memory line:</b> sensitivity — thermistor &gt; RTD &gt; thermocouple; linearity — RTD &gt; thermocouple &gt; thermistor; range — thermocouple &gt; RTD &gt; thermistor.</p>
+
+<!-- ============================== CHAPTER 16 ============================== -->
+<section class="chap" data-head="16 · Pressure, Flow &amp; Level">
+  <div class="cn">16</div><h1>Pressure, Flow &amp; Level</h1>
+  <p class="lead">Pressure units and gauges from manometers to vacuum gauges; flowmeters of every kind (head, area, turbine, electromagnetic, ultrasonic, vortex, Coriolis); and level measurement.</p>
+  <div class="fig" data-fig="pressure"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Pressure units &amp; terms</li><li>Manometers</li><li>Elastic elements</li><li>Electrical pressure transducers</li><li>High pressure &amp; vacuum gauges</li><li>Flow basics</li><li>Head-type flowmeters</li><li>Other flowmeters</li><li>Level</li></ol></div>
+  <p class="wt">★ Often asked: Bourdon tube, McLeod/Pirani/ionisation gauges, Bridgman gauge, Q ∝ √Δp, electromagnetic flowmeter only for conducting liquids, rotameter, ultrasonic flowmeters, Reynolds number.</p>
+</section>
+
+<h2>16.1 Pressure units &amp; terms</h2>
+<ul><li>1 Pa = 1 N/m² ; 1 bar = 10<sup>5</sup> Pa ; 1 atm = 101.325 kPa = 1.013 bar = 760 mm Hg = 10.33 m water ; 1 torr = 1 mm Hg = 133.3 Pa ; 1 psi = 6.895 kPa.</li>
+<li><b>Absolute</b> = gauge + atmospheric ; <b>gauge</b> pressure is above atmospheric ; <b>vacuum</b> = below atmospheric ; <b>differential</b> = difference of two pressures.</li></ul>
+
+<h2>16.2 Manometers &amp; elastic elements</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">U-tube: p<sub>1</sub> − p<sub>2</sub> = ρgh (ρ of manometric fluid minus process fluid if liquid) ; inclined tube: h = l sin θ (more sensitive)</div></div>
+<ul><li>Manometers: U-tube, well (cistern) type, inclined, micro-manometers — low pressures/differential pressures, also calibration standards.</li>
+<li><b>Bourdon tube</b>: flattened (oval) tube bent into a C, spiral or helix; pressure tends to straighten it → tip moves → pointer through linkage/gearing. Most common gauge (up to ≈ 7000 bar); spiral/helical for more movement.</li>
+<li><b>Diaphragm</b> (flat/corrugated, low pressures, fast), <b>bellows</b> (large movement, low pressure), <b>capsule</b> (two diaphragms joined). All are <mark>primary</mark> transducers — combined with LVDT, strain gauge, potentiometer, capacitive or piezo secondary transducers for an electrical output.</li>
+<li><b>Dead-weight tester</b>: known weights on a piston of known area → primary standard for calibrating pressure gauges.</li></ul>
+
+<h2>16.3 High-pressure &amp; vacuum gauges</h2>
+<table class="t"><tr><th>Gauge</th><th>Principle</th><th>Range</th></tr>
+<tr><td><b>Bridgman</b></td><td><mark>manganin</mark> (or gold–chrome) wire resistance changes with pressure</td><td>very high pressure (up to 100 000 atm)</td></tr>
+<tr><td><b>McLeod</b></td><td>compresses a known volume of gas (Boyle's law) and measures with a manometer</td><td>10<sup>−4</sup> torr up; <mark>vacuum standard</mark> for calibration</td></tr>
+<tr><td><b>Pirani</b></td><td>thermal conductivity of gas cools a heated wire — its resistance measured in a bridge</td><td>10<sup>−3</sup> to 1 torr</td></tr>
+<tr><td><b>Thermocouple gauge</b></td><td>temperature of a heated filament (thermal conductivity)</td><td>10<sup>−3</sup> to 1 torr</td></tr>
+<tr><td><b>Ionisation gauge</b> (hot / cold cathode)</td><td>ion current ∝ gas density</td><td><mark>very low</mark>: 10<sup>−3</sup> to 10<sup>−10</sup> torr</td></tr>
+<tr><td><b>Knudsen</b></td><td>momentum transfer by molecules between plates at different temperatures</td><td>10<sup>−6</sup> to 10<sup>−2</sup> torr</td></tr>
+<tr><td><b>Viscosity (molecular drag)</b></td><td>damping/drag of gas on a moving element</td><td>low vacuum</td></tr></table>
+
+<h2>16.4 Flow basics</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Q = Av (m³/s) ; mass flow ṁ = ρQ ; continuity A<sub>1</sub>v<sub>1</sub> = A<sub>2</sub>v<sub>2</sub></div><div class="eq">Reynolds number Re = ρvd/µ ; Re &lt; ≈ 2000–2100 laminar ; &gt; 4000 turbulent ; between: transitional</div><div class="eq">Bernoulli: p/ρg + v²/2g + z = constant</div></div>
+
+<h2>16.5 Head (differential-pressure) flowmeters</h2>
+<div class="fig" data-fig="venturi"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Q = C<sub>d</sub> A<sub>2</sub> √(2Δp/ρ) / √(1 − (A<sub>2</sub>/A<sub>1</sub>)²) ⇒ <b>Q ∝ √Δp</b> (or √h)</div><div class="eq">Q<sub>2</sub>/Q<sub>1</sub> = √(Δp<sub>2</sub>/Δp<sub>1</sub>) ; Pitot tube v = √(2Δp/ρ)</div><div class="res">Square-root relation → poor accuracy at low flow (rangeability ≈ 3–4 : 1). A square-root extractor linearises the signal.</div></div>
+<table class="keep t"><tr><th>Element</th><th>Features</th></tr>
+<tr><td><b>Venturi tube</b></td><td>converging cone, throat, long diverging cone — <mark>lowest permanent pressure loss</mark>, highest C<sub>d</sub> (≈ 0.95–0.98), handles dirty fluids; costly, long</td></tr>
+<tr><td><b>Flow nozzle</b></td><td>between venturi and orifice in cost and loss; high-velocity steam</td></tr>
+<tr><td><b>Orifice plate</b></td><td>thin plate with a hole (concentric, eccentric, segmental) — <mark>cheapest, most used</mark>, easy to install/replace; highest pressure loss, C<sub>d</sub> ≈ 0.6</td></tr>
+<tr><td><b>Pitot tube</b></td><td>measures <b>point velocity</b> (stagnation − static pressure); aircraft speed, ducts; open and closed channels</td></tr>
+<tr><td>Elbow, Dall tube, V-cone</td><td>elbow — no extra obstruction/loss</td></tr></table>
+<p class="rem"><b>C<sub>d</sub> order:</b> venturi &gt; nozzle &gt; orifice. Pressure-loss order is the reverse.</p>
+
+<h2>16.6 Other flowmeters</h2>
+<table class="t"><tr><th>Meter</th><th>Principle</th><th>Key points</th></tr>
+<tr><td><b>Rotameter</b> (variable area)</td><td>float rises in a tapered tube until weight = drag + buoyancy; <mark>constant Δp, area varies</mark></td><td>must be <b>vertical</b>; linear scale; visual; cheap; medical/lab gas &amp; liquid</td></tr>
+<tr><td><b>Turbine</b></td><td>rotor speed ∝ velocity; magnetic pickup gives pulses</td><td>pulse frequency ∝ Q (direct electrical, digital output); accurate; clean fluids; bearings wear</td></tr>
+<tr><td><b>Electromagnetic</b></td><td><b>Faraday's law</b> e = BDv</td><td>only <mark>conducting liquids</mark> (not gases, oils, pure hydrocarbons); no obstruction, no pressure loss; linear; unaffected by viscosity, density, temperature; slurries, sewage, pulp; costly</td></tr>
+<tr><td><b>Ultrasonic — Doppler</b></td><td>frequency shift from particles/bubbles: v = c Δf/(2f<sub>t</sub> cos θ)</td><td>needs suspended particles/bubbles (dirty liquids)</td></tr>
+<tr><td><b>Ultrasonic — transit time</b></td><td>downstream vs upstream travel-time difference: Δt ≈ 2Lv cos θ/c²</td><td>clean liquids; clamp-on, non-invasive</td></tr>
+<tr><td><b>Vortex shedding</b></td><td>bluff body sheds vortices at f = S<sub>t</sub>v/d (Strouhal)</td><td>no moving parts, liquids/gas/steam; needs turbulent flow</td></tr>
+<tr><td><b>Positive displacement</b></td><td>fixed volumes trapped and counted</td><td>totalising: petrol pumps, domestic water, gas meters; high accuracy, viscous fluids</td></tr>
+<tr><td><b>Coriolis</b></td><td>Coriolis force on vibrating tubes</td><td><mark>direct mass flow</mark> (and density); very accurate; costly</td></tr>
+<tr><td><b>Hot-wire anemometer</b></td><td>cooling of heated wire (King's law I²R = (a + b√v)ΔT)</td><td>gas velocity, turbulence; very fast response</td></tr>
+<tr><td>Weirs &amp; flumes</td><td>height over a notch (V-notch Q ∝ H<sup>5/2</sup>, rectangular ∝ H<sup>3/2</sup>)</td><td><b>open-channel</b> flow — irrigation, canals</td></tr>
+<tr><td>Thermal mass, laser Doppler, cross-correlation</td><td>—</td><td>special uses</td></tr></table>
+
+<h2>16.7 Level measurement</h2>
+<ul><li>Direct: sight glass, float (with pulley/potentiometer), dipstick. Indirect: <b>differential pressure</b> (h = Δp/ρg), bubbler (purge), <b>capacitive</b> (ε changes with level), <b>ultrasonic</b> and <b>radar</b> (echo time), conductivity probes (point level), nuclear (γ-ray, non-contact), displacer (Archimedes).</li></ul>
+
+<!-- ============================== CHAPTER 17 ============================== -->
+<section class="chap" data-head="17 · Force, Speed, Vibration &amp; Others">
+  <div class="cn">17</div><h1>Force, Speed, Vibration &amp; Others</h1>
+  <p class="lead">Force and torque, speed (tachometers, toothed rotor, stroboscope), the seismic transducer for vibration and acceleration, sound, pH, humidity, viscosity, density and conductivity.</p>
+  <div class="fig" data-fig="seismic"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Force &amp; weight</li><li>Torque &amp; power</li><li>Speed measurement</li><li>Seismic transducer</li><li>Accelerometers &amp; velocity pickups</li><li>Sound</li><li>pH, humidity, viscosity, density, conductivity</li><li>Quantity ↔ transducer table</li></ol></div>
+  <p class="wt">★ Often asked: vibrometer vs accelerometer conditions, ζ ≈ 0.7, toothed-rotor tachometer speed, stroboscope, sound level in dB, pH definition, strain gauges at 45° for torque.</p>
+</section>
+
+<h2>17.1 Force, weight &amp; torque</h2>
+<ul><li>Force: <b>balance</b> methods (lever/beam: F = mg l/L), <b>elastic elements</b> (spring F = kx, cantilever x = FL³/3EI, proving ring, helical spring), load cells (strain-gauge, hydraulic, pneumatic, piezo), LVDT + spring, magneto-elastic.</li>
+<li><b>Torque</b> T = F × r (N·m); power <b>P = Tω = 2πNT/60</b>. Methods: mechanical/absorption dynamometers (Prony brake), torsion bar (twist θ = TL/GJ, J = πD⁴/32 → θ = 32TL/πGD⁴), strain gauges at 45°, magnetostrictive, inductive/phase-shift torque meters.</li></ul>
+
+<h2>17.2 Speed measurement</h2>
+<div class="fig" data-fig="strobe"></div>
+<ul><li><b>Mechanical</b>: revolution counter, centrifugal tachometer, vibrating-reed.</li>
+<li><b>DC tachogenerator</b>: e ∝ N; polarity gives direction; commutator/brush wear and ripple. <b>AC tachogenerator</b> (drag-cup, two-phase): output frequency and amplitude ∝ speed; used in servo systems.</li>
+<li><b>Eddy-current (drag-cup) tachometer</b>: rotating magnet drags an Al cup against a spring — vehicle speedometers.</li>
+<li><b>Toothed-rotor variable-reluctance (magnetic pickup)</b>: a pulse each time a tooth passes the pickup.</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq">speed (rps) = pulses per second / number of teeth T ; rpm = (pulses/s × 60)/T</div><div class="eq">stroboscope: single stationary image when flash rate f = n (rev/min) ; with m marks N = f/m ; using successive single-image readings f<sub>1</sub> (highest) … f<sub>l</sub>: N = f<sub>1</sub>f<sub>l</sub>(m − 1)/(f<sub>1</sub> − f<sub>l</sub>)</div></div>
+<ul><li><b>Photoelectric tachometer</b>: light beam interrupted by a slotted disc or reflected by a marker. <b>Stroboscope</b>: non-contact, needs no attachment, light load — flash frequency adjusted till the marked shaft appears stationary.</li></ul>
+
+<h2>17.3 Seismic (vibration) transducer</h2>
+<ul><li>A mass M on a spring k with damper B inside a case fixed to the vibrating body; the relative motion between mass and case is measured (LVDT, strain gauge, piezo).</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq">ω<sub>n</sub> = √(k/M) ; ζ = B/(2√(kM)) ; u = ω/ω<sub>n</sub></div><div class="eq">relative amplitude / input amplitude = u² / √[(1 − u²)² + (2ζu)²]</div><div class="eq">accelerometer: x = (M/k) a ⇒ sensitivity = M/k = 1/ω<sub>n</sub>²</div></div>
+<div class="box star"><b class="tag">★ Two modes</b><table class="keep t"><tr><th>Vibrometer (displacement)</th><th>Accelerometer</th></tr>
+<tr><td>u = ω/ω<sub>n</sub> ≫ 1 (ω ≫ ω<sub>n</sub>)</td><td>u ≪ 1 (ω ≪ ω<sub>n</sub>, u &lt; ≈ 0.4)</td></tr>
+<tr><td>low ω<sub>n</sub>: <mark>soft spring, heavy mass</mark></td><td>high ω<sub>n</sub>: <mark>stiff spring, light mass</mark></td></tr>
+<tr><td>mass stays nearly still in space; output = displacement</td><td>output ∝ acceleration</td></tr></table><div class="res">Damping ζ ≈ <mark class="p">0.7</mark> gives the widest flat range in both modes. Undamped: phase 0° below ω<sub>n</sub>, 180° above.</div></div>
+<ul><li><b>Piezoelectric accelerometers</b>: most used for vibration and shock — small, wide frequency range, high ω<sub>n</sub>; no static response. Strain-gauge and servo (force-balance) accelerometers measure down to DC (also tilt). MEMS (capacitive) accelerometers in phones/vehicles.</li>
+<li><b>Velocity pickup</b> (moving coil / moving magnet): e = Blv — self-generating.</li>
+<li>Vibration displacement x = X sin ωt ⇒ peak velocity ωX, peak acceleration ω²X.</li></ul>
+
+<h2>17.4 Sound</h2>
+<ul><li>Sound pressure level <b>SPL = 20 log<sub>10</sub>(p/p<sub>0</sub>) dB</b>, p<sub>0</sub> = 20 µPa (threshold of hearing); intensity level 10 log(I/I<sub>0</sub>), I<sub>0</sub> = 10<sup>−12</sup> W/m². A <mark>sound level meter reads in dB</mark> (dB(A) weighting follows the human ear).</li>
+<li>Microphones: condenser (capacitive, most accurate — standard), electret, dynamic (moving coil), piezoelectric (crystal), carbon (resistive — old telephones), ribbon.</li></ul>
+
+<h2>17.5 pH, humidity, viscosity, density, conductivity</h2>
+<ul><li><b>pH</b> = −log<sub>10</sub>[H⁺]: 7 neutral, &lt; 7 acid, &gt; 7 alkaline. Measured by a <b>glass electrode</b> with a reference (calomel / Ag–AgCl) electrode: ≈ 59 mV per pH at 25 °C. The glass electrode has a <mark>very high resistance</mark> (≈ 100 MΩ) → needs an electrometer (high-impedance) amplifier; temperature compensation. Other: hydrogen electrode (standard), quinhydrone, antimony; colorimetric (indicators).</li>
+<li><b>Humidity</b>: absolute humidity = mass of water vapour per unit volume; relative humidity RH = actual vapour pressure / saturation vapour pressure at that temperature (%) — depends on temperature. Instruments: <b>hygrometers</b> — hair (mechanical), <b>psychrometer</b> (wet and dry bulb), resistive (LiCl), capacitive (polymer film), dew-point (chilled mirror), aluminium oxide, crystal (frequency changes — good for telemetry).</li>
+<li><b>Viscosity</b>: τ = µ (du/dy); SI unit Pa·s; CGS: poise; kinematic viscosity (µ/ρ) in stokes. Viscometers: capillary (Ostwald), efflux cup (Saybolt, Redwood), falling-ball, rotational (Brookfield).</li>
+<li><b>Density</b>: hydrometer, displacement, vibrating tube/fork, Coriolis, nuclear, buoyancy. <b>Conductivity</b> of solutions: measured with a conductivity cell (two electrodes) in an AC Wheatstone bridge (AC avoids polarisation); conductivity = conductance × cell constant; temperature compensated. Unit siemens (mho).</li></ul>
+
+<h2>17.6 Quantity ↔ transducer (match the list)</h2>
+<table class="t"><tr><th>Quantity</th><th>Typical transducers</th></tr>
+<tr><td>Displacement</td><td><mark>LVDT</mark>, potentiometer, capacitive, strain gauge, encoders</td></tr>
+<tr><td>Strain / force / weight</td><td><mark>strain gauge</mark>, load cell, proving ring, piezo (dynamic)</td></tr>
+<tr><td>Pressure</td><td>Bourdon tube, diaphragm, bellows (+ LVDT/strain gauge), piezo, Bridgman, McLeod, Pirani, ionisation</td></tr>
+<tr><td>Temperature</td><td>RTD, <mark>thermistor</mark>, <mark>thermocouple</mark>, pyrometer, bimetal</td></tr>
+<tr><td>Flow</td><td>orifice, venturi, rotameter, turbine, electromagnetic, ultrasonic, hot-wire anemometer</td></tr>
+<tr><td>Speed</td><td>tachogenerator, toothed-rotor pickup, stroboscope, photoelectric</td></tr>
+<tr><td>Acceleration / vibration</td><td><mark>piezo accelerometer</mark>, seismic pickup</td></tr>
+<tr><td>Liquid level</td><td>capacitive, float, ultrasonic, DP cell</td></tr>
+<tr><td>Light</td><td>LDR, photodiode, photovoltaic cell, PMT</td></tr>
+<tr><td>Magnetic field / current</td><td>Hall effect, search coil, fluxmeter</td></tr>
+<tr><td>Sound</td><td>microphone (condenser, piezo)</td></tr>
+<tr><td>Humidity</td><td>hygrometer, psychrometer</td></tr>
+<tr><td>pH</td><td>glass electrode</td></tr></table>
+
+<!-- ============================== FORMULA SHEET ============================== -->
+<section class="chap fs-open" data-head="Formula Sheet">
+  <div class="cn">★</div><h1>Formula Sheet</h1>
+  <p class="lead">The whole subject in a few pages. Read this on the morning of the exam.</p>
+  <div class="fig" data-fig="mcover"></div>
+</section>
+<table class="t fs"><tr><th>Topic</th><th>Must-know</th></tr>
+<tr><td>Units</td><td>SI base: m, kg, s, A, K, mol, cd; R = [ML²T<sup>−3</sup>I<sup>−2</sup>]; Weston cell 1.0186 V at 20 °C; manganin standard resistors</td></tr>
+<tr><td>Errors</td><td>% error = (A<sub>m</sub> − A<sub>t</sub>)/A<sub>t</sub> × 100; limiting error at A = (FS/A) × x %; sum → absolute errors add; product/quotient → % errors add; power n → n × %</td></tr>
+<tr><td>Statistics</td><td>σ = √(Σd²/(n − 1)) small n; probable error 0.6745σ; ±σ 68.3 %, ±2σ 95.5 %, ±3σ 99.7 %</td></tr>
+<tr><td>1st / 2nd order</td><td>63.2 % at τ; ω<sub>n</sub> = √(K/J), ζ = D/2√(KJ); instruments slightly under-damped (ζ ≈ 0.6–0.8)</td></tr>
+<tr><td>PMMC</td><td>T<sub>d</sub> = NBAI; θ ∝ I (uniform, DC, average); eddy damping; swamping manganin R in series</td></tr>
+<tr><td>Shunt / multiplier</td><td>R<sub>sh</sub> = R<sub>m</sub>/(m − 1); R<sub>se</sub> = R<sub>m</sub>(m − 1) = V/I<sub>m</sub> − R<sub>m</sub>; S = 1/I<sub>fs</sub> Ω/V</td></tr>
+<tr><td>MI</td><td>T<sub>d</sub> = ½I² dL/dθ; RMS; AC/DC; square-law scale; air damping; frequency error → C across multiplier</td></tr>
+<tr><td>EDM</td><td>T<sub>d</sub> = I<sub>1</sub>I<sub>2</sub> cos φ dM/dθ; transfer instrument; wattmeter uniform scale</td></tr>
+<tr><td>Electrostatic</td><td>T<sub>d</sub> = ½V² dC/dθ; voltmeter only; high voltage</td></tr>
+<tr><td>Rectifier</td><td>reads 1.11 × V<sub>avg</sub>; FW V<sub>avg</sub> = 0.637V<sub>m</sub>; AC sensitivity 0.9 × DC (FW)</td></tr>
+<tr><td>Potentiometer</td><td>E = E<sub>s</sub>(l/l<sub>s</sub>); no current at balance; polar &amp; coordinate AC types</td></tr>
+<tr><td>Wattmeter</td><td>reading VI cos β cos(φ − β); correction cos φ/[cos β cos(φ − β)]; lag → reads high</td></tr>
+<tr><td>3-φ power</td><td>n − 1 wattmeters; W<sub>1,2</sub> = VI cos(30° ∓ φ); tan φ = √3(W<sub>1</sub> − W<sub>2</sub>)/(W<sub>1</sub> + W<sub>2</sub>); pf 0.5 → W<sub>2</sub> = 0; Q = √3 × one-wattmeter VAR reading</td></tr>
+<tr><td>Energy meter</td><td>rev = K × kWh; creeping → holes in disc; phantom loading; shunt flux lags V by 90°; brake magnet T ∝ N</td></tr>
+<tr><td>AC bridge</td><td>Z<sub>1</sub>Z<sub>4</sub> = Z<sub>2</sub>Z<sub>3</sub>; |Z| products and angle sums equal</td></tr>
+<tr><td>Maxwell / Hay</td><td>L = R<sub>2</sub>R<sub>3</sub>C<sub>4</sub>; Maxwell Q = ωC<sub>4</sub>R<sub>4</sub> (1–10); Hay Q = 1/ωC<sub>4</sub>R<sub>4</sub> (&gt; 10)</td></tr>
+<tr><td>Schering / Wien</td><td>C<sub>1</sub> = C<sub>2</sub>R<sub>4</sub>/R<sub>3</sub>, D = ωC<sub>4</sub>R<sub>4</sub>; f = 1/2π√(R<sub>1</sub>R<sub>2</sub>C<sub>1</sub>C<sub>2</sub>) = 1/2πRC</td></tr>
+<tr><td>Q-meter</td><td>Q = E<sub>c</sub>/e; C<sub>d</sub> = (C<sub>1</sub> − n²C<sub>2</sub>)/(n² − 1); L = 1/4π²f²C</td></tr>
+<tr><td>Resistance</td><td>Wheatstone R = PS/Q; Kelvin R = (P/Q)S for &lt; 1 Ω; AV: √(R<sub>a</sub>R<sub>v</sub>) boundary; loss of charge R = 0.4343t/C log<sub>10</sub>(V/v)</td></tr>
+<tr><td>Ohmmeter / megger</td><td>series zero right; shunt zero left; megger crossed coils, guard bypasses leakage; earth 62 % rule, AC through soil</td></tr>
+<tr><td>CT / PT</td><td>ratio error (K<sub>n</sub> − R)/R × 100; burden VA; CT never open; PT never short; 5 A / 110 V; P = W × K<sub>CT</sub> × K<sub>PT</sub></td></tr>
+<tr><td>Digital</td><td>dual slope V<sub>in</sub> = V<sub>ref</sub>T<sub>2</sub>/T<sub>1</sub>; flash 2ⁿ − 1 comparators; 3½ digit 1999, resolution 1/10<sup>n</sup>; ADC step V/2ⁿ; DAC V<sub>ref</sub>D/2ⁿ; counter f = N/T ±1 count</td></tr>
+<tr><td>CRO</td><td>D = Ll E<sub>d</sub>/2dE<sub>a</sub>; v = √(2eE<sub>a</sub>/m); sawtooth on X; V<sub>pp</sub> = div × V/div; f<sub>y</sub>/f<sub>x</sub> = n<sub>H</sub>/n<sub>V</sub>; sin φ = Y<sub>1</sub>/Y<sub>2</sub>; t<sub>r</sub> = 0.35/BW; f<sub>s</sub> ≥ 2f<sub>max</sub></td></tr>
+<tr><td>Potentiometer transducer</td><td>e<sub>o</sub>/e<sub>i</sub> = x/[1 + (R<sub>p</sub>/R<sub>m</sub>)x(1 − x)]; max error at x = 2/3</td></tr>
+<tr><td>LVDT / capacitive</td><td>series opposition, null, 180° phase flip; C = εA/d, guard ring</td></tr>
+<tr><td>Piezo / Hall</td><td>Q = dF; e<sub>o</sub> = gtp; g = d/ε; no static; V<sub>H</sub> = R<sub>H</sub>BI/t</td></tr>
+<tr><td>Strain gauge</td><td>GF = (ΔR/R)/ε = 1 + 2ν + (Δρ/ρ)/ε ≈ 2 (metal), 50–200 (semi); ΔR = GF·R·ε; bridges VGε/4, /2, ×1; dummy gauge</td></tr>
+<tr><td>Temperature</td><td>R = R<sub>0</sub>(1 + αT), Pt α 0.00385; thermistor R<sub>0</sub>e<sup>β(1/T − 1/T<sub>0</sub>)</sup>; thermocouple Seebeck, cold-junction comp.; Stefan E = σεT⁴</td></tr>
+<tr><td>Pressure</td><td>1 atm = 101.325 kPa = 760 mm Hg; Δp = ρgh; Bridgman (high), McLeod, Pirani, ionisation (vacuum)</td></tr>
+<tr><td>Flow</td><td>Re = ρvd/µ (&lt; 2000 laminar, &gt; 4000 turbulent); Q ∝ √Δp; v = √(2Δp/ρ); EM flowmeter e = BDv; vortex f = S<sub>t</sub>v/d</td></tr>
+<tr><td>Speed / vibration</td><td>rps = pulses/s ÷ teeth; P = 2πNT/60; ω<sub>n</sub> = √(k/M); vibrometer ω ≫ ω<sub>n</sub>, accelerometer ω ≪ ω<sub>n</sub>, ζ ≈ 0.7</td></tr>
+<tr><td>Others</td><td>pH = −log[H⁺]; SPL = 20 log(p/20 µPa) dB; 4–20 mA live zero; PLC series = AND, parallel = OR</td></tr></table>
+
+<h2>Last-day checklist</h2>
+<ol class="steps"><li>Accuracy = closeness to true value; precision = closeness of readings to each other; resolution = smallest detectable change.</li><li>Limiting error grows at low readings: % at A = (FS/A) × guaranteed %. Product → add % errors; P = I²R → 2%I + %R.</li><li>Probable error 0.6745σ; ±σ = 68.3 %.</li><li>Gross (human), systematic (instrument, environment, observation), random (statistics).</li><li>Damping acts only while moving; PMMC eddy-current, MI/EDM air friction.</li><li>PMMC: DC only, uniform scale, average; MI: AC/DC, RMS, square law; EDM: transfer instrument; electrostatic: voltmeter only.</li><li>R<sub>sh</sub> = R<sub>m</sub>/(m − 1); R<sub>se</sub> = R<sub>m</sub>(m − 1); Ω/V = 1/I<sub>fs</sub>.</li><li>Rectifier meter = 1.11 × average; true RMS for distorted waves; thermocouple meter for RF.</li><li>Blondel: n − 1 wattmeters; two-wattmeter: pf 0.5 → one reads 0; &lt; 0.5 → one reads negative.</li><li>Energy meter: integrating; creeping (no load rotation) → holes in disc; phantom loading saves power in testing.</li><li>Maxwell 1 &lt; Q &lt; 10; Hay Q &gt; 10; Anderson low Q; Schering C &amp; tan δ; Wien frequency; De Sauty lossless C.</li><li>Kelvin double bridge &lt; 1 Ω; Wheatstone medium; megger high (guard terminal for leakage); series ohmmeter zero at right.</li><li>CT: never open secondary; 5 A; core nickel–iron; PT: 110 V, never short. Burden in VA.</li><li>Dual-slope ADC in DMMs (noise rejection); flash fastest (2ⁿ − 1 comparators); 3½ digit = 1999.</li><li>CRO: sawtooth on X plates; grid → intensity; Lissajous f<sub>y</sub>/f<sub>x</sub> = horizontal/vertical tangencies; DSO f<sub>max</sub> = f<sub>s</sub>/2.</li><li>Active transducers: thermocouple, piezo, photovoltaic, tachogenerator. LVDT → displacement; piezo → only dynamic.</li><li>GF ≈ 2 for metal gauges; dummy gauge in adjacent arm; torque gauges at 45°.</li><li>Pt RTD α = 0.00385; NTC R falls; thermocouple Seebeck, widest range; optical pyrometer &gt; 700 °C.</li><li>EM flowmeter only conducting liquids; rotameter vertical; Q ∝ √Δp; vibrometer soft spring heavy mass, accelerometer stiff spring light mass.</li></ol>
+<p class="tip end"><b>All the best!</b> Now take the <b>Measurements and Instrumentation – Test 1</b> on FreeTestSeries and check yourself.</p>

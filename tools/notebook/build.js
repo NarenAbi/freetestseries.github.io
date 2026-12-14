@@ -8,7 +8,8 @@ const SUBJECTS = {
   "control-systems": { title: "Control Systems", content: "content-control.html", figs: ["figs-control.js"] },
   "power-electronics": { title: "Power Electronics", content: "content-power.html", figs: ["figs-power.js"] },
   "analog-electronics": { title: "Analog Electronics", content: "content-analog.html", figs: ["figs-analog.js"] },
-  "em-fields": { title: "Electromagnetic Fields", content: "content-em.html", figs: ["figs-em.js"] }
+  "em-fields": { title: "Electromagnetic Fields", content: "content-em.html", figs: ["figs-em.js"] },
+  "measurements": { title: "Measurements & Instrumentation", content: "content-meas.html", figs: ["figs-meas.js"] }
 };
 (async () => {
   const out = path.resolve(process.argv[2] || "out"); fs.mkdirSync(out, { recursive: true });
