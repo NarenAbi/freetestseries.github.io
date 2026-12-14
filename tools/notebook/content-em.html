@@ -1,0 +1,716 @@
+<!-- Electromagnetic Fields – handwritten-style short notes (theory, formulas, tables, graphs; no worked examples).
+     Same block kinds as content-analog.html. -->
+
+<section class="cover" data-head="">
+  <div class="cv-top">TNPSC AE (Electrical) · TANGEDCO · Electromagnetic Fields</div>
+  <h1>Electromagnetic<br><span>Fields</span></h1>
+  <div class="cv-sub">Handwritten-style short notes<br>concepts · formulas · graphs · tables · exam traps</div>
+  <div class="fig" data-fig="emcover"></div>
+  <div class="cv-chips"><span class="r">14 chapters</span><span class="g">every formula &amp; table</span><span class="b">fields sketched</span></div>
+  <div class="cv-copy"><b>© 2026 · All rights reserved</b><span>RK Sir · Electrical Nest (RK Electrical Grid) with Kumudhini Ma'am (Asst. Prof.)</span><small>These notes — text, formulas, figures and layout — are our original work. No part may be copied, printed, reproduced, uploaded or shared in any form without our written permission.</small></div>
+  <div class="cv-author">Written by RK Sir · Electrical Nest <small>(RK Electrical Grid) with Kumudhini Ma'am (Asst. Prof.)</small></div>
+  <div class="cv-foot">FreeTestSeries · free revision notes · edition Dec 2026</div>
+</section>
+
+<section class="key" data-head="How to read these notes">
+  <h2>How to read these notes</h2>
+  <p>Every colour and box has one fixed meaning. Learn the code once, then your eyes find things fast.</p>
+  <div class="box f"><b class="tag">Formula</b>A result you must <b>memorise</b>. Blue ink, boxed.</div>
+  <div class="box star"><b class="tag">★ Frequently asked</b>Asked again and again in TNPSC / TANGEDCO / GATE papers. Revise these the night before.</div>
+  <div class="box der"><b class="tag">Method</b><ol><li>Numbered steps for a procedure.</li><li>Do it once on paper with a pen.</li></ol><div class="res">Final rule written here.</div></div>
+  <p class="rem"><b>Remember:</b> a short point that clears a common doubt.</p>
+  <p class="trap"><b>× Trap:</b> a mistake students make in the exam hall.</p>
+  <p class="tip"><b>Exam tip:</b> a shortcut that saves time.</p>
+  <p><mark>Yellow</mark> = key words in options. <mark class="g">Green</mark> = conditions. <mark class="p">Pink</mark> = numbers to remember.</p>
+  <h3>The syllabus in one line</h3>
+  <p>Fields unit: Coulomb, E, D, Gauss, divergence, field &amp; potential of point/line/plane/sphere charges, dielectrics, capacitance, Biot–Savart, Ampère, curl, Faraday, Lorentz force, MMF, reluctance, magnetic circuits, self &amp; mutual inductance, Maxwell's equations.</p>
+  <p class="tip"><b>Plan:</b> one chapter per sitting → redraw every field sketch yourself → take the Electric and Magnetic Fields test → before the exam re-read only the ★ boxes and the formula sheet.</p>
+</section>
+
+<!-- ============================== CHAPTER 1 ============================== -->
+<section class="chap" data-head="1 · Vector Calculus &amp; Coordinates">
+  <div class="cn">1</div><h1>Vector Calculus &amp; Coordinates</h1>
+  <p class="lead">The language of fields: vectors, the three coordinate systems, the del operator (gradient, divergence, curl, Laplacian) and the two integral theorems.</p>
+  <div class="fig" data-fig="coords"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Scalars, vectors, unit vectors</li><li>Dot &amp; cross product</li><li>Cartesian, cylindrical, spherical</li><li>Conversions</li><li>Differential elements</li><li>Gradient</li><li>Divergence</li><li>Curl</li><li>Laplacian &amp; identities</li><li>Divergence &amp; Stokes' theorems</li></ol></div>
+  <p class="wt">★ Often asked: divergence/curl of a given field, div of curl = 0, solenoidal vs irrotational, differential volume in spherical, the two theorems.</p>
+</section>
+
+<h2>1.1 Scalars, vectors &amp; unit vectors</h2>
+<ul><li><b>Scalar</b>: magnitude only — charge, potential, energy, temperature, mass.</li>
+<li><b>Vector</b>: magnitude + direction — force, velocity, E, D, H, B, J, current density.</li>
+<li><b>Field</b>: a quantity defined at every point of a region (scalar field V(x, y, z); vector field E(x, y, z)).</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq">A = A<sub>x</sub>a<sub>x</sub> + A<sub>y</sub>a<sub>y</sub> + A<sub>z</sub>a<sub>z</sub> &nbsp;&nbsp; |A| = √(A<sub>x</sub>² + A<sub>y</sub>² + A<sub>z</sub>²) &nbsp;&nbsp; a<sub>A</sub> = A/|A|</div><div class="eq">position vector r = xa<sub>x</sub> + ya<sub>y</sub> + za<sub>z</sub>; distance vector R<sub>PQ</sub> = r<sub>Q</sub> − r<sub>P</sub> (from P to Q)</div></div>
+<ul><li>Addition is commutative and associative; subtraction is <b>not</b> commutative.</li>
+<li>Scaling by k: same direction if k &gt; 0, opposite if k &lt; 0; |kA| = |k||A|.</li></ul>
+
+<h2>1.2 Dot &amp; cross products</h2>
+<div class="fig" data-fig="dotcross"></div>
+<div class="box f"><b class="tag">Formula · dot (scalar) product</b><div class="eq">A·B = |A||B| cos θ = A<sub>x</sub>B<sub>x</sub> + A<sub>y</sub>B<sub>y</sub> + A<sub>z</sub>B<sub>z</sub></div><div class="eq">a<sub>x</sub>·a<sub>x</sub> = a<sub>y</sub>·a<sub>y</sub> = a<sub>z</sub>·a<sub>z</sub> = 1 &nbsp;&nbsp; a<sub>x</sub>·a<sub>y</sub> = a<sub>y</sub>·a<sub>z</sub> = a<sub>z</sub>·a<sub>x</sub> = 0</div></div>
+<ul><li>A·B = 0 ⇒ <mark class="g">perpendicular</mark>; angle θ = cos<sup>−1</sup>(A·B/|A||B|); component of A along B = A·a<sub>B</sub>.</li>
+<li>Commutative (A·B = B·A) and distributive. Work = F·dl, flux = B·dS are dot products.</li></ul>
+<div class="box f"><b class="tag">Formula · cross (vector) product</b><div class="eq">A × B = |A||B| sin θ a<sub>n</sub> = | a<sub>x</sub> a<sub>y</sub> a<sub>z</sub> ; A<sub>x</sub> A<sub>y</sub> A<sub>z</sub> ; B<sub>x</sub> B<sub>y</sub> B<sub>z</sub> |</div><div class="eq">a<sub>x</sub> × a<sub>y</sub> = a<sub>z</sub> &nbsp; a<sub>y</sub> × a<sub>z</sub> = a<sub>x</sub> &nbsp; a<sub>z</sub> × a<sub>x</sub> = a<sub>y</sub> &nbsp; (cyclic x → y → z) &nbsp;&nbsp; a × a = 0</div></div>
+<ul><li>A × B = −B × A (<mark>anti-commutative</mark>), distributive, not associative. A × B = 0 ⇒ parallel.</li>
+<li>|A × B| = area of the parallelogram on A and B. Direction: right-hand rule (fingers A → B, thumb gives A × B).</li>
+<li>Scalar triple product A·(B × C) = volume of the parallelepiped. Vector triple: A × (B × C) = B(A·C) − C(A·B) (“BAC − CAB”).</li></ul>
+
+<h2>1.3 The three coordinate systems</h2>
+<table class="keep t"><tr><th></th><th>Cartesian</th><th>Cylindrical</th><th>Spherical</th></tr>
+<tr><td>Point</td><td>(x, y, z)</td><td>(ρ, φ, z)</td><td>(r, θ, φ)</td></tr>
+<tr><td>Ranges</td><td>−∞ to ∞ each</td><td>0 ≤ ρ &lt; ∞, 0 ≤ φ &lt; 2π, −∞ &lt; z &lt; ∞</td><td>0 ≤ r &lt; ∞, <b>0 ≤ θ ≤ π</b>, 0 ≤ φ &lt; 2π</td></tr>
+<tr><td>Meaning</td><td>—</td><td>ρ = distance from z-axis; φ from x-axis in xy-plane</td><td>r from origin; θ (colatitude) from +z axis; φ azimuth</td></tr>
+<tr><td>Use for</td><td>planes, boxes</td><td>wires, coax, cylinders</td><td>point charges, spheres</td></tr>
+<tr><td>Unit vectors</td><td>a<sub>x</sub>, a<sub>y</sub>, a<sub>z</sub> (fixed)</td><td>a<sub>ρ</sub>, a<sub>φ</sub>, a<sub>z</sub> (a<sub>ρ</sub>, a<sub>φ</sub> change with φ)</td><td>a<sub>r</sub>, a<sub>θ</sub>, a<sub>φ</sub> (all change with position)</td></tr>
+<tr><td>Cyclic order</td><td>a<sub>x</sub> × a<sub>y</sub> = a<sub>z</sub></td><td>a<sub>ρ</sub> × a<sub>φ</sub> = a<sub>z</sub></td><td>a<sub>r</sub> × a<sub>θ</sub> = a<sub>φ</sub></td></tr></table>
+<div class="box f"><b class="tag">Formula · point conversions</b><div class="eq">x = ρ cos φ, y = ρ sin φ, z = z &nbsp;⇔&nbsp; ρ = √(x² + y²), φ = tan<sup>−1</sup>(y/x)</div><div class="eq">x = r sin θ cos φ, y = r sin θ sin φ, z = r cos θ &nbsp;⇔&nbsp; r = √(x² + y² + z²), θ = cos<sup>−1</sup>(z/r), φ = tan<sup>−1</sup>(y/x)</div><div class="eq">cylindrical ↔ spherical: ρ = r sin θ, z = r cos θ</div></div>
+<div class="cols2"><table class="keep t tt"><tr><th>·</th><th>a<sub>ρ</sub></th><th>a<sub>φ</sub></th><th>a<sub>z</sub></th></tr>
+<tr><td>a<sub>x</sub></td><td>cos φ</td><td>−sin φ</td><td>0</td></tr>
+<tr><td>a<sub>y</sub></td><td>sin φ</td><td>cos φ</td><td>0</td></tr>
+<tr><td>a<sub>z</sub></td><td>0</td><td>0</td><td>1</td></tr></table>
+<table class="keep t tt"><tr><th>·</th><th>a<sub>r</sub></th><th>a<sub>θ</sub></th><th>a<sub>φ</sub></th></tr>
+<tr><td>a<sub>x</sub></td><td>sin θ cos φ</td><td>cos θ cos φ</td><td>−sin φ</td></tr>
+<tr><td>a<sub>y</sub></td><td>sin θ sin φ</td><td>cos θ sin φ</td><td>cos φ</td></tr>
+<tr><td>a<sub>z</sub></td><td>cos θ</td><td>−sin θ</td><td>0</td></tr></table></div>
+<p class="rem"><b>Use the tables:</b> to convert a vector, take dot products with the new unit vectors, e.g. A<sub>ρ</sub> = A·a<sub>ρ</sub> = A<sub>x</sub> cos φ + A<sub>y</sub> sin φ; then put the point values in.</p>
+
+<h2>1.4 Differential elements</h2>
+<table class="keep t"><tr><th></th><th>Cartesian</th><th>Cylindrical</th><th>Spherical</th></tr>
+<tr><td>Scale factors</td><td>1, 1, 1</td><td>1, ρ, 1</td><td>1, r, r sin θ</td></tr>
+<tr><td>dl</td><td>dx a<sub>x</sub> + dy a<sub>y</sub> + dz a<sub>z</sub></td><td>dρ a<sub>ρ</sub> + ρ dφ a<sub>φ</sub> + dz a<sub>z</sub></td><td>dr a<sub>r</sub> + r dθ a<sub>θ</sub> + r sin θ dφ a<sub>φ</sub></td></tr>
+<tr><td>dS</td><td>dy dz a<sub>x</sub>; dx dz a<sub>y</sub>; dx dy a<sub>z</sub></td><td>ρ dφ dz a<sub>ρ</sub>; dρ dz a<sub>φ</sub>; ρ dρ dφ a<sub>z</sub></td><td><b>r² sin θ dθ dφ a<sub>r</sub></b>; r sin θ dr dφ a<sub>θ</sub>; r dr dθ a<sub>φ</sub></td></tr>
+<tr><td>dv</td><td>dx dy dz</td><td>ρ dρ dφ dz</td><td><b>r² sin θ dr dθ dφ</b></td></tr></table>
+<p class="tip"><b>Check results:</b> ∫∫∫ of dv gives sphere volume 4πR³/3, cylinder πR²L; ∫∫ r² sin θ dθ dφ gives sphere area 4πR²; ∮ρ dφ gives 2πρ.</p>
+
+<h2>1.5 Del, gradient</h2>
+<div class="box f"><b class="tag">Formula · del operator</b><div class="eq">Cartesian: ∇ = a<sub>x</sub>∂/∂x + a<sub>y</sub>∂/∂y + a<sub>z</sub>∂/∂z</div><div class="eq">Cylindrical: ∇ = a<sub>ρ</sub>∂/∂ρ + a<sub>φ</sub>(1/ρ)∂/∂φ + a<sub>z</sub>∂/∂z</div><div class="eq">Spherical: ∇ = a<sub>r</sub>∂/∂r + a<sub>θ</sub>(1/r)∂/∂θ + a<sub>φ</sub>(1/r sin θ)∂/∂φ</div></div>
+<div class="box f"><b class="tag">Formula · gradient of a scalar V (result is a vector)</b><div class="eq">∇V = (∂V/∂x)a<sub>x</sub> + (∂V/∂y)a<sub>y</sub> + (∂V/∂z)a<sub>z</sub></div><div class="eq">∇V = (∂V/∂ρ)a<sub>ρ</sub> + (1/ρ)(∂V/∂φ)a<sub>φ</sub> + (∂V/∂z)a<sub>z</sub> &nbsp;&nbsp; ∇V = (∂V/∂r)a<sub>r</sub> + (1/r)(∂V/∂θ)a<sub>θ</sub> + (1/r sin θ)(∂V/∂φ)a<sub>φ</sub></div></div>
+<ul><li>∇V points in the direction of the <mark>maximum rate of increase</mark> of V; its magnitude is that maximum rate.</li>
+<li>∇V is <b>normal to the level (equal-V) surface</b>. Directional derivative along a<sub>l</sub> = ∇V·a<sub>l</sub>.</li>
+<li>In electrostatics E = −∇V: E points toward <b>decreasing</b> potential.</li></ul>
+
+<h2>1.6 Divergence</h2>
+<div class="box f"><b class="tag">Formula · divergence (result is a scalar)</b><div class="eq">∇·A = lim<sub>Δv→0</sub> (∮A·dS)/Δv = net outward flux per unit volume</div><div class="eq">Cartesian: ∂A<sub>x</sub>/∂x + ∂A<sub>y</sub>/∂y + ∂A<sub>z</sub>/∂z</div><div class="eq">Cylindrical: (1/ρ)∂(ρA<sub>ρ</sub>)/∂ρ + (1/ρ)∂A<sub>φ</sub>/∂φ + ∂A<sub>z</sub>/∂z</div><div class="eq">Spherical: (1/r²)∂(r²A<sub>r</sub>)/∂r + (1/r sin θ)∂(sin θ A<sub>θ</sub>)/∂θ + (1/r sin θ)∂A<sub>φ</sub>/∂φ</div></div>
+<div class="fig" data-fig="divcurl"></div>
+<ul><li>∇·A &gt; 0: <b>source</b> (net flux out); ∇·A &lt; 0: <b>sink</b>; ∇·A = 0 everywhere: <mark>solenoidal</mark> (divergence-free) field, flux lines are closed — e.g. B.</li></ul>
+<p class="trap"><b>× Trap:</b> zero <b>divergence</b> = solenoidal; zero <b>curl</b> = irrotational (conservative). Do not mix them (some books print this wrongly).</p>
+
+<h2>1.7 Curl</h2>
+<div class="box f"><b class="tag">Formula · curl (result is a vector)</b><div class="eq">(∇ × A)·a<sub>n</sub> = lim<sub>ΔS→0</sub> (∮A·dl)/ΔS = circulation per unit area</div><div class="eq">Cartesian: ∇ × A = | a<sub>x</sub> a<sub>y</sub> a<sub>z</sub> ; ∂/∂x ∂/∂y ∂/∂z ; A<sub>x</sub> A<sub>y</sub> A<sub>z</sub> |</div><div class="eq">Cylindrical: (1/ρ)| a<sub>ρ</sub> ρa<sub>φ</sub> a<sub>z</sub> ; ∂/∂ρ ∂/∂φ ∂/∂z ; A<sub>ρ</sub> ρA<sub>φ</sub> A<sub>z</sub> |</div><div class="eq">Spherical: (1/r² sin θ)| a<sub>r</sub> ra<sub>θ</sub> r sin θ a<sub>φ</sub> ; ∂/∂r ∂/∂θ ∂/∂φ ; A<sub>r</sub> rA<sub>θ</sub> r sin θ A<sub>φ</sub> |</div></div>
+<ul><li>Curl measures the <b>rotation</b> (circulation) of a field at a point. ∇ × A = 0: <mark>irrotational / conservative</mark> (e.g. electrostatic E); then A = −∇V for some scalar V.</li>
+<li>Curl of H = J (Ampère); curl of E = −∂B/∂t (Faraday).</li></ul>
+
+<h2>1.8 Laplacian &amp; identities</h2>
+<div class="box f"><b class="tag">Formula · Laplacian of a scalar (= div of grad)</b><div class="eq">∇²V = ∂²V/∂x² + ∂²V/∂y² + ∂²V/∂z²</div><div class="eq">Cylindrical: (1/ρ)∂/∂ρ(ρ∂V/∂ρ) + (1/ρ²)∂²V/∂φ² + ∂²V/∂z²</div><div class="eq">Spherical: (1/r²)∂/∂r(r²∂V/∂r) + (1/r² sin θ)∂/∂θ(sin θ ∂V/∂θ) + (1/r² sin²θ)∂²V/∂φ²</div><div class="eq">Vector Laplacian: ∇²A = ∇(∇·A) − ∇ × (∇ × A)</div></div>
+<div class="box star"><b class="tag">★ Identities to know</b><div class="eq">∇·(∇ × A) = 0 &nbsp; (div of curl is always zero) &nbsp;&nbsp; ∇ × (∇V) = 0 &nbsp; (curl of grad is always zero)</div><div class="eq">∇·(VA) = V∇·A + A·∇V &nbsp;&nbsp; ∇ × (VA) = V∇ × A + ∇V × A &nbsp;&nbsp; ∇·(A × B) = B·(∇ × A) − A·(∇ × B)</div></div>
+<ul><li>∇²V = 0 ⇒ V is <b>harmonic</b> (Laplace's equation). Fields classified: solenoidal &amp; irrotational (∇·A = 0, ∇ × A = 0); solenoidal only; irrotational only; neither.</li></ul>
+
+<h2>1.9 Integral theorems</h2>
+<div class="box star"><b class="tag">★ Divergence (Gauss–Ostrogradsky) &amp; Stokes' theorems</b><div class="eq">∮<sub>S</sub> A·dS = ∫<sub>v</sub> (∇·A) dv &nbsp;&nbsp; closed surface ↔ volume it encloses</div><div class="eq">∮<sub>L</sub> A·dl = ∫<sub>S</sub> (∇ × A)·dS &nbsp;&nbsp; closed path ↔ any open surface bounded by it</div></div>
+<ul><li>Divergence theorem: surface integral → volume integral (used to get ∇·D = ρ<sub>v</sub> from Gauss's law).</li>
+<li>Stokes' theorem: line integral → surface integral (used to get ∇ × H = J and ∇ × E = −∂B/∂t).</li>
+<li>Line integral ∫A·dl along a path; circulation = ∮A·dl around a closed path; flux = ∫A·dS through a surface.</li></ul>
+
+<!-- ============================== CHAPTER 2 ============================== -->
+<section class="chap" data-head="2 · Coulomb's Law &amp; Electric Field">
+  <div class="cn">2</div><h1>Coulomb's Law &amp; Electric Field</h1>
+  <p class="lead">Charges at rest, the force between them, and the electric field intensity E of point, line, ring, disc and sheet charges.</p>
+  <div class="fig" data-fig="Edist"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Electric charge</li><li>Charge distributions</li><li>Coulomb's law</li><li>Permittivity &amp; medium</li><li>Electric field intensity E</li><li>Superposition</li><li>Line, ring, disc, sheet</li><li>Field lines</li><li>Electric dipole</li></ol></div>
+  <p class="wt">★ Often asked: F ∝ 1/r², effect of medium (F/ε<sub>r</sub>), E of point/line/sheet, units of E (V/m = N/C), sheet field independent of distance.</p>
+</section>
+
+<h2>2.1 Electric charge</h2>
+<ul><li>Charge is <b>conserved</b> (cannot be created or destroyed, only separated) and <b>quantised</b>: Q = ±ne, e = <mark class="p">1.602 × 10<sup>−19</sup> C</mark>. Electron mass 9.1 × 10<sup>−31</sup> kg.</li>
+<li>Unit: coulomb (C) = ampere-second. 1 C ≈ 6.24 × 10<sup>18</sup> electrons.</li>
+<li><b>Electrostatics</b> = study of charges at rest. Stationary charges → electrostatic field; steady currents → magnetostatic field; time-varying currents → electromagnetic waves.</li></ul>
+<table class="keep t"><tr><th>Distribution</th><th>Density</th><th>Unit</th><th>Total charge</th></tr>
+<tr><td>Point</td><td>Q</td><td>C</td><td>Q</td></tr>
+<tr><td>Line</td><td>ρ<sub>L</sub> = dQ/dl</td><td>C/m</td><td>∫ρ<sub>L</sub> dl</td></tr>
+<tr><td>Surface</td><td>ρ<sub>s</sub> = dQ/dS</td><td>C/m²</td><td>∫ρ<sub>s</sub> dS</td></tr>
+<tr><td>Volume</td><td>ρ<sub>v</sub> = dQ/dv</td><td>C/m³</td><td>∫ρ<sub>v</sub> dv</td></tr></table>
+
+<h2>2.2 Coulomb's law</h2>
+<div class="fig" data-fig="coulombF"></div>
+<div class="box star"><b class="tag">★ Coulomb's law</b><div class="eq">F = Q<sub>1</sub>Q<sub>2</sub> / (4πεR²) &nbsp;&nbsp; F<sub>12</sub> = [Q<sub>1</sub>Q<sub>2</sub>/(4πε<sub>0</sub>R²)] a<sub>R12</sub> = Q<sub>1</sub>Q<sub>2</sub>(r<sub>2</sub> − r<sub>1</sub>)/(4πε<sub>0</sub>|r<sub>2</sub> − r<sub>1</sub>|³)</div><div class="eq">k = 1/4πε<sub>0</sub> = 9 × 10<sup>9</sup> m/F &nbsp;&nbsp; ε<sub>0</sub> = 8.854 × 10<sup>−12</sup> F/m ≈ 10<sup>−9</sup>/36π F/m</div></div>
+<ul><li>Force: ∝ product of charges, ∝ 1/R² (<mark>inverse square law</mark>), along the line joining them; like charges repel, unlike attract. F<sub>21</sub> = −F<sub>12</sub> (Newton's third law).</li>
+<li>Valid for <b>point</b> charges (size ≪ distance) at rest.</li>
+<li>Distance doubled → force ¼; both charges doubled → 4F; one charge doubled and distance doubled → F/2.</li>
+<li>In a medium ε = ε<sub>0</sub>ε<sub>r</sub>: force becomes <mark>F/ε<sub>r</sub></mark> (water ε<sub>r</sub> ≈ 80 → force 1/80). ε<sub>r</sub> of free space = 1 (air 1.0006).</li>
+<li>Many charges: <b>superposition</b> — vector sum of the forces due to each charge.</li></ul>
+
+<h2>2.3 Electric field intensity E</h2>
+<div class="box f"><b class="tag">Formula · E</b><div class="eq">E = F / Q<sub>t</sub> &nbsp; (force per unit positive test charge) &nbsp;&nbsp; unit: <b>V/m = N/C</b></div><div class="eq">point charge: E = Q/(4πε<sub>0</sub>R²) a<sub>R</sub> &nbsp;&nbsp; N charges: E = (1/4πε<sub>0</sub>) Σ Q<sub>k</sub>(r − r<sub>k</sub>)/|r − r<sub>k</sub>|³</div><div class="eq">distributions: E = ∫ ρ<sub>L</sub>dl a<sub>R</sub>/4πε<sub>0</sub>R², &nbsp; ∫ ρ<sub>s</sub>dS a<sub>R</sub>/4πε<sub>0</sub>R², &nbsp; ∫ ρ<sub>v</sub>dv a<sub>R</sub>/4πε<sub>0</sub>R²</div></div>
+<ul><li>E points <b>away</b> from + charge, <b>towards</b> − charge. Force on a charge in a field: F = QE.</li>
+<li>Field is zero between two like charges Q<sub>1</sub>, Q<sub>2</sub> at the point x from Q<sub>1</sub> where x/(d − x) = √(Q<sub>1</sub>/Q<sub>2</sub>).</li></ul>
+
+<h2>2.4 Standard charge distributions</h2>
+<div class="box star"><b class="tag">★ E of standard distributions (free space)</b><div class="eq">infinite line: E = ρ<sub>L</sub>/(2πε<sub>0</sub>ρ) a<sub>ρ</sub> &nbsp;&nbsp; ∝ 1/ρ</div><div class="eq">finite line (perpendicular distance ρ): E<sub>ρ</sub> = (ρ<sub>L</sub>/4πε<sub>0</sub>ρ)(sin α<sub>1</sub> + sin α<sub>2</sub>) &nbsp; α from the perpendicular to each end</div><div class="eq">ring (radius a, charge Q) on axis: E = Qz/[4πε<sub>0</sub>(z² + a²)<sup>3/2</sup>] a<sub>z</sub> &nbsp;&nbsp; 0 at centre, max at z = a/√2</div><div class="eq">disc (radius a) on axis: E = (ρ<sub>s</sub>/2ε<sub>0</sub>)[1 − z/√(z² + a²)] a<sub>z</sub></div><div class="eq">infinite sheet: E = (ρ<sub>s</sub>/2ε<sub>0</sub>) a<sub>n</sub> &nbsp;&nbsp; <b>independent of distance</b></div></div>
+<div class="fig" data-fig="Eplots"></div>
+<ul><li>Far from any finite charge (z ≫ a), ring and disc fields reduce to Q/4πε<sub>0</sub>z² — they look like point charges.</li>
+<li>Disc with a → ∞ gives the infinite sheet result ρ<sub>s</sub>/2ε<sub>0</sub>.</li>
+<li>Sheet: a<sub>n</sub> is the unit normal pointing away from the sheet on each side — field reverses across the sheet. Sheet in plane ax + by + cz = d: a<sub>n</sub> = (a, b, c)/√(a² + b² + c²).</li>
+<li><b>Two parallel sheets ±ρ<sub>s</sub></b> (capacitor): E = ρ<sub>s</sub>/ε<sub>0</sub> between them, <b>0 outside</b>. Two sheets of the same sign: 0 between, ρ<sub>s</sub>/ε<sub>0</sub> outside.</li></ul>
+<table class="keep t"><tr><th>Source</th><th>E varies as</th><th>V varies as</th></tr>
+<tr><td>Point charge</td><td>1/r²</td><td>1/r</td></tr>
+<tr><td>Dipole</td><td>1/r³</td><td>1/r²</td></tr>
+<tr><td>Infinite line</td><td>1/ρ</td><td>ln ρ</td></tr>
+<tr><td>Infinite sheet</td><td>constant (r⁰)</td><td>r (linear)</td></tr></table>
+
+<h2>2.5 Electric field lines</h2>
+<ul><li>Start on + charges and end on − charges (or at infinity); never form closed loops in electrostatics; never cross each other.</li>
+<li>Tangent gives direction of E; density of lines ∝ |E|. Lines leave a conductor surface <b>normally</b>.</li></ul>
+
+<h2>2.6 Electric dipole</h2>
+<div class="fig" data-fig="dipole"></div>
+<div class="box f"><b class="tag">Formula · dipole (far field, r ≫ d)</b><div class="eq">dipole moment p = Qd (C·m), d from −Q to +Q</div><div class="eq">V = p cos θ/(4πε<sub>0</sub>r²) = p·a<sub>r</sub>/(4πε<sub>0</sub>r²) &nbsp;&nbsp; E = [p/(4πε<sub>0</sub>r³)](2 cos θ a<sub>r</sub> + sin θ a<sub>θ</sub>)</div><div class="eq">in a uniform E: torque T = p × E, net force 0, energy W = −p·E</div></div>
+<ul><li>On the axis (θ = 0): E = 2p/4πε<sub>0</sub>r³; on the broadside (θ = 90°): p/4πε<sub>0</sub>r³ (half, opposite to p).</li></ul>
+
+<!-- ============================== CHAPTER 3 ============================== -->
+<section class="chap" data-head="3 · Electric Flux Density &amp; Gauss's Law">
+  <div class="cn">3</div><h1>Electric Flux Density &amp; Gauss's Law</h1>
+  <p class="lead">D, electric flux, Gauss's law in integral and point form (Maxwell's first equation), and how to use symmetry to get fields fast.</p>
+  <div class="fig" data-fig="gauss3"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Electric flux density D</li><li>Electric flux ψ</li><li>Gauss's law (integral)</li><li>Point form ∇·D = ρ<sub>v</sub></li><li>Gaussian surfaces</li><li>Point, line, sheet</li><li>Charged spheres</li><li>Coaxial cylinders</li><li>Flux through part of a surface</li></ol></div>
+  <p class="wt">★ Often asked: unit of D (C/m²), D independent of medium, net flux = net enclosed charge, ∇·D = ρ<sub>v</sub>, E inside conductor/hollow sphere = 0, E inside uniform sphere ∝ r.</p>
+</section>
+
+<h2>3.1 Electric flux density &amp; flux</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">D = εE = ε<sub>0</sub>ε<sub>r</sub>E &nbsp;&nbsp; unit: <b>C/m²</b> (same as surface charge density)</div><div class="eq">ψ = ∫<sub>S</sub> D·dS &nbsp;&nbsp; (electric flux, unit C) &nbsp;&nbsp; point charge: D = Q/(4πR²) a<sub>R</sub>; line: D = ρ<sub>L</sub>/(2πρ) a<sub>ρ</sub></div></div>
+<ul><li>D depends only on the charges, <mark>not on the medium</mark> (no ε in D for a point charge); E depends on the medium (E = D/ε).</li>
+<li>In SI, the flux leaving a charge Q equals Q coulombs (Faraday's experiment).</li>
+<li>Only the normal component of D crosses a surface: ψ = ∫D<sub>n</sub> dS.</li></ul>
+
+<h2>3.2 Gauss's law</h2>
+<div class="box star"><b class="tag">★ Gauss's law — Maxwell's 1st equation</b><div class="eq">ψ = ∮<sub>S</sub> D·dS = Q<sub>enc</sub> = ∫<sub>v</sub> ρ<sub>v</sub> dv &nbsp;&nbsp; (integral form)</div><div class="eq">∇·D = ρ<sub>v</sub> &nbsp;&nbsp; or &nbsp;&nbsp; ∇·E = ρ<sub>v</sub>/ε &nbsp;&nbsp; (point / differential form, via divergence theorem)</div></div>
+<ul><li>“Total outward electric flux through any closed surface = total charge enclosed.” Charges outside contribute zero net flux; shape and size of the surface do not matter.</li>
+<li>Net flux from +5, −3, +2 µC inside = +4 µC. Flux of E through the surface = Q<sub>enc</sub>/ε<sub>0</sub>.</li>
+<li>Gauss's law is a consequence of the inverse-square law; it is easier than Coulomb's law whenever there is symmetry.</li>
+<li>In a charge-free region ∇·D = 0; for a point charge ∇·D = 0 everywhere except at the charge itself.</li></ul>
+<div class="box der"><b class="tag">Method · choosing a Gaussian surface</b><ol><li>Find the symmetry: point/sphere → concentric sphere; line/cylinder → coaxial cylinder; plane → pillbox (box) straddling the sheet.</li><li>On each part of the surface D must be either <b>normal</b> (D·dS = D dS) with constant magnitude, or <b>tangential</b> (D·dS = 0).</li><li>Write D × (area where D is normal) = Q<sub>enc</sub>, solve for D, then E = D/ε.</li></ol><div class="res">Gauss's law always holds, but it gives E easily only with symmetry.</div></div>
+
+<h2>3.3 Results from Gauss's law</h2>
+<div class="fig" data-fig="sphereE"></div>
+<table class="keep t"><tr><th>Charge</th><th>Inside / r &lt; a</th><th>Outside / r &gt; a</th></tr>
+<tr><td>Point Q</td><td>—</td><td>D = Q/4πr², E = Q/4πε<sub>0</sub>r²</td></tr>
+<tr><td>Infinite line ρ<sub>L</sub></td><td>—</td><td>D = ρ<sub>L</sub>/2πρ</td></tr>
+<tr><td>Infinite sheet ρ<sub>s</sub></td><td>—</td><td>D = ρ<sub>s</sub>/2 (each side)</td></tr>
+<tr><td>Uniformly charged solid sphere ρ<sub>v</sub></td><td>D = ρ<sub>v</sub>r/3 (∝ r)</td><td>D = ρ<sub>v</sub>a³/3r² = Q/4πr²</td></tr>
+<tr><td>Spherical shell / conducting sphere Q</td><td><b>D = E = 0</b></td><td>Q/4πr² (as if Q at centre)</td></tr>
+<tr><td>Coaxial cylinders (±ρ<sub>s</sub>, radii a, b)</td><td>0 inside inner</td><td>between: D = aρ<sub>s</sub>/ρ; outside: 0</td></tr>
+<tr><td>Long solid cylinder ρ<sub>v</sub> (radius a)</td><td>D = ρ<sub>v</sub>ρ/2</td><td>D = ρ<sub>v</sub>a²/2ρ</td></tr></table>
+<ul><li>Outside any spherically symmetric charge, the field is the same <mark>as if the whole charge were at the centre</mark>.</li>
+<li>Inside a uniformly charged sphere E grows linearly from 0 at the centre to its maximum Q/4πε<sub>0</sub>a² at the surface.</li></ul>
+<div class="box star"><b class="tag">★ Flux through part of a surface</b><div class="eq">charge at centre of a cube: flux through each face = Q/6 &nbsp;&nbsp; infinite plane beside a point charge: Q/2</div><div class="eq">part of sphere: ψ = Q × (area of part / 4πr²) = Q × (solid angle / 4π)</div><div class="eq">charge at a corner of a cube: through the whole cube Q/8 (Q/24 through each of the 3 far faces)</div></div>
+
+<!-- ============================== CHAPTER 4 ============================== -->
+<section class="chap" data-head="4 · Electric Potential &amp; Energy">
+  <div class="cn">4</div><h1>Electric Potential &amp; Energy</h1>
+  <p class="lead">Work done in moving a charge, potential difference, absolute potential, E = −∇V, equipotentials, and the energy stored in an electrostatic field.</p>
+  <div class="fig" data-fig="equip"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Work done on a charge</li><li>Potential difference</li><li>Absolute potential</li><li>Potential of distributions</li><li>Conservative field</li><li>E = −∇V</li><li>Equipotential surfaces</li><li>Energy of charges</li><li>Energy density</li></ol></div>
+  <p class="wt">★ Often asked: V of point charge (∝ 1/r), E = −∇V, work on equipotential = 0, ∮E·dl = 0, ∇ × E = 0, energy density ½εE², V inside a conducting sphere = surface value.</p>
+</section>
+
+<h2>4.1 Work &amp; potential difference</h2>
+<div class="fig" data-fig="work"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq">W = −Q ∫<sub>A</sub><sup>B</sup> E·dl &nbsp;&nbsp; (work done by an external agent moving Q from A to B)</div><div class="eq">V<sub>B</sub> − V<sub>A</sub> = W/Q = −∫<sub>A</sub><sup>B</sup> E·dl &nbsp;&nbsp; unit: volt = J/C</div><div class="eq">W = Q × (potential difference) &nbsp;&nbsp; (2 C through 10 V → 20 J); 1 eV = 1.6 × 10<sup>−19</sup> J</div></div>
+<ul><li>Moving a + charge against E: positive work; along E: negative; perpendicular to E (on an equipotential): <mark>zero</mark>.</li>
+<li>Potential difference is <b>independent of the path</b>; only the end points matter.</li>
+<li>Absolute potential = potential relative to a zero reference at infinity (or ground).</li></ul>
+
+<h2>4.2 Potential of charge distributions</h2>
+<div class="box star"><b class="tag">★ Potentials (zero at infinity unless stated)</b><div class="eq">point charge: V = Q/(4πε<sub>0</sub>r) &nbsp;&nbsp; ∝ 1/r &nbsp;&nbsp; between two points: V<sub>A</sub> − V<sub>B</sub> = (Q/4πε<sub>0</sub>)(1/r<sub>A</sub> − 1/r<sub>B</sub>)</div><div class="eq">N point charges: V = (1/4πε<sub>0</sub>) Σ Q<sub>k</sub>/|r − r<sub>k</sub>| &nbsp;&nbsp; (scalar sum — no directions!)</div><div class="eq">continuous: V = ∫ρ<sub>L</sub>dl/4πε<sub>0</sub>R, ∫ρ<sub>s</sub>dS/4πε<sub>0</sub>R, ∫ρ<sub>v</sub>dv/4πε<sub>0</sub>R</div><div class="eq">infinite line: V<sub>A</sub> − V<sub>B</sub> = (ρ<sub>L</sub>/2πε<sub>0</sub>) ln(ρ<sub>B</sub>/ρ<sub>A</sub>) &nbsp; (cannot use ∞ as reference)</div><div class="eq">ring on axis: V = Q/[4πε<sub>0</sub>√(a² + z²)] &nbsp;&nbsp; disc on axis: V = (ρ<sub>s</sub>/2ε<sub>0</sub>)[√(a² + z²) − z]</div><div class="eq">conducting sphere (radius a): V = Q/4πε<sub>0</sub>a for r ≤ a (constant), Q/4πε<sub>0</sub>r outside</div><div class="eq">uniform solid sphere, inside: V = ρ<sub>v</sub>(3a² − r²)/6ε<sub>0</sub> &nbsp;&nbsp; (centre = 1.5 × surface value)</div></div>
+<p class="tip"><b>Exam tip:</b> potential is a scalar — just add Q/r terms. At the centre of a square with four equal charges, E = 0 but V = 4 × Q/4πε<sub>0</sub>r ≠ 0.</p>
+
+<h2>4.3 Conservative field &amp; E = −∇V</h2>
+<div class="box star"><b class="tag">★ Electrostatic field is conservative</b><div class="eq">∮ E·dl = 0 &nbsp;&nbsp; ⇔ &nbsp;&nbsp; ∇ × E = 0 &nbsp;&nbsp; (Maxwell's equation for static E)</div><div class="eq">E = −∇V &nbsp;&nbsp; E<sub>x</sub> = −∂V/∂x, E<sub>y</sub> = −∂V/∂y, E<sub>z</sub> = −∂V/∂z</div></div>
+<ul><li>No net work is done in moving a charge round any closed path in a static field (that is why KVL works).</li>
+<li>The minus sign: E points from higher to lower potential (“downhill”). Unit of potential gradient = V/m.</li>
+<li>A field with ∇ × E ≠ 0 cannot be electrostatic (it may be induced by changing B).</li></ul>
+
+<h2>4.4 Equipotential surfaces</h2>
+<ul><li>Surface on which V is the same everywhere; <mark>E and field lines are always perpendicular</mark> to it; work done moving a charge along it = 0.</li>
+<li>Point charge: concentric spheres; line charge: coaxial cylinders; uniform field: parallel planes.</li>
+<li>Two equipotentials never intersect. A conductor surface (and its whole body) is an equipotential.</li></ul>
+
+<h2>4.5 Energy in the electrostatic field</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">W<sub>E</sub> = ½ Σ Q<sub>k</sub>V<sub>k</sub> &nbsp;&nbsp; (V<sub>k</sub> = potential at Q<sub>k</sub> due to all other charges)</div><div class="eq">two charges: W = Q<sub>1</sub>Q<sub>2</sub>/(4πε<sub>0</sub>r<sub>12</sub>) &nbsp;&nbsp; continuous: W<sub>E</sub> = ½∫ρ<sub>v</sub>V dv = ½∫D·E dv = ½∫εE² dv</div><div class="eq">energy density w<sub>E</sub> = dW/dv = ½D·E = ½εE² = D²/2ε &nbsp;&nbsp; (J/m³)</div></div>
+<ul><li>Bringing the first charge from infinity takes no work (no field yet). The energy is stored in the field, not in the charges.</li>
+<li>Electrostatic pressure on a charged conductor surface = ½ε<sub>0</sub>E² (N/m²) outward.</li></ul>
+
+<!-- ============================== CHAPTER 5 ============================== -->
+<section class="chap" data-head="5 · Current, Conductors &amp; Continuity">
+  <div class="cn">5</div><h1>Current, Conductors &amp; Continuity</h1>
+  <p class="lead">Current density, convection and conduction current, the point form of Ohm's law, resistance, Joule's law, the continuity equation and the properties of conductors.</p>
+  <div class="fig" data-fig="conductor"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Current &amp; current density</li><li>Convection current</li><li>Conduction current &amp; J = σE</li><li>Mobility &amp; conductivity</li><li>Resistance</li><li>Joule's law</li><li>Continuity equation</li><li>Relaxation time</li><li>Conductors in a field</li></ol></div>
+  <p class="wt">★ Often asked: J = σE (point Ohm's law), ∇·J = −∂ρ<sub>v</sub>/∂t, steady current ∇·J = 0, E inside a conductor = 0, conductor is equipotential, relaxation time ε/σ.</p>
+</section>
+
+<h2>5.1 Current &amp; current density</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">I = dQ/dt &nbsp;&nbsp; J = ΔI/ΔS (A/m²) &nbsp;&nbsp; I = ∫<sub>S</sub> J·dS</div><div class="eq">convection current (charges move in a vacuum/gas, no conductor): J = ρ<sub>v</sub>u</div><div class="eq">conduction current (in a conductor): <b>J = σE</b> &nbsp; (point form of Ohm's law)</div><div class="eq">displacement current (time-varying D): J<sub>d</sub> = ∂D/∂t &nbsp;&nbsp; (Ch 14)</div></div>
+<ul><li>Electrons drift opposite to E: u = −µ<sub>e</sub>E; σ = ρ<sub>v</sub>µ = ne²τ/m (n electrons/m³, τ mean free time). Unit of σ: S/m (siemens/metre).</li>
+<li>Convection current does <b>not</b> obey Ohm's law (electron beam in a CRT, charge cloud); conduction current does.</li>
+<li>σ: copper 5.8 × 10<sup>7</sup>, aluminium 3.5 × 10<sup>7</sup>, sea water 4, distilled water 10<sup>−4</sup>, glass 10<sup>−12</sup> S/m. Conductors σ ≫ 1, insulators σ ≪ 1.</li></ul>
+
+<h2>5.2 Resistance &amp; Joule's law</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">R = V/I = ∫E·dl / ∮σE·dS &nbsp;&nbsp; uniform conductor: R = l/(σA) = ρl/A</div><div class="eq">power P = ∫<sub>v</sub> E·J dv &nbsp;&nbsp; power density w<sub>P</sub> = E·J = σE² (W/m³) &nbsp;&nbsp; uniform conductor: P = VI = I²R</div></div>
+
+<h2>5.3 Continuity equation</h2>
+<div class="box star"><b class="tag">★ Continuity of current (conservation of charge)</b><div class="eq">I<sub>out</sub> = ∮ J·dS = −dQ<sub>in</sub>/dt &nbsp;&nbsp; ⇒ &nbsp;&nbsp; ∇·J = −∂ρ<sub>v</sub>/∂t</div><div class="eq">steady (dc) currents: ∇·J = 0 &nbsp; (current entering = current leaving → KCL)</div></div>
+<ul><li>Outward flow of current from a closed surface = rate of decrease of charge inside.</li></ul>
+<div class="box f"><b class="tag">Formula · relaxation time</b><div class="eq">ρ<sub>v</sub>(t) = ρ<sub>v0</sub> e<sup>−t/T<sub>r</sub></sup> &nbsp;&nbsp; T<sub>r</sub> = ε/σ</div></div>
+<ul><li>Charge placed inside a conductor moves to the surface in about T<sub>r</sub>: copper ~1.5 × 10<sup>−19</sup> s (instant); fused quartz ~51 days (good dielectric holds charge).</li></ul>
+
+<h2>5.4 Conductor properties (static)</h2>
+<div class="box star"><b class="tag">★ A perfect conductor under static conditions</b><ol><li>E = 0 inside; ρ<sub>v</sub> = 0 inside — any net charge lies on the <b>surface</b>.</li><li>The whole conductor is an <mark>equipotential</mark> body (V<sub>ab</sub> = 0 inside).</li><li>E just outside is <b>normal</b> to the surface: E<sub>t</sub> = 0, E<sub>n</sub> = ρ<sub>s</sub>/ε.</li><li>Charge density is highest at sharp points (corona, lightning conductors use this).</li><li>A hollow conductor shields its cavity from outside fields (Faraday cage, electrostatic screening).</li></ol></div>
+
+<!-- ============================== CHAPTER 6 ============================== -->
+<section class="chap" data-head="6 · Dielectrics &amp; Boundary Conditions">
+  <div class="cn">6</div><h1>Dielectrics &amp; Boundary Conditions</h1>
+  <p class="lead">What a dielectric does to the field: polarisation, susceptibility, relative permittivity, dielectric strength — then the rules E and D obey at boundaries, and the method of images.</p>
+  <div class="fig" data-fig="refract"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Polarisation P</li><li>Susceptibility &amp; ε<sub>r</sub></li><li>Bound charges</li><li>Linear, isotropic, homogeneous</li><li>Dielectric strength</li><li>Dielectric–dielectric boundary</li><li>Refraction of lines</li><li>Conductor–dielectric boundary</li><li>Method of images</li></ol></div>
+  <p class="wt">★ Often asked: D = ε<sub>0</sub>E + P, ε<sub>r</sub> = 1 + χ<sub>e</sub>, tangential E and normal D continuous, E at a conductor surface normal, dielectric strength of air 3 MV/m.</p>
+</section>
+
+<h2>6.1 Polarisation</h2>
+<ul><li>A dielectric has no free charges; an applied E shifts the bound charges slightly → tiny dipoles. This is <b>polarisation</b> (electronic, ionic, orientational types).</li></ul>
+<div class="box star"><b class="tag">★ Dielectric relations</b><div class="eq">P = dipole moment per unit volume (C/m²) &nbsp;&nbsp; P = χ<sub>e</sub>ε<sub>0</sub>E</div><div class="eq">D = ε<sub>0</sub>E + P = ε<sub>0</sub>(1 + χ<sub>e</sub>)E = ε<sub>0</sub>ε<sub>r</sub>E</div><div class="eq">ε<sub>r</sub> = 1 + χ<sub>e</sub> &nbsp;&nbsp; (χ<sub>e</sub> of free space = 0, ε<sub>r</sub> = 1)</div><div class="eq">bound charges: ρ<sub>ps</sub> = P·a<sub>n</sub> &nbsp;&nbsp; ρ<sub>pv</sub> = −∇·P</div></div>
+<ul><li>Polarisation <b>reduces</b> E inside the dielectric (E = D/ε); for the same free charge, E in the dielectric = E<sub>free space</sub>/ε<sub>r</sub>.</li>
+<li><b>Linear</b>: ε independent of E; <b>homogeneous</b>: ε same at all points; <b>isotropic</b>: ε same in all directions (D ∥ E). Crystals are anisotropic (ε becomes a tensor).</li>
+<li>Electret: material with permanent polarisation. Ferroelectric: very high ε<sub>r</sub> (barium titanate ~1200).</li></ul>
+<table class="keep t"><tr><th>Material</th><th>ε<sub>r</sub></th><th>Material</th><th>ε<sub>r</sub></th></tr>
+<tr><td>Vacuum</td><td>1</td><td>Glass</td><td>4–10</td></tr>
+<tr><td>Air</td><td>1.0006</td><td>Mica</td><td>5–7</td></tr>
+<tr><td>Transformer oil</td><td>2.2–2.5</td><td>Porcelain</td><td>5–6</td></tr>
+<tr><td>Paper</td><td>2–4</td><td>Distilled water</td><td>80</td></tr>
+<tr><td>Rubber, polythene</td><td>2.3–3</td><td>Barium titanate</td><td>~1200</td></tr></table>
+<div class="box f"><b class="tag">Formula · dielectric strength</b><div class="eq">air (NTP): <mark class="p">3 MV/m = 30 kV/cm (peak) ≈ 21.2 kV/cm (rms)</mark>; mica ~ 200 MV/m; oil ~ 12 MV/m; paper ~ 15 MV/m</div></div>
+<ul><li>Dielectric strength = maximum E a dielectric can stand without breakdown (it then conducts). Sharp points concentrate E → breakdown starts there.</li></ul>
+
+<h2>6.2 Boundary conditions — two dielectrics</h2>
+<div class="box star"><b class="tag">★ Dielectric–dielectric interface</b><div class="eq">tangential E continuous: E<sub>1t</sub> = E<sub>2t</sub> &nbsp;&nbsp; ⇒ D<sub>1t</sub>/ε<sub>1</sub> = D<sub>2t</sub>/ε<sub>2</sub></div><div class="eq">normal D: D<sub>1n</sub> − D<sub>2n</sub> = ρ<sub>s</sub> &nbsp;&nbsp; charge-free boundary: D<sub>1n</sub> = D<sub>2n</sub> ⇒ ε<sub>1</sub>E<sub>1n</sub> = ε<sub>2</sub>E<sub>2n</sub></div><div class="eq">law of refraction: tan θ<sub>1</sub> / tan θ<sub>2</sub> = ε<sub>1</sub> / ε<sub>2</sub> = ε<sub>r1</sub> / ε<sub>r2</sub> &nbsp;&nbsp; (θ measured from the normal)</div></div>
+<ul><li>Derived from ∮E·dl = 0 (tiny rectangle → tangential) and ∮D·dS = Q (tiny pillbox → normal).</li>
+<li>So at a charge-free boundary: <mark>E<sub>t</sub> and D<sub>n</sub> continuous</mark>; E<sub>n</sub> and D<sub>t</sub> jump by the ratio ε<sub>1</sub>/ε<sub>2</sub>.</li>
+<li>Field lines bend <b>away from the normal</b> when entering the higher-ε medium (θ larger in larger ε).</li></ul>
+<div class="box der"><b class="tag">Method · field in medium 2</b><ol><li>Split E<sub>1</sub> into E<sub>1t</sub> (along the boundary) and E<sub>1n</sub> (along the normal).</li><li>E<sub>2t</sub> = E<sub>1t</sub>.</li><li>E<sub>2n</sub> = (ε<sub>1</sub>/ε<sub>2</sub>)E<sub>1n</sub> (if no surface charge).</li><li>E<sub>2</sub> = E<sub>2t</sub> + E<sub>2n</sub>; D<sub>2</sub> = ε<sub>2</sub>E<sub>2</sub>.</li></ol><div class="res">Tangential copied, normal scaled by ε<sub>1</sub>/ε<sub>2</sub>.</div></div>
+
+<h2>6.3 Conductor boundaries</h2>
+<div class="box star"><b class="tag">★ Conductor–dielectric (and conductor–free space)</b><div class="eq">E<sub>t</sub> = 0 = D<sub>t</sub> &nbsp;&nbsp; D<sub>n</sub> = ρ<sub>s</sub> &nbsp;&nbsp; E<sub>n</sub> = ρ<sub>s</sub>/ε &nbsp;&nbsp; (free space: ρ<sub>s</sub>/ε<sub>0</sub>)</div></div>
+<ul><li>E leaves a conductor at right angles; E = 0 inside. (Compare: just outside a conductor E = ρ<sub>s</sub>/ε<sub>0</sub>, twice the sheet value ρ<sub>s</sub>/2ε<sub>0</sub>, because the field exists only on one side.)</li></ul>
+
+<h2>6.4 Method of images</h2>
+<div class="fig" data-fig="image"></div>
+<ul><li>A conducting plane at zero potential can be replaced by an <b>image charge</b> of opposite sign placed at the mirror point; the field above the plane is unchanged.</li>
+<li>Point charge Q at height h → image −Q at depth h. Line charge ρ<sub>L</sub> → image −ρ<sub>L</sub>. Field exists only in the real region; below the plane E = 0.</li>
+<li>Induced surface charge on the plane totals −Q; ρ<sub>s</sub> = −Qh/[2π(x² + y² + h²)<sup>3/2</sup>].</li>
+<li>Force of attraction toward the plane: F = Q²/[4πε(2h)²]. Used for transmission-line capacitance to ground.</li></ul>
+
+<!-- ============================== CHAPTER 7 ============================== -->
+<section class="chap" data-head="7 · Poisson's &amp; Laplace's Equations">
+  <div class="cn">7</div><h1>Poisson's &amp; Laplace's Equations</h1>
+  <p class="lead">Finding V (then E) from the boundary voltages instead of the charges, and why the answer is unique.</p>
+  <div class="inch"><b>In this chapter</b><ol><li>Poisson's equation</li><li>Laplace's equation</li><li>Forms in three systems</li><li>Uniqueness theorem</li><li>Standard 1-D solutions</li><li>Procedure</li></ol></div>
+  <p class="wt">★ Often asked: ∇²V = −ρ<sub>v</sub>/ε vs ∇²V = 0 (charge-free), test whether a given V satisfies Laplace, uniqueness theorem statement.</p>
+</section>
+
+<h2>7.1 The equations</h2>
+<div class="box star"><b class="tag">★ From ∇·D = ρ<sub>v</sub> and E = −∇V (homogeneous ε)</b><div class="eq">Poisson: ∇²V = −ρ<sub>v</sub>/ε &nbsp;&nbsp; (charged region)</div><div class="eq">Laplace: ∇²V = 0 &nbsp;&nbsp; (charge-free region, ρ<sub>v</sub> = 0)</div></div>
+<ul><li>Both are 2nd-order partial differential equations; Poisson is non-homogeneous, Laplace homogeneous. Use the Laplacian forms from 1.8.</li>
+<li>A V satisfying Laplace is called <b>harmonic</b>. To test: find ∇²V; if it is 0 the field is a valid charge-free potential. Example: V = x² − y² ✓, V = x² − y² + z² ✗ (∇²V = 2), V = ρ cos φ + z ✓.</li>
+<li>Laplace also holds for steady current flow in conductors (∇·J = 0) and for the magnetic scalar potential where J = 0.</li></ul>
+
+<h2>7.2 Uniqueness theorem</h2>
+<div class="box f"><b class="tag">Statement</b>Any solution of Laplace's (or Poisson's) equation that satisfies the given boundary conditions is <b>the only</b> solution. So a solution found by any method — guessing, images, separation of variables — is correct if it fits the boundaries.</div>
+
+<h2>7.3 Standard solutions (V<sub>0</sub> on one electrode, 0 on the other)</h2>
+<table class="keep t"><tr><th>Geometry</th><th>Laplace reduces to</th><th>V</th><th>E</th></tr>
+<tr><td>Parallel plates (z = 0 at 0, z = d at V<sub>0</sub>)</td><td>d²V/dz² = 0</td><td>V<sub>0</sub>z/d</td><td>−(V<sub>0</sub>/d)a<sub>z</sub> (uniform)</td></tr>
+<tr><td>Coaxial (ρ = a at V<sub>0</sub>, ρ = b at 0)</td><td>d/dρ(ρ dV/dρ) = 0</td><td>V<sub>0</sub> ln(b/ρ)/ln(b/a)</td><td>V<sub>0</sub>/[ρ ln(b/a)] a<sub>ρ</sub></td></tr>
+<tr><td>Concentric spheres (r = a at V<sub>0</sub>, r = b at 0)</td><td>d/dr(r² dV/dr) = 0</td><td>V<sub>0</sub>(1/r − 1/b)/(1/a − 1/b)</td><td>∝ 1/r²</td></tr>
+<tr><td>Wedge (φ = 0 at 0, φ = α at V<sub>0</sub>)</td><td>d²V/dφ² = 0</td><td>V<sub>0</sub>φ/α</td><td>−(V<sub>0</sub>/αρ)a<sub>φ</sub></td></tr></table>
+<div class="box der"><b class="tag">Method · solving Laplace in 1-D</b><ol><li>Pick the coordinate in which V varies (z, ρ, r or φ).</li><li>Integrate twice: V = A·f + B.</li><li>Fix A, B from the two boundary voltages.</li><li>E = −∇V; ρ<sub>s</sub> = D<sub>n</sub> on each electrode; Q = ρ<sub>s</sub> × area; C = Q/V<sub>0</sub>.</li></ol><div class="res">This route gives the capacitance formulas of Chapter 8.</div></div>
+
+<!-- ============================== CHAPTER 8 ============================== -->
+<section class="chap" data-head="8 · Capacitance">
+  <div class="cn">8</div><h1>Capacitance</h1>
+  <p class="lead">Capacitance of simple configurations — plates, layered dielectrics, coaxial cable, spheres, two-wire line — plus energy, force, and the effect of the dielectric medium.</p>
+  <div class="fig" data-fig="pplate"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Definition &amp; procedure</li><li>Parallel plate</li><li>Multiple dielectrics</li><li>Coaxial cable</li><li>Spherical &amp; isolated sphere</li><li>Two-wire line &amp; wire above ground</li><li>Energy &amp; force</li><li>Inserting a dielectric</li><li>Series &amp; parallel</li></ol></div>
+  <p class="wt">★ Often asked: C = εA/d, effect of ε<sub>r</sub>, A and d, coax 2πεL/ln(b/a), spherical 4πεab/(b − a), isolated sphere 4πε<sub>0</sub>a, energy ½CV², Q = CV.</p>
+</section>
+
+<h2>8.1 Definition</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">C = Q/V = ∮εE·dS / (−∫E·dl) &nbsp;&nbsp; unit farad (F) = C/V</div><div class="eq">Q = CV &nbsp;&nbsp; (5 µF at 100 V → 500 µC)</div></div>
+<ul><li>Two conductors with equal and opposite charge; C depends <b>only on geometry and ε</b> — not on Q or V.</li>
+<li>Procedure: assume ±Q → find E (Gauss) → V = −∫E·dl from − to + → C = Q/V. (Or assume V → Laplace → Q.)</li></ul>
+
+<h2>8.2 Parallel-plate capacitor</h2>
+<div class="box star"><b class="tag">★ Parallel plates (fringing neglected)</b><div class="eq">C = εA/d = ε<sub>0</sub>ε<sub>r</sub>A/d &nbsp;&nbsp; E = V/d = ρ<sub>s</sub>/ε &nbsp;&nbsp; n plates (interleaved): C = (n − 1)εA/d</div></div>
+<ul><li>C ∝ ε<sub>r</sub>, ∝ A, ∝ 1/d. Area doubled and gap halved → <mark>4C</mark>. Air capacitor 10 pF filled with ε<sub>r</sub> = 5 → 50 pF.</li>
+<li>Fringing at the edges makes the real C slightly larger; guard rings reduce fringing.</li></ul>
+<div class="box f"><b class="tag">Formula · multiple dielectrics</b><div class="eq">layers in series (each fills full area, thickness d<sub>1</sub>, d<sub>2</sub>…): C = ε<sub>0</sub>A / (d<sub>1</sub>/ε<sub>r1</sub> + d<sub>2</sub>/ε<sub>r2</sub> + …)</div><div class="eq">side by side (full gap d, areas A<sub>1</sub>, A<sub>2</sub>): C = ε<sub>0</sub>(ε<sub>r1</sub>A<sub>1</sub> + ε<sub>r2</sub>A<sub>2</sub>)/d &nbsp; (parallel)</div><div class="eq">slab of thickness t, ε<sub>r</sub> in an air gap d: C = ε<sub>0</sub>A/(d − t + t/ε<sub>r</sub>) &nbsp;&nbsp; metal slab of thickness t: C = ε<sub>0</sub>A/(d − t)</div></div>
+<ul><li>Layers in series: D is the same in each layer (normal D continuous), so E is larger in the layer with smaller ε<sub>r</sub> — the weaker (air) layer is stressed more and breaks down first.</li></ul>
+
+<h2>8.3 Coaxial, spherical &amp; line capacitances</h2>
+<div class="fig" data-fig="coaxsph"></div>
+<div class="box star"><b class="tag">★ Standard capacitances</b><div class="eq">coaxial cable (inner radius a, outer b, length L): C = 2πεL / ln(b/a) &nbsp;&nbsp; per metre 2πε/ln(b/a)</div><div class="eq">concentric spheres (a &lt; b): C = 4πε/(1/a − 1/b) = 4πεab/(b − a)</div><div class="eq">isolated sphere (b → ∞): C = 4πε<sub>0</sub>a &nbsp;&nbsp; (radius 9 cm → 10 pF; Earth ≈ 711 µF)</div><div class="eq">two parallel wires (radius a, spacing d ≫ a): C = πεL / ln(d/a) &nbsp;&nbsp; exact: πεL / cosh<sup>−1</sup>(d/2a)</div><div class="eq">wire at height h above ground: C = 2πεL / ln(2h/a) &nbsp;&nbsp; (image method)</div></div>
+<ul><li>Cable: E = V/[ρ ln(b/a)] is <b>largest at the inner conductor</b> (ρ = a). For a given V and b, E<sub>max</sub> is least when ln(b/a) = 1, i.e. <mark>b/a = e = 2.718</mark> (most economical cable). Grading of cables equalises the stress.</li>
+<li>Coaxial with two dielectrics (a–c ε<sub>1</sub>, c–b ε<sub>2</sub>): C = 2πL / [ln(c/a)/ε<sub>1</sub> + ln(b/c)/ε<sub>2</sub>].</li></ul>
+
+<h2>8.4 Energy &amp; force</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">W = ½CV² = ½QV = Q²/2C &nbsp;&nbsp; (10 µF at 200 V → 0.2 J) &nbsp;&nbsp; energy density ½εE²</div><div class="eq">force between plates: F = Q²/(2εA) = ½εE²A = ½(V²/d²)εA &nbsp;&nbsp; (attractive)</div><div class="eq">series: 1/C = Σ1/C<sub>k</sub> (same Q) &nbsp;&nbsp; parallel: C = ΣC<sub>k</sub> (same V)</div></div>
+<table class="keep t"><tr><th>Dielectric ε<sub>r</sub> inserted</th><th>Battery kept connected (V fixed)</th><th>Battery removed (Q fixed)</th></tr>
+<tr><td>C</td><td>× ε<sub>r</sub></td><td>× ε<sub>r</sub></td></tr>
+<tr><td>Q</td><td>× ε<sub>r</sub></td><td>same</td></tr>
+<tr><td>V</td><td>same</td><td>÷ ε<sub>r</sub></td></tr>
+<tr><td>E</td><td>same (V/d)</td><td>÷ ε<sub>r</sub></td></tr>
+<tr><td>Energy</td><td>× ε<sub>r</sub></td><td>÷ ε<sub>r</sub></td></tr></table>
+
+<!-- ============================== CHAPTER 9 ============================== -->
+<section class="chap" data-head="9 · Magnetostatics &amp; Biot–Savart Law">
+  <div class="cn">9</div><h1>Magnetostatics &amp; Biot–Savart Law</h1>
+  <p class="lead">Steady currents produce steady magnetic fields. The quantities B, H and φ, the Biot–Savart law, and H for wires, loops, arcs, polygons, solenoids and sheets.</p>
+  <div class="fig" data-fig="biot"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>B, H, φ and units</li><li>Biot–Savart law</li><li>Direction rules</li><li>Finite &amp; infinite wire</li><li>Circular loop &amp; arc</li><li>Square &amp; triangle loops</li><li>Solenoid</li><li>Current sheet</li></ol></div>
+  <p class="wt">★ Often asked: units of B (T = Wb/m²) and H (A/m), Biot–Savart dH ∝ I dl sin θ/r², H = I/2πr (long wire), H = I/2a (loop centre), solenoid B = µ<sub>0</sub>nI.</p>
+</section>
+
+<h2>9.1 Magnetic quantities</h2>
+<table class="keep t"><tr><th>Quantity</th><th>Symbol</th><th>Unit</th><th>Relation</th></tr>
+<tr><td>Magnetic flux</td><td>φ</td><td>weber (Wb) = V·s</td><td>φ = ∫B·dS</td></tr>
+<tr><td>Flux density (magnetic induction)</td><td>B</td><td>tesla (T) = Wb/m²</td><td>B = µH</td></tr>
+<tr><td>Field intensity (magnetising force)</td><td>H</td><td>A/m (= AT/m = N/Wb)</td><td>H = B/µ</td></tr>
+<tr><td>Permeability</td><td>µ = µ<sub>0</sub>µ<sub>r</sub></td><td>H/m</td><td>µ<sub>0</sub> = 4π × 10<sup>−7</sup> H/m</td></tr>
+<tr><td>Magnetomotive force</td><td>F</td><td>ampere-turn (AT)</td><td>F = NI = ∮H·dl</td></tr>
+<tr><td>Reluctance</td><td>S (ℛ)</td><td>AT/Wb = H<sup>−1</sup></td><td>S = l/µA</td></tr></table>
+<ul><li>1 T = 10<sup>4</sup> gauss; 1 Wb = 10<sup>8</sup> maxwell. Non-magnetic media µ<sub>r</sub> = 1. H, like D, does not depend on the medium for a given current; B does.</li>
+<li>Magnetic field sources: permanent magnets, steady (dc) currents, time-varying E.</li></ul>
+
+<h2>9.2 Biot–Savart law</h2>
+<div class="box star"><b class="tag">★ Biot–Savart law</b><div class="eq">dH = I dl sin α / (4πR²) &nbsp;&nbsp; vector: dH = I dl × a<sub>R</sub> / (4πR²) = I dl × R / (4πR³)</div><div class="eq">line: H = ∫ I dl × a<sub>R</sub>/4πR² &nbsp; surface: ∫ K dS × a<sub>R</sub>/4πR² &nbsp; volume: ∫ J dv × a<sub>R</sub>/4πR² &nbsp;&nbsp; (I dl ≡ K dS ≡ J dv)</div></div>
+<ul><li>dH ∝ I, ∝ dl, ∝ sin α (α = angle between dl and the line to the point), ∝ 1/R². Points on the line of the wire (α = 0) get <b>no</b> field from it.</li>
+<li>It is the magnetic counterpart of Coulomb's law; Ampère's law is its special (symmetric) case, as Gauss is for Coulomb.</li>
+<li>K = surface current density (A/m); J = volume current density (A/m²).</li>
+<li><b>Direction</b>: right-hand (thumb) rule — thumb along I, fingers curl in the direction of H; or Maxwell's corkscrew rule. ⊙ = out of page, ⊗ = into page.</li></ul>
+
+<h2>9.3 Straight conductors</h2>
+<div class="fig" data-fig="finwire"></div>
+<div class="box star"><b class="tag">★ H of straight wires (circles around the wire, a<sub>φ</sub>)</b><div class="eq">finite wire: H = (I/4πρ)(sin α<sub>1</sub> + sin α<sub>2</sub>) &nbsp;&nbsp; [or (I/4πρ)(cos β<sub>2</sub> − cos β<sub>1</sub>), β from the wire]</div><div class="eq">infinite wire: H = I/(2πρ) a<sub>φ</sub> &nbsp;&nbsp; B = µ<sub>0</sub>I/2πρ &nbsp;&nbsp; semi-infinite (point beside one end): I/(4πρ)</div><div class="eq">direction: a<sub>φ</sub> = a<sub>l</sub> × a<sub>ρ</sub> (current direction × perpendicular to the point)</div></div>
+<ul><li>10 A at 0.5 m → H = 10/(2π × 0.5) = 3.18 A/m. Point on the extension of a wire → H = 0.</li></ul>
+
+<h2>9.4 Loops, arcs &amp; polygons</h2>
+<div class="fig" data-fig="loopaxis"></div>
+<div class="box star"><b class="tag">★ Circular loop (radius a)</b><div class="eq">on axis: H = Ia² / [2(a² + z²)<sup>3/2</sup>] a<sub>z</sub> &nbsp;&nbsp; centre: H = I/2a &nbsp;&nbsp; N-turn coil: NI/2a</div><div class="eq">arc of angle θ (rad) at its centre: H = Iθ/(4πa) &nbsp;&nbsp; semicircle I/4a &nbsp;&nbsp; quarter circle I/8a</div><div class="eq">far on axis (z ≫ a): H = m/(2πz³), m = Iπa² → like a magnetic dipole</div></div>
+<ul><li>Loop of radius 0.1 m with 5 A: H = 5/(2 × 0.1) = 25 A/m.</li>
+<li>Square loop of side L at its centre: H = 2√2 I/(πL) (four finite sides, each at L/2, α = 45°).</li>
+<li>Equilateral triangle of side L at its centroid: H = 9I/(2πL).</li>
+<li>Regular n-sided polygon (circumradius R): H = nI tan(π/n)/(2πR) → I/2R as n → ∞ (circle).</li>
+<li>Hairpin/long wire + semicircle at the centre: add the semicircle (I/4a) and the two semi-infinite wires (2 × I/4πa).</li></ul>
+
+<h2>9.5 Solenoid &amp; current sheet</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">finite solenoid on axis: H = (nI/2)(cos α<sub>2</sub> − cos α<sub>1</sub>) &nbsp;&nbsp; n = N/l turns per metre</div><div class="eq">long solenoid: H = nI (centre), nI/2 (at an end); B = µ<sub>0</sub>nI = µ<sub>0</sub>NI/l; outside ≈ 0</div><div class="eq">infinite current sheet K (A/m): H = ½ K × a<sub>n</sub> &nbsp;&nbsp; (uniform, independent of distance)</div></div>
+<ul><li>Two parallel sheets with opposite K: H = K between them, 0 outside (magnetic counterpart of a capacitor).</li></ul>
+
+<!-- ============================== CHAPTER 10 ============================== -->
+<section class="chap" data-head="10 · Ampère's Law, Curl &amp; Potentials">
+  <div class="cn">10</div><h1>Ampère's Law, Curl &amp; Potentials</h1>
+  <p class="lead">Ampère's circuital law and its point form, fields of wires, coax, toroid and solenoid by symmetry, Gauss's law for magnetism, magnetic potentials, and the electric–magnetic analogy.</p>
+  <div class="fig" data-fig="amperian"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Ampère's circuital law</li><li>Point form ∇ × H = J</li><li>Amperian paths</li><li>Thick wire</li><li>Coaxial cable</li><li>Toroid &amp; solenoid</li><li>∇·B = 0</li><li>Scalar &amp; vector potential</li><li>Electric ↔ magnetic analogy</li></ol></div>
+  <p class="wt">★ Often asked: ∮H·dl = I<sub>enc</sub>, ∇ × H = J, ∇·B = 0 means no monopoles, H inside a wire ∝ r, toroid H = NI/2πr, B = ∇ × A.</p>
+</section>
+
+<h2>10.1 Ampère's circuital law</h2>
+<div class="box star"><b class="tag">★ Ampère's law (steady currents)</b><div class="eq">∮<sub>L</sub> H·dl = I<sub>enc</sub> &nbsp;&nbsp; (integral form) &nbsp;&nbsp; ∇ × H = J &nbsp;&nbsp; (point form, via Stokes)</div></div>
+<ul><li>“The line integral of H around any closed path equals the net current enclosed by the path.” Path shape does not matter; currents outside the path give zero net contribution.</li>
+<li>Amperian path is chosen (like a Gaussian surface) so that H is tangential and constant on it, or perpendicular to it.</li>
+<li>Where J = 0, ∇ × H = 0. Ampère's law follows from Biot–Savart; it is easy only with symmetry.</li>
+<li>For N turns linked: ∮H·dl = NI (mmf).</li></ul>
+
+<h2>10.2 Applications</h2>
+<div class="box star"><b class="tag">★ Fields by Ampère's law</b><div class="eq">infinite thin wire: H = I/2πρ</div><div class="eq">solid round wire (radius a, uniform J): H = Iρ/(2πa²) inside (∝ ρ, 0 at the axis); I/2πρ outside — max at the surface</div><div class="eq">toroid (N turns): H = NI/(2πρ) inside the core, 0 outside and in the hole</div><div class="eq">long solenoid: H = nI inside, 0 outside &nbsp;&nbsp; infinite sheet: H = K/2</div></div>
+<div class="fig" data-fig="coaxH"></div>
+<table class="keep t"><tr><th>Coaxial cable region (inner radius a, outer conductor b to c)</th><th>H</th></tr>
+<tr><td>ρ &lt; a (inside inner conductor)</td><td>Iρ/(2πa²)</td></tr>
+<tr><td>a &lt; ρ &lt; b (dielectric)</td><td>I/(2πρ)</td></tr>
+<tr><td>b &lt; ρ &lt; c (outer conductor)</td><td>(I/2πρ)(c² − ρ²)/(c² − b²)</td></tr>
+<tr><td>ρ &gt; c (outside)</td><td>0 (net current enclosed = 0) — no external field, no interference</td></tr></table>
+<div class="fig" data-fig="soltor"></div>
+
+<h2>10.3 Gauss's law for magnetism</h2>
+<div class="box star"><b class="tag">★ Maxwell's equation — no magnetic monopole</b><div class="eq">∮<sub>S</sub> B·dS = 0 &nbsp;&nbsp; ⇔ &nbsp;&nbsp; ∇·B = 0</div></div>
+<ul><li>Net magnetic flux out of any closed surface is zero: an isolated north or south pole cannot exist; magnetic flux lines are <mark>always closed loops</mark>; B is solenoidal. Flux entering = flux leaving (law of conservation of magnetic flux).</li>
+<li>Test whether a given B is a valid magnetic field: check ∇·B = 0.</li></ul>
+
+<h2>10.4 Magnetic potentials</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">scalar potential (only where J = 0): H = −∇V<sub>m</sub> &nbsp;&nbsp; ∇²V<sub>m</sub> = 0 &nbsp;&nbsp; unit A</div><div class="eq">vector potential: B = ∇ × A (Wb/m) &nbsp;&nbsp; A = ∫ µI dl/(4πR) &nbsp;&nbsp; ∇²A = −µJ (vector Poisson) &nbsp;&nbsp; φ = ∮A·dl</div></div>
+<ul><li>V<sub>m</sub> is not single-valued (it changes by I each time a path circles the current) — a barrier must be chosen.</li>
+<li>A exists because ∇·B = 0 and div of curl is always zero. A is parallel to the current that produces it.</li></ul>
+
+<h2>10.5 Electric ↔ magnetic analogy</h2>
+<table class="keep t"><tr><th>Electrostatics</th><th>Magnetostatics</th></tr>
+<tr><td>Charge Q, ρ<sub>v</sub></td><td>Current element I dl, J</td></tr>
+<tr><td>E (V/m), D = εE (C/m²)</td><td>H (A/m), B = µH (T)</td></tr>
+<tr><td>ε<sub>0</sub> = 8.854 × 10<sup>−12</sup> F/m</td><td>µ<sub>0</sub> = 4π × 10<sup>−7</sup> H/m</td></tr>
+<tr><td>Coulomb's law</td><td>Biot–Savart law</td></tr>
+<tr><td>Gauss: ∮D·dS = Q, ∇·D = ρ<sub>v</sub></td><td>Ampère: ∮H·dl = I, ∇ × H = J</td></tr>
+<tr><td>∇ × E = 0 (conservative)</td><td>∇·B = 0 (solenoidal)</td></tr>
+<tr><td>E = −∇V</td><td>B = ∇ × A (H = −∇V<sub>m</sub> if J = 0)</td></tr>
+<tr><td>∇²V = −ρ<sub>v</sub>/ε</td><td>∇²A = −µJ</td></tr>
+<tr><td>Energy density ½εE²</td><td>Energy density ½µH²</td></tr>
+<tr><td>Field lines start/end on charges</td><td>Field lines form closed loops</td></tr></table>
+
+<!-- ============================== CHAPTER 11 ============================== -->
+<section class="chap" data-head="11 · Magnetic Forces &amp; Torque">
+  <div class="cn">11</div><h1>Magnetic Forces &amp; Torque</h1>
+  <p class="lead">Force on a moving charge (Lorentz force), on a current-carrying conductor, between two conductors, and the torque on a current loop.</p>
+  <div class="fig" data-fig="circmotion"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Magnetic force on a charge</li><li>Lorentz force equation</li><li>Electric vs magnetic force</li><li>Circular motion</li><li>Force on a conductor</li><li>Fleming's rules</li><li>Parallel conductors</li><li>Torque &amp; magnetic moment</li><li>Hall effect</li></ol></div>
+  <p class="wt">★ Often asked: F = q(E + v × B), force on charge moving parallel to B = 0, magnetic force does no work, F = BIl, F/l = µ<sub>0</sub>I<sub>1</sub>I<sub>2</sub>/2πd, attraction for same direction.</p>
+</section>
+
+<h2>11.1 Force on a moving charge</h2>
+<div class="box star"><b class="tag">★ Lorentz force</b><div class="eq">electric: F<sub>e</sub> = QE &nbsp;&nbsp; magnetic: F<sub>m</sub> = Q(u × B) = QuB sin θ</div><div class="eq">Lorentz force: F = Q(E + u × B) &nbsp;&nbsp; F = m du/dt (Newton)</div></div>
+<table class="keep t"><tr><th>Electric force QE</th><th>Magnetic force Q u × B</th></tr>
+<tr><td>Along E (or opposite for −Q)</td><td>Perpendicular to both u and B</td></tr>
+<tr><td>Acts on moving and stationary charges</td><td>Only on moving charges (u ≠ 0)</td></tr>
+<tr><td>Can do work, changes kinetic energy</td><td><mark>Does no work</mark> — speed and KE stay constant, only direction changes</td></tr>
+<tr><td>Independent of velocity</td><td>Depends on velocity</td></tr></table>
+<ul><li>Charge moving <b>parallel</b> (or antiparallel) to B: force = 0. Perpendicular: maximum F = QuB.</li>
+<li>Electron 10<sup>6</sup> m/s ⊥ 1 T: F = 1.6 × 10<sup>−19</sup> × 10<sup>6</sup> × 1 = 1.6 × 10<sup>−13</sup> N.</li></ul>
+<div class="box f"><b class="tag">Formula · motion in uniform B (u ⊥ B)</b><div class="eq">radius r = mu/(QB) &nbsp;&nbsp; angular (cyclotron) frequency ω = QB/m &nbsp;&nbsp; period T = 2πm/(QB) (independent of speed)</div><div class="eq">u at an angle to B → helical path; crossed E and B with u = E/B → particle goes straight (velocity selector)</div></div>
+
+<h2>11.2 Force on a current-carrying conductor</h2>
+<div class="box star"><b class="tag">★ Force on a conductor</b><div class="eq">dF = I dl × B &nbsp;&nbsp; straight conductor in uniform B: F = I L × B, |F| = BIL sin θ</div><div class="eq">surface current: F = ∫K × B dS &nbsp;&nbsp; volume current: F = ∫J × B dv</div></div>
+<ul><li>2 m, 5 A ⊥ 0.4 T → F = 0.4 × 5 × 2 = 4 N. Conductor parallel to B → 0. A closed loop in a <b>uniform</b> B: net force 0 (but torque may not be 0).</li></ul>
+<div class="fig" data-fig="fleming"></div>
+<ul><li><b>Fleming's left-hand rule</b> (motor): thumb = force/motion, forefinger = field (B), middle finger = current. Gives the direction of force on a conductor.</li>
+<li><b>Fleming's right-hand rule</b> (generator): thumb = motion of conductor, forefinger = field, middle finger = induced emf/current.</li></ul>
+
+<h2>11.3 Force between parallel conductors</h2>
+<div class="fig" data-fig="parwires"></div>
+<div class="box star"><b class="tag">★ Two long parallel conductors (spacing d)</b><div class="eq">F/L = µ<sub>0</sub>I<sub>1</sub>I<sub>2</sub>/(2πd) = 2 × 10<sup>−7</sup> I<sub>1</sub>I<sub>2</sub>/d &nbsp; N/m</div><div class="eq">same direction → <b>attract</b>; opposite directions → <b>repel</b></div></div>
+<ul><li>100 A each, 0.1 m apart: F/L = 2 × 10<sup>−7</sup> × 10<sup>4</sup>/0.1 = 0.02 N/m.</li>
+<li>Definition of the <b>ampere</b>: the current which, in two infinitely long parallel conductors 1 m apart in vacuum, produces 2 × 10<sup>−7</sup> N per metre.</li>
+<li>Ampère's force law (two elements): dF = µ<sub>0</sub>I<sub>1</sub>I<sub>2</sub> dl<sub>2</sub> × (dl<sub>1</sub> × a<sub>R</sub>)/(4πR²). Short-circuit forces on bus bars are calculated this way.</li></ul>
+
+<h2>11.4 Torque on a current loop</h2>
+<div class="fig" data-fig="torque"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq">magnetic dipole moment m = NIA a<sub>n</sub> (A·m²) &nbsp;&nbsp; (a<sub>n</sub> by right-hand rule of the current)</div><div class="eq">T = m × B &nbsp;&nbsp; |T| = NIAB sin θ (θ between the normal and B) &nbsp;&nbsp; T = F × lever arm</div></div>
+<ul><li>Torque maximum when the <b>plane</b> of the loop is parallel to B (normal ⊥ B); zero when the plane is perpendicular to B (stable position). Principle of motors and moving-coil (PMMC) meters.</li>
+<li>Bar magnet = magnetic dipole, m = Q<sub>m</sub>l; small current loop ≡ magnetic dipole.</li></ul>
+
+<h2>11.5 Hall effect</h2>
+<ul><li>Current I along a strip in a transverse B: carriers are pushed to one side, creating a transverse <b>Hall voltage</b> V<sub>H</sub> = BI/(nqt) (t = thickness along B).</li>
+<li>Hall coefficient R<sub>H</sub> = 1/(nq): sign tells n- or p-type; used in Hall-effect sensors, gaussmeters, current probes.</li></ul>
+
+<!-- ============================== CHAPTER 12 ============================== -->
+<section class="chap" data-head="12 · Magnetic Materials &amp; Magnetic Circuits">
+  <div class="cn">12</div><h1>Magnetic Materials &amp; Magnetic Circuits</h1>
+  <p class="lead">Magnetisation, permeability and the three kinds of magnetic material, B–H curves and hysteresis, magnetic boundary conditions, then MMF, reluctance and the analysis of magnetic circuits with air gaps.</p>
+  <div class="fig" data-fig="magcirc"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Magnetisation &amp; susceptibility</li><li>Dia, para, ferro</li><li>B–H curve &amp; hysteresis</li><li>Core losses</li><li>Magnetic boundary conditions</li><li>MMF, reluctance, permeance</li><li>Electric ↔ magnetic circuit</li><li>Series &amp; parallel circuits, air gap</li><li>Leakage &amp; fringing</li><li>Magnetic energy &amp; pull</li></ol></div>
+  <p class="wt">★ Often asked: unit of MMF (AT) and reluctance (AT/Wb), S = l/µA, permeance ↔ conductance, effect of an air gap, leakage factor, energy density B²/2µ, µ<sub>r</sub> from B and H.</p>
+</section>
+
+<h2>12.1 Magnetisation</h2>
+<div class="box star"><b class="tag">★ Magnetic material relations</b><div class="eq">M = magnetic moment per unit volume (A/m) &nbsp;&nbsp; M = χ<sub>m</sub>H</div><div class="eq">B = µ<sub>0</sub>(H + M) = µ<sub>0</sub>(1 + χ<sub>m</sub>)H = µ<sub>0</sub>µ<sub>r</sub>H &nbsp;&nbsp; µ<sub>r</sub> = 1 + χ<sub>m</sub> = B/(µ<sub>0</sub>H)</div></div>
+<ul><li>µ<sub>r</sub> from data: H = 1000 A/m gives B = 1.2 T → µ<sub>r</sub> = 1.2/(4π × 10<sup>−7</sup> × 1000) ≈ 955.</li>
+<li>Magnetism in matter comes from electron orbital motion and electron spin (tiny current loops).</li></ul>
+<div class="fig" data-fig="BHmat"></div>
+<table class="keep t"><tr><th></th><th>Diamagnetic</th><th>Paramagnetic</th><th>Ferromagnetic</th></tr>
+<tr><td>χ<sub>m</sub></td><td>small negative (~−10<sup>−5</sup>)</td><td>small positive (10<sup>−5</sup>–10<sup>−3</sup>)</td><td>very large positive</td></tr>
+<tr><td>µ<sub>r</sub></td><td>slightly &lt; 1</td><td>slightly &gt; 1</td><td>≫ 1 (10²–10⁵), varies with H</td></tr>
+<tr><td>Behaviour</td><td>weakly repelled; M opposes H</td><td>weakly attracted</td><td>strongly attracted; domains; hysteresis, saturation</td></tr>
+<tr><td>Temperature</td><td>independent</td><td>χ ∝ 1/T (Curie law)</td><td>becomes paramagnetic above Curie temperature (iron 770 °C)</td></tr>
+<tr><td>Examples</td><td>bismuth, copper, silver, gold, lead, water, hydrogen; superconductor (χ = −1, perfect)</td><td>aluminium, platinum, tungsten, air, oxygen, sodium</td><td>iron, nickel, cobalt, gadolinium, their alloys</td></tr>
+<tr><td>Linear?</td><td>linear</td><td>linear</td><td>non-linear</td></tr></table>
+<ul><li>Others: <b>antiferromagnetic</b> (MnO — moments cancel), <b>ferrimagnetic / ferrites</b> (high µ <b>and</b> high resistivity → negligible eddy loss → HF cores, SMPS transformers).</li></ul>
+
+<h2>12.2 B–H curve &amp; hysteresis</h2>
+<div class="fig" data-fig="hyst"></div>
+<ul><li>Magnetisation curve: linear at first, then the knee, then <b>saturation</b> (all domains aligned) — µ<sub>r</sub> is maximum near the knee.</li>
+<li><b>Retentivity / remanence B<sub>r</sub></b>: B left when H returns to 0. <b>Coercivity H<sub>c</sub></b>: reverse H needed to bring B to 0.</li>
+<li>Area of the loop = <mark>hysteresis energy loss per cycle per unit volume</mark>.</li>
+<li><b>Soft</b> materials (silicon steel, permalloy, soft iron): narrow loop, low H<sub>c</sub>, low loss → transformer, motor, relay cores, electromagnets.</li>
+<li><b>Hard</b> materials (alnico, carbon/cobalt steel, ferrite magnets, NdFeB): wide loop, high B<sub>r</sub> and H<sub>c</sub> → permanent magnets (PMMC meters, speakers).</li></ul>
+<div class="box f"><b class="tag">Formula · core losses</b><div class="eq">hysteresis (Steinmetz): P<sub>h</sub> = η B<sub>m</sub><sup>1.6</sup> f v &nbsp;&nbsp; eddy current: P<sub>e</sub> = k<sub>e</sub> B<sub>m</sub>² f² t² v</div></div>
+<ul><li>Hysteresis loss reduced by silicon steel (narrow loop); eddy loss reduced by <b>laminations</b> (thin t, varnish insulated) and high-resistivity material.</li></ul>
+
+<h2>12.3 Magnetic boundary conditions</h2>
+<div class="box star"><b class="tag">★ Interface between µ<sub>1</sub> and µ<sub>2</sub></b><div class="eq">normal B continuous: B<sub>1n</sub> = B<sub>2n</sub> &nbsp;⇒&nbsp; µ<sub>1</sub>H<sub>1n</sub> = µ<sub>2</sub>H<sub>2n</sub> &nbsp;&nbsp; (from ∮B·dS = 0)</div><div class="eq">tangential H: H<sub>1t</sub> − H<sub>2t</sub> = K &nbsp;&nbsp; (a<sub>n12</sub> form: (H<sub>1</sub> − H<sub>2</sub>) × a<sub>n12</sub> = K); no surface current: H<sub>1t</sub> = H<sub>2t</sub></div><div class="eq">refraction: tan θ<sub>1</sub>/tan θ<sub>2</sub> = µ<sub>1</sub>/µ<sub>2</sub></div></div>
+<ul><li>Flux leaving iron (µ<sub>r</sub> ≫ 1) into air leaves almost <b>normal</b> to the iron surface — the reason pole faces are treated as equipotential surfaces.</li></ul>
+
+<h2>12.4 Magnetic circuit</h2>
+<div class="box star"><b class="tag">★ Magnetic circuit (Ohm's law for magnetism)</b><div class="eq">MMF F = NI (AT) = ∮H·dl = H l &nbsp;&nbsp; H = NI/l</div><div class="eq">reluctance S = l/(µ<sub>0</sub>µ<sub>r</sub>A) (AT/Wb = H<sup>−1</sup>) &nbsp;&nbsp; permeance P = 1/S (Wb/AT = H)</div><div class="eq">flux φ = F/S = NI µ<sub>0</sub>µ<sub>r</sub>A/l &nbsp;&nbsp; B = φ/A</div></div>
+<ul><li>500 turns × 2 A = 1000 AT. Ring l = 0.5 m, A = 5 cm², µ<sub>r</sub> = 1000: S = 0.5/(4π × 10<sup>−7</sup> × 1000 × 5 × 10<sup>−4</sup>) ≈ 7.96 × 10<sup>5</sup> AT/Wb. 1000 AT on 2 × 10<sup>6</sup> AT/Wb → φ = 0.5 mWb.</li>
+<li>Reluctance ∝ length, ∝ 1/area, ∝ 1/µ — like resistance l/σA.</li></ul>
+<div class="fig" data-fig="analogy"></div>
+<table class="keep t"><tr><th>Electric circuit</th><th>Magnetic circuit</th></tr>
+<tr><td>EMF E (V)</td><td>MMF F = NI (AT)</td></tr>
+<tr><td>Current I (A)</td><td>Flux φ (Wb)</td></tr>
+<tr><td>Resistance R = l/σA (Ω)</td><td>Reluctance S = l/µA (AT/Wb)</td></tr>
+<tr><td>Conductance G = 1/R (S)</td><td><b>Permeance</b> 1/S (Wb/AT)</td></tr>
+<tr><td>Conductivity σ</td><td>Permeability µ</td></tr>
+<tr><td>Current density J = I/A</td><td>Flux density B = φ/A</td></tr>
+<tr><td>Field E = V/l</td><td>Field H = F/l</td></tr>
+<tr><td>Ohm's law I = E/R</td><td>φ = F/S</td></tr>
+<tr><td>KCL ΣI = 0; KVL ΣE = ΣIR</td><td>Σφ = 0 at a junction; ΣNI = ΣφS (= ΣHl) round a loop</td></tr></table>
+<div class="box f"><b class="tag">Differences (asked as statements)</b><ol><li>Current actually flows; flux does not “flow” — it is set up.</li><li>Energy is spent continuously while current flows (I²R); energy is needed only to <b>create</b> flux, not to maintain it (only core loss with ac).</li><li>Good electrical insulators exist; there is <b>no magnetic insulator</b> — air carries flux too, so leakage is unavoidable.</li><li>R is nearly constant; µ (so S) of iron changes with B (saturation) — magnetic circuits are non-linear.</li></ol></div>
+
+<h2>12.5 Series, parallel &amp; the air gap</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">series: S = S<sub>1</sub> + S<sub>2</sub> + … &nbsp;&nbsp; total AT = H<sub>1</sub>l<sub>1</sub> + H<sub>2</sub>l<sub>2</sub> + … &nbsp;&nbsp; air gap AT = B<sub>g</sub>l<sub>g</sub>/µ<sub>0</sub> = 8 × 10<sup>5</sup> B<sub>g</sub>l<sub>g</sub></div><div class="eq">parallel paths: 1/S = 1/S<sub>1</sub> + 1/S<sub>2</sub>; φ splits like current; the central limb flux φ = φ<sub>1</sub> + φ<sub>2</sub></div></div>
+<ul><li>An <b>air gap</b> greatly <mark>increases reluctance</mark> (µ<sub>r</sub> = 1 vs ~1000s) → needs most of the total AT, reduces flux for given AT; but it makes the circuit more linear, reduces residual magnetism and stores energy (chokes, machines need a gap).</li>
+<li>Iron with µ<sub>r</sub> = 1000: 1 mm of air gap has the same reluctance as 1 m of iron (same area).</li></ul>
+<div class="box f"><b class="tag">Formula · leakage &amp; fringing</b><div class="eq">leakage coefficient (factor) λ = total flux produced / useful flux in the gap = φ<sub>t</sub>/φ<sub>u</sub> (&gt; 1; typically 1.1–1.25)</div></div>
+<ul><li><b>Leakage flux</b>: flux that does not follow the intended path (completes through air near the coil). <b>Fringing</b>: flux bulges outward at an air gap → effective gap area larger, gap B smaller (correct by adding the gap length to each side dimension).</li></ul>
+
+<h2>12.6 Magnetic energy &amp; pull</h2>
+<div class="box star"><b class="tag">★ Energy stored in a magnetic field</b><div class="eq">energy density w<sub>m</sub> = ½B·H = ½µH² = B²/(2µ) &nbsp;&nbsp; (J/m³) &nbsp;&nbsp; W<sub>m</sub> = ∫½B·H dv = ½LI²</div><div class="eq">lifting (tractive) force of a magnet: F = B²A/(2µ<sub>0</sub>) per pole face &nbsp;&nbsp; magnetic pressure B²/2µ<sub>0</sub></div></div>
+<ul><li>For the same B, energy density in air is µ<sub>r</sub> times that in iron — most of the energy of a magnetic circuit is stored in its air gap.</li></ul>
+
+<!-- ============================== CHAPTER 13 ============================== -->
+<section class="chap" data-head="13 · Faraday's Law &amp; Inductance">
+  <div class="cn">13</div><h1>Faraday's Law &amp; Inductance</h1>
+  <p class="lead">Electromagnetic induction (transformer and motional emf), Lenz's law, then self and mutual inductance of simple configurations, coupled coils, the dot convention and stored energy.</p>
+  <div class="fig" data-fig="faraday"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Faraday's law</li><li>Lenz's law</li><li>Transformer &amp; motional emf</li><li>Statically &amp; dynamically induced</li><li>Self-inductance</li><li>L of simple configurations</li><li>Mutual inductance &amp; k</li><li>Series &amp; parallel coupled coils</li><li>Dot convention</li><li>Stored energy</li></ol></div>
+  <p class="wt">★ Often asked: e = −N dφ/dt, Lenz ↔ conservation of energy, e = Blv, L = Nφ/I = N²/S, L ∝ N², M = k√(L<sub>1</sub>L<sub>2</sub>), L<sub>aid</sub> − L<sub>opp</sub> = 4M, energy ½LI².</p>
+</section>
+
+<h2>13.1 Faraday's &amp; Lenz's laws</h2>
+<div class="box star"><b class="tag">★ Faraday's law — Maxwell's 3rd equation</b><div class="eq">e = −N dφ/dt = −dλ/dt &nbsp;&nbsp; (λ = Nφ flux linkage, Wb-turn)</div><div class="eq">∮E·dl = −(d/dt)∫B·dS &nbsp;&nbsp; ⇒ &nbsp;&nbsp; ∇ × E = −∂B/∂t</div><div class="eq">sinusoidal flux φ<sub>m</sub> sin ωt: E<sub>rms</sub> = 4.44 f N φ<sub>m</sub></div></div>
+<ul><li>An emf is induced whenever the <b>flux linking</b> a circuit changes — by changing B, moving the circuit, or both. Magnitude ∝ rate of change of flux linkage.</li>
+<li>100 turns, flux 0.05 → 0.01 Wb in 0.2 s: e = 100 × 0.04/0.2 = 20 V. φ = 3t² + 2t mWb: e = N(6t + 2) mV.</li>
+<li><b>Lenz's law</b>: the induced current opposes the <b>change</b> that causes it (the minus sign) — a consequence of the <mark>law of conservation of energy</mark>.</li>
+<li>A static (dc) B induces nothing in a stationary loop: ∇ × E = 0, as in electrostatics.</li></ul>
+
+<h2>13.2 Kinds of induced emf</h2>
+<div class="fig" data-fig="motional"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq">transformer emf (stationary loop, time-varying B): e = −∫(∂B/∂t)·dS</div><div class="eq">motional emf (moving conductor, static B): e = ∮(u × B)·dl = B l u sin θ &nbsp;&nbsp; (0.5 m at 10 m/s ⊥ 0.8 T → 4 V)</div><div class="eq">both: e = −∫(∂B/∂t)·dS + ∮(u × B)·dl</div></div>
+<table class="keep t"><tr><th>Dynamically induced emf</th><th>Statically induced emf</th></tr>
+<tr><td>Conductor moves in a stationary field (or field moves past a conductor)</td><td>Conductor and coil stationary; the flux itself changes with time</td></tr>
+<tr><td>e = Blv; direction by Fleming's right-hand rule</td><td>Self-induced (own current changes, e = L di/dt) or mutually induced (neighbour's current changes, e = M di/dt)</td></tr>
+<tr><td>Generators (dc and ac)</td><td>Transformers, inductors, ignition coils</td></tr></table>
+
+<h2>13.3 Self-inductance</h2>
+<div class="box star"><b class="tag">★ Self-inductance</b><div class="eq">L = λ/I = Nφ/I = N²/S = µ<sub>0</sub>µ<sub>r</sub>N²A/l &nbsp;&nbsp; unit henry (H) = Wb/A</div><div class="eq">self-induced emf e = −L di/dt &nbsp;&nbsp; energy W = ½LI² &nbsp;&nbsp; L = 2W/I²</div></div>
+<ul><li>500 turns, 4 A, 2 mWb: L = 500 × 2 × 10<sup>−3</sup>/4 = 0.25 H. Turns doubled → L × 4 (<mark>L ∝ N²</mark>).</li>
+<li>L depends only on geometry and µ (constant for air core); an iron core makes L large but current-dependent (saturation).</li>
+<li>An inductor opposes a sudden change of <b>current</b> (a capacitor opposes a sudden change of voltage).</li></ul>
+<table class="keep t"><tr><th>Configuration</th><th>Inductance</th></tr>
+<tr><td>Long solenoid (N turns, length l, area A)</td><td>L = µN²A/l</td></tr>
+<tr><td>Toroid, circular section (mean radius ρ<sub>0</sub>, area A)</td><td>L = µN²A/(2πρ<sub>0</sub>)</td></tr>
+<tr><td>Toroid, rectangular section (radii a, b, height h)</td><td>L = (µN²h/2π) ln(b/a)</td></tr>
+<tr><td>Coaxial cable (per metre)</td><td>(µ/2π) ln(b/a) external + µ/8π internal</td></tr>
+<tr><td>Internal inductance of a round wire (per metre)</td><td>µ/8π = 0.5 × 10<sup>−7</sup> H/m (independent of radius)</td></tr>
+<tr><td>Two-wire line (radius a, spacing d, per metre loop)</td><td>(µ/π) ln(d/a) + µ/4π = (µ<sub>0</sub>/π) ln(d/r′), r′ = 0.7788a (GMR)</td></tr></table>
+<p class="rem"><b>Remember:</b> 1000 turns, 0.5 m, 10 cm²: L = 4π × 10<sup>−7</sup> × 10<sup>6</sup> × 10<sup>−3</sup>/0.5 ≈ 2.5 mH.</p>
+
+<h2>13.4 Mutual inductance &amp; coupling</h2>
+<div class="box star"><b class="tag">★ Mutual inductance</b><div class="eq">M = N<sub>2</sub>φ<sub>12</sub>/I<sub>1</sub> = N<sub>1</sub>φ<sub>21</sub>/I<sub>2</sub> &nbsp;&nbsp; M<sub>12</sub> = M<sub>21</sub> &nbsp;&nbsp; common core: M = N<sub>1</sub>N<sub>2</sub>/S</div><div class="eq">e<sub>2</sub> = M di<sub>1</sub>/dt &nbsp;&nbsp; M = k√(L<sub>1</sub>L<sub>2</sub>) &nbsp;&nbsp; k = M/√(L<sub>1</sub>L<sub>2</sub>), 0 ≤ k ≤ 1</div><div class="eq">Neumann: M = (µ/4π)∮∮dl<sub>1</sub>·dl<sub>2</sub>/R</div></div>
+<ul><li>k = fraction of flux of one coil that links the other — <mark>it can never exceed 1</mark>. k ≈ 1 tightly coupled (iron core, bifilar), k small loosely coupled (air, far apart), k = 0 coils at 90°.</li>
+<li>200 and 400 turns on S = 4 × 10<sup>5</sup>: M = 8 × 10<sup>4</sup>/(4 × 10<sup>5</sup>) = 0.2 H. L<sub>1</sub> = 0.4, L<sub>2</sub> = 0.9, k = 0.5 → M = 0.3 H. L<sub>1</sub> = 2, L<sub>2</sub> = 8, M = 3 → k = 0.75.</li></ul>
+
+<h2>13.5 Coupled coils in series &amp; parallel</h2>
+<div class="fig" data-fig="coupled"></div>
+<div class="box star"><b class="tag">★ Series &amp; parallel</b><div class="eq">series aiding: L = L<sub>1</sub> + L<sub>2</sub> + 2M &nbsp;&nbsp; series opposing: L = L<sub>1</sub> + L<sub>2</sub> − 2M &nbsp;&nbsp; ⇒ M = (L<sub>aid</sub> − L<sub>opp</sub>)/4</div><div class="eq">parallel aiding: L = (L<sub>1</sub>L<sub>2</sub> − M²)/(L<sub>1</sub> + L<sub>2</sub> − 2M) &nbsp;&nbsp; parallel opposing: (L<sub>1</sub>L<sub>2</sub> − M²)/(L<sub>1</sub> + L<sub>2</sub> + 2M)</div><div class="eq">energy: W = ½L<sub>1</sub>I<sub>1</sub>² + ½L<sub>2</sub>I<sub>2</sub>² ± M I<sub>1</sub>I<sub>2</sub> (+ when fluxes aid)</div></div>
+<ul><li>3 H and 5 H, M = 1 H, aiding: 10 H. L<sub>aid</sub> = 1.0, L<sub>opp</sub> = 0.6 → M = 0.1 H. Coupled 2 H, 3 H, M = 1 H with 2 A, 1 A aiding: W = 4 + 1.5 + 2 = 7.5 J.</li>
+<li><b>Dot convention</b>: a current <b>entering</b> the dotted end of one coil induces a voltage that is <b>positive at the dotted end</b> of the other coil. Both currents entering (or both leaving) dots → M term positive (aiding).</li></ul>
+
+<!-- ============================== CHAPTER 14 ============================== -->
+<section class="chap" data-head="14 · Maxwell's Equations &amp; EM Waves">
+  <div class="cn">14</div><h1>Maxwell's Equations &amp; EM Waves</h1>
+  <p class="lead">The four laws together: static, time-varying, free-space and sinusoidal (phasor) forms; displacement current; and the basics of plane waves, Poynting vector and skin depth.</p>
+  <div class="fig" data-fig="dispcur"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>The four laws</li><li>Displacement current</li><li>General (time-varying) form</li><li>Static fields</li><li>Free space</li><li>Harmonic (phasor) form</li><li>Conduction vs displacement</li><li>Plane waves &amp; η<sub>0</sub></li><li>Poynting vector</li><li>Skin depth</li></ol></div>
+  <p class="wt">★ Often asked: which law each equation states, ∇·B = 0 meaning, displacement current ∂D/∂t, ∇ × H = J + ∂D/∂t, velocity 1/√(µε) = 3 × 10<sup>8</sup> m/s, η<sub>0</sub> = 377 Ω, Poynting E × H.</p>
+</section>
+
+<h2>14.1 Displacement current</h2>
+<div class="box star"><b class="tag">★ Maxwell's correction to Ampère's law</b><div class="eq">J<sub>d</sub> = ∂D/∂t (A/m²) &nbsp;&nbsp; I<sub>d</sub> = ∫(∂D/∂t)·dS = C dv/dt</div><div class="eq">∇ × H = J<sub>c</sub> + ∂D/∂t = σE + ε∂E/∂t</div></div>
+<ul><li>Taking divergence of ∇ × H = J gives ∇·J = 0, which contradicts continuity for time-varying charge. Adding ∂D/∂t fixes it: ∇·(J + ∂D/∂t) = 0.</li>
+<li>In a capacitor circuit, conduction current in the wire = displacement current between the plates — current is continuous.</li>
+<li>A <b>time-varying E produces H</b> (just as time-varying B produces E) → EM waves are possible.</li>
+<li>Ratio J<sub>c</sub>/J<sub>d</sub> = σ/(ωε) (loss tangent). σ/ωε ≫ 1: good conductor; ≪ 1: good dielectric (lossless). Same material can change class with frequency.</li></ul>
+
+<h2>14.2 Maxwell's equations (general, time-varying)</h2>
+<table class="keep t"><tr><th>Differential (point) form</th><th>Integral form</th><th>Law / meaning</th></tr>
+<tr><td>∇·D = ρ<sub>v</sub></td><td>∮D·dS = ∫ρ<sub>v</sub> dv</td><td>Gauss's law (electric): charges are sources of D</td></tr>
+<tr><td>∇·B = 0</td><td>∮B·dS = 0</td><td>Gauss's law (magnetic): no monopoles, flux lines closed</td></tr>
+<tr><td>∇ × E = −∂B/∂t</td><td>∮E·dl = −(d/dt)∫B·dS</td><td>Faraday's law: changing B induces E</td></tr>
+<tr><td>∇ × H = J + ∂D/∂t</td><td>∮H·dl = ∫(J + ∂D/∂t)·dS</td><td>Ampère–Maxwell law: current and changing D produce H</td></tr></table>
+<ul><li>With the constitutive relations D = εE, B = µH, J = σE, the continuity equation and the Lorentz force, these describe all of classical electromagnetism.</li>
+<li>Maxwell's equations (1864, <i>Treatise on Electricity and Magnetism</i>, 1873); waves confirmed by Hertz (1887).</li>
+<li>The two divergence equations are not independent: they follow from the curl equations with the continuity equation.</li></ul>
+
+<h2>14.3 Special cases</h2>
+<table class="keep t"><tr><th>Case</th><th>∇·D</th><th>∇·B</th><th>∇ × E</th><th>∇ × H</th></tr>
+<tr><td>Static fields (∂/∂t = 0)</td><td>ρ<sub>v</sub></td><td>0</td><td>0</td><td>J</td></tr>
+<tr><td>Free space / source-free (ρ<sub>v</sub> = 0, J = 0, σ = 0)</td><td>0</td><td>0</td><td>−µ<sub>0</sub>∂H/∂t</td><td>ε<sub>0</sub>∂E/∂t</td></tr>
+<tr><td>Time-harmonic (e<sup>jωt</sup>, ∂/∂t → jω)</td><td>ρ<sub>v</sub></td><td>0</td><td>−jωµH</td><td>(σ + jωε)E</td></tr></table>
+<p class="rem"><b>Remember:</b> static fields → E and H are independent (electrostatics and magnetostatics separate). Time-varying → they are coupled → electromagnetics.</p>
+<table class="keep t"><tr><th>Boundary (time-varying)</th><th>Rule</th></tr>
+<tr><td>Tangential E</td><td>continuous (E<sub>1t</sub> = E<sub>2t</sub>); 0 at a perfect conductor</td></tr>
+<tr><td>Normal D</td><td>D<sub>1n</sub> − D<sub>2n</sub> = ρ<sub>s</sub></td></tr>
+<tr><td>Normal B</td><td>continuous</td></tr>
+<tr><td>Tangential H</td><td>jumps by K; continuous if no surface current</td></tr></table>
+
+<h2>14.4 Plane waves</h2>
+<div class="fig" data-fig="emwave"></div>
+<div class="box star"><b class="tag">★ Uniform plane wave</b><div class="eq">wave equation: ∇²E = µε ∂²E/∂t² &nbsp;&nbsp; velocity u = 1/√(µε) = c/√(µ<sub>r</sub>ε<sub>r</sub>) &nbsp;&nbsp; c = 1/√(µ<sub>0</sub>ε<sub>0</sub>) = 3 × 10<sup>8</sup> m/s</div><div class="eq">intrinsic impedance η = E/H = √(µ/ε) &nbsp;&nbsp; free space η<sub>0</sub> = √(µ<sub>0</sub>/ε<sub>0</sub>) = 120π ≈ <mark class="p">377 Ω</mark></div><div class="eq">β = ω√(µε) = 2π/λ &nbsp;&nbsp; λ = u/f &nbsp;&nbsp; lossy medium: γ = α + jβ = √[jωµ(σ + jωε)]</div></div>
+<ul><li>E, H and the direction of travel are mutually perpendicular — a <b>TEM</b> wave; E and H are in time phase in a lossless medium.</li>
+<li>In a dielectric (µ<sub>r</sub> = 1): u = c/√ε<sub>r</sub>, η = 377/√ε<sub>r</sub>, λ shorter.</li>
+<li>Electric and magnetic energy densities of a plane wave are equal: ½εE² = ½µH².</li></ul>
+
+<h2>14.5 Poynting vector &amp; skin depth</h2>
+<div class="box f"><b class="tag">Formula · power flow</b><div class="eq">Poynting vector P = E × H (W/m²) &nbsp;&nbsp; time-average P<sub>avg</sub> = ½ Re(E × H*) = E<sub>0</sub>²/(2η)</div><div class="eq">Poynting theorem: −∮(E × H)·dS = rate of decrease of stored energy + ohmic loss</div></div>
+<div class="fig" data-fig="skin"></div>
+<div class="box star"><b class="tag">★ Skin depth (good conductor, σ ≫ ωε)</b><div class="eq">α = β = √(πfµσ) &nbsp;&nbsp; δ = 1/α = 1/√(πfµσ) &nbsp;&nbsp; fields fall to e<sup>−1</sup> = 36.8 % at depth δ</div><div class="eq">ac resistance of a round wire ≈ l/(σ 2πa δ) (current flows in a shell of thickness δ)</div></div>
+<ul><li>δ ∝ 1/√f: higher frequency → current crowds to the surface → higher ac resistance. Copper: δ ≈ 8.5 mm at 60 Hz (≈ 9.3 mm at 50 Hz), 66 µm at 1 MHz.</li>
+<li>Remedies: stranded/hollow conductors (ACSR, bus tubes), Litz wire at HF, silver plating.</li>
+<li>Fields inside a perfect conductor (σ → ∞, δ → 0) are zero — the basis of shielding.</li></ul>
+
+<!-- ============================== FORMULA SHEET ============================== -->
+<section class="chap fs-open" data-head="Formula Sheet">
+  <div class="cn">★</div><h1>Formula Sheet</h1>
+  <p class="lead">The whole subject in a few pages. Read this on the morning of the exam.</p>
+  <div class="fig" data-fig="emcover"></div>
+</section>
+<table class="t fs"><tr><th>Topic</th><th>Must-know</th></tr>
+<tr><td>Vectors</td><td>A·B = AB cos θ; |A × B| = AB sin θ; a<sub>x</sub> × a<sub>y</sub> = a<sub>z</sub>; A × B = −B × A</td></tr>
+<tr><td>Coordinates</td><td>dv: dx dy dz, ρ dρ dφ dz, r² sin θ dr dθ dφ; θ: 0 to π</td></tr>
+<tr><td>Operators</td><td>∇V vector ⊥ level surface; ∇·A scalar (source/sink); ∇ × A vector (rotation); ∇·∇ × A = 0; ∇ × ∇V = 0</td></tr>
+<tr><td>Theorems</td><td>∮A·dS = ∫∇·A dv; ∮A·dl = ∫(∇ × A)·dS; ∇·A = 0 solenoidal, ∇ × A = 0 irrotational</td></tr>
+<tr><td>Coulomb</td><td>F = Q<sub>1</sub>Q<sub>2</sub>/4πεR²; k = 9 × 10<sup>9</sup>; ε<sub>0</sub> = 8.854 × 10<sup>−12</sup> F/m; medium ÷ε<sub>r</sub></td></tr>
+<tr><td>E fields</td><td>point Q/4πε<sub>0</sub>r²; line ρ<sub>L</sub>/2πε<sub>0</sub>ρ; sheet ρ<sub>s</sub>/2ε<sub>0</sub>; ring Qz/4πε<sub>0</sub>(z² + a²)<sup>3/2</sup>; disc (ρ<sub>s</sub>/2ε<sub>0</sub>)[1 − z/√(z² + a²)]; capacitor ρ<sub>s</sub>/ε<sub>0</sub></td></tr>
+<tr><td>Dipole</td><td>p = Qd; V = p cos θ/4πε<sub>0</sub>r²; E ∝ 1/r³; T = p × E</td></tr>
+<tr><td>Gauss</td><td>D = εE (C/m²); ∮D·dS = Q<sub>enc</sub>; ∇·D = ρ<sub>v</sub>; uniform sphere D = ρ<sub>v</sub>r/3 inside; shell/conductor inside 0; cube face Q/6</td></tr>
+<tr><td>Potential</td><td>V = Q/4πε<sub>0</sub>r; V<sub>B</sub> − V<sub>A</sub> = −∫E·dl; E = −∇V; ∮E·dl = 0; ∇ × E = 0; W = QV</td></tr>
+<tr><td>Energy</td><td>W = ½ΣQV = ½∫εE² dv; w<sub>E</sub> = ½εE² = D²/2ε</td></tr>
+<tr><td>Current</td><td>J = σE; J = ρ<sub>v</sub>u; R = l/σA; p = σE²; ∇·J = −∂ρ<sub>v</sub>/∂t; T<sub>r</sub> = ε/σ</td></tr>
+<tr><td>Dielectric</td><td>D = ε<sub>0</sub>E + P; P = χ<sub>e</sub>ε<sub>0</sub>E; ε<sub>r</sub> = 1 + χ<sub>e</sub>; air 3 MV/m</td></tr>
+<tr><td>Boundaries</td><td>E<sub>1t</sub> = E<sub>2t</sub>; D<sub>1n</sub> − D<sub>2n</sub> = ρ<sub>s</sub>; tan θ<sub>1</sub>/tan θ<sub>2</sub> = ε<sub>1</sub>/ε<sub>2</sub>; conductor E<sub>t</sub> = 0, D<sub>n</sub> = ρ<sub>s</sub></td></tr>
+<tr><td>Poisson / Laplace</td><td>∇²V = −ρ<sub>v</sub>/ε; ∇²V = 0; uniqueness theorem</td></tr>
+<tr><td>Capacitance</td><td>εA/d; ε<sub>0</sub>A/Σ(d<sub>k</sub>/ε<sub>rk</sub>); coax 2πεL/ln(b/a); sphere 4πεab/(b − a); isolated 4πε<sub>0</sub>a; two-wire πεL/ln(d/a); W = ½CV²; F = Q²/2εA</td></tr>
+<tr><td>Magnetic units</td><td>B tesla = Wb/m²; H A/m; φ Wb; µ<sub>0</sub> = 4π × 10<sup>−7</sup> H/m; F AT; S AT/Wb</td></tr>
+<tr><td>Biot–Savart</td><td>dH = I dl sin α/4πR²; wire (I/4πρ)(sin α<sub>1</sub> + sin α<sub>2</sub>); infinite I/2πρ; loop centre I/2a; axis Ia²/2(a² + z²)<sup>3/2</sup>; arc Iθ/4πa; square 2√2 I/πL</td></tr>
+<tr><td>Ampère</td><td>∮H·dl = I<sub>enc</sub>; ∇ × H = J; solid wire Iρ/2πa² inside; solenoid nI; toroid NI/2πρ; sheet K/2; coax outside 0</td></tr>
+<tr><td>No monopole</td><td>∇·B = 0; B = ∇ × A; ∇²A = −µJ; H = −∇V<sub>m</sub> (J = 0)</td></tr>
+<tr><td>Forces</td><td>F = Q(E + u × B); F = BIl sin θ; F/l = µ<sub>0</sub>I<sub>1</sub>I<sub>2</sub>/2πd (same direction attract); r = mu/QB; magnetic force does no work</td></tr>
+<tr><td>Torque</td><td>m = NIA; T = m × B = NIAB sin θ</td></tr>
+<tr><td>Materials</td><td>B = µ<sub>0</sub>(H + M); µ<sub>r</sub> = 1 + χ<sub>m</sub>; dia χ &lt; 0; para small +; ferro ≫ 1, Curie temp; P<sub>h</sub> = ηB<sub>m</sub><sup>1.6</sup>fv; P<sub>e</sub> ∝ B<sub>m</sub>²f²t²</td></tr>
+<tr><td>Magnetic boundary</td><td>B<sub>1n</sub> = B<sub>2n</sub>; H<sub>1t</sub> − H<sub>2t</sub> = K; tan θ<sub>1</sub>/tan θ<sub>2</sub> = µ<sub>1</sub>/µ<sub>2</sub></td></tr>
+<tr><td>Magnetic circuit</td><td>F = NI = Hl; S = l/µA; φ = F/S; permeance 1/S ↔ conductance; gap AT = 8 × 10<sup>5</sup>B<sub>g</sub>l<sub>g</sub>; leakage λ = φ<sub>t</sub>/φ<sub>u</sub></td></tr>
+<tr><td>Magnetic energy</td><td>w<sub>m</sub> = ½BH = B²/2µ; W = ½LI²; pull F = B²A/2µ<sub>0</sub></td></tr>
+<tr><td>Faraday</td><td>e = −N dφ/dt; ∇ × E = −∂B/∂t; e = Blu; E = 4.44fNφ<sub>m</sub>; Lenz → conservation of energy</td></tr>
+<tr><td>Inductance</td><td>L = Nφ/I = N²/S = µN²A/l; toroid µN²A/2πρ; coax (µ/2π)ln(b/a); wire internal µ/8π; e = L di/dt</td></tr>
+<tr><td>Mutual</td><td>M = N<sub>1</sub>N<sub>2</sub>/S = k√(L<sub>1</sub>L<sub>2</sub>); L<sub>1</sub> + L<sub>2</sub> ± 2M; M = (L<sub>a</sub> − L<sub>o</sub>)/4; parallel (L<sub>1</sub>L<sub>2</sub> − M²)/(L<sub>1</sub> + L<sub>2</sub> ∓ 2M)</td></tr>
+<tr><td>Maxwell</td><td>∇·D = ρ<sub>v</sub>; ∇·B = 0; ∇ × E = −∂B/∂t; ∇ × H = J + ∂D/∂t; J<sub>d</sub> = ∂D/∂t; J<sub>c</sub>/J<sub>d</sub> = σ/ωε</td></tr>
+<tr><td>Waves</td><td>u = 1/√µε; c = 3 × 10<sup>8</sup>; η<sub>0</sub> = 120π = 377 Ω; P = E × H; δ = 1/√(πfµσ)</td></tr></table>
+
+<h2>Last-day checklist</h2>
+<ol class="steps"><li>Divergence → scalar, source/sink; curl → vector, rotation; div of curl = 0; curl of grad = 0.</li><li>∇·A = 0 solenoidal (B); ∇ × A = 0 irrotational (static E).</li><li>Coulomb F ∝ Q<sub>1</sub>Q<sub>2</sub>/r²; in a medium ÷ ε<sub>r</sub>; k = 9 × 10<sup>9</sup>.</li><li>E: point 1/r², line 1/ρ, sheet constant ρ<sub>s</sub>/2ε<sub>0</sub>; capacitor ρ<sub>s</sub>/ε<sub>0</sub>.</li><li>D in C/m², independent of medium; Gauss: net flux = net enclosed charge; ∇·D = ρ<sub>v</sub>.</li><li>Inside a conductor or hollow charged sphere E = 0; V constant = surface value.</li><li>V = Q/4πε<sub>0</sub>r (scalar sum); E = −∇V; work on an equipotential = 0.</li><li>Energy density ½εE² (electric), B²/2µ (magnetic).</li><li>J = σE; ∇·J = −∂ρ/∂t; steady ∇·J = 0; T<sub>r</sub> = ε/σ.</li><li>Boundary: E<sub>t</sub>, D<sub>n</sub> continuous; B<sub>n</sub>, H<sub>t</sub> continuous; conductor E ⊥ surface.</li><li>C = εA/d, coax 2πεL/ln(b/a), sphere 4πε<sub>0</sub>a; dielectric slab → C × ε<sub>r</sub>.</li><li>B in T (Wb/m²), H in A/m, µ<sub>0</sub> = 4π × 10<sup>−7</sup>; Biot–Savart ∝ I dl sin θ/r².</li><li>H: wire I/2πr, loop centre I/2a, solenoid nI, toroid NI/2πr; coax outside 0.</li><li>∇·B = 0 → no monopoles, closed flux lines; ∇ × H = J.</li><li>F = q(E + v × B); v ∥ B → 0; magnetic force does no work; F = BIl.</li><li>Parallel currents same way attract; F/l = 2 × 10<sup>−7</sup>I<sub>1</sub>I<sub>2</sub>/d.</li><li>MMF in AT, S = l/µA in AT/Wb; permeance ↔ conductance; air gap ↑ reluctance.</li><li>e = −N dφ/dt; Lenz ↔ energy conservation; e = Blv; L = N²/S ∝ N²; M = k√(L<sub>1</sub>L<sub>2</sub>), k ≤ 1; L<sub>a</sub> − L<sub>o</sub> = 4M.</li><li>Maxwell: displacement current ∂D/∂t; c = 3 × 10<sup>8</sup> m/s; η<sub>0</sub> = 377 Ω; skin depth ∝ 1/√f.</li></ol>
+<p class="tip end"><b>All the best!</b> Now take the <b>Electric and Magnetic Fields – Test 1</b> on FreeTestSeries and check yourself.</p>
