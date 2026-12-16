@@ -1,0 +1,1565 @@
+<!-- Digital Processors – handwritten-style short notes (theory, formulas, tables, graphs; no worked examples).
+     Same block kinds as content-comm.html. -->
+
+<section class="cover" data-head="">
+  <div class="cv-top">TNPSC AE (Electrical) · TANGEDCO · Digital Processors</div>
+  <h1>Digital<br><span>Processors</span></h1>
+  <div class="cv-sub">Handwritten-style short notes<br>8085 · 8086 · 8051 · peripherals · ARM · PIC · DSP</div>
+  <div class="fig" data-fig="dpcover"></div>
+  <div class="cv-chips"><span class="r">18 chapters</span><span class="g">registers → filters</span><span class="b">every formula boxed</span></div>
+  <div class="cv-copy"><b>© 2026 · All rights reserved</b><span>RK Sir · Electrical Nest (RK Electrical Grid) with Kumudhini Ma'am (Asst. Prof.)</span><small>These notes — text, formulas, figures and layout — are our original work. No part may be copied, printed, reproduced, uploaded or shared in any form without our written permission.</small></div>
+  <div class="cv-author">Written by RK Sir · Electrical Nest <small>(RK Electrical Grid) with Kumudhini Ma'am (Asst. Prof.)</small></div>
+  <div class="cv-foot">FreeTestSeries · free revision notes · edition Dec 2026</div>
+</section>
+
+<section class="key" data-head="How to read these notes">
+  <h2>How to read these notes</h2>
+  <p>Every colour and box has one fixed meaning. Learn the code once, then your eyes find things fast.</p>
+  <div class="box f"><b class="tag">Formula</b>A result you must <b>memorise</b>. Blue ink, boxed.</div>
+  <div class="box star"><b class="tag">★ Frequently asked</b>Asked again and again in TNPSC / TANGEDCO / GATE papers. Revise these the night before.</div>
+  <div class="box der"><b class="tag">Method</b><ol><li>Numbered steps for a procedure.</li><li>Do it once on paper with a pen.</li></ol><div class="res">Final rule written here.</div></div>
+  <p class="rem"><b>Remember:</b> a short point that clears a common doubt.</p>
+  <p class="trap"><b>× Trap:</b> a mistake students make in the exam hall.</p>
+  <p class="tip"><b>Exam tip:</b> a shortcut that saves time.</p>
+  <p><mark>Yellow</mark> = key words in options. <mark class="g">Green</mark> = conditions. <mark class="p">Pink</mark> = numbers to remember.</p>
+  <h3>The syllabus in one line</h3>
+  <p>Architecture of 8085, 8086 and 8051 – instruction sets – assembly language programming – memory &amp; I/O interfacing – 8255 PPI – 8253 timer – 8279 keyboard/display – 8257 DMA – ARM and PIC basics – classification of signals &amp; systems – DFT properties – FFT – FIR filters – IIR filters (Butterworth, Chebyshev).</p>
+  <p class="tip"><b>Plan:</b> chapters 1–13 = pins, bits, T-states, control words; 14–18 = formulas and tables. One chapter per sitting → write every control word once → take the test → re-read the ★ boxes and formula sheet.</p>
+</section>
+
+<!-- ============================== CHAPTER 1 ============================== -->
+<section class="chap" data-head="1 · Microprocessor Fundamentals">
+  <div class="cn">1</div><h1>Microprocessor Fundamentals</h1>
+  <p class="lead">The words every later chapter uses: buses, memory size, machine cycle, the microprocessor vs the microcontroller, Von Neumann vs Harvard, RISC vs CISC.</p>
+  <div class="fig" data-fig="dpbus"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>What a microprocessor is</li><li>The three buses</li><li>Memory size from address lines</li><li>Instruction cycle</li><li>Microprocessor vs microcontroller</li><li>Von Neumann vs Harvard</li><li>RISC vs CISC</li><li>Memory types</li><li>Number systems for programmers</li><li>Generations of Intel processors</li></ol></div>
+  <p class="wt">★ Often asked: 2<sup>n</sup> locations from n address lines, address bus unidirectional / data bus bidirectional, fetch → decode → execute, microcontroller = CPU + memory + I/O on one chip, Harvard = separate program &amp; data memory.</p>
+</section>
+
+<h2>1.1 What a microprocessor is</h2>
+<ul><li>A <b>programmable</b>, clock-driven, register-based IC that fetches instructions from memory, decodes and executes them — the <b>CPU on a single chip</b>.</li>
+<li>Three parts: <b>ALU</b> (arithmetic &amp; logic), <b>register array</b> (fast temporary storage), <b>control &amp; timing unit</b> (generates control signals, synchronises everything with the clock).</li>
+<li><b>Word length</b> = number of bits processed at a time = data bus width (8085: 8-bit; 8086: 16-bit; ARM: 32-bit).</li>
+<li>A <b>microcomputer</b> = microprocessor + memory + I/O on separate chips connected by buses.</li></ul>
+
+<h2>1.2 The three buses</h2>
+<table class="keep t"><tr><th>Bus</th><th>Direction</th><th>Carries</th><th>8085 / 8086</th></tr>
+<tr><td><b>Address bus</b></td><td><mark>unidirectional</mark> (CPU → memory / I/O)</td><td>location being accessed</td><td>16 lines / 20 lines</td></tr>
+<tr><td><b>Data bus</b></td><td><mark>bidirectional</mark></td><td>data and instructions</td><td>8 lines / 16 lines</td></tr>
+<tr><td><b>Control bus</b></td><td>individual lines, each one-way</td><td>RD, WR, IO/M, ALE, INTA, HOLD, READY …</td><td>—</td></tr></table>
+
+<h2>1.3 Memory size from address lines</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">n address lines → <b>2<sup>n</sup> locations</b> &nbsp;·&nbsp; lines needed = log₂(locations)</div><div class="eq">2<sup>10</sup> = 1 K · 2<sup>16</sup> = 64 K · 2<sup>20</sup> = 1 M · 2<sup>32</sup> = 4 G</div><div class="eq">Chip "m × n" → m locations of n bits; chips needed = (total size)/(chip size) in both directions</div></div>
+<p class="tip"><b>Exam tip:</b> 32 KB → 15 lines; 4 K × 8 chips for 32 K × 8 → <mark class="p">8 chips</mark>; 1 K × 4 chips for 2 K × 8 → 2 (depth) × 2 (width) = 4 chips.</p>
+
+<h2>1.4 Instruction cycle</h2>
+<div class="box f"><b class="tag">Definitions</b><div class="eq">Instruction cycle = fetch + decode + execute &nbsp;·&nbsp; it has one or more <b>machine cycles</b></div><div class="eq">Machine cycle = one bus operation (opcode fetch, memory read/write, I/O read/write) &nbsp;·&nbsp; it has several <b>T-states</b></div><div class="eq">T-state = one clock period = 1/f<sub>clk</sub></div></div>
+<ul><li>Execution time = (number of T-states) × (clock period). Every instruction's <b>first machine cycle is opcode fetch</b>.</li></ul>
+
+<h2>1.5 Microprocessor vs microcontroller</h2>
+<table class="keep t"><tr><th>Point</th><th>Microprocessor (8085, 8086)</th><th>Microcontroller (8051, PIC)</th></tr>
+<tr><td>Contents</td><td>CPU only — memory, I/O, timers outside</td><td><mark>CPU + RAM + ROM + I/O ports + timers + serial port on one chip</mark></td></tr>
+<tr><td>Use</td><td>general-purpose computing</td><td>dedicated / embedded control (washing machine, meter, relay)</td></tr>
+<tr><td>Instructions</td><td>many byte/word operations</td><td>many <b>bit</b>-manipulation instructions</td></tr>
+<tr><td>Cost, size, power</td><td>higher system cost and board size</td><td>low cost, compact, low power</td></tr>
+<tr><td>Memory architecture</td><td>usually Von Neumann</td><td>usually Harvard</td></tr></table>
+
+<h2>1.6 Von Neumann vs Harvard</h2>
+<div class="fig" data-fig="dparchs"></div>
+<table class="t"><tr><th>Von Neumann (Princeton)</th><th>Harvard</th></tr>
+<tr><td>one memory and one bus for program and data</td><td><mark>separate</mark> program and data memories and buses</td></tr>
+<tr><td>instruction fetch and data access cannot overlap ("Von Neumann bottleneck")</td><td>fetch next instruction while reading data → faster, pipelining easy</td></tr>
+<tr><td>8085, 8086, ARM7</td><td>8051, PIC, DSP processors, ARM9 (caches)</td></tr></table>
+
+<h2>1.7 RISC vs CISC</h2>
+<table class="keep t"><tr><th>Point</th><th>RISC</th><th>CISC</th></tr>
+<tr><td>Instructions</td><td>few, simple, <b>fixed length</b></td><td>many, complex, variable length</td></tr>
+<tr><td>Execution</td><td>mostly one clock per instruction; pipelined</td><td>several clocks</td></tr>
+<tr><td>Memory access</td><td><mark>load/store</mark> only; operations on registers</td><td>memory operands in many instructions</td></tr>
+<tr><td>Registers</td><td>many</td><td>few</td></tr>
+<tr><td>Control unit</td><td>hard-wired</td><td>micro-programmed</td></tr>
+<tr><td>Addressing modes</td><td>few</td><td>many</td></tr>
+<tr><td>Examples</td><td><b>ARM, PIC</b>, MIPS, AVR</td><td>8085, 8086 (x86), 8051, Motorola 68000</td></tr></table>
+
+<h2>1.8 Memory types</h2>
+<table class="t"><tr><th>Type</th><th>Feature</th></tr>
+<tr><td>ROM (mask)</td><td>programmed at the factory, non-volatile</td></tr>
+<tr><td>PROM</td><td>one-time programmable (fuses)</td></tr>
+<tr><td>EPROM</td><td>erased by <mark>UV light</mark> (quartz window), whole chip</td></tr>
+<tr><td>EEPROM (E²PROM)</td><td>erased <b>electrically</b>, byte by byte</td></tr>
+<tr><td>Flash</td><td>electrically erased in blocks; fast, dense — program memory of modern MCUs</td></tr>
+<tr><td>SRAM</td><td>flip-flop cell, fast, no refresh, costly — cache, on-chip RAM</td></tr>
+<tr><td>DRAM</td><td>capacitor cell, needs <mark>refresh</mark> (every few ms), dense, cheap — main memory</td></tr></table>
+<p class="rem"><b>Remember:</b> RAM is volatile (contents lost at power-off); ROM family is non-volatile.</p>
+
+<h2>1.9 Number systems for programmers</h2>
+<ul><li>Hex digit = 4 bits (nibble); byte = 8 bits; word = 16 bits (8086); double word = 32 bits.</li>
+<li><b>2's complement</b> of a number = invert all bits + 1. Range of n-bit signed numbers: −2<sup>n−1</sup> to 2<sup>n−1</sup> − 1 (8-bit: −128 to +127).</li>
+<li><b>BCD</b>: each decimal digit in 4 bits; after adding BCD numbers use <b>DAA</b> (decimal adjust) — add 6 to any nibble &gt; 9 or with a carry from it.</li>
+<li><b>Little endian</b>: lower byte at lower address (Intel 8085/8086). ARM is bi-endian.</li></ul>
+
+<h2>1.10 Intel family at a glance</h2>
+<table class="t"><tr><th>Chip</th><th>Year</th><th>Data / address</th><th>Remark</th></tr>
+<tr><td>4004</td><td>1971</td><td>4 / 12</td><td>first microprocessor</td></tr>
+<tr><td>8080</td><td>1974</td><td>8 / 16</td><td>needs ±5, +12 V</td></tr>
+<tr><td><b>8085</b></td><td>1976</td><td>8 / 16</td><td>single +5 V, "5" for 5 V</td></tr>
+<tr><td><b>8086</b></td><td>1978</td><td>16 / 20</td><td>1 MB, segmentation, x86 start</td></tr>
+<tr><td>8088</td><td>1979</td><td>16 internal / 8 external</td><td>IBM PC; 4-byte queue</td></tr>
+<tr><td>80286 / 80386 / 80486</td><td>1982 / 85 / 89</td><td>16/24 · 32/32 · 32/32</td><td>protected mode · paging · on-chip FPU &amp; cache</td></tr></table>
+
+<!-- ============================== CHAPTER 2 ============================== -->
+<section class="chap" data-head="2 · 8085 Architecture">
+  <div class="cn">2</div><h1>8085 Architecture</h1>
+  <p class="lead">The 8-bit microprocessor of the TNPSC syllabus — its registers, flags, pins, bus timing and interrupts. Almost every paper has two or three questions from here.</p>
+  <div class="fig" data-fig="dp85arch"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Key features</li><li>Registers</li><li>Flag register</li><li>Pin groups</li><li>Multiplexed bus &amp; ALE</li><li>Status signals S₁ S₀</li><li>Machine cycles &amp; T-states</li><li>Opcode-fetch timing</li><li>Interrupts</li><li>SIM &amp; RIM</li><li>Serial I/O, HOLD, READY, RESET</li></ol></div>
+  <p class="wt">★ Often asked: 64 KB, 3 MHz from 6 MHz crystal, ALE demultiplexes AD₀–AD₇, flag positions S Z AC P CY, TRAP highest &amp; non-maskable, vectors 24H/2CH/34H/3CH, opcode fetch 4 T, memory read 3 T.</p>
+</section>
+
+<h2>2.1 Key features</h2>
+<ul><li>8-bit NMOS processor, 40-pin DIP, single <mark class="p">+5 V</mark> supply.</li>
+<li>8-bit data bus, 16-bit address bus → <mark class="p">64 KB</mark> memory; 8-bit I/O address → 256 input + 256 output ports.</li>
+<li>Clock: crystal frequency ÷ 2 → a 6 MHz crystal gives <mark class="p">3 MHz</mark> operation (T = 333 ns). 8085A-2: 5 MHz.</li>
+<li><b>74 instructions</b> (246 opcodes); five hardware interrupts; serial I/O lines SID/SOD; on-chip clock generator.</li></ul>
+
+<h2>2.2 Registers</h2>
+<table class="keep t"><tr><th>Register</th><th>Size</th><th>Job</th></tr>
+<tr><td><b>A</b> (accumulator)</td><td>8</td><td>one operand and the result of most ALU operations; used in IN/OUT</td></tr>
+<tr><td>B, C, D, E, H, L</td><td>8 each</td><td>general purpose; pairs <b>BC, DE, HL</b> for 16-bit data; <b>HL = memory pointer M</b></td></tr>
+<tr><td><b>PC</b> (program counter)</td><td>16</td><td>holds the <mark>address of the next instruction</mark> (byte) to be fetched</td></tr>
+<tr><td><b>SP</b> (stack pointer)</td><td>16</td><td>points to the top of the stack (in RAM); stack grows <b>downward</b></td></tr>
+<tr><td>Flag register</td><td>8 (5 used)</td><td>status of the last ALU result</td></tr>
+<tr><td>W, Z (temporary)</td><td>8 each</td><td>internal use (CALL, XCHG); not available to the programmer</td></tr>
+<tr><td>Instruction register &amp; decoder</td><td>8</td><td>holds and decodes the opcode; not accessible</td></tr></table>
+<p class="rem"><b>Remember:</b> PSW (program status word) = A + flags (16-bit) — used by PUSH PSW / POP PSW.</p>
+
+<h2>2.3 Flag register</h2>
+<div class="fig" data-fig="dp85flag"></div>
+<table class="t"><tr><th>Flag</th><th>Bit</th><th>Set (= 1) when</th></tr>
+<tr><td><b>S</b> sign</td><td>D₇</td><td>bit 7 of result = 1 (negative in 2's complement)</td></tr>
+<tr><td><b>Z</b> zero</td><td>D₆</td><td>result = 0</td></tr>
+<tr><td><b>AC</b> auxiliary carry</td><td>D₄</td><td>carry from bit 3 to bit 4 (used by <b>DAA</b> only; no jump on AC)</td></tr>
+<tr><td><b>P</b> parity</td><td>D₂</td><td>result has an <mark>even</mark> number of 1s</td></tr>
+<tr><td><b>CY</b> carry</td><td>D₀</td><td>carry out of bit 7 (addition) or borrow (subtraction / compare)</td></tr></table>
+<p class="trap"><b>× Trap:</b> D₅, D₃ and D₁ are unused. There is <b>no overflow flag</b> in 8085 (8086 has OF).</p>
+
+<h2>2.4 Pin groups</h2>
+<table class="keep t"><tr><th>Group</th><th>Pins</th></tr>
+<tr><td>Power &amp; clock</td><td>V<sub>CC</sub> (40), V<sub>SS</sub> (20); X₁, X₂ (crystal); CLK OUT</td></tr>
+<tr><td>Address / data</td><td><b>A₈–A₁₅</b> (high address, unidirectional); <b>AD₀–AD₇</b> (multiplexed low address / data)</td></tr>
+<tr><td>Control &amp; status</td><td>ALE, RD̄, WR̄, IO/M̄, S₁, S₀, READY</td></tr>
+<tr><td>Interrupts</td><td>TRAP, RST 7.5, RST 6.5, RST 5.5, INTR (inputs); INTĀ (output)</td></tr>
+<tr><td>DMA</td><td>HOLD (in), HLDA (out)</td></tr>
+<tr><td>Reset</td><td>RESET IN̄ (in), RESET OUT (out)</td></tr>
+<tr><td>Serial</td><td>SID (serial in), SOD (serial out)</td></tr></table>
+
+<h2>2.5 Multiplexed bus and ALE</h2>
+<ul><li>AD₀–AD₇ carry the <b>low-order address in T₁</b> and data in T₂–T₃ (saves 8 pins).</li>
+<li><b>ALE</b> (address latch enable) is high in T₁ → a latch (<b>74LS373</b>) captures A₀–A₇ on ALE's falling edge → separate address and data buses (<b>demultiplexing</b>).</li></ul>
+
+<h2>2.6 Status signals and machine cycles</h2>
+<table class="keep t"><tr><th>Machine cycle</th><th>IO/M̄</th><th>S₁</th><th>S₀</th><th>Control</th><th>T-states</th></tr>
+<tr><td><b>Opcode fetch</b></td><td>0</td><td>1</td><td>1</td><td>RD̄ = 0</td><td><mark>4</mark> (6 for some)</td></tr>
+<tr><td>Memory read</td><td>0</td><td>1</td><td>0</td><td>RD̄ = 0</td><td>3</td></tr>
+<tr><td>Memory write</td><td>0</td><td>0</td><td>1</td><td>WR̄ = 0</td><td>3</td></tr>
+<tr><td>I/O read</td><td>1</td><td>1</td><td>0</td><td>RD̄ = 0</td><td>3</td></tr>
+<tr><td>I/O write</td><td>1</td><td>0</td><td>1</td><td>WR̄ = 0</td><td>3</td></tr>
+<tr><td>Interrupt acknowledge</td><td>1</td><td>1</td><td>1</td><td>INTĀ = 0</td><td>6 / 3</td></tr>
+<tr><td>Halt</td><td>Z</td><td>0</td><td>0</td><td>RD̄ = WR̄ = Z</td><td>—</td></tr>
+<tr><td>Hold / reset</td><td>Z</td><td>X</td><td>X</td><td>tri-stated</td><td>—</td></tr></table>
+<ul><li>Control signals generated from these: MEMR̄ = RD̄ + IO/M̄ … in practice MEMR̄ = (IO/M̄ = 0) AND RD̄, IOR̄ = (IO/M̄ = 1) AND RD̄, etc. — made with gates or a 74LS138.</li></ul>
+
+<h2>2.7 Opcode-fetch timing</h2>
+<div class="fig" data-fig="dp85timing"></div>
+<ul><li><b>T₁</b>: PC on the address bus (A₈–A₁₅ and AD₀–AD₇), ALE high, status set. <b>T₂</b>: RD̄ low, PC incremented, memory puts opcode on the data bus. <b>T₃</b>: opcode read into the instruction register, RD̄ high. <b>T₄</b>: opcode decoded.</li>
+<li>If memory is slow, READY is pulled low → the CPU inserts <b>wait states</b> (T<sub>W</sub>) between T₂ and T₃.</li></ul>
+
+<h2>2.8 Interrupts</h2>
+<div class="fig" data-fig="dp85int"></div>
+<table class="keep t"><tr><th>Interrupt</th><th>Priority</th><th>Vector</th><th>Trigger</th><th>Maskable?</th></tr>
+<tr><td><b>TRAP</b> (RST 4.5)</td><td><mark>1 (highest)</mark></td><td><mark class="p">0024H</mark></td><td>edge <b>and</b> level</td><td><b>non-maskable</b></td></tr>
+<tr><td>RST 7.5</td><td>2</td><td>003CH</td><td>rising edge (latched)</td><td>yes (SIM, EI/DI)</td></tr>
+<tr><td>RST 6.5</td><td>3</td><td>0034H</td><td>level (high)</td><td>yes</td></tr>
+<tr><td>RST 5.5</td><td>4</td><td>002CH</td><td>level (high)</td><td>yes</td></tr>
+<tr><td><b>INTR</b></td><td>5 (lowest)</td><td>supplied by device (<b>non-vectored</b>)</td><td>level</td><td>yes (EI/DI only)</td></tr></table>
+<div class="box f"><b class="tag">Formula · vector addresses</b><div class="eq">RST n (software) → vector = <b>8 × n</b> (hex): RST 0 = 0000H … RST 7 = 0038H</div><div class="eq">RST 5.5 = 5.5 × 8 = 44 = 2CH · RST 6.5 = 52 = 34H · RST 7.5 = 60 = 3CH · TRAP = 4.5 × 8 = 36 = 24H</div></div>
+<ul><li><b>Vectored</b>: CPU jumps to a fixed address. <b>INTR</b>: CPU sends INTĀ; device places an RST n or CALL opcode on the data bus.</li>
+<li>EI enables / DI disables all maskable interrupts (not TRAP). An interrupt automatically disables further interrupts (re-enable with EI before RET).</li>
+<li>Software interrupts: RST 0–RST 7 (one-byte CALLs). RESET IN clears the PC to <mark class="p">0000H</mark> and disables interrupts.</li></ul>
+
+<h2>2.9 SIM and RIM</h2>
+<div class="fig" data-fig="dpsimrim"></div>
+<ul><li><b>SIM</b> (set interrupt mask) uses A: D₀–D₂ masks for 5.5/6.5/7.5 (1 = masked), D₃ <b>MSE</b> mask-set enable, D₄ resets the RST 7.5 flip-flop, D₆ SDE serial-data enable, D₇ SOD bit.</li>
+<li><b>RIM</b> (read interrupt mask) loads A: D₀–D₂ current masks, D₃ IE flag, D₄–D₆ pending 5.5/6.5/7.5, D₇ SID bit.</li></ul>
+
+<h2>2.10 Serial I/O, HOLD, READY, RESET</h2>
+<ul><li><b>SID / SOD</b>: one-bit serial input / output by software, read with RIM (D₇) and sent with SIM (D₇ with D₆ = 1).</li>
+<li><b>HOLD / HLDA</b>: a DMA controller requests the buses with HOLD; the CPU finishes the current machine cycle, tri-states its buses and answers HLDA.</li>
+<li><b>READY</b>: low → wait states for slow memory / I/O.</li>
+<li><b>RESET IN̄</b>: PC = 0000H, interrupts disabled, HLDA reset, buses tri-stated during reset. RESET OUT resets peripherals.</li></ul>
+
+<!-- ============================== CHAPTER 3 ============================== -->
+<section class="chap" data-head="3 · 8085 Instructions &amp; Programming">
+  <div class="cn">3</div><h1>8085 Instructions &amp; Programming</h1>
+  <p class="lead">Addressing modes, the five instruction groups, which flags change, T-states, the stack, and the classic programs and delay loops that become numerical questions.</p>
+  <div class="fig" data-fig="dpstack"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Instruction format &amp; size</li><li>Addressing modes</li><li>Data transfer group</li><li>Arithmetic group</li><li>Logical &amp; rotate group</li><li>Branch group</li><li>Machine-control group</li><li>Flags affected</li><li>T-state table</li><li>Stack &amp; subroutines</li><li>Delay loops</li><li>Classic programs</li></ol></div>
+  <p class="wt">★ Often asked: addressing mode of MVI / LDA / MOV A,M / LDAX, INR/DCR affect all flags except CY, INX/DCX affect none, CMP sets CY if A &lt; operand, PUSH decrements SP by 2, CALL 18 T, delay = count × 14 T.</p>
+</section>
+
+<h2>3.1 Instruction format and size</h2>
+<table class="t"><tr><th>Size</th><th>Example</th><th>Bytes</th></tr>
+<tr><td>One-byte</td><td>MOV A, B · ADD C · RLC · CMA · PUSH B</td><td>opcode only</td></tr>
+<tr><td>Two-byte</td><td>MVI A, 32H · ADI 05H · IN 01H · OUT 02H</td><td>opcode + 8-bit data / port</td></tr>
+<tr><td>Three-byte</td><td>LXI H, 2050H · LDA 2000H · JMP 2050H · CALL 3000H</td><td>opcode + 16-bit address/data (low byte first)</td></tr></table>
+
+<h2>3.2 Addressing modes</h2>
+<table class="keep t"><tr><th>Mode</th><th>Operand is…</th><th>Examples</th></tr>
+<tr><td><b>Immediate</b></td><td>in the instruction itself</td><td>MVI B, 45H · LXI H, 2050H · ADI 10H · CPI</td></tr>
+<tr><td><b>Register</b></td><td>in a register</td><td>MOV A, B · ADD C · INR D</td></tr>
+<tr><td><b>Direct</b></td><td>at the 16-bit address given in the instruction</td><td>LDA 2000H · STA · LHLD · SHLD · IN/OUT port</td></tr>
+<tr><td><b>Register indirect</b></td><td>at the address held in a register pair</td><td>MOV A, M · LDAX B · STAX D · ADD M</td></tr>
+<tr><td><b>Implied / implicit</b></td><td>understood (usually A)</td><td>CMA · RLC · DAA · STC · XCHG</td></tr></table>
+
+<h2>3.3 Data transfer group (no flags changed)</h2>
+<ul><li>MOV Rd, Rs · MOV R, M · MOV M, R · MVI R, data · MVI M, data</li>
+<li>LXI Rp, 16-bit · LDA addr / STA addr · LHLD addr (L ← [addr], H ← [addr + 1]) / SHLD</li>
+<li>LDAX B/D, STAX B/D (only BC, DE) · XCHG (HL ↔ DE) · SPHL · XTHL (HL ↔ top of stack) · PCHL (PC ← HL)</li>
+<li>IN port (A ← port) · OUT port (port ← A) · PUSH Rp / POP Rp</li></ul>
+
+<h2>3.4 Arithmetic group</h2>
+<table class="t"><tr><th>Instruction</th><th>Operation</th></tr>
+<tr><td>ADD R/M, ADI data</td><td>A ← A + operand</td></tr>
+<tr><td>ADC R/M, ACI</td><td>A ← A + operand + CY</td></tr>
+<tr><td>SUB R/M, SUI</td><td>A ← A − operand (2's complement add; CY = borrow)</td></tr>
+<tr><td>SBB R/M, SBI</td><td>A ← A − operand − CY</td></tr>
+<tr><td>INR R/M, DCR R/M</td><td>± 1 — <mark>all flags except CY</mark></td></tr>
+<tr><td>INX Rp, DCX Rp</td><td>16-bit ± 1 — <mark>no flags</mark></td></tr>
+<tr><td>DAD Rp</td><td>HL ← HL + Rp — <mark>only CY</mark></td></tr>
+<tr><td>DAA</td><td>decimal adjust A after BCD addition (uses AC, CY)</td></tr></table>
+<p class="trap"><b>× Trap:</b> 8085 has <b>no MUL or DIV</b> instruction — multiply by repeated addition (or shift-and-add), divide by repeated subtraction.</p>
+
+<h2>3.5 Logical and rotate group</h2>
+<table class="t"><tr><th>Instruction</th><th>Effect on flags</th></tr>
+<tr><td>ANA R/M, ANI</td><td>S, Z, P per result; <mark>CY = 0, AC = 1</mark></td></tr>
+<tr><td>ORA, ORI · XRA, XRI</td><td>S, Z, P per result; CY = 0, AC = 0</td></tr>
+<tr><td>CMP R/M, CPI</td><td>A − operand, A unchanged: <b>A &lt; op → CY = 1</b>; <b>A = op → Z = 1</b>; A &gt; op → CY = 0, Z = 0</td></tr>
+<tr><td>CMA</td><td>complement A — no flags</td></tr>
+<tr><td>CMC / STC</td><td>complement / set CY</td></tr>
+<tr><td>RLC, RRC, RAL, RAR</td><td>only CY changes</td></tr></table>
+<div class="fig" data-fig="dprotate"></div>
+<ul><li><b>RLC</b>: rotate left, D₇ → D₀ and CY. <b>RAL</b>: rotate left <b>through</b> carry (D₇ → CY → D₀). RRC/RAR similar to the right. RLC = ×2 if no carry out.</li>
+<li>XRA A clears A and CY (Z = 1) — the shortest way to clear A. ORA A / ANA A leave A unchanged but update flags and clear CY.</li></ul>
+
+<h2>3.6 Branch group</h2>
+<table class="t"><tr><th>Type</th><th>Instructions</th></tr>
+<tr><td>Jump</td><td>JMP · JC/JNC · JZ/JNZ · JP/JM (sign) · JPE/JPO (parity)</td></tr>
+<tr><td>Call</td><td>CALL · CC/CNC · CZ/CNZ · CP/CM · CPE/CPO</td></tr>
+<tr><td>Return</td><td>RET · RC/RNC · RZ/RNZ · RP/RM · RPE/RPO</td></tr>
+<tr><td>Restart</td><td>RST 0 – RST 7 (one-byte call to 8n)</td></tr>
+<tr><td>PCHL</td><td>jump to address in HL</td></tr></table>
+
+<h2>3.7 Machine-control group</h2>
+<ul><li>NOP · HLT (stops until reset/interrupt) · EI · DI · SIM · RIM.</li></ul>
+
+<h2>3.8 T-states to remember</h2>
+<table class="keep t"><tr><th>Instruction</th><th>Bytes</th><th>M-cycles</th><th>T-states</th></tr>
+<tr><td>MOV R, R · ADD R · INR R · DCR R · CMA · RLC · NOP</td><td>1</td><td>1</td><td><mark class="p">4</mark></td></tr>
+<tr><td>MOV R, M · MOV M, R · ADD M · LDAX</td><td>1</td><td>2</td><td>7</td></tr>
+<tr><td>MVI R, data</td><td>2</td><td>2</td><td>7</td></tr>
+<tr><td>MVI M, data · INR M · DCR M</td><td>2 / 1</td><td>3</td><td>10</td></tr>
+<tr><td>INX · DCX · SPHL · PCHL</td><td>1</td><td>1</td><td>6</td></tr>
+<tr><td>LXI · JMP · DAD · IN · OUT · POP · RET</td><td>3 / 1 / 2</td><td>3</td><td>10</td></tr>
+<tr><td>PUSH · RST</td><td>1</td><td>3</td><td>12</td></tr>
+<tr><td>LDA · STA</td><td>3</td><td>4</td><td>13</td></tr>
+<tr><td>LHLD · SHLD · XTHL</td><td>3 / 1</td><td>5</td><td>16</td></tr>
+<tr><td><b>CALL</b></td><td>3</td><td>5</td><td><mark class="p">18</mark></td></tr>
+<tr><td>Jcond (not taken / taken)</td><td>3</td><td>2 / 3</td><td>7 / 10</td></tr>
+<tr><td>Ccond</td><td>3</td><td>2 / 5</td><td>9 / 18</td></tr>
+<tr><td>Rcond</td><td>1</td><td>1 / 3</td><td>6 / 12</td></tr>
+<tr><td>HLT</td><td>1</td><td>—</td><td>5</td></tr></table>
+
+<h2>3.9 Stack and subroutines</h2>
+<ul><li>Stack = LIFO area in RAM; SP initialised with LXI SP, addr (usually top of RAM). <b>Grows downward</b>.</li>
+<li><b>PUSH Rp</b>: SP ← SP − 1, [SP] ← high byte; SP ← SP − 1, [SP] ← low byte → SP decreases by <mark class="p">2</mark>. POP: reverse, SP + 2.</li>
+<li><b>CALL addr</b>: pushes the return address (PC of the next instruction) and loads PC ← addr. <b>RET</b>: pops PC.</li>
+<li>Nested subroutines possible; registers are saved with PUSH at the start and POP in reverse order at the end.</li></ul>
+
+<h2>3.10 Delay loops</h2>
+<div class="box f"><b class="tag">Formula · single register loop</b><div class="eq">MVI C, N (7 T) → LOOP: DCR C (4 T) → JNZ LOOP (10 T taken, 7 T last)</div><div class="eq"><b>T<sub>total</sub> = 7 + 14N − 3</b> &nbsp;·&nbsp; delay = T<sub>total</sub> × (1/f<sub>clk</sub>)</div><div class="eq">register-pair loop: LXI D, N (10) · LOOP: DCX D (6) · MOV A, D (4) · ORA E (4) · JNZ (10/7) → T = 10 + 24N − 3</div><div class="eq">nested: T ≈ N₁ × (inner-loop T) for the outer loop count N₁</div></div>
+<p class="tip"><b>Exam tip:</b> at 3 MHz one T-state = 0.333 µs; an instruction of 7 T takes 2.33 µs. DCX does not set Z — that is why the register-pair loop uses MOV A, D; ORA E.</p>
+
+<h2>3.11 Classic programs (logic only)</h2>
+<div class="box der"><b class="tag">Method · common program patterns</b><ol><li><b>Add two 8-bit numbers with carry</b>: LDA / MOV B / LDA / ADD B / MVI C, 00 / JNC skip / INR C / STA result.</li><li><b>Block move</b>: HL = source, DE = destination, C = count; loop MOV A, M · STAX D · INX H · INX D · DCR C · JNZ.</li><li><b>Largest in an array</b>: A = first; loop CMP M; JNC skip; MOV A, M; skip: INX H; DCR C; JNZ.</li><li><b>Multiply</b>: repeated addition of the multiplicand, count = multiplier (result in a register pair with DAD).</li><li><b>Divide</b>: repeated subtraction; count the subtractions until CY = 1.</li><li><b>Count 1s</b>: rotate (RAL/RAR) 8 times, test CY each time.</li><li><b>Ascending sort</b>: bubble sort — compare adjacent pairs, swap if larger, repeat N − 1 passes.</li></ol><div class="res">Every program ends with HLT (or RST 1 on trainer kits).</div></div>
+
+<!-- ============================== CHAPTER 4 ============================== -->
+<section class="chap" data-head="4 · 8086 Architecture">
+  <div class="cn">4</div><h1>8086 Architecture</h1>
+  <p class="lead">The 16-bit processor: two independent units (BIU and EU) that pipeline, memory segmentation for 1 MB, nine flags, minimum and maximum modes, and 256 interrupt types.</p>
+  <div class="fig" data-fig="dp86arch"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Key features</li><li>BIU &amp; EU, instruction queue</li><li>Registers</li><li>Segmentation &amp; physical address</li><li>Flag register</li><li>Memory banks, BHE, A₀</li><li>Minimum &amp; maximum mode</li><li>Support chips</li><li>Bus cycle</li><li>Interrupts &amp; IVT</li><li>8086 vs 8088 vs 8085</li></ol></div>
+  <p class="wt">★ Often asked: 20 address lines (1 MB), 6-byte queue in BIU, PA = segment × 10H + offset, 9 flags (6 status + 3 control), DF for strings, MN/MX̄ pin, IVT 00000–003FFH, type n at 4n.</p>
+</section>
+
+<h2>4.1 Key features</h2>
+<ul><li>16-bit HMOS processor, 40-pin DIP, +5 V; clock 5 MHz (8086), 8 MHz (8086-2), 10 MHz (8086-1); clock from <b>8284</b> generator.</li>
+<li>16-bit data bus, <mark class="p">20-bit address</mark> bus → <mark class="p">1 MB</mark> memory; 16-bit I/O address → 64 K ports.</li>
+<li>AD₀–AD₁₅ multiplexed; A₁₆–A₁₉ multiplexed with status S₃–S₆.</li>
+<li>Pipelining via instruction queue; segmented memory; hardware multiply/divide; string instructions; 256 interrupt types; supports a coprocessor (8087).</li></ul>
+
+<h2>4.2 BIU and EU</h2>
+<table class="keep t"><tr><th>Bus Interface Unit (BIU)</th><th>Execution Unit (EU)</th></tr>
+<tr><td>fetches instructions, reads/writes operands — <mark>all bus activity</mark></td><td>decodes and executes instructions</td></tr>
+<tr><td>segment registers CS, DS, SS, ES; IP; address adder (Σ) that forms the 20-bit address</td><td>ALU, general registers AX BX CX DX, pointer &amp; index registers SP BP SI DI, flag register</td></tr>
+<tr><td><b>6-byte instruction queue</b> (FIFO) — prefetches while EU executes (pipelining)</td><td>takes instructions from the front of the queue; no direct bus connection</td></tr></table>
+<ul><li>Queue is flushed (refilled) after a jump/call — prefetched bytes become useless.</li>
+<li>BIU fetches when 2 or more bytes of the queue are empty.</li></ul>
+
+<h2>4.3 Registers</h2>
+<table class="keep t"><tr><th>Register</th><th>Special job</th></tr>
+<tr><td><b>AX</b> (AH, AL) accumulator</td><td>MUL/DIV, IN/OUT, string &amp; BCD ops</td></tr>
+<tr><td><b>BX</b> (BH, BL) base</td><td>base address (memory pointer, with DS)</td></tr>
+<tr><td><b>CX</b> (CH, CL) count</td><td>LOOP and REP count; CL = shift/rotate count</td></tr>
+<tr><td><b>DX</b> (DH, DL) data</td><td>high word in MUL/DIV (DX:AX); port address in IN/OUT with DX</td></tr>
+<tr><td><b>SP</b> stack pointer, <b>BP</b> base pointer</td><td>offsets in the stack segment (SS)</td></tr>
+<tr><td><b>SI</b> source index, <b>DI</b> destination index</td><td>string source (DS:SI) and destination (ES:DI)</td></tr>
+<tr><td><b>CS, DS, SS, ES</b></td><td>segment bases: code, data, stack, extra</td></tr>
+<tr><td><b>IP</b> instruction pointer</td><td>offset of the next instruction in CS</td></tr></table>
+
+<h2>4.4 Segmentation and physical address</h2>
+<div class="fig" data-fig="dpseg"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>Physical address = Segment × 10H + Offset</b> (shift segment left 4 bits and add)</div><div class="eq">Logical address = Segment : Offset &nbsp;·&nbsp; segment size max <mark class="p">64 KB</mark> &nbsp;·&nbsp; segment starts on a 16-byte paragraph boundary</div><div class="eq">example pattern: CS = 2000H, IP = 0100H → PA = 20000H + 0100H = 20100H</div></div>
+<table class="t"><tr><th>Default segment</th><th>Offset from</th></tr>
+<tr><td>CS</td><td>IP (instructions)</td></tr>
+<tr><td>SS</td><td>SP, BP (stack)</td></tr>
+<tr><td>DS</td><td>BX, SI, DI, direct addresses (data)</td></tr>
+<tr><td>ES</td><td>DI in string instructions</td></tr></table>
+<ul><li>Advantages: 20-bit addresses from 16-bit registers; <b>relocatable</b> programs (change only the segment register); separate code/data/stack areas; segments can overlap. Segment override prefix (e.g. ES:[BX]) changes the default.</li></ul>
+
+<h2>4.5 Flag register (16-bit, 9 flags used)</h2>
+<div class="fig" data-fig="dp86flag"></div>
+<table class="t"><tr><th>Status flags (6)</th><th>Control flags (3)</th></tr>
+<tr><td>CF carry (D₀), PF parity (D₂), AF auxiliary (D₄), ZF zero (D₆), SF sign (D₇), <b>OF overflow</b> (D₁₁)</td><td><b>TF</b> trap (D₈) — single-step; <b>IF</b> interrupt enable (D₉); <b>DF</b> direction (D₁₀) — 0: strings auto-increment, 1: auto-decrement (CLD / STD)</td></tr></table>
+<p class="rem"><b>Remember:</b> OF = 1 when a signed result is out of range (e.g. adding two positives gives a negative): OF = carry into MSB ⊕ carry out of MSB.</p>
+
+<h2>4.6 Memory banks, BHE and A₀</h2>
+<table class="t"><tr><th>BHĒ</th><th>A₀</th><th>Transfer</th></tr>
+<tr><td>0</td><td>0</td><td>whole word (both banks) — even (aligned) address</td></tr>
+<tr><td>0</td><td>1</td><td>upper byte (odd bank, D₈–D₁₅)</td></tr>
+<tr><td>1</td><td>0</td><td>lower byte (even bank, D₀–D₇)</td></tr>
+<tr><td>1</td><td>1</td><td>none</td></tr></table>
+<ul><li>1 MB = two 512 KB banks: <b>even</b> bank (A₀ = 0) and <b>odd</b> bank (BHĒ = 0). A word at an <mark>odd address needs two bus cycles</mark> (misaligned).</li></ul>
+
+<h2>4.7 Minimum and maximum mode</h2>
+<table class="keep t"><tr><th>Point</th><th>Minimum mode (MN/MX̄ = 1, +5 V)</th><th>Maximum mode (MN/MX̄ = 0, ground)</th></tr>
+<tr><td>System</td><td>single processor</td><td>multiprocessor / coprocessor (8087, 8089)</td></tr>
+<tr><td>Control signals</td><td>generated by 8086 itself</td><td>generated by <mark>8288 bus controller</mark> from S₀–S₂</td></tr>
+<tr><td>Pins 24–31</td><td>INTĀ, ALE, DEN̄, DT/R̄, M/IŌ, WR̄, HLDA, HOLD</td><td>QS₁, QS₀, S₀, S₁, S₂, LOCK̄, RQ̄/GT̄₁, RQ̄/GT̄₀</td></tr>
+<tr><td>Bus request</td><td>HOLD / HLDA</td><td>RQ̄/GT̄ (request/grant) lines; 8289 bus arbiter</td></tr></table>
+<ul><li>QS₀, QS₁ tell the coprocessor the queue status. LOCK̄ (from the LOCK prefix) stops other masters taking the bus.</li></ul>
+
+<h2>4.8 Support chips</h2>
+<table class="t"><tr><th>Chip</th><th>Job</th></tr>
+<tr><td>8284</td><td>clock generator (crystal ÷ 3, 33 % duty), READY and RESET synchronisation</td></tr>
+<tr><td>8282 / 74LS373</td><td>address latch (with ALE)</td></tr>
+<tr><td>8286 / 74LS245</td><td>bidirectional data transceiver (DT/R̄ = direction, DEN̄ = enable)</td></tr>
+<tr><td>8288</td><td>bus controller (max mode)</td></tr>
+<tr><td>8259</td><td>programmable interrupt controller</td></tr>
+<tr><td>8087</td><td>numeric (floating-point) coprocessor</td></tr></table>
+
+<h2>4.9 Bus cycle</h2>
+<ul><li>A bus cycle has <b>4 T-states</b> (T₁–T₄): T₁ address + ALE; T₂ status, RD̄/WR̄ low; T₃ data; T₄ end. READY low inserts T<sub>W</sub> between T₃ and T₄. Idle states T<sub>I</sub> when the queue is full and EU is busy.</li></ul>
+
+<h2>4.10 Interrupts and the vector table</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">256 interrupt types (0 – 255) · IVT at <b>00000H – 003FFH</b> (1 KB) · 4 bytes per type (IP then CS)</div><div class="eq">vector address of type n = <b>4 × n</b> (e.g. type 2 → 00008H)</div></div>
+<table class="t"><tr><th>Type</th><th>Interrupt</th></tr>
+<tr><td>0</td><td>divide error (quotient too big / ÷ 0)</td></tr>
+<tr><td>1</td><td>single step (TF = 1)</td></tr>
+<tr><td>2</td><td><b>NMI</b> (non-maskable, edge-triggered)</td></tr>
+<tr><td>3</td><td>breakpoint (INT 3, one-byte)</td></tr>
+<tr><td>4</td><td>overflow (INTO when OF = 1)</td></tr>
+<tr><td>5 – 31</td><td>reserved by Intel</td></tr>
+<tr><td>32 – 255</td><td>user (INT n, or INTR via 8259)</td></tr></table>
+<ul><li>On an interrupt the 8086 pushes <b>flags, CS, IP</b>, clears IF and TF, loads CS:IP from the IVT. <b>IRET</b> pops them back.</li>
+<li>Priority: divide error/INT n/INTO (internal) &gt; NMI &gt; INTR &gt; single-step. INTR is maskable by IF (CLI/STI); two INTĀ pulses, type number read in the second.</li></ul>
+
+<h2>4.11 8085 vs 8086 vs 8088</h2>
+<table class="keep t"><tr><th>Point</th><th>8085</th><th>8086</th><th>8088</th></tr>
+<tr><td>Data bus</td><td>8</td><td>16</td><td>8 external (16 internal)</td></tr>
+<tr><td>Address bus / memory</td><td>16 / 64 KB</td><td>20 / 1 MB</td><td>20 / 1 MB</td></tr>
+<tr><td>Queue</td><td>none</td><td><mark>6 bytes</mark></td><td>4 bytes</td></tr>
+<tr><td>Flags</td><td>5</td><td>9</td><td>9</td></tr>
+<tr><td>MUL/DIV</td><td>no</td><td>yes</td><td>yes</td></tr>
+<tr><td>Memory</td><td>linear</td><td>segmented</td><td>segmented</td></tr>
+<tr><td>Interrupts</td><td>5 hardware</td><td>256 types</td><td>256 types</td></tr>
+<tr><td>Extra pin</td><td>—</td><td>BHĒ</td><td>SS₀ instead of BHĒ</td></tr></table>
+
+<!-- ============================== CHAPTER 5 ============================== -->
+<section class="chap" data-head="5 · 8086 Instructions &amp; Programming">
+  <div class="cn">5</div><h1>8086 Instructions &amp; Programming</h1>
+  <p class="lead">The addressing modes, the instruction groups with their implied registers, string instructions with REP, and the assembler directives that every program uses.</p>
+  <div class="fig" data-fig="dpstring"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Addressing modes</li><li>Data transfer</li><li>Arithmetic</li><li>Logical, shift &amp; rotate</li><li>String instructions</li><li>Program transfer</li><li>Processor control</li><li>Assembler directives</li><li>Program structure &amp; DOS calls</li><li>Macros vs procedures</li></ol></div>
+  <p class="wt">★ Often asked: MOV AX,[BX+SI+05] = based-indexed with displacement, MUL BL → AX, DIV BL → AL quotient / AH remainder, REP uses CX, MOVSB copies DS:SI → ES:DI, LOOP decrements CX, ASSUME/EQU/DB/DW.</p>
+</section>
+
+<h2>5.1 Addressing modes</h2>
+<table class="keep t"><tr><th>Mode</th><th>Example</th><th>Effective address (EA)</th></tr>
+<tr><td>Immediate</td><td>MOV AX, 1234H</td><td>— (data in instruction)</td></tr>
+<tr><td>Register</td><td>MOV AX, BX</td><td>— (register)</td></tr>
+<tr><td>Direct</td><td>MOV AX, [5000H]</td><td>EA = 5000H (DS)</td></tr>
+<tr><td>Register indirect</td><td>MOV AX, [BX]</td><td>EA = BX / SI / DI</td></tr>
+<tr><td>Based</td><td>MOV AX, [BX + 08H]</td><td>EA = BX or BP + disp</td></tr>
+<tr><td>Indexed</td><td>MOV AX, [SI + 10H]</td><td>EA = SI or DI + disp</td></tr>
+<tr><td>Based indexed</td><td>MOV AX, [BX + SI]</td><td>EA = base + index</td></tr>
+<tr><td>Based indexed + displacement</td><td>MOV AX, [BX + SI + 05H]</td><td>EA = base + index + disp</td></tr>
+<tr><td>String</td><td>MOVSB</td><td>DS:SI → ES:DI</td></tr>
+<tr><td>I/O direct / indirect</td><td>IN AL, 80H · IN AL, DX</td><td>8-bit port / DX port</td></tr>
+<tr><td>Relative</td><td>JNZ LABEL</td><td>IP + 8/16-bit displacement</td></tr>
+<tr><td>Implied</td><td>CLC, STD</td><td>—</td></tr></table>
+<p class="trap"><b>× Trap:</b> any mode using <b>BP</b> takes SS as the default segment; BX/SI/DI take DS. Memory-to-memory MOV is <b>not</b> allowed (except MOVS); you cannot MOV an immediate into a segment register.</p>
+
+<h2>5.2 Data transfer</h2>
+<ul><li>MOV · PUSH / POP (word only) · PUSHF / POPF · XCHG · XLAT (AL ← [BX + AL] — table look-up) · LEA (load effective address) · LDS / LES (pointer + segment) · LAHF / SAHF · IN / OUT.</li></ul>
+
+<h2>5.3 Arithmetic</h2>
+<table class="t"><tr><th>Instruction</th><th>Action</th></tr>
+<tr><td>ADD, ADC, SUB, SBB, INC, DEC, NEG, CMP</td><td>as usual; INC/DEC do not change CF; NEG = 2's complement</td></tr>
+<tr><td><b>MUL</b> src (unsigned), IMUL (signed)</td><td>byte: <b>AX ← AL × src</b> · word: <b>DX:AX ← AX × src</b></td></tr>
+<tr><td><b>DIV</b> src, IDIV</td><td>byte: AX ÷ src → <b>AL = quotient, AH = remainder</b> · word: DX:AX ÷ src → AX = quotient, DX = remainder; overflow → type 0</td></tr>
+<tr><td>CBW, CWD</td><td>sign-extend AL → AX, AX → DX:AX</td></tr>
+<tr><td>DAA, DAS</td><td>packed BCD adjust after add / subtract</td></tr>
+<tr><td>AAA, AAS, AAM, AAD</td><td>unpacked BCD (ASCII) adjust; AAD is used <b>before</b> division</td></tr></table>
+
+<h2>5.4 Logical, shift and rotate</h2>
+<ul><li>AND, OR, XOR, NOT, <b>TEST</b> (AND without storing — only flags).</li>
+<li>Count = 1 or CL. <b>SHL = SAL</b> (×2), <b>SHR</b> (logical ÷2, 0 into MSB), <b>SAR</b> (arithmetic ÷2, sign kept), ROL, ROR, RCL, RCR (through carry).</li></ul>
+
+<h2>5.5 String instructions</h2>
+<table class="keep t"><tr><th>Instruction</th><th>Action (then SI/DI ± 1 or 2 by DF)</th></tr>
+<tr><td>MOVSB / MOVSW</td><td>[ES:DI] ← [DS:SI]</td></tr>
+<tr><td>CMPSB / CMPSW</td><td>compare [DS:SI] with [ES:DI]</td></tr>
+<tr><td>SCASB / SCASW</td><td>compare AL/AX with [ES:DI] (search)</td></tr>
+<tr><td>LODSB / LODSW</td><td>AL/AX ← [DS:SI]</td></tr>
+<tr><td>STOSB / STOSW</td><td>[ES:DI] ← AL/AX (fill)</td></tr></table>
+<ul><li>Prefixes: <b>REP</b> (repeat CX times), <b>REPE/REPZ</b> (while equal and CX ≠ 0), <b>REPNE/REPNZ</b> (while not equal). CX decremented each time.</li>
+<li>DF = 0 (CLD) → auto-increment; DF = 1 (STD) → auto-decrement.</li></ul>
+
+<h2>5.6 Program transfer</h2>
+<ul><li><b>JMP</b>: short (±127, 2 bytes), near (same segment, IP changes), far (CS and IP change).</li>
+<li>Conditional jumps (all short, −128 to +127): JZ/JE, JNZ/JNE, JC/JB/JNAE, JNC/JAE, JA (unsigned above), JG (signed greater), JL, JLE, JS, JO, JP/JPE, JCXZ.</li>
+<li><b>LOOP</b> label: CX ← CX − 1, jump if CX ≠ 0. LOOPE/LOOPZ, LOOPNE/LOOPNZ. JCXZ: jump if CX = 0.</li>
+<li>CALL near (pushes IP) / far (pushes CS, IP); RET / RETF; INT n; INTO; IRET.</li></ul>
+<p class="rem"><b>Remember:</b> unsigned compare words are <b>above / below</b> (JA, JB); signed compare words are <b>greater / less</b> (JG, JL).</p>
+
+<h2>5.7 Processor control</h2>
+<ul><li>CLC, STC, CMC (carry) · CLD, STD (direction) · CLI, STI (interrupt) · HLT · WAIT (waits for TEST̄ low) · LOCK (prefix) · ESC (pass to coprocessor) · NOP.</li></ul>
+
+<h2>5.8 Assembler directives (pseudo-ops)</h2>
+<table class="keep t"><tr><th>Directive</th><th>Meaning</th></tr>
+<tr><td>DB, DW, DD, DQ, DT</td><td>define byte (1), word (2), double word (4), quad word (8), ten bytes (10)</td></tr>
+<tr><td>EQU</td><td>give a name to a constant (no memory)</td></tr>
+<tr><td>ASSUME</td><td>tells the assembler which segment register holds which segment</td></tr>
+<tr><td>SEGMENT … ENDS</td><td>start / end of a segment</td></tr>
+<tr><td>PROC … ENDP</td><td>start / end of a procedure (NEAR / FAR)</td></tr>
+<tr><td>ORG</td><td>set the location counter (origin)</td></tr>
+<tr><td>END</td><td>end of the program</td></tr>
+<tr><td>OFFSET, SEG, PTR</td><td>offset / segment of a label; type override (BYTE PTR, WORD PTR)</td></tr>
+<tr><td>DUP</td><td>repeat (e.g. 10 DUP(0))</td></tr>
+<tr><td>EVEN, ALIGN</td><td>align the next item to an even address</td></tr>
+<tr><td>MACRO … ENDM</td><td>define a macro</td></tr>
+<tr><td>PUBLIC, EXTRN</td><td>share labels between modules (linker)</td></tr></table>
+<p class="rem"><b>Remember:</b> directives give instructions to the <b>assembler</b>; they produce no machine code. Steps: edit (.ASM) → assemble (.OBJ) → link (.EXE) → debug.</p>
+
+<h2>5.9 Program structure and DOS calls</h2>
+<ul><li>Typical start: MOV AX, DATA · MOV DS, AX (DS cannot be loaded directly with immediate data).</li>
+<li>DOS services via <b>INT 21H</b> with AH = function: 01H read key, 02H display char, 09H display string ($-terminated), 4CH terminate program. BIOS video INT 10H.</li></ul>
+
+<h2>5.10 Macros vs procedures</h2>
+<table class="t"><tr><th>Macro</th><th>Procedure</th></tr>
+<tr><td>code is <b>expanded</b> at every call (more memory)</td><td>one copy, CALL/RET (less memory)</td></tr>
+<tr><td>faster (no CALL/RET overhead)</td><td>slower (stack operations)</td></tr>
+<tr><td>parameters passed in the call line</td><td>parameters via registers, memory or stack</td></tr></table>
+
+<!-- ============================== CHAPTER 6 ============================== -->
+<section class="chap" data-head="6 · 8051 Architecture">
+  <div class="cn">6</div><h1>8051 Microcontroller Architecture</h1>
+  <p class="lead">A whole computer on one chip: 4 KB ROM, 128 B RAM, four ports, two timers, a serial port and five interrupts. Memory map, SFRs, port pins and the control registers.</p>
+  <div class="fig" data-fig="dp51arch"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Key features</li><li>Pins</li><li>Ports &amp; alternate functions</li><li>Memory organisation</li><li>Internal RAM map</li><li>Special function registers</li><li>PSW</li><li>Clock &amp; machine cycle</li><li>Timers / counters</li><li>Serial port</li><li>Interrupts</li><li>Power modes &amp; 8051 family</li></ol></div>
+  <p class="wt">★ Often asked: 4 KB ROM / 128 B RAM, 2 × 16-bit timers, 5 interrupts, 4 register banks by RS1 RS0 in PSW, P0 needs pull-ups, 12 clocks per machine cycle, SP resets to 07H, vector addresses 0003H…0023H, TMOD/TCON/SCON bits.</p>
+</section>
+
+<h2>6.1 Key features</h2>
+<ul><li>8-bit CPU (8-bit data bus, ALU and accumulator), 40-pin DIP, HMOS / CMOS (80C51), Intel 1980.</li>
+<li>On-chip: <mark class="p">4 KB ROM</mark> (8751: EPROM; 8031: none), <mark class="p">128 bytes RAM</mark>, <b>32 I/O lines</b> (4 ports × 8), <b>two 16-bit timers</b>/counters, one full-duplex <b>UART</b>, <b>5 interrupt sources</b> (2 external, 2 timer, 1 serial) with 2 priority levels, Boolean (bit) processor.</li>
+<li>External memory: <b>64 KB program</b> + <b>64 KB data</b> (Harvard). 16-bit PC and DPTR.</li>
+<li>111 instructions; 12 MHz typical crystal (11.0592 MHz for standard baud rates).</li></ul>
+
+<h2>6.2 Pins</h2>
+<table class="keep t"><tr><th>Pin</th><th>Function</th></tr>
+<tr><td>V<sub>CC</sub> (40), GND (20); XTAL1, XTAL2 (19, 18)</td><td>power; crystal (with 30 pF capacitors)</td></tr>
+<tr><td><b>RST</b> (9)</td><td><mark>active high</mark> — hold high for ≥ 2 machine cycles to reset</td></tr>
+<tr><td><b>EĀ</b> (31)</td><td>external access: <b>1</b> → execute from internal ROM first; <b>0</b> → all code from external ROM (8031)</td></tr>
+<tr><td><b>PSĒN</b> (29)</td><td>program store enable — read strobe for <b>external program</b> memory</td></tr>
+<tr><td><b>ALE</b> (30)</td><td>latches low address from P0 (also PROG pulse for EPROM programming)</td></tr>
+<tr><td>P0, P1, P2, P3</td><td>32 I/O lines</td></tr></table>
+
+<h2>6.3 Ports and alternate functions</h2>
+<table class="keep t"><tr><th>Port</th><th>Notes</th></tr>
+<tr><td><b>P0</b> (32–39)</td><td><mark>open-drain</mark> → needs external pull-up resistors (10 kΩ) for I/O; doubles as <b>AD₀–AD₇</b> multiplexed bus for external memory</td></tr>
+<tr><td><b>P1</b> (1–8)</td><td>pure I/O, internal pull-ups</td></tr>
+<tr><td><b>P2</b> (21–28)</td><td>I/O, or <b>A₈–A₁₅</b> high address for external memory</td></tr>
+<tr><td><b>P3</b> (10–17)</td><td>I/O with special functions</td></tr></table>
+<table class="t"><tr><th>P3 bit</th><th>Alternate function</th></tr>
+<tr><td>P3.0 / P3.1</td><td>RXD / TXD (serial)</td></tr>
+<tr><td>P3.2 / P3.3</td><td>INT0̄ / INT1̄ (external interrupts)</td></tr>
+<tr><td>P3.4 / P3.5</td><td>T0 / T1 (counter inputs)</td></tr>
+<tr><td>P3.6 / P3.7</td><td>WR̄ / RD̄ (external data memory)</td></tr></table>
+<ul><li>To use a port pin as <b>input</b>, first write <b>1</b> to it. All ports are FFH after reset.</li></ul>
+
+<h2>6.4 Memory organisation</h2>
+<ul><li><b>Program memory</b> (code, ROM): 0000H–0FFFH internal (EĀ = 1), up to FFFFH external; read with <b>MOVC</b> (PSĒN strobe).</li>
+<li><b>Data memory</b>: 128 B internal RAM (00–7FH) + SFRs (80–FFH); external data RAM up to 64 KB read/written with <b>MOVX</b> (RD̄/WR̄ strobes) via DPTR or R0/R1.</li>
+<li>8052: 8 KB ROM, 256 B RAM (upper 128 bytes by indirect addressing), third timer T2.</li></ul>
+
+<h2>6.5 Internal RAM map (00H – 7FH)</h2>
+<div class="fig" data-fig="dp51ram"></div>
+<table class="keep t"><tr><th>Address</th><th>Use</th></tr>
+<tr><td>00H – 1FH</td><td><b>4 register banks</b> (bank 0–3), 8 registers R0–R7 each; bank chosen by <b>RS1, RS0</b> in PSW</td></tr>
+<tr><td>20H – 2FH</td><td><b>bit-addressable</b> area: 16 bytes = <mark class="p">128 bits</mark> (bit addresses 00H–7FH)</td></tr>
+<tr><td>30H – 7FH</td><td>general-purpose scratch pad (80 bytes); stack usually here</td></tr></table>
+<p class="trap"><b>× Trap:</b> SP resets to <mark class="p">07H</mark> → the first PUSH goes to 08H (bank 1). Move SP up (e.g. MOV SP, #30H) if bank 1 is used. 8051 stack grows <b>upward</b> (PUSH increments SP first).</p>
+
+<h2>6.6 Special function registers (80H – FFH)</h2>
+<table class="keep t"><tr><th>SFR</th><th>Address</th><th>SFR</th><th>Address</th></tr>
+<tr><td>P0</td><td>80H</td><td>SP</td><td>81H</td></tr>
+<tr><td>DPL, DPH (DPTR)</td><td>82H, 83H</td><td>PCON</td><td>87H</td></tr>
+<tr><td>TCON</td><td>88H</td><td>TMOD</td><td>89H</td></tr>
+<tr><td>TL0, TL1, TH0, TH1</td><td>8AH–8DH</td><td>P1</td><td>90H</td></tr>
+<tr><td>SCON, SBUF</td><td>98H, 99H</td><td>P2</td><td>A0H</td></tr>
+<tr><td>IE</td><td>A8H</td><td>P3</td><td>B0H</td></tr>
+<tr><td>IP</td><td>B8H</td><td>PSW</td><td>D0H</td></tr>
+<tr><td><b>ACC</b> (A)</td><td>E0H</td><td><b>B</b></td><td>F0H</td></tr></table>
+<p class="rem"><b>Remember:</b> SFRs whose address ends in <b>0 or 8</b> are bit-addressable (P0–P3, TCON, SCON, IE, IP, PSW, ACC, B). 21 SFRs in the 8051. PC is 16-bit but is <b>not</b> an SFR.</p>
+
+<h2>6.7 PSW</h2>
+<div class="fig" data-fig="dp51psw"></div>
+<table class="t"><tr><th>Bit</th><th>Flag</th></tr>
+<tr><td>PSW.7</td><td>CY carry (also the Boolean accumulator)</td></tr>
+<tr><td>PSW.6</td><td>AC auxiliary carry</td></tr>
+<tr><td>PSW.5</td><td>F0 user flag</td></tr>
+<tr><td>PSW.4, PSW.3</td><td><b>RS1, RS0</b>: 00 bank 0 (00–07H), 01 bank 1 (08–0FH), 10 bank 2 (10–17H), 11 bank 3 (18–1FH)</td></tr>
+<tr><td>PSW.2</td><td>OV overflow</td></tr>
+<tr><td>PSW.0</td><td>P parity — set if A has an <b>odd</b> number of 1s (even parity of A + P)</td></tr></table>
+<p class="trap"><b>× Trap:</b> 8051 parity flag = 1 for <b>odd</b> number of ones in A; 8085 parity flag = 1 for <b>even</b> number of ones.</p>
+
+<h2>6.8 Clock and machine cycle</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>1 machine cycle = 12 clock periods</b> (6 states S1–S6, 2 phases each)</div><div class="eq">12 MHz → 1 µs per machine cycle · 11.0592 MHz → 1.085 µs</div><div class="eq">Timer clock = f<sub>osc</sub>/12</div></div>
+
+<h2>6.9 Timers / counters</h2>
+<div class="fig" data-fig="dptmod"></div>
+<ul><li>Timer 0 and Timer 1: 16-bit up-counters (THx:TLx). <b>Timer</b> (C/T̄ = 0) counts machine cycles; <b>counter</b> (C/T̄ = 1) counts falling edges on T0/T1 pins (max f<sub>osc</sub>/24).</li>
+<li><b>TMOD</b> (not bit-addressable): upper nibble Timer 1, lower Timer 0 — GATE, C/T̄, M1, M0. GATE = 1 → timer runs only when TRx = 1 <b>and</b> INTx̄ pin is high (pulse-width measurement).</li>
+<li><b>TCON</b>: TF1, TR1, TF0, TR0 (timer overflow flags and run controls), IE1, IT1, IE0, IT0 (external interrupt edge flags / type: IT = 1 edge, 0 level).</li></ul>
+<table class="keep t"><tr><th>M1 M0</th><th>Mode</th><th>Description</th></tr>
+<tr><td>0 0</td><td>Mode 0</td><td>13-bit timer (TLx 5 bits + THx 8 bits) — 8048 compatible</td></tr>
+<tr><td>0 1</td><td>Mode 1</td><td><mark>16-bit</mark> timer — max count 65 536</td></tr>
+<tr><td>1 0</td><td>Mode 2</td><td>8-bit <mark>auto-reload</mark> (TLx counts, THx holds the reload value) — baud-rate generation</td></tr>
+<tr><td>1 1</td><td>Mode 3</td><td>split mode — Timer 0 becomes two 8-bit timers; Timer 1 stops</td></tr></table>
+<div class="box f"><b class="tag">Formula · timer delay</b><div class="eq">delay = (65 536 − initial count) × 12/f<sub>osc</sub> &nbsp;(mode 1)</div><div class="eq">initial count = 65 536 − delay/(machine-cycle time) → load into THx:TLx</div><div class="eq">mode 2: delay = (256 − TH) × 12/f<sub>osc</sub> &nbsp;·&nbsp; max mode-1 delay at 12 MHz = <mark class="p">65.536 ms</mark></div></div>
+
+<h2>6.10 Serial port</h2>
+<ul><li>Full-duplex UART; one address <b>SBUF</b> (99H) for two physical registers (transmit &amp; receive). <b>SCON</b>: SM0 SM1 SM2 REN TB8 RB8 TI RI. TI / RI set by hardware at end of frame — cleared by <b>software</b>. REN = 1 enables reception.</li></ul>
+<table class="keep t"><tr><th>Mode (SM0 SM1)</th><th>Type</th><th>Baud rate</th></tr>
+<tr><td>0 (0 0)</td><td>shift register (synchronous), 8 bits, on RXD; TXD gives clock</td><td>f<sub>osc</sub>/12</td></tr>
+<tr><td>1 (0 1)</td><td><mark>8-bit UART</mark> (start + 8 + stop)</td><td>variable (Timer 1)</td></tr>
+<tr><td>2 (1 0)</td><td>9-bit UART</td><td>f<sub>osc</sub>/64 or /32</td></tr>
+<tr><td>3 (1 1)</td><td>9-bit UART</td><td>variable (Timer 1)</td></tr></table>
+<div class="box f"><b class="tag">Formula · baud rate (Timer 1 in mode 2)</b><div class="eq">Baud = (2<sup>SMOD</sup>/32) × f<sub>osc</sub>/[12 × (256 − TH1)]</div><div class="eq">11.0592 MHz, SMOD = 0: TH1 = FDH (−3) → <mark class="p">9600</mark> · FAH (−6) → 4800 · F4H (−12) → 2400 · E8H (−24) → 1200</div><div class="eq">SMOD = 1 (PCON.7) doubles the baud rate</div></div>
+<p class="rem"><b>Remember:</b> 11.0592 MHz is used because 11.0592 MHz/12/32 = 28 800 = 3 × 9600 → exact standard baud rates.</p>
+
+<h2>6.11 Interrupts</h2>
+<table class="keep t"><tr><th>Source</th><th>Vector</th><th>Flag</th><th>Default priority</th></tr>
+<tr><td>Reset</td><td>0000H</td><td>—</td><td>—</td></tr>
+<tr><td>External INT0</td><td><mark class="p">0003H</mark></td><td>IE0</td><td>1 (highest)</td></tr>
+<tr><td>Timer 0</td><td>000BH</td><td>TF0</td><td>2</td></tr>
+<tr><td>External INT1</td><td>0013H</td><td>IE1</td><td>3</td></tr>
+<tr><td>Timer 1</td><td>001BH</td><td>TF1</td><td>4</td></tr>
+<tr><td>Serial (RI or TI)</td><td>0023H</td><td>RI / TI</td><td>5 (lowest)</td></tr></table>
+<ul><li><b>IE</b> register: EA (global enable, IE.7), —, ET2, ES, ET1, EX1, ET0, EX0. <b>IP</b> register: 1 = high priority (two levels). Within a level the fixed order above decides.</li>
+<li>Vectors are 8 bytes apart — the ISR usually jumps elsewhere. RETI ends an ISR (restores the interrupt logic). TF and IE (edge) flags are cleared by hardware on vectoring; RI/TI are not.</li></ul>
+
+<h2>6.12 Power modes and the 8051 family</h2>
+<ul><li><b>PCON</b>: SMOD (D7), GF1, GF0, PD (power down), IDL (idle). Idle: CPU stopped, peripherals run. Power-down: oscillator stopped, RAM kept (exit by reset).</li></ul>
+<table class="t"><tr><th>Chip</th><th>ROM</th><th>RAM</th><th>Timers</th></tr>
+<tr><td>8031</td><td>0 (external)</td><td>128 B</td><td>2</td></tr>
+<tr><td><b>8051</b></td><td>4 KB mask ROM</td><td>128 B</td><td>2</td></tr>
+<tr><td>8751</td><td>4 KB UV-EPROM</td><td>128 B</td><td>2</td></tr>
+<tr><td>8052</td><td>8 KB</td><td>256 B</td><td>3</td></tr>
+<tr><td>AT89C51 / 89S52</td><td>4 / 8 KB flash</td><td>128 / 256 B</td><td>2 / 3</td></tr></table>
+
+<!-- ============================== CHAPTER 7 ============================== -->
+<section class="chap" data-head="7 · 8051 Instructions &amp; Programming">
+  <div class="cn">7</div><h1>8051 Instructions &amp; Programming</h1>
+  <p class="lead">Addressing modes, the instruction groups (including bit instructions), jump ranges, and the program patterns for delays, timers, serial transfer and interrupts.</p>
+  <div class="fig" data-fig="dp51jump"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Addressing modes</li><li>Data transfer</li><li>Arithmetic</li><li>Logical</li><li>Boolean (bit) instructions</li><li>Jumps &amp; calls</li><li>Cycles &amp; bytes</li><li>Delay loops</li><li>Timer &amp; serial programming steps</li><li>Interrupt programming</li><li>8051 in C (Embedded C)</li></ol></div>
+  <p class="wt">★ Often asked: MOV A,#55H immediate, MOV A,@R0 indirect, MOVC A,@A+DPTR indexed, MUL AB, DIV AB, DJNZ, CJNE, SJMP ±128 / AJMP 2 KB / LJMP 64 KB, DA A, SWAP A.</p>
+</section>
+
+<h2>7.1 Addressing modes</h2>
+<table class="keep t"><tr><th>Mode</th><th>Example</th><th>Note</th></tr>
+<tr><td><b>Immediate</b></td><td>MOV A, #55H · MOV DPTR, #2000H</td><td>"#" before data</td></tr>
+<tr><td><b>Register</b></td><td>MOV A, R0 · ADD A, R7</td><td>R0–R7 of the selected bank</td></tr>
+<tr><td><b>Direct</b></td><td>MOV A, 40H · MOV P1, A</td><td>internal RAM 00–7FH and SFRs</td></tr>
+<tr><td><b>Register indirect</b></td><td>MOV A, @R0 · MOVX A, @DPTR</td><td>only <b>R0, R1</b> (8-bit) or DPTR (16-bit)</td></tr>
+<tr><td><b>Indexed</b></td><td>MOVC A, @A+DPTR · MOVC A, @A+PC</td><td>look-up tables in code memory</td></tr>
+<tr><td>Relative</td><td>SJMP, JZ, DJNZ</td><td>8-bit signed offset (−128 … +127)</td></tr>
+<tr><td>Absolute</td><td>AJMP, ACALL</td><td>11-bit address (within 2 KB page)</td></tr>
+<tr><td>Long</td><td>LJMP, LCALL</td><td>16-bit address (anywhere in 64 KB)</td></tr>
+<tr><td>Bit</td><td>SETB P1.0 · CLR C</td><td>bit address 00–FFH</td></tr></table>
+
+<h2>7.2 Data transfer</h2>
+<ul><li>MOV (internal) · MOVX (external data, via A) · MOVC (code memory, read only) · PUSH direct / POP direct · XCH A, src · XCHD A, @Ri (low nibbles) · SWAP A (nibbles of A).</li></ul>
+
+<h2>7.3 Arithmetic</h2>
+<table class="t"><tr><th>Instruction</th><th>Action</th></tr>
+<tr><td>ADD A, src · ADDC A, src</td><td>A ← A + src (+ CY); destination is always A</td></tr>
+<tr><td>SUBB A, src</td><td>A ← A − src − CY (no plain SUB — clear CY first)</td></tr>
+<tr><td>INC, DEC</td><td>no flags (INC DPTR exists, DEC DPTR does not)</td></tr>
+<tr><td><b>MUL AB</b></td><td>B:A ← A × B (<b>A = low byte, B = high byte</b>), OV = 1 if result &gt; 255, CY = 0</td></tr>
+<tr><td><b>DIV AB</b></td><td>A ← quotient, B ← remainder; OV = 1 if B = 0</td></tr>
+<tr><td>DA A</td><td>decimal adjust after ADD/ADDC</td></tr></table>
+
+<h2>7.4 Logical</h2>
+<ul><li>ANL, ORL, XRL (A or direct as destination) · CLR A · CPL A · RL A, RR A, RLC A, RRC A (through carry) · SWAP A.</li></ul>
+
+<h2>7.5 Boolean (bit) instructions</h2>
+<ul><li>SETB bit · CLR bit · CPL bit · MOV C, bit · MOV bit, C · ANL C, bit · ANL C, /bit · ORL C, bit.</li>
+<li>JB bit, rel (jump if bit = 1) · JNB bit, rel · <b>JBC</b> (jump if bit set, then clear it) · JC / JNC.</li>
+<li>CY works as the one-bit "accumulator" of the Boolean processor — ideal for relay-logic style control.</li></ul>
+
+<h2>7.6 Jumps and calls</h2>
+<table class="keep t"><tr><th>Instruction</th><th>Range</th><th>Bytes</th></tr>
+<tr><td><b>SJMP</b> (short)</td><td>−128 to +127 bytes</td><td>2</td></tr>
+<tr><td><b>AJMP / ACALL</b> (absolute)</td><td>within the same <mark>2 KB</mark> page</td><td>2</td></tr>
+<tr><td><b>LJMP / LCALL</b> (long)</td><td>anywhere in <mark>64 KB</mark></td><td>3</td></tr>
+<tr><td>JMP @A+DPTR</td><td>computed jump (jump table)</td><td>1</td></tr>
+<tr><td>JZ / JNZ</td><td>test <b>A</b> (no zero flag in 8051)</td><td>2</td></tr>
+<tr><td><b>DJNZ</b> Rn, rel</td><td>decrement, jump if not zero — loop counter</td><td>2</td></tr>
+<tr><td><b>CJNE</b> A, #data, rel</td><td>compare and jump if not equal; CY = 1 if A &lt; data</td><td>3</td></tr>
+<tr><td>RET / RETI</td><td>return from subroutine / interrupt</td><td>1</td></tr></table>
+<p class="rem"><b>Remember:</b> the 8051 has <b>no zero flag</b> — JZ/JNZ check the accumulator directly.</p>
+
+<h2>7.7 Cycles and bytes</h2>
+<ul><li>Most instructions take <b>1 machine cycle</b>; jumps, calls, MOVX, MOVC, INC DPTR take 2; <b>MUL and DIV take 4</b>.</li>
+<li>111 instructions: 49 single-byte, 45 two-byte, 17 three-byte; 64 one-cycle, 45 two-cycle, 2 four-cycle.</li></ul>
+
+<h2>7.8 Delay loops</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">MOV R2, #N (1) · HERE: DJNZ R2, HERE (2 cycles) → delay ≈ (1 + 2N) machine cycles</div><div class="eq">nested: MOV R3, #M · L1: MOV R2, #N · L2: DJNZ R2, L2 · DJNZ R3, L1 → ≈ M(2N + 3) + 1 cycles</div></div>
+
+<h2>7.9 Timer and serial programming steps</h2>
+<div class="box der"><b class="tag">Method · timer delay (mode 1)</b><ol><li>MOV TMOD, #01H (Timer 0, mode 1).</li><li>Load TH0, TL0 with 65 536 − count.</li><li>SETB TR0 (start).</li><li>Wait: JNB TF0, $.</li><li>CLR TR0 (stop), CLR TF0 (clear flag); reload for the next round.</li></ol><div class="res">Square wave on a pin: CPL P1.0 after each delay → period = 2 × delay.</div></div>
+<div class="box der"><b class="tag">Method · serial transmit at 9600 baud</b><ol><li>MOV TMOD, #20H (Timer 1, mode 2).</li><li>MOV TH1, #0FDH (9600 at 11.0592 MHz).</li><li>MOV SCON, #50H (mode 1, REN = 1).</li><li>SETB TR1.</li><li>MOV SBUF, A → wait JNB TI, $ → CLR TI.</li></ol><div class="res">Receive: wait JNB RI, $ → MOV A, SBUF → CLR RI.</div></div>
+
+<h2>7.10 Interrupt programming</h2>
+<ul><li>Place the ISR (or LJMP to it) at the vector; enable with MOV IE, #82H (EA + ET0) etc.; IT0 = 1 for edge-triggered INT0; end with <b>RETI</b>.</li></ul>
+
+<h2>7.11 8051 in Embedded C</h2>
+<ul><li>Keil C51 data types: <b>bit</b>, <b>sbit</b> (single SFR bit, e.g. sbit LED = P1^0), <b>sfr</b> (8-bit SFR), unsigned char (0–255), signed char, int (16-bit). Memory types: code, data, idata, xdata.</li>
+<li>Assembly gives the smallest, fastest code; C is easier to write, portable and maintainable but larger.</li></ul>
+
+<!-- ============================== CHAPTER 8 ============================== -->
+<section class="chap" data-head="8 · Memory &amp; I/O Interfacing">
+  <div class="cn">8</div><h1>Memory &amp; I/O Interfacing</h1>
+  <p class="lead">Connecting memory chips and I/O devices to the buses: address decoding, memory-mapped vs I/O-mapped I/O, data-transfer schemes and the basic I/O devices.</p>
+  <div class="fig" data-fig="dpdecode"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Steps in memory interfacing</li><li>Address decoding</li><li>Absolute vs partial decoding</li><li>Memory-mapped vs I/O-mapped I/O</li><li>Data-transfer schemes</li><li>Handshaking</li><li>Basic I/O devices</li><li>ADC &amp; DAC interfacing</li><li>Stepper motor &amp; other loads</li><li>Wait states &amp; timing</li></ol></div>
+  <p class="wt">★ Often asked: chip select from higher address lines, 74LS138 3-to-8 decoder, memory-mapped I/O uses all memory instructions, I/O-mapped uses IN/OUT (256 ports in 8085), polling vs interrupt vs DMA, stepper sequence.</p>
+</section>
+
+<h2>8.1 Steps in memory interfacing</h2>
+<div class="box der"><b class="tag">Method</b><ol><li>Find address lines the chip needs: 2<sup>k</sup> = chip locations (e.g. 2 K → A₀–A₁₀).</li><li>Connect those low address lines directly to every chip.</li><li>Use the remaining high address lines (with IO/M̄) in a <b>decoder</b> to produce a unique CS̄ for each chip.</li><li>Connect RD̄ → OĒ (output enable) and WR̄ → WĒ; MEMR̄, MEMW̄ in a demultiplexed system.</li><li>Write the address map (start–end) for each chip.</li></ol><div class="res">A chip of 2<sup>k</sup> bytes always starts at a multiple of its own size.</div></div>
+
+<h2>8.2 Address decoding</h2>
+<ul><li><b>74LS138</b> 3-to-8 decoder: inputs A, B, C (address lines), enables G1 (active high), G2Ā, G2B̄ (active low); 8 active-low outputs Y0̄–Y7̄ → chip selects. 74LS139: dual 2-to-4.</li>
+<li>Other decoders: NAND / logic gates, PROM, PAL/PLD.</li></ul>
+
+<h2>8.3 Absolute vs partial decoding</h2>
+<table class="t"><tr><th>Absolute (full) decoding</th><th>Partial (linear) decoding</th></tr>
+<tr><td>all higher address lines decoded</td><td>some lines left unused ("don't care")</td></tr>
+<tr><td>each location has one unique address</td><td>each location appears at several addresses — <mark>fold-back / mirror (shadow) memory</mark></td></tr>
+<tr><td>more hardware; used in large systems</td><td>cheap; wastes address space; small systems</td></tr></table>
+<p class="tip"><b>Exam tip:</b> number of mirror images = 2<sup>(number of unused address lines)</sup>.</p>
+
+<h2>8.4 Memory-mapped vs I/O-mapped I/O</h2>
+<div class="fig" data-fig="dpmmio"></div>
+<table class="keep t"><tr><th>Point</th><th>I/O-mapped (peripheral-mapped)</th><th>Memory-mapped</th></tr>
+<tr><td>Address</td><td>8-bit (8085: 256 in + 256 out); 16-bit in 8086</td><td>16-bit like memory (shares the 64 KB)</td></tr>
+<tr><td>Instructions</td><td>only <b>IN, OUT</b> (data via A)</td><td><mark>all memory instructions</mark> (MOV, LDA, STA, ADD M, logical ops on I/O)</td></tr>
+<tr><td>Control signals</td><td>IOR̄, IOW̄ (IO/M̄ = 1)</td><td>MEMR̄, MEMW̄</td></tr>
+<tr><td>Memory space</td><td>full 64 KB for memory</td><td>reduced by the I/O addresses</td></tr>
+<tr><td>Decoding</td><td>simpler (fewer lines)</td><td>more lines to decode</td></tr>
+<tr><td>Speed</td><td>IN/OUT 10 T</td><td>LDA/STA 13 T — slower, but more flexible</td></tr></table>
+<p class="rem"><b>Remember:</b> the 8051 has only memory-mapped (MOVX) external I/O; the 8085's I/O address appears on both A₀–A₇ and A₈–A₁₅.</p>
+
+<h2>8.5 Data-transfer schemes</h2>
+<table class="keep t"><tr><th>Scheme</th><th>Working</th><th>Use</th></tr>
+<tr><td><b>Programmed I/O — unconditional</b></td><td>CPU reads/writes whenever it wants (device always ready)</td><td>LEDs, switches</td></tr>
+<tr><td><b>Polling (status check)</b></td><td>CPU keeps testing a ready flag</td><td>simple; <mark>wastes CPU time</mark></td></tr>
+<tr><td><b>Interrupt-driven</b></td><td>device interrupts the CPU when ready</td><td>CPU free between transfers; overhead per byte</td></tr>
+<tr><td><b>DMA</b></td><td>DMA controller moves data memory ↔ I/O directly, CPU's buses on hold</td><td><mark>fastest</mark> — disk, video, large blocks</td></tr></table>
+<ul><li>DMA sub-modes: <b>burst (block)</b> — whole block in one go; <b>cycle stealing</b> — one byte, bus returned; <b>transparent (hidden)</b> — only when the CPU is not using the bus.</li></ul>
+
+<h2>8.6 Handshaking</h2>
+<ul><li>Two control lines confirm each transfer: sender puts data and a strobe (STB̄ / DATA READY); receiver latches it and answers ACK̄. Used by printers (Centronics) and in 8255 modes 1 and 2.</li></ul>
+
+<h2>8.7 Basic I/O devices</h2>
+<ul><li><b>Latch</b> (74LS373) for output; <b>tri-state buffer</b> (74LS244) for input (enabled only when selected). Bidirectional buffer: 74LS245.</li>
+<li>LED interfacing: common-anode 7-segment needs 0 on a segment to glow; common-cathode needs 1. Current-limiting resistor ≈ (V<sub>CC</sub> − V<sub>LED</sub>)/I.</li>
+<li>Matrix keyboard: rows driven, columns read; key <b>debouncing</b> (10–20 ms delay in software or by hardware/8279).</li></ul>
+
+<h2>8.8 ADC and DAC interfacing</h2>
+<table class="t"><tr><th>Device</th><th>Facts</th></tr>
+<tr><td><b>ADC 0808/0809</b></td><td>8-bit successive-approximation, 8 analog channels (MUX, address ADD A–C + ALE), SOC (start) and EOC (end) signals, conversion ≈ 100 µs at 640 kHz clock; step = V<sub>ref</sub>/256</td></tr>
+<tr><td><b>ADC 0804</b></td><td>8-bit SAR, single channel; CS̄, RD̄, WR̄ (start), INTR̄ (end)</td></tr>
+<tr><td><b>DAC 0800 / 0808</b></td><td>8-bit R-2R current output (needs op-amp I→V); settling ≈ 100–150 ns</td></tr></table>
+<ul><li>ADC sequence: select channel → pulse SOC → wait EOC (poll or interrupt) → OE / read data. DAC: write a byte to the port; ramp/triangle/square waveforms by changing the byte in a loop.</li>
+<li>Resolution = V<sub>FS</sub>/2<sup>n</sup>.</li></ul>
+
+<h2>8.9 Stepper motor and other loads</h2>
+<ul><li>Stepper (4-phase, unipolar) via ULN2003 / transistor driver. <b>Full-step</b> (one phase on) sequence: 1000 → 0100 → 0010 → 0001 (wave drive) or two-phase: 1100 → 0110 → 0011 → 1001 (more torque); reverse order → reverse rotation; delay between steps sets speed.</li>
+<li>Step angle 1.8° → 200 steps per revolution; half-step doubles resolution.</li>
+<li>Relays / lamps through driver transistors and diodes (free-wheeling); optocouplers for isolation.</li></ul>
+
+<h2>8.10 Wait states and timing</h2>
+<ul><li>Memory access time must be less than the time the CPU allows (≈ 2–3 T in 8085); if not, the READY line is pulled low by a wait-state generator → extra T<sub>W</sub>.</li></ul>
+
+<!-- ============================== CHAPTER 9 ============================== -->
+<section class="chap" data-head="9 · 8255 Programmable Peripheral Interface">
+  <div class="cn">9</div><h1>8255 Programmable Peripheral Interface</h1>
+  <p class="lead">Twenty-four programmable I/O lines in three ports. Port addressing, the I/O-mode control word, the BSR control word and the three modes with their handshake signals.</p>
+  <div class="fig" data-fig="dp8255"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Features</li><li>Pins &amp; port selection</li><li>Group A &amp; group B</li><li>I/O-mode control word</li><li>BSR mode</li><li>Mode 0</li><li>Mode 1</li><li>Mode 2</li><li>Typical uses</li></ol></div>
+  <p class="wt">★ Often asked: 24 I/O lines, A₁ A₀ = 11 → control register, D₇ = 1 I/O mode / 0 BSR, all ports output mode 0 = 80H, PA in + PB, PC out = 90H, mode 2 only port A, BSR acts on port C only.</p>
+</section>
+
+<h2>9.1 Features</h2>
+<ul><li>40-pin, +5 V, TTL-compatible general-purpose parallel I/O chip. <b>24 I/O lines</b>: Port A (8), Port B (8), Port C (8, split into C<sub>upper</sub> PC₇–PC₄ and C<sub>lower</sub> PC₃–PC₀).</li>
+<li>Three I/O modes (0, 1, 2) + <b>BSR</b> (bit set/reset) mode for port C. Port C also gives handshake signals in modes 1 and 2.</li></ul>
+
+<h2>9.2 Pins and port selection</h2>
+<table class="keep t"><tr><th>CS̄</th><th>A₁</th><th>A₀</th><th>Selected</th></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>Port A</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>Port B</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>Port C</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td><mark>Control register</mark> (write only)</td></tr>
+<tr><td>1</td><td>x</td><td>x</td><td>chip not selected</td></tr></table>
+<ul><li>Other pins: D₀–D₇ (data bus buffer), RD̄, WR̄, RESET (all ports become input mode 0 after reset), CS̄.</li>
+<li>Example: base address 80H → PA 80H, PB 81H, PC 82H, CR 83H (A₁A₀ connected to A₁A₀).</li></ul>
+
+<h2>9.3 Group A and group B</h2>
+<table class="t"><tr><th>Group A</th><th>Group B</th></tr>
+<tr><td>Port A + Port C upper (PC₇–PC₄)</td><td>Port B + Port C lower (PC₃–PC₀)</td></tr>
+<tr><td>modes 0, 1, 2</td><td>modes 0, 1 only</td></tr></table>
+
+<h2>9.4 I/O-mode control word (D₇ = 1)</h2>
+<div class="fig" data-fig="dp8255cw"></div>
+<table class="keep t"><tr><th>Bit</th><th>Meaning</th></tr>
+<tr><td>D₇</td><td><b>1 = I/O mode</b> (mode-set flag)</td></tr>
+<tr><td>D₆ D₅</td><td>Group A mode: 00 = mode 0, 01 = mode 1, 1x = mode 2</td></tr>
+<tr><td>D₄</td><td>Port A: 1 = input, 0 = output</td></tr>
+<tr><td>D₃</td><td>Port C upper: 1 = input, 0 = output</td></tr>
+<tr><td>D₂</td><td>Group B mode: 0 = mode 0, 1 = mode 1</td></tr>
+<tr><td>D₁</td><td>Port B: 1 = input, 0 = output</td></tr>
+<tr><td>D₀</td><td>Port C lower: 1 = input, 0 = output</td></tr></table>
+<div class="box star"><b class="tag">★ Control words to remember (mode 0)</b><ul><li>All ports output: <mark class="p">80H</mark> (1000 0000)</li><li>All ports input: <mark class="p">9BH</mark> (1001 1011)</li><li>PA input, PB &amp; PC output: <mark class="p">90H</mark> (1001 0000)</li><li>PA output, PB input, PC output: 82H · PA &amp; PB input, PC output: 92H · PA output, PB output, PC input: 89H</li></ul></div>
+<p class="tip"><b>Exam tip:</b> write the bits in order 1 · mode A (2 bits) · A · CU · mode B · B · CL with input = 1, output = 0, then convert to hex.</p>
+
+<h2>9.5 BSR mode (D₇ = 0)</h2>
+<table class="t"><tr><th>Bit</th><th>Meaning</th></tr>
+<tr><td>D₇</td><td>0 = BSR</td></tr>
+<tr><td>D₆–D₄</td><td>not used (0)</td></tr>
+<tr><td>D₃ D₂ D₁</td><td>bit select: 000 = PC₀ … 111 = PC₇</td></tr>
+<tr><td>D₀</td><td>1 = set, 0 = reset</td></tr></table>
+<ul><li>Acts <b>only on port C</b>, one bit at a time; written to the <b>control register</b> address; does not disturb the I/O mode already set. Example: set PC₇ → 0000 1111 = 0FH; reset PC₇ → 0EH; set PC₀ → 01H.</li>
+<li>Used to set/reset INTE flags in modes 1 and 2, and to drive single control lines.</li></ul>
+
+<h2>9.6 Mode 0 — simple I/O</h2>
+<ul><li>Two 8-bit ports (A, B) and two 4-bit ports (C<sub>U</sub>, C<sub>L</sub>), each input or output; <b>outputs latched, inputs not latched</b>; no handshake, no interrupt. 16 possible I/O configurations.</li></ul>
+
+<h2>9.7 Mode 1 — strobed (handshake) I/O</h2>
+<table class="keep t"><tr><th>Port</th><th>Input handshake</th><th>Output handshake</th></tr>
+<tr><td>A</td><td>PC₄ = STB̄<sub>A</sub>, PC₅ = IBF<sub>A</sub>, PC₃ = INTR<sub>A</sub></td><td>PC₇ = OBF̄<sub>A</sub>, PC₆ = ACK̄<sub>A</sub>, PC₃ = INTR<sub>A</sub></td></tr>
+<tr><td>B</td><td>PC₂ = STB̄<sub>B</sub>, PC₁ = IBF<sub>B</sub>, PC₀ = INTR<sub>B</sub></td><td>PC₁ = OBF̄<sub>B</sub>, PC₂ = ACK̄<sub>B</sub>, PC₀ = INTR<sub>B</sub></td></tr></table>
+<ul><li><b>Input</b>: device puts data and pulses STB̄ → data latched, IBF (input buffer full) = 1 → INTR to CPU (if INTE set) → CPU reads → IBF cleared.</li>
+<li><b>Output</b>: CPU writes → OBF̄ (output buffer full) = 0 tells the device → device takes data and pulses ACK̄ → INTR to CPU for the next byte.</li>
+<li>Ports A and B each 8-bit with latched input/output; the leftover port C pins are simple I/O. Interrupt enable flip-flops INTE<sub>A</sub> (PC₄ in / PC₆ out) and INTE<sub>B</sub> (PC₂) set by BSR.</li></ul>
+
+<h2>9.8 Mode 2 — bidirectional bus</h2>
+<ul><li><mark>Only port A</mark>; 8-bit bidirectional with handshake; uses <b>five</b> port C lines: PC₃ INTR<sub>A</sub>, PC₄ STB̄<sub>A</sub>, PC₅ IBF<sub>A</sub>, PC₆ ACK̄<sub>A</sub>, PC₇ OBF̄<sub>A</sub>. Port B can be mode 0 or 1 at the same time.</li>
+<li>Used for data transfer between two computers / floppy controller.</li></ul>
+
+<h2>9.9 Typical uses</h2>
+<ul><li>Keyboard and display, printer (mode 1 output), ADC/DAC, stepper motor, traffic-light controller, LCD — the standard "interfacing board" of every lab.</li></ul>
+
+<!-- ============================== CHAPTER 10 ============================== -->
+<section class="chap" data-head="10 · 8253 / 8254 Programmable Interval Timer">
+  <div class="cn">10</div><h1>8253 / 8254 Programmable Interval Timer</h1>
+  <p class="lead">Three independent 16-bit down counters that make delays, square waves, rate pulses and one-shots in hardware — the control word and the six modes.</p>
+  <div class="fig" data-fig="dp8253"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Features</li><li>Pins &amp; addressing</li><li>Control word</li><li>Mode 0</li><li>Mode 1</li><li>Mode 2</li><li>Mode 3</li><li>Modes 4 &amp; 5</li><li>Gate behaviour</li><li>Programming steps</li><li>8253 vs 8254</li></ol></div>
+  <p class="wt">★ Often asked: 3 counters × 16-bit down counters, mode 3 = square wave, mode 2 = rate generator, mode 0 = interrupt on terminal count, count N = f<sub>clk</sub>/f<sub>out</sub>, max count 0000 = 65 536, RW = 11 → LSB then MSB.</p>
+</section>
+
+<h2>10.1 Features</h2>
+<ul><li>24-pin, +5 V. <b>Three independent 16-bit down counters</b> (Counter 0, 1, 2), each with CLK input, GATE input and OUT output.</li>
+<li>Count in <b>binary</b> (0000 = 65 536) or <b>BCD</b> (0000 = 10 000). Six modes. Clock up to <mark class="p">2.6 MHz</mark> (8253) / 10 MHz (8254).</li>
+<li>Uses: real-time clock, event counter, baud-rate generator, square-wave generator, digital one-shot, software delays without the CPU.</li></ul>
+
+<h2>10.2 Pins and addressing</h2>
+<table class="t"><tr><th>A₁</th><th>A₀</th><th>Selected</th></tr>
+<tr><td>0</td><td>0</td><td>Counter 0</td></tr><tr><td>0</td><td>1</td><td>Counter 1</td></tr><tr><td>1</td><td>0</td><td>Counter 2</td></tr><tr><td>1</td><td>1</td><td><mark>Control word register</mark></td></tr></table>
+<ul><li>D₀–D₇, RD̄, WR̄, CS̄, A₀, A₁; per counter: CLK, GATE, OUT.</li></ul>
+
+<h2>10.3 Control word</h2>
+<div class="fig" data-fig="dp8253cw"></div>
+<table class="keep t"><tr><th>Bits</th><th>Meaning</th></tr>
+<tr><td>D₇ D₆ — SC1 SC0</td><td>select counter: 00 = C0, 01 = C1, 10 = C2, 11 = illegal (8253) / <b>read-back</b> (8254)</td></tr>
+<tr><td>D₅ D₄ — RW1 RW0</td><td>00 = <b>counter latch</b> command, 01 = read/write LSB only, 10 = MSB only, <b>11 = LSB first, then MSB</b></td></tr>
+<tr><td>D₃ D₂ D₁ — M2 M1 M0</td><td>mode 0–5 (x10 = mode 2, x11 = mode 3)</td></tr>
+<tr><td>D₀ — BCD</td><td>0 = 16-bit binary, 1 = 4-decade BCD</td></tr></table>
+<p class="tip"><b>Exam tip:</b> Counter 0, LSB-then-MSB, mode 3, binary → 0011 0110 = <mark class="p">36H</mark>. Counter 1, mode 2: 74H. Counter 2, mode 0: B0H.</p>
+
+<h2>10.4 – 10.8 The six modes</h2>
+<div class="fig" data-fig="dp8253modes"></div>
+<table class="keep t"><tr><th>Mode</th><th>Name</th><th>OUT behaviour</th><th>Trigger</th></tr>
+<tr><td><b>0</b></td><td>Interrupt on terminal count</td><td>low after count is written, goes <b>high at terminal count</b> and stays high</td><td>software (write count); GATE = 0 pauses</td></tr>
+<tr><td><b>1</b></td><td>Hardware-retriggerable one-shot (monostable)</td><td>goes low on GATE's rising edge, high after N clocks → pulse of width N·T</td><td>GATE rising edge; retriggerable</td></tr>
+<tr><td><b>2</b></td><td>Rate generator (divide-by-N)</td><td>high, goes <b>low for one clock</b> every N clocks — periodic pulses</td><td>auto-reload; GATE low stops</td></tr>
+<tr><td><b>3</b></td><td><mark>Square-wave generator</mark></td><td>high for N/2, low for N/2 (N even); high (N + 1)/2, low (N − 1)/2 (N odd)</td><td>auto-reload; baud-rate clocks</td></tr>
+<tr><td><b>4</b></td><td>Software-triggered strobe</td><td>high; one-clock low pulse after N clocks (once)</td><td>writing the count</td></tr>
+<tr><td><b>5</b></td><td>Hardware-triggered strobe</td><td>high; one-clock low pulse N clocks after GATE rising edge</td><td>GATE rising edge; retriggerable</td></tr></table>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Count <b>N = f<sub>CLK</sub>/f<sub>OUT</sub></b> (modes 2, 3) &nbsp;·&nbsp; delay / pulse width = N × T<sub>CLK</sub> (modes 0, 1, 4, 5)</div><div class="eq">maximum: N = 0000 → 65 536 (binary) or 10 000 (BCD) &nbsp;·&nbsp; longer times: cascade counters (OUT of one → CLK of next), N<sub>total</sub> = N₁N₂</div></div>
+
+<h2>10.9 Gate behaviour</h2>
+<table class="t"><tr><th>Mode</th><th>GATE low or falling</th><th>GATE rising</th><th>GATE high</th></tr>
+<tr><td>0</td><td>disables counting</td><td>—</td><td>enables counting</td></tr>
+<tr><td>1</td><td>—</td><td>(re)starts count, OUT low</td><td>—</td></tr>
+<tr><td>2, 3</td><td>stops counting, OUT high</td><td>reloads and restarts</td><td>enables</td></tr>
+<tr><td>4</td><td>disables</td><td>—</td><td>enables</td></tr>
+<tr><td>5</td><td>—</td><td>starts counting</td><td>—</td></tr></table>
+
+<h2>10.10 Programming steps</h2>
+<div class="box der"><b class="tag">Method</b><ol><li>Write the control word to the control register (A₁A₀ = 11).</li><li>Write the count to the selected counter's address: LSB, then MSB (if RW = 11).</li><li>To read on the fly: send a <b>counter-latch</b> command (RW = 00), then read LSB and MSB — the count keeps running.</li></ol><div class="res">Each counter is programmed separately; order of programming counters does not matter.</div></div>
+
+<h2>10.11 8253 vs 8254</h2>
+<table class="t"><tr><th>8253</th><th>8254</th></tr>
+<tr><td>up to 2.6 MHz</td><td>up to 8 MHz (8254) / 10 MHz (8254-2)</td></tr>
+<tr><td>no read-back</td><td><b>read-back command</b> (SC = 11) — latch count and status of several counters together</td></tr>
+<tr><td>NMOS</td><td>HMOS, pin-compatible superset</td></tr></table>
+
+<!-- ============================== CHAPTER 11 ============================== -->
+<section class="chap" data-head="11 · 8279 Keyboard &amp; Display Interface">
+  <div class="cn">11</div><h1>8279 Programmable Keyboard / Display Interface</h1>
+  <p class="lead">A chip that scans a key matrix, debounces keys, stores them in a FIFO and refreshes multiplexed seven-segment displays — freeing the CPU from both jobs.</p>
+  <div class="fig" data-fig="dp8279"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Features</li><li>Four sections</li><li>Pins</li><li>Scan modes: encoded &amp; decoded</li><li>Keyboard modes</li><li>Display modes</li><li>Command words</li><li>Two-key lockout vs N-key rollover</li><li>Interfacing steps</li></ol></div>
+  <p class="wt">★ Often asked: 8-byte FIFO, 16-byte display RAM, SL₀–SL₃ scan lines, encoded scan → 16 digits &amp; 8 × 8 = 64 keys, decoded → 4 digits, debounce 10 ms, IRQ when FIFO has data, A₀ = 1 command/status.</p>
+</section>
+
+<h2>11.1 Features</h2>
+<ul><li>40-pin, +5 V; handles a <b>64-key</b> keyboard (with SHIFT and CONTROL → 4 × 64 combinations) and up to <b>16 seven-segment digits</b>.</li>
+<li>Built-in <b>debounce</b> (~10 ms), key FIFO (<mark class="p">8 bytes</mark>), display RAM (<mark class="p">16 × 8</mark>), automatic display refresh, interrupt (IRQ) to CPU.</li></ul>
+
+<h2>11.2 The four sections</h2>
+<table class="keep t"><tr><th>Section</th><th>Contents</th></tr>
+<tr><td><b>Keyboard</b></td><td>8 return lines RL₀–RL₇ (columns, internal pull-ups), SHIFT, CNTL/STB; debounce logic; <b>8 × 8 FIFO / sensor RAM</b></td></tr>
+<tr><td><b>Scan</b></td><td>scan counter → SL₀–SL₃ (encoded or decoded); scans keyboard rows and display digits together</td></tr>
+<tr><td><b>Display</b></td><td><b>16 × 8 display RAM</b>; outputs A₀–A₃, B₀–B₃ (two 4-bit ports = 8 segments), BD̄ (blank display)</td></tr>
+<tr><td><b>CPU interface</b></td><td>D₀–D₇, RD̄, WR̄, CS̄, A₀, CLK, RESET, IRQ</td></tr></table>
+
+<h2>11.3 Pins to remember</h2>
+<ul><li><b>A₀</b> = 1 → command / status register; A₀ = 0 → data (FIFO / display RAM).</li>
+<li><b>IRQ</b> goes high when the FIFO has at least one key (or sensor change); goes low when the FIFO is read empty.</li>
+<li>CLK: internal prescaler divides the system clock (2–31) to get the <b>100 kHz</b> internal clock.</li></ul>
+
+<h2>11.4 Scan modes</h2>
+<table class="keep t"><tr><th>Point</th><th>Encoded scan</th><th>Decoded scan</th></tr>
+<tr><td>SL₀–SL₃</td><td>binary count 0000–1111 → external <b>4-to-16 decoder</b></td><td>internally decoded — one line low at a time (1-of-4)</td></tr>
+<tr><td>Display digits</td><td><mark>up to 16</mark></td><td>4</td></tr>
+<tr><td>Keyboard</td><td>8 rows × 8 columns = <mark>64 keys</mark> (3-to-8 decoder for rows)</td><td>4 × 8 = 32 keys</td></tr></table>
+
+<h2>11.5 Keyboard modes</h2>
+<ul><li><b>Scanned keyboard</b> — two-key lockout or N-key rollover: each key closure is debounced and its code (scan row, return column, SHIFT, CNTL) stored in the FIFO.</li>
+<li><b>Scanned sensor matrix</b>: the 8 × 8 RAM shows the state of 64 switches/sensors (not FIFO); IRQ on any change.</li>
+<li><b>Strobed input</b>: data on return lines entered into FIFO on the rising edge of CNTL/STB.</li></ul>
+<div class="fig" data-fig="dp8279code"></div>
+
+<h2>11.6 Display modes</h2>
+<ul><li>8-character or 16-character display; <b>left entry</b> (typewriter — first character at the left) or <b>right entry</b> (calculator — characters shift left as new ones enter at the right).</li>
+<li>Display RAM can auto-increment on each write; blanking and write-inhibit of nibbles A or B (for 4-bit displays).</li></ul>
+
+<h2>11.7 Command words (written with A₀ = 1)</h2>
+<table class="keep t"><tr><th>D₇D₆D₅</th><th>Command</th><th>Other bits</th></tr>
+<tr><td>000</td><td><b>Keyboard / display mode set</b></td><td>0 0 0 D D K K K — DD display mode, KKK keyboard mode</td></tr>
+<tr><td>001</td><td><b>Program clock</b></td><td>P P P P P = prescaler 2–31</td></tr>
+<tr><td>010</td><td>Read FIFO / sensor RAM</td><td>AI (auto-increment), AAA row address</td></tr>
+<tr><td>011</td><td>Read display RAM</td><td>AI, AAAA address</td></tr>
+<tr><td>100</td><td>Write display RAM</td><td>AI, AAAA address</td></tr>
+<tr><td>101</td><td>Display write inhibit / blanking</td><td>IW<sub>A</sub>, IW<sub>B</sub>, BL<sub>A</sub>, BL<sub>B</sub></td></tr>
+<tr><td>110</td><td>Clear</td><td>clear display RAM / FIFO / all</td></tr>
+<tr><td>111</td><td>End interrupt / error mode set</td><td>clears IRQ (sensor mode); sets N-key rollover error mode</td></tr></table>
+<table class="t"><tr><th>DD</th><th>Display</th><th>KKK</th><th>Keyboard</th></tr>
+<tr><td>00</td><td>8 × 8-bit, left entry</td><td>000</td><td>encoded scan, 2-key lockout</td></tr>
+<tr><td>01</td><td>16 × 8-bit, left entry</td><td>001</td><td>decoded scan, 2-key lockout</td></tr>
+<tr><td>10</td><td>8 × 8-bit, right entry</td><td>010</td><td>encoded scan, N-key rollover</td></tr>
+<tr><td>11</td><td>16 × 8-bit, right entry</td><td>011</td><td>decoded scan, N-key rollover</td></tr>
+<tr><td></td><td></td><td>100 / 101</td><td>encoded / decoded sensor matrix</td></tr>
+<tr><td></td><td></td><td>110 / 111</td><td>strobed input, encoded / decoded display</td></tr></table>
+
+<h2>11.8 Two-key lockout vs N-key rollover</h2>
+<table class="t"><tr><th>Two-key lockout</th><th>N-key rollover</th></tr>
+<tr><td>if two keys are pressed together, only the <b>first</b> is accepted (the second is locked out until the first is released); if both are pressed exactly together, the last one released is taken</td><td>every key pressed is accepted and stored in the FIFO in the <b>order pressed</b>, each debounced independently</td></tr>
+<tr><td>simple, avoids errors</td><td>fast typists; FIFO overrun → error flag</td></tr></table>
+
+<h2>11.9 Interfacing steps</h2>
+<ol class="steps"><li>Write the mode-set command (e.g. 00H: 8-digit left entry, encoded 2-key lockout).</li><li>Write the clock command (e.g. 3EH → divide by 30 for 3 MHz).</li><li>Clear command, then write display RAM (command 90H + seven-segment codes as data).</li><li>Read keys: wait for IRQ (or check status bits D₀–D₂ = number of characters in FIFO), send 40H, read data.</li></ol>
+
+<!-- ============================== CHAPTER 12 ============================== -->
+<section class="chap" data-head="12 · 8257 DMA Controller &amp; Companion Chips">
+  <div class="cn">12</div><h1>8257 DMA Controller &amp; Companion Chips</h1>
+  <p class="lead">Direct memory access — a controller moves blocks between I/O and memory while the CPU waits in HOLD. The 8257's channels, registers, signals and modes; plus a quick look at 8259 and 8251.</p>
+  <div class="fig" data-fig="dp8257"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Why DMA</li><li>DMA sequence</li><li>8257 features</li><li>Signals</li><li>Registers per channel</li><li>Mode-set register</li><li>Status register</li><li>8257 vs 8237</li><li>8259 PIC in brief</li><li>8251 USART in brief</li></ol></div>
+  <p class="wt">★ Often asked: 4 channels, 16-bit address + 14-bit count (16 K bytes), HRQ → HOLD, HLDA, DRQ/DACK, AEN &amp; ADSTB with 8212 latch, TC and MARK, rotating priority, auto-load uses channel 2 &amp; 3.</p>
+</section>
+
+<h2>12.1 Why DMA</h2>
+<ul><li>Programmed or interrupt I/O moves every byte through the CPU (read, then write) → slow. DMA moves data <b>directly</b> between I/O and memory at bus speed — for disks, video, high-speed ADC, network cards.</li></ul>
+
+<h2>12.2 DMA sequence</h2>
+<ol class="steps"><li>CPU programs the DMA controller (start address, byte count, direction, mode).</li><li>Device raises <b>DRQ</b> (DMA request).</li><li>Controller raises <b>HRQ</b> → CPU <b>HOLD</b>.</li><li>CPU finishes the machine cycle, floats its buses, answers <b>HLDA</b>.</li><li>Controller sends <b>DACK</b> to the device, drives the address bus and MEMR̄/IOW̄ (or IOR̄/MEMW̄) → one byte per DMA cycle; address +1, count −1.</li><li>At the end (count = 0) → <b>TC</b> (terminal count) high; HRQ removed → CPU resumes.</li></ol>
+
+<h2>12.3 8257 features</h2>
+<ul><li>40-pin, +5 V; <b>4 independent channels</b> (CH0–CH3), each with a <b>16-bit address</b> register and a <b>14-bit</b> terminal-count register → up to <mark class="p">16 K bytes</mark> (16 384) per block.</li>
+<li>Priority: <b>fixed</b> (CH0 highest) or <b>rotating</b>. Transfer types: DMA write (I/O → memory), DMA read (memory → I/O), DMA verify (no transfer — checks).</li>
+<li>Works with the 8085 at 3 MHz; needs an <b>8212</b> (or 74LS373) latch for the upper address byte.</li></ul>
+
+<h2>12.4 Signals</h2>
+<table class="keep t"><tr><th>Signal</th><th>Function</th></tr>
+<tr><td>DRQ₀–DRQ₃ (in)</td><td>DMA requests from devices</td></tr>
+<tr><td>DACK̄₀–DACK̄₃ (out)</td><td>DMA acknowledge (select the device)</td></tr>
+<tr><td>HRQ (out) / HLDA (in)</td><td>hold request to CPU / hold acknowledge from CPU</td></tr>
+<tr><td>A₀–A₃ (bidirectional), A₄–A₇ (out)</td><td>register select when CPU programs it; lower address during DMA</td></tr>
+<tr><td>D₀–D₇</td><td>data; carries upper address byte A₈–A₁₅ during DMA (latched by ADSTB)</td></tr>
+<tr><td><b>ADSTB</b></td><td>address strobe — latches A₈–A₁₅ into 8212</td></tr>
+<tr><td><b>AEN</b></td><td>address enable — disables CPU's address latch / bus during DMA</td></tr>
+<tr><td>MEMR̄, MEMW̄, IOR̄, IOW̄</td><td>bus control during DMA</td></tr>
+<tr><td><b>TC</b></td><td>terminal count — last cycle of the block</td></tr>
+<tr><td><b>MARK</b></td><td>high every <mark class="p">128</mark> cycles (from end of count) — for sector-based devices</td></tr>
+<tr><td>READY, CLK, RESET, CS̄</td><td>as usual</td></tr></table>
+
+<h2>12.5 Registers per channel</h2>
+<ul><li><b>DMA address register</b> (16-bit): starting memory address — written LSB then MSB.</li>
+<li><b>Terminal count register</b> (16-bit): lower <b>14 bits = N − 1</b> (number of bytes − 1); upper 2 bits = operation:</li></ul>
+<table class="t"><tr><th>D₁₅ D₁₄</th><th>Operation</th></tr>
+<tr><td>0 0</td><td>DMA verify</td></tr><tr><td>0 1</td><td>DMA <b>write</b> (I/O → memory: IOR̄ + MEMW̄)</td></tr><tr><td>1 0</td><td>DMA <b>read</b> (memory → I/O: MEMR̄ + IOW̄)</td></tr><tr><td>1 1</td><td>illegal</td></tr></table>
+
+<h2>12.6 Mode-set register (write only)</h2>
+<table class="t"><tr><th>Bit</th><th>Name</th><th>Meaning</th></tr>
+<tr><td>D₇</td><td>AL</td><td><b>auto-load</b>: CH2 registers reloaded from CH3 at TC (repeat / chained blocks)</td></tr>
+<tr><td>D₆</td><td>TCS</td><td>TC stop — disable channel at TC</td></tr>
+<tr><td>D₅</td><td>EW</td><td>extended write (early write pulse for slow devices)</td></tr>
+<tr><td>D₄</td><td>RP</td><td>rotating priority (0 = fixed)</td></tr>
+<tr><td>D₃–D₀</td><td>EN3–EN0</td><td>enable channels 3–0</td></tr></table>
+
+<h2>12.7 Status register (read only)</h2>
+<ul><li>D₀–D₃: TC status of channels 0–3 (set at TC, cleared on read); D₄: update flag (auto-load in progress).</li></ul>
+
+<h2>12.8 8257 vs 8237</h2>
+<table class="t"><tr><th>8257</th><th>8237 (used in IBM PC)</th></tr>
+<tr><td>4 channels, 14-bit count (16 K)</td><td>4 channels, 16-bit count (64 K), cascadable</td></tr>
+<tr><td>no memory-to-memory</td><td>memory-to-memory transfer possible</td></tr>
+<tr><td>single mode</td><td>single, block, demand, cascade modes</td></tr></table>
+
+<h2>12.9 8259 programmable interrupt controller (brief)</h2>
+<ul><li>Handles <b>8</b> vectored priority interrupts (IR₀–IR₇); cascade with one master + 8 slaves → <mark class="p">64</mark> interrupts. Registers: IRR (requests), ISR (in service), IMR (mask), priority resolver.</li>
+<li>Programmed with <b>ICW1–ICW4</b> (initialisation) and <b>OCW1–OCW3</b> (operation). Modes: fully nested (default), rotating, special mask, polled; edge or level triggered; EOI command at the end of an ISR.</li></ul>
+
+<h2>12.10 8251 USART (brief)</h2>
+<ul><li>Universal synchronous/asynchronous receiver-transmitter: parallel ↔ serial conversion, 5–8 data bits, parity, 1/1.5/2 stop bits; baud factor ×1, ×16, ×64. Signals TxD, RxD, TxRDY, RxRDY, TxE, CTS̄, RTS̄, DSR̄, DTR̄. C/D̄ selects control or data. RS-232 levels via MAX232.</li></ul>
+<table class="t"><tr><th>Chip</th><th>Job</th><th>Key number</th></tr>
+<tr><td>8255</td><td>parallel I/O</td><td>24 lines, 3 ports</td></tr>
+<tr><td>8253/8254</td><td>timer</td><td>3 × 16-bit counters, 6 modes</td></tr>
+<tr><td>8279</td><td>keyboard/display</td><td>64 keys, 16 digits, 8-byte FIFO</td></tr>
+<tr><td>8257</td><td>DMA</td><td>4 channels, 16 K bytes</td></tr>
+<tr><td>8259</td><td>interrupt controller</td><td>8 inputs, 64 cascaded</td></tr>
+<tr><td>8251</td><td>serial (USART)</td><td>sync + async</td></tr></table>
+
+<!-- ============================== CHAPTER 13 ============================== -->
+<section class="chap" data-head="13 · Embedded Processors: ARM &amp; PIC">
+  <div class="cn">13</div><h1>Embedded Processors: ARM &amp; PIC (basics)</h1>
+  <p class="lead">The two families that run today's embedded world — ARM's 32-bit RISC cores with their registers, modes and pipeline, and Microchip's PIC with W register, banks and Harvard design. Plus what makes a DSP processor special.</p>
+  <div class="fig" data-fig="dpembed"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Embedded systems</li><li>ARM features</li><li>ARM registers &amp; CPSR</li><li>ARM operating modes &amp; exceptions</li><li>ARM pipeline &amp; Thumb</li><li>ARM instructions</li><li>ARM families &amp; Cortex profiles</li><li>PIC features</li><li>PIC16F877A at a glance</li><li>PIC registers &amp; memory</li><li>PIC instruction set</li><li>PIC vs 8051 vs ARM</li><li>DSP processors</li></ol></div>
+  <p class="wt">★ Often asked: ARM = RISC load/store, R13 SP, R14 LR, R15 PC, CPSR NZCV, 7 modes, 3-stage pipeline (ARM7), Thumb 16-bit; PIC = Harvard RISC, 35 instructions, W register, 14-bit instruction word, 4 clocks per instruction.</p>
+</section>
+
+<h2>13.1 Embedded systems</h2>
+<ul><li>A computer built into a product for one dedicated job, often real-time, with tight limits on cost, size and power (meters, relays, inverters, phones, cars). Hardware: processor/MCU, memory, sensors, actuators, communication (UART, SPI, I²C, CAN); software: firmware / RTOS.</li></ul>
+
+<h2>13.2 ARM features</h2>
+<ul><li>Advanced (Acorn) RISC Machine; designed by ARM Ltd, licensed as IP cores to chip makers.</li>
+<li><b>32-bit RISC</b>, <mark>load/store architecture</mark> (data processing only on registers), fixed 32-bit instructions, large register file, <b>conditional execution</b> of almost every instruction, <b>barrel shifter</b> in the data path (shift + operate in one instruction), low power — the reason it dominates mobile devices.</li>
+<li>Bi-endian (little-endian default); 4 GB address space; AMBA buses (AHB, APB) for peripherals.</li></ul>
+
+<h2>13.3 ARM registers and CPSR</h2>
+<div class="fig" data-fig="dparm"></div>
+<ul><li><b>37 registers</b> in ARM7: 31 general-purpose 32-bit + 6 status; <b>16 visible</b> at a time: R0–R15 + CPSR.</li>
+<li><b>R13 = SP</b> (stack pointer), <b>R14 = LR</b> (link register — return address on BL), <b>R15 = PC</b>.</li>
+<li><b>CPSR</b> (current program status register): condition flags <b>N</b> (negative), <b>Z</b> (zero), <b>C</b> (carry), <b>V</b> (overflow); control bits <b>I</b> (IRQ disable), <b>F</b> (FIQ disable), <b>T</b> (Thumb state), mode bits M[4:0]. <b>SPSR</b> saves CPSR on an exception.</li>
+<li>Banked registers: each exception mode has its own R13, R14 (FIQ also R8–R12) → fast switching.</li></ul>
+
+<h2>13.4 Operating modes and exceptions</h2>
+<table class="keep t"><tr><th>Mode</th><th>Entered by</th><th>Privileged?</th></tr>
+<tr><td>User</td><td>normal programs</td><td>no</td></tr>
+<tr><td><b>FIQ</b></td><td>fast interrupt</td><td>yes</td></tr>
+<tr><td><b>IRQ</b></td><td>normal interrupt</td><td>yes</td></tr>
+<tr><td>Supervisor (SVC)</td><td>reset, SWI/SVC instruction</td><td>yes</td></tr>
+<tr><td>Abort</td><td>memory access failure (prefetch / data abort)</td><td>yes</td></tr>
+<tr><td>Undefined</td><td>undefined instruction</td><td>yes</td></tr>
+<tr><td>System</td><td>privileged OS tasks (user registers)</td><td>yes</td></tr></table>
+<table class="t"><tr><th>Vector</th><th>Exception</th><th>Vector</th><th>Exception</th></tr>
+<tr><td>0x00</td><td>Reset (highest priority)</td><td>0x10</td><td>Data abort</td></tr>
+<tr><td>0x04</td><td>Undefined instruction</td><td>0x14</td><td>reserved</td></tr>
+<tr><td>0x08</td><td>Software interrupt (SWI)</td><td><mark>0x18</mark></td><td>IRQ</td></tr>
+<tr><td>0x0C</td><td>Prefetch abort</td><td><mark>0x1C</mark></td><td>FIQ (last → ISR can start right there, no branch)</td></tr></table>
+<p class="rem"><b>Remember:</b> priority: Reset &gt; Data abort &gt; FIQ &gt; IRQ &gt; Prefetch abort &gt; Undefined / SWI. FIQ is faster than IRQ (more banked registers, last vector).</p>
+
+<h2>13.5 Pipeline and Thumb</h2>
+<div class="fig" data-fig="dppipe"></div>
+<ul><li>ARM7: <b>3-stage</b> pipeline — Fetch, Decode, Execute; PC = current instruction + 8. ARM9: 5-stage (F, D, E, Memory, Write-back), Harvard caches. Cortex-A: deeper (8–15 stages).</li>
+<li><b>ARM7TDMI</b> = <b>T</b>humb (16-bit instruction set, ~30 % smaller code) · <b>D</b>ebug · <b>M</b>ultiplier (fast 32 × 8) · <b>I</b>CE (embedded in-circuit emulator). Thumb-2 mixes 16/32-bit; Cortex-M3/M4 run Thumb-2 only.</li>
+<li>Jazelle: Java byte-code execution (ARMv5TEJ).</li></ul>
+
+<h2>13.6 ARM instructions (classes)</h2>
+<table class="t"><tr><th>Class</th><th>Examples</th></tr>
+<tr><td>Data processing</td><td>MOV, MVN, ADD, ADC, SUB, RSB, AND, ORR, EOR, BIC, CMP, CMN, TST, TEQ; MUL, MLA</td></tr>
+<tr><td>Load / store</td><td>LDR, STR, LDRB, STRB, LDM / STM (multiple registers), SWP</td></tr>
+<tr><td>Branch</td><td>B, <b>BL</b> (branch with link → LR), BX (switch ARM/Thumb)</td></tr>
+<tr><td>Status register</td><td>MRS, MSR</td></tr>
+<tr><td>Software interrupt</td><td>SWI / SVC</td></tr></table>
+<ul><li>Condition suffixes: EQ, NE, CS/HS, CC/LO, MI, PL, VS, VC, HI, LS, GE, LT, GT, LE, AL. Suffix <b>S</b> (e.g. ADDS) updates the flags. Example: ADD R0, R1, R2, LSL #2 → R0 = R1 + 4 × R2 (barrel shifter).</li></ul>
+
+<h2>13.7 ARM families and Cortex profiles</h2>
+<table class="t"><tr><th>Family / profile</th><th>Use</th></tr>
+<tr><td>ARM7 (ARMv4T), ARM9, ARM11</td><td>classic cores (old phones, routers)</td></tr>
+<tr><td><b>Cortex-A</b> (Application)</td><td>smartphones, tablets, Linux — MMU, high performance</td></tr>
+<tr><td><b>Cortex-R</b> (Real-time)</td><td>hard-disk controllers, automotive, deterministic</td></tr>
+<tr><td><b>Cortex-M</b> (Microcontroller)</td><td>low-cost MCUs (STM32, LPC), NVIC interrupt controller, low power</td></tr></table>
+
+<h2>13.8 PIC features</h2>
+<ul><li>Peripheral Interface Controller by <b>Microchip</b>. <b>RISC + Harvard</b> architecture: separate program (flash, 12/14/16-bit words) and data (8-bit) buses → fetch and execute overlap (<b>2-stage pipeline</b>).</li>
+<li>Families: baseline (12-bit instruction), <b>mid-range PIC16 (14-bit instruction, 35 instructions)</b>, PIC18 (16-bit instruction, ~75 instructions), PIC24/dsPIC (16-bit data), PIC32 (MIPS 32-bit).</li>
+<li><b>One instruction cycle = 4 oscillator clocks</b> (F<sub>osc</sub>/4) → 20 MHz gives 5 MIPS; most instructions single-cycle, branches 2 cycles.</li></ul>
+
+<h2>13.9 PIC16F877A at a glance</h2>
+<table class="keep t"><tr><th>Feature</th><th>Value</th></tr>
+<tr><td>Program memory</td><td>8 K × 14-bit words flash</td></tr>
+<tr><td>Data RAM / EEPROM</td><td>368 bytes / 256 bytes</td></tr>
+<tr><td>I/O</td><td>40 pins, 33 I/O in 5 ports (A–E)</td></tr>
+<tr><td>Timers</td><td>Timer0 (8-bit), Timer1 (16-bit), Timer2 (8-bit)</td></tr>
+<tr><td>ADC</td><td>10-bit, 8 channels</td></tr>
+<tr><td>CCP</td><td>2 capture/compare/<b>PWM</b> modules</td></tr>
+<tr><td>Serial</td><td>USART, MSSP (SPI / I²C)</td></tr>
+<tr><td>Stack</td><td>8-level hardware stack (not in RAM)</td></tr>
+<tr><td>Others</td><td>watchdog timer, brown-out reset, power-up timer, sleep, ICSP, 14 interrupt sources, max 20 MHz</td></tr></table>
+<p class="rem"><b>Remember:</b> PIC16F84A: 1 K flash, 68 B RAM, 64 B EEPROM, 13 I/O, one timer — the classic beginner's chip.</p>
+
+<h2>13.10 PIC registers and memory</h2>
+<ul><li><b>W (working) register</b> = the accumulator — every two-operand operation uses W.</li>
+<li>Data memory = <b>register file</b> (SFRs + general purpose registers) divided into <b>4 banks</b> (128 bytes each) selected by <b>RP1, RP0</b> bits of the STATUS register; IRP for indirect addressing via FSR/INDF.</li>
+<li><b>STATUS</b>: IRP, RP1, RP0, TO̅ (time-out), PD̅ (power-down), Z, DC (digit carry), C.</li>
+<li>Other SFRs: PCL/PCLATH (13-bit PC), OPTION_REG, INTCON, TRISx (1 = input, 0 = output) and PORTx.</li></ul>
+
+<h2>13.11 PIC instruction set (35, mid-range)</h2>
+<table class="t"><tr><th>Group</th><th>Examples</th></tr>
+<tr><td>Byte-oriented file register</td><td>MOVF f,d · MOVWF f · ADDWF · SUBWF · ANDWF · IORWF · XORWF · INCF · DECF · COMF · CLRF · CLRW · RLF · RRF · SWAPF · DECFSZ · INCFSZ (d = 0 → W, 1 → f)</td></tr>
+<tr><td>Bit-oriented</td><td>BCF f,b · BSF f,b · BTFSC (skip if clear) · BTFSS (skip if set)</td></tr>
+<tr><td>Literal &amp; control</td><td>MOVLW k · ADDLW · SUBLW · ANDLW · IORLW · XORLW · GOTO · CALL · RETURN · RETLW · RETFIE · NOP · CLRWDT · SLEEP</td></tr></table>
+
+<h2>13.12 PIC vs 8051 vs ARM</h2>
+<table class="keep t"><tr><th>Point</th><th>8051</th><th>PIC16</th><th>ARM (Cortex-M)</th></tr>
+<tr><td>Architecture</td><td>CISC, Harvard</td><td>RISC, Harvard</td><td>RISC, load/store (Harvard buses in M3/M4)</td></tr>
+<tr><td>Data width</td><td>8-bit</td><td>8-bit</td><td>32-bit</td></tr>
+<tr><td>Instructions</td><td>111</td><td>35</td><td>Thumb-2 (~100+)</td></tr>
+<tr><td>Clocks / instruction</td><td>12 per machine cycle</td><td>4</td><td>~1</td></tr>
+<tr><td>Accumulator</td><td>A</td><td>W</td><td>any register</td></tr>
+<tr><td>On-chip ADC, PWM</td><td>no (classic)</td><td>yes</td><td>yes</td></tr></table>
+
+<h2>13.13 DSP processors</h2>
+<ul><li>Special processors for signal processing (filters, FFT): <b>Harvard / modified Harvard</b> with multiple buses, single-cycle <b>MAC</b> (multiply-accumulate) unit, barrel shifter, <b>circular buffers</b> and <b>bit-reversed addressing</b> (for FFT), zero-overhead loops, pipelining.</li>
+<li>Examples: TI TMS320 series (C2000 for motor control / power electronics, C5000, C6000), Analog Devices SHARC/Blackfin, Microchip dsPIC. Fixed-point (cheap, low power) vs floating-point (easy, wide dynamic range).</li></ul>
+
+<!-- ============================== CHAPTER 14 ============================== -->
+<section class="chap" data-head="14 · Classification of Signals &amp; Systems">
+  <div class="cn">14</div><h1>Classification of Signals &amp; Systems</h1>
+  <p class="lead">The vocabulary of DSP: elementary signals, every way of classifying a signal, the system properties with quick tests, LTI systems, convolution and stability.</p>
+  <div class="fig" data-fig="dpsigs"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Elementary signals</li><li>Continuous vs discrete, analog vs digital</li><li>Deterministic vs random</li><li>Periodic vs aperiodic</li><li>Even vs odd</li><li>Energy vs power</li><li>Causal, anti-causal, non-causal</li><li>Operations on signals</li><li>System properties</li><li>Quick tests table</li><li>LTI systems &amp; convolution</li><li>Stability &amp; causality of LTI</li><li>Difference equations &amp; z-transform</li><li>Sampling</li></ol></div>
+  <p class="wt">★ Often asked: cos ω₀n periodic only if ω₀/2π rational, N = LCM, even part [x(t) + x(−t)]/2, y = t·x(t) linear but time-variant, BIBO stable ⇔ Σ|h(n)| &lt; ∞, causal ⇔ h(n) = 0 for n &lt; 0, Nyquist rate 2f<sub>max</sub>.</p>
+</section>
+
+<h2>14.1 Elementary signals</h2>
+<table class="keep t"><tr><th>Signal</th><th>Continuous</th><th>Discrete</th></tr>
+<tr><td>Unit impulse</td><td>δ(t): ∫δ(t)dt = 1, zero except at t = 0</td><td>δ(n) = 1 at n = 0, else 0</td></tr>
+<tr><td>Unit step</td><td>u(t) = 1 for t ≥ 0</td><td>u(n) = 1 for n ≥ 0</td></tr>
+<tr><td>Unit ramp</td><td>r(t) = t u(t)</td><td>r(n) = n u(n)</td></tr>
+<tr><td>Exponential</td><td>e<sup>at</sup></td><td>aⁿ (decays if |a| &lt; 1)</td></tr>
+<tr><td>Sinusoid</td><td>A cos(Ω₀t + φ)</td><td>A cos(ω₀n + φ)</td></tr></table>
+<div class="box f"><b class="tag">Formula · relations</b><div class="eq">δ(t) = du/dt · u(t) = ∫δ dt · r(t) = ∫u dt &nbsp;·&nbsp; δ(n) = u(n) − u(n − 1) · u(n) = Σ<sub>k≤n</sub> δ(k)</div><div class="eq">sifting: ∫x(t)δ(t − t₀)dt = x(t₀) · x(n)δ(n − n₀) = x(n₀)δ(n − n₀) · δ(at) = δ(t)/|a|</div></div>
+
+<h2>14.2 Continuous vs discrete, analog vs digital</h2>
+<ul><li><b>Continuous-time</b>: defined for every t. <b>Discrete-time</b>: defined only at integer n (samples).</li>
+<li><b>Analog</b>: continuous time and continuous amplitude. <b>Digital</b>: discrete time and quantised amplitude.</li></ul>
+
+<h2>14.3 Deterministic vs random</h2>
+<ul><li><b>Deterministic</b>: exactly described by a formula/table at every instant. <b>Random</b>: only described statistically (noise, speech).</li></ul>
+
+<h2>14.4 Periodic vs aperiodic</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">x(t + T) = x(t) · x(n + N) = x(n), N integer</div><div class="eq">cos(Ω₀t): T = 2π/Ω₀ &nbsp;·&nbsp; cos(ω₀n) periodic <b>only if ω₀/2π = k/N is rational</b> → N = 2πk/ω₀ (smallest integer)</div><div class="eq">sum of periodic signals: period = <b>LCM</b> of individual periods (CT sum periodic only if T₁/T₂ is rational)</div></div>
+<p class="tip"><b>Exam tip:</b> cos(πn/2) + cos(πn/3): N₁ = 4, N₂ = 6 → N = 12. cos(n) is <b>not</b> periodic (1/2π irrational). sin(40πt) → T = 1/20 s.</p>
+
+<h2>14.5 Even vs odd</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">even: x(−t) = x(t) · odd: x(−t) = −x(t)</div><div class="eq"><b>x<sub>e</sub>(t) = [x(t) + x(−t)]/2</b> · <b>x<sub>o</sub>(t) = [x(t) − x(−t)]/2</b> · x = x<sub>e</sub> + x<sub>o</sub></div><div class="eq">even × even = even · odd × odd = even · even × odd = odd · ∫ of odd over symmetric limits = 0</div></div>
+<div class="fig" data-fig="dpevenodd"></div>
+
+<h2>14.6 Energy vs power</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">E = Σ|x(n)|² (∫|x(t)|²dt) · P = lim (1/(2N + 1)) Σ<sub>−N</sub><sup>N</sup> |x(n)|²</div><div class="eq">energy signal: 0 &lt; E &lt; ∞, P = 0 · power signal: 0 &lt; P &lt; ∞, E = ∞</div></div>
+<ul><li>Finite-duration, bounded signals and decaying exponentials → energy. Periodic signals, u(t) → power (u(t): P = ½). Ramp t·u(t): neither.</li></ul>
+
+<h2>14.7 Causal, anti-causal, non-causal signals</h2>
+<ul><li><b>Causal</b>: x(n) = 0 for n &lt; 0. <b>Anti-causal</b>: x(n) = 0 for n &gt; 0. <b>Non-causal</b>: non-zero on both sides.</li></ul>
+
+<h2>14.8 Operations on signals</h2>
+<ul><li>Time shift x(n − k) (delay for k &gt; 0), folding / reversal x(−n), time scaling x(an) (compression for |a| &gt; 1), amplitude scaling, addition, multiplication.</li>
+<li>Order rule for x(at − b): <b>shift first, then scale</b> (or scale then shift by b/a). Down-sampling x(Mn) loses samples; up-sampling x(n/L) inserts zeros.</li></ul>
+
+<h2>14.9 System properties</h2>
+<div class="fig" data-fig="dpsysprop"></div>
+<table class="keep t"><tr><th>Property</th><th>Meaning / test</th></tr>
+<tr><td><b>Static (memoryless)</b></td><td>output depends only on the <b>present</b> input (y(n) = 3x(n)) · dynamic: needs past/future (delays, integrators)</td></tr>
+<tr><td><b>Linear</b></td><td>superposition: T[a x₁ + b x₂] = a y₁ + b y₂ (additivity + homogeneity). Zero input → zero output is necessary</td></tr>
+<tr><td><b>Time-invariant</b></td><td>shifting the input shifts the output: x(n − k) → y(n − k). Coefficients must not depend on n; no x(2n), x(−n)</td></tr>
+<tr><td><b>Causal</b></td><td>output depends on present and past inputs only (no future: x(n + 1), x(−n) for n &lt; 0)</td></tr>
+<tr><td><b>Stable (BIBO)</b></td><td>every bounded input gives a bounded output</td></tr>
+<tr><td><b>Invertible</b></td><td>distinct inputs give distinct outputs (inverse system exists)</td></tr></table>
+
+<h2>14.10 Quick tests table</h2>
+<table class="keep t"><tr><th>System</th><th>Linear</th><th>TI</th><th>Causal</th><th>Stable</th><th>Memory</th></tr>
+<tr><td>y(n) = x(n) + x(n − 1)</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>dynamic</td></tr>
+<tr><td>y(t) = t·x(t)</td><td>✓</td><td>✗</td><td>✓</td><td>✗</td><td>static</td></tr>
+<tr><td>y(n) = x²(n)</td><td>✗</td><td>✓</td><td>✓</td><td>✓</td><td>static</td></tr>
+<tr><td>y(n) = x(n) + 2</td><td>✗ (incrementally linear)</td><td>✓</td><td>✓</td><td>✓</td><td>static</td></tr>
+<tr><td>y(n) = x(−n)</td><td>✓</td><td>✗</td><td>✗</td><td>✓</td><td>dynamic</td></tr>
+<tr><td>y(n) = x(2n)</td><td>✓</td><td>✗</td><td>✗</td><td>✓</td><td>dynamic</td></tr>
+<tr><td>y(n) = x(n + 1)</td><td>✓</td><td>✓</td><td>✗</td><td>✓</td><td>dynamic</td></tr>
+<tr><td>y(t) = ∫<sub>−∞</sub><sup>t</sup> x(τ)dτ</td><td>✓</td><td>✓</td><td>✓</td><td>✗</td><td>dynamic</td></tr>
+<tr><td>y(t) = sin[x(t)]</td><td>✗</td><td>✓</td><td>✓</td><td>✓</td><td>static</td></tr>
+<tr><td>y(n) = n x(n)</td><td>✓</td><td>✗</td><td>✓</td><td>✗</td><td>static</td></tr>
+<tr><td>y(t) = x(t) cos ω<sub>c</sub>t (modulator)</td><td>✓</td><td>✗</td><td>✓</td><td>✓</td><td>static</td></tr></table>
+
+<h2>14.11 LTI systems and convolution</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">LTI system fully described by its impulse response h(n)</div><div class="eq"><b>y(n) = x(n) ∗ h(n) = Σ<sub>k</sub> x(k) h(n − k)</b> &nbsp;·&nbsp; y(t) = ∫x(τ)h(t − τ)dτ</div><div class="eq">lengths: L + M − 1 samples · y range starts at n<sub>x0</sub> + n<sub>h0</sub></div><div class="eq">properties: commutative, associative (cascade → h₁ ∗ h₂), distributive (parallel → h₁ + h₂); x ∗ δ(n − k) = x(n − k)</div></div>
+<div class="box der"><b class="tag">Method · convolution by hand</b><ol><li>Fold h(k) → h(−k).</li><li>Shift by n → h(n − k).</li><li>Multiply with x(k) point by point.</li><li>Sum → y(n). Repeat for every n (or use the tabular / multiplication method).</li></ol><div class="res">Σy(n) = (Σx)(Σh) — a quick check.</div></div>
+
+<h2>14.12 Stability and causality of LTI systems</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">BIBO stable ⇔ <b>Σ|h(n)| &lt; ∞</b> (∫|h(t)|dt &lt; ∞)</div><div class="eq">causal ⇔ <b>h(n) = 0 for n &lt; 0</b></div><div class="eq">z-domain: causal + stable ⇔ all poles <b>inside</b> the unit circle (s-domain: left half-plane)</div></div>
+<ul><li>h(n) = aⁿu(n) is stable if |a| &lt; 1. An FIR system (finite h) is always stable.</li></ul>
+
+<h2>14.13 Difference equations and z-transform</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">y(n) = −Σ<sub>k=1</sub><sup>N</sup> a<sub>k</sub> y(n − k) + Σ<sub>k=0</sub><sup>M</sup> b<sub>k</sub> x(n − k)</div><div class="eq">H(z) = Y(z)/X(z) = Σb<sub>k</sub>z<sup>−k</sup> / (1 + Σa<sub>k</sub>z<sup>−k</sup>) &nbsp;·&nbsp; X(z) = Σx(n)z<sup>−n</sup></div><div class="eq">aⁿu(n) ↔ 1/(1 − az<sup>−1</sup>), ROC |z| &gt; |a| · δ(n) ↔ 1 · x(n − k) ↔ z<sup>−k</sup>X(z)</div><div class="eq">frequency response H(e<sup>jω</sup>) = H(z) at z = e<sup>jω</sup> (on the unit circle)</div></div>
+<ul><li><b>Recursive</b> (a<sub>k</sub> ≠ 0, feedback) → IIR. <b>Non-recursive</b> (only b<sub>k</sub>) → FIR.</li>
+<li>ROC: causal → outside the outermost pole; anti-causal → inside the innermost pole; two-sided → a ring; ROC never contains poles; stable ⇔ ROC includes |z| = 1.</li></ul>
+
+<h2>14.14 Sampling</h2>
+<ul><li>Sampling theorem: f<sub>s</sub> ≥ 2f<sub>max</sub> (Nyquist rate); below it → aliasing. Digital frequency ω = 2πf/f<sub>s</sub> = ΩT (rad/sample); ω = π corresponds to f<sub>s</sub>/2 (folding frequency).</li>
+<li>Discrete-time frequencies ω and ω + 2π are identical → DT spectra are periodic with 2π.</li></ul>
+
+<!-- ============================== CHAPTER 15 ============================== -->
+<section class="chap" data-head="15 · DFT &amp; its Properties">
+  <div class="cn">15</div><h1>Discrete Fourier Transform &amp; its Properties</h1>
+  <p class="lead">The transform that a computer can actually calculate — definition, twiddle factors, the matrix form, every property (with the circular twists), and linear convolution by DFT.</p>
+  <div class="fig" data-fig="dptwiddle"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>From DTFT to DFT</li><li>DFT &amp; IDFT</li><li>Twiddle factor</li><li>Matrix form</li><li>Properties</li><li>Symmetry of a real sequence</li><li>Circular shift &amp; folding</li><li>Circular convolution</li><li>Linear convolution via DFT</li><li>Overlap-add &amp; overlap-save</li><li>Frequency resolution &amp; zero padding</li><li>Computational load</li></ol></div>
+  <p class="wt">★ Often asked: X(0) = Σx(n), X(N − k) = X*(k) for real x, W<sub>N</sub> = e<sup>−j2π/N</sup>, product of DFTs ↔ circular convolution, N ≥ L + M − 1, resolution f<sub>s</sub>/N, Parseval, DFT of {1,1,1,1} = {4,0,0,0}.</p>
+</section>
+
+<h2>15.1 From DTFT to DFT</h2>
+<ul><li>DTFT X(ω) = Σx(n)e<sup>−jωn</sup> — continuous in ω, periodic 2π → cannot be stored in a computer.</li>
+<li><b>DFT</b> = N equally spaced samples of the DTFT over one period: <b>X(k) = X(ω)|<sub>ω = 2πk/N</sub></b>, k = 0 … N − 1. Treats x(n) as one period of a periodic sequence (link with DFS).</li>
+<li>If N ≥ length L of x(n), x(n) can be recovered exactly; if N &lt; L → time-domain aliasing.</li></ul>
+
+<h2>15.2 DFT and IDFT</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>X(k) = Σ<sub>n=0</sub><sup>N−1</sup> x(n) W<sub>N</sub><sup>kn</sup></b>, k = 0 … N − 1</div><div class="eq"><b>x(n) = (1/N) Σ<sub>k=0</sub><sup>N−1</sup> X(k) W<sub>N</sub><sup>−kn</sup></b>, n = 0 … N − 1</div><div class="eq">W<sub>N</sub> = e<sup>−j2π/N</sup> (twiddle factor)</div></div>
+<p class="tip"><b>Exam tip:</b> IDFT trick — x(n) = (1/N)[DFT{X*(k)}]* → use the same DFT routine.</p>
+
+<h2>15.3 Twiddle factor</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">W<sub>N</sub><sup>N</sup> = 1 · W<sub>N</sub><sup>k+N</sup> = W<sub>N</sub><sup>k</sup> (periodicity) · <b>W<sub>N</sub><sup>k+N/2</sup> = −W<sub>N</sub><sup>k</sup></b> (symmetry) · W<sub>N</sub><sup>2</sup> = W<sub>N/2</sub></div><div class="eq">N = 4: W⁰ = 1, W¹ = −j, W² = −1, W³ = j &nbsp;·&nbsp; N = 8: W¹ = (1 − j)/√2, W² = −j, W³ = −(1 + j)/√2</div></div>
+
+<h2>15.4 Matrix form</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">X = W<sub>N</sub> x &nbsp;·&nbsp; x = (1/N) W<sub>N</sub>* X</div><div class="eq">W₄ = [1 1 1 1; 1 −j −1 j; 1 −1 1 −1; 1 j −1 −j]</div><div class="eq">DFT{1, 1, 1, 1} = {4, 0, 0, 0} · DFT{δ(n)} = {1, 1, 1, 1} · DFT{1, 0, 0, 0}… = all ones</div></div>
+
+<h2>15.5 Properties</h2>
+<table class="keep t"><tr><th>Property</th><th>Time domain</th><th>DFT</th></tr>
+<tr><td>Periodicity</td><td>x(n + N) = x(n)</td><td>X(k + N) = X(k)</td></tr>
+<tr><td>Linearity</td><td>a x₁ + b x₂</td><td>a X₁ + b X₂</td></tr>
+<tr><td><b>Circular time shift</b></td><td>x((n − m))<sub>N</sub></td><td>X(k) W<sub>N</sub><sup>km</sup> (magnitude unchanged)</td></tr>
+<tr><td>Circular frequency shift</td><td>x(n) W<sub>N</sub><sup>−ln</sup></td><td>X((k − l))<sub>N</sub></td></tr>
+<tr><td>Time reversal (circular folding)</td><td>x((−n))<sub>N</sub> = x(N − n)</td><td>X((−k))<sub>N</sub> = X(N − k)</td></tr>
+<tr><td>Complex conjugate</td><td>x*(n)</td><td>X*((−k))<sub>N</sub> = X*(N − k)</td></tr>
+<tr><td><b>Circular convolution</b></td><td>x₁(n) ⊛ x₂(n)</td><td><b>X₁(k) X₂(k)</b></td></tr>
+<tr><td>Multiplication</td><td>x₁(n) x₂(n)</td><td>(1/N) X₁(k) ⊛ X₂(k)</td></tr>
+<tr><td>Circular correlation</td><td>r<sub>xy</sub>(l) = Σx(n)y*((n − l))</td><td>X(k) Y*(k)</td></tr>
+<tr><td><b>Parseval</b></td><td>Σ|x(n)|²</td><td>(1/N) Σ|X(k)|²</td></tr>
+<tr><td>Duality</td><td>X(n)</td><td>N x((−k))<sub>N</sub></td></tr></table>
+
+<h2>15.6 Symmetry of a real sequence</h2>
+<div class="box star"><b class="tag">★ Frequently asked</b><ul><li>x(n) real → <b>X(N − k) = X*(k)</b> (conjugate symmetric): |X(k)| even, ∠X(k) odd, Re even, Im odd. So only X(0) … X(N/2) need be computed.</li><li><b>X(0) = Σ x(n)</b> (DC, always real for real x); <b>X(N/2) = Σ (−1)ⁿ x(n)</b> (real).</li><li>x(0) = (1/N) Σ X(k).</li><li>x real and even → X real and even; x real and odd → X purely imaginary and odd.</li></ul></div>
+<p class="tip"><b>Exam tip:</b> 8-point DFT of real x with X(1) = 2 − j3 → X(7) = 2 + j3.</p>
+
+<h2>15.7 Circular shift and folding</h2>
+<div class="fig" data-fig="dpcirc"></div>
+<ul><li>Place N samples anticlockwise on a circle; delay by m = rotate anticlockwise by m positions. x((n − m))<sub>N</sub> = x[(n − m) mod N].</li>
+<li>Circular folding: x((−n))<sub>N</sub> → x(0) stays, others read clockwise: {x(0), x(N − 1), …, x(1)}.</li></ul>
+
+<h2>15.8 Circular convolution</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">y(m) = Σ<sub>n=0</sub><sup>N−1</sup> x₁(n) x₂((m − n))<sub>N</sub></div></div>
+<ul><li>Methods: concentric circles, <b>matrix method</b> (circulant matrix of x₂ × column x₁), or DFT → multiply → IDFT.</li>
+<li>Both sequences must have the same length N (pad with zeros).</li></ul>
+
+<h2>15.9 Linear convolution via DFT</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">x(n) length L, h(n) length M → linear convolution length <b>L + M − 1</b></div><div class="eq">pad both with zeros to <b>N ≥ L + M − 1</b> → circular convolution = linear convolution</div><div class="eq">if N &lt; L + M − 1: circular result = linear result with the last (L + M − 1 − N) samples aliased onto the first ones</div></div>
+
+<h2>15.10 Overlap-add and overlap-save (long inputs)</h2>
+<table class="keep t"><tr><th>Point</th><th>Overlap-add</th><th>Overlap-save</th></tr>
+<tr><td>Input blocks</td><td>L new samples + (M − 1) <b>zeros</b> (non-overlapping input)</td><td>(M − 1) samples from the previous block + L new (overlapping input)</td></tr>
+<tr><td>Each block</td><td>N = L + M − 1 point circular (linear) convolution</td><td>N-point circular convolution</td></tr>
+<tr><td>Output</td><td>last M − 1 samples of each block <b>added</b> to the first M − 1 of the next</td><td>first M − 1 samples of each block <b>discarded</b> (aliased); rest saved</td></tr></table>
+
+<h2>15.11 Frequency resolution and zero padding</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">bin spacing Δf = <b>f<sub>s</sub>/N</b> · k-th bin frequency f<sub>k</sub> = k f<sub>s</sub>/N · ω<sub>k</sub> = 2πk/N</div><div class="eq">record length T₀ = N T<sub>s</sub> → Δf = 1/T₀</div></div>
+<ul><li><b>Zero padding</b> gives more (interpolated) samples of the same DTFT — a smoother plot — but <b>not</b> better true resolution; that needs a longer data record.</li>
+<li>Spectral leakage: a tone not exactly on a bin spreads into others (truncation by a rectangular window) → use windows (Hann, Hamming). Picket-fence effect: peaks between bins are missed.</li></ul>
+
+<h2>15.12 Computational load of direct DFT</h2>
+<ul><li>Each X(k): N complex multiplications, N − 1 complex additions → total <b>N²</b> complex multiplications and <b>N(N − 1)</b> complex additions (4N² real multiplications, N(4N − 2) real additions). Sines/cosines also needed.</li></ul>
+
+<!-- ============================== CHAPTER 16 ============================== -->
+<section class="chap" data-head="16 · FFT Computation">
+  <div class="cn">16</div><h1>FFT Computation</h1>
+  <p class="lead">The fast way to compute a DFT — split, reuse twiddle factors, and finish in (N/2)log₂N multiplications. Decimation in time, decimation in frequency, butterflies and bit reversal.</p>
+  <div class="fig" data-fig="dpfft8"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Idea of the FFT</li><li>Operation counts</li><li>Radix-2 DIT</li><li>DIT butterfly</li><li>Radix-2 DIF</li><li>DIF butterfly</li><li>DIT vs DIF</li><li>Bit reversal</li><li>In-place computation</li><li>IDFT by FFT</li><li>Other FFTs &amp; applications</li></ol></div>
+  <p class="wt">★ Often asked: (N/2)log₂N complex multiplications, N log₂N additions, log₂N stages, N/2 butterflies per stage, DIT input bit-reversed &amp; output natural, DIF the opposite, 3 (011) ↔ 6 (110) in 8-point.</p>
+</section>
+
+<h2>16.1 Idea of the FFT</h2>
+<ul><li>FFT (Cooley–Tukey, 1965) is not a new transform — it is a <b>fast algorithm</b> for the same DFT. It uses the symmetry and periodicity of W<sub>N</sub> and <b>divide and conquer</b>: an N-point DFT = two N/2-point DFTs + combining, recursively down to 2-point DFTs. Radix-2 needs N = 2<sup>ν</sup>.</li></ul>
+
+<h2>16.2 Operation counts</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">stages <b>ν = log₂N</b> · butterflies per stage <b>N/2</b> · total butterflies (N/2)log₂N</div><div class="eq">complex multiplications <b>(N/2) log₂N</b> · complex additions <b>N log₂N</b></div><div class="eq">speed improvement = N² / [(N/2)log₂N] = <b>2N/log₂N</b></div></div>
+<table class="keep t"><tr><th>N</th><th>Direct DFT (N²)</th><th>FFT (N/2)log₂N</th><th>Improvement</th></tr>
+<tr><td>4</td><td>16</td><td>4</td><td>4</td></tr>
+<tr><td>8</td><td>64</td><td>12</td><td>5.3</td></tr>
+<tr><td>16</td><td>256</td><td>32</td><td>8</td></tr>
+<tr><td>32</td><td>1024</td><td>80</td><td>12.8</td></tr>
+<tr><td>64</td><td>4096</td><td><mark class="p">192</mark></td><td>21.3</td></tr>
+<tr><td>1024</td><td>1 048 576</td><td>5120</td><td>204.8</td></tr></table>
+<p class="rem"><b>Remember:</b> many of these multiplications are by W⁰ = 1 or −j (trivial), so the count of non-trivial ones is even smaller; the exam formula is still (N/2)log₂N.</p>
+
+<h2>16.3 Radix-2 decimation in time (DIT)</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">split x(n) into even and odd samples: X(k) = G(k) + W<sub>N</sub><sup>k</sup> H(k)</div><div class="eq">X(k + N/2) = G(k) − W<sub>N</sub><sup>k</sup> H(k), k = 0 … N/2 − 1</div><div class="eq">G, H = N/2-point DFTs of x(2n) and x(2n + 1)</div></div>
+<ul><li>Repeat the split ν times. Input order becomes <b>bit-reversed</b>; output is in natural order. Twiddle factors in the last stage W⁰…W<sup>N/2−1</sup>.</li></ul>
+
+<h2>16.4 DIT butterfly</h2>
+<div class="fig" data-fig="dpbutter"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq">A′ = A + W B &nbsp;·&nbsp; B′ = A − W B &nbsp;(one complex multiplication, two complex additions)</div></div>
+
+<h2>16.5 Radix-2 decimation in frequency (DIF)</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">split X(k) into even and odd k: g(n) = x(n) + x(n + N/2), h(n) = [x(n) − x(n + N/2)] W<sub>N</sub><sup>n</sup></div><div class="eq">X(2k) = DFT<sub>N/2</sub>{g(n)}, X(2k + 1) = DFT<sub>N/2</sub>{h(n)}</div></div>
+
+<h2>16.6 DIF butterfly</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">A′ = A + B &nbsp;·&nbsp; B′ = (A − B) W &nbsp;(multiplication <b>after</b> the subtraction)</div></div>
+
+<h2>16.7 DIT vs DIF</h2>
+<table class="keep t"><tr><th>Point</th><th>DIT</th><th>DIF</th></tr>
+<tr><td>Splits</td><td>time samples x(n) into even/odd</td><td>frequency samples X(k) into even/odd</td></tr>
+<tr><td>Input order</td><td><mark>bit-reversed</mark></td><td>natural</td></tr>
+<tr><td>Output order</td><td>natural</td><td><mark>bit-reversed</mark></td></tr>
+<tr><td>Butterfly</td><td>multiply <b>before</b> add/subtract</td><td>multiply <b>after</b> subtract</td></tr>
+<tr><td>Operations</td><td colspan="2">same: (N/2)log₂N multiplications, N log₂N additions, in-place, ν stages</td></tr></table>
+
+<h2>16.8 Bit reversal</h2>
+<table class="t"><tr><th>n</th><th>binary</th><th>reversed</th><th>new n</th></tr>
+<tr><td>0</td><td>000</td><td>000</td><td>0</td></tr><tr><td>1</td><td>001</td><td>100</td><td>4</td></tr>
+<tr><td>2</td><td>010</td><td>010</td><td>2</td></tr><tr><td>3</td><td>011</td><td>110</td><td><mark>6</mark></td></tr>
+<tr><td>4</td><td>100</td><td>001</td><td>1</td></tr><tr><td>5</td><td>101</td><td>101</td><td>5</td></tr>
+<tr><td>6</td><td>110</td><td>011</td><td>3</td></tr><tr><td>7</td><td>111</td><td>111</td><td>7</td></tr></table>
+<p class="rem"><b>Remember:</b> 8-point DIT input order: x(0), x(4), x(2), x(6), x(1), x(5), x(3), x(7). Bit reversal depends on N (16-point uses 4 bits).</p>
+
+<h2>16.9 In-place computation</h2>
+<ul><li>A butterfly's outputs can be stored in the same locations as its inputs → only <b>N complex memory locations</b> needed for the whole FFT. Bit reversal is the price paid.</li></ul>
+
+<h2>16.10 IDFT by FFT</h2>
+<ul><li>Use the same flow graph with W<sup>−k</sup> and multiply the result by 1/N; or conjugate the input, run the forward FFT, conjugate the output and divide by N.</li></ul>
+
+<h2>16.11 Other FFTs and applications</h2>
+<ul><li>Radix-4 (fewer multiplications), split-radix, mixed-radix (N not power of 2), Goertzel algorithm (few bins, DTMF), chirp-z transform.</li>
+<li>Uses: spectrum analysers, fast convolution / filtering, correlation, power-quality harmonic analysis, OFDM (4G/5G, Wi-Fi), image processing.</li></ul>
+
+<!-- ============================== CHAPTER 17 ============================== -->
+<section class="chap" data-head="17 · FIR Filters">
+  <div class="cn">17</div><h1>FIR Filters</h1>
+  <p class="lead">Finite impulse response filters — always stable, can have exactly linear phase. The four linear-phase types, design by windows (with the window table), frequency sampling, and the realisation structures.</p>
+  <div class="fig" data-fig="dpgibbs"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Digital filter basics</li><li>FIR definition &amp; features</li><li>Linear phase condition</li><li>Four linear-phase types</li><li>Ideal filter impulse responses</li><li>Window method</li><li>Gibbs phenomenon</li><li>Window table</li><li>Kaiser window</li><li>Frequency sampling method</li><li>Optimal (equiripple) design</li><li>FIR structures</li></ol></div>
+  <p class="wt">★ Often asked: FIR always stable, linear phase if h(n) = ±h(N − 1 − n), delay (N − 1)/2, Gibbs ripples from rectangular truncation, Hamming 53 dB, Blackman 74 dB, rectangular 21 dB, main lobe 4π/N vs 8π/N, moving average y = ½[x(n) + x(n − 1)] is low-pass.</p>
+</section>
+
+<h2>17.1 Digital filter basics</h2>
+<div class="fig" data-fig="dpspec"></div>
+<ul><li>Specifications: pass-band edge ω<sub>p</sub>, stop-band edge ω<sub>s</sub>, pass-band ripple δ<sub>p</sub> (A<sub>p</sub> dB), stop-band attenuation δ<sub>s</sub> (A<sub>s</sub> dB), transition band ω<sub>s</sub> − ω<sub>p</sub>.</li>
+<li>A<sub>p</sub> = −20 log(1 − δ<sub>p</sub>) · A<sub>s</sub> = −20 log δ<sub>s</sub>. Digital ↔ analog: ω = ΩT = 2πf/f<sub>s</sub>.</li>
+<li>Types: low-pass, high-pass, band-pass, band-stop, all-pass, differentiator, Hilbert transformer, notch, comb.</li></ul>
+
+<h2>17.2 FIR definition and features</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">y(n) = Σ<sub>k=0</sub><sup>N−1</sup> h(k) x(n − k) = Σ b<sub>k</sub> x(n − k) &nbsp;·&nbsp; H(z) = Σ h(n) z<sup>−n</sup></div><div class="eq">order = N − 1 (length N) · all poles at z = 0 → <b>always stable</b></div></div>
+<ul><li><b>Non-recursive</b> (no feedback), finite-length h(n) — the impulse response <b>is</b> the coefficient list.</li>
+<li><b>Merits</b>: always stable; <mark>exact linear phase</mark> possible (no phase distortion — vital for data, images, audio); no limit cycles; less sensitive to coefficient quantisation; easy to design for any shape; efficient with FFT.</li>
+<li><b>Demerits</b>: needs a <mark>much higher order</mark> than IIR for a sharp cut-off → more multiplications, memory and delay; group delay (N − 1)/2 can be large.</li>
+<li>Moving-average filter y(n) = ½[x(n) + x(n − 1)] → low-pass (zero at ω = π); y(n) = ½[x(n) − x(n − 1)] → high-pass.</li></ul>
+
+<h2>17.3 Linear phase condition</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">symmetric <b>h(n) = h(N − 1 − n)</b> → θ(ω) = −αω · antisymmetric <b>h(n) = −h(N − 1 − n)</b> → θ(ω) = π/2 − αω</div><div class="eq"><b>α = (N − 1)/2</b> = constant phase delay = group delay (samples)</div></div>
+<ul><li>Zeros of a linear-phase FIR occur in groups: z₀, 1/z₀, z₀*, 1/z₀* (mirror images about the unit circle).</li></ul>
+
+<h2>17.4 The four linear-phase types</h2>
+<table class="keep t"><tr><th>Type</th><th>h(n)</th><th>N</th><th>Forced zero</th><th>Suitable for</th></tr>
+<tr><td>I</td><td>symmetric</td><td>odd</td><td>none</td><td><mark>any</mark> filter (LP, HP, BP, BS)</td></tr>
+<tr><td>II</td><td>symmetric</td><td>even</td><td>H(π) = 0 (z = −1)</td><td>LP, BP — <b>not HP / BS</b></td></tr>
+<tr><td>III</td><td>antisymmetric</td><td>odd</td><td>H(0) = H(π) = 0</td><td>BP, differentiator, Hilbert transformer</td></tr>
+<tr><td>IV</td><td>antisymmetric</td><td>even</td><td>H(0) = 0 (z = 1)</td><td>HP, BP, differentiator, Hilbert — <b>not LP</b></td></tr></table>
+
+<h2>17.5 Ideal filter impulse responses</h2>
+<div class="box f"><b class="tag">Formula · desired h<sub>d</sub>(n), delayed by α = (N − 1)/2</b><div class="eq">LPF: h<sub>d</sub>(n) = sin[ω<sub>c</sub>(n − α)] / [π(n − α)] · h<sub>d</sub>(α) = ω<sub>c</sub>/π</div><div class="eq">HPF: h<sub>d</sub>(n) = δ(n − α) − sin[ω<sub>c</sub>(n − α)]/[π(n − α)] · h<sub>d</sub>(α) = 1 − ω<sub>c</sub>/π</div><div class="eq">BPF: {sin[ω<sub>c2</sub>(n − α)] − sin[ω<sub>c1</sub>(n − α)]}/[π(n − α)] · BSF = δ − BPF</div></div>
+<ul><li>Ideal h<sub>d</sub>(n) is infinitely long and non-causal → must be <b>truncated</b> (window) and shifted (made causal).</li></ul>
+
+<h2>17.6 Window method</h2>
+<div class="box der"><b class="tag">Method · FIR design by windowing</b><ol><li>Choose the ideal H<sub>d</sub>(e<sup>jω</sup>) with linear phase e<sup>−jαω</sup>.</li><li>Find h<sub>d</sub>(n) by inverse DTFT.</li><li>Pick the window from the stop-band attenuation needed (table), and N from the transition width (main-lobe width).</li><li><b>h(n) = h<sub>d</sub>(n) · w(n)</b>, n = 0 … N − 1.</li><li>Check H(e<sup>jω</sup>); increase N if needed.</li></ol><div class="res">Simple, but ω<sub>p</sub>, ω<sub>s</sub> cannot be set exactly and δ<sub>p</sub> = δ<sub>s</sub> roughly.</div></div>
+
+<h2>17.7 Gibbs phenomenon</h2>
+<ul><li>Truncating h<sub>d</sub>(n) abruptly (rectangular window) = convolving H<sub>d</sub> with a sinc-like W(ω) → <b>oscillations (ripples) near the band edges</b>; the largest overshoot ≈ <mark class="p">9 %</mark> and does <b>not</b> decrease with N (only gets narrower).</li>
+<li>Cure: tapered windows (Hann, Hamming, Blackman, Kaiser) — lower side-lobes, but wider main lobe (wider transition band).</li></ul>
+
+<h2>17.8 Window table</h2>
+<div class="fig" data-fig="dpwin"></div>
+<table class="keep t"><tr><th>Window</th><th>w(n), 0 ≤ n ≤ N − 1</th><th>Main-lobe width</th><th>Peak side-lobe</th><th>Min stop-band attenuation</th></tr>
+<tr><td>Rectangular</td><td>1</td><td><mark>4π/N</mark> (narrowest)</td><td>−13 dB</td><td><mark class="p">21 dB</mark></td></tr>
+<tr><td>Bartlett (triangular)</td><td>1 − 2|n − α|/(N − 1)</td><td>8π/N</td><td>−25 dB</td><td>25 dB</td></tr>
+<tr><td>Hanning (Hann)</td><td>0.5 − 0.5 cos[2πn/(N − 1)]</td><td>8π/N</td><td>−31 dB</td><td><mark class="p">44 dB</mark></td></tr>
+<tr><td>Hamming</td><td>0.54 − 0.46 cos[2πn/(N − 1)]</td><td>8π/N</td><td>−41 dB</td><td><mark class="p">53 dB</mark></td></tr>
+<tr><td>Blackman</td><td>0.42 − 0.5 cos[2πn/(N − 1)] + 0.08 cos[4πn/(N − 1)]</td><td>12π/N</td><td>−57 dB</td><td><mark class="p">74 dB</mark></td></tr>
+<tr><td>Kaiser</td><td>I₀[β√(1 − ((n − α)/α)²)]/I₀(β)</td><td>adjustable</td><td>adjustable</td><td>adjustable by β</td></tr></table>
+<p class="tip"><b>Exam tip:</b> as you go down the table, side-lobes fall (better stop-band) but the main lobe widens (wider transition) — trade-off. Rule of thumb for N: N ≈ (main-lobe factor) × 2π/(ω<sub>s</sub> − ω<sub>p</sub>), e.g. Hamming N ≈ 8π/Δω.</p>
+
+<h2>17.9 Kaiser window</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">A = −20 log δ · β = 0.1102(A − 8.7) for A &gt; 50 · 0.5842(A − 21)<sup>0.4</sup> + 0.07886(A − 21) for 21 ≤ A ≤ 50 · 0 for A &lt; 21</div><div class="eq">N ≈ (A − 7.95)/(14.36 Δf) + 1 &nbsp;(Δf = transition width / f<sub>s</sub>)</div></div>
+<ul><li>One parameter β trades main-lobe width against side-lobe level → designer can meet any spec with near-minimum N. β = 0 gives the rectangular window.</li></ul>
+
+<h2>17.10 Frequency sampling method</h2>
+<ul><li>Specify H(k) = H<sub>d</sub>(e<sup>j2πk/N</sup>) at N equally spaced frequencies → h(n) = IDFT{H(k)}. Response is exact at the sample points, interpolated between them.</li>
+<li>Good for narrow-band filters (most H(k) = 0) and realised with a comb filter + resonators (frequency-sampling structure). Transition samples (e.g. 0.4) reduce ripples.</li></ul>
+
+<h2>17.11 Optimal (equiripple) design</h2>
+<ul><li><b>Parks–McClellan</b> (Remez exchange) minimises the maximum error → equal ripples in pass and stop bands → minimum N for given specs. Chebyshev approximation; used in MATLAB firpm.</li></ul>
+
+<h2>17.12 FIR structures</h2>
+<div class="fig" data-fig="dpfirdf"></div>
+<table class="t"><tr><th>Structure</th><th>Feature</th></tr>
+<tr><td><b>Direct form</b> (transversal / tapped delay line)</td><td>N multipliers, N − 1 delays, N − 1 adders</td></tr>
+<tr><td><b>Linear-phase form</b></td><td>uses symmetry → about <b>N/2</b> multipliers (N odd: (N + 1)/2)</td></tr>
+<tr><td>Cascade form</td><td>product of second-order sections</td></tr>
+<tr><td>Frequency-sampling form</td><td>comb filter (1 − z<sup>−N</sup>) + parallel resonators</td></tr>
+<tr><td>Lattice form</td><td>used in speech processing; reflection coefficients</td></tr></table>
+
+<!-- ============================== CHAPTER 18 ============================== -->
+<section class="chap" data-head="18 · IIR Filters: Butterworth &amp; Chebyshev">
+  <div class="cn">18</div><h1>IIR Filters: Butterworth &amp; Chebyshev</h1>
+  <p class="lead">Recursive filters designed from analog prototypes — the Butterworth and Chebyshev approximations, analog-to-digital mapping by impulse invariance and bilinear transformation, structures, and the FIR vs IIR verdict.</p>
+  <div class="fig" data-fig="dpbw"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>IIR definition &amp; features</li><li>Design route</li><li>Butterworth filter</li><li>Butterworth order &amp; poles</li><li>Chebyshev type I</li><li>Chebyshev order &amp; poles</li><li>Chebyshev type II, elliptic, Bessel</li><li>Butterworth vs Chebyshev</li><li>Frequency transformations</li><li>Approximation of derivatives</li><li>Impulse invariance</li><li>Bilinear transformation</li><li>Impulse invariance vs bilinear</li><li>IIR structures</li><li>Finite word-length effects</li><li>FIR vs IIR</li></ol></div>
+  <p class="wt">★ Often asked: Butterworth flat, −3 dB at Ω<sub>c</sub>, 20N dB/decade, poles on a circle; Chebyshev pass-band ripple, sharper, lower order, ellipse; bilinear: no aliasing, warping; impulse invariance: aliasing, not for HPF.</p>
+</section>
+
+<h2>18.1 IIR definition and features</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">y(n) = −Σ a<sub>k</sub>y(n − k) + Σ b<sub>k</sub>x(n − k) · H(z) = Σb<sub>k</sub>z<sup>−k</sup>/(1 + Σa<sub>k</sub>z<sup>−k</sup>)</div></div>
+<ul><li><b>Recursive</b> (feedback) → infinite-length h(n); has poles away from the origin → <mark>can be unstable</mark>; phase is <b>non-linear</b>.</li>
+<li><b>Merits</b>: sharp cut-off with <mark>low order</mark> → fewer multiplications, less memory, less delay; designs come directly from well-known analog filters.</li>
+<li><b>Demerits</b>: stability must be checked; non-linear phase; limit cycles and higher coefficient sensitivity.</li></ul>
+
+<h2>18.2 Design route</h2>
+<div class="box der"><b class="tag">Method · IIR from analog prototype</b><ol><li>Convert digital specs (ω<sub>p</sub>, ω<sub>s</sub>, A<sub>p</sub>, A<sub>s</sub>) to analog: Ω = ω/T (impulse invariance) or Ω = (2/T) tan(ω/2) (bilinear — <b>pre-warping</b>).</li><li>Choose the approximation (Butterworth / Chebyshev) and find order N and cut-off.</li><li>Write the normalised H(s) (Ω<sub>c</sub> = 1) from tables / poles; de-normalise (s → s/Ω<sub>c</sub>) and transform LP → HP/BP/BS if needed.</li><li>Map H(s) → H(z) (impulse invariance or bilinear).</li><li>Realise (direct form II, cascade or parallel).</li></ol><div class="res">Analog filter theory is mature — so IIR design borrows it.</div></div>
+
+<h2>18.3 Butterworth filter</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>|H(jΩ)|² = 1/[1 + (Ω/Ω<sub>c</sub>)<sup>2N</sup>]</b></div><div class="eq">|H(0)| = 1 · |H(jΩ<sub>c</sub>)| = 1/√2 (<b>−3 dB at Ω<sub>c</sub> for every N</b>) · roll-off <b>20N dB/decade</b> (6N dB/octave)</div></div>
+<ul><li><b>Maximally flat</b> pass band (first 2N − 1 derivatives zero at Ω = 0); <b>monotonic</b> in pass band and stop band — no ripples anywhere.</li>
+<li>Only poles (all-pole filter); as N → ∞ it approaches the ideal brick wall.</li>
+<li>Phase is fairly smooth (better than Chebyshev); transition band wider.</li></ul>
+
+<h2>18.4 Butterworth order and poles</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>N ≥ log[(10<sup>0.1A<sub>s</sub></sup> − 1)/(10<sup>0.1A<sub>p</sub></sup> − 1)] / [2 log(Ω<sub>s</sub>/Ω<sub>p</sub>)]</b> &nbsp;(round up)</div><div class="eq">in gain form: N ≥ log[(1/δ<sub>s</sub>² − 1)/(1/δ<sub>p</sub>² − 1)]/[2 log(Ω<sub>s</sub>/Ω<sub>p</sub>)]</div><div class="eq">Ω<sub>c</sub> = Ω<sub>p</sub>/(10<sup>0.1A<sub>p</sub></sup> − 1)<sup>1/2N</sup></div><div class="eq">poles: s<sub>k</sub> = Ω<sub>c</sub> e<sup>jπ(2k + N − 1)/2N</sup>, k = 1 … N → on a <b>circle of radius Ω<sub>c</sub></b>, spaced π/N, only left-half ones used</div></div>
+<table class="t"><tr><th>N</th><th>Normalised H(s) (Ω<sub>c</sub> = 1)</th></tr>
+<tr><td>1</td><td>1/(s + 1)</td></tr>
+<tr><td>2</td><td>1/(s² + √2 s + 1) = 1/(s² + 1.414s + 1)</td></tr>
+<tr><td>3</td><td>1/[(s + 1)(s² + s + 1)]</td></tr>
+<tr><td>4</td><td>1/[(s² + 0.765s + 1)(s² + 1.848s + 1)]</td></tr></table>
+<div class="fig" data-fig="dppoles"></div>
+
+<h2>18.5 Chebyshev type I</h2>
+<div class="fig" data-fig="dpcheb"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>|H(jΩ)|² = 1/[1 + ε² C<sub>N</sub>²(Ω/Ω<sub>p</sub>)]</b></div><div class="eq">C<sub>N</sub>(x) = cos(N cos⁻¹x) for |x| ≤ 1 · cosh(N cosh⁻¹x) for |x| &gt; 1 · C₀ = 1, C₁ = x, C<sub>N+1</sub> = 2xC<sub>N</sub> − C<sub>N−1</sub></div><div class="eq">ripple factor <b>ε = √(10<sup>0.1A<sub>p</sub></sup> − 1)</b> · pass band swings between 1 and 1/√(1 + ε²)</div></div>
+<ul><li><b>Equiripple</b> in the pass band, <b>monotonic</b> in the stop band; all-pole.</li>
+<li>At Ω = 0: |H| = 1 if N is <b>odd</b>; 1/√(1 + ε²) if N is <b>even</b>. Total number of maxima + minima in the pass band = N.</li>
+<li>Sharper cut-off than Butterworth of the same order (steeper transition), but worse phase / more ringing.</li></ul>
+
+<h2>18.6 Chebyshev order and poles</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>N ≥ cosh⁻¹√[(10<sup>0.1A<sub>s</sub></sup> − 1)/(10<sup>0.1A<sub>p</sub></sup> − 1)] / cosh⁻¹(Ω<sub>s</sub>/Ω<sub>p</sub>)</b></div><div class="eq">poles lie on an <b>ellipse</b>: minor axis a = Ω<sub>p</sub>(μ<sup>1/N</sup> − μ<sup>−1/N</sup>)/2, major axis b = Ω<sub>p</sub>(μ<sup>1/N</sup> + μ<sup>−1/N</sup>)/2, μ = ε<sup>−1</sup> + √(1 + ε<sup>−2</sup>)</div><div class="eq">s<sub>k</sub> = −a sin φ<sub>k</sub> + j b cos φ<sub>k</sub>, φ<sub>k</sub> = (2k − 1)π/2N</div></div>
+<p class="tip"><b>Exam tip:</b> cosh⁻¹x = ln(x + √(x² − 1)). For the same specs, Chebyshev order ≤ Butterworth order.</p>
+
+<h2>18.7 Chebyshev type II, elliptic and Bessel</h2>
+<table class="t"><tr><th>Filter</th><th>Pass band</th><th>Stop band</th><th>Note</th></tr>
+<tr><td>Chebyshev II (inverse)</td><td>monotonic (flat)</td><td>equiripple</td><td>has zeros (on jΩ axis) as well as poles</td></tr>
+<tr><td>Elliptic (Cauer)</td><td>equiripple</td><td>equiripple</td><td><mark>lowest order</mark>, sharpest transition, worst phase</td></tr>
+<tr><td>Bessel (Thomson)</td><td>monotonic</td><td>monotonic</td><td>maximally flat <b>group delay</b> (nearly linear phase); slowest roll-off</td></tr></table>
+
+<h2>18.8 Butterworth vs Chebyshev</h2>
+<table class="keep t"><tr><th>Point</th><th>Butterworth</th><th>Chebyshev I</th></tr>
+<tr><td>Pass band</td><td><mark>maximally flat</mark>, monotonic</td><td><mark>equiripple</mark></td></tr>
+<tr><td>Stop band</td><td>monotonic</td><td>monotonic</td></tr>
+<tr><td>Transition band</td><td>wider</td><td><b>narrower</b> (sharper cut-off)</td></tr>
+<tr><td>Order for same specs</td><td>higher</td><td><b>lower</b></td></tr>
+<tr><td>Poles</td><td>on a circle</td><td>on an ellipse</td></tr>
+<tr><td>Phase response</td><td>better (more linear)</td><td>poorer</td></tr>
+<tr><td>−3 dB point</td><td>at Ω<sub>c</sub></td><td>pass-band edge Ω<sub>p</sub> is the ripple edge</td></tr>
+<tr><td>Design parameters</td><td>N, Ω<sub>c</sub></td><td>N, ε, Ω<sub>p</sub></td></tr></table>
+
+<h2>18.9 Frequency transformations (analog, from normalised LP)</h2>
+<table class="t"><tr><th>To</th><th>Replace s by</th></tr>
+<tr><td>Low-pass (cut-off Ω<sub>c</sub>)</td><td>s/Ω<sub>c</sub></td></tr>
+<tr><td>High-pass</td><td>Ω<sub>c</sub>/s</td></tr>
+<tr><td>Band-pass</td><td>(s² + Ω₀²)/(s B), Ω₀² = Ω<sub>l</sub>Ω<sub>u</sub>, B = Ω<sub>u</sub> − Ω<sub>l</sub></td></tr>
+<tr><td>Band-stop</td><td>s B/(s² + Ω₀²)</td></tr></table>
+
+<h2>18.10 Approximation of derivatives</h2>
+<ul><li>Backward difference: <b>s = (1 − z<sup>−1</sup>)/T</b> → z = 1/(1 − sT): jΩ axis maps to a small circle (centre ½, radius ½) → stable maps to stable, but only good for low-frequency, low-pass/band-pass filters with small T.</li></ul>
+
+<h2>18.11 Impulse invariance</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">h(n) = T·h<sub>a</sub>(nT) (sample the analog impulse response)</div><div class="eq"><b>1/(s − p<sub>k</sub>) → 1/(1 − e<sup>p<sub>k</sub>T</sup> z<sup>−1</sup>)</b> · e.g. 1/(s + a) → 1/(1 − e<sup>−aT</sup>z<sup>−1</sup>)</div><div class="eq">mapping z = e<sup>sT</sup> · ω = ΩT (linear) · (s + a)/[(s + a)² + b²] → (1 − e<sup>−aT</sup>cos bT z<sup>−1</sup>)/(1 − 2e<sup>−aT</sup>cos bT z<sup>−1</sup> + e<sup>−2aT</sup>z<sup>−2</sup>)</div></div>
+<ul><li>Strips of width 2π/T in the s-plane all map onto the whole z-plane (many-to-one) → <mark>aliasing</mark> if the analog filter is not band-limited.</li>
+<li>Stable analog poles (Re &lt; 0) → |z| &lt; 1 (stable). Preserves the impulse-response shape and linear frequency relation.</li>
+<li>Suitable only for <b>low-pass and band-pass</b>; <b>not for high-pass or band-stop</b> (severe aliasing). Small T reduces aliasing.</li></ul>
+
+<h2>18.12 Bilinear transformation</h2>
+<div class="fig" data-fig="dpwarp"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>s = (2/T)(1 − z<sup>−1</sup>)/(1 + z<sup>−1</sup>)</b> &nbsp;·&nbsp; z = (1 + sT/2)/(1 − sT/2)</div><div class="eq"><b>Ω = (2/T) tan(ω/2)</b> &nbsp;·&nbsp; ω = 2 tan⁻¹(ΩT/2) (frequency warping)</div><div class="eq">pre-warp the critical frequencies: Ω<sub>p</sub> = (2/T)tan(ω<sub>p</sub>/2), Ω<sub>s</sub> = (2/T)tan(ω<sub>s</sub>/2)</div></div>
+<ul><li>One-to-one mapping: whole jΩ axis → unit circle once; LHP → inside; RHP → outside → stable ↔ stable.</li>
+<li><mark>No aliasing</mark> — works for <b>all</b> filter types (LP, HP, BP, BS).</li>
+<li>Price: <b>frequency warping</b> (non-linear compression of high frequencies) — fixed by pre-warping the band edges; magnitude shape (piecewise constant) preserved, but phase/impulse response not.</li></ul>
+
+<h2>18.13 Impulse invariance vs bilinear</h2>
+<table class="keep t"><tr><th>Point</th><th>Impulse invariance</th><th>Bilinear transformation</th></tr>
+<tr><td>Mapping</td><td>z = e<sup>sT</sup>, many-to-one</td><td>algebraic, one-to-one</td></tr>
+<tr><td>Frequency relation</td><td>ω = ΩT (linear)</td><td>Ω = (2/T)tan(ω/2) (warped)</td></tr>
+<tr><td>Aliasing</td><td><mark>yes</mark></td><td><mark>no</mark></td></tr>
+<tr><td>Filter types</td><td>LP, BP only</td><td>all types</td></tr>
+<tr><td>Preserves</td><td>impulse response shape</td><td>magnitude response (after pre-warping)</td></tr>
+<tr><td>Stability</td><td>preserved</td><td>preserved</td></tr></table>
+
+<h2>18.14 IIR structures</h2>
+<div class="fig" data-fig="dpdf2"></div>
+<table class="keep t"><tr><th>Structure</th><th>Delays</th><th>Feature</th></tr>
+<tr><td><b>Direct form I</b></td><td>M + N</td><td>separate delays for input and output; straight from the difference equation</td></tr>
+<tr><td><b>Direct form II</b> (canonic)</td><td><mark>max(M, N)</mark></td><td>shares delays — <b>minimum memory</b>; but overflow risk at the internal node</td></tr>
+<tr><td>Transposed form</td><td>max(M, N)</td><td>reverse all branches, swap input/output — same H(z)</td></tr>
+<tr><td><b>Cascade</b> (series)</td><td>—</td><td>product of first/second-order sections — less sensitive to coefficient quantisation (preferred)</td></tr>
+<tr><td><b>Parallel</b></td><td>—</td><td>partial fractions — sum of sections</td></tr>
+<tr><td>Lattice / lattice-ladder</td><td>—</td><td>robust; stability easy to check (|K<sub>m</sub>| &lt; 1)</td></tr></table>
+<p class="rem"><b>Remember:</b> a structure is <b>canonic</b> when the number of delays equals the order of the filter.</p>
+
+<h2>18.15 Finite word-length effects</h2>
+<ul><li><b>Input quantisation</b> (ADC) noise; <b>coefficient quantisation</b> → poles/zeros move (IIR may become unstable — high-order direct forms worst); <b>product round-off</b> noise.</li>
+<li><b>Overflow</b> in additions → scaling; <b>limit cycles</b> (zero-input oscillations) in IIR due to rounding — dead band. FIR has no limit cycles.</li></ul>
+
+<h2>18.16 FIR vs IIR — the final verdict</h2>
+<table class="keep t"><tr><th>Point</th><th>FIR</th><th>IIR</th></tr>
+<tr><td>Impulse response</td><td>finite</td><td>infinite</td></tr>
+<tr><td>Structure</td><td>non-recursive (no feedback)</td><td>recursive (feedback)</td></tr>
+<tr><td>Poles</td><td>only at z = 0</td><td>anywhere inside the unit circle (for stability)</td></tr>
+<tr><td>Stability</td><td><mark>always stable</mark></td><td>must be ensured</td></tr>
+<tr><td>Phase</td><td><mark>exactly linear possible</mark></td><td>non-linear</td></tr>
+<tr><td>Order for same specs</td><td>high</td><td><mark>low</mark></td></tr>
+<tr><td>Computation / memory</td><td>more</td><td>less</td></tr>
+<tr><td>Design methods</td><td>windows, frequency sampling, Parks–McClellan</td><td>analog prototype + impulse invariance / bilinear</td></tr>
+<tr><td>Quantisation effects</td><td>less sensitive, no limit cycles</td><td>more sensitive, limit cycles</td></tr>
+<tr><td>Use</td><td>data communication, image, audio, linear-phase needs</td><td>speech, control, notch / sharp filters with low cost</td></tr></table>
+
+<!-- ============================== FORMULA SHEET ============================== -->
+<section class="chap fs-open" data-head="Formula sheet">
+  <div class="cn">∑</div><h1>Formula Sheet</h1>
+  <p class="lead">Every number and formula of the book on a few pages — read these the night before the exam.</p>
+  <div class="fig" data-fig="dpfs"></div>
+</section>
+<table class="t fs"><tr><th>Topic</th><th>Facts &amp; formulas</th></tr>
+<tr><td>Basics</td><td>2<sup>n</sup> locations; chips = total/chip size; T-state = 1/f; address bus one-way, data bus two-way; Harvard = separate program/data; RISC = load/store, fixed length</td></tr>
+<tr><td>8085</td><td>8-bit data, 16-bit address (64 KB), 40 pins, +5 V, f = crystal/2 (3 MHz), 74 instructions / 246 opcodes, AD₀–AD₇ multiplexed (ALE + 74LS373)</td></tr>
+<tr><td>8085 flags</td><td>S D₇ · Z D₆ · AC D₄ · P D₂ (even) · CY D₀; no overflow flag; INR/DCR all but CY; INX/DCX none; DAD only CY; ANA → AC = 1, CY = 0</td></tr>
+<tr><td>8085 status</td><td>IO/M̄ S₁ S₀: fetch 011 · MR 010 · MW 001 · IOR 110 · IOW 101 · INTA 111 · halt Z00</td></tr>
+<tr><td>8085 interrupts</td><td>TRAP 24H (edge + level, NMI, highest) · 7.5 3CH edge · 6.5 34H · 5.5 2CH · INTR non-vectored; RST n = 8n; SIM/RIM; reset → PC 0000H</td></tr>
+<tr><td>8085 T-states</td><td>MOV r,r 4 · MVI 7 · MOV r,M 7 · INX 6 · LXI/JMP/IN/OUT/POP/RET 10 · PUSH 12 · LDA/STA 13 · LHLD 16 · CALL 18 · Jcc 7/10 · delay 7 + 14N − 3</td></tr>
+<tr><td>8086</td><td>16-bit data, 20-bit address (1 MB), BIU (CS DS SS ES IP, 6-byte queue) + EU (AX BX CX DX SP BP SI DI, flags); PA = seg × 10H + offset; segment 64 KB</td></tr>
+<tr><td>8086 flags</td><td>status CF PF AF ZF SF OF · control TF IF DF; BHĒ/A₀ bank select; MN/MX̄ (max → 8288); 8284 clock</td></tr>
+<tr><td>8086 interrupts</td><td>256 types, IVT 00000–003FFH, type n at 4n; 0 divide, 1 single-step, 2 NMI, 3 breakpoint, 4 overflow; pushes flags, CS, IP</td></tr>
+<tr><td>8086 instructions</td><td>MUL byte → AX, word → DX:AX; DIV byte → AL quo, AH rem; REP uses CX; MOVS DS:SI → ES:DI; LOOP: CX − 1; BP → SS; directives DB DW DD EQU ASSUME ORG PROC END</td></tr>
+<tr><td>8051</td><td>4 KB ROM, 128 B RAM, 32 I/O, 2 × 16-bit timers, UART, 5 interrupts, 111 instructions, 64 K + 64 K external, 12 clocks/machine cycle (1 µs at 12 MHz)</td></tr>
+<tr><td>8051 memory</td><td>banks 00–1FH (RS1 RS0), bit area 20–2FH (128 bits), scratch 30–7FH, SFR 80–FFH; SP = 07H at reset; P0 open-drain; EĀ = 1 internal; PSĒN external code</td></tr>
+<tr><td>8051 timers</td><td>TMOD GATE C/T̄ M1 M0; modes 13-bit, 16-bit, 8-bit auto-reload, split; delay = (65 536 − count) × 12/f; max 65.536 ms at 12 MHz</td></tr>
+<tr><td>8051 serial</td><td>SCON SM0 SM1 SM2 REN TB8 RB8 TI RI; baud = 2<sup>SMOD</sup>f/(32 × 12 × (256 − TH1)); FDH → 9600 at 11.0592 MHz</td></tr>
+<tr><td>8051 interrupts</td><td>INT0 0003H · T0 000BH · INT1 0013H · T1 001BH · serial 0023H; IE (EA = bit 7), IP; RETI; parity flag odd</td></tr>
+<tr><td>8051 instructions</td><td>MUL AB (B high, A low), DIV AB (A quo, B rem), DJNZ, CJNE, SJMP ±128, AJMP 2 K, LJMP 64 K, @R0/@R1 only, MOVC code, MOVX external, no zero flag</td></tr>
+<tr><td>Interfacing</td><td>74LS138 decoder; partial decoding → 2<sup>unused</sup> mirrors; I/O-mapped IN/OUT 256 ports; memory-mapped all instructions; polling &lt; interrupt &lt; DMA (speed)</td></tr>
+<tr><td>8255</td><td>24 I/O, A₁A₀: 00 PA, 01 PB, 10 PC, 11 CR; D₇ = 1 I/O (D₆D₅ A mode, D₄ PA, D₃ PC<sub>U</sub>, D₂ B mode, D₁ PB, D₀ PC<sub>L</sub>; 1 = input); 80H all out, 9BH all in, 90H PA in; BSR D₇ = 0, D₃–D₁ bit, D₀ set</td></tr>
+<tr><td>8255 modes</td><td>0 simple · 1 strobed (STB̄ IBF INTR / OBF̄ ACK̄ INTR) A &amp; B · 2 bidirectional port A only (PC₃–PC₇)</td></tr>
+<tr><td>8253</td><td>3 × 16-bit down counters; CW SC RW M BCD; modes 0 interrupt on TC, 1 one-shot, 2 rate generator, 3 square wave, 4 SW strobe, 5 HW strobe; N = f<sub>clk</sub>/f<sub>out</sub>; 0000 = 65 536; 36H = C0 mode 3</td></tr>
+<tr><td>8279</td><td>RL₀–RL₇, SL₀–SL₃; 8-byte FIFO, 16 × 8 display RAM; encoded → 16 digits, 64 keys; decoded → 4; 2-key lockout / N-key rollover; prescaler → 100 kHz; A₀ = 1 command</td></tr>
+<tr><td>8257</td><td>4 channels; 16-bit address, 14-bit count (N − 1, 16 K); D₁₅D₁₄ 01 write, 10 read, 00 verify; HRQ → HOLD, HLDA; AEN, ADSTB + 8212; TC; MARK every 128; auto-load CH2 ← CH3</td></tr>
+<tr><td>8259 / 8251</td><td>8 IRQ, cascade 64, ICW1–4, OCW1–3 · USART sync/async, baud ×1/16/64</td></tr>
+<tr><td>ARM</td><td>32-bit RISC load/store; R13 SP, R14 LR, R15 PC; CPSR NZCV I F T mode; 7 modes; IRQ 0x18, FIQ 0x1C; ARM7 3-stage, ARM9 5-stage; Thumb 16-bit; Cortex-A/R/M</td></tr>
+<tr><td>PIC</td><td>Harvard RISC; PIC16: 14-bit instruction, 35 instructions, W register, F<sub>osc</sub>/4 per cycle, 2-stage pipeline, banks RP1 RP0, 8-level stack; 16F877A 8 K flash, 368 B RAM, 256 B EEPROM, 10-bit ADC</td></tr>
+<tr><td>Signals</td><td>cos ω₀n periodic iff ω₀/2π rational; N = LCM; x<sub>e</sub> = [x + x(−)]/2; E = Σ|x|²; δ = u(n) − u(n − 1)</td></tr>
+<tr><td>Systems</td><td>linear (superposition), TI (no n-dependent coefficients, no x(2n), x(−n)), causal (no future), BIBO Σ|h| &lt; ∞, causal h(n) = 0 n &lt; 0; poles inside unit circle; convolution length L + M − 1</td></tr>
+<tr><td>DFT</td><td>X(k) = Σx(n)W<sup>kn</sup>, W = e<sup>−j2π/N</sup>; W<sup>k+N/2</sup> = −W<sup>k</sup>; X(0) = Σx; real x → X(N − k) = X*(k); circular conv ↔ product; Parseval Σ|x|² = (1/N)Σ|X|²; shift → W<sup>km</sup></td></tr>
+<tr><td>DFT use</td><td>N ≥ L + M − 1; overlap-add (add tails) / overlap-save (discard M − 1); Δf = f<sub>s</sub>/N; direct N² mult, N(N − 1) add</td></tr>
+<tr><td>FFT</td><td>(N/2)log₂N mult, N log₂N add, log₂N stages, N/2 butterflies/stage, speed-up 2N/log₂N; DIT: bit-reversed in, A ± WB; DIF: bit-reversed out, (A − B)W; 3 ↔ 6 (8-pt)</td></tr>
+<tr><td>FIR</td><td>always stable; linear phase h(n) = ±h(N − 1 − n), delay (N − 1)/2; types I–IV (II no HP, IV no LP, III only BP); h<sub>d</sub> = sin ω<sub>c</sub>(n − α)/π(n − α); Gibbs 9 %</td></tr>
+<tr><td>Windows</td><td>rect 4π/N, 21 dB · Bartlett 8π/N, 25 dB · Hann 8π/N, 44 dB · Hamming 0.54 − 0.46 cos, 53 dB · Blackman 12π/N, 74 dB · Kaiser β</td></tr>
+<tr><td>Butterworth</td><td>|H|² = 1/[1 + (Ω/Ω<sub>c</sub>)<sup>2N</sup>]; −3 dB at Ω<sub>c</sub>; 20N dB/dec; N ≥ log[(10<sup>0.1A<sub>s</sub></sup> − 1)/(10<sup>0.1A<sub>p</sub></sup> − 1)]/2log(Ω<sub>s</sub>/Ω<sub>p</sub>); poles on circle; N = 2: s² + 1.414s + 1</td></tr>
+<tr><td>Chebyshev</td><td>|H|² = 1/[1 + ε²C<sub>N</sub>²]; ε = √(10<sup>0.1A<sub>p</sub></sup> − 1); N ≥ cosh⁻¹√(…)/cosh⁻¹(Ω<sub>s</sub>/Ω<sub>p</sub>); poles on ellipse; |H(0)| = 1 (N odd), 1/√(1 + ε²) (N even)</td></tr>
+<tr><td>Mapping</td><td>impulse invariance 1/(s − p) → 1/(1 − e<sup>pT</sup>z<sup>−1</sup>), ω = ΩT, aliasing, LP/BP only · bilinear s = (2/T)(1 − z<sup>−1</sup>)/(1 + z<sup>−1</sup>), Ω = (2/T)tan(ω/2), no aliasing, warping, pre-warp · backward difference s = (1 − z<sup>−1</sup>)/T</td></tr>
+<tr><td>Structures</td><td>FIR direct N mult; linear-phase ≈ N/2; IIR DF-I M + N delays, DF-II max(M, N) (canonic); cascade best for quantisation</td></tr></table>
+
+<h2>Last-day checklist</h2>
+<ol class="steps"><li>n address lines → 2<sup>n</sup> locations; 32 KB = 15 lines; 8 chips of 4 K × 8 make 32 K × 8.</li><li>8085: 64 KB, 3 MHz from 6 MHz crystal, ALE latches AD₀–AD₇, opcode fetch 4 T, memory read 3 T.</li><li>Flags S Z AC P CY (D₇ D₆ D₄ D₂ D₀); P = 1 for even parity; INR/DCR all except CY, INX/DCX none.</li><li>TRAP 24H highest &amp; non-maskable (edge + level); 7.5 → 3CH edge; RST n → 8n; INTR non-vectored.</li><li>PUSH: SP − 2; CALL 18 T; delay loop 7 + 14N − 3 T; no MUL/DIV in 8085.</li><li>8086: 1 MB, PA = seg × 10H + offset, 6-byte queue in BIU, 9 flags (OF, DF, IF, TF extra), MN/MX̄, IVT 4n.</li><li>MUL BL → AX; DIV BL → AL quotient, AH remainder; REP/LOOP use CX; strings DS:SI → ES:DI with DF; BP defaults to SS.</li><li>8051: 4 KB / 128 B, 2 timers, 5 interrupts, 4 banks via RS1 RS0, SP = 07H, P0 needs pull-ups, 12 clocks per cycle.</li><li>Timer modes 0–3 (13, 16, 8-auto-reload, split); 9600 baud = TH1 FDH at 11.0592 MHz; vectors 03, 0B, 13, 1B, 23H.</li><li>MUL AB (A low, B high), DIV AB (A quo, B rem); SJMP ±128, AJMP 2 K, LJMP 64 K; @R0/@R1; 8051 parity odd.</li><li>Memory-mapped I/O uses all instructions but eats memory space; I/O-mapped uses IN/OUT; DMA is fastest.</li><li>8255: 24 lines, CR at A₁A₀ = 11, 80H all out, 9BH all in, 90H PA in; BSR on port C only; mode 2 port A only.</li><li>8253: 3 × 16-bit down counters; mode 3 square wave, mode 2 rate generator, mode 0 interrupt on TC; N = f<sub>clk</sub>/f<sub>out</sub>; 36H.</li><li>8279: 8-byte FIFO, 16-byte display RAM, encoded 16 digits &amp; 64 keys, 2-key lockout vs N-key rollover, IRQ when FIFO not empty.</li><li>8257: 4 channels, 14-bit count (16 K), HRQ/HLDA, AEN, ADSTB, TC, MARK 128, auto-load CH2/CH3.</li><li>ARM: RISC load/store, R13 SP, R14 LR, R15 PC, NZCV, 7 modes, 3-stage pipeline, Thumb; PIC: Harvard, 35 instructions, W, F<sub>osc</sub>/4.</li><li>cos ω₀n periodic only if ω₀/2π rational; y = t·x(t) linear, time-variant; Σ|h| &lt; ∞ stable; h(n) = 0 for n &lt; 0 causal.</li><li>DFT: X(0) = Σx; real x → X(N − k) = X*(k); product ↔ circular convolution; N ≥ L + M − 1; Δf = f<sub>s</sub>/N.</li><li>FFT: (N/2)log₂N multiplications (64-pt → 192), log₂N stages; DIT input bit-reversed, DIF output bit-reversed.</li><li>FIR: always stable, linear phase by symmetry, Gibbs from rectangular window; Hamming 53 dB, Blackman 74 dB.</li><li>Butterworth: flat, −3 dB at Ω<sub>c</sub>, 20N dB/decade, poles on a circle; Chebyshev: pass-band ripple, sharper, lower order, ellipse.</li><li>Bilinear: no aliasing, warping, pre-warp, all filters; impulse invariance: aliasing, LP/BP only; DF-II canonic.</li></ol>
+<p class="tip end"><b>All the best!</b> Now take the <b>Digital Processors and Communication – Test 1</b> on FreeTestSeries and check yourself.</p>
