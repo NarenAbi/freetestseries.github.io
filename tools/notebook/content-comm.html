@@ -1,0 +1,1153 @@
+<!-- Communication Systems – handwritten-style short notes (theory, formulas, tables, graphs; no worked examples).
+     Same block kinds as content-ps.html. -->
+
+<section class="cover" data-head="">
+  <div class="cv-top">TNPSC AE (Electrical) · TANGEDCO · Communication Systems</div>
+  <h1>Communication<br><span>Systems</span></h1>
+  <div class="cv-sub">Handwritten-style short notes<br>concepts · formulas · spectra · tables · exam traps</div>
+  <div class="fig" data-fig="cscover"></div>
+  <div class="cv-chips"><span class="r">14 chapters</span><span class="g">AM → PLCC</span><span class="b">every formula boxed</span></div>
+  <div class="cv-copy"><b>© 2026 · All rights reserved</b><span>RK Sir · Electrical Nest (RK Electrical Grid) with Kumudhini Ma'am (Asst. Prof.)</span><small>These notes — text, formulas, figures and layout — are our original work. No part may be copied, printed, reproduced, uploaded or shared in any form without our written permission.</small></div>
+  <div class="cv-author">Written by RK Sir · Electrical Nest <small>(RK Electrical Grid) with Kumudhini Ma'am (Asst. Prof.)</small></div>
+  <div class="cv-foot">FreeTestSeries · free revision notes · edition Dec 2026</div>
+</section>
+
+<section class="key" data-head="How to read these notes">
+  <h2>How to read these notes</h2>
+  <p>Every colour and box has one fixed meaning. Learn the code once, then your eyes find things fast.</p>
+  <div class="box f"><b class="tag">Formula</b>A result you must <b>memorise</b>. Blue ink, boxed.</div>
+  <div class="box star"><b class="tag">★ Frequently asked</b>Asked again and again in TNPSC / TANGEDCO / GATE papers. Revise these the night before.</div>
+  <div class="box der"><b class="tag">Method</b><ol><li>Numbered steps for a procedure.</li><li>Do it once on paper with a pen.</li></ol><div class="res">Final rule written here.</div></div>
+  <p class="rem"><b>Remember:</b> a short point that clears a common doubt.</p>
+  <p class="trap"><b>× Trap:</b> a mistake students make in the exam hall.</p>
+  <p class="tip"><b>Exam tip:</b> a shortcut that saves time.</p>
+  <p><mark>Yellow</mark> = key words in options. <mark class="g">Green</mark> = conditions. <mark class="p">Pink</mark> = numbers to remember.</p>
+  <h3>The syllabus in one line</h3>
+  <p>Modulation and demodulation (AM, DSB-SC, SSB, VSB, FM, PM), noise and bandwidth, transmitters and receivers, signal-to-noise ratio, digital communication basics, sampling, quantising, coding (PCM, DM), frequency- and time-division multiplexing, information theory, power line carrier communication.</p>
+  <p class="tip"><b>Plan:</b> one chapter per sitting → redraw every spectrum and block diagram yourself → take the Digital Processors and Communication test → before the exam re-read only the ★ boxes and the formula sheet.</p>
+</section>
+
+<!-- ============================== CHAPTER 1 ============================== -->
+<section class="chap" data-head="1 · Basics of Communication">
+  <div class="cn">1</div><h1>Basics of Communication</h1>
+  <p class="lead">What a communication system is made of, how we name frequencies, why we must modulate, and how radio waves travel from one antenna to another.</p>
+  <div class="fig" data-fig="csblock"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Elements of a system</li><li>Modes &amp; direction of flow</li><li>Bandwidth of common signals</li><li>Frequency bands</li><li>Baseband vs bandpass</li><li>Why modulate</li><li>Types of modulation</li><li>Analog vs digital</li><li>Wave propagation</li><li>Antenna basics</li></ol></div>
+  <p class="wt">★ Often asked: antenna length λ/4, need for modulation, simplex/half/full duplex examples, HF = sky wave, VHF and up = line of sight, LOS range 4.12(√h<sub>t</sub> + √h<sub>r</sub>) km.</p>
+</section>
+
+<h2>1.1 Elements of a communication system</h2>
+<table class="keep t"><tr><th>Block</th><th>Job</th></tr>
+<tr><td><b>Source + input transducer</b></td><td>message (voice, picture, data) → electrical <b>baseband</b> (message) signal — microphone, camera, keyboard</td></tr>
+<tr><td><b>Transmitter</b></td><td>makes the signal fit the channel: A/D, source &amp; channel coding, <b>modulation</b>, amplification</td></tr>
+<tr><td><b>Channel</b></td><td>the medium — wire pair, coaxial cable, optical fibre (guided) or free space (radio). Adds <mark>attenuation, distortion, noise, interference</mark></td></tr>
+<tr><td><b>Receiver</b></td><td>amplifies, filters, <b>demodulates / detects</b>, decodes → recovers the message</td></tr>
+<tr><td><b>Output transducer + destination</b></td><td>loudspeaker, display, printer</td></tr></table>
+<ul><li><b>Noise</b> enters everywhere but has the biggest effect in the <b>channel and the receiver front end</b> (signal is weakest there).</li>
+<li>Three limits of every system: <mark>bandwidth, noise, power</mark> (equipment cost and complexity follow).</li>
+<li>Among guided channels <b>optical fibre</b> has the largest bandwidth and lowest loss; twisted pair the least.</li></ul>
+
+<h2>1.2 Modes of communication</h2>
+<table class="t"><tr><th>Mode</th><th>Flow of information</th><th>Example</th></tr>
+<tr><td><b>Simplex</b></td><td>one direction only</td><td>radio / TV broadcast, pager, satellite telemetry</td></tr>
+<tr><td><b>Half duplex</b></td><td>both directions, <mark>one at a time</mark></td><td>walkie-talkie, police / military radio, CB radio</td></tr>
+<tr><td><b>Full duplex</b></td><td>both directions <mark>simultaneously</mark></td><td>telephone, mobile phone</td></tr></table>
+<ul><li><b>Broadcasting</b>: one powerful transmitter → many cheap receivers (point-to-multipoint). <b>Point-to-point</b>: one transmitter ↔ one receiver (telephone link, microwave link).</li></ul>
+
+<h2>1.3 Bandwidth of common signals</h2>
+<p><b>Bandwidth</b> = range of frequencies a signal occupies = f<sub>highest</sub> − f<sub>lowest</sub>. Channel bandwidth must be ≥ signal bandwidth.</p>
+<table class="t"><tr><th>Signal</th><th>Range</th><th>Bandwidth</th></tr>
+<tr><td>Telephone speech</td><td><mark class="p">300 – 3400 Hz</mark></td><td>3.1 kHz (channel allotted 4 kHz)</td></tr>
+<tr><td>Speech (full)</td><td>100 Hz – 10 kHz</td><td>—</td></tr>
+<tr><td>Hi-fi music / human hearing</td><td>20 Hz – 20 kHz (broadcast music 50 Hz – 15 kHz)</td><td>~15–20 kHz</td></tr>
+<tr><td>TV video</td><td>0 – 5 MHz (4.2 MHz NTSC; 5 MHz PAL-B)</td><td>~5 MHz</td></tr></table>
+
+<h2>1.4 The frequency bands</h2>
+<table class="keep t"><tr><th>Band</th><th>Frequency</th><th>Wavelength</th><th>Typical use</th></tr>
+<tr><td>VLF</td><td>3 – 30 kHz</td><td>100 – 10 km</td><td>submarine, navigation</td></tr>
+<tr><td>LF</td><td>30 – 300 kHz</td><td>10 – 1 km</td><td>long-wave radio, marine, <b>PLCC (50–500 kHz)</b></td></tr>
+<tr><td>MF</td><td>300 kHz – 3 MHz</td><td>1 km – 100 m</td><td><mark>AM broadcast (medium wave)</mark></td></tr>
+<tr><td>HF</td><td>3 – 30 MHz</td><td>100 – 10 m</td><td>short-wave radio, amateur, long-distance via ionosphere</td></tr>
+<tr><td>VHF</td><td>30 – 300 MHz</td><td>10 – 1 m</td><td><mark>FM broadcast 88–108 MHz</mark>, TV, police radio</td></tr>
+<tr><td>UHF</td><td>300 MHz – 3 GHz</td><td>1 m – 10 cm</td><td>TV, mobile phones, GPS, Wi-Fi 2.4 GHz</td></tr>
+<tr><td>SHF</td><td>3 – 30 GHz</td><td>10 – 1 cm</td><td>microwave links, satellite, radar</td></tr>
+<tr><td>EHF</td><td>30 – 300 GHz</td><td>10 – 1 mm</td><td>mm-wave radar, 5G, satellite</td></tr></table>
+<div class="box f"><b class="tag">Formula</b><div class="eq">λ = c / f &nbsp; (c = 3 × 10⁸ m/s) &nbsp;·&nbsp; λ(m) = 300 / f(MHz)</div></div>
+<p class="rem"><b>Remember:</b> each band is a decade: band number N covers 0.3 × 10<sup>N</sup> to 3 × 10<sup>N</sup> Hz (MF = band 6). Light (optical fibre) uses ~1.3 and 1.55 µm (≈ 200 THz).</p>
+
+<h2>1.5 Baseband and bandpass signals</h2>
+<ul><li><b>Baseband</b>: the original message spectrum, starting near 0 Hz (voice, video, data). Can travel on wires (telephone line, LAN cable) <b>without</b> modulation.</li>
+<li><b>Bandpass</b>: spectrum sits around a carrier f<sub>c</sub>, far from zero — every modulated signal is bandpass.</li>
+<li><b>Narrowband</b>: bandwidth ≪ centre frequency; <b>wideband</b>: bandwidth comparable to centre frequency.</li></ul>
+
+<h2>1.6 Why modulate?</h2>
+<div class="box star"><b class="tag">★ Need for modulation</b><ol><li><b>Practical antenna size</b> — antenna must be about λ/4. A 10 kHz audio signal needs λ/4 = <mark class="p">7.5 km</mark>; a 1 MHz carrier needs only 75 m.</li><li><b>Multiplexing</b> — different stations on different carriers share one channel without mixing (FDM).</li><li><b>Avoid mixing / interference</b> of signals that all lie in the same audio band.</li><li><b>Long range</b> — high-frequency waves radiate efficiently and travel far.</li><li><b>Narrow-banding</b> — ratio f<sub>H</sub>/f<sub>L</sub> becomes ≈ 1, so one antenna and one amplifier serve the whole band.</li><li><b>Better noise performance</b> (FM, PCM trade bandwidth for SNR).</li></ol></div>
+<p><b>Modulation</b>: varying one parameter (amplitude, frequency or phase) of a high-frequency <b>carrier</b> in proportion to the instantaneous value of the message (modulating) signal. <b>Demodulation / detection</b>: the reverse process at the receiver.</p>
+<div class="fig" data-fig="csmodwave"></div>
+
+<h2>1.7 Types of modulation</h2>
+<table class="t"><tr><th>Family</th><th>Carrier</th><th>Types</th></tr>
+<tr><td><b>Continuous-wave (analog)</b></td><td>sinusoid</td><td>Amplitude: AM (DSB-FC), DSB-SC, SSB, VSB, ISB · Angle: FM, PM</td></tr>
+<tr><td><b>Pulse analog</b></td><td>pulse train</td><td>PAM, PWM (PDM), PPM</td></tr>
+<tr><td><b>Pulse digital (baseband)</b></td><td>coded pulses</td><td>PCM, DPCM, DM, ADM</td></tr>
+<tr><td><b>Digital carrier (bandpass)</b></td><td>sinusoid keyed by bits</td><td>ASK, FSK, PSK, QPSK, MSK, QAM</td></tr></table>
+
+<h2>1.8 Analog vs digital communication</h2>
+<table class="keep t"><tr><th>Point</th><th>Analog</th><th>Digital</th></tr>
+<tr><td>Noise immunity</td><td>poor (AM); better in FM</td><td><mark>excellent</mark> — only a decision 0/1 is needed</td></tr>
+<tr><td>Repeaters</td><td>amplifiers — boost noise too</td><td><b>regenerative</b> repeaters — clean signal rebuilt</td></tr>
+<tr><td>Error control &amp; encryption</td><td>not possible</td><td>coding detects/corrects errors; secure</td></tr>
+<tr><td>Bandwidth needed</td><td><mark>less</mark></td><td>more (high bit rate)</td></tr>
+<tr><td>Multiplexing</td><td>FDM</td><td>TDM</td></tr>
+<tr><td>Synchronisation</td><td>not critical</td><td>needed (bit &amp; frame)</td></tr>
+<tr><td>Processing / storage</td><td>difficult</td><td>easy (DSP, compression, ICs cheap)</td></tr></table>
+<p class="trap"><b>× Trap:</b> digital is better in almost every way <i>except bandwidth</i> — it needs <b>more</b> bandwidth and synchronisation.</p>
+
+<h2>1.9 Radio wave propagation</h2>
+<div class="fig" data-fig="csprop"></div>
+<table class="t"><tr><th>Mode</th><th>Band</th><th>How it travels</th><th>Use</th></tr>
+<tr><td><b>Ground (surface) wave</b></td><td>VLF – MF (below ~2 MHz)</td><td>follows earth's curvature; attenuation rises with f; <mark>vertical polarisation</mark></td><td>AM medium wave (day), navigation, submarine</td></tr>
+<tr><td><b>Sky wave</b></td><td>HF 3 – 30 MHz</td><td>refracted back by the <b>ionosphere</b> (D, E, F₁, F₂ layers); multiple hops</td><td>short-wave broadcast, long-distance amateur</td></tr>
+<tr><td><b>Space wave / LOS</b></td><td>VHF and above (&gt; 30 MHz)</td><td>direct + ground-reflected ray; line of sight</td><td>FM, TV, mobile, microwave link</td></tr>
+<tr><td><b>Satellite / tropo-scatter</b></td><td>UHF, SHF</td><td>repeater in space / scatter in troposphere</td><td>DTH, VSAT, long links</td></tr></table>
+<div class="box f"><b class="tag">Formula · propagation</b><div class="eq">Critical frequency f<sub>c</sub> = 9√N<sub>max</sub> (N in electrons/m³)</div><div class="eq">Maximum usable frequency MUF = f<sub>c</sub>/cos θ = f<sub>c</sub> sec θ (secant law, θ = angle of incidence from the normal)</div><div class="eq">LOS range d (km) = 4.12 (√h<sub>t</sub> + √h<sub>r</sub>) &nbsp; (h in m, with standard refraction k = 4/3)</div><div class="eq">Radio horizon of one antenna = 4.12√h km (geometric horizon 3.57√h)</div></div>
+<ul><li><b>Skip distance</b>: shortest ground distance at which a sky wave returns. Between end of ground wave and skip distance → <b>skip zone</b> (silence).</li>
+<li><b>Fading</b>: signal strength varies because waves arrive by different paths with changing phase. D layer exists only by day and absorbs MF — so MW AM stations travel farther at night.</li>
+<li>Ionosphere above ~30 MHz: wave passes through → so VHF/UHF/satellite links go through it.</li></ul>
+
+<h2>1.10 Antenna basics</h2>
+<table class="t"><tr><th>Antenna</th><th>Length</th><th>Radiation resistance</th></tr>
+<tr><td>Half-wave dipole (Hertz)</td><td>λ/2</td><td><mark class="p">73 Ω</mark></td></tr>
+<tr><td>Quarter-wave monopole (Marconi), grounded</td><td>λ/4</td><td>36.5 Ω</td></tr>
+<tr><td>Folded dipole</td><td>λ/2</td><td>292 Ω (4 × 73)</td></tr>
+<tr><td>Short (Hertzian) dipole</td><td>l ≪ λ</td><td>80π²(l/λ)² Ω</td></tr></table>
+<ul><li>Antenna is <b>reciprocal</b>: same pattern for transmit and receive. Gain and directivity: G = ηD. Yagi-Uda → TV reception (directional); parabolic dish → microwave / satellite; loop / ferrite rod → AM receivers.</li>
+<li>Effective aperture A<sub>e</sub> = Gλ²/4π. Friis link: P<sub>r</sub> = P<sub>t</sub>G<sub>t</sub>G<sub>r</sub>(λ/4πd)² → free-space loss ∝ d² f².</li></ul>
+
+<!-- ============================== CHAPTER 2 ============================== -->
+<section class="chap" data-head="2 · Signals &amp; Spectra Toolkit">
+  <div class="cn">2</div><h1>Signals &amp; Spectra Toolkit</h1>
+  <p class="lead">The few Fourier facts every modulation chapter uses: spectra, shifting, the Hilbert transform, power and energy, and what a channel does to a signal.</p>
+  <div class="fig" data-fig="cssinc"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Energy &amp; power signals</li><li>Fourier pairs to remember</li><li>Modulation (frequency-shift) theorem</li><li>Hilbert transform</li><li>Spectral density &amp; Parseval</li><li>Distortionless channel</li><li>Bandwidth definitions</li></ol></div>
+  <p class="wt">★ Often asked: rect ↔ sinc, cos ↔ two impulses, m(t) cos ω<sub>c</sub>t ↔ ½[M(f − f<sub>c</sub>) + M(f + f<sub>c</sub>)], Hilbert of cos = sin, distortionless H = Ke<sup>−jωt₀</sup>.</p>
+</section>
+
+<h2>2.1 Energy and power signals</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Energy E = ∫|x(t)|² dt &nbsp;·&nbsp; Power P = lim (1/T)∫<sub>−T/2</sub><sup>T/2</sup> |x(t)|² dt</div><div class="eq">Sinusoid A cos(ωt + θ): P = A²/2 (into 1 Ω) &nbsp;·&nbsp; DC A: P = A²</div></div>
+<ul><li><b>Energy signal</b>: 0 &lt; E &lt; ∞, P = 0 (pulses, decaying signals). <b>Power signal</b>: 0 &lt; P &lt; ∞, E = ∞ (periodic signals, random noise). A signal cannot be both.</li>
+<li>Power of a sum of sinusoids of <b>different</b> frequencies = sum of their powers.</li></ul>
+
+<h2>2.2 Fourier pairs to remember</h2>
+<table class="keep t"><tr><th>x(t)</th><th>X(f)</th></tr>
+<tr><td>δ(t)</td><td>1 (flat — all frequencies)</td></tr>
+<tr><td>1 (DC)</td><td>δ(f)</td></tr>
+<tr><td>cos 2πf<sub>c</sub>t</td><td>½[δ(f − f<sub>c</sub>) + δ(f + f<sub>c</sub>)]</td></tr>
+<tr><td>sin 2πf<sub>c</sub>t</td><td>(1/2j)[δ(f − f<sub>c</sub>) − δ(f + f<sub>c</sub>)]</td></tr>
+<tr><td>rect(t/τ) (pulse of width τ)</td><td>τ sinc(fτ) — first nulls at ±1/τ</td></tr>
+<tr><td>2W sinc(2Wt)</td><td>rect(f/2W) (ideal low-pass)</td></tr>
+<tr><td>e<sup>−at</sup>u(t)</td><td>1/(a + j2πf)</td></tr>
+<tr><td>Gaussian e<sup>−πt²</sup></td><td>e<sup>−πf²</sup> (its own transform)</td></tr>
+<tr><td>Impulse train, period T<sub>s</sub></td><td>impulse train f<sub>s</sub>Σδ(f − nf<sub>s</sub>)</td></tr></table>
+<p class="rem"><b>Remember:</b> sinc x = sin(πx)/(πx). A narrow pulse ↔ wide spectrum (time-bandwidth product constant) — that is why short digital pulses need large bandwidth.</p>
+
+<h2>2.3 The frequency-shift (modulation) theorem</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">m(t) cos 2πf<sub>c</sub>t ↔ ½[M(f − f<sub>c</sub>) + M(f + f<sub>c</sub>)]</div><div class="eq">m(t) e<sup>j2πf<sub>c</sub>t</sup> ↔ M(f − f<sub>c</sub>)</div></div>
+<ul><li>Multiplying by a carrier <b>shifts</b> the whole message spectrum to ±f<sub>c</sub>, halving its height. This one line is DSB-SC modulation, mixing, and coherent detection.</li>
+<li>Other properties: time shift → e<sup>−j2πft₀</sup> (phase only); convolution in time ↔ product in frequency (and vice versa); differentiation ↔ ×j2πf.</li></ul>
+
+<h2>2.4 Hilbert transform</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">x̂(t) = x(t) ∗ (1/πt) &nbsp;·&nbsp; H(f) = −j sgn(f)</div><div class="eq">every positive frequency shifted by −90°, every negative by +90°</div></div>
+<table class="t"><tr><th>x(t)</th><th>x̂(t)</th></tr>
+<tr><td>cos ω₀t</td><td>sin ω₀t</td></tr><tr><td>sin ω₀t</td><td>−cos ω₀t</td></tr>
+<tr><td>e<sup>jω₀t</sup></td><td>−j e<sup>jω₀t</sup></td></tr><tr><td>δ(t)</td><td>1/πt</td></tr><tr><td>1/πt</td><td>−δ(t)</td></tr></table>
+<ul><li>Properties: same magnitude spectrum, same energy/power, same autocorrelation; x and x̂ are <b>orthogonal</b>; Hilbert of x̂ = −x. It is a linear, time-invariant, <mark>non-causal</mark> (all-pass) system.</li>
+<li>Used for <b>SSB</b>: s(t) = m(t) cos ω<sub>c</sub>t ∓ m̂(t) sin ω<sub>c</sub>t (− → USB, + → LSB).</li></ul>
+
+<h2>2.5 Spectral density, correlation and Parseval</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Parseval: ∫|x(t)|² dt = ∫|X(f)|² df &nbsp;(energy is the same in both domains)</div><div class="eq">Wiener–Khinchin: PSD S(f) ↔ autocorrelation R(τ); power P = R(0) = ∫S(f) df</div><div class="eq">Through an LTI system: S<sub>y</sub>(f) = |H(f)|² S<sub>x</sub>(f)</div></div>
+<ul><li>White noise: S(f) = N₀/2 for all f (two-sided) → R(τ) = (N₀/2)δ(τ). Through an ideal LPF of bandwidth B: noise power = N₀B.</li></ul>
+
+<h2>2.6 Distortionless channel</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">y(t) = K x(t − t₀) &nbsp;⇔&nbsp; H(f) = K e<sup>−j2πft₀</sup></div><div class="eq">|H| constant (no amplitude distortion) &amp; phase linear in f (no phase / delay distortion)</div></div>
+<ul><li>Group delay τ<sub>g</sub> = −(1/2π) dθ/df must be constant over the signal band. Ear is insensitive to phase distortion, but video and data are very sensitive.</li>
+<li><b>Linear distortion</b> (amplitude, phase) creates no new frequencies. <b>Non-linear distortion</b> creates harmonics and intermodulation products (2f₁ − f₂ etc.).</li></ul>
+
+<h2>2.7 Bandwidth definitions</h2>
+<ul><li><b>Absolute</b>: range outside which the spectrum is exactly zero (only for ideal band-limited signals).</li>
+<li><b>3-dB (half-power)</b>: where |H| falls to 1/√2. <b>Null-to-null</b>: between the first zeros of the main lobe. <b>99 % power</b> bandwidth (Carson's rule for FM is roughly this).</li>
+<li><b>Noise-equivalent bandwidth</b>: width of an ideal rectangle of the same peak gain passing the same white-noise power. RC low-pass: B<sub>N</sub> = 1/(4RC) = (π/2) f<sub>3dB</sub>.</li></ul>
+
+<!-- ============================== CHAPTER 3 ============================== -->
+<section class="chap" data-head="3 · Amplitude Modulation (DSB-FC)">
+  <div class="cn">3</div><h1>Amplitude Modulation (DSB-FC)</h1>
+  <p class="lead">Standard AM — the carrier's amplitude follows the message. Modulation index, spectrum, power, efficiency, and the circuits that make and detect it.</p>
+  <div class="fig" data-fig="csam"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Equation &amp; modulation index</li><li>Spectrum &amp; bandwidth</li><li>Over-modulation</li><li>Power &amp; efficiency</li><li>Current relations</li><li>Multi-tone AM</li><li>Measuring μ (trapezoid)</li><li>AM generation</li><li>AM detection</li><li>Envelope-detector distortions</li><li>Merits &amp; demerits</li></ol></div>
+  <p class="wt">★ Often asked: μ = (V<sub>max</sub> − V<sub>min</sub>)/(V<sub>max</sub> + V<sub>min</sub>), P<sub>t</sub> = P<sub>c</sub>(1 + μ²/2), η<sub>max</sub> = 33.3 %, I<sub>t</sub> = I<sub>c</sub>√(1 + μ²/2), BW = 2f<sub>m</sub>, RC of envelope detector.</p>
+</section>
+
+<h2>3.1 Equation and modulation index</h2>
+<div class="box f"><b class="tag">Formula · single-tone AM</b><div class="eq">s(t) = A<sub>c</sub>[1 + k<sub>a</sub>m(t)] cos ω<sub>c</sub>t &nbsp;·&nbsp; m(t) = A<sub>m</sub> cos ω<sub>m</sub>t</div><div class="eq">s(t) = A<sub>c</sub>[1 + μ cos ω<sub>m</sub>t] cos ω<sub>c</sub>t &nbsp;,&nbsp; <b>μ = A<sub>m</sub>/A<sub>c</sub></b> (= k<sub>a</sub>A<sub>m</sub>)</div><div class="eq">s(t) = A<sub>c</sub> cos ω<sub>c</sub>t + (μA<sub>c</sub>/2) cos(ω<sub>c</sub> + ω<sub>m</sub>)t + (μA<sub>c</sub>/2) cos(ω<sub>c</sub> − ω<sub>m</sub>)t</div><div class="eq"><b>μ = (V<sub>max</sub> − V<sub>min</sub>)/(V<sub>max</sub> + V<sub>min</sub>)</b> &nbsp;·&nbsp; A<sub>c</sub> = (V<sub>max</sub> + V<sub>min</sub>)/2 &nbsp;·&nbsp; A<sub>m</sub> = (V<sub>max</sub> − V<sub>min</sub>)/2</div></div>
+<ul><li>μ is also called <b>modulation factor / depth / coefficient</b>; % modulation = μ × 100. Envelope = A<sub>c</sub>|1 + μ cos ω<sub>m</sub>t|.</li>
+<li>Envelope keeps the shape of m(t) only if <mark class="g">μ ≤ 1</mark> and <mark class="g">f<sub>c</sub> ≫ W</mark>.</li>
+<li>Frequency and phase of the carrier are unchanged; information is in the <b>envelope</b>.</li></ul>
+
+<h2>3.2 Spectrum and bandwidth</h2>
+<div class="fig" data-fig="csamspec"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq">S(f) = (A<sub>c</sub>/2)[δ(f − f<sub>c</sub>) + δ(f + f<sub>c</sub>)] + (k<sub>a</sub>A<sub>c</sub>/2)[M(f − f<sub>c</sub>) + M(f + f<sub>c</sub>)]</div><div class="eq"><b>Bandwidth B = 2W</b> (= 2f<sub>m</sub> for a tone) &nbsp;·&nbsp; sideband amplitude = μA<sub>c</sub>/2 each</div><div class="eq">USB: f<sub>c</sub> to f<sub>c</sub> + W &nbsp;·&nbsp; LSB: f<sub>c</sub> − W to f<sub>c</sub> (mirror image)</div></div>
+<p class="rem"><b>Remember:</b> both sidebands carry the <i>same</i> information. The carrier carries none — it is only a reference for the envelope detector.</p>
+
+<h2>3.3 Under, critical and over-modulation</h2>
+<div class="fig" data-fig="csover"></div>
+<table class="t"><tr><th>μ</th><th>Name</th><th>Result</th></tr>
+<tr><td>&lt; 1</td><td>under-modulation</td><td>envelope faithful; normal working (0.3–0.8 typical)</td></tr>
+<tr><td>= 1</td><td>100 % (critical)</td><td>V<sub>min</sub> = 0; maximum allowed</td></tr>
+<tr><td>&gt; 1</td><td>over-modulation</td><td>envelope crosses zero → <mark>envelope distortion</mark> (negative-peak clipping), extra sidebands → splatter / adjacent-channel interference</td></tr></table>
+<p class="trap"><b>× Trap:</b> an over-modulated AM signal can still be recovered by a <b>coherent</b> detector; only the envelope detector fails.</p>
+
+<h2>3.4 Power and efficiency</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">P<sub>c</sub> = A<sub>c</sub>²/2R &nbsp;·&nbsp; P<sub>USB</sub> = P<sub>LSB</sub> = μ²P<sub>c</sub>/4 &nbsp;·&nbsp; P<sub>SB total</sub> = μ²P<sub>c</sub>/2</div><div class="eq"><b>P<sub>t</sub> = P<sub>c</sub>(1 + μ²/2)</b> &nbsp;⇒&nbsp; μ = √[2(P<sub>t</sub>/P<sub>c</sub> − 1)]</div><div class="eq">Transmission efficiency <b>η = μ²/(2 + μ²)</b> &nbsp;·&nbsp; at μ = 1: η = <mark class="p">33.3 %</mark>, P<sub>t</sub> = 1.5 P<sub>c</sub></div></div>
+<div class="box star"><b class="tag">★ Frequently asked</b><ul><li>At 100 % modulation, ⅔ of the power is in the carrier (wasted), ⅓ in the sidebands (⅙ each).</li><li>Power saved by suppressing the carrier (DSB-SC) at μ = 1: <b>66.7 %</b>; carrier + one sideband (SSB) at μ = 1: <b>83.3 %</b>; at μ = 0.5 SSB saves 94.4 %.</li><li>Carrier power does <b>not</b> change with modulation; only sideband power is added.</li></ul></div>
+
+<h2>3.5 Current relations</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>I<sub>t</sub> = I<sub>c</sub>√(1 + μ²/2)</b> &nbsp;·&nbsp; μ = √[2((I<sub>t</sub>/I<sub>c</sub>)² − 1)]</div><div class="eq">same for voltages: V<sub>t</sub> = V<sub>c</sub>√(1 + μ²/2)</div></div>
+<p class="tip"><b>Exam tip:</b> at μ = 1 antenna current rises by √1.5 = 1.225 → <mark class="p">22.5 %</mark>.</p>
+
+<h2>3.6 Multi-tone AM</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">s(t) = A<sub>c</sub>[1 + μ₁ cos ω₁t + μ₂ cos ω₂t + …] cos ω<sub>c</sub>t</div><div class="eq">Effective (total) index <b>μ<sub>t</sub> = √(μ₁² + μ₂² + …)</b> &nbsp;·&nbsp; P<sub>t</sub> = P<sub>c</sub>(1 + μ<sub>t</sub>²/2)</div><div class="eq">bandwidth = 2 × highest modulating frequency</div></div>
+<p class="rem"><b>Remember:</b> μ<sub>t</sub> must stay ≤ 1 to avoid over-modulation even if each μ<sub>i</sub> is small.</p>
+
+<h2>3.7 Measuring μ — the trapezoid display</h2>
+<div class="fig" data-fig="cstrap"></div>
+<ul><li>AM wave on the CRO <b>vertical</b> plates, modulating signal on the <b>horizontal</b> plates → a trapezoid. Long side L₁ = 2V<sub>max</sub>, short side L₂ = 2V<sub>min</sub>.</li>
+<li><b>μ = (L₁ − L₂)/(L₁ + L₂)</b>. A triangle (L₂ = 0) means μ = 1. Curved sides → non-linearity in the modulator. Advantage over the envelope (time-base) method: no need to synchronise.</li></ul>
+
+<h2>3.8 Generation of AM</h2>
+<table class="keep t"><tr><th>Modulator</th><th>Principle</th></tr>
+<tr><td><b>Square-law modulator</b></td><td>(m(t) + carrier) applied to a non-linear device (diode / transistor at low level): v₂ = a v₁ + b v₁². The term 2b m(t)A<sub>c</sub> cos ω<sub>c</sub>t gives AM; a band-pass filter at f<sub>c</sub>, BW 2W, removes the rest. μ = 2b/a × A<sub>m</sub>. Needs f<sub>c</sub> &gt; 3W.</td></tr>
+<tr><td><b>Switching modulator</b></td><td>large carrier switches a diode ON/OFF; output = [m(t) + A<sub>c</sub> cos ω<sub>c</sub>t] × square pulse train; BPF picks the AM term (μ = 4/πA<sub>c</sub>).</td></tr>
+<tr><td><b>Collector (plate) modulation</b></td><td>modulating signal varies the supply of a class-C tuned amplifier → <b>high-level</b> AM, high efficiency (~75–80 %). Needs a large modulator power (half the carrier power at μ = 1).</td></tr>
+<tr><td><b>Base / grid modulation</b></td><td>modulating signal in the base circuit → less modulator power but lower efficiency and more distortion.</td></tr></table>
+<div class="fig" data-fig="cssqlaw"></div>
+<table class="t"><tr><th>Low-level modulation</th><th>High-level modulation</th></tr>
+<tr><td>modulation at a low power stage, then <b>linear</b> amplifiers (class A/B) raise the power</td><td>modulation at the <b>final</b> power stage (class-C)</td></tr>
+<tr><td>low efficiency, small modulator</td><td><mark>high efficiency</mark>, big modulator; used in broadcast AM</td></tr>
+<tr><td>needed for DSB-SC, SSB, VSB (cannot use class-C after)</td><td>suits DSB-FC only</td></tr></table>
+
+<h2>3.9 Detection (demodulation) of AM</h2>
+<div class="fig" data-fig="csenv"></div>
+<table class="t"><tr><th>Detector</th><th>Working</th><th>Note</th></tr>
+<tr><td><b>Envelope (diode / peak) detector</b></td><td>diode + RC load; C charges to each carrier peak, discharges slowly through R → follows envelope</td><td><mark>simplest, cheapest</mark>; used in every AM radio; needs μ ≤ 1 and good carrier</td></tr>
+<tr><td><b>Square-law detector</b></td><td>non-linear device (low input level) + LPF; output ∝ A<sub>c</sub>²k<sub>a</sub>m(t) + distortion ∝ m²(t)</td><td>distortion ratio 2/(k<sub>a</sub>m(t)) → only for weak signals, small μ</td></tr>
+<tr><td><b>Coherent (synchronous)</b></td><td>multiply by locally generated carrier in phase, LPF</td><td>works for any μ (even &gt; 1); costly</td></tr>
+<tr><td><b>Rectifier detector</b></td><td>half-wave rectify + LPF → output ∝ m(t)/π</td><td>average, not peak</td></tr></table>
+<div class="box f"><b class="tag">Formula · envelope detector time constant</b><div class="eq"><b>1/f<sub>c</sub> ≪ RC ≪ 1/W</b> &nbsp;(charge fast enough for the carrier, discharge slow enough to follow the message)</div><div class="eq">no diagonal clipping: <b>RC ≤ √(1 − μ²)/(μω<sub>m</sub>)</b></div><div class="eq">charging τ = r<sub>d</sub>C (small); discharging τ = RC</div></div>
+
+<h2>3.10 Distortions in the envelope detector</h2>
+<table class="t"><tr><th>Distortion</th><th>Cause</th><th>Cure</th></tr>
+<tr><td><b>Diagonal clipping</b></td><td>RC <mark>too large</mark> — capacitor cannot discharge fast enough on the falling envelope</td><td>RC ≤ √(1 − μ²)/μω<sub>m</sub></td></tr>
+<tr><td><b>Negative-peak clipping</b></td><td>ac load (next stage through coupling C) ≠ dc load, or μ &gt; 1</td><td>μ ≤ R<sub>ac</sub>/R<sub>dc</sub>; keep μ &lt; 1</td></tr>
+<tr><td>Excess ripple</td><td>RC <mark>too small</mark> (≈ 1/f<sub>c</sub>)</td><td>RC ≫ 1/f<sub>c</sub>; add RC filter</td></tr></table>
+
+<h2>3.11 Merits and demerits of standard AM</h2>
+<ul><li><b>Merits</b>: very simple and cheap receiver (envelope detector); simple transmitter; long range by ground and sky wave.</li>
+<li><b>Demerits</b>: <mark>power wasted in carrier</mark> (η ≤ 33 %), twice the needed bandwidth, poor noise immunity (noise adds directly to amplitude), fading distortion.</li>
+<li><b>Uses</b>: MW / SW broadcasting, aircraft VHF radio, TV picture (as VSB).</li></ul>
+
+<!-- ============================== CHAPTER 4 ============================== -->
+<section class="chap" data-head="4 · DSB-SC, SSB, VSB, ISB &amp; QAM">
+  <div class="cn">4</div><h1>DSB-SC, SSB, VSB, ISB &amp; QAM</h1>
+  <p class="lead">The power-saving and bandwidth-saving members of the AM family — how each is made, how it is detected, and where it is used.</p>
+  <div class="fig" data-fig="csfamily"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>DSB-SC</li><li>Balanced &amp; ring modulators</li><li>Coherent detection &amp; errors</li><li>Costas loop &amp; carrier recovery</li><li>SSB-SC</li><li>SSB generation methods</li><li>SSB detection</li><li>VSB</li><li>ISB &amp; pilot carrier</li><li>QAM (quadrature multiplexing)</li><li>Comparison table</li></ol></div>
+  <p class="wt">★ Often asked: quadrature null effect (φ = 90°), ring modulator, phase-shift vs filter method, VSB for TV picture, H(f − f<sub>c</sub>) + H(f + f<sub>c</sub>) = constant, BW &amp; power table.</p>
+</section>
+
+<h2>4.1 DSB-SC (double sideband suppressed carrier)</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">s(t) = A<sub>c</sub> m(t) cos ω<sub>c</sub>t &nbsp;·&nbsp; S(f) = (A<sub>c</sub>/2)[M(f − f<sub>c</sub>) + M(f + f<sub>c</sub>)]</div><div class="eq">Bandwidth = 2W &nbsp;·&nbsp; power = A<sub>c</sub>²⟨m²⟩/2 (all useful) &nbsp;·&nbsp; efficiency 100 %</div></div>
+<ul><li>Envelope = |m(t)| → the waveform shows <mark>phase reversals</mark> where m(t) crosses zero; envelope detector cannot be used → <b>coherent detection</b> needed.</li>
+<li>Product of message and carrier — generated by a <b>product modulator</b> (balanced or ring modulator).</li></ul>
+
+<h2>4.2 Balanced and ring modulators</h2>
+<div class="fig" data-fig="csbal"></div>
+<ul><li><b>Balanced modulator</b>: two identical AM modulators; message to one is inverted. s₁ − s₂ = 2k<sub>a</sub>A<sub>c</sub>m(t) cos ω<sub>c</sub>t → carrier cancels. Needs perfectly matched halves (mismatch → <mark>carrier leakage</mark>).</li>
+<li><b>Ring (lattice / double-balanced) modulator</b>: four diodes in a ring, two centre-tapped transformers, square-wave carrier switches D₁D₂ then D₃D₄ → output = m(t) × square wave of ±1 → BPF at f<sub>c</sub> keeps DSB-SC. Both message and carrier are suppressed at the output.</li></ul>
+<div class="fig" data-fig="csring"></div>
+
+<h2>4.3 Coherent detection and its errors</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">v(t) = s(t) cos(ω<sub>c</sub>t + φ) = ½A<sub>c</sub>m(t) cos φ + ½A<sub>c</sub>m(t) cos(2ω<sub>c</sub>t + φ)</div><div class="eq">after LPF: <b>y(t) = ½A<sub>c</sub> m(t) cos φ</b></div><div class="eq">frequency error Δω: y(t) = ½A<sub>c</sub>m(t) cos Δωt (beating, "warbling")</div></div>
+<div class="box star"><b class="tag">★ Frequently asked</b><ul><li>Phase error φ only <b>attenuates</b> the output by cos φ; at <mark>φ = 90° the output is zero</mark> — the <b>quadrature null effect</b>.</li><li>A random, varying φ makes the gain vary → distortion. So the local oscillator must be locked in frequency <i>and</i> phase.</li><li>For SSB, phase error gives phase distortion (output m cos φ ± m̂ sin φ) — tolerable for voice, not for video/music.</li></ul></div>
+
+<h2>4.4 Costas loop and carrier recovery</h2>
+<div class="fig" data-fig="cscostas"></div>
+<ul><li>Two coherent detectors: <b>I-channel</b> (cos) and <b>Q-channel</b> (sin), both fed from one VCO. Outputs ½A<sub>c</sub>m cos φ and ½A<sub>c</sub>m sin φ are multiplied → ⅛A<sub>c</sub>²m² sin 2φ → LPF → corrects the VCO.</li>
+<li>When locked (φ ≈ 0) the I-channel output is the message; the Q-channel is near zero.</li>
+<li>Other carrier-recovery methods: <b>squaring loop</b> (s²(t) has a 2f<sub>c</sub> component → PLL → ÷ 2), <b>pilot carrier</b> (a small carrier transmitted with the signal).</li></ul>
+
+<h2>4.5 SSB-SC (single sideband)</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">s(t) = (A<sub>c</sub>/2)[m(t) cos ω<sub>c</sub>t ∓ m̂(t) sin ω<sub>c</sub>t] &nbsp; (− → USB, + → LSB)</div><div class="eq">tone: USB = (A<sub>c</sub>A<sub>m</sub>/2) cos(ω<sub>c</sub> + ω<sub>m</sub>)t → a single sinusoid</div><div class="eq"><b>Bandwidth = W</b> (half of AM) &nbsp;·&nbsp; power = one sideband only</div></div>
+<ul><li><b>Advantages</b>: half bandwidth → twice the channels; power saving 83.3 % (μ = 1); less noise (half bandwidth); <mark>less selective fading</mark>.</li>
+<li><b>Disadvantages</b>: complex transmitter and receiver; needs accurate carrier (frequency error shifts every tone → "Donald Duck" voice); poor for signals with DC / very low frequencies (filter cannot separate sidebands).</li>
+<li><b>Uses</b>: point-to-point HF radio, telephone FDM, amateur radio, <b>PLCC</b>, military.</li></ul>
+
+<h2>4.6 SSB generation methods</h2>
+<div class="fig" data-fig="csssb"></div>
+<table class="keep t"><tr><th>Point</th><th>Filter (frequency-discrimination)</th><th>Phase-shift (Hartley)</th><th>Third (Weaver)</th></tr>
+<tr><td>Idea</td><td>DSB-SC then a sharp BPF removes one sideband</td><td>two balanced modulators fed with m, m̂ and cos, sin carriers; add/subtract cancels a sideband</td><td>two-stage quadrature mixing with a low-pass filter; no wideband 90° shifter</td></tr>
+<tr><td>Critical part</td><td>filter: very sharp skirt; needs a gap between sidebands (message with no energy near 0 Hz, e.g. 300 Hz)</td><td><mark>90° phase shifter over the whole audio band</mark>; matched modulators</td><td>complex circuit</td></tr>
+<tr><td>Frequency</td><td>generated at a low f<sub>c</sub> then up-converted (filter is easier at low f)</td><td>any f<sub>c</sub> directly</td><td>any f<sub>c</sub></td></tr>
+<tr><td>Low audio frequencies</td><td>not possible</td><td>possible</td><td>possible</td></tr>
+<tr><td>Practical status</td><td><b>most used</b> (crystal / mechanical filters)</td><td>bulky, alignment critical</td><td>rarely used</td></tr></table>
+
+<h2>4.7 SSB detection</h2>
+<ul><li><b>Coherent (product) detector</b>: multiply by cos ω<sub>c</sub>t, LPF → ¼A<sub>c</sub>m(t). Receiver uses a stable crystal oscillator (BFO / carrier re-insertion oscillator).</li>
+<li><b>Carrier re-insertion + envelope detector</b>: add a strong local carrier (≫ sideband), then envelope-detect — small distortion.</li>
+<li>Pilot-carrier SSB: a weak carrier (−16 to −26 dB) is sent to lock the receiver oscillator.</li></ul>
+
+<h2>4.8 VSB (vestigial sideband)</h2>
+<div class="fig" data-fig="csvsb"></div>
+<ul><li>One sideband passed almost fully + a <b>vestige</b> (trace) of the other. Compromise between SSB (bandwidth) and DSB (easy filter, low-frequency response).</li>
+<li>Bandwidth = W + f<sub>v</sub> (f<sub>v</sub> = vestige width): <mark>B<sub>SSB</sub> &lt; B<sub>VSB</sub> &lt; B<sub>DSB</sub></mark>; VSB needs ≈ 25 % more than SSB.</li>
+<li>Generated by passing DSB-SC through a <b>sideband-shaping filter</b> whose response has odd symmetry about f<sub>c</sub> (0.5 at f<sub>c</sub>).</li></ul>
+<div class="box f"><b class="tag">Formula · VSB filter condition</b><div class="eq"><b>H(f − f<sub>c</sub>) + H(f + f<sub>c</sub>) = constant</b> for |f| ≤ W</div><div class="eq">s(t) = ½A<sub>c</sub>[m(t) cos ω<sub>c</sub>t − m<sub>Q</sub>(t) sin ω<sub>c</sub>t]</div></div>
+<ul><li><b>Use</b>: <mark>TV picture (video) signal</mark> — 5 MHz video would need 10 MHz in DSB; VSB with carrier allows a cheap envelope detector in every TV. India (PAL-B): video 5 MHz, vestige 0.75 MHz (1.25 MHz) of LSB, channel 7 MHz, sound carrier +5.5 MHz (FM). NTSC: 4.2 MHz video, 6 MHz channel, sound at +4.5 MHz.</li>
+<li>Also used for high-speed data (VSB with no DC problem).</li></ul>
+
+<h2>4.9 ISB and pilot carrier</h2>
+<ul><li><b>ISB (independent sideband)</b>: two different messages on the USB and LSB of one carrier (often with a reduced pilot carrier) → used for HF point-to-point multichannel telephony.</li>
+<li>Reduced (pilot) carrier systems keep a small carrier for frequency/phase locking and AGC at the receiver.</li></ul>
+
+<h2>4.10 QAM — quadrature carrier multiplexing</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">s(t) = A<sub>c</sub>m₁(t) cos ω<sub>c</sub>t + A<sub>c</sub>m₂(t) sin ω<sub>c</sub>t</div><div class="eq">two DSB-SC signals on carriers 90° apart in the same band 2W → detector with cos gives ½A<sub>c</sub>m₁, with sin gives ½A<sub>c</sub>m₂</div></div>
+<ul><li>Bandwidth-conserving: two messages in the bandwidth of one DSB. Needs exact phase — a phase error causes <mark>cross-talk</mark> between the channels.</li>
+<li>Used in colour TV (chrominance), stereo, and in digital QAM (16-QAM, 64-QAM).</li></ul>
+
+<h2>4.11 Comparison of the AM family</h2>
+<table class="keep t"><tr><th>Point</th><th>DSB-FC</th><th>DSB-SC</th><th>SSB-SC</th><th>VSB</th></tr>
+<tr><td>Carrier</td><td>full</td><td>suppressed</td><td>suppressed</td><td>usually present (TV)</td></tr>
+<tr><td>Bandwidth</td><td>2W</td><td>2W</td><td><mark>W (least)</mark></td><td>W &lt; B &lt; 2W</td></tr>
+<tr><td>Power efficiency</td><td>least (≤ 33 %)</td><td>moderate</td><td>maximum</td><td>moderate</td></tr>
+<tr><td>Detector</td><td><mark>envelope (cheap)</mark></td><td>coherent</td><td>coherent</td><td>envelope (with carrier) / coherent</td></tr>
+<tr><td>Complexity</td><td>simplest</td><td>simple</td><td>most complex</td><td>simpler than SSB</td></tr>
+<tr><td>Use</td><td>radio broadcast</td><td>stereo FM (L − R), QAM</td><td>point-to-point HF, PLCC, FDM telephony</td><td>TV video</td></tr></table>
+<p class="trap"><b>× Trap:</b> DSB-SC and DSB-FC have the <b>same bandwidth</b> (2W); only SSB halves it.</p>
+
+<!-- ============================== CHAPTER 5 ============================== -->
+<section class="chap" data-head="5 · Angle Modulation: FM &amp; PM">
+  <div class="cn">5</div><h1>Angle Modulation: FM &amp; PM</h1>
+  <p class="lead">The carrier's frequency or phase follows the message while its amplitude stays constant. Index, Bessel spectrum, Carson's rule, power, and how wideband FM is produced.</p>
+  <div class="fig" data-fig="csfm"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Instantaneous frequency &amp; phase</li><li>FM and PM equations</li><li>Deviation &amp; index</li><li>FM ↔ PM relation</li><li>Narrowband FM</li><li>Wideband FM &amp; Bessel spectrum</li><li>Power in FM</li><li>Carson's rule</li><li>Generation: direct method</li><li>Indirect (Armstrong) method</li><li>Multiplication &amp; mixing</li><li>FM vs PM, FM vs AM</li></ol></div>
+  <p class="wt">★ Often asked: β = Δf/f<sub>m</sub>, BW = 2(Δf + f<sub>m</sub>), Δf ∝ A<sub>m</sub> (FM) and ∝ A<sub>m</sub>f<sub>m</sub> (PM), FM power = A<sub>c</sub>²/2 always, J₀ = 0 at β = 2.4, multiplier multiplies Δf, mixer does not.</p>
+</section>
+
+<h2>5.1 Instantaneous frequency and phase</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">s(t) = A<sub>c</sub> cos θ(t) &nbsp;·&nbsp; instantaneous angular frequency ω<sub>i</sub> = dθ/dt &nbsp;·&nbsp; f<sub>i</sub> = (1/2π) dθ/dt</div><div class="eq">θ(t) = ∫ω<sub>i</sub> dt</div></div>
+
+<h2>5.2 FM and PM equations</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>PM</b>: θ(t) = ω<sub>c</sub>t + k<sub>p</sub>m(t) &nbsp;→&nbsp; s(t) = A<sub>c</sub> cos[ω<sub>c</sub>t + k<sub>p</sub>m(t)] &nbsp;(k<sub>p</sub> rad/V)</div><div class="eq"><b>FM</b>: f<sub>i</sub> = f<sub>c</sub> + k<sub>f</sub>m(t) &nbsp;→&nbsp; s(t) = A<sub>c</sub> cos[ω<sub>c</sub>t + 2πk<sub>f</sub>∫m(τ)dτ] &nbsp;(k<sub>f</sub> Hz/V)</div><div class="eq">Tone FM: s(t) = A<sub>c</sub> cos(ω<sub>c</sub>t + β sin ω<sub>m</sub>t) &nbsp;·&nbsp; Tone PM: s(t) = A<sub>c</sub> cos(ω<sub>c</sub>t + β cos ω<sub>m</sub>t)</div></div>
+<ul><li>Amplitude is <mark>constant</mark> → envelope carries no information; zero crossings are no longer evenly spaced.</li>
+<li>Angle modulation is <b>non-linear</b>: superposition does not hold — spectrum of two tones ≠ sum of the two spectra (cross-product sidebands appear).</li></ul>
+
+<h2>5.3 Deviation and modulation index</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">FM: frequency deviation <b>Δf = k<sub>f</sub>A<sub>m</sub></b> &nbsp;·&nbsp; index <b>β = Δf/f<sub>m</sub> = k<sub>f</sub>A<sub>m</sub>/f<sub>m</sub></b></div><div class="eq">PM: phase deviation <b>Δφ = β = k<sub>p</sub>A<sub>m</sub></b> &nbsp;·&nbsp; frequency deviation Δf = k<sub>p</sub>A<sub>m</sub>f<sub>m</sub></div><div class="eq">f<sub>max</sub> = f<sub>c</sub> + Δf, f<sub>min</sub> = f<sub>c</sub> − Δf &nbsp;·&nbsp; <b>carrier swing = 2Δf</b></div><div class="eq">Deviation ratio D = Δf<sub>max</sub> / W<sub>max</sub> &nbsp;(broadcast FM: 75/15 = <mark class="p">5</mark>)</div><div class="eq">% modulation (FM) = actual Δf / maximum allowed Δf × 100</div></div>
+<div class="box star"><b class="tag">★ Frequently asked</b><ul><li>FM: Δf depends on A<sub>m</sub> only; β = Δf/f<sub>m</sub> falls as f<sub>m</sub> rises.</li><li>PM: β depends on A<sub>m</sub> only; Δf rises with f<sub>m</sub>.</li><li>Double both A<sub>m</sub> and f<sub>m</sub>: AM μ doubles, PM β doubles, <b>FM β unchanged</b>.</li><li>Unlike AM's μ, β can be greater than 1.</li></ul></div>
+<table class="t"><tr><th>Service</th><th>Δf max</th><th>f<sub>m</sub> max</th><th>Channel</th></tr>
+<tr><td>Commercial FM broadcast</td><td><mark class="p">±75 kHz</mark></td><td>15 kHz</td><td>200 kHz (88–108 MHz)</td></tr>
+<tr><td>TV sound (NTSC)</td><td>±25 kHz</td><td>15 kHz</td><td>—</td></tr>
+<tr><td>Narrowband FM (mobile, police)</td><td>±5 kHz</td><td>3 kHz</td><td>12.5 – 25 kHz</td></tr></table>
+
+<h2>5.4 Relation between FM and PM</h2>
+<div class="fig" data-fig="csfmpm"></div>
+<ul><li>FM of m(t) = PM of <b>∫m(t)dt</b> → FM can be made with a phase modulator preceded by an <b>integrator</b>.</li>
+<li>PM of m(t) = FM of <b>dm/dt</b> → PM can be made with a frequency modulator preceded by a <b>differentiator</b>.</li>
+<li>An FM receiver receives PM if followed by an integrator; a PM receiver receives FM if followed by a differentiator.</li>
+<li>For a tone, FM and PM look the same — you cannot tell them apart from the waveform alone; you must know the message.</li></ul>
+
+<h2>5.5 Narrowband FM (β ≪ 1, practically β &lt; 0.3)</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">s(t) ≈ A<sub>c</sub> cos ω<sub>c</sub>t − βA<sub>c</sub> sin ω<sub>c</sub>t sin ω<sub>m</sub>t</div><div class="eq">= A<sub>c</sub> cos ω<sub>c</sub>t + (βA<sub>c</sub>/2)cos(ω<sub>c</sub> + ω<sub>m</sub>)t − (βA<sub>c</sub>/2)cos(ω<sub>c</sub> − ω<sub>m</sub>)t</div><div class="eq">Bandwidth = 2f<sub>m</sub> (same as AM)</div></div>
+<ul><li>NBFM spectrum = AM spectrum except the <mark>LSB is 180° reversed</mark>. In phasor form the AM sidebands add <b>in line</b> with the carrier (amplitude change); NBFM sidebands add at <b>90°</b> (phase change).</li>
+<li>Generated by a balanced modulator + 90° carrier shift (the heart of the Armstrong method). Cannot be envelope-detected.</li></ul>
+<div class="fig" data-fig="csphasor"></div>
+
+<h2>5.6 Wideband FM and the Bessel spectrum</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">s(t) = A<sub>c</sub> Σ<sub>n=−∞</sub><sup>∞</sup> J<sub>n</sub>(β) cos(ω<sub>c</sub> + nω<sub>m</sub>)t</div><div class="eq">J<sub>−n</sub>(β) = (−1)<sup>n</sup>J<sub>n</sub>(β) &nbsp;·&nbsp; Σ J<sub>n</sub>²(β) = 1 &nbsp;·&nbsp; small β: J₀ ≈ 1, J₁ ≈ β/2, J<sub>n≥2</sub> ≈ 0</div></div>
+<div class="fig" data-fig="csbessel"></div>
+<ul><li>Ideally <b>infinite</b> sidebands spaced f<sub>m</sub> apart, symmetric about f<sub>c</sub>; amplitudes A<sub>c</sub>J<sub>n</sub>(β) fall off for n &gt; β + 1.</li>
+<li>Carrier amplitude A<sub>c</sub>J₀(β) <b>changes with β</b> and vanishes at β = <mark class="p">2.405, 5.52, 8.65, 11.79</mark> (carrier nulls) — the classic way to calibrate a deviation meter. J₁ = 0 at β = 3.83, 7.02.</li>
+<li>Number of significant sideband pairs ≈ β + 1 (those with |J<sub>n</sub>| ≥ 0.01 or 0.1 depending on the book).</li></ul>
+
+<h2>5.7 Power in FM</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>P<sub>t</sub> = A<sub>c</sub>²/2R</b> = unmodulated carrier power — <mark>independent of β</mark></div><div class="eq">power at carrier frequency = P<sub>t</sub>J₀²(β) &nbsp;·&nbsp; n-th pair of sidebands = 2P<sub>t</sub>J<sub>n</sub>²(β)</div></div>
+<p class="rem"><b>Remember:</b> modulation only redistributes the fixed carrier power among the sidebands. At a carrier null (β = 2.4) all power is in the sidebands → efficiency 100 %.</p>
+
+<h2>5.8 Carson's rule</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>B ≈ 2(Δf + f<sub>m</sub>) = 2(β + 1)f<sub>m</sub></b> &nbsp;(contains ≈ 98–99 % of the power)</div><div class="eq">β ≪ 1 → B ≈ 2f<sub>m</sub> &nbsp;·&nbsp; β ≫ 1 → B ≈ 2Δf</div><div class="eq">Universal (stricter) curve: B = 2(β + 2)f<sub>m</sub> for 1 &lt; β &lt; 10 · general message: B = 2(D + 1)W</div><div class="eq">PM: same rule with β = k<sub>p</sub>A<sub>m</sub></div></div>
+<p class="tip"><b>Exam tip:</b> broadcast FM: 2(75 + 15) = <mark class="p">180 kHz</mark> → 200 kHz channel with guard bands.</p>
+<p class="trap"><b>× Trap:</b> in FM, increasing f<sub>m</sub> (same A<sub>m</sub>) changes the bandwidth only a little because Δf is fixed; in PM, bandwidth rises fast with f<sub>m</sub> (Δf ∝ f<sub>m</sub>) — PM uses bandwidth poorly.</p>
+
+<h2>5.9 Generation of FM — direct (parameter-variation) method</h2>
+<ul><li>Message directly varies the frequency of an oscillator (VCO). Tank L or C is varied by a <b>varactor diode</b> (reverse-biased junction, C ∝ (V<sub>0</sub> + V<sub>R</sub>)<sup>−1/2</sup> for abrupt junction) or a <b>reactance modulator</b> (FET / BJT made to look like a variable L or C).</li>
+<li>f = 1/(2π√LC) → small changes: Δf/f<sub>c</sub> ≈ −ΔC/2C₀.</li>
+<li><b>Merits</b>: large deviation, simple, high power. <b>Demerits</b>: <mark>poor carrier frequency stability</mark> (cannot use a crystal oscillator directly), non-linearity of varactor → distortion. Needs <b>AFC</b> (automatic frequency control) loop.</li></ul>
+
+<h2>5.10 Indirect (Armstrong) method</h2>
+<div class="fig" data-fig="csarm"></div>
+<div class="box der"><b class="tag">Method · Armstrong FM</b><ol><li>Integrate the message (to get FM from a phase modulator).</li><li>Make <b>narrowband</b> FM with a crystal oscillator, balanced modulator and 90° shift — β small (~0.2) so it is linear.</li><li><b>Frequency multipliers</b> (× n) raise both f<sub>c</sub> and Δf by n — until the required Δf is reached.</li><li><b>Mixer</b> (with a crystal oscillator) brings the carrier back down to the wanted f<sub>c</sub> without touching Δf.</li><li>More multiplication / power amplification to the antenna.</li></ol><div class="res">Crystal-stable carrier + large deviation. Needs many multiplier stages (n often in thousands).</div></div>
+
+<h2>5.11 Effect of multiplication and mixing</h2>
+<table class="t"><tr><th>Block</th><th>Carrier f<sub>c</sub></th><th>Deviation Δf</th><th>Index β</th></tr>
+<tr><td>Frequency multiplier × n</td><td>× n</td><td>× n</td><td>× n</td></tr>
+<tr><td>Mixer (heterodyne) with f<sub>o</sub></td><td>f<sub>c</sub> ± f<sub>o</sub></td><td><mark>unchanged</mark></td><td>unchanged</td></tr>
+<tr><td>Frequency divider ÷ n</td><td>÷ n</td><td>÷ n</td><td>÷ n</td></tr></table>
+<p class="rem"><b>Remember:</b> a frequency multiplier is a <b>non-linear</b> device + tuned circuit at nf (class-C with tank). It is <i>not</i> the product modulator.</p>
+
+<h2>5.12 FM vs PM and FM vs AM</h2>
+<table class="keep t"><tr><th>Point</th><th>FM</th><th>PM</th></tr>
+<tr><td>Varied</td><td>frequency ∝ m(t)</td><td>phase ∝ m(t)</td></tr>
+<tr><td>Index</td><td>β = k<sub>f</sub>A<sub>m</sub>/f<sub>m</sub></td><td>β = k<sub>p</sub>A<sub>m</sub></td></tr>
+<tr><td>Noise immunity</td><td><mark>better</mark></td><td>better than AM, worse than FM</td></tr>
+<tr><td>Use</td><td>broadcast, TV sound, mobile</td><td>digital (PSK), indirect FM generation</td></tr></table>
+<table class="keep t"><tr><th>Point</th><th>AM</th><th>FM</th></tr>
+<tr><td>Amplitude</td><td>varies</td><td>constant → class-C amplifiers, limiter removes noise</td></tr>
+<tr><td>Transmitted power</td><td>depends on μ</td><td>constant, all useful</td></tr>
+<tr><td>Bandwidth</td><td><mark>2f<sub>m</sub> (small)</mark></td><td>2(Δf + f<sub>m</sub>) (≈ 10 × AM)</td></tr>
+<tr><td>Noise</td><td>more</td><td>much less; improves with β (trade bandwidth for SNR)</td></tr>
+<tr><td>Propagation</td><td>ground &amp; sky wave → long range</td><td>space wave (VHF) → LOS range only</td></tr>
+<tr><td>Fidelity</td><td>~5 kHz audio</td><td>15 kHz audio (hi-fi), stereo possible</td></tr>
+<tr><td>Equipment</td><td>simple, cheap</td><td>complex</td></tr>
+<tr><td>Capture effect</td><td>no</td><td>yes — stronger station wins</td></tr></table>
+
+<!-- ============================== CHAPTER 6 ============================== -->
+<section class="chap" data-head="6 · FM Detection &amp; Noise Tricks">
+  <div class="cn">6</div><h1>FM Detection &amp; Noise Tricks</h1>
+  <p class="lead">Turning frequency changes back into voltage — the discriminators, the ratio detector, the PLL — and the three things that make FM quiet: the limiter, pre-emphasis and the capture effect.</p>
+  <div class="fig" data-fig="csscurve"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>What an FM detector must do</li><li>Slope &amp; balanced slope detector</li><li>Foster–Seeley discriminator</li><li>Ratio detector</li><li>Quadrature &amp; zero-crossing detectors</li><li>PLL detector</li><li>Comparison</li><li>Amplitude limiter</li><li>Pre-emphasis &amp; de-emphasis</li><li>Capture &amp; threshold effects</li><li>Stereo FM</li></ol></div>
+  <p class="wt">★ Often asked: ratio detector rejects amplitude variations, Foster–Seeley needs a limiter, pre-emphasis = high-pass at transmitter, 75 µs (US) / 50 µs (India), PLL = FM detector, capture effect.</p>
+</section>
+
+<h2>6.1 What an FM detector must do</h2>
+<ul><li>Convert frequency deviation into proportional voltage — a <b>frequency-to-amplitude converter</b> (FM → AM, then envelope detect).</li>
+<li>Must be <mark>linear</mark> over ±Δf, efficient, and <b>insensitive to amplitude changes</b>.</li>
+<li>Ideal FM detector = differentiator + envelope detector: d/dt of A<sub>c</sub> cos θ(t) = −A<sub>c</sub>[ω<sub>c</sub> + 2πk<sub>f</sub>m(t)] sin θ(t) → envelope ∝ m(t).</li></ul>
+
+<h2>6.2 Slope and balanced slope detectors</h2>
+<div class="fig" data-fig="csslope"></div>
+<ul><li><b>Slope detector</b>: one tuned circuit detuned so that f<sub>c</sub> sits on the straight slope of its response → FM becomes AM → diode envelope detector. Simplest; <mark>poor linearity</mark>, responds to amplitude noise, hard to tune.</li>
+<li><b>Balanced slope (Travis) detector</b>: two tuned circuits, one above f<sub>c</sub> (f<sub>c</sub> + ~1.33Δf), one below; outputs of two diode detectors subtracted → S-shaped curve, zero at f<sub>c</sub>. Better linearity but <b>three tuned circuits</b> to align; still no amplitude limiting.</li></ul>
+
+<h2>6.3 Foster–Seeley (phase) discriminator</h2>
+<div class="fig" data-fig="csfoster"></div>
+<ul><li>One tuned secondary (centre-tapped) and a coupling capacitor that injects the primary voltage at the centre tap. At f<sub>c</sub> the secondary voltage is 90° to the primary → equal diode voltages → output 0.</li>
+<li>Above f<sub>c</sub> the phase shifts one way → one diode gets more → +output; below f<sub>c</sub> the other → −output. Output ∝ deviation.</li>
+<li><b>Most linear</b> S-curve, only one tuned circuit to align; but responds to amplitude → <mark>needs a limiter before it</mark>.</li></ul>
+
+<h2>6.4 Ratio detector</h2>
+<ul><li>Modified Foster–Seeley: one diode <b>reversed</b>, a large capacitor (≈ 10 µF) across the two load capacitors keeps their <b>sum</b> constant; output is taken from the change in their <b>ratio</b>.</li>
+<li>Sudden amplitude changes are absorbed by the big capacitor → <mark>built-in amplitude limiting</mark>; no separate limiter needed.</li>
+<li>Output is half that of the Foster–Seeley for the same input; slightly less linear. Used in TV sound and FM radios.</li></ul>
+
+<h2>6.5 Quadrature and zero-crossing detectors</h2>
+<ul><li><b>Quadrature detector</b>: the FM signal and a 90°-shifted copy (through a tuned phase network) go to a multiplier / XOR → output ∝ phase shift ∝ deviation. Common in FM ICs (single tuned coil).</li>
+<li><b>Zero-crossing (pulse-counting) detector</b>: every zero crossing triggers a fixed-width pulse; average of pulse train ∝ instantaneous frequency. Very linear; for low carrier frequencies.</li></ul>
+
+<h2>6.6 PLL as an FM detector</h2>
+<div class="fig" data-fig="cspll"></div>
+<ul><li>Phase detector compares input with VCO; loop filter output drives the VCO so that it tracks the input frequency. When locked, the <b>VCO control voltage ∝ input frequency deviation</b> → that voltage is the demodulated message.</li>
+<li>y(t) = k<sub>f</sub>m(t)/k<sub>v</sub> (k<sub>v</sub> = VCO sensitivity in Hz/V).</li>
+<li><b>Lock range</b> (hold-in): range over which a locked loop stays locked. <b>Capture range</b> (pull-in): range over which an unlocked loop can acquire lock; <mark>capture range ≤ lock range</mark>.</li>
+<li>Best performance at low SNR (lower threshold), no tuned coils, IC form (e.g. 565). Also used for frequency synthesis, carrier recovery, FSK demodulation.</li></ul>
+
+<h2>6.7 Comparison of FM detectors</h2>
+<table class="keep t"><tr><th>Point</th><th>Balanced slope</th><th>Foster–Seeley</th><th>Ratio detector</th><th>PLL</th></tr>
+<tr><td>Tuned circuits</td><td>3 (critical)</td><td>1 secondary</td><td>1 secondary</td><td>none</td></tr>
+<tr><td>Linearity</td><td>poor</td><td><mark>very good</mark></td><td>good</td><td>excellent</td></tr>
+<tr><td>Amplitude limiting</td><td>no</td><td>no — needs limiter</td><td><mark>yes (built-in)</mark></td><td>yes</td></tr>
+<tr><td>Output</td><td>—</td><td>larger</td><td>half of F–S</td><td>—</td></tr>
+<tr><td>Use</td><td>rarely</td><td>FM radio, satellite receivers</td><td>TV sound, NBFM</td><td>modern ICs</td></tr></table>
+
+<h2>6.8 Amplitude limiter</h2>
+<ul><li>Clips the received FM to a constant amplitude before the discriminator → removes amplitude noise and fading. Biased so that it saturates on small signals (a few hundred mV).</li>
+<li>Methods: over-driven transistor / IC amplifier, diode clipper, ratio detector's own action. Two limiters in cascade for very good rejection.</li></ul>
+
+<h2>6.9 Pre-emphasis and de-emphasis</h2>
+<div class="fig" data-fig="cspre"></div>
+<ul><li>In FM the output noise PSD rises as <mark>f²</mark> (triangular noise spectrum) → high audio frequencies, which are also weak in speech/music, get the worst SNR.</li>
+<li><b>Pre-emphasis</b> (at the <b>transmitter</b>, before the modulator): a <b>high-pass</b> RC network boosts high audio frequencies. <b>De-emphasis</b> (at the <b>receiver</b>, after the detector): a <b>low-pass</b> RC network with the same time constant restores the flat response — and cuts the high-frequency noise.</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq">τ = RC: <mark class="p">75 µs</mark> (USA, f<sub>1</sub> = 1/2πτ = 2122 Hz) · <mark class="p">50 µs</mark> (India, Europe, f<sub>1</sub> = 3183 Hz)</div><div class="eq">Improvement in SNR ≈ (W/f₁)³ / [3((W/f₁) − tan⁻¹(W/f₁))] → about 13 dB for W = 15 kHz, 75 µs</div></div>
+<p class="trap"><b>× Trap:</b> pre-emphasis is a <b>high-pass</b> filter at the transmitter; de-emphasis is a <b>low-pass</b> at the receiver. Pre-emphasis + FM ≈ partly PM for high audio frequencies.</p>
+
+<h2>6.10 Capture and threshold effects</h2>
+<ul><li><b>Capture effect</b>: when two FM signals on the same frequency arrive, the receiver locks onto the <mark>stronger</mark> one (even if it is only 1–2 dB stronger — capture ratio) and suppresses the weaker one. AM has no capture effect (you hear both + whistle).</li>
+<li><b>Threshold effect</b>: FM noise improvement holds only above a carrier-to-noise ratio of about <mark class="p">10–13 dB</mark>. Below threshold, noise "clicks" appear and the output SNR collapses quickly. PLL / FM-feedback receivers extend the threshold. Envelope-detected AM also has a threshold; coherent detection has none.</li></ul>
+
+<h2>6.11 Stereo FM (multiplex)</h2>
+<ul><li>Baseband = (L + R) 0–15 kHz (mono-compatible) + 19 kHz <b>pilot</b> + (L − R) as DSB-SC on a 38 kHz sub-carrier (23–53 kHz). Total baseband 53 kHz (plus 57 kHz RDS). Receiver doubles the pilot to 38 kHz, demodulates L − R, then adds/subtracts → L, R.</li></ul>
+
+<!-- ============================== CHAPTER 7 ============================== -->
+<section class="chap" data-head="7 · Transmitters &amp; Receivers">
+  <div class="cn">7</div><h1>Transmitters &amp; Receivers</h1>
+  <p class="lead">Block diagrams of AM and FM transmitters, the tuned radio frequency receiver, the superheterodyne receiver and all its exam favourites — IF, image frequency, tracking and AGC.</p>
+  <div class="fig" data-fig="cssuperhet"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>AM transmitter</li><li>FM transmitter</li><li>Receiver qualities</li><li>TRF receiver</li><li>Superheterodyne receiver</li><li>Choice of IF</li><li>Image frequency &amp; IRR</li><li>Other spurious responses</li><li>Tracking</li><li>AGC</li><li>Squelch, BFO, AFC</li><li>FM receiver &amp; double conversion</li></ol></div>
+  <p class="wt">★ Often asked: f<sub>LO</sub> = f<sub>s</sub> + IF, image = f<sub>s</sub> + 2IF, IRR α = √(1 + Q²ρ²), IF 455 kHz (AM) and 10.7 MHz (FM), sensitivity/selectivity/fidelity, delayed AGC, RF amplifier improves image rejection.</p>
+</section>
+
+<h2>7.1 AM transmitter (high-level)</h2>
+<div class="fig" data-fig="csamtx"></div>
+<ul><li>Crystal oscillator → <b>buffer</b> (isolates oscillator from load changes) → frequency multipliers / drivers → class-C RF power amplifier (modulated) → matching network → antenna.</li>
+<li>Audio: microphone → audio amplifiers → class-B <b>modulator</b> (power amplifier) → into the collector supply of the final stage.</li>
+<li>Low-level transmitter: modulate early, then <b>linear</b> amplifiers (needed for SSB / DSB-SC).</li></ul>
+
+<h2>7.2 FM transmitter</h2>
+<ul><li><b>Direct FM</b>: audio + pre-emphasis → reactance modulator / varactor on the oscillator → multipliers → power amplifier; an <b>AFC</b> loop compares with a crystal reference to stop drift.</li>
+<li><b>Indirect FM</b>: Armstrong chain (integrator → NBFM from crystal → multipliers → mixer → multipliers → class-C PA).</li>
+<li>All RF stages can be <b>class-C</b> (constant amplitude) → high efficiency.</li></ul>
+
+<h2>7.3 Receiver qualities</h2>
+<table class="keep t"><tr><th>Quality</th><th>Meaning</th><th>Decided by</th></tr>
+<tr><td><b>Sensitivity</b></td><td>ability to pick up <mark>weak</mark> signals — the minimum input (µV) for a standard output (e.g. 50 mW, 20 dB SNR)</td><td>overall gain (RF + IF), noise figure</td></tr>
+<tr><td><b>Selectivity</b></td><td>ability to <mark>select the wanted station and reject adjacent</mark> ones</td><td>IF amplifier tuned circuits (bandwidth ≈ 10 kHz for AM)</td></tr>
+<tr><td><b>Fidelity</b></td><td>ability to reproduce all modulating frequencies faithfully (flat audio response)</td><td>IF / audio bandwidth (AM ~ 5 kHz audio → low fidelity)</td></tr>
+<tr><td><b>Image rejection</b></td><td>ability to reject the image frequency</td><td>RF stage (preselector) selectivity</td></tr>
+<tr><td><b>Double spotting</b></td><td>a station heard at two dial settings</td><td>poor front-end selectivity</td></tr></table>
+<p class="trap"><b>× Trap:</b> high selectivity (narrow band) <i>reduces</i> fidelity — the two pull against each other.</p>
+
+<h2>7.4 TRF (tuned radio frequency) receiver</h2>
+<ul><li>Antenna → 2–3 RF amplifiers all tuned to the station (ganged capacitor) → detector → audio amplifier → speaker.</li>
+<li><b>Drawbacks</b>: bandwidth of a tuned circuit = f/Q <mark>changes across the band</mark> (e.g. Q = 50: 11 kHz at 550 kHz but 33 kHz at 1650 kHz) → poor selectivity at the high end; gain varies with frequency; many stages must track together; instability (oscillation) from high RF gain at one frequency.</li>
+<li>Tunability and selectivity are hard to get together → solved by the superheterodyne.</li></ul>
+
+<h2>7.5 Superheterodyne receiver</h2>
+<p>Every incoming station is converted to one <b>fixed intermediate frequency (IF)</b>; nearly all gain and selectivity come from fixed-tuned IF amplifiers.</p>
+<table class="t"><tr><th>Stage</th><th>Job</th></tr>
+<tr><td><b>RF amplifier</b> (preselector)</td><td>selects the station, gives some gain, improves <mark>noise figure, sensitivity and image rejection</mark>; isolates LO from antenna (less LO radiation)</td></tr>
+<tr><td><b>Mixer + local oscillator</b> (frequency changer / converter)</td><td>non-linear mixing → f<sub>LO</sub> ± f<sub>s</sub>; IF filter picks f<sub>LO</sub> − f<sub>s</sub>. LO tuned together with RF (ganged)</td></tr>
+<tr><td><b>IF amplifier</b></td><td>fixed-tuned, high gain, decides <b>selectivity</b> (and adjacent-channel rejection)</td></tr>
+<tr><td><b>Detector</b></td><td>envelope (AM) / discriminator (FM); also gives the AGC voltage</td></tr>
+<tr><td><b>Audio &amp; power amplifier</b></td><td>drives the loudspeaker</td></tr></table>
+<div class="box f"><b class="tag">Formula</b><div class="eq">f<sub>IF</sub> = f<sub>LO</sub> − f<sub>s</sub> &nbsp;·&nbsp; usually <b>f<sub>LO</sub> = f<sub>s</sub> + f<sub>IF</sub></b> (high-side injection)</div><div class="eq">LO range for MW 535/550–1650 kHz, IF 455 kHz: 990/1005–2105 kHz → ratio ≈ 2.1 (small) &nbsp;·&nbsp; C<sub>max</sub>/C<sub>min</sub> = (f<sub>max</sub>/f<sub>min</sub>)²</div></div>
+<p class="rem"><b>Why LO above the signal?</b> LO tuning ratio becomes small (≈ 2.1 : 1 instead of ≈ 10 : 1 for low-side), so a normal ganged capacitor can cover it.</p>
+
+<h2>7.6 Choice of IF</h2>
+<table class="t"><tr><th>High IF</th><th>Low IF</th></tr>
+<tr><td><mark>better image rejection</mark> (image far away)</td><td>better <mark>selectivity</mark> &amp; adjacent-channel rejection</td></tr>
+<tr><td>less selectivity, more tracking difficulty, IF amplifier less stable / more costly</td><td>poor image rejection; LO must be very stable</td></tr></table>
+<ul><li>Standard IFs: AM broadcast <mark class="p">455 kHz</mark> (also 465 kHz in some Indian sets); FM broadcast <mark class="p">10.7 MHz</mark>; TV picture IF 38.9 MHz (India), sound IF 33.4 MHz; intercarrier sound 5.5 MHz; radar 30 or 60 MHz.</li>
+<li>IF must not lie inside the tuning band and should avoid strong local stations.</li></ul>
+
+<h2>7.7 Image frequency and image rejection</h2>
+<div class="fig" data-fig="csimage"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Image <b>f<sub>si</sub> = f<sub>s</sub> + 2f<sub>IF</sub></b> (LO above signal) &nbsp;·&nbsp; f<sub>si</sub> = f<sub>s</sub> − 2f<sub>IF</sub> (LO below)</div><div class="eq">Image rejection ratio <b>α = √(1 + Q²ρ²)</b>, &nbsp; ρ = f<sub>si</sub>/f<sub>s</sub> − f<sub>s</sub>/f<sub>si</sub></div><div class="eq">two tuned stages: α<sub>total</sub> = α₁ × α₂ (in dB: add)</div></div>
+<ul><li>Image also mixes with the LO to give exactly f<sub>IF</sub> — once it gets past the mixer it <b>cannot</b> be removed. Only the stages <mark>before the mixer</mark> (RF amplifier, antenna tuning) can reject it.</li>
+<li>Cures: an RF stage, higher Q, higher IF, double conversion.</li></ul>
+<p class="trap"><b>× Trap:</b> the IF amplifier improves selectivity, <b>not</b> image rejection.</p>
+
+<h2>7.8 Other spurious responses</h2>
+<ul><li><b>Adjacent-channel interference</b>: station 10 kHz away — removed by IF selectivity.</li>
+<li><b>IF feed-through</b>: a strong signal at the IF itself gets in — use an IF trap at the antenna.</li>
+<li><b>Double spotting</b>: strong station heard at f and at f − 2IF settings — poor RF selectivity; cured by RF stage.</li>
+<li><b>Intermodulation</b>: two strong signals mix in a non-linear RF stage — use linear RF stage, AGC.</li></ul>
+
+<h2>7.9 Tracking</h2>
+<ul><li>LO must stay exactly f<sub>IF</sub> above the RF tuned frequency across the whole band; a ganged capacitor cannot do it exactly → <b>tracking error</b> (station heard off-tune, reduced sensitivity).</li>
+<li><b>Three-point tracking</b>: <b>trimmer</b> capacitor (parallel) adjusted at the <mark>high</mark> end; <b>padder</b> capacitor (series with LO coil) adjusted at the <mark>low</mark> end; LO coil adjusted in the middle → zero error at 3 points, small error (≈ ±3 kHz) elsewhere.</li>
+<li>Required IF bandwidth ≥ 2f<sub>m</sub> + peak-to-peak tracking error.</li></ul>
+
+<h2>7.10 Automatic gain control (AGC)</h2>
+<div class="fig" data-fig="csagc"></div>
+<ul><li>A dc voltage proportional to the carrier level (taken from the detector, filtered with a large RC) reduces the gain of RF/IF stages when the signal is strong → <b>nearly constant output</b> despite fading and different station strengths; prevents overloading.</li>
+<li><b>Simple AGC</b>: acts on every signal — even weak ones lose some gain (a drawback).</li>
+<li><b>Delayed AGC</b>: no gain reduction until the signal exceeds a set threshold → <mark>full sensitivity for weak signals</mark>; used in good receivers.</li>
+<li>AGC time constant ≈ 0.1–0.5 s — slow enough not to follow modulation, fast enough to follow fading.</li></ul>
+
+<h2>7.11 Squelch, BFO, AFC</h2>
+<ul><li><b>Squelch (muting)</b>: silences the audio when no carrier is received (stops loud noise between stations / in mobile radios).</li>
+<li><b>BFO (beat-frequency oscillator)</b>: in communication receivers, beats with the IF to make Morse (CW) audible, and re-inserts the carrier for SSB.</li>
+<li><b>AFC</b>: corrects LO drift in FM receivers using the discriminator's dc output.</li>
+<li><b>Noise limiter / blanker</b>: clips impulse noise spikes.</li></ul>
+
+<h2>7.12 FM receiver and double conversion</h2>
+<ul><li>FM superhet: RF amp → mixer → IF (10.7 MHz, BW ≈ 200 kHz) → <b>limiter</b> → discriminator → <b>de-emphasis</b> → audio. Differences from AM: wider IF, limiter, de-emphasis, often AFC and squelch.</li>
+<li><b>Double conversion</b>: high first IF (good image rejection) + low second IF (good selectivity). Used in communication and satellite receivers.</li></ul>
+
+<!-- ============================== CHAPTER 8 ============================== -->
+<section class="chap" data-head="8 · Noise &amp; Signal-to-Noise Ratio">
+  <div class="cn">8</div><h1>Noise &amp; Signal-to-Noise Ratio</h1>
+  <p class="lead">Where noise comes from, how big it is, how amplifiers add to it, and how each modulation scheme fights it — measured by noise figure, noise temperature and figure of merit.</p>
+  <div class="fig" data-fig="csnoisepsd"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Sources of noise</li><li>Thermal (Johnson) noise</li><li>Shot, partition, flicker, transit-time</li><li>White &amp; Gaussian noise</li><li>Noise equivalent bandwidth</li><li>SNR</li><li>Noise factor &amp; figure</li><li>Noise temperature</li><li>Cascaded stages (Friis)</li><li>Narrowband noise</li><li>Figure of merit of AM / DSB / SSB / FM</li><li>Improving SNR</li></ol></div>
+  <p class="wt">★ Often asked: V<sub>n</sub> = √(4kTBR), P<sub>n</sub> = kTB, I<sub>n</sub>² = 2qIB, F = SNR<sub>in</sub>/SNR<sub>out</sub>, T<sub>e</sub> = (F − 1)T₀, Friis (first stage dominates), FM figure of merit 3β²/2.</p>
+</section>
+
+<h2>8.1 Sources of noise</h2>
+<table class="t"><tr><th>External</th><th>Internal (in the equipment)</th></tr>
+<tr><td><b>Atmospheric</b> (static, lightning) — worst below ~30 MHz</td><td><b>Thermal</b> (resistors, conductors)</td></tr>
+<tr><td><b>Extra-terrestrial</b>: solar, cosmic / galactic — 8 MHz to 1.5 GHz</td><td><b>Shot</b> (diodes, transistors)</td></tr>
+<tr><td><b>Man-made (industrial)</b>: ignition, motors, switch gear, fluorescent lamps, corona — 1–600 MHz, worst in cities</td><td><b>Partition, flicker (1/f), transit-time</b></td></tr></table>
+<p><b>Noise</b> = any unwanted random electrical disturbance that masks the signal. It cannot be removed completely; only the <b>SNR</b> can be improved.</p>
+
+<h2>8.2 Thermal (Johnson / Nyquist / resistor) noise</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Available noise power <b>P<sub>n</sub> = kTB</b> &nbsp;(k = 1.38 × 10⁻²³ J/K)</div><div class="eq">Open-circuit rms voltage <b>V<sub>n</sub> = √(4kTBR)</b> &nbsp;·&nbsp; short-circuit current I<sub>n</sub> = √(4kTB/R)</div><div class="eq">Series resistors: R = R₁ + R₂ (V<sub>n</sub>² add) &nbsp;·&nbsp; parallel: use R₁∥R₂</div><div class="eq">kT₀ at 290 K = 4 × 10⁻²¹ W/Hz = <mark class="p">−174 dBm/Hz</mark></div></div>
+<ul><li>Due to random thermal motion of free electrons. Proportional to <mark>temperature and bandwidth</mark>; available power is <b>independent of R</b>. Flat (white) up to ~10<sup>12</sup>–10<sup>13</sup> Hz, Gaussian amplitude.</li>
+<li>Pure reactances (L, C) produce <b>no</b> thermal noise; only the resistive part does.</li>
+<li>Maximum noise power is delivered to a matched load: P = V<sub>n</sub>²/4R = kTB.</li></ul>
+
+<h2>8.3 Shot, partition, flicker and transit-time noise</h2>
+<table class="keep t"><tr><th>Noise</th><th>Cause</th><th>Formula / spectrum</th></tr>
+<tr><td><b>Shot</b></td><td>random arrival of discrete carriers crossing a junction</td><td><b>I<sub>n</sub>² = 2qIB</b> (diode: 2q(I + 2I₀)B); white, Gaussian; ∝ dc current</td></tr>
+<tr><td><b>Partition</b></td><td>random division of current between electrodes (base/collector)</td><td>white; transistors &gt; diodes; FETs (no gate current) have least</td></tr>
+<tr><td><b>Flicker (1/f, pink, excess)</b></td><td>fluctuations of carrier density, surface effects</td><td>PSD ∝ 1/f; important below a few kHz (≲ 1–2 kHz)</td></tr>
+<tr><td><b>Transit-time</b></td><td>carrier transit time comparable to signal period</td><td>appears at very high (microwave) frequencies; rises ~6 dB/octave</td></tr></table>
+<div class="fig" data-fig="csnoiseband"></div>
+
+<h2>8.4 White and Gaussian noise</h2>
+<ul><li><b>White</b>: flat PSD S(f) = N₀/2 (two-sided) at all frequencies → samples at different times are uncorrelated. Thermal and shot noise are white in practice.</li>
+<li><b>Gaussian</b>: amplitude has a normal PDF — the sum of countless independent tiny effects (central limit theorem).</li>
+<li><b>AWGN</b> (additive white Gaussian noise) is the standard channel model.</li></ul>
+<p class="trap"><b>× Trap (book):</b> for thermal noise the one-sided PSD is N₀ = kT (W/Hz) and the two-sided PSD is <b>N₀/2 = kT/2</b> — not kT = N₀/2. Either way, noise power in bandwidth B = N₀B = kTB.</p>
+
+<h2>8.5 Noise equivalent bandwidth</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">B<sub>N</sub> = (1/|H(0)|²) ∫₀<sup>∞</sup> |H(f)|² df &nbsp;·&nbsp; RC low-pass: B<sub>N</sub> = 1/(4RC) = (π/2)f<sub>3dB</sub></div><div class="eq">Tuned (RLC) circuit: B<sub>N</sub> = (π/2) × 3-dB bandwidth = πf₀/2Q</div></div>
+
+<h2>8.6 Signal-to-noise ratio</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">SNR = P<sub>s</sub>/P<sub>n</sub> = (V<sub>s</sub>/V<sub>n</sub>)² &nbsp;·&nbsp; SNR(dB) = 10 log(P<sub>s</sub>/P<sub>n</sub>) = 20 log(V<sub>s</sub>/V<sub>n</sub>)</div></div>
+<ul><li>Telephone ≈ 30–40 dB acceptable; TV ≈ 40–50 dB; hi-fi &gt; 60 dB. Also SINAD = (S + N + D)/(N + D) for receivers.</li></ul>
+
+<h2>8.7 Noise factor and noise figure</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>F = (S/N)<sub>in</sub> / (S/N)<sub>out</sub></b> (ratio, measured with source at T₀ = 290 K)</div><div class="eq">Noise figure NF = 10 log F (dB) = SNR<sub>in</sub>(dB) − SNR<sub>out</sub>(dB)</div><div class="eq">F = N<sub>out</sub>/(G kT₀B) = 1 + N<sub>added</sub>/(G kT₀B)</div><div class="eq">Using equivalent noise resistance: F = 1 + R<sub>eq</sub>/R<sub>s</sub> (R<sub>eq</sub> = amplifier's noise resistance)</div><div class="eq">Passive lossy network (attenuator, cable) of loss L at T₀: <b>F = L</b></div></div>
+<ul><li>Ideal (noiseless) amplifier: F = 1, NF = 0 dB. Real F &gt; 1 always.</li>
+<li>Lower NF → better (more sensitive) receiver. Low-noise devices: GaAs FET, HEMT, parametric amplifiers, cooled (cryogenic) front ends.</li></ul>
+
+<h2>8.8 Equivalent noise temperature</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>T<sub>e</sub> = (F − 1)T₀</b> &nbsp;·&nbsp; F = 1 + T<sub>e</sub>/T₀ &nbsp;(T₀ = 290 K)</div><div class="eq">System temperature T<sub>sys</sub> = T<sub>antenna</sub> + T<sub>e</sub> &nbsp;·&nbsp; N = k T<sub>sys</sub> B</div></div>
+<ul><li>Used for very low-noise UHF / microwave / satellite receivers where F is close to 1 (e.g. F = 1.1 ↔ T<sub>e</sub> = 29 K is easier to compare). NF 3 dB ↔ F = 2 ↔ T<sub>e</sub> = 290 K.</li></ul>
+
+<h2>8.9 Cascaded stages — Friis formula</h2>
+<div class="fig" data-fig="csfriis"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>F = F₁ + (F₂ − 1)/G₁ + (F₃ − 1)/(G₁G₂) + …</b></div><div class="eq">T<sub>e</sub> = T<sub>e1</sub> + T<sub>e2</sub>/G₁ + T<sub>e3</sub>/(G₁G₂) + … (G = available power gains, ratios)</div></div>
+<div class="box star"><b class="tag">★ Frequently asked</b><ul><li>The <b>first stage dominates</b> — it must have low F and high gain (that is why the RF amplifier / LNA is placed right after the antenna).</li><li>A lossy cable before the LNA adds its loss directly to NF — mount the LNA at the dish.</li><li>Use ratios, not dB, inside Friis.</li></ul></div>
+
+<h2>8.10 Narrowband noise</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">n(t) = n<sub>I</sub>(t) cos ω<sub>c</sub>t − n<sub>Q</sub>(t) sin ω<sub>c</sub>t</div><div class="eq">n<sub>I</sub>, n<sub>Q</sub>: low-pass, same power as n(t); envelope r = √(n<sub>I</sub>² + n<sub>Q</sub>²) is <b>Rayleigh</b>; phase uniform</div><div class="eq">signal + noise envelope: <b>Rician</b> (→ Gaussian at high SNR)</div></div>
+
+<h2>8.11 Figure of merit of the modulation schemes</h2>
+<p>Figure of merit γ = (S/N)<sub>out</sub> / (S/N)<sub>reference</sub>, the reference being baseband transmission with the same transmitted power: S<sub>i</sub>/(N₀W).</p>
+<table class="keep t"><tr><th>System</th><th>Detector</th><th>(S/N)<sub>out</sub></th><th>γ</th></tr>
+<tr><td>Baseband</td><td>—</td><td>S<sub>i</sub>/N₀W</td><td>1</td></tr>
+<tr><td><b>DSB-SC</b></td><td>coherent</td><td>S<sub>i</sub>/N₀W</td><td><mark>1</mark></td></tr>
+<tr><td><b>SSB-SC</b></td><td>coherent</td><td>S<sub>i</sub>/N₀W</td><td><mark>1</mark></td></tr>
+<tr><td><b>AM (DSB-FC)</b></td><td>envelope (above threshold)</td><td>[μ²/(2 + μ²)]·S<sub>i</sub>/N₀W</td><td>μ²/(2 + μ²) ≤ <mark class="p">⅓</mark></td></tr>
+<tr><td><b>FM</b> (tone)</td><td>discriminator (above threshold)</td><td>(3β²/2)·S<sub>i</sub>/N₀W</td><td><mark>3β²/2</mark> (β = 5 → 37.5)</td></tr>
+<tr><td>FM general</td><td>—</td><td>3k<sub>f</sub>²P<sub>m</sub>/W² × (A<sub>c</sub>²/2N₀W)</td><td>∝ (bandwidth)²</td></tr></table>
+<ul><li>(S/N)<sub>out</sub>/(S/N)<sub>in</sub> for DSB-SC = 2 (coherent detection rejects the quadrature noise), for SSB = 1 — but both give the same output SNR for the same transmitted power.</li>
+<li>FM gains SNR as β² — it trades bandwidth for noise. FM beats AM when β &gt; 1/√3 ≈ 0.6 (vs AM at μ = 1). With pre-emphasis it gains ≈ 13 dB more.</li></ul>
+
+<h2>8.12 Ways to improve SNR</h2>
+<ul><li>Raise transmitter power or antenna gain; use low-noise first stage; narrow the receiver bandwidth to just what the signal needs; cool the front end.</li>
+<li>Use FM / wideband systems, pre-emphasis, coherent detection, digital modulation with error coding.</li></ul>
+
+<!-- ============================== CHAPTER 9 ============================== -->
+<section class="chap" data-head="9 · Sampling &amp; Pulse Analog Modulation">
+  <div class="cn">9</div><h1>Sampling &amp; Pulse Analog Modulation</h1>
+  <p class="lead">The bridge from analog to digital: the sampling theorem, aliasing, the three ways to sample, and the pulse modulations PAM, PWM and PPM.</p>
+  <div class="fig" data-fig="cssample"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Sampling theorem</li><li>Nyquist rate &amp; interval</li><li>Spectrum of a sampled signal</li><li>Aliasing &amp; anti-aliasing</li><li>Reconstruction</li><li>Ideal, natural, flat-top sampling</li><li>Aperture effect</li><li>Band-pass sampling</li><li>PAM</li><li>PWM</li><li>PPM</li><li>Comparison</li></ol></div>
+  <p class="wt">★ Often asked: f<sub>s</sub> ≥ 2W, Nyquist rate of sums and products of signals, aliasing, flat-top → aperture effect (sinc), PPM from PWM, PAM like AM in noise.</p>
+</section>
+
+<h2>9.1 Sampling theorem</h2>
+<div class="box f"><b class="tag">Formula · Nyquist–Shannon</b><div class="eq">A signal band-limited to W Hz is completely described by samples taken at <b>f<sub>s</sub> ≥ 2W</b> (interval T<sub>s</sub> ≤ 1/2W) and can be fully recovered from them.</div><div class="eq"><b>Nyquist rate</b> = 2W (minimum f<sub>s</sub>) &nbsp;·&nbsp; <b>Nyquist interval</b> = 1/2W (maximum T<sub>s</sub>)</div></div>
+<div class="box der"><b class="tag">Method · Nyquist rate of a combined signal</b><ol><li>Find the highest frequency in each term (ω = 2πf).</li><li><b>Sum</b> of signals: W = highest of the individual maxima.</li><li><b>Product</b> x₁(t)x₂(t): W = W₁ + W₂ (convolution adds bandwidths). x²(t): W doubles.</li><li>sinc(at) has W = a/2; sinc²(at) has W = a.</li><li>Nyquist rate = 2W.</li></ol><div class="res">Example pattern: cos(4000πt)cos(1000πt) → 2500 Hz max → Nyquist rate 5 kHz.</div></div>
+<ul><li>Telephone speech (W = 3.4 kHz) is sampled at <mark class="p">8 kHz</mark> (guard band); CD audio 44.1 kHz; DVD 48 kHz.</li></ul>
+
+<h2>9.2 Spectrum of a sampled signal</h2>
+<div class="box f"><b class="tag">Formula · ideal (impulse) sampling</b><div class="eq">x<sub>δ</sub>(t) = Σ x(nT<sub>s</sub>)δ(t − nT<sub>s</sub>) &nbsp;↔&nbsp; X<sub>δ</sub>(f) = f<sub>s</sub> Σ X(f − nf<sub>s</sub>)</div></div>
+<ul><li>Sampling makes the spectrum <b>periodic</b> — copies of X(f) every f<sub>s</sub>. If f<sub>s</sub> ≥ 2W the copies do not overlap → an LPF recovers x(t).</li></ul>
+
+<h2>9.3 Aliasing and anti-aliasing</h2>
+<div class="fig" data-fig="csalias"></div>
+<ul><li><b>Under-sampling</b> (f<sub>s</sub> &lt; 2W) → copies overlap → high frequencies fold back and appear as false low frequencies (<b>aliasing / fold-over distortion</b>). Cannot be undone after sampling.</li>
+<li>A tone f > f<sub>s</sub>/2 appears as |f − kf<sub>s</sub>| (the nearest image). Folding frequency = f<sub>s</sub>/2.</li>
+<li>Cure: <b>anti-aliasing (pre-alias) low-pass filter</b> before the sampler to band-limit the signal; then sample above the Nyquist rate (<b>over-sampling</b> eases filter design — a guard band f<sub>s</sub> − 2W).</li></ul>
+
+<h2>9.4 Reconstruction</h2>
+<div class="box f"><b class="tag">Formula · ideal interpolation</b><div class="eq">x(t) = Σ x(nT<sub>s</sub>) sinc[2W(t − nT<sub>s</sub>)] &nbsp;(LPF of cut-off W, gain T<sub>s</sub>, when f<sub>s</sub> = 2W)</div><div class="eq">reconstruction LPF cut-off: W ≤ f<sub>cut</sub> ≤ f<sub>s</sub> − W</div></div>
+<ul><li>Practical: zero-order hold (staircase) + smoothing filter. Ideal LPF is not realisable, so f<sub>s</sub> is kept above 2W.</li></ul>
+
+<h2>9.5 Ideal, natural and flat-top sampling</h2>
+<table class="keep t"><tr><th>Point</th><th>Ideal (instantaneous)</th><th>Natural</th><th>Flat-top</th></tr>
+<tr><td>How</td><td>multiply by impulse train</td><td>multiply by a pulse train (chopper / gating) — pulse tops follow the signal</td><td><b>sample-and-hold</b> — pulse height = sample value, top flat</td></tr>
+<tr><td>Spectrum</td><td>f<sub>s</sub> ΣX(f − nf<sub>s</sub>)</td><td>(τ/T<sub>s</sub>) Σ sinc(nf<sub>s</sub>τ) X(f − nf<sub>s</sub>) — each copy undistorted, only scaled</td><td>[f<sub>s</sub>ΣX(f − nf<sub>s</sub>)] × τ sinc(fτ) — copies <mark>distorted</mark> by sinc</td></tr>
+<tr><td>Practical?</td><td>no (impulses)</td><td>yes</td><td>yes — most used (easy to quantise)</td></tr>
+<tr><td>Noise</td><td>—</td><td>least interference</td><td>more</td></tr></table>
+
+<h2>9.6 Aperture effect</h2>
+<ul><li>Flat-top sampling = ideal sampling followed by a filter h(t) = rect pulse of width τ → H(f) = τ sinc(fτ) → high frequencies attenuated (<b>aperture effect</b>).</li>
+<li>Cure: keep τ small (τ/T<sub>s</sub> ≤ 0.1 → negligible) or add an <b>equaliser</b> 1/H(f) after the reconstruction filter.</li></ul>
+
+<h2>9.7 Band-pass sampling</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Band-pass signal f<sub>L</sub> to f<sub>H</sub>, bandwidth B: minimum f<sub>s</sub> = 2f<sub>H</sub>/k, k = largest integer ≤ f<sub>H</sub>/B</div><div class="eq">If f<sub>H</sub> is an integer multiple of B: f<sub>s</sub> = 2B · general safe value 4B (sampling I and Q at 2B each)</div></div>
+
+<h2>9.8 Pulse amplitude modulation (PAM)</h2>
+<ul><li>Amplitude of regularly spaced pulses ∝ sample value; width and position fixed. Made by natural or flat-top sampling. Single-polarity PAM: add a dc level.</li>
+<li>Bandwidth ≥ 1/(2τ) (τ = pulse width). Demodulated by a low-pass filter (+ equaliser).</li>
+<li>Like AM, very <mark>sensitive to noise</mark> (noise adds to amplitude). Mainly the <b>first step of PCM</b> and in TDM.</li></ul>
+
+<h2>9.9 Pulse width (duration) modulation (PWM / PDM)</h2>
+<div class="fig" data-fig="cspwm"></div>
+<ul><li>Width ∝ sample value; amplitude and leading/trailing edge position as chosen (trailing-edge, leading-edge or both edges modulated).</li>
+<li>Generated by comparing the message with a <b>sawtooth / triangle</b> (or a monostable whose period is set by the signal). Detected by an integrator / LPF.</li>
+<li>Better noise immunity than PAM (noise on amplitude is clipped). Transmitter power varies with pulse width (wasteful). Used in motor drives, power converters, class-D amplifiers.</li></ul>
+
+<h2>9.10 Pulse position modulation (PPM)</h2>
+<ul><li>Position (time shift from the reference) ∝ sample value; amplitude and width constant.</li>
+<li>Generated from PWM: the trailing edge of each PWM pulse triggers a monostable → fixed-width pulse. Demodulated by converting back to PWM (flip-flop with reference pulses) then LPF.</li>
+<li><mark>Constant transmitter power</mark>, best noise performance of the three; needs synchronisation (reference timing). Used in optical / IR remote and some radio control.</li></ul>
+
+<h2>9.11 Comparison of PAM, PWM, PPM</h2>
+<table class="keep t"><tr><th>Point</th><th>PAM</th><th>PWM</th><th>PPM</th></tr>
+<tr><td>Varied</td><td>amplitude</td><td>width</td><td>position</td></tr>
+<tr><td>Analogue of</td><td>AM</td><td>FM-like</td><td>PM-like</td></tr>
+<tr><td>Bandwidth depends on</td><td>pulse width</td><td>rise time</td><td>rise time</td></tr>
+<tr><td>Transmitted power</td><td>varies</td><td>varies</td><td><mark>constant</mark></td></tr>
+<tr><td>Noise immunity</td><td>poor</td><td>good</td><td><mark>best</mark></td></tr>
+<tr><td>Synchronisation</td><td>not needed</td><td>not needed</td><td>needed</td></tr></table>
+<p class="trap"><b>× Trap:</b> PAM, PWM and PPM are <b>analog</b> pulse modulations (the varied parameter is continuous); PCM and DM are <b>digital</b>.</p>
+
+<!-- ============================== CHAPTER 10 ============================== -->
+<section class="chap" data-head="10 · PCM, DPCM, DM &amp; ADM">
+  <div class="cn">10</div><h1>PCM, DPCM, DM &amp; ADM</h1>
+  <p class="lead">Digitising a waveform: quantising, coding, the famous 6 dB per bit, companding, and the delta-modulation family that sends just one bit per sample.</p>
+  <div class="fig" data-fig="cspcm"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>PCM system blocks</li><li>Quantisation</li><li>Mid-tread &amp; mid-rise</li><li>Quantisation noise &amp; SQNR</li><li>Bit rate &amp; bandwidth</li><li>Channel errors &amp; regenerative repeater</li><li>Companding (µ-law, A-law)</li><li>Merits of PCM</li><li>DPCM</li><li>Delta modulation</li><li>Slope overload &amp; granular noise</li><li>ADM &amp; Σ-Δ</li><li>Comparison</li></ol></div>
+  <p class="wt">★ Often asked: L = 2<sup>n</sup>, Δ = 2m<sub>p</sub>/L, N<sub>q</sub> = Δ²/12, SQNR = 1.76 + 6.02n dB, R<sub>b</sub> = nf<sub>s</sub>, B<sub>min</sub> = nf<sub>s</sub>/2, 64 kbps telephony, µ = 255 &amp; A = 87.6, DM slope overload Δf<sub>s</sub> ≥ 2πf<sub>m</sub>A<sub>m</sub>.</p>
+</section>
+
+<h2>10.1 PCM system blocks</h2>
+<ul><li><b>Transmitter</b>: anti-alias LPF → sampler (sample-and-hold) → <b>quantiser</b> → <b>encoder</b> (n-bit binary code word) → line coder. Quantiser + encoder = ADC.</li>
+<li><b>Channel</b>: <b>regenerative repeaters</b> at intervals — each re-times, re-shapes and decides 0/1 → noise does not accumulate.</li>
+<li><b>Receiver</b>: regeneration → decoder (DAC) → reconstruction LPF.</li>
+<li>Both <b>time</b> (sampling) and <b>amplitude</b> (quantising) are made discrete.</li></ul>
+
+<h2>10.2 Quantisation</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Levels <b>L = 2<sup>n</sup></b> (n bits/sample) &nbsp;·&nbsp; n = log₂L (round up)</div><div class="eq">Step size <b>Δ = (V<sub>max</sub> − V<sub>min</sub>)/L = 2m<sub>p</sub>/L</b></div><div class="eq">Maximum quantisation error = ±Δ/2 &nbsp;·&nbsp; resolution = Δ</div></div>
+<ul><li>Rounding the sample to the nearest level introduces an irreversible error — <b>quantisation noise</b>. More bits → smaller Δ → less noise, but higher bit rate.</li>
+<li><b>Uniform</b> quantiser: equal steps. <b>Non-uniform</b>: small steps for small amplitudes, large for large (companding).</li></ul>
+
+<h2>10.3 Mid-tread and mid-rise quantisers</h2>
+<div class="fig" data-fig="csquant"></div>
+<table class="t"><tr><th>Mid-tread</th><th>Mid-rise</th></tr>
+<tr><td>origin in the middle of a <b>tread</b> → zero is an output level</td><td>origin in the middle of a <b>riser</b> → no zero output level</td></tr>
+<tr><td>odd number of levels (2<sup>n</sup> − 1 used)</td><td>even number of levels (2<sup>n</sup>)</td></tr>
+<tr><td>small noise around zero gives 0 (quiet idle channel)</td><td>idle noise toggles ±Δ/2</td></tr></table>
+
+<h2>10.4 Quantisation noise and SQNR</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Error uniform in (−Δ/2, Δ/2): <b>N<sub>q</sub> = Δ²/12</b></div><div class="eq">SQNR = P<sub>s</sub>/N<sub>q</sub> = 3L²P<sub>s</sub>/m<sub>p</sub>²</div><div class="eq">Full-scale sinusoid: <b>SQNR = 1.5 L² = 1.76 + 6.02n dB</b></div><div class="eq">Signal uniform over (−m<sub>p</sub>, m<sub>p</sub>): SQNR = L² = 6.02n dB &nbsp;·&nbsp; peak SQNR = 3L²</div></div>
+<div class="box star"><b class="tag">★ Frequently asked</b><ul><li>Each extra bit adds <mark class="p">6 dB</mark> SQNR (L doubles → SQNR ×4) — and adds f<sub>s</sub> to the bit rate.</li><li>n → n + 1: SQNR × 4 (+6 dB), bandwidth × (n + 1)/n.</li><li>Quantising noise is <b>signal-dependent in effect</b>: weak signals get poor SQNR in a uniform quantiser → companding.</li></ul></div>
+<p class="trap"><b>× Trap (book):</b> the sinusoid result is 1.76 + 6.02n dB (often rounded to 1.8 + 6n). For "n bits → accuracy ±x % of full scale": Δ/2 ≤ (x/100) × peak-to-peak → 2<sup>n</sup> ≥ 50/x.</p>
+
+<h2>10.5 Bit rate and bandwidth of PCM</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>R<sub>b</sub> = n f<sub>s</sub></b> bit/s &nbsp;·&nbsp; bit duration T<sub>b</sub> = T<sub>s</sub>/n</div><div class="eq">Minimum (Nyquist) bandwidth <b>B = R<sub>b</sub>/2 = nf<sub>s</sub>/2</b> (= nW at Nyquist sampling) · rectangular NRZ pulses: first-null B = R<sub>b</sub></div><div class="eq">raised-cosine pulses: B = (R<sub>b</sub>/2)(1 + α)</div><div class="eq">Exchange: SQNR grows <b>exponentially</b> with bandwidth (6 dB per extra W)</div></div>
+<p class="tip"><b>Exam tip:</b> telephone channel: 8 kHz × 8 bits = <mark class="p">64 kbit/s</mark> (DS0) — the basic building block of digital telephony.</p>
+
+<h2>10.6 Channel errors and regenerative repeaters</h2>
+<ul><li>A regenerative repeater = equaliser + timing (clock) recovery + <b>decision device</b> (threshold comparator). If noise stays below the threshold the output is a clean copy.</li>
+<li>Errors still occur occasionally (bit error rate P<sub>e</sub>); with errors: SQNR<sub>avg</sub> = L²/[1 + 4(L² − 1)P<sub>e</sub>]. PCM has a sharp threshold: above ~ 20 dB channel SNR errors are negligible.</li></ul>
+
+<h2>10.7 Companding</h2>
+<div class="fig" data-fig="cscompand"></div>
+<p><b>Compand</b>ing = <b>compress</b>ing at the transmitter + <b>expand</b>ing at the receiver = non-uniform quantising. Speech has many small amplitudes; compression gives them more levels → nearly constant SQNR over a wide (≈ 40 dB) dynamic range.</p>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>µ-law</b>: |y| = ln(1 + µ|x|)/ln(1 + µ) &nbsp;·&nbsp; <mark class="p">µ = 255</mark> (USA, Japan; T1) &nbsp;·&nbsp; µ = 0 → uniform</div><div class="eq"><b>A-law</b>: y = A|x|/(1 + ln A) for 0 ≤ |x| ≤ 1/A; y = [1 + ln(A|x|)]/(1 + ln A) for 1/A ≤ |x| ≤ 1 &nbsp;·&nbsp; <mark class="p">A = 87.6</mark> (Europe, <b>India</b>; E1) &nbsp;·&nbsp; A = 1 → uniform</div><div class="eq">µ-law SQNR ≈ 3L²/[ln(1 + µ)]² (independent of signal level when µ|x| ≫ 1)</div></div>
+<ul><li>Practical: 8-bit code with 13-segment (A-law) or 15-segment (µ-law) piece-wise linear approximation. Companding reduces SQNR for loud signals slightly but greatly helps soft ones.</li></ul>
+
+<h2>10.8 Merits and demerits of PCM</h2>
+<ul><li><b>Merits</b>: very high noise immunity; regenerative repeaters (long-haul quality); error control, encryption; easy TDM; uniform format for voice, video, data; cheap ICs.</li>
+<li><b>Demerits</b>: large bandwidth (64 kbps for 4 kHz voice); quantising noise; needs synchronisation; complex encoder/decoder.</li>
+<li><b>Uses</b>: telephone networks (E1/T1), CD audio, digital TV, satellite, space links.</li></ul>
+
+<h2>10.9 DPCM (differential PCM)</h2>
+<ul><li>Adjacent samples of speech/video are highly <b>correlated</b> → transmit only the <b>difference</b> (prediction error) e(n) = x(n) − x̂(n), where x̂ is predicted from past samples by a <b>predictor</b> (linear filter).</li>
+<li>Difference has a smaller range → fewer bits per sample → <mark>lower bit rate</mark> (e.g. 32 kbps ADPCM for voice) for the same quality.</li>
+<li>Prediction is made from the <b>quantised</b> samples (same at both ends) so errors do not accumulate. SNR = G<sub>p</sub> × (SNR)<sub>p</sub>, prediction gain G<sub>p</sub> = σ<sub>x</sub>²/σ<sub>e</sub>².</li>
+<li><b>ADPCM</b>: adaptive quantiser + adaptive predictor (ITU G.721/G.726).</li></ul>
+
+<h2>10.10 Delta modulation (DM)</h2>
+<div class="fig" data-fig="csdm"></div>
+<ul><li>The simplest DPCM: <b>1 bit per sample</b>, one-bit quantiser, predictor = one-sample delay (integrator). Sends 1 if the signal is above the staircase approximation (step +Δ), 0 if below (step −Δ).</li>
+<li>Heavily <b>over-sampled</b> (f<sub>s</sub> ≫ 2W) to keep samples correlated. Bit rate R<sub>b</sub> = f<sub>s</sub>.</li>
+<li>Receiver: accumulator (integrator) + LPF. Very simple — no ADC needed, no framing.</li></ul>
+
+<h2>10.11 Slope overload and granular noise</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">No slope overload: <b>Δ·f<sub>s</sub> ≥ max|dm/dt|</b> → tone: <b>Δf<sub>s</sub> ≥ 2πf<sub>m</sub>A<sub>m</sub></b> &nbsp;⇒ A<sub>max</sub> = Δf<sub>s</sub>/2πf<sub>m</sub></div><div class="eq">Granular noise power in band W ≈ Δ²W/(3f<sub>s</sub>) &nbsp;·&nbsp; max SNR of DM ∝ f<sub>s</sub>³/(f<sub>m</sub>²W)</div></div>
+<table class="t"><tr><th>Slope-overload distortion</th><th>Granular (idle) noise</th></tr>
+<tr><td>Δ <mark>too small</mark>: staircase cannot follow a steep signal</td><td>Δ <mark>too large</mark>: staircase hunts ±Δ around a flat / slowly varying signal</td></tr>
+<tr><td>Cure: larger Δ or higher f<sub>s</sub></td><td>Cure: smaller Δ</td></tr></table>
+<p class="rem"><b>Remember:</b> one fixed Δ cannot cure both — that is why adaptive DM exists.</p>
+
+<h2>10.12 Adaptive DM and delta-sigma</h2>
+<ul><li><b>ADM</b>: step size adapts — grows (e.g. doubles) when several identical bits come in a row (steep slope), shrinks when bits alternate (flat). Reduces both slope overload and granular noise; wider dynamic range; better SNR. <b>CVSD</b> (continuously variable slope DM) is a popular form (16–32 kbps voice, military).</li>
+<li><b>Delta-sigma (Σ-Δ) modulation</b>: integrate the message <b>before</b> DM → transmits the amplitude (not the slope); receiver is just an LPF; no slope-overload dependence on frequency; used in high-resolution audio ADCs/DACs.</li></ul>
+
+<h2>10.13 Comparison of digital pulse modulations</h2>
+<table class="keep t"><tr><th>Point</th><th>PCM</th><th>DPCM</th><th>DM</th><th>ADM</th></tr>
+<tr><td>Bits / sample</td><td>n (4–16)</td><td>fewer than PCM</td><td><mark>1</mark></td><td>1</td></tr>
+<tr><td>Step size</td><td>fixed (levels 2<sup>n</sup>)</td><td>fixed levels</td><td>fixed Δ</td><td>variable</td></tr>
+<tr><td>Errors</td><td>quantisation noise</td><td>quantisation + slope overload</td><td>slope overload + granular</td><td>quantisation noise only (much reduced)</td></tr>
+<tr><td>Bandwidth</td><td><mark>highest</mark></td><td>less than PCM</td><td>low</td><td>low</td></tr>
+<tr><td>Feedback</td><td>none</td><td>Tx &amp; Rx (predictor)</td><td>Tx (integrator)</td><td>Tx (integrator + step logic)</td></tr>
+<tr><td>Complexity</td><td>complex</td><td>moderate</td><td>simplest</td><td>simple</td></tr></table>
+
+<!-- ============================== CHAPTER 11 ============================== -->
+<section class="chap" data-head="11 · Line Codes, ISI &amp; Digital Modulation">
+  <div class="cn">11</div><h1>Line Codes, ISI &amp; Digital Modulation</h1>
+  <p class="lead">How bits are put on a wire, why pulses smear into each other and how Nyquist stops it, and the keying methods ASK, FSK, PSK, QPSK, MSK and QAM — their bandwidth and error performance.</p>
+  <div class="fig" data-fig="csline"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Line coding</li><li>Line codes compared</li><li>Baud vs bit rate, M-ary</li><li>Inter-symbol interference</li><li>Nyquist criterion &amp; raised cosine</li><li>Eye diagram</li><li>Matched filter</li><li>ASK, FSK, PSK</li><li>DPSK</li><li>QPSK, OQPSK, MSK</li><li>QAM &amp; constellations</li><li>Bandwidth &amp; BER table</li></ol></div>
+  <p class="wt">★ Often asked: Manchester has no DC and needs 2R<sub>b</sub>, AMI/HDB3, Nyquist B = R<sub>b</sub>/2, raised cosine B = R<sub>b</sub>(1 + α)/2, BPSK best BER, QPSK = half bandwidth of BPSK with same BER, R<sub>b</sub> = R<sub>s</sub>log₂M.</p>
+</section>
+
+<h2>11.1 Line coding</h2>
+<p><b>Line coding</b> converts a bit stream into an electrical waveform suitable for the channel. A good line code has: no / little <b>DC</b> (transformer-coupled lines), enough <b>transitions</b> for clock recovery, small bandwidth, error detection ability, transparency (any bit pattern works).</p>
+
+<h2>11.2 Line codes compared</h2>
+<table class="keep t"><tr><th>Code</th><th>Rule</th><th>First-null BW</th><th>DC</th><th>Clock</th></tr>
+<tr><td><b>Unipolar NRZ</b> (on-off)</td><td>1 → +V, 0 → 0 (full bit)</td><td>R<sub>b</sub></td><td>yes</td><td>poor (long runs)</td></tr>
+<tr><td><b>Polar NRZ</b></td><td>1 → +V, 0 → −V</td><td>R<sub>b</sub></td><td>yes (if unequal 1s/0s)</td><td>poor</td></tr>
+<tr><td><b>Unipolar RZ</b></td><td>1 → +V for half bit, 0 → 0</td><td>2R<sub>b</sub></td><td>yes</td><td>clock line in spectrum</td></tr>
+<tr><td><b>Bipolar / AMI</b></td><td>0 → 0, 1 → alternately +V, −V</td><td>R<sub>b</sub></td><td><mark>no</mark></td><td>lost on long 0 runs</td></tr>
+<tr><td><b>Manchester</b> (split-phase)</td><td>1 → +/− halves, 0 → −/+ (mid-bit transition always)</td><td><mark>2R<sub>b</sub></mark></td><td>no</td><td><mark>excellent</mark> (Ethernet 10 Mb/s)</td></tr>
+<tr><td><b>Differential</b> (NRZ-I / diff. Manchester)</td><td>1 → change level, 0 → no change (or reverse)</td><td>R<sub>b</sub> / 2R<sub>b</sub></td><td>—</td><td>immune to polarity reversal</td></tr>
+<tr><td><b>HDB3</b> / <b>B8ZS</b></td><td>AMI with 4 (or 8) zeros replaced by bipolar-violation patterns</td><td>R<sub>b</sub></td><td>no</td><td>good — used in <b>E1</b> (HDB3), <b>T1</b> (B8ZS)</td></tr></table>
+<p class="rem"><b>Remember:</b> AMI and HDB3 can detect single errors (a bipolar violation that is not in the HDB3 pattern means an error).</p>
+
+<h2>11.3 Baud vs bit rate; M-ary signalling</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">bits per symbol k = log₂M &nbsp;·&nbsp; <b>R<sub>b</sub> = R<sub>s</sub> log₂M</b> (R<sub>s</sub> = baud = symbols/s)</div><div class="eq">T<sub>s</sub> = T<sub>b</sub> log₂M &nbsp;·&nbsp; minimum bandwidth = R<sub>s</sub>/2 = R<sub>b</sub>/(2 log₂M)</div></div>
+<ul><li>Binary: baud = bit rate. M-ary saves bandwidth (log₂M times) but needs more power for the same error rate (levels closer together).</li></ul>
+
+<h2>11.4 Inter-symbol interference (ISI)</h2>
+<ul><li>A band-limited channel spreads each pulse in time → the tail of one pulse overlaps the next sampling instant → wrong decisions even without noise. Also caused by multipath and dispersion in fibres.</li>
+<li>Remedies: <b>pulse shaping</b> (Nyquist pulses), <b>equalisers</b> (transversal / adaptive), lower symbol rate, partial-response (duobinary) signalling.</li></ul>
+
+<h2>11.5 Nyquist criterion and raised cosine</h2>
+<div class="fig" data-fig="csrc"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Zero ISI: p(nT<sub>b</sub>) = 1 for n = 0, 0 for n ≠ 0 ⇔ Σ<sub>k</sub> P(f − kR<sub>b</sub>) = constant</div><div class="eq">Ideal Nyquist (sinc) pulse: <b>B<sub>min</sub> = R<sub>b</sub>/2</b> (Nyquist bandwidth) → max rate = 2B symbols/s</div><div class="eq">Raised cosine: <b>B = (R<sub>b</sub>/2)(1 + α)</b> &nbsp;·&nbsp; roll-off α = 0 … 1 &nbsp;·&nbsp; α = 1 → B = R<sub>b</sub></div></div>
+<ul><li>Sinc pulse is impractical (ideal filter, tails decay as 1/t, very sensitive to timing jitter). Raised cosine tails decay as 1/t³ → robust; costs extra bandwidth α. Usually split as root-raised-cosine at Tx and Rx.</li></ul>
+
+<h2>11.6 Eye diagram</h2>
+<div class="fig" data-fig="cseye"></div>
+<ul><li>Overlay of received waveforms on an oscilloscope triggered by the bit clock.</li>
+<li><b>Eye opening (height)</b> → noise margin; <b>width</b> → time interval for sampling without ISI; <b>slope</b> → sensitivity to timing error; <b>best sampling instant</b> = widest vertical opening; thickness at crossings → jitter; ISI closes the eye.</li></ul>
+
+<h2>11.7 Matched filter</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">h(t) = s(T − t) (time-reversed, delayed signal) &nbsp;·&nbsp; maximum output SNR = <b>2E/N₀</b> at t = T</div></div>
+<ul><li>Maximises SNR at the decision instant in white noise; equivalent to a <b>correlator</b>. Peak SNR depends only on signal <b>energy</b>, not its shape.</li></ul>
+
+<h2>11.8 ASK, FSK and PSK</h2>
+<div class="fig" data-fig="csdigmod"></div>
+<table class="keep t"><tr><th>Scheme</th><th>Signal</th><th>Bandwidth (null-to-null)</th><th>Detection</th></tr>
+<tr><td><b>ASK / OOK</b></td><td>1 → A cos ω<sub>c</sub>t, 0 → 0</td><td>2R<sub>b</sub></td><td>envelope (non-coherent) or coherent</td></tr>
+<tr><td><b>BFSK</b></td><td>1 → cos ω₁t, 0 → cos ω₂t</td><td>|f₁ − f₂| + 2R<sub>b</sub></td><td>two filters + envelope, or coherent, PLL</td></tr>
+<tr><td><b>BPSK</b></td><td>1 → A cos ω<sub>c</sub>t, 0 → −A cos ω<sub>c</sub>t (180° shift)</td><td>2R<sub>b</sub></td><td><mark>coherent only</mark> (needs carrier recovery)</td></tr></table>
+<ul><li>ASK = AM with a digital message: simple, poor noise immunity, used in optical fibre (on-off light) and low-cost RF links.</li>
+<li>FSK: constant amplitude, good immunity, but wide bandwidth — used in low-speed modems, caller ID, RTTY.</li>
+<li>BPSK = DSB-SC with polar NRZ: antipodal → <mark>best BER of binary schemes</mark>; used in satellite and deep-space links.</li></ul>
+
+<h2>11.9 DPSK</h2>
+<ul><li>Bits are <b>differentially encoded</b> (1 → no change, 0 → change, or vice versa) then BPSK. Receiver multiplies each symbol with the previous one (delay of T<sub>b</sub>) → no local carrier needed (non-coherent).</li>
+<li>~1 dB worse than BPSK; errors tend to come in pairs; solves the 180° phase-ambiguity problem.</li></ul>
+
+<h2>11.10 QPSK, OQPSK and MSK</h2>
+<ul><li><b>QPSK</b>: 2 bits per symbol (dibit) → 4 phases (45°, 135°, 225°, 315°). Two BPSK streams on cos and sin carriers. <b>Bandwidth = R<sub>b</sub></b> (half of BPSK) with the <mark>same BER per bit</mark> as BPSK. Phase jumps up to 180°.</li>
+<li><b>OQPSK</b> (offset/staggered): Q stream delayed by T<sub>b</sub> → max phase jump 90° → less envelope variation after filtering (good with non-linear amplifiers).</li>
+<li><b>MSK</b>: continuous-phase FSK with h = 0.5 (Δf = R<sub>b</sub>/2, minimum spacing for orthogonality); = OQPSK with half-sine pulse shaping. Constant envelope, no phase jumps, main lobe 1.5R<sub>b</sub>, low side-lobes. <b>GMSK</b> (Gaussian-filtered MSK, BT = 0.3) is used in <b>GSM</b>.</li></ul>
+
+<h2>11.11 QAM and constellations</h2>
+<div class="fig" data-fig="csconst"></div>
+<ul><li><b>M-ary QAM</b>: both amplitude and phase vary — points on a rectangular grid (16-QAM, 64-QAM, 256-QAM). Better spacing than M-PSK for M ≥ 16 → lower BER at the same power. Used in ADSL, cable modems, Wi-Fi, 4G/5G, digital TV.</li>
+<li><b>M-PSK</b>: points on a circle (constant amplitude) — distance between points shrinks as M grows.</li>
+<li>Bandwidth of M-ary PSK/QAM ≈ 2R<sub>b</sub>/log₂M (null-to-null); spectral efficiency log₂M bit/s/Hz (Nyquist).</li></ul>
+
+<h2>11.12 Bandwidth and error-probability table</h2>
+<table class="keep t"><tr><th>Scheme</th><th>P<sub>e</sub> (AWGN)</th><th>Rank</th></tr>
+<tr><td>Coherent BPSK, QPSK, MSK</td><td><b>Q(√(2E<sub>b</sub>/N₀))</b> = ½ erfc√(E<sub>b</sub>/N₀)</td><td><mark>1 (best)</mark></td></tr>
+<tr><td>DPSK</td><td>½ e<sup>−E<sub>b</sub>/N₀</sup></td><td>2</td></tr>
+<tr><td>Coherent BFSK, coherent ASK (avg E<sub>b</sub>)</td><td>Q(√(E<sub>b</sub>/N₀)) — 3 dB worse than BPSK</td><td>3</td></tr>
+<tr><td>Non-coherent BFSK</td><td>½ e<sup>−E<sub>b</sub>/2N₀</sup></td><td>4</td></tr>
+<tr><td>Non-coherent ASK</td><td>≈ ½ e<sup>−E<sub>b</sub>/2N₀</sup> (threshold dependent)</td><td>5 (worst)</td></tr></table>
+<div class="fig" data-fig="csber"></div>
+<p class="tip"><b>Exam tip:</b> coherent detection always beats non-coherent; antipodal (PSK) beats orthogonal (FSK) beats on-off (ASK). For P<sub>e</sub> = 10⁻⁵ BPSK needs E<sub>b</sub>/N₀ ≈ <mark class="p">9.6 dB</mark>.</p>
+
+<!-- ============================== CHAPTER 12 ============================== -->
+<section class="chap" data-head="12 · Information Theory &amp; Coding">
+  <div class="cn">12</div><h1>Information Theory &amp; Coding</h1>
+  <p class="lead">How much information a message carries, how fast a channel can carry it, and how codes compress data (source coding) and protect it (error-control coding).</p>
+  <div class="fig" data-fig="csentropy"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Information &amp; units</li><li>Entropy</li><li>Information rate</li><li>Joint &amp; conditional entropy</li><li>Mutual information</li><li>Discrete channels &amp; matrix</li><li>Special channels (BSC, BEC)</li><li>Channel capacity</li><li>Shannon–Hartley theorem</li><li>Source coding: Shannon–Fano, Huffman</li><li>Error-control coding</li><li>Hamming codes &amp; CRC</li></ol></div>
+  <p class="wt">★ Often asked: I = log₂(1/p), H<sub>max</sub> = log₂M, R = rH, C = B log₂(1 + S/N), C<sub>∞</sub> = 1.44 S/N₀, Shannon limit −1.6 dB, BSC C = 1 − H(p), Huffman efficiency, d<sub>min</sub> ≥ 2t + 1.</p>
+</section>
+
+<h2>12.1 Information and its units</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>I(x<sub>k</sub>) = log₂(1/p<sub>k</sub>) bits</b></div><div class="eq">1 nat = log₂e = 1.443 bits &nbsp;·&nbsp; 1 decit (Hartley) = log₂10 = 3.32 bits</div></div>
+<ul><li>Less probable → more information. Certain event (p = 1) → I = 0; I ≥ 0 always; independent events: I(x, y) = I(x) + I(y).</li>
+<li>Base 2 → bit, base e → nat, base 10 → decit/Hartley. "Binit" = binary digit (not always = 1 bit of information).</li></ul>
+
+<h2>12.2 Entropy</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>H(X) = Σ p<sub>k</sub> log₂(1/p<sub>k</sub>)</b> bits/symbol (average information)</div><div class="eq">0 ≤ H ≤ log₂M &nbsp;·&nbsp; <b>H<sub>max</sub> = log₂M</b> when all M symbols are equally likely</div><div class="eq">Binary source: H(p) = −p log₂p − (1 − p)log₂(1 − p) → max 1 bit at p = ½</div><div class="eq">n-th extension: H(X<sup>n</sup>) = nH(X)</div></div>
+<ul><li>H = 0 only when one symbol is certain (no uncertainty). Entropy measures <b>uncertainty</b>.</li>
+<li>Differential entropy (continuous) can be negative; for a given variance the <b>Gaussian</b> has the largest entropy: h = ½ log₂(2πeσ²), independent of the mean.</li></ul>
+
+<h2>12.3 Information rate</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>R = r H</b> bit/s &nbsp;(r = symbols/s)</div><div class="eq">e.g. an analog signal of bandwidth W sampled at 2W and quantised to L equally likely levels: R = 2W log₂L</div></div>
+
+<h2>12.4 Joint and conditional entropy</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">H(X, Y) = Σ Σ p(x<sub>i</sub>, y<sub>j</sub>) log₂ 1/p(x<sub>i</sub>, y<sub>j</sub>)</div><div class="eq">H(X|Y) = Σ Σ p(x<sub>i</sub>, y<sub>j</sub>) log₂ 1/p(x<sub>i</sub>|y<sub>j</sub>) &nbsp;(<b>equivocation</b>)</div><div class="eq">H(X, Y) = H(X) + H(Y|X) = H(Y) + H(X|Y)</div><div class="eq">independent X, Y: H(X|Y) = H(X), H(X, Y) = H(X) + H(Y)</div></div>
+
+<h2>12.5 Mutual information</h2>
+<div class="fig" data-fig="csvenn"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>I(X; Y) = H(X) − H(X|Y) = H(Y) − H(Y|X)</b> = H(X) + H(Y) − H(X, Y)</div></div>
+<ul><li>Uncertainty about the input removed by observing the output. Symmetric, I ≥ 0, I ≤ min[H(X), H(Y)]; I = 0 when X and Y are independent (useless channel).</li></ul>
+
+<h2>12.6 Discrete memoryless channel and channel matrix</h2>
+<ul><li>DMC: output depends only on the present input. Described by the <b>channel (transition) matrix</b> P(Y|X) — each <mark>row sums to 1</mark>.</li>
+<li>[P(Y)] = [P(X)][P(Y|X)] &nbsp;·&nbsp; [P(X, Y)] = [P(X)]<sub>diag</sub>[P(Y|X)].</li>
+<li><b>MAP</b> decision: choose the input x that maximises P(x)P(y|x); <b>ML</b>: maximise P(y|x) (same as MAP for equal priors).</li></ul>
+
+<h2>12.7 Special channels</h2>
+<div class="fig" data-fig="csbsc"></div>
+<table class="t"><tr><th>Channel</th><th>Matrix feature</th><th>Capacity</th></tr>
+<tr><td><b>Lossless</b></td><td>one non-zero element in each <b>column</b></td><td>log₂M (input alphabet); H(X|Y) = 0</td></tr>
+<tr><td><b>Deterministic</b></td><td>one non-zero (= 1) element in each <b>row</b></td><td>log₂N (output alphabet); H(Y|X) = 0</td></tr>
+<tr><td><b>Noiseless</b></td><td>both → identity matrix</td><td>log₂M</td></tr>
+<tr><td><b>BSC</b></td><td>[1−p p; p 1−p]</td><td><b>C = 1 − H(p)</b> = 1 + p log₂p + (1 − p)log₂(1 − p); 0 at p = ½, 1 at p = 0 or 1</td></tr>
+<tr><td><b>BEC</b></td><td>bit received or "erased" (prob. p)</td><td><b>C = 1 − p</b></td></tr>
+<tr><td><b>Useless</b></td><td>all rows identical</td><td>0</td></tr></table>
+<ul><li>Repetition code over BSC (send each bit M times, M odd, majority vote): P<sub>e</sub> = Σ<sub>i=(M+1)/2</sub><sup>M</sup> <sup>M</sup>C<sub>i</sub> p<sup>i</sup>(1 − p)<sup>M−i</sup> — lower error, but rate 1/M.</li></ul>
+
+<h2>12.8 Channel capacity</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>C<sub>s</sub> = max over P(X) of I(X; Y)</b> bits/symbol &nbsp;·&nbsp; C = r C<sub>s</sub> bit/s</div><div class="eq">Shannon's channel-coding theorem: if <b>R ≤ C</b>, coding exists that gives arbitrarily small error; if R &gt; C, it is impossible.</div></div>
+
+<h2>12.9 Shannon–Hartley theorem</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>C = B log₂(1 + S/N)</b> bit/s &nbsp;(band-limited AWGN channel, N = N₀B)</div><div class="eq">B → ∞: <b>C<sub>∞</sub> = 1.44 S/N₀</b> (capacity saturates)</div><div class="eq">Shannon limit: E<sub>b</sub>/N₀ ≥ ln 2 = 0.693 = <mark class="p">−1.6 dB</mark> for error-free transmission</div><div class="eq">Nyquist (noiseless) limit: C = 2B log₂M</div></div>
+<div class="fig" data-fig="csshannon"></div>
+<ul><li>Bandwidth and SNR can be traded: high SNR lets you use less bandwidth (M-ary), wide bandwidth lets you use low SNR (FM, spread spectrum).</li>
+<li>log₂(1 + S/N) ≈ 3.32 log₁₀(1 + S/N); at high SNR every 3 dB adds ≈ 1 bit/s/Hz.</li></ul>
+<p class="tip"><b>Exam tip:</b> telephone line, B = 3.1 kHz, SNR = 30 dB (1000): C ≈ 3100 × 9.97 ≈ <mark class="p">31 kbit/s</mark>.</p>
+
+<h2>12.10 Source coding</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Average length <b>L̄ = Σ p<sub>k</sub>n<sub>k</sub></b> &nbsp;·&nbsp; source coding theorem: L̄ ≥ H(X)</div><div class="eq">Efficiency <b>η = H(X)/(L̄ log₂D)</b> (D = code alphabet, 2 for binary) &nbsp;·&nbsp; redundancy γ = 1 − η</div><div class="eq">Kraft inequality (prefix code exists): Σ D<sup>−n<sub>k</sub></sup> ≤ 1</div><div class="eq">Variance of code length σ² = Σ p<sub>k</sub>(n<sub>k</sub> − L̄)²</div></div>
+<ul><li><b>Prefix (instantaneous) code</b>: no code word is the beginning of another → uniquely decodable without delay. Fixed-length codes are efficient only for equally likely symbols.</li>
+<li>Coding extensions (blocks of n symbols) pushes η towards 1.</li></ul>
+<div class="box der"><b class="tag">Method · Shannon–Fano</b><ol><li>List symbols in decreasing probability.</li><li>Split the list into two groups of nearly equal total probability; give 0 to the upper, 1 to the lower group.</li><li>Keep splitting each group the same way until every group has one symbol.</li><li>Code word = the sequence of 0/1 given to that symbol.</li></ol><div class="res">Good, but not always optimum.</div></div>
+<div class="box der"><b class="tag">Method · Huffman (optimum)</b><ol><li>List symbols in decreasing probability.</li><li>Combine the two <b>lowest</b> probabilities into one; re-order the list (place the combined one as high as possible for minimum variance).</li><li>Repeat until two remain.</li><li>Assign 0 and 1 to the two branches at each combination, working back from the last step.</li><li>Read each code word from the root to the symbol.</li></ol><div class="res">Huffman gives the minimum L̄ of any prefix code (η highest). Equally likely 2<sup>n</sup> symbols → fixed-length code, η = 100 %.</div></div>
+<div class="fig" data-fig="cshuff"></div>
+<ul><li>Other source codes: <b>Lempel–Ziv</b> (dictionary, ZIP), run-length coding (fax), arithmetic coding.</li></ul>
+
+<h2>12.11 Error-control (channel) coding</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">(n, k) block code: code rate r = k/n &nbsp;·&nbsp; redundancy n − k check bits</div><div class="eq">Hamming distance d = number of positions in which two code words differ</div><div class="eq">detect up to s errors: <b>d<sub>min</sub> ≥ s + 1</b> &nbsp;·&nbsp; correct up to t errors: <b>d<sub>min</sub> ≥ 2t + 1</b></div><div class="eq">linear code: d<sub>min</sub> = minimum weight of non-zero code words</div></div>
+<ul><li><b>FEC</b> (forward error correction): receiver corrects errors itself — satellite, deep-space, CD. <b>ARQ</b> (automatic repeat request): receiver detects and asks for re-transmission — stop-and-wait, go-back-N, selective repeat; needs a return channel.</li>
+<li><b>Parity</b> bit: even/odd parity detects any <b>odd</b> number of errors, misses even numbers; cannot correct. 2-D parity can correct single errors.</li>
+<li>Block codes (Hamming, cyclic, BCH, Reed–Solomon); <b>convolutional</b> codes (with memory; constraint length K) decoded by the <b>Viterbi</b> algorithm; turbo and LDPC codes approach the Shannon limit.</li></ul>
+
+<h2>12.12 Hamming codes and CRC</h2>
+<div class="box f"><b class="tag">Formula · Hamming code</b><div class="eq">n = 2<sup>m</sup> − 1, k = 2<sup>m</sup> − 1 − m (m = parity bits) &nbsp;·&nbsp; d<sub>min</sub> = 3 → corrects 1, detects 2</div><div class="eq">needed parity bits: 2<sup>m</sup> ≥ k + m + 1 &nbsp;·&nbsp; (7, 4) code: 4 data + 3 parity at positions 1, 2, 4</div><div class="eq">syndrome s = r Hᵀ: s = 0 → no error, else s gives the error position</div><div class="eq">G = [I<sub>k</sub> | P] &nbsp;·&nbsp; H = [Pᵀ | I<sub>n−k</sub>] &nbsp;·&nbsp; c = d G &nbsp;·&nbsp; G Hᵀ = 0</div></div>
+<ul><li><b>CRC</b> (cyclic redundancy check): message × x<sup>n−k</sup> divided (mod 2) by a generator polynomial g(x); the remainder is appended. Receiver divides again — non-zero remainder → error. Detects all burst errors of length ≤ n − k. Used in Ethernet, USB, HDLC.</li></ul>
+
+<!-- ============================== CHAPTER 13 ============================== -->
+<section class="chap" data-head="13 · Multiplexing &amp; Multiple Access">
+  <div class="cn">13</div><h1>Multiplexing &amp; Multiple Access</h1>
+  <p class="lead">Sharing one channel among many messages — side by side in frequency (FDM), one after another in time (TDM), by wavelength (WDM) or by code (CDMA) — and the standard telephone hierarchies.</p>
+  <div class="fig" data-fig="csfdm"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Why multiplex</li><li>FDM</li><li>FDM telephone hierarchy</li><li>TDM</li><li>TDM bit rate &amp; frame</li><li>Synchronous vs statistical TDM</li><li>Digital hierarchy (E1, T1)</li><li>FDM vs TDM</li><li>WDM</li><li>Multiple access: FDMA, TDMA, CDMA</li></ol></div>
+  <p class="wt">★ Often asked: FDM bandwidth = ΣB<sub>i</sub> + guard bands, TDM bandwidth ≥ ΣW<sub>i</sub>, T1 = 1.544 Mb/s (24 ch), E1 = 2.048 Mb/s (32 slots, 30 voice), FDM vs TDM table.</p>
+</section>
+
+<h2>13.1 Why multiplex?</h2>
+<ul><li>One costly channel (cable, fibre, satellite transponder, radio band) carries many signals → cheaper per channel, better use of bandwidth.</li>
+<li>MUX at the sending end, DEMUX at the receiving end.</li></ul>
+
+<h2>13.2 Frequency-division multiplexing (FDM)</h2>
+<ul><li>Each message modulates a different <b>sub-carrier</b> (usually SSB) → spectra placed side by side with <b>guard bands</b> → added → (optionally) one main carrier.</li>
+<li>All signals are sent <mark>simultaneously</mark>, each in its own frequency slot. Demultiplexed with band-pass filters + demodulators.</li>
+<li>Problems: <b>cross-talk</b> from non-linearity (intermodulation) and imperfect filters; needs many carriers and sharp filters.</li>
+<li>Uses: radio &amp; TV broadcasting, cable TV, analog telephone carrier systems, FM stereo, PLCC channels, 1G cellular (FDMA).</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq">B<sub>FDM</sub> = Σ B<sub>i</sub> + Σ guard bands &nbsp;(SSB sub-carriers: B<sub>i</sub> = W<sub>i</sub>)</div></div>
+
+<h2>13.3 FDM telephone hierarchy (analog carrier, ITU)</h2>
+<table class="t"><tr><th>Level</th><th>Channels</th><th>Band</th></tr>
+<tr><td>Voice channel</td><td>1</td><td>4 kHz (0.3–3.4 kHz used)</td></tr>
+<tr><td><b>Group</b></td><td>12</td><td>60 – 108 kHz (48 kHz)</td></tr>
+<tr><td><b>Super group</b></td><td>60 (5 groups)</td><td>312 – 552 kHz (240 kHz)</td></tr>
+<tr><td><b>Master group</b></td><td>300 (5 super groups)</td><td>812 – 2044 kHz</td></tr></table>
+
+<h2>13.4 Time-division multiplexing (TDM)</h2>
+<div class="fig" data-fig="cstdm"></div>
+<ul><li>Samples of N band-limited signals are interleaved in time by a <b>commutator</b> (rotating switch) — each signal gets a <b>time slot</b> every frame; all use the full channel bandwidth for a short time.</li>
+<li>Needs exact <b>synchronisation</b> between the commutator and decommutator (frame sync words / pulses).</li>
+<li>Signals of unequal bandwidth: sample the wider ones more often per frame (when bandwidths are harmonically related).</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq">N signals each sampled at f<sub>s</sub>, n bits/sample: <b>R<sub>b</sub> = N n f<sub>s</sub></b> (+ framing bits)</div><div class="eq">Minimum TDM bandwidth (PAM) = Σ W<sub>i</sub> = N W &nbsp;·&nbsp; PCM-TDM: R<sub>b</sub>/2</div><div class="eq">frame duration T<sub>f</sub> = T<sub>s</sub> = 1/f<sub>s</sub> &nbsp;·&nbsp; slot = T<sub>s</sub>/N</div></div>
+
+<h2>13.5 Synchronous vs statistical TDM</h2>
+<ul><li><b>Synchronous</b>: fixed slot per source, even when it is idle → wasted slots; simple.</li>
+<li><b>Statistical (asynchronous)</b>: slots given only to active sources (with addresses) → better use of the link; needs buffers; used in data networks.</li></ul>
+
+<h2>13.6 Digital hierarchy</h2>
+<table class="keep t"><tr><th>System</th><th>Channels</th><th>Frame</th><th>Rate</th></tr>
+<tr><td><b>T1 / DS1</b> (USA, Japan, µ-law)</td><td>24 voice</td><td>24 × 8 + 1 framing = <b>193 bits</b> per 125 µs</td><td><mark class="p">1.544 Mbit/s</mark></td></tr>
+<tr><td><b>E1</b> (Europe, <b>India</b>, A-law)</td><td>32 slots: 30 voice + 1 sync (TS0) + 1 signalling (TS16)</td><td>32 × 8 = <b>256 bits</b> per 125 µs</td><td><mark class="p">2.048 Mbit/s</mark></td></tr>
+<tr><td>E2 / E3 / E4</td><td>120 / 480 / 1920</td><td>—</td><td>8.448 / 34.368 / 139.264 Mbit/s</td></tr>
+<tr><td>T2 / T3</td><td>96 / 672</td><td>—</td><td>6.312 / 44.736 Mbit/s</td></tr>
+<tr><td>SONET OC-1 / SDH STM-1</td><td>—</td><td>—</td><td>51.84 / 155.52 Mbit/s</td></tr></table>
+<p class="rem"><b>Remember:</b> frame time 125 µs = 1/8000 s in every hierarchy (because voice is sampled at 8 kHz). Higher levels add justification (stuffing) bits, so rates are a little more than a simple multiple.</p>
+
+<h2>13.7 FDM vs TDM</h2>
+<table class="keep t"><tr><th>Point</th><th>FDM</th><th>TDM</th></tr>
+<tr><td>Shares</td><td>frequency (all signals at the same time)</td><td>time (each signal in its own slot, full band)</td></tr>
+<tr><td>Signal type</td><td>analog (mostly)</td><td>digital / pulse</td></tr>
+<tr><td>Synchronisation</td><td>not needed</td><td><mark>needed</mark></td></tr>
+<tr><td>Circuitry</td><td>carriers, modulators, sharp band-pass filters — bulky</td><td>digital switching, ICs — compact, cheap</td></tr>
+<tr><td>Cross-talk cause</td><td>non-linearity, filter overlap</td><td>pulse spreading (ISI) — less serious</td></tr>
+<tr><td>Fading</td><td>affects only a few channels</td><td>affects all channels</td></tr>
+<tr><td>Bandwidth</td><td>Σ channels + guard bands</td><td>Σ channels (at Nyquist); PCM-TDM needs more</td></tr></table>
+
+<h2>13.8 Wavelength-division multiplexing (WDM)</h2>
+<ul><li>FDM in optical fibre: several laser wavelengths (colours) on one fibre (around 1550 nm). <b>DWDM</b>: 40–160 channels, 0.8 nm (100 GHz) spacing → terabit/s per fibre. Multiplexer/demultiplexer = prisms, gratings, filters.</li></ul>
+
+<h2>13.9 Multiple access</h2>
+<table class="t"><tr><th>Scheme</th><th>Users separated by</th><th>Example</th></tr>
+<tr><td><b>FDMA</b></td><td>frequency</td><td>1G AMPS, satellite SCPC</td></tr>
+<tr><td><b>TDMA</b></td><td>time slots</td><td>GSM (8 slots per 200 kHz carrier)</td></tr>
+<tr><td><b>CDMA</b></td><td>unique spreading <b>code</b> (all users same band, same time)</td><td>IS-95, 3G WCDMA, GPS</td></tr>
+<tr><td><b>OFDMA</b></td><td>groups of orthogonal sub-carriers</td><td>4G LTE, 5G, Wi-Fi 6</td></tr>
+<tr><td>SDMA</td><td>space (directional beams)</td><td>smart antennas</td></tr></table>
+<ul><li><b>Spread spectrum</b>: signal spread over a band much wider than needed. <b>DSSS</b> (direct sequence — multiply by a fast PN code) and <b>FHSS</b> (frequency hopping, Bluetooth). Processing gain G<sub>p</sub> = spread bandwidth / data rate = chip rate / bit rate. Gives anti-jamming, low probability of intercept, multipath rejection, CDMA.</li></ul>
+
+<!-- ============================== CHAPTER 14 ============================== -->
+<section class="chap" data-head="14 · Power Line Carrier Communication">
+  <div class="cn">14</div><h1>Power Line Carrier Communication (PLCC)</h1>
+  <p class="lead">The power utility's own telephone and protection link: speech, data and trip signals sent on a carrier over the EHV transmission line itself. Equipment, coupling, frequencies and uses — a TANGEDCO favourite.</p>
+  <div class="fig" data-fig="csplcc"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>What PLCC is</li><li>Frequency band &amp; modulation</li><li>Block diagram</li><li>Line (wave) trap</li><li>Coupling capacitor / CVT</li><li>Line matching unit</li><li>Coupling methods</li><li>Applications</li><li>Teleprotection schemes</li><li>Merits &amp; demerits</li><li>PLCC vs other links</li><li>Distribution-line carrier (BPL)</li></ol></div>
+  <p class="wt">★ Often asked: band 50–500 kHz, SSB, wave trap = parallel LC in series with the line, coupling capacitor blocks 50 Hz, LMU/drain coil, phase-to-phase coupling more reliable, uses: speech, telemetry, protection (carrier-aided distance, phase comparison).</p>
+</section>
+
+<h2>14.1 What PLCC is</h2>
+<ul><li>A high-frequency carrier (tens to hundreds of kHz) is superimposed on the <b>EHV / HV transmission line</b> (66 kV and above; mostly 110–765 kV) between two sub-stations or a sub-station and a generating station / load despatch centre.</li>
+<li>The line conductors act as the communication channel — no separate cable or radio link; the link is as strong and as long as the power line itself.</li>
+<li>Carries <b>speech</b> (operator telephony), <b>data / telemetry</b> (SCADA: MW, MVAR, kV, breaker status), <b>tele-control</b> and <b>teleprotection</b> (trip / block signals).</li></ul>
+
+<h2>14.2 Frequency band and modulation</h2>
+<div class="box f"><b class="tag">Facts to remember</b><div class="eq">Carrier band: <mark class="p">50 – 500 kHz</mark> (some systems 30 – 500 kHz) — LF / lower MF</div><div class="eq">Channel bandwidth: <mark class="p">4 kHz</mark> (or 2.5 kHz) per direction · speech 300–2000/2400 Hz + data/signalling above it</div><div class="eq">Modulation: <b>SSB (SSB-SC / reduced carrier)</b> — most common; older systems AM; FSK for protection / data tones</div><div class="eq">Transmitter output: about 10 – 40 W (up to 80 W)</div></div>
+<ul><li>Lower limit ~50 kHz: below it coupling equipment becomes very large and costly. Upper limit ~500 kHz: line attenuation rises with frequency and it would interfere with MW broadcasting / navigation.</li>
+<li>Line attenuation is typically 0.02 – 0.2 dB/km (rises with frequency, rain, frost, corona). Frequencies are planned so neighbouring links do not interfere (frequency re-use beyond line traps).</li></ul>
+
+<h2>14.3 Block diagram</h2>
+<table class="keep t"><tr><th>Element</th><th>Function</th></tr>
+<tr><td><b>PLC terminal</b> (transmitter + receiver)</td><td>modulates speech/data onto the carrier (SSB) and demodulates the incoming carrier; contains filters, amplifiers, ringing and signalling</td></tr>
+<tr><td><b>Coaxial (HF) cable</b></td><td>connects the terminal in the control room to the coupling device in the switchyard (75 Ω or 125 Ω)</td></tr>
+<tr><td><b>Line matching unit (LMU) / coupling filter</b></td><td>matches cable impedance to line impedance; forms a band-pass filter with the coupling capacitor; safety (drain coil, arrester, earth switch)</td></tr>
+<tr><td><b>Coupling capacitor</b> (or CVT)</td><td>injects carrier into the line; blocks the power-frequency high voltage</td></tr>
+<tr><td><b>Line (wave) trap</b></td><td>in series with the line at each end — confines the carrier to the wanted line section</td></tr>
+<tr><td>Transmission line</td><td>the channel (characteristic impedance ~300–500 Ω phase-to-earth)</td></tr></table>
+
+<h2>14.4 Line (wave) trap</h2>
+<div class="fig" data-fig="cslinetrap"></div>
+<ul><li>A <b>parallel LC</b> circuit (main coil + tuning device) connected <mark>in series</mark> with the line conductor at the sub-station end, outside the coupling point.</li>
+<li><b>Low impedance at 50 Hz</b> (main coil: 0.1 – 2 mH → a fraction of an ohm) so power current passes freely; <b>high impedance (≥ 400–600 Ω, blocking) over the carrier band</b> so the carrier does not leak into the sub-station bus or other lines.</li>
+<li>Prevents: loss of carrier into the bus (low impedance of bus/transformers), interference between links, and loss of the link when a fault/earthing switch is on the bus side.</li>
+<li>Types: single-frequency, double-frequency, <b>broad-band</b> (most common). Main coil carries <b>full line current</b> and must withstand the short-circuit current; mounted on top of the CVT, on a pedestal or suspended. Protected by a lightning arrester across it.</li></ul>
+<p class="trap"><b>× Trap:</b> the wave trap is connected in <b>series</b> with the line; the coupling capacitor is connected between the line and <b>earth</b> (shunt).</p>
+
+<h2>14.5 Coupling capacitor (CVT)</h2>
+<ul><li>High-voltage capacitor (≈ 2000 – 10 000 pF) between the line conductor and the LMU.</li>
+<li><b>High reactance at 50 Hz</b> (≈ 0.3–1.6 MΩ) → blocks power frequency; <b>low reactance at carrier frequency</b> → passes the carrier.</li>
+<li>Usually the same unit is a <b>capacitive voltage transformer (CVT)</b> that also supplies metering and protection relays (dual purpose).</li></ul>
+
+<h2>14.6 Line matching unit (LMU)</h2>
+<ul><li>Impedance-matching transformer: line side (~ 240–500 Ω) ↔ coaxial cable side (75/125 Ω) → maximum carrier power transfer, minimum reflection.</li>
+<li>Tuning elements: together with the coupling capacitor it forms a <b>band-pass filter</b> for the carrier band.</li>
+<li><b>Drain coil</b>: low impedance at 50 Hz → drains the power-frequency leakage current through the coupling capacitor to earth (keeps the LMU at earth potential); high impedance at carrier frequency.</li>
+<li><b>Lightning arrester</b> (surge protection) and <b>earthing switch</b> (to earth the low-voltage end of the coupling capacitor during maintenance — safety).</li></ul>
+
+<h2>14.7 Coupling methods</h2>
+<div class="fig" data-fig="cscouple"></div>
+<table class="keep t"><tr><th>Point</th><th>Phase-to-earth</th><th>Phase-to-phase</th><th>Inter-circuit (double-circuit lines)</th></tr>
+<tr><td>Equipment</td><td>1 coupling capacitor, 1 LMU, 1 wave trap per end</td><td>2 of each per end</td><td>phases of the two circuits</td></tr>
+<tr><td>Cost</td><td><mark>lowest</mark></td><td>about double</td><td>high</td></tr>
+<tr><td>Attenuation</td><td>higher (earth return)</td><td><mark>lower</mark></td><td>low</td></tr>
+<tr><td>Reliability</td><td>link lost if the coupled phase is faulted to earth</td><td><mark>more reliable</mark> — survives a single-phase fault</td><td>survives outage of one circuit if suitably arranged</td></tr>
+<tr><td>Use</td><td>speech/data on less critical lines</td><td>protection signalling on important EHV lines</td><td>double-circuit lines</td></tr></table>
+<ul><li>Coupling on the <b>outer</b> or <b>centre</b> phase matters: centre-phase coupling (to earth) has the lowest attenuation on horizontal lines.</li></ul>
+
+<h2>14.8 Applications</h2>
+<ol class="steps"><li><b>Speech</b>: direct telephone (hot line) between sub-stations, power stations and the load despatch centre — vital for switching operations.</li><li><b>Telemetry / SCADA</b>: MW, MVAR, voltage, frequency, tap position, breaker and isolator status sent to the LDC; data rates ~ 50–9600 bit/s (digital PLC: up to 64+ kbit/s).</li><li><b>Tele-control</b>: remote switching of breakers, tap changers, load shedding commands.</li><li><b>Teleprotection</b>: fast transfer of trip / block signals between line ends (carrier-aided distance protection, direct transfer trip, phase comparison).</li><li>Fault location, disturbance recorder data, AMR on distribution lines.</li></ol>
+
+<h2>14.9 Carrier-aided (teleprotection) schemes</h2>
+<table class="keep t"><tr><th>Scheme</th><th>Working</th></tr>
+<tr><td><b>Direct transfer tripping (DTT)</b></td><td>relay at one end trips its breaker and sends a trip signal that directly trips the remote breaker (e.g. for transformer / reactor faults)</td></tr>
+<tr><td><b>Permissive under-reach (PUTT)</b></td><td>zone-1 operation at one end sends a signal; remote end trips if its zone-2 (overreaching) element has also picked up → instantaneous clearance of end-zone faults</td></tr>
+<tr><td><b>Permissive over-reach (POTT)</b></td><td>overreaching zone at each end sends a permission; each end trips when its own overreaching zone sees the fault <i>and</i> it receives the permission</td></tr>
+<tr><td><b>Blocking (directional comparison)</b></td><td>a reverse-looking element sends a <b>block</b> signal for external faults; with no block received, the overreaching zone trips quickly. Carrier needed only for external faults (fails safe for internal faults)</td></tr>
+<tr><td><b>Phase comparison</b></td><td>phase of currents at both ends compared via carrier — in phase (through-fault) → block; out of phase (internal fault) → trip</td></tr></table>
+<ul><li>Teleprotection signals use dedicated tones (FSK / guard-and-trip frequencies), with very short transmission time (≈ 10–20 ms) and high dependability/security.</li>
+<li>With carrier aid, both ends clear an internal fault anywhere on the line in zone-1 time → better stability and auto-reclosing.</li></ul>
+
+<h2>14.10 Merits and demerits of PLCC</h2>
+<table class="t"><tr><th>Merits</th><th>Demerits</th></tr>
+<tr><td>uses existing line — no separate channel; <mark>economical</mark> for long lines</td><td>limited bandwidth (a few 4 kHz channels) → low data rate</td></tr>
+<tr><td>strong, rugged conductors — high mechanical reliability; same route as the line it serves</td><td>high noise: corona, switching surges, lightning, partial discharges</td></tr>
+<tr><td>owned and controlled by the utility; long distances (hundreds of km) without repeaters</td><td>attenuation rises with frequency and bad weather; faults on the line can disturb the link exactly when needed</td></tr>
+<tr><td>low running cost; good for speech + protection</td><td>costly coupling equipment (wave traps, CVTs); frequency band is crowded</td></tr></table>
+
+<h2>14.11 PLCC vs other utility communication links</h2>
+<table class="t"><tr><th>Medium</th><th>Remarks</th></tr>
+<tr><td><b>PLCC</b></td><td>cheap, reliable, limited bandwidth; traditional for EHV</td></tr>
+<tr><td><b>OPGW</b> (optical ground wire — fibre inside the earth wire)</td><td>huge bandwidth, immune to EMI; now preferred for new EHV lines (differential protection, SCADA)</td></tr>
+<tr><td><b>Microwave radio</b></td><td>wide band, LOS towers, fading</td></tr>
+<tr><td>Pilot wires</td><td>short lines (&lt; 15–20 km) — pilot-wire differential protection</td></tr>
+<tr><td>VSAT / GPRS / leased lines</td><td>remote sub-stations, distribution SCADA</td></tr></table>
+
+<h2>14.12 Distribution-line carrier &amp; BPL</h2>
+<ul><li>Narrowband PLC on LV/MV distribution lines (3 – 148.5 kHz, CENELEC bands) for smart meters (AMR/AMI), street-light and load control, ripple control.</li>
+<li><b>Broadband over power lines (BPL)</b>: 2 – 30 MHz for internet / home networking; distribution transformers block it, so couplers/bypass needed; can interfere with HF radio.</li></ul>
+
+<!-- ============================== FORMULA SHEET ============================== -->
+<section class="chap fs-open" data-head="Formula sheet">
+  <div class="cn">∑</div><h1>Formula Sheet</h1>
+  <p class="lead">Every formula of the book on a few pages — read these the night before the exam.</p>
+  <div class="fig" data-fig="csfs"></div>
+</section>
+<table class="t fs"><tr><th>Topic</th><th>Formulas</th></tr>
+<tr><td>Basics</td><td>λ = c/f = 300/f(MHz) m; antenna ≈ λ/4; dipole 73 Ω, monopole 36.5 Ω; LOS d = 4.12(√h<sub>t</sub> + √h<sub>r</sub>) km; MUF = f<sub>c</sub> sec θ; f<sub>c</sub> = 9√N<sub>max</sub></td></tr>
+<tr><td>Fourier</td><td>rect(t/τ) ↔ τ sinc fτ; m cos ω<sub>c</sub>t ↔ ½[M(f − f<sub>c</sub>) + M(f + f<sub>c</sub>)]; Hilbert H(f) = −j sgn f, cos → sin, sin → −cos; distortionless H = Ke<sup>−jωt₀</sup>; RC noise BW = 1/4RC</td></tr>
+<tr><td>AM</td><td>s = A<sub>c</sub>(1 + μ cos ω<sub>m</sub>t) cos ω<sub>c</sub>t; μ = A<sub>m</sub>/A<sub>c</sub> = (V<sub>max</sub> − V<sub>min</sub>)/(V<sub>max</sub> + V<sub>min</sub>); BW = 2W; sideband amplitude μA<sub>c</sub>/2</td></tr>
+<tr><td>AM power</td><td>P<sub>t</sub> = P<sub>c</sub>(1 + μ²/2); P<sub>SB</sub> = μ²P<sub>c</sub>/4 each; η = μ²/(2 + μ²) ≤ 33.3 %; I<sub>t</sub> = I<sub>c</sub>√(1 + μ²/2); μ<sub>t</sub> = √(Σμ<sub>i</sub>²); trapezoid μ = (L₁ − L₂)/(L₁ + L₂)</td></tr>
+<tr><td>Savings</td><td>DSB-SC saves 2/(2 + μ²) (66.7 % at μ = 1); SSB saves (2 + μ²/2)/(2 + μ²) (83.3 % at μ = 1, 94.4 % at μ = 0.5)</td></tr>
+<tr><td>Detectors</td><td>1/f<sub>c</sub> ≪ RC ≪ 1/W; RC ≤ √(1 − μ²)/(μω<sub>m</sub>); coherent output ½A<sub>c</sub>m cos φ (zero at 90°); square-law distortion ratio 2/(k<sub>a</sub>m)</td></tr>
+<tr><td>SSB / VSB / QAM</td><td>SSB = ½A<sub>c</sub>[m cos ω<sub>c</sub>t ∓ m̂ sin ω<sub>c</sub>t], BW = W; VSB: H(f − f<sub>c</sub>) + H(f + f<sub>c</sub>) = const, BW = W + f<sub>v</sub>; QAM: m₁ cos + m₂ sin in 2W</td></tr>
+<tr><td>FM / PM</td><td>f<sub>i</sub> = f<sub>c</sub> + k<sub>f</sub>m; Δf = k<sub>f</sub>A<sub>m</sub>; β = Δf/f<sub>m</sub>; PM β = k<sub>p</sub>A<sub>m</sub>, Δf = k<sub>p</sub>A<sub>m</sub>f<sub>m</sub>; swing = 2Δf; D = Δf<sub>max</sub>/W</td></tr>
+<tr><td>FM spectrum</td><td>s = A<sub>c</sub>ΣJ<sub>n</sub>(β) cos(ω<sub>c</sub> + nω<sub>m</sub>)t; ΣJ<sub>n</sub>² = 1; J₀ = 0 at 2.405, 5.52, 8.65; P = A<sub>c</sub>²/2 constant; carrier power P J₀²</td></tr>
+<tr><td>Carson</td><td>B = 2(Δf + f<sub>m</sub>) = 2(β + 1)f<sub>m</sub>; NBFM 2f<sub>m</sub>; WBFM ≈ 2Δf; broadcast 180 kHz (±75 kHz, 15 kHz)</td></tr>
+<tr><td>Multiplier / mixer</td><td>× n: f<sub>c</sub>, Δf, β all × n; mixer: f<sub>c</sub> ± f<sub>o</sub>, Δf and β unchanged</td></tr>
+<tr><td>Pre-emphasis</td><td>75 µs (2122 Hz, USA), 50 µs (3183 Hz, India); pre = HPF at Tx, de = LPF at Rx; FM threshold ≈ 10–13 dB CNR</td></tr>
+<tr><td>Superhet</td><td>f<sub>LO</sub> = f<sub>s</sub> + IF; image f<sub>si</sub> = f<sub>s</sub> + 2IF; α = √(1 + Q²ρ²), ρ = f<sub>si</sub>/f<sub>s</sub> − f<sub>s</sub>/f<sub>si</sub>; IF 455 kHz (AM), 10.7 MHz (FM); C<sub>max</sub>/C<sub>min</sub> = (f<sub>max</sub>/f<sub>min</sub>)²; TRF BW = f/Q</td></tr>
+<tr><td>Noise</td><td>P = kTB; V<sub>n</sub> = √(4kTBR); I<sub>shot</sub>² = 2qIB; kT₀ = −174 dBm/Hz; flicker ∝ 1/f</td></tr>
+<tr><td>Noise figure</td><td>F = SNR<sub>i</sub>/SNR<sub>o</sub>; NF = 10 log F; T<sub>e</sub> = (F − 1)290; F = 1 + R<sub>eq</sub>/R<sub>s</sub>; lossy line F = L; Friis F = F₁ + (F₂ − 1)/G₁ + (F₃ − 1)/G₁G₂</td></tr>
+<tr><td>Figure of merit</td><td>DSB-SC 1; SSB 1; AM μ²/(2 + μ²) (⅓ max); FM 3β²/2</td></tr>
+<tr><td>Sampling</td><td>f<sub>s</sub> ≥ 2W; Nyquist interval 1/2W; product → W₁ + W₂; alias at |f − kf<sub>s</sub>|; flat-top → τ sinc fτ; band-pass f<sub>s</sub> = 2f<sub>H</sub>/k</td></tr>
+<tr><td>PCM</td><td>L = 2<sup>n</sup>; Δ = 2m<sub>p</sub>/L; N<sub>q</sub> = Δ²/12; SQNR (sine) = 1.76 + 6.02n dB; R<sub>b</sub> = nf<sub>s</sub>; B<sub>min</sub> = nf<sub>s</sub>/2; 64 kbit/s; error ±x% → 2<sup>n</sup> ≥ 50/x</td></tr>
+<tr><td>Companding</td><td>µ-law µ = 255 (USA); A-law A = 87.6 (India/Europe); SQNR ≈ 3L²/[ln(1 + µ)]²</td></tr>
+<tr><td>DM</td><td>1 bit/sample; R<sub>b</sub> = f<sub>s</sub>; no overload Δf<sub>s</sub> ≥ 2πf<sub>m</sub>A<sub>m</sub>; granular ≈ Δ²W/3f<sub>s</sub>; SNR ∝ f<sub>s</sub>³</td></tr>
+<tr><td>Line codes / ISI</td><td>NRZ BW R<sub>b</sub>, RZ &amp; Manchester 2R<sub>b</sub>; Nyquist B = R<sub>b</sub>/2; raised cosine (R<sub>b</sub>/2)(1 + α); R<sub>b</sub> = R<sub>s</sub>log₂M; matched filter SNR 2E/N₀</td></tr>
+<tr><td>Digital mod.</td><td>ASK/BPSK 2R<sub>b</sub>; BFSK |f₁ − f₂| + 2R<sub>b</sub>; QPSK R<sub>b</sub>; MSK Δf = R<sub>b</sub>/2; BPSK P<sub>e</sub> = Q(√(2E<sub>b</sub>/N₀)); DPSK ½e<sup>−E<sub>b</sub>/N₀</sup>; NCFSK ½e<sup>−E<sub>b</sub>/2N₀</sup></td></tr>
+<tr><td>Information</td><td>I = log₂(1/p); H = Σp log₂(1/p) ≤ log₂M; R = rH; H(X, Y) = H(X) + H(Y|X); I(X;Y) = H(X) − H(X|Y); 1 nat = 1.443 bit</td></tr>
+<tr><td>Capacity</td><td>C = B log₂(1 + S/N); C<sub>∞</sub> = 1.44 S/N₀; E<sub>b</sub>/N₀ ≥ −1.6 dB; BSC 1 − H(p); BEC 1 − p; noiseless log₂M</td></tr>
+<tr><td>Codes</td><td>L̄ = Σp<sub>k</sub>n<sub>k</sub>; η = H/L̄; Kraft Σ2<sup>−n</sup> ≤ 1; d<sub>min</sub> ≥ s + 1 detect, ≥ 2t + 1 correct; Hamming n = 2<sup>m</sup> − 1, 2<sup>m</sup> ≥ k + m + 1</td></tr>
+<tr><td>Multiplexing</td><td>TDM R<sub>b</sub> = Nnf<sub>s</sub> (+ framing); T1 = (24×8 + 1)×8000 = 1.544 Mb/s; E1 = 32×8×8000 = 2.048 Mb/s; FDM group 12 ch 60–108 kHz; spread-spectrum G<sub>p</sub> = B<sub>ss</sub>/R<sub>b</sub></td></tr>
+<tr><td>PLCC</td><td>50–500 kHz; 4 kHz channel; SSB; wave trap parallel LC in series (low Z at 50 Hz, high at carrier); coupling C 2000–10 000 pF (high Z at 50 Hz); LMU + drain coil; phase-to-phase more reliable</td></tr></table>
+
+<h2>Last-day checklist</h2>
+<ol class="steps"><li>Antenna ≈ λ/4 → modulate for antenna size, multiplexing, range. MW AM = ground wave; HF = sky wave; VHF/UHF = line of sight.</li><li>AM: μ = (V<sub>max</sub> − V<sub>min</sub>)/(V<sub>max</sub> + V<sub>min</sub>); P<sub>t</sub> = P<sub>c</sub>(1 + μ²/2); η ≤ 33.3 %; I rises 22.5 % at μ = 1.</li><li>Envelope detector: 1/f<sub>c</sub> ≪ RC ≪ 1/W; too large RC → diagonal clipping; μ &gt; 1 → negative-peak clipping.</li><li>DSB-SC and AM both need 2W; SSB needs W (filter method most used); VSB between them (TV video). Coherent output ∝ cos φ, zero at 90°.</li><li>FM: Δf ∝ A<sub>m</sub>; β = Δf/f<sub>m</sub>; PM: Δf ∝ A<sub>m</sub>f<sub>m</sub>. Doubling A<sub>m</sub> and f<sub>m</sub> keeps FM β the same.</li><li>Carson: 2(Δf + f<sub>m</sub>); FM power constant; J₀ = 0 at β = 2.405.</li><li>Multiplier multiplies Δf; mixer only shifts f<sub>c</sub>. Armstrong = NBFM + multipliers + mixer (crystal stability).</li><li>Foster–Seeley needs a limiter; ratio detector limits by itself; PLL best at low SNR.</li><li>Pre-emphasis = HPF at Tx (50 µs India); de-emphasis = LPF at Rx; capture effect &amp; threshold belong to FM.</li><li>Superhet: f<sub>LO</sub> = f<sub>s</sub> + IF; image = f<sub>s</sub> + 2IF (rejected only before the mixer); IF 455 kHz / 10.7 MHz gives selectivity; trimmer high end, padder low end; delayed AGC.</li><li>P<sub>n</sub> = kTB; V<sub>n</sub> = √(4kTBR); shot 2qIB; flicker 1/f; T<sub>e</sub> = (F − 1)290; first stage dominates (Friis).</li><li>Figure of merit: DSB = SSB = 1, AM ≤ ⅓, FM = 3β²/2.</li><li>Nyquist rate = 2W; products add bandwidths; aliasing → anti-alias LPF; flat-top → aperture effect. PAM/PWM/PPM are analog; PPM has constant power.</li><li>PCM: L = 2<sup>n</sup>, N<sub>q</sub> = Δ²/12, +6 dB per bit, R<sub>b</sub> = nf<sub>s</sub>; voice 64 kbit/s; µ = 255, A = 87.6.</li><li>DM: 1 bit/sample; slope overload (Δ small) vs granular (Δ large); ADM adapts Δ.</li><li>Manchester: no DC, best clock, 2R<sub>b</sub>; AMI/HDB3 no DC; Nyquist B = R<sub>b</sub>/2; raised cosine (1 + α)R<sub>b</sub>/2.</li><li>BPSK best BER; QPSK same BER, half bandwidth; non-coherent ASK worst; MSK/GMSK constant envelope (GSM).</li><li>H<sub>max</sub> = log₂M; C = B log₂(1 + S/N); C<sub>∞</sub> = 1.44 S/N₀; −1.6 dB limit; Huffman is optimum.</li><li>d<sub>min</sub> ≥ 2t + 1 to correct t errors; Hamming (7, 4) corrects 1; parity detects odd errors only.</li><li>FDM = frequency slots, no sync; TDM = time slots, sync needed; T1 1.544 Mb/s (24 ch), E1 2.048 Mb/s (30 ch, India).</li><li>PLCC: 50–500 kHz, SSB, wave trap in series (blocks carrier), coupling capacitor in shunt (blocks 50 Hz), LMU + drain coil, phase-to-phase coupling for protection.</li></ol>
+<p class="tip end"><b>All the best!</b> Now take the <b>Digital Processors and Communication – Test 1</b> on FreeTestSeries and check yourself.</p>

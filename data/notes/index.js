@@ -30,8 +30,11 @@ window.NOTES_INDEX = [
   { slug: "power-electronics", subject: "Power Electronics and Drives", glyph: "SCR", tone: "t", status: "ready", quick: false,
     summary: "Power diode, BJT, MOSFET, IGBT, SCR & family, firing, protection, commutation, 1φ/3φ rectifiers, dual converter, choppers & SMPS, inverters & PWM, AC controllers, cycloconverters, drives, UPS.", topics: 16, updated: "2026-12-13",
     book: { dir: "notes/power-electronics/", pages: 76, w: 875, h: 1240, edition: "Dec 2026" } },
-  { slug: "processors", subject: "Digital Processors and Communication", glyph: "μP", tone: "r", status: "soon",
-    summary: "8085/8086, microcontrollers, signals and systems, modulation and data communication." },
+  { slug: "processors", subject: "Digital Processors", glyph: "μP", tone: "r", status: "soon",
+    summary: "8085/8086 microprocessors, 8051 microcontroller, peripherals and interfacing, DSP basics." },
+  { slug: "communication", subject: "Communication Systems", glyph: "AM", tone: "b", status: "ready", quick: false,
+    summary: "Propagation & antennas, AM, DSB-SC, SSB, VSB, FM & PM, detectors, superheterodyne receiver, noise & noise figure, sampling, PCM, DM, line codes, ASK/FSK/PSK/QAM, information theory & coding, FDM/TDM, power line carrier communication (PLCC).", topics: 14, updated: "2026-12-16",
+    book: { dir: "notes/communication/", pages: 101, w: 875, h: 1240, edition: "Dec 2026" } },
   { slug: "renewable-energy", subject: "Renewable Energy Sources and Storage Devices", glyph: "☀", tone: "y", status: "soon",
     summary: "Solar PV, MPPT, wind, biomass, fuel cells, batteries and energy storage." }
 ];
