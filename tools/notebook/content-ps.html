@@ -1,0 +1,1316 @@
+<!-- Power Systems – handwritten-style short notes (theory, formulas, tables, graphs; no worked examples).
+     Same block kinds as content-meas.html. -->
+
+<section class="cover" data-head="">
+  <div class="cv-top">TNPSC AE (Electrical) · TANGEDCO · Power Systems</div>
+  <h1>Power<br><span>Systems</span></h1>
+  <div class="cv-sub">Handwritten-style short notes<br>concepts · formulas · circuits · tables · exam traps</div>
+  <div class="fig" data-fig="pscover"></div>
+  <div class="cv-chips"><span class="r">17 chapters</span><span class="g">generation → protection</span><span class="b">every formula boxed</span></div>
+  <div class="cv-copy"><b>© 2026 · All rights reserved</b><span>RK Sir · Electrical Nest (RK Electrical Grid) with Kumudhini Ma'am (Asst. Prof.)</span><small>These notes — text, formulas, figures and layout — are our original work. No part may be copied, printed, reproduced, uploaded or shared in any form without our written permission.</small></div>
+  <div class="cv-author">Written by RK Sir · Electrical Nest <small>(RK Electrical Grid) with Kumudhini Ma'am (Asst. Prof.)</small></div>
+  <div class="cv-foot">FreeTestSeries · free revision notes · edition Dec 2026</div>
+</section>
+
+<section class="key" data-head="How to read these notes">
+  <h2>How to read these notes</h2>
+  <p>Every colour and box has one fixed meaning. Learn the code once, then your eyes find things fast.</p>
+  <div class="box f"><b class="tag">Formula</b>A result you must <b>memorise</b>. Blue ink, boxed.</div>
+  <div class="box star"><b class="tag">★ Frequently asked</b>Asked again and again in TNPSC / TANGEDCO / GATE papers. Revise these the night before.</div>
+  <div class="box der"><b class="tag">Method</b><ol><li>Numbered steps for a procedure.</li><li>Do it once on paper with a pen.</li></ol><div class="res">Final rule written here.</div></div>
+  <p class="rem"><b>Remember:</b> a short point that clears a common doubt.</p>
+  <p class="trap"><b>× Trap:</b> a mistake students make in the exam hall.</p>
+  <p class="tip"><b>Exam tip:</b> a shortcut that saves time.</p>
+  <p><mark>Yellow</mark> = key words in options. <mark class="g">Green</mark> = conditions. <mark class="p">Pink</mark> = numbers to remember.</p>
+  <h3>The syllabus in one line</h3>
+  <p>Per-unit, generation (thermal, hydro, nuclear, gas, solar, wind), load curves &amp; tariffs, sag &amp; corona, line constants, line performance, travelling waves, voltage control, insulators &amp; cables, HVDC &amp; FACTS, distribution, load flow, faults, stability, switchgear, protection, economic dispatch &amp; frequency control.</p>
+  <p class="tip"><b>Plan:</b> one chapter per sitting → redraw every phasor and sequence network yourself → take the Power Systems test → before the exam re-read only the ★ boxes and the formula sheet.</p>
+</section>
+
+<!-- ============================== CHAPTER 1 ============================== -->
+<section class="chap" data-head="1 · Power System Structure &amp; Per-Unit">
+  <div class="cn">1</div><h1>Power System Structure &amp; Per-Unit</h1>
+  <p class="lead">How power travels from the generator to your fan, why we use high voltage and three phases, how a system is drawn, and the per-unit method that makes big networks easy.</p>
+  <div class="fig" data-fig="psstruct"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Structure &amp; voltage levels</li><li>Why high voltage</li><li>Why three-phase AC</li><li>Single-line diagram</li><li>Impedance &amp; reactance diagrams</li><li>Per-unit system</li><li>Change of base</li><li>Per-unit of transformers</li><li>Advantages of per-unit</li></ol></div>
+  <p class="wt">★ Often asked: Z<sub>pu</sub> = Z(Ω)·MVA/kV², change of base, transformer pu same on both sides, voltage levels, P ∝ V² for fixed loss.</p>
+</section>
+
+<h2>1.1 Structure &amp; voltage levels</h2>
+<table class="keep t"><tr><th>Stage</th><th>Typical voltage (India)</th><th>Remark</th></tr>
+<tr><td><b>Generation</b></td><td>11, 13.8, 15.75, 21, 22, <mark class="p">33 kV</mark> max</td><td>limited by insulation of stator slots</td></tr>
+<tr><td><b>Primary transmission</b></td><td><mark class="p">220, 400, 765 kV</mark> AC; ±500, ±800 kV HVDC</td><td>EHV ≥ 220 kV; UHV ≥ 765 kV (some books: &gt; 800 kV)</td></tr>
+<tr><td><b>Secondary (sub-) transmission</b></td><td>132, 110, 66 kV</td><td>large industries fed here</td></tr>
+<tr><td><b>Primary distribution</b></td><td>33, 22, 11 kV (feeders)</td><td>medium industries</td></tr>
+<tr><td><b>Secondary distribution</b></td><td><mark class="p">415 V</mark> 3-φ 4-wire / 230 V 1-φ</td><td>homes &amp; shops; distribution transformer Δ/Y<sub>n</sub></td></tr></table>
+<ul><li>Generating stations, transmission lines, sub-stations and distribution together form the <b>grid</b>. India: five regional grids now one synchronous <b>national grid</b> (one frequency 50 Hz, allowed band 49.90–50.05 Hz).</li>
+<li>Permissible voltage variation at consumer end in India: <mark class="p">±6 %</mark> (LT); ±9 % / −12.5 % for EHV (as per IE rules / CEA codes).</li></ul>
+
+<h2>1.2 Why transmit at high voltage?</h2>
+<div class="box f"><b class="tag">Formula · same P, same efficiency</b><div class="eq">I = P/(√3 V cos φ) ⇒ loss = 3I²R ∝ 1/(V² cos² φ)</div><div class="eq">Conductor volume (area) needed ∝ 1/(V² cos² φ)</div></div>
+<ul><li>Double the voltage → current halves → I²R loss becomes <b>¼</b> → for the same loss, conductor area becomes ¼ (copper saving).</li>
+<li>Higher V → smaller voltage drop %, better regulation, more power per circuit (P<sub>max</sub> = V<sub>S</sub>V<sub>R</sub>/X ∝ V²), better stability margin.</li>
+<li>Limit: insulation cost, tower height, clearances, corona and radio interference all rise with voltage — so there is an <b>economic voltage</b>. Thumb rule: V (kV) ≈ 5.5 √(L/1.6 + kVA/150) (L in km).</li></ul>
+<p class="trap"><b>× Trap:</b> efficiency rises with V <i>and</i> with power factor — loss ∝ 1/cos²φ. A low pf is as bad as a low voltage.</p>
+
+<h2>1.3 Why three-phase AC?</h2>
+<ul><li>Needs <b>less conductor</b> than single-phase for the same power and loss (3-φ 3-wire uses <mark>75 %</mark> of 1-φ 2-wire copper for the same line voltage).</li>
+<li>Total instantaneous power is <b>constant</b> → steady torque, no vibration in generators and motors.</li>
+<li>Rotating field → self-starting induction motors; 3-φ machines are smaller per kVA.</li>
+<li>AC can be transformed easily (transformers); DC needs converters. AC breakers interrupt at natural current zero.</li></ul>
+
+<h2>1.4 Single-line (one-line) diagram</h2>
+<div class="fig" data-fig="pssld"></div>
+<ul><li>A balanced 3-φ system is drawn as <b>one line</b> plus standard symbols — generators, transformers, breakers, buses, lines, loads. Ratings (MVA, kV, % X) are written beside each.</li>
+<li><b>Impedance diagram</b> (for load flow): per-phase equivalent of every element; neglect neutral impedance, transformer magnetising branch.</li>
+<li><b>Reactance diagram</b> (for short-circuit study): from impedance diagram also <mark>neglect resistances, static loads and line capacitance</mark>.</li></ul>
+<table class="t"><tr><th>Element</th><th>Per-phase model</th></tr>
+<tr><td>Synchronous generator / motor</td><td>EMF behind reactance (X″<sub>d</sub>, X′<sub>d</sub>, X<sub>d</sub>)</td></tr>
+<tr><td>Transformer</td><td>series leakage impedance (shunt branch neglected)</td></tr>
+<tr><td>Short line (&lt; 80 km)</td><td>series R + jX</td></tr>
+<tr><td>Medium line (80–250 km)</td><td>nominal π or nominal T</td></tr>
+<tr><td>Long line (&gt; 250 km)</td><td>distributed / equivalent π</td></tr>
+<tr><td>Static load</td><td>constant impedance</td></tr></table>
+
+<h2>1.5 The per-unit system</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">quantity (pu) = actual value ÷ base value (same unit) — no unit; % = pu × 100</div><div class="eq">Choose <b>S<sub>base</sub></b> (MVA, 3-φ) and <b>V<sub>base</sub></b> (kV, line) → I<sub>base</sub> = S<sub>base</sub>/(√3 V<sub>base</sub>)</div><div class="eq"><b>Z<sub>base</sub> = (kV<sub>base</sub>)² / MVA<sub>base</sub></b> &nbsp; ⇒ &nbsp; Z<sub>pu</sub> = Z(Ω) × MVA<sub>base</sub> / (kV<sub>base</sub>)²</div></div>
+<div class="box f"><b class="tag">Formula · change of base</b><div class="eq">Z<sub>pu,new</sub> = Z<sub>pu,old</sub> × (MVA<sub>new</sub>/MVA<sub>old</sub>) × (kV<sub>old</sub>/kV<sub>new</sub>)²</div></div>
+<div class="box der"><b class="tag">Method · per-unit reactance diagram</b><ol><li>Pick one MVA base for the whole system (usually the biggest rating or 100 MVA).</li><li>Pick a kV base in one section; carry it through every transformer by its <b>line-voltage ratio</b>.</li><li>Convert each machine / transformer % or pu from its own rating to the common base (change-of-base formula).</li><li>Convert line ohms with Z<sub>base</sub> of that section.</li><li>Draw; transformers become plain series reactances; the ideal transformer disappears.</li></ol><div class="res">One equivalent circuit, no turns ratios — solve with ordinary circuit laws.</div></div>
+<div class="fig" data-fig="pspu"></div>
+<ul><li>Transformer: Z<sub>pu</sub> referred to primary = Z<sub>pu</sub> referred to secondary (bases follow the turns ratio). V<sub>1,pu</sub> = V<sub>2,pu</sub>, I<sub>1,pu</sub> = I<sub>2,pu</sub>.</li>
+<li>Per-unit impedance of a 3-φ element is the same whether you use per-phase or 3-φ quantities (if bases are consistent).</li>
+<li>Machines of a type have pu impedances in a <b>narrow band</b> whatever their size — easy to spot wrong data.</li>
+<li>Delta-connected element: Z<sub>base</sub> = 3(kV)²/MVA when using phase quantities (or convert Δ to Y: Z<sub>Y</sub> = Z<sub>Δ</sub>/3).</li></ul>
+<div class="box star"><b class="tag">★ Frequently asked</b><ul><li>Short-circuit MVA at a point = MVA<sub>base</sub> / Z<sub>pu</sub> (total pu impedance up to the fault).</li><li>I<sub>sc</sub> (pu) = 1/Z<sub>pu</sub> (E = 1 pu).</li><li>% Z of transformer = % voltage needed on short-circuit test to circulate full-load current.</li></ul></div>
+
+<!-- ============================== CHAPTER 2 ============================== -->
+<section class="chap" data-head="2 · Generation of Electrical Power">
+  <div class="cn">2</div><h1>Generation of Electrical Power</h1>
+  <p class="lead">Thermal, hydro, nuclear, gas, diesel and the non-conventional sources — what each plant contains, how it works, the key formula and where it fits in the load curve.</p>
+  <div class="fig" data-fig="psthermal"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Sources compared</li><li>Steam (thermal) plant</li><li>Hydro-electric plant</li><li>Water turbines</li><li>Nuclear plant</li><li>Gas turbine &amp; combined cycle</li><li>Diesel plant</li><li>Solar PV &amp; solar thermal</li><li>Wind</li><li>MHD, fuel cell, others</li><li>Batteries</li></ol></div>
+  <p class="wt">★ Often asked: Rankine cycle, economiser / superheater / air preheater, ESP, P = 9.81QHη kW, turbine vs head, specific speed, surge tank, moderator / control rods / coolant, FBR, P = ½ρAv³C<sub>p</sub>, Betz 59.3 %, fill factor.</p>
+</section>
+
+<h2>2.1 Conventional sources compared</h2>
+<table class="keep t"><tr><th>Factor</th><th>Hydro</th><th>Thermal (coal)</th><th>Nuclear</th><th>Diesel / gas</th></tr>
+<tr><td>Initial cost</td><td>high</td><td>low–medium</td><td><mark>highest</mark></td><td>lowest</td></tr>
+<tr><td>Running cost</td><td><mark>least</mark> (water free)</td><td>high (fuel)</td><td>low</td><td>highest (fuel)</td></tr>
+<tr><td>Efficiency</td><td>80–90 %</td><td>30–40 %</td><td>~30–35 %</td><td>35–40 % (CCGT 55–60 %)</td></tr>
+<tr><td>Starting time</td><td>minutes</td><td>hours</td><td>long</td><td>quick</td></tr>
+<tr><td>Pollution</td><td>none</td><td>maximum (ash, CO₂, SO<sub>x</sub>)</td><td>radioactive waste</td><td>moderate</td></tr>
+<tr><td>Location</td><td>hills / river</td><td>near coal / water / load</td><td>away from population</td><td>near load</td></tr>
+<tr><td>Typical role</td><td>peak / base</td><td><mark>base load</mark></td><td>base load</td><td>peak / standby</td></tr></table>
+
+<h2>2.2 Steam (thermal) power plant</h2>
+<p>Works on the <b>Rankine cycle</b>: feed pump → boiler (water → steam) → superheater → turbine (expansion, work) → condenser (steam → water) → back to pump.</p>
+<table class="t"><tr><th>Part</th><th>Job</th></tr>
+<tr><td><b>Coal handling / pulveriser</b></td><td>crushes coal to powder → more surface → fast, complete burning with less excess air</td></tr>
+<tr><td><b>Boiler</b></td><td>heart of the plant. Water-tube (high pressure, large plants) vs fire-tube (small, low pressure)</td></tr>
+<tr><td><b>Superheater</b></td><td>removes moisture, raises steam temperature (~540 °C) → more efficiency, less blade erosion</td></tr>
+<tr><td><b>Reheater</b></td><td>re-heats steam between HP and IP turbines</td></tr>
+<tr><td><b>Economiser</b></td><td>heats <mark>feed water</mark> using flue gas → saves 10–12 % fuel</td></tr>
+<tr><td><b>Air preheater</b></td><td>heats <mark>combustion air</mark> using flue gas (after economiser)</td></tr>
+<tr><td><b>Condenser</b></td><td>condenses exhaust steam at vacuum → larger heat drop in turbine; recovers pure water. Biggest single loss (~50 % of heat rejected)</td></tr>
+<tr><td><b>Cooling tower</b></td><td>cools condenser water (natural / induced draught)</td></tr>
+<tr><td><b>ESP</b> (electrostatic precipitator)</td><td>removes <mark>fly ash</mark> from flue gas before chimney (up to 99 %+)</td></tr>
+<tr><td><b>Chimney</b></td><td>disperses flue gas; natural / forced / induced draught</td></tr></table>
+<ul><li>Coal grades by carbon / calorific value: peat &lt; lignite &lt; bituminous &lt; <b>anthracite</b> (highest). Indian coal: high ash (30–45 %).</li>
+<li>Site: near coal mine or good rail link, plenty of water, cheap land, away from city (pollution) but not too far from load.</li></ul>
+<div class="box f"><b class="tag">Formula · efficiency</b><div class="eq">η<sub>overall</sub> = η<sub>thermal</sub> × η<sub>electrical</sub> (≈ 0.30–0.35 × 0.95)</div><div class="eq">heat rate (kcal/kWh) = 860 / η<sub>overall</sub> &nbsp; (1 kWh = 860 kcal)</div><div class="eq">coal per hour = output (kWh) × 860 / (η × calorific value)</div></div>
+<p class="trap"><b>× Trap (book):</b> overall efficiency is the <b>product</b> of thermal and electrical efficiencies — so it is always <i>lower</i> than the thermal efficiency (≈ 29–33 %), never "as high as 50 %". Modern super-critical units reach ~40 %.</p>
+<p class="rem"><b>Super-critical</b> boilers: steam above the critical point (221 bar, 374 °C) — no separate boiling; higher efficiency, less coal per kWh.</p>
+
+<h2>2.3 Hydro-electric plant</h2>
+<div class="fig" data-fig="pshydro"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>P = 9.81 × Q × H × η kW</b> &nbsp; (Q in m³/s, H in m; ρ = 1000 kg/m³)</div><div class="eq">Energy = ρ g V H η (J) = 9.81 × V × H × η / 3600 kWh (V in m³)</div><div class="eq">Usable water per year = catchment area × annual rainfall × yield (run-off) factor</div></div>
+<table class="t"><tr><th>Part</th><th>Job</th></tr>
+<tr><td><b>Catchment / reservoir</b></td><td>collects and stores water (natural lake or artificial)</td></tr>
+<tr><td><b>Dam</b></td><td>creates head &amp; storage; costliest civil work</td></tr>
+<tr><td><b>Spillway</b></td><td>discharges <mark>excess flood water</mark> safely downstream</td></tr>
+<tr><td><b>Forebay</b></td><td>small temporary storage at the head of the penstock; meets sudden load changes</td></tr>
+<tr><td><b>Trash rack</b></td><td>screens out floating debris</td></tr>
+<tr><td><b>Penstock</b></td><td>pipe carrying water from forebay to turbine (steel for medium / high heads)</td></tr>
+<tr><td><b>Surge tank</b></td><td>protects penstock from <mark>water hammer</mark> (pressure rise on sudden gate closing) — absorbs the surge, supplies water on sudden load rise</td></tr>
+<tr><td><b>Draft tube</b></td><td>(reaction turbines) lets turbine be above tail race and regains kinetic energy</td></tr>
+<tr><td><b>Tail race</b></td><td>carries used water away</td></tr></table>
+<ul><li>Classification by head: low (&lt; 30 m), medium (30–300 m), high (&gt; 300 m). By storage: <b>run-of-river</b> (no/little storage, base load in rainy season), <b>storage</b> plants, <b>pumped storage</b> (pumps water up at night with cheap surplus power, generates at peak — efficiency ~70–75 %).</li>
+<li><b>Hydrograph</b>: discharge vs time. <b>Flow-duration curve</b>: discharge vs % time it is available. <b>Mass curve</b>: cumulative volume vs time → used to fix reservoir capacity.</li></ul>
+
+<h2>2.4 Water turbines</h2>
+<div class="box f"><b class="tag">Formula · specific speed</b><div class="eq"><b>N<sub>s</sub> = N √P / H<sup>5/4</sup></b> &nbsp; (P in kW, H in m, N in rpm)</div><div class="eq">Low N<sub>s</sub> ↔ high head; high N<sub>s</sub> ↔ low head</div></div>
+<table class="keep t"><tr><th>Turbine</th><th>Type</th><th>Head</th><th>Flow</th><th>Specific speed N<sub>s</sub></th></tr>
+<tr><td><b>Pelton wheel</b></td><td>impulse (jet hits buckets in air)</td><td><mark>high</mark> (&gt; 250 m)</td><td>small</td><td>10–35 (single jet)</td></tr>
+<tr><td><b>Francis</b></td><td>reaction (mixed / radial flow)</td><td>medium (30–300 m)</td><td>medium</td><td>60–400</td></tr>
+<tr><td><b>Kaplan</b></td><td>reaction (axial, <mark>adjustable blades</mark>)</td><td><mark>low</mark> (&lt; 30–40 m)</td><td>large</td><td>300–1000</td></tr>
+<tr><td>Propeller</td><td>reaction (axial, fixed blades)</td><td>low</td><td>large</td><td>300–1000</td></tr></table>
+<p class="trap"><b>× Trap (book):</b> the ranges 10–35, 60–400, 300–1000 are <b>specific speeds</b>, not running speeds in rpm. Impulse = all pressure converted to velocity in the nozzle; reaction = pressure drop also in the runner.</p>
+<p class="rem">Hydro generators: slow → many poles → <b>salient-pole</b> rotor, large diameter, short length. Steam turbo-alternators: 3000 rpm, 2 poles → <b>cylindrical</b> rotor.</p>
+
+<h2>2.5 Nuclear power plant</h2>
+<div class="fig" data-fig="psnuclear"></div>
+<ul><li><b>Fission</b>: <sup>235</sup>U + n → two fragments + 2–3 neutrons + ~200 MeV. 1 kg U-235 fully fissioned ≈ 2.4 × 10⁷ kWh (≈ 2.5–3 × 10⁶ kg of coal).</li>
+<li><b>Chain reaction</b>: multiplication factor k = neutrons in one generation / previous generation. <mark class="g">k = 1 critical</mark> (steady power), k &lt; 1 sub-critical (dies out), k &gt; 1 super-critical (power rises).</li>
+<li>Natural uranium = 0.7 % U-235, rest U-238 (fertile). <b>Fertile</b> U-238 → Pu-239, Th-232 → U-233 (fissile). India's three-stage programme uses thorium.</li></ul>
+<table class="t"><tr><th>Part</th><th>Purpose</th><th>Materials</th></tr>
+<tr><td><b>Fuel rods</b></td><td>fissile material, clad</td><td>U-235 / natural U / Pu; cladding zircaloy, Al, stainless steel</td></tr>
+<tr><td><b>Moderator</b></td><td><mark>slows fast neutrons</mark> to thermal speed so fission continues</td><td>heavy water D₂O, ordinary water, graphite, beryllium</td></tr>
+<tr><td><b>Control rods</b></td><td><mark>absorb neutrons</mark>, control / stop the reaction</td><td>cadmium, boron (boron carbide), hafnium</td></tr>
+<tr><td><b>Coolant</b></td><td>carries heat to heat exchanger</td><td>water, D₂O, CO₂, helium, liquid sodium</td></tr>
+<tr><td><b>Reflector</b></td><td>bounces escaping neutrons back</td><td>same as moderator (graphite, Be)</td></tr>
+<tr><td><b>Shielding</b></td><td>stops radiation</td><td>thick concrete, lead, steel</td></tr></table>
+<table class="keep t"><tr><th>Reactor</th><th>Fuel</th><th>Moderator</th><th>Coolant</th></tr>
+<tr><td>BWR (boiling water)</td><td>enriched U</td><td>light water</td><td>light water (boils in core, steam direct to turbine)</td></tr>
+<tr><td>PWR (pressurised water)</td><td>enriched U</td><td>light water</td><td>light water under pressure (no boiling) + steam generator</td></tr>
+<tr><td><b>PHWR / CANDU</b> (most Indian units)</td><td><mark>natural U</mark></td><td>heavy water</td><td>heavy water (pressurised)</td></tr>
+<tr><td>Gas-cooled</td><td>natural / enriched U</td><td>graphite</td><td>CO₂ / helium</td></tr>
+<tr><td><b>FBR</b> (fast breeder)</td><td>Pu-239 + U-238 (blanket)</td><td><mark>none</mark> (fast neutrons)</td><td><mark>liquid sodium</mark></td></tr></table>
+<p class="trap"><b>× Trap (book):</b> a fast breeder reactor has <b>no moderator</b> — it uses fast neutrons on purpose and breeds more fissile fuel than it burns. Its coolant is liquid sodium, not water.</p>
+<ul><li>Advantages: very little fuel, low running cost, no CO₂, large capacity. Disadvantages: highest capital cost, waste disposal, not suited to fluctuating load (runs at base load), skilled staff.</li></ul>
+
+<h2>2.6 Gas turbine, combined cycle &amp; diesel plants</h2>
+<ul><li><b>Gas turbine</b>: <b>Brayton (Joule) cycle</b> — compressor → combustion chamber → turbine (2/3 of turbine work drives the compressor). Quick start (minutes), small size, no water, <mark>peak-load plant</mark>; low efficiency alone (25–35 %). Regenerator, intercooler, reheater raise efficiency.</li>
+<li><b>Combined cycle (CCGT)</b>: hot exhaust of gas turbine → heat recovery steam generator (HRSG) → steam turbine. Overall efficiency <mark class="p">50–60 %</mark>.</li>
+<li><b>Diesel plant</b>: small capacity (up to ~50 MW), quick start, standby / emergency / remote areas, peak load. Fuel cost high. Parts: engine, air intake, fuel system, cooling, lubrication, exhaust, starting (compressed air).</li></ul>
+
+<h2>2.7 Solar energy</h2>
+<div class="fig" data-fig="pspv"></div>
+<ul><li><b>PV cell</b>: p–n junction (silicon), photovoltaic effect. One Si cell ≈ 0.5–0.6 V open circuit. Cells in series → module; modules → array.</li>
+<li>Efficiency: mono-crystalline 18–23 %, poly-crystalline 15–18 %, thin film 10–12 %. Output falls with temperature (V<sub>oc</sub> drops) and rises with irradiance (I<sub>sc</sub> ∝ irradiance).</li>
+<li><b>MPPT</b> (maximum power point tracking) DC-DC converter keeps the array at the knee of the I–V curve (perturb &amp; observe, incremental conductance).</li>
+<li>Standard test conditions: 1000 W/m², 25 °C, AM 1.5.</li>
+<li><b>Solar thermal</b>: collectors heat a fluid → steam → turbine. Flat-plate (low temperature, water heating), evacuated tube; <b>concentrating</b> collectors (parabolic trough, dish, central tower / heliostats) for power plants. Molten salt gives storage for night.</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq">FF = V<sub>m</sub>I<sub>m</sub>/(V<sub>oc</sub>I<sub>sc</sub>) (0.7–0.85) &nbsp;; &nbsp; η = V<sub>oc</sub>I<sub>sc</sub>FF / (irradiance × area)</div></div>
+
+<h2>2.8 Wind energy</h2>
+<div class="fig" data-fig="pswind"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>P = ½ ρ A v³ C<sub>p</sub></b> &nbsp; (A = πR², ρ ≈ 1.225 kg/m³)</div><div class="eq">Betz limit: C<sub>p,max</sub> = 16/27 = <mark class="p">0.593</mark> (59.3 %) &nbsp;; &nbsp; tip-speed ratio λ = ωR/v</div></div>
+<ul><li>P ∝ v³ (double wind → 8× power) and ∝ R² (double blade → 4× power). Power rises with height above ground.</li>
+<li>Parts: blades, hub (rotor), nacelle (gearbox, generator, brake), yaw drive (turns rotor into wind), pitch control (limits power above rated speed), anemometer, tower.</li>
+<li>HAWT (horizontal axis, 3 blades, most common) vs VAWT (Darrieus, Savonius — accepts wind from any direction).</li>
+<li>Generators: squirrel-cage induction (fixed speed), <b>DFIG</b> (doubly fed, variable speed), PMSG with full converter. Induction generators need reactive power from the grid.</li></ul>
+
+<h2>2.9 Other sources</h2>
+<table class="t"><tr><th>Source</th><th>Key point</th></tr>
+<tr><td><b>MHD</b> generator</td><td>hot ionised gas (plasma, seeded with K/Cs) flows through a magnetic field → DC emf (Faraday, e = Bvl); <mark>no moving parts</mark>; used as topping cycle; ~50–60 % with steam plant</td></tr>
+<tr><td><b>Fuel cell</b></td><td>H₂ + O₂ → electricity + water directly (no combustion), DC, η 40–60 %; types PEM, phosphoric acid, molten carbonate, solid oxide</td></tr>
+<tr><td>Geothermal</td><td>earth's heat → steam; base load</td></tr>
+<tr><td>Tidal</td><td>head between high and low tide; barrage; predictable but intermittent</td></tr>
+<tr><td>Biomass / biogas</td><td>biogas ≈ 55–65 % methane; gasifier → producer gas</td></tr>
+<tr><td>Ocean thermal (OTEC)</td><td>uses temperature difference (≥ 20 °C) between surface and deep water</td></tr></table>
+
+<h2>2.10 Batteries (storage)</h2>
+<table class="t"><tr><th>Battery</th><th>Cell voltage</th><th>Note</th></tr>
+<tr><td><b>Lead–acid</b></td><td>2.0 V (2.1 V open circuit)</td><td>PbO₂ (+), Pb (−), H₂SO₄; sp. gravity 1.28 charged → ~1.18 discharged; η 75–80 %; cheap, heavy; UPS, vehicles, substations</td></tr>
+<tr><td>Ni–Cd</td><td>1.2 V</td><td>KOH electrolyte, long life, memory effect</td></tr>
+<tr><td>Ni–MH</td><td>1.2 V</td><td>higher capacity than Ni–Cd</td></tr>
+<tr><td><b>Li-ion</b></td><td>3.6–3.7 V</td><td>highest energy density, no memory effect; EVs, phones, grid storage</td></tr></table>
+<p class="rem">Primary cells (non-rechargeable): zinc–carbon (1.5 V), alkaline, lithium. Battery capacity in Ah; energy = Ah × V.</p>
+
+<!-- ============================== CHAPTER 3 ============================== -->
+<section class="chap" data-head="3 · Load Curves, Economics &amp; Tariffs">
+  <div class="cn">3</div><h1>Load Curves, Economics &amp; Tariffs</h1>
+  <p class="lead">How load varies, the factors that describe it, how plant size is chosen, cost of generation, tariffs and the most economical power factor.</p>
+  <div class="fig" data-fig="psload"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Load, load-duration &amp; mass curves</li><li>Load factor &amp; family of factors</li><li>Base &amp; peak load plants</li><li>Cost of generation</li><li>Tariffs</li><li>Power factor improvement</li><li>Most economical power factor</li></ol></div>
+  <p class="wt">★ Often asked: load factor, demand factor, diversity factor, plant capacity factor, utilisation factor, two-part tariff, Q<sub>C</sub> = P(tan φ₁ − tan φ₂), sin φ₂ = y/x.</p>
+</section>
+
+<h2>3.1 Load curves</h2>
+<ul><li><b>Load curve</b>: load (kW) vs time (daily / monthly / yearly). Area under curve = energy; highest point = maximum demand.</li>
+<li><b>Load-duration curve</b>: same loads re-arranged in descending order — area still = energy; shows for how many hours a load is exceeded.</li>
+<li><b>Integrated duration curve</b>: energy below each load level — used to place base and peak plants.</li></ul>
+
+<h2>3.2 The family of factors</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>Load factor</b> = average load / maximum demand (≤ 1) = units generated / (max demand × hours)</div><div class="eq"><b>Demand factor</b> = maximum demand / connected load (≤ 1)</div><div class="eq"><b>Diversity factor</b> = Σ individual maximum demands / maximum demand of the group (≥ 1)</div><div class="eq"><b>Plant capacity factor</b> = actual energy / (plant capacity × hours) = average load / plant capacity</div><div class="eq"><b>Plant use factor</b> = actual energy / (plant capacity × hours actually in operation)</div><div class="eq"><b>Utilisation factor</b> = maximum demand / rated plant capacity</div><div class="eq">Reserve capacity = plant capacity − maximum demand &nbsp;; &nbsp; capacity factor = load factor × utilisation factor</div></div>
+<ul><li>High <mark>load factor</mark> and high <mark>diversity factor</mark> → plant used better → lower cost per unit.</li>
+<li>Diversity is highest for domestic load (people use power at different times), lowest for industrial.</li>
+<li>Coincidence factor = 1/diversity factor. Loss factor = average loss / peak loss (≈ 0.3LF + 0.7LF²).</li></ul>
+<p class="trap"><b>× Trap:</b> demand factor ≤ 1 but diversity factor ≥ 1. Plant capacity factor uses <i>installed capacity</i>, load factor uses <i>maximum demand</i>.</p>
+
+<h2>3.3 Base load &amp; peak load plants</h2>
+<table class="t"><tr><th>Base load (runs all the time)</th><th>Peak load (few hours)</th></tr>
+<tr><td>large thermal (coal), nuclear, run-of-river hydro (in season)</td><td>gas turbine, diesel, <mark>pumped storage</mark>, storage hydro</td></tr>
+<tr><td>low running cost, high capital cost, slow to start</td><td>quick start, low capital, high running cost acceptable</td></tr></table>
+
+<h2>3.4 Cost of generation</h2>
+<ul><li><b>Fixed cost</b>: interest and depreciation on capital, land, building — independent of energy produced (but related to max demand / capacity).</li>
+<li><b>Semi-fixed cost</b>: depends on maximum demand (size of plant, transmission).</li>
+<li><b>Running (operating) cost</b>: fuel, wages, maintenance — proportional to kWh generated.</li>
+<li>Total annual cost = a + b·kW + c·kWh (three-part form). Depreciation: straight-line, sinking-fund, diminishing value.</li></ul>
+
+<h2>3.5 Tariffs</h2>
+<table class="t"><tr><th>Tariff</th><th>Charge</th></tr>
+<tr><td>Simple</td><td>fixed rate per kWh</td></tr>
+<tr><td>Flat rate</td><td>different rates for different kinds of consumers (lighting, power)</td></tr>
+<tr><td>Block rate</td><td>first block at one rate, next block at lower rate (encourages use)</td></tr>
+<tr><td><b>Two-part</b> (Hopkinson)</td><td>Rs a × kW (max demand) + Rs b × kWh</td></tr>
+<tr><td>Maximum demand</td><td>two-part with demand measured by a maximum-demand meter</td></tr>
+<tr><td><b>Power factor</b></td><td>kVA maximum demand tariff, or penalty/bonus for pf below/above a set value</td></tr>
+<tr><td>Three-part</td><td>fixed + kW (or kVA) + kWh</td></tr>
+<tr><td>Time-of-day (ToD)</td><td>higher rate at peak hours, lower at night</td></tr></table>
+
+<h2>3.6 Power factor improvement</h2>
+<ul><li>Causes of low pf: <mark>induction motors on light load</mark>, transformers on no load, arc lamps, welding, discharge lamps.</li>
+<li>Bad effects: larger current for the same kW → bigger kVA rating of generators &amp; transformers, more I²R loss, more voltage drop, poorer regulation, larger conductors.</li>
+<li>Methods: <b>static capacitors</b> (most common; low loss, no moving parts, but life short and damaged by over-voltage), <b>synchronous condenser</b> (over-excited synchronous motor on no load — step-less control, used in large sizes &gt; 5 MVA), <b>phase advancer</b> (for induction motor rotor).</li></ul>
+<div class="fig" data-fig="pspf"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>Q<sub>C</sub> = P (tan φ₁ − tan φ₂)</b> &nbsp;; &nbsp; C (per phase, Δ) = Q<sub>C</sub>/(3 ω V<sub>L</sub>²); C (per phase, Y) = Q<sub>C</sub>/(ω V<sub>L</sub>²)</div><div class="eq">Most economical pf: <b>sin φ₂ = y / x</b> → cos φ₂ = √(1 − (y/x)²)</div><div class="eq">x = annual charge per kVA of max demand; y = annual cost per kVAR of correcting equipment</div></div>
+<p class="rem">The same kVAR bank needs only <b>⅓</b> the capacitance when connected in delta compared with star (it sees √3 times the voltage).</p>
+
+<!-- ============================== CHAPTER 4 ============================== -->
+<section class="chap" data-head="4 · Conductors, Sag &amp; Corona">
+  <div class="cn">4</div><h1>Conductors, Sag &amp; Corona</h1>
+  <p class="lead">What line conductors are made of, how much copper each supply system needs, economic conductor size, the sag-tension calculation and corona.</p>
+  <div class="fig" data-fig="psacsr"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Conductor materials &amp; types</li><li>Supply systems &amp; conductor volume</li><li>Kelvin's law</li><li>Skin &amp; proximity effect</li><li>Sag &amp; tension</li><li>Wind &amp; ice loading</li><li>Corona</li><li>Line supports</li></ol></div>
+  <p class="wt">★ Often asked: ACSR, N = 3n² − 3n + 1, S = wl²/8T, unequal supports, wind &amp; ice, critical disruptive voltage, Peek's law, factors affecting corona, Kelvin's law.</p>
+</section>
+
+<h2>4.1 Conductor materials &amp; types</h2>
+<table class="t"><tr><th>Type</th><th>Feature</th></tr>
+<tr><td>Copper (hard drawn)</td><td>best conductivity, costly, heavy — rarely used for OH lines today</td></tr>
+<tr><td>AAC (all-aluminium)</td><td>light, cheap, low strength → short spans, distribution</td></tr>
+<tr><td><b>AAAC</b> (all-aluminium alloy)</td><td>stronger than AAC, light, corrosion resistant — distribution &amp; some transmission</td></tr>
+<tr><td><b>ACSR</b> (Al conductor steel reinforced)</td><td><mark>most used</mark> for transmission: galvanised steel core for strength + Al strands for current. Longer spans, less sag, fewer towers</td></tr>
+<tr><td>Expanded ACSR</td><td>filler (paper) between layers → larger diameter → less corona (EHV)</td></tr>
+<tr><td>Galvanised steel</td><td>earth (ground) wire, stay wire, very long river spans</td></tr></table>
+<ul><li>Aluminium vs copper: for the same resistance Al needs <b>1.6×</b> the area (≈ 1.26× diameter) but weighs only about <b>half</b>; larger diameter → <mark>less corona</mark>; more wind/ice load; lower melting point.</li>
+<li><b>Stranded</b> conductors: flexible, easy to handle; strands spiralled in opposite directions per layer.</li></ul>
+<div class="box f"><b class="tag">Formula · stranding</b><div class="eq">Total strands N = 3n² − 3n + 1 (n = number of layers incl. the centre one) → 1, 7, 19, 37, 61 …</div><div class="eq">Overall diameter D = (2n − 1) d</div></div>
+
+<h2>4.2 Supply systems — conductor volume</h2>
+<p>Comparison for the same power, distance, losses and the <b>same maximum voltage between conductor and earth</b>. Base = 2-wire DC (= 1).</p>
+<table class="keep t"><tr><th>System</th><th>Volume of conductor</th></tr>
+<tr><td>DC 2-wire mid-point earthed</td><td>0.25</td></tr>
+<tr><td>DC 3-wire (neutral ½ size)</td><td>0.3125</td></tr>
+<tr><td>1-φ 2-wire</td><td>2/cos²φ</td></tr>
+<tr><td>1-φ 2-wire mid-point earthed</td><td>0.5/cos²φ</td></tr>
+<tr><td>2-φ 4-wire</td><td>0.5/cos²φ</td></tr>
+<tr><td><b>3-φ 3-wire</b></td><td><mark>0.5/cos²φ</mark></td></tr>
+<tr><td>3-φ 4-wire (neutral ½)</td><td>0.583/cos²φ</td></tr></table>
+<p class="rem">With max voltage between <b>conductors</b> fixed instead, 3-φ 3-wire needs 1.5/cos²φ and 1-φ 2-wire 2/cos²φ. DC needs least copper but is used only for HVDC because of conversion cost.</p>
+
+<h2>4.3 Kelvin's law (economic size of conductor)</h2>
+<div class="box f"><b class="tag">Formula · Kelvin's law</b><div class="eq">Most economical area: <b>annual cost of energy lost (I²R) = annual interest + depreciation on the part of capital cost that varies with area</b></div><div class="eq">Annual cost = P₁ + P₂ a + P₃/a &nbsp;⇒ minimum when P₂ a = P₃/a</div></div>
+<ul><li>Limitations: hard to estimate energy loss exactly (load varies), ignores voltage regulation, corona and mechanical strength, interest rates change; the result may be too small to be safe.</li>
+<li>Modified Kelvin's law includes the cost of insulators and towers.</li></ul>
+
+<h2>4.4 Skin &amp; proximity effect</h2>
+<ul><li><b>Skin effect</b>: AC crowds towards the surface because the inner filaments link more flux (higher inductance). Effective area falls → <b>R<sub>ac</sub> &gt; R<sub>dc</sub></b> (≈ 1–2 % more at 50 Hz for usual sizes).</li>
+<li>Skin depth δ = √(2/(ωµσ)) = 1/√(πfµσ). Skin effect ↑ with frequency, diameter, permeability, conductivity; less in <mark>stranded</mark> and hollow / ACSR conductors. Absent on DC.</li>
+<li><b>Proximity effect</b>: current in a conductor is pushed to one side by the field of a nearby conductor → more resistance. Important in cables (close spacing), negligible in OH lines.</li></ul>
+
+<h2>4.5 Sag &amp; tension</h2>
+<div class="fig" data-fig="pssag2"></div>
+<div class="box f"><b class="tag">Formula · supports at equal level</b><div class="eq"><b>Sag S = w l² / (8T)</b> &nbsp; (l = span, w = weight per unit length, T = tension at the lowest point)</div><div class="eq">T = breaking (ultimate) strength / factor of safety (usually 2)</div><div class="eq">Conductor length ≈ l + 8S²/(3l) &nbsp;; &nbsp; exact curve: catenary, y = c[cosh(x/c) − 1], c = T/w</div></div>
+<div class="fig" data-fig="pssagu"></div>
+<div class="box f"><b class="tag">Formula · supports at unequal levels (height difference h)</b><div class="eq">x₁ = l/2 − Th/(wl) &nbsp;; &nbsp; x₂ = l/2 + Th/(wl) &nbsp;; &nbsp; x₁ + x₂ = l</div><div class="eq">S₁ = w x₁²/(2T) (from lower support) &nbsp;; &nbsp; S₂ = w x₂²/(2T) (from higher support) &nbsp;; &nbsp; S₂ − S₁ = h</div></div>
+<p class="rem">If x₁ comes out negative, the lowest point lies outside the span (hill slopes). Sag must be enough: too tight → high tension, snaps in winter (contraction); too slack → poor ground clearance, conductors swing together.</p>
+
+<h2>4.6 Wind &amp; ice loading</h2>
+<div class="fig" data-fig="pswindice"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Ice weight w<sub>i</sub> = ρ<sub>ice</sub> × π t (d + t) per metre (t = ice thickness, d = conductor dia)</div><div class="eq">Wind load w<sub>w</sub> = p × (d + 2t) per metre (p = wind pressure per m² of projected area)</div><div class="eq"><b>w<sub>t</sub> = √((w + w<sub>i</sub>)² + w<sub>w</sub>²)</b> &nbsp;; &nbsp; slant sag S = w<sub>t</sub> l²/(8T) &nbsp;; &nbsp; tan θ = w<sub>w</sub>/(w + w<sub>i</sub>)</div><div class="eq">Vertical sag = S cos θ</div></div>
+<p class="rem">Ice loading is not considered in most of India (except hills); wind is. A <b>sag template</b> is used to place towers on the route profile. Stringing chart: sag &amp; tension vs temperature.</p>
+
+<h2>4.7 Corona</h2>
+<ul><li>When the electric field at the conductor surface exceeds the breakdown strength of air (<mark class="p">30 kV/cm peak = 21.2 kV/cm rms</mark> at NTP), the air around ionises: <b>violet glow, hissing sound, ozone smell</b>, power loss, radio interference.</li>
+<li>Glow is uniform on smooth conductors; on AC, more at the positive half; on DC the positive conductor shows uniform glow and the negative one spotty glow.</li></ul>
+<div class="box f"><b class="tag">Formula · Peek</b><div class="eq">Critical disruptive voltage V<sub>c</sub> = m₀ g₀ δ r ln(d/r) kV (phase, rms); g₀ = 21.2 kV/cm rms</div><div class="eq">Visual critical voltage V<sub>v</sub> = m<sub>v</sub> g₀ δ r (1 + 0.3/√(δr)) ln(d/r)</div><div class="eq">Air density factor δ = 3.92 b / (273 + t) (b in cm of Hg, t in °C; δ = 1 at 25 °C, 76 cm)</div><div class="eq">Corona loss P = (242.2/δ)(f + 25) √(r/d) (V − V<sub>c</sub>)² × 10⁻⁵ kW/km/phase</div></div>
+<ul><li>Irregularity factor m₀: 1 (polished), 0.98–0.93 (rough), <b>0.87–0.80 (stranded)</b>.</li>
+<li>Factors: <mark>supply voltage</mark> (main), conductor size (larger r → less corona), spacing (larger d → less), surface condition, air density (hills = low δ → more corona), weather (rain, fog increase loss many times), frequency.</li>
+<li>Remedies: larger diameter (ACSR, hollow, expanded ACSR), <b>bundled conductors</b>, larger spacing, smooth surfaces, corona rings on fittings.</li>
+<li><b>Advantages</b>: air becomes conducting → effective diameter rises → less stress; corona <b>damps travelling surges</b> (acts as safety valve). <b>Disadvantages</b>: power loss, ozone corrodes conductors, radio &amp; telephone interference, non-sinusoidal (3rd harmonic) current.</li></ul>
+<p class="trap"><b>× Trap:</b> corona ∝ (V − V<sub>c</sub>)² and is far worse in <b>foul weather</b> and at <b>high altitude</b>. It is less on DC than on AC for the same peak voltage.</p>
+
+<h2>4.8 Line supports</h2>
+<ul><li>Wooden poles (cheap, short life, &lt; 11 kV rural), RCC / PCC poles (up to 33 kV), steel tubular / rail poles (distribution), <b>steel lattice towers</b> (transmission, 66 kV and above — strong, long spans, long life).</li>
+<li>Tower types: suspension (tangent), tension / angle, dead-end, transposition and river-crossing towers. Earth wire at the top gives lightning shielding (shielding angle ≈ 30°).</li></ul>
+
+<!-- ============================== CHAPTER 5 ============================== -->
+<section class="chap" data-head="5 · Line Parameters: R, L, C">
+  <div class="cn">5</div><h1>Line Parameters: R, L, C</h1>
+  <p class="lead">Resistance, inductance and capacitance of lines — flux linkages, GMD and GMR, transposition, bundled conductors, double circuits and the effect of earth.</p>
+  <div class="fig" data-fig="psflux"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Resistance</li><li>Inductance of one conductor</li><li>Single-phase line</li><li>GMD &amp; GMR</li><li>Three-phase lines &amp; transposition</li><li>Bundled conductors</li><li>Double circuit</li><li>Capacitance</li><li>Effect of earth</li><li>Interference with telephone lines</li></ol></div>
+  <p class="wt">★ Often asked: r′ = 0.7788r, L = 2×10⁻⁷ ln(D/r′), C = 2πε/ln(D/r), loop inductance, GMD of flat spacing 1.26D, C<sub>n</sub> = 2C<sub>ab</sub>, effect of bundling, effect of earth on C.</p>
+</section>
+
+<h2>5.1 Resistance</h2>
+<ul><li>R<sub>dc</sub> = ρl/A; R<sub>t</sub> = R₀(1 + α₀t). Stranded conductor length is ~1–2 % more than the line (spiralling) → slightly more R.</li>
+<li>R<sub>ac</sub> &gt; R<sub>dc</sub> (skin + proximity effect). Resistance does <mark>not</mark> depend on spacing or arrangement.</li></ul>
+
+<h2>5.2 Inductance — the building blocks</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Internal inductance L<sub>int</sub> = µ₀µ<sub>r</sub>/8π = ½ × 10⁻⁷ H/m (µ<sub>r</sub> = 1), <mark>independent of radius</mark></div><div class="eq">External (r to D): L<sub>ext</sub> = 2×10⁻⁷ ln(D/r) H/m</div><div class="eq">Total: <b>L = 2×10⁻⁷ ln(D/r′) H/m</b>, r′ = r e<sup>−1/4</sup> = <mark class="p">0.7788 r</mark> (GMR of a solid round conductor)</div></div>
+<div class="box f"><b class="tag">Formula · single-phase 2-wire line</b><div class="eq">Per conductor L = 2×10⁻⁷ ln(D/r′) H/m = 0.2 ln(D/r′) mH/km</div><div class="eq"><b>Loop inductance = 4×10⁻⁷ ln(D/r′) H/m</b> (= 2 × per-conductor) = 0.4 ln(D/r′) mH/km</div></div>
+<p class="rem">With steel / magnetic conductor: L = 10⁻⁷(µ<sub>r</sub>/2 + 2 ln(D/r)) H/m per conductor — internal part grows with µ<sub>r</sub>.</p>
+
+<h2>5.3 GMD and GMR</h2>
+<ul><li><b>GMR (self-GMD)</b> D<sub>s</sub> of a group: n²-th root of all n² distances within the group (each strand's own distance = r′). Used only for <b>inductance</b>.</li>
+<li><b>GMD (mutual GMD)</b> D<sub>m</sub>: mn-th root of all distances from strands of one group to strands of the other. Used for both L and C.</li></ul>
+<div class="box f"><b class="tag">Formula · standard results</b><div class="eq">Solid round: GMR = 0.7788 r &nbsp;;&nbsp; 7-strand (strand radius r): GMR = 2.177 r &nbsp;;&nbsp; 19-strand: 3.79 r</div><div class="eq">Composite line: L = 2×10⁻⁷ ln(D<sub>m</sub>/D<sub>s</sub>) H/m per conductor group</div><div class="eq">For capacitance use the actual radius r (not r′); for bundles use √(rd) etc.</div></div>
+<div class="fig" data-fig="psgmd"></div>
+
+<h2>5.4 Three-phase lines</h2>
+<div class="box f"><b class="tag">Formula · inductance per phase</b><div class="eq">Symmetrical (equilateral) spacing: <b>L = 2×10⁻⁷ ln(D/r′) H/m/phase</b></div><div class="eq">Unsymmetrical, transposed: L = 2×10⁻⁷ ln(D<sub>eq</sub>/r′), <b>D<sub>eq</sub> = ∛(D<sub>ab</sub>D<sub>bc</sub>D<sub>ca</sub>)</b></div><div class="eq">Flat horizontal / vertical (D, D, 2D): D<sub>eq</sub> = ∛2 D = <mark class="p">1.26 D</mark></div></div>
+<div class="fig" data-fig="pstranspose"></div>
+<ul><li>Unsymmetrical untransposed line: each phase has a different (even complex) inductance → <b>unbalanced</b> voltage drops even with balanced current.</li>
+<li><b>Transposition</b>: each conductor occupies every position for one-third of the length (transposition towers). Result: equal average inductance &amp; capacitance per phase, balanced receiving voltages and much less <mark>interference with nearby telephone lines</mark>.</li></ul>
+
+<h2>5.5 Bundled conductors</h2>
+<div class="fig" data-fig="psbundle"></div>
+<div class="box f"><b class="tag">Formula · bundle GMR (spacing d between sub-conductors)</b><div class="eq">2 sub-conductors: D<sub>s</sub><sup>b</sup> = √(r′ d) &nbsp;;&nbsp; 3 (triangle): ∛(r′ d²) &nbsp;;&nbsp; 4 (square): 1.09 ⁴√(r′ d³)</div><div class="eq">For capacitance replace r′ by r: √(r d), ∛(r d²), 1.09 ⁴√(r d³)</div></div>
+<ul><li>Used at 220 kV and above (400 kV twin/quad, 765 kV quad/hexa). Effects: GMR ↑ → <mark>L ↓, X ↓, C ↑</mark>, surface stress ↓ → <b>corona ↓</b>, radio interference ↓, surge impedance ↓ → <b>SIL ↑</b>, P<sub>max</sub> ↑ (stability), voltage drop ↓.</li>
+<li>Drawbacks: more charging current, higher short-circuit level, more wind &amp; ice load, spacers needed.</li></ul>
+
+<h2>5.6 Double-circuit line</h2>
+<ul><li>Two 3-φ circuits on one tower; each phase has two parallel conductors (a–a′). Placing conductors of the <mark>same phase diagonally opposite</mark> gives the largest self-GMD and smallest inductance.</li>
+<li>Hexagonal spacing (side D): L = 10⁻⁷ ln(√3 D/2r′) H/m per phase (the two parallel conductors share the current, so L is roughly half that of one circuit).</li>
+<li>General: L = 2×10⁻⁷ ln(GMD/GMR) with GMD and GMR computed over the transposition cycle.</li></ul>
+
+<h2>5.7 Capacitance</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Single-phase: <b>C<sub>ab</sub> = πε₀ / ln(D/r) F/m</b> (line to line) &nbsp;;&nbsp; C<sub>n</sub> = 2πε₀/ln(D/r) = <mark>2C<sub>ab</sub></mark> (line to neutral)</div><div class="eq">Three-phase (to neutral): <b>C<sub>n</sub> = 2πε₀ / ln(D<sub>eq</sub>/r) F/m</b> = 0.0242/log₁₀(D<sub>eq</sub>/r) µF/km</div><div class="eq">Charging current per phase I<sub>C</sub> = V<sub>ph</sub> ωC<sub>n</sub> &nbsp;;&nbsp; charging MVAR = V<sub>L</sub>² ωC<sub>n</sub> (3-φ)</div><div class="eq">ε₀ = 8.854 × 10⁻¹² F/m; 2πε₀ ≈ 1/(18 × 10⁹)</div></div>
+<ul><li>Capacitance uses the <b>outer radius r</b> (charge sits on the surface); inductance uses r′.</li>
+<li>Capacitance ∝ length; L ∝ length; series X ∝ length, shunt X<sub>C</sub> ∝ 1/length. Both C and L of OH lines vary only logarithmically with spacing.</li>
+<li>For a 3-φ symmetrical line, capacitance to neutral C<sub>n</sub> = 3 × the capacitance between two conductors (Δ → Y conversion).</li></ul>
+<div class="box star"><b class="tag">★ Frequently asked · LC product</b><div class="eq">For a lossless OH line: L × C = µ₀ε₀ ⇒ v = 1/√(LC) ≈ 3 × 10⁵ km/s (speed of light)</div><div class="eq">Increase spacing → L ↑, C ↓ ; increase radius → L ↓, C ↑</div></div>
+
+<h2>5.8 Effect of earth on capacitance</h2>
+<ul><li>Earth is an equipotential plane → replace by <b>image conductors</b> at the same depth below ground with opposite charge.</li>
+<li>Single-phase with height h: C<sub>ab</sub> = πε₀ / ln[(D/r) / √(1 + D²/4h²)] → <mark>earth increases capacitance</mark> slightly. Effect negligible when h ≫ D. Earth has no effect on inductance (OH lines).</li></ul>
+<table class="t"><tr><th>Change</th><th>R</th><th>L, X<sub>L</sub></th><th>C</th><th>X<sub>C</sub></th></tr>
+<tr><td>Length ↑</td><td>↑</td><td>↑</td><td>↑</td><td>↓</td></tr>
+<tr><td>Spacing ↑</td><td>—</td><td>↑</td><td>↓</td><td>↑</td></tr>
+<tr><td>Radius ↑ / bundling</td><td>↓</td><td>↓</td><td>↑</td><td>↓</td></tr>
+<tr><td>Considering earth</td><td>—</td><td>—</td><td>↑</td><td>↓</td></tr></table>
+
+<h2>5.9 Interference with communication lines</h2>
+<ul><li>Telephone lines running parallel to power lines pick up voltage by <b>electromagnetic</b> induction (from currents, worse for unbalanced/earth currents and harmonics) and <b>electrostatic</b> induction (from voltages).</li>
+<li>Remedies: transposition of power and telephone lines, larger separation, screened cables, avoid long parallel runs, reduce 3rd-harmonic and earth currents.</li></ul>
+
+<!-- ============================== CHAPTER 6 ============================== -->
+<section class="chap" data-head="6 · Performance of Transmission Lines">
+  <div class="cn">6</div><h1>Performance of Transmission Lines</h1>
+  <p class="lead">Short, medium and long lines; ABCD constants; regulation &amp; efficiency; Ferranti effect; surge impedance loading; power transfer and the power circle.</p>
+  <div class="fig" data-fig="psshort"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Classification</li><li>ABCD constants</li><li>Short line</li><li>Medium line: π &amp; T</li><li>Long line</li><li>Ferranti effect</li><li>Surge impedance &amp; SIL</li><li>Power flow equations</li><li>Maximum power &amp; circle diagrams</li></ol></div>
+  <p class="wt">★ Often asked: AD − BC = 1, A = D symmetric, regulation = (V<sub>S</sub>/A − V<sub>R</sub>)/V<sub>R</sub>, zero &amp; max regulation pf, Ferranti, Z<sub>C</sub> = √(L/C), SIL = V²/Z<sub>C</sub>, P = V<sub>S</sub>V<sub>R</sub> sin δ/X.</p>
+</section>
+
+<h2>6.1 Classification</h2>
+<table class="keep t"><tr><th>Line</th><th>Length (50 Hz)</th><th>Voltage (rough)</th><th>Capacitance</th><th>Model</th></tr>
+<tr><td>Short</td><td>&lt; 80 km</td><td>&lt; 20 kV</td><td>neglected</td><td>series Z</td></tr>
+<tr><td>Medium</td><td>80 – 250 km</td><td>20 – 100 kV</td><td>lumped</td><td>nominal π / T</td></tr>
+<tr><td>Long</td><td>&gt; 250 km</td><td>&gt; 100 kV</td><td>distributed</td><td>exact / equivalent π</td></tr></table>
+<p class="rem">Some books put the long-line limit at 160 km. Electrical length matters, not just km: at high frequency even a short line is "long". Loading limits: short line → thermal; medium → voltage drop; long → stability.</p>
+
+<h2>6.2 ABCD (transmission) constants</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">V<sub>S</sub> = A V<sub>R</sub> + B I<sub>R</sub> &nbsp;;&nbsp; I<sub>S</sub> = C V<sub>R</sub> + D I<sub>R</sub></div><div class="eq">A = V<sub>S</sub>/V<sub>R</sub> (I<sub>R</sub> = 0, no unit) &nbsp;;&nbsp; B = V<sub>S</sub>/I<sub>R</sub> (V<sub>R</sub> = 0, Ω) &nbsp;;&nbsp; C = I<sub>S</sub>/V<sub>R</sub> (℧) &nbsp;;&nbsp; D = I<sub>S</sub>/I<sub>R</sub></div><div class="eq">Reciprocal (all passive lines): <b>AD − BC = 1</b> &nbsp;;&nbsp; symmetrical: <b>A = D</b></div><div class="eq">No-load receiving voltage V<sub>R0</sub> = V<sub>S</sub>/|A|</div></div>
+<ul><li>Cascade: [ABCD]<sub>total</sub> = [ABCD]₁ × [ABCD]₂ (order matters). Series Z alone: [1 Z; 0 1]. Shunt Y alone: [1 0; Y 1].</li>
+<li>Two networks in parallel (identical): A and D unchanged, B → B/2, C → 2C.</li>
+<li>Z<sub>OC</sub> (from sending end, receiving open) = A/C; Z<sub>SC</sub> = B/D; characteristic Z<sub>C</sub> = √(Z<sub>OC</sub>Z<sub>SC</sub>) = √(B/C) for symmetric lines.</li>
+<li>Typical: |A| = |D| slightly less than 1 (angle few °), B ≈ line Z (angle 60–90°), C ≈ line Y (angle ≈ 90°).</li></ul>
+
+<h2>6.3 Short line</h2>
+<div class="fig" data-fig="psphasor"></div>
+<div class="box f"><b class="tag">Formula · A = D = 1, B = Z, C = 0</b><div class="eq">V<sub>S</sub> = V<sub>R</sub> + I(R + jX) &nbsp;; &nbsp; V<sub>S</sub> ≈ V<sub>R</sub> + I(R cos φ<sub>R</sub> ± X sin φ<sub>R</sub>) (+ lagging, − leading)</div><div class="eq"><b>Regulation (pu) ≈ R<sub>pu</sub> cos φ<sub>R</sub> ± X<sub>pu</sub> sin φ<sub>R</sub></b> &nbsp;;&nbsp; % reg = (V<sub>S</sub> − V<sub>R</sub>)/V<sub>R</sub> × 100</div><div class="eq">General: % reg = (V<sub>S</sub>/|A| − V<sub>R</sub>)/V<sub>R</sub> × 100 &nbsp;;&nbsp; η = P<sub>R</sub>/(P<sub>R</sub> + 3I²R)</div></div>
+<table class="t"><tr><th>Load pf</th><th>Regulation</th></tr>
+<tr><td>Lagging</td><td>always positive, &gt; R<sub>pu</sub>; <mark>maximum = Z<sub>pu</sub> when load angle φ<sub>R</sub> = line impedance angle θ</mark> (tan φ = X/R)</td></tr>
+<tr><td>Unity</td><td>≈ R<sub>pu</sub></td></tr>
+<tr><td>Leading</td><td>can be <b>zero</b> (when tan φ<sub>R</sub> = R/X, i.e. φ<sub>R</sub> = 90° − θ) or <b>negative</b> (V<sub>R</sub> &gt; V<sub>S</sub>)</td></tr>
+<tr><td>Fraction x of full load</td><td>regulation = x × full-load regulation</td></tr></table>
+<p class="rem">Sending-end pf: if line X/R &gt; load X/R then cos φ<sub>S</sub> &lt; cos φ<sub>R</sub> (line adds more reactive power than active).</p>
+
+<h2>6.4 Medium line</h2>
+<div class="fig" data-fig="pspi"></div>
+<div class="fig" data-fig="psT"></div>
+<table class="keep t"><tr><th>Model</th><th>A</th><th>B</th><th>C</th><th>D</th></tr>
+<tr><td>Nominal π</td><td>1 + YZ/2</td><td>Z</td><td>Y(1 + YZ/4)</td><td>1 + YZ/2</td></tr>
+<tr><td>Nominal T</td><td>1 + YZ/2</td><td>Z(1 + YZ/4)</td><td>Y</td><td>1 + YZ/2</td></tr>
+<tr><td>End-condenser (C at load end)</td><td>1 + YZ</td><td>Z</td><td>Y</td><td>1</td></tr>
+<tr><td>End-condenser (C at sending end)</td><td>1</td><td>Z</td><td>Y</td><td>1 + YZ</td></tr></table>
+<ul><li>Nominal π: half the capacitance at each end; most used (load-flow programs). Nominal T: all capacitance at the middle (one extra node).</li>
+<li>End-condenser methods are crude: C at load end over-estimates drop; C at sending end does not show the Ferranti effect at all (A = 1).</li></ul>
+
+<h2>6.5 Long line (distributed parameters)</h2>
+<div class="fig" data-fig="pslong"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq">γ = √(zy) = α + jβ (α attenuation Np/km, β phase rad/km) &nbsp;;&nbsp; <b>Z<sub>C</sub> = √(z/y)</b></div><div class="eq"><b>A = D = cosh γl &nbsp;;&nbsp; B = Z<sub>C</sub> sinh γl &nbsp;;&nbsp; C = sinh γl / Z<sub>C</sub></b></div><div class="eq">Lossless: γ = jβ, β = ω√(LC) → A = cos βl, B = jZ<sub>C</sub> sin βl, C = j sin βl / Z<sub>C</sub></div><div class="eq">Series expansion: A ≈ 1 + YZ/2, B ≈ Z(1 + YZ/6), C ≈ Y(1 + YZ/6)</div><div class="eq">Equivalent π: Z′ = Z (sinh γl)/γl &nbsp;;&nbsp; Y′/2 = (Y/2)(tanh(γl/2))/(γl/2)</div></div>
+<ul><li>Wavelength λ = 2π/β = v/f ≈ <mark class="p">6000 km at 50 Hz</mark> (5000 km at 60 Hz). A quarter-wave (1500 km) open line would have infinite no-load voltage rise.</li>
+<li>V and I along the line are the sum of an incident and a reflected wave.</li></ul>
+
+<h2>6.6 Ferranti effect</h2>
+<div class="fig" data-fig="psferranti"></div>
+<ul><li>On no load or light load, the receiving-end voltage of a long/medium line is <mark>higher than the sending-end voltage</mark>.</li>
+<li>Cause: the line's charging current (leading) flows through the series inductance → drop I<sub>C</sub>X is in phase-opposition to V<sub>R</sub>, so V<sub>S</sub> &lt; V<sub>R</sub>.</li>
+<li>Rise ∝ l² : V<sub>R</sub> − V<sub>S</sub> ≈ (ω²LC l²/2) V<sub>S</sub>; V<sub>R0</sub> = V<sub>S</sub>/cos βl for a lossless line.</li>
+<li>Cure: <b>shunt reactors</b> at line ends (switched in at light load), synchronous condensers absorbing VAR, SVC.</li></ul>
+<p class="trap"><b>× Trap:</b> Ferranti effect occurs only with significant capacitance (medium &amp; long lines, cables) — never in the short-line model; it appears in nominal π, T and receiving-end-condenser models, not in sending-end-condenser model.</p>
+
+<h2>6.7 Surge impedance &amp; SIL</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Surge (natural) impedance Z<sub>C</sub> = √(L/C) — purely resistive for a lossless line, independent of length</div><div class="eq"><b>SIL = V<sub>L</sub>² / Z<sub>C</sub></b> (MW, with V in kV line-line)</div></div>
+<div class="fig" data-fig="pssil"></div>
+<ul><li>Typical Z<sub>C</sub>: OH line <mark class="p">≈ 400 Ω</mark> (300–500), bundled 400 kV ≈ 250–300 Ω, cable <mark class="p">≈ 40–60 Ω</mark>.</li>
+<li>Approx. SIL: 132 kV ≈ 50 MW, 220 kV ≈ 120–130 MW, 400 kV ≈ 500–600 MW, 765 kV ≈ 2200 MW.</li>
+<li>At SIL: reactive power generated by C = reactive absorbed by L (½CV² = ½LI²), flat voltage profile, |V<sub>R</sub>| = |V<sub>S</sub>|, no net VAR at either end, voltage &amp; current in phase all along.</li></ul>
+<table class="t"><tr><th>Loading</th><th>Line behaves as</th><th>Voltage at far end</th><th>Fix</th></tr>
+<tr><td>&lt; SIL (light)</td><td><mark>source</mark> of VAR (capacitive)</td><td>rises (Ferranti)</td><td>shunt reactor</td></tr>
+<tr><td>= SIL</td><td>neither</td><td>flat</td><td>—</td></tr>
+<tr><td>&gt; SIL (heavy)</td><td><mark>sink</mark> of VAR (inductive)</td><td>falls</td><td>shunt capacitor / series capacitor</td></tr></table>
+<p class="rem">To raise SIL: reduce Z<sub>C</sub> (bundling, series capacitors, shunt capacitors) or raise voltage. Shunt reactors <b>reduce</b> SIL. OH lines normally run above SIL; cables run far below SIL.</p>
+
+<h2>6.8 Power flow through a line</h2>
+<div class="box f"><b class="tag">Formula · lossless short line (R = 0), V<sub>S</sub>∠δ, V<sub>R</sub>∠0</b><div class="eq"><b>P = V<sub>S</sub>V<sub>R</sub> sin δ / X</b> &nbsp;;&nbsp; Q<sub>R</sub> = V<sub>R</sub>(V<sub>S</sub> cos δ − V<sub>R</sub>)/X</div><div class="eq">P<sub>max</sub> = V<sub>S</sub>V<sub>R</sub>/X at δ = 90° (steady-state stability limit)</div></div>
+<div class="box f"><b class="tag">Formula · general (ABCD, A = |A|∠α, B = |B|∠β)</b><div class="eq">P<sub>R</sub> = (|V<sub>S</sub>||V<sub>R</sub>|/|B|) cos(β − δ) − (|A||V<sub>R</sub>|²/|B|) cos(β − α)</div><div class="eq">Q<sub>R</sub> = (|V<sub>S</sub>||V<sub>R</sub>|/|B|) sin(β − δ) − (|A||V<sub>R</sub>|²/|B|) sin(β − α)</div><div class="eq">P<sub>R,max</sub> at δ = β; with Z = R + jX: P<sub>R,max</sub> = V<sub>S</sub>V<sub>R</sub>/Z − V<sub>R</sub>²R/Z²</div></div>
+<div class="fig" data-fig="pspangle"></div>
+<ul><li><b>Real power</b> flows from the <mark>leading</mark> voltage angle to the lagging one (needs δ); <b>reactive power</b> flows from the <mark>higher voltage magnitude</mark> to the lower (needs |V| difference). P–δ and Q–V are "decoupled".</li>
+<li>At P<sub>R,max</sub> the receiving end must <b>supply</b> reactive power (Q<sub>R</sub> negative) → needs leading-pf load / local compensation.</li>
+<li>Power transmitted ∝ V² → raising voltage is the strongest way to raise capability; series capacitors reduce X.</li>
+<li>With resistance, P<sub>R</sub> is maximum when X = √3 R (for fixed R, V<sub>S</sub> = V<sub>R</sub>).</li>
+<li><b>Power circle diagrams</b>: receiving-end circle centre at (−|A|V<sub>R</sub>²/|B|) ∠(β − α), radius V<sub>S</sub>V<sub>R</sub>/|B|. Used to read the compensation needed for a given load.</li></ul>
+
+<!-- ============================== CHAPTER 7 ============================== -->
+<section class="chap" data-head="7 · Travelling Waves &amp; Transients">
+  <div class="cn">7</div><h1>Travelling Waves &amp; Transients</h1>
+  <p class="lead">Why surges travel along lines, their velocity, reflection and refraction at junctions, open and short ends, capacitive and inductive terminations, and the Bewley lattice diagram.</p>
+  <div class="fig" data-fig="pswave"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Why waves</li><li>Velocity &amp; surge impedance</li><li>Reflection &amp; refraction</li><li>Special terminations</li><li>Forked (T) junction</li><li>L and C terminations</li><li>Bewley lattice</li><li>Sources of over-voltage</li></ol></div>
+  <p class="wt">★ Often asked: v = 1/√(LC), ρ = (Z₂ − Z₁)/(Z₂ + Z₁), τ = 2Z₂/(Z₂ + Z₁), open end V doubles, short end I doubles, matched line no reflection, cable–OH junction.</p>
+</section>
+
+<h2>7.1 Why waves?</h2>
+<p>A line is a chain of series L and shunt C. When a switch closes or lightning strikes, each C must charge through the L before it — voltage and current build up section by section and appear to <b>travel</b> along the line as waves.</p>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>v = 1/√(LC)</b> ≈ 3 × 10⁸ m/s for OH lines; cable: v = 3 × 10⁸/√ε<sub>r</sub> (≈ 1.5–2 × 10⁸ m/s)</div><div class="eq"><b>V/I = Z<sub>C</sub> = √(L/C)</b> for a wave travelling one way; Z<sub>C</sub>: OH ≈ 400 Ω, double circuit ≈ 250 Ω, cable ≈ 40 Ω</div></div>
+<p class="rem">For a wave moving backwards (reflected), V<sub>r</sub>/I<sub>r</sub> = −Z<sub>C</sub>. Surge impedance is a "resistance" that absorbs no power — energy just moves on.</p>
+
+<h2>7.2 Reflection &amp; refraction at a junction</h2>
+<div class="box f"><b class="tag">Formula · wave on Z₁ meets Z₂</b><div class="eq">Reflection coefficient (voltage) <b>ρ = (Z₂ − Z₁)/(Z₂ + Z₁)</b> &nbsp;;&nbsp; current: −ρ</div><div class="eq">Transmission coefficient (voltage) <b>τ = 2Z₂/(Z₂ + Z₁) = 1 + ρ</b> &nbsp;;&nbsp; current: 2Z₁/(Z₁ + Z₂)</div><div class="eq">V<sub>t</sub> = V<sub>i</sub> + V<sub>r</sub> &nbsp;;&nbsp; I<sub>t</sub> = I<sub>i</sub> + I<sub>r</sub></div></div>
+<table class="keep t"><tr><th>Termination</th><th>ρ (voltage)</th><th>Voltage at end</th><th>Current at end</th></tr>
+<tr><td><b>Open circuit</b> (Z₂ = ∞)</td><td>+1</td><td><mark>2V<sub>i</sub> (doubles)</mark></td><td>0</td></tr>
+<tr><td><b>Short circuit</b> (Z₂ = 0)</td><td>−1</td><td>0</td><td><mark>2I<sub>i</sub> (doubles)</mark></td></tr>
+<tr><td>Matched (Z₂ = Z<sub>C</sub>)</td><td>0</td><td>V<sub>i</sub> — <b>no reflection</b> (line looks infinite)</td><td>I<sub>i</sub></td></tr>
+<tr><td>Z₂ &gt; Z₁ (cable → OH)</td><td>positive</td><td>voltage rises</td><td>falls</td></tr>
+<tr><td>Z₂ &lt; Z₁ (OH → cable)</td><td>negative</td><td>voltage <b>falls</b> (cable protects)</td><td>rises</td></tr></table>
+<p class="tip"><b>Exam tip:</b> a short cable between an OH line and a transformer reduces the surge voltage and its steepness reaching the transformer.</p>
+
+<h2>7.3 Forked line (T-junction)</h2>
+<div class="box f"><b class="tag">Formula · line Z₁ splits into Z₂ and Z₃ in parallel</b><div class="eq">Use Z<sub>eq</sub> = Z₂Z₃/(Z₂ + Z₃): V<sub>t</sub> = 2V<sub>i</sub> × (1/Z₁) / (1/Z₁ + 1/Z₂ + 1/Z₃)</div><div class="eq">I<sub>t2</sub> = V<sub>t</sub>/Z₂ &nbsp;;&nbsp; I<sub>t3</sub> = V<sub>t</sub>/Z₃</div></div>
+
+<h2>7.4 Capacitor or inductor at the end</h2>
+<ul><li><b>Capacitor termination</b>: at t = 0 the capacitor is a short (V = 0), finally an open (V → 2V<sub>i</sub>): v<sub>C</sub> = 2V<sub>i</sub>(1 − e<sup>−t/(Z<sub>C</sub>C)</sup>). A shunt capacitor <mark>slopes off the wave front</mark> (surge protection of machines).</li>
+<li><b>Inductor termination</b>: at t = 0 the inductor is open (V = 2V<sub>i</sub>), finally a short: v<sub>L</sub> = 2V<sub>i</sub> e<sup>−Z<sub>C</sub>t/L</sup>.</li>
+<li>Series inductor in a line (choke) also reduces the steepness of the transmitted wave.</li></ul>
+
+<h2>7.5 Bewley lattice diagram</h2>
+<ul><li>Distance on the horizontal axis, time downward; zig-zag lines show every reflection with its coefficient. Lets you read the voltage at any point and time.</li>
+<li>Source with internal resistance R<sub>g</sub>, line Z<sub>C</sub>, load R<sub>L</sub>: ρ<sub>L</sub> = (R<sub>L</sub> − Z<sub>C</sub>)/(R<sub>L</sub> + Z<sub>C</sub>), ρ<sub>g</sub> = (R<sub>g</sub> − Z<sub>C</sub>)/(R<sub>g</sub> + Z<sub>C</sub>); first wave V⁺ = V Z<sub>C</sub>/(R<sub>g</sub> + Z<sub>C</sub>); final load voltage = V R<sub>L</sub>/(R<sub>g</sub> + R<sub>L</sub>).</li></ul>
+
+<h2>7.6 Sources of over-voltage</h2>
+<ul><li><b>External</b>: direct and induced lightning strokes (highest magnitude, very steep, µs). Standard lightning impulse <mark class="p">1.2/50 µs</mark>.</li>
+<li><b>Internal</b>: switching (energising, de-energising, capacitor &amp; reactor switching, current chopping, restriking), faults, arcing ground, resonance, Ferranti rise, load rejection. Standard switching impulse <mark class="p">250/2500 µs</mark>.</li>
+<li>Up to about 300 kV, lightning decides the insulation level; above ~300–400 kV (EHV) <b>switching surges</b> decide it.</li>
+<li><b>Arcing ground</b>: intermittent arc in an isolated-neutral system, can build up to 5–6 times phase voltage → cured by earthing the neutral (Petersen coil).</li></ul>
+
+<!-- ============================== CHAPTER 8 ============================== -->
+<section class="chap" data-head="8 · Voltage &amp; Reactive Power Control">
+  <div class="cn">8</div><h1>Voltage &amp; Reactive Power Control</h1>
+  <p class="lead">Voltage depends on reactive power. Who makes VARs and who eats them, and the tools that inject or absorb them: capacitors, reactors, synchronous condensers, tap changers, boosters and SVCs.</p>
+  <div class="fig" data-fig="psvcurve"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>V – Q relation</li><li>Sources &amp; sinks of VAR</li><li>Excitation control</li><li>Shunt capacitors</li><li>Shunt reactors</li><li>Series capacitors</li><li>Synchronous condenser &amp; phase modifier</li><li>Tap-changing transformers</li><li>Booster &amp; regulating transformers</li><li>SVC &amp; comparison</li></ol></div>
+  <p class="wt">★ Often asked: ΔV ≈ XQ/V, over-excited synchronous motor = capacitor, shunt C vs series C, OLTC, booster, sub-synchronous resonance with series C.</p>
+</section>
+
+<h2>8.1 Voltage depends on Q</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">V<sub>R</sub> ≈ V<sub>S</sub> − (RP + XQ)/V<sub>S</sub> ≈ V<sub>S</sub> − XQ/V<sub>S</sub> (X ≫ R)</div><div class="eq">ΔV ≈ X ΔQ / V &nbsp;;&nbsp; Q needed to raise voltage by ΔV: ΔQ ≈ V ΔV / X</div></div>
+<ul><li>Inject Q at a bus → its voltage rises; absorb Q → voltage falls. P mainly moves angle δ (frequency), Q mainly moves |V|.</li>
+<li>Reactive power cannot be transmitted far efficiently — it must be produced near where it is used.</li></ul>
+<table class="t"><tr><th>Element</th><th>Sink (absorbs Q)</th><th>Source (gives Q)</th></tr>
+<tr><td>Synchronous generator</td><td>under-excited (leading pf)</td><td>over-excited (lagging pf)</td></tr>
+<tr><td>Synchronous motor</td><td>under-excited (lagging pf)</td><td><mark>over-excited (leading pf)</mark></td></tr>
+<tr><td>Line</td><td>loaded above SIL</td><td>loaded below SIL</td></tr>
+<tr><td>Transformer, induction motor &amp; generator, reactor</td><td>always</td><td>never</td></tr>
+<tr><td>Capacitor, cable</td><td>never</td><td>always</td></tr></table>
+
+<h2>8.2 Methods of voltage control</h2>
+<ul><li><b>At the generator</b>: automatic voltage regulator (AVR) controls field excitation — fine for isolated systems; in a large grid one generator cannot fix far-away bus voltages.</li>
+<li><b>In the network</b>: inject/absorb Q (shunt C/L, synchronous condenser, SVC/STATCOM), change line reactance (series C), change transformer ratio (tap changer, booster, regulating transformer).</li></ul>
+
+<h2>8.3 Shunt capacitors &amp; reactors</h2>
+<ul><li><b>Shunt capacitor</b>: supplies lagging VAR to a lagging load → reduces line current, raises voltage uniformly, improves pf, cuts I²R loss, releases kVA capacity. Switched in steps; cheap; output ∝ V² (falls just when needed most at low voltage).</li>
+<li><b>Shunt reactor</b>: absorbs VAR at light load → stops voltage rise (Ferranti) on long EHV lines and cables; switched in at night, out at peak.</li>
+<li>Rise due to shunt C (Q<sub>C</sub>) at a bus: ΔV ≈ X Q<sub>C</sub> / V.</li></ul>
+
+<h2>8.4 Series capacitors</h2>
+<div class="fig" data-fig="psseries"></div>
+<ul><li>Cancel part of the line reactance: X<sub>net</sub> = X<sub>L</sub> − X<sub>C</sub>. <b>Degree of compensation</b> k = X<sub>C</sub>/X<sub>L</sub> (usually 25–70 %).</li>
+<li>Voltage rise IX<sub>C</sub> sin φ is <mark>self-regulating</mark> — automatically larger at heavy load. Improves P<sub>max</sub> and <b>stability</b>, load sharing on parallel lines, reduces drop at lagging pf.</li>
+<li>Problems: very high voltage across it during faults (protected by spark gap / MOV and bypass breaker), <b>sub-synchronous resonance</b> with turbo-generator shafts, ferro-resonance; not effective at high pf.</li></ul>
+<table class="t"><tr><th>Shunt capacitor</th><th>Series capacitor</th></tr>
+<tr><td>changes the current (supplies Q)</td><td>changes the line reactance</td></tr>
+<tr><td>uniform rise; output ∝ V²</td><td>rise ∝ load current (self-regulating)</td></tr>
+<tr><td>improves pf of the system</td><td>does not improve load pf directly</td></tr>
+<tr><td>high-voltage, low-current rating</td><td>low-voltage, high-current rating</td></tr>
+<tr><td>little effect on P<sub>max</sub></td><td><mark>large increase in P<sub>max</sub> &amp; stability</mark></td></tr>
+<tr><td>for low-pf loads, distribution</td><td>long EHV lines, flicker reduction (arc furnace)</td></tr></table>
+
+<h2>8.5 Synchronous condenser &amp; phase modifier</h2>
+<ul><li><b>Synchronous condenser</b>: synchronous motor running on <b>no load</b>. Over-excited → behaves like a capacitor (gives Q); under-excited → like an inductor (absorbs Q). Step-less, smooth control, adds inertia &amp; short-circuit strength; but costly, losses, maintenance.</li>
+<li><b>Synchronous phase modifier</b>: synchronous motor driving some mechanical load while over-excited, improving the pf of the plant.</li>
+<li>V-curves: armature current vs field current at constant load — minimum current at unity pf; left = lagging, right = leading.</li></ul>
+
+<h2>8.6 Tap-changing transformers</h2>
+<ul><li>Change the turns ratio → change secondary voltage (typically ±10 % in steps of 1.25 % or 2.5 %). Taps on the <b>HV winding</b> (lower current) and often at the neutral end (less insulation).</li>
+<li><b>Off-load (no-load) tap changer</b>: transformer de-energised before changing — seasonal adjustment.</li>
+<li><b>On-load tap changer (OLTC)</b>: changes taps on load using a <mark>diverter switch with reactor or resistors</mark> (make-before-break) so the circuit is never opened and the tapped section is never shorted directly. Controlled by AVR relay with time delay.</li>
+<li>Tap changing does not create VAR — it redistributes it; raising voltage at one end draws more Q from the system.</li></ul>
+<div class="box f"><b class="tag">Formula · taps at both ends of a radial line (t<sub>s</sub>t<sub>r</sub> = 1)</b><div class="eq">t<sub>s</sub>² = 1 / [1 − (RP + XQ)/(V₁V₂)] × (V₂/V₁) &nbsp; (V₁, V₂ nominal voltages)</div></div>
+
+<h2>8.7 Booster &amp; regulating transformers</h2>
+<ul><li><b>Booster transformer</b>: secondary in series with the feeder injects an in-phase voltage to raise (or buck) voltage at any point along a feeder; fed from a regulating transformer. Rating ≈ load kVA × % boost. More floor space, losses.</li>
+<li><b>Phase-shifting (quadrature) transformer</b>: injects a voltage 90° to the phase voltage → changes the <b>angle</b> → controls <mark>real power</mark> flow in a loop/tie line.</li>
+<li>In-phase regulating transformer → controls reactive power flow (magnitude).</li></ul>
+
+<h2>8.8 Static VAR compensator (SVC)</h2>
+<ul><li>Thyristor-controlled reactor (TCR) + thyristor-switched or fixed capacitors (TSC / FC) in shunt. Fast (one or two cycles), smooth control of injected or absorbed Q, damps oscillations, controls flicker.</li>
+<li>TCR firing angle 90° (full conduction) to 180° (off); produces harmonics → filters; Δ-connected to trap triplens.</li>
+<li>Detailed with FACTS in Chapter 10.</li></ul>
+
+<!-- ============================== CHAPTER 9 ============================== -->
+<section class="chap" data-head="9 · Insulators &amp; Underground Cables">
+  <div class="cn">9</div><h1>Insulators &amp; Underground Cables</h1>
+  <p class="lead">Types of line insulators, voltage distribution over a string and string efficiency, methods of equalising it; then cable construction, insulation resistance, capacitance, dielectric stress, grading and losses.</p>
+  <div class="fig" data-fig="psstring"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Insulator materials &amp; types</li><li>Potential across a string</li><li>String efficiency</li><li>Equalising methods</li><li>Insulator failures &amp; tests</li><li>Cable construction &amp; types</li><li>Insulation resistance</li><li>Capacitance &amp; stress</li><li>Economic core size</li><li>Grading</li><li>3-core capacitances</li><li>Losses, laying, faults</li></ol></div>
+  <p class="wt">★ Often asked: string efficiency, disc nearest the line most stressed, guard ring, R = (ρ/2πl) ln(R/r), g<sub>max</sub> = V/(r ln(R/r)), D/d = e, C<sub>N</sub> = C<sub>e</sub> + 3C<sub>c</sub>, dielectric loss ωCV² tan δ.</p>
+</section>
+
+<h2>9.1 Insulator materials &amp; types</h2>
+<ul><li><b>Porcelain</b> (most used): glazed; dielectric strength ~60 kV/cm; strong in compression. <b>Toughened glass</b>: higher dielectric strength (~140 kV/cm), cheaper, transparent (flaws visible), but moisture condenses on it. <b>Polymer / composite</b> (silicone rubber on FRP rod): light, hydrophobic, good in pollution.</li>
+<li>Requirements: high mechanical strength, high dielectric strength, high insulation resistance, high ratio of <mark>puncture strength to flashover voltage</mark> (so it flashes over in air instead of puncturing), non-porous, no impurities.</li></ul>
+<table class="t"><tr><th>Type</th><th>Use</th></tr>
+<tr><td><b>Pin type</b></td><td>up to <mark class="p">33 kV</mark>; uneconomical above (too large); one or more porcelain shells cemented together</td></tr>
+<tr><td><b>Suspension (disc)</b></td><td>above 33 kV; string of discs, each rated ~<mark class="p">11 kV</mark>; conductor hangs below the cross-arm; one faulty disc replaced easily; flexible → line swings; needs taller towers</td></tr>
+<tr><td><b>Strain</b> (tension)</td><td>dead-ends, sharp corners, river crossings — suspension discs placed horizontally (two strings in parallel for heavy tension)</td></tr>
+<tr><td>Shackle</td><td>LT distribution, vertical or horizontal</td></tr>
+<tr><td>Post / stay</td><td>substations; stay (egg) insulator in stay wire</td></tr></table>
+<p class="rem">Typical number of discs: 66 kV → 4–5, 132 kV → 8–9, 220 kV → 13–14, 400 kV → 23–24 (more in polluted areas).</p>
+
+<h2>9.2 Potential distribution over a string</h2>
+<ul><li>Each disc has self (mutual) capacitance C between its cap and pin; each metal link also has <b>shunt capacitance kC</b> to the earthed tower. The shunt currents add up towards the line, so the discs nearer the line carry more current → more voltage.</li>
+<li><mark>Disc nearest the line conductor has the maximum voltage</mark>; the one nearest the cross-arm the least.</li></ul>
+<div class="box f"><b class="tag">Formula · 3-disc string (k = shunt C / self C)</b><div class="eq">V₂ = V₁(1 + k) &nbsp;;&nbsp; V₃ = V₁(1 + 3k + k²) &nbsp;;&nbsp; V = V₁ + V₂ + V₃</div><div class="eq">Next disc: V<sub>n+1</sub> = V<sub>n</sub> + k(V₁ + … + V<sub>n</sub>) (KCL at each link)</div></div>
+<div class="box f"><b class="tag">Formula · string efficiency</b><div class="eq"><b>η<sub>string</sub> = V / (n × V<sub>disc nearest line</sub>) × 100 %</b></div><div class="eq">100 % only if all discs share equally. η ↓ as n ↑ and as k ↑</div></div>
+<p class="trap"><b>× Trap:</b> on DC the voltage divides by leakage resistance (≈ equal), so string efficiency is about 100 % — the problem is due to capacitance (AC). Wet weather → leakage resistance falls → distribution becomes <i>more</i> uniform.</p>
+
+<h2>9.3 Methods of equalising the potential</h2>
+<div class="fig" data-fig="psguard"></div>
+<ul><li><b>Longer cross-arm</b>: reduces shunt capacitance (k ↓). Limited by tower cost.</li>
+<li><b>Capacitance grading</b>: discs of different capacitance — highest C next to the line: C<sub>n+1</sub> = C<sub>n</sub> + n(shunt C). Needs many disc types — impractical.</li>
+<li><b>Static shielding (guard / grading ring)</b>: metal ring at line potential around the bottom discs; line-to-pin capacitances supply the charging current of the pin-to-tower capacitances, so the same current flows through each disc → near-uniform voltage. Condition for link n of an N-disc string: C<sub>ring,n</sub> = nC<sub>1</sub>/(N − n), C<sub>1</sub> = pin-to-tower capacitance. Widely used on EHV lines.</li>
+<li><b>Arcing horns</b>: gap across the string at both ends; flashover occurs across the horns away from the discs. The guard ring + arcing horn together protect the string.</li></ul>
+
+<h2>9.4 Insulator failures &amp; tests</h2>
+<ul><li>Causes: cracks, porosity, improper glazing, flashover (lightning / pollution), puncture, mechanical stress, temperature shock.</li>
+<li><b>Flashover</b>: arc through air around the surface — insulator usually survives. <b>Puncture</b>: discharge through the body — insulator destroyed. Safety factor = puncture strength / flashover voltage (high is good).</li>
+<li>Tests: <b>flashover tests</b> (power-frequency dry &amp; wet, impulse), <b>performance tests</b> (temperature cycle, electro-mechanical, mechanical, porosity, puncture), <b>routine tests</b> (proof load, corrosion, high-voltage on every unit).</li></ul>
+
+<h2>9.5 Cable construction &amp; types</h2>
+<div class="fig" data-fig="pscable"></div>
+<ul><li>Insulation materials: impregnated paper (classic, needs sheath), varnished cambric, rubber, <b>PVC</b> (LT &amp; up to 11 kV, cheap, low dielectric strength vs temperature), <b>XLPE</b> (cross-linked polyethylene — high temperature 90 °C, low loss, light; most used today up to 220/400 kV), oil, SF₆ gas.</li>
+<li>By voltage: L.T. (up to 1 kV), H.T. (up to 11 kV), S.T. (22–33 kV), E.H.T. (33–66 kV), extra super-voltage (above 132 kV).</li>
+<li><b>Belted</b> cable (up to 11 kV): three cores with a common paper belt — tangential stresses, voids → limited voltage.</li>
+<li><b>Screened</b> cables (22–66 kV): <b>H-type</b> (Hochstadter) — each core screened with metallised paper, all screens earthed → purely radial stress, no tangential stress, better heat dissipation; <b>S.L. type</b> (separate lead sheath on each core).</li>
+<li><b>Pressure</b> cables (above 66 kV): <b>oil-filled</b> (oil channels remove voids, extra super-voltage) and <b>gas-pressure</b> cables (nitrogen under pressure) — voids are the main cause of breakdown (ionisation in voids).</li></ul>
+<table class="t"><tr><th>Cable vs overhead line</th><th>Cable</th><th>OH line</th></tr>
+<tr><td>Initial cost</td><td>5–10 × higher</td><td>low</td></tr>
+<tr><td>Capacitance / charging current</td><td>very high (Z<sub>C</sub> ≈ 40 Ω)</td><td>low</td></tr>
+<tr><td>Lightning, storms, accidents</td><td>safe</td><td>exposed</td></tr>
+<tr><td>Fault location &amp; repair</td><td>difficult, slow</td><td>easy</td></tr>
+<tr><td>Appearance, safety in cities</td><td>excellent</td><td>poor</td></tr>
+<tr><td>Current rating (same size)</td><td>lower (poor heat removal)</td><td>higher</td></tr></table>
+
+<h2>9.6 Insulation resistance</h2>
+<div class="box f"><b class="tag">Formula · single-core cable</b><div class="eq"><b>R<sub>ins</sub> = (ρ / 2πl) ln(R/r)</b> Ω &nbsp; (r = core radius, R = inner sheath radius, l = length)</div><div class="eq">R<sub>ins</sub> ∝ 1/l — longer cable has <mark>lower</mark> insulation resistance (paths in parallel)</div></div>
+
+<h2>9.7 Capacitance and dielectric stress</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>C = 2πε₀ε<sub>r</sub> l / ln(D/d)</b> F &nbsp; (d = core diameter, D = sheath inner diameter)</div><div class="eq">Stress at radius x: <b>g = V / (x ln(D/d))</b> → g ∝ 1/x</div><div class="eq"><b>g<sub>max</sub> = 2V / (d ln(D/d))</b> (at conductor surface) &nbsp;;&nbsp; g<sub>min</sub> = 2V/(D ln(D/d)) &nbsp;;&nbsp; g<sub>max</sub>/g<sub>min</sub> = D/d</div></div>
+<div class="fig" data-fig="psstress"></div>
+<div class="box f"><b class="tag">Formula · most economical core size (V and D fixed)</b><div class="eq">g<sub>max</sub> is minimum when <b>D/d = e = 2.718</b> → d = 2V/g<sub>max</sub></div></div>
+<p class="rem">Charging current I<sub>C</sub> = ωCV<sub>ph</sub>; charging kVAR = 3V<sub>ph</sub>I<sub>C</sub>. A cable with large charging current limits its own useful length for AC (a few tens of km) — reason for HVDC submarine cables.</p>
+
+<h2>9.8 Grading of cables</h2>
+<div class="fig" data-fig="psgrading"></div>
+<ul><li>Aim: make the stress more uniform so a thinner (cheaper) insulation carries the same voltage.</li>
+<li><b>Capacitance grading</b>: layers of dielectric with ε falling outwards (ε₁ &gt; ε₂ &gt; ε₃, highest near the core). For the same g<sub>max</sub> in all layers: <mark>ε₁d = ε₂d₁ = ε₃d₂</mark>. Ideal: ε ∝ 1/x (impossible), so 2–3 layers.</li>
+<li>V = (g<sub>max</sub>/2)[d ln(d₁/d) + d₁ ln(d₂/d₁) + d₂ ln(D/d₂)] for equal g<sub>max</sub>.</li>
+<li><b>Intersheath grading</b>: one dielectric with metallic intersheaths held at intermediate potentials (from a transformer). Equal g<sub>max</sub>: V₁/(d ln(d₁/d)) = V₂/(d₁ ln(d₂/d₁)) = … Problems: intersheaths may be damaged in laying, need the special voltage source, charging-current losses in them — rarely used.</li></ul>
+
+<h2>9.9 Capacitance of 3-core cables</h2>
+<div class="fig" data-fig="ps3core"></div>
+<div class="box f"><b class="tag">Formula · measurements</b><div class="eq">All 3 cores bunched vs sheath: C₁ = 3C<sub>e</sub> → C<sub>e</sub> = C₁/3</div><div class="eq">Two cores bunched with sheath vs third core: C₂ = 2C<sub>c</sub> + C<sub>e</sub> → C<sub>c</sub> = (C₂ − C<sub>e</sub>)/2</div><div class="eq">Capacitance between two cores (third floating): C<sub>x</sub> = C<sub>N</sub>/2 &nbsp;;&nbsp; <b>C<sub>N</sub> = C<sub>e</sub> + 3C<sub>c</sub></b></div></div>
+
+<h2>9.10 Losses, laying &amp; faults</h2>
+<ul><li><b>Dielectric loss</b> = <mark>ωCV² tan δ</mark> per phase (δ = loss angle; pf of insulation = sin δ ≈ tan δ). Rises with voltage²; measured with Schering bridge.</li>
+<li><b>Copper (core) loss</b> I²R; <b>sheath losses</b>: eddy currents in each sheath and circulating currents between bonded sheaths → cure by cross-bonding / single-point bonding.</li>
+<li>Laying: <b>direct laying</b> (cheap, good heat dissipation; hard to add cables/repair), <b>draw-in (duct) system</b> (easy extension &amp; repair, costly, poorer heat removal), <b>solid system</b> (troughs).</li>
+<li>Faults: open circuit, short circuit, earth fault. Location: <b>Murray loop</b> (earth / short faults), <b>Varley loop</b>, Blavier test, time-domain reflectometer.</li>
+<li>Cable current rating limited by maximum conductor temperature (paper 65–80 °C, XLPE 90 °C) and thermal resistance of soil.</li></ul>
+
+<!-- ============================== CHAPTER 10 ============================== -->
+<section class="chap" data-head="10 · HVDC Transmission &amp; FACTS">
+  <div class="cn">10</div><h1>HVDC Transmission &amp; FACTS</h1>
+  <p class="lead">When and why DC is used for transmission, the link types, the 6-pulse and 12-pulse converter, harmonics, control; then flexible AC transmission devices.</p>
+  <div class="fig" data-fig="pshvdc"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>AC vs DC</li><li>Break-even distance</li><li>Types of DC links</li><li>Converter station</li><li>6- and 12-pulse bridges</li><li>Harmonics &amp; filters</li><li>Control of power</li><li>Applications &amp; limits</li><li>FACTS devices</li></ol></div>
+  <p class="wt">★ Often asked: no stability limit, no charging current, no skin effect, bipolar link, V<sub>d</sub> = 1.35V<sub>L</sub> cos α, harmonics np ± 1 (AC) &amp; np (DC), converter draws 50–60 % reactive power, break-even distance, SVC / STATCOM / TCSC / UPFC.</p>
+</section>
+
+<h2>10.1 Why HVDC?</h2>
+<table class="t"><tr><th>Advantages of DC</th><th>Disadvantages of DC</th></tr>
+<tr><td>2 conductors (bipolar) carry about the same power as a 3-φ AC circuit → cheaper line, smaller towers, narrower right of way</td><td>costly converter stations (break-even distance needed)</td></tr>
+<tr><td><mark>no stability limit</mark>, no reactive power, no charging current, no Ferranti effect, no skin effect</td><td>converters <b>consume reactive power</b> (≈ 50–60 % of P) → filters + capacitor banks / synchronous condensers</td></tr>
+<tr><td>links two AC systems of <b>different frequency</b> or non-synchronous grids (asynchronous link)</td><td>generate harmonics → AC and DC filters</td></tr>
+<tr><td>fast, precise power control; can modulate power to damp AC oscillations; limits fault current</td><td>no transformer for DC — voltage changed only via converters</td></tr>
+<tr><td>less corona and radio interference; insulation is sized for the DC voltage (no √2 peak factor) → smaller towers</td><td>DC circuit breakers difficult (no current zero); multi-terminal schemes complex</td></tr>
+<tr><td>long submarine / underground cables possible (no charging current)</td><td>earth return causes corrosion of buried metal (monopolar)</td></tr></table>
+<div class="box f"><b class="tag">Formula · power per circuit (same insulation &amp; conductors)</b><div class="eq">P<sub>DC</sub>/P<sub>AC</sub> = 2√2 V<sub>ac</sub>I / (3V<sub>ac</sub>I cos φ) = 0.94/cos φ (bipolar 2-wire vs 3-φ)</div></div>
+
+<h2>10.2 Break-even distance</h2>
+<div class="fig" data-fig="psbreak"></div>
+<ul><li>Terminal (converter) cost of DC is higher, line cost per km is lower. Beyond the break-even distance DC is cheaper: <mark class="p">≈ 500–800 km</mark> for overhead lines, <mark class="p">≈ 30–50 km</mark> for submarine / underground cables.</li></ul>
+
+<h2>10.3 Types of DC links</h2>
+<table class="t"><tr><th>Link</th><th>Feature</th></tr>
+<tr><td><b>Monopolar</b></td><td>one conductor (usually <b>negative</b> — less corona &amp; RI), return through earth / sea (or metallic return)</td></tr>
+<tr><td><b>Bipolar</b></td><td><mark>most common</mark>; +ve and −ve poles, each with its own converter, mid-points earthed. Normally no earth current; if one pole fails the other works as monopolar (half power)</td></tr>
+<tr><td>Homopolar</td><td>two or more conductors of same polarity (−ve), earth return; lower insulation cost but heavy earth current</td></tr>
+<tr><td>Back-to-back</td><td>rectifier &amp; inverter in the same station, no line — connects asynchronous grids (e.g. 50/60 Hz)</td></tr>
+<tr><td>Multi-terminal</td><td>three or more stations; series or parallel</td></tr></table>
+
+<h2>10.4 Converter station components</h2>
+<ul><li><b>Thyristor valves</b> (many in series, light-triggered; air / water cooled), arranged as 6-pulse Graetz bridges; two in series = 12-pulse.</li>
+<li><b>Converter transformers</b> (Y–Y and Y–Δ for 30° shift; high leakage reactance to limit fault current; extra insulation for DC + harmonics).</li>
+<li><b>Smoothing reactor</b> (0.1–1 H in DC line): reduces DC ripple, limits rate of rise of fault current, prevents current from becoming discontinuous at light load.</li>
+<li><b>AC filters</b> (tuned + high-pass; also supply reactive power), <b>DC filters</b>, <b>high-frequency (PLC/RF) filters</b>, <b>reactive power sources</b> (shunt capacitors, synchronous condensers, SVC), DC switchgear, earth electrode (resistance &lt; 0.1 Ω, kept far away from station).</li></ul>
+
+<h2>10.5 The converter bridge</h2>
+<div class="box f"><b class="tag">Formula · 6-pulse Graetz bridge</b><div class="eq">V<sub>d0</sub> = (3√2/π) V<sub>L</sub> = <b>1.35 V<sub>L</sub></b> (V<sub>L</sub> = RMS line voltage on valve side)</div><div class="eq">Rectifier: <b>V<sub>d</sub> = V<sub>d0</sub> cos α − (3/π)X<sub>c</sub>I<sub>d</sub></b> (α = firing delay angle; X<sub>c</sub> commutation reactance)</div><div class="eq">With overlap µ: V<sub>d</sub> = V<sub>d0</sub>[cos α + cos(α + µ)]/2</div><div class="eq">Inverter: V<sub>d</sub> = V<sub>d0</sub> cos γ − (3/π)X<sub>c</sub>I<sub>d</sub> (γ = extinction angle, kept ≥ 15–18°)</div><div class="eq">AC current: I<sub>rms</sub> = √(2/3) I<sub>d</sub> = 0.816 I<sub>d</sub>; fundamental I₁ = (√6/π) I<sub>d</sub> = 0.78 I<sub>d</sub> &nbsp;;&nbsp; pf ≈ cos α</div></div>
+<ul><li>0 &lt; α &lt; 90° → rectifier (P from AC to DC); 90° &lt; α &lt; 180° → <b>inverter</b> (V<sub>d</sub> negative, P from DC to AC). Power reversal = reverse <b>voltage</b> polarity (current direction in valves cannot reverse).</li>
+<li><b>12-pulse</b> = two 6-pulse bridges in series fed by Y–Y and Y–Δ transformers (30° apart): V<sub>d</sub> = 2V<sub>d0</sub> cos α; cancels 5th &amp; 7th harmonics.</li></ul>
+<div class="box f"><b class="tag">Formula · characteristic harmonics (pulse number p)</b><div class="eq">AC side: <b>h = np ± 1</b> → 6-pulse: 5, 7, 11, 13 …; 12-pulse: 11, 13, 23, 25 … &nbsp;;&nbsp; I<sub>h</sub> = I₁/h</div><div class="eq">DC side: <b>h = np</b> → 6-pulse: 6, 12, 18 …; 12-pulse: 12, 24 …</div></div>
+
+<h2>10.6 Control of an HVDC link</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">I<sub>d</sub> = (V<sub>dr</sub> − V<sub>di</sub>) / R<sub>line</sub> &nbsp;;&nbsp; P = V<sub>d</sub>I<sub>d</sub> (bipolar: 2V<sub>d</sub>I<sub>d</sub>)</div></div>
+<ul><li>Normally: <b>rectifier on constant current</b> (CC, by α), <b>inverter on constant extinction angle</b> (CEA, by γ). Tap changers keep α near 15–20°.</li>
+<li>Current margin method (~10–15 %) decides which station controls current; minimum α ≈ 5° at rectifier (CIA). Fast control limits DC fault current to about 2 × rated within a cycle.</li>
+<li>Commutation failure at inverter: if γ becomes too small (AC voltage dip) the outgoing valve does not regain blocking.</li>
+<li>Strength of AC system: <b>SCR = short-circuit MVA at converter bus / DC power</b>; SCR &lt; 3 = weak (voltage instability, commutation failures).</li>
+<li><b>VSC-HVDC</b> (IGBT, "HVDC Light"): no reactive power need, independent P and Q control, black-start capability, connects weak grids &amp; offshore wind.</li></ul>
+<p class="rem">Indian examples: Rihand–Dadri ±500 kV, Talcher–Kolar ±500 kV, Biswanath Chariali–Agra ±800 kV (UHVDC), Raigarh–Pugalur ±800 kV (to Tamil Nadu), back-to-back at Vindhyachal, Chandrapur, Gazuwaka, Sasaram.</p>
+
+<h2>10.7 FACTS (Flexible AC Transmission Systems)</h2>
+<ul><li>Power-electronic controllers that change line impedance, voltage or angle quickly → load lines up to thermal limit, control power flow, raise stability, damp oscillations.</li></ul>
+<table class="t"><tr><th>Device</th><th>Connection</th><th>What it does</th></tr>
+<tr><td><b>SVC</b> (TCR + TSC/FC)</td><td>shunt</td><td>variable susceptance; injects/absorbs Q; output ∝ V² (weak at low voltage)</td></tr>
+<tr><td><b>STATCOM</b> (VSC with DC capacitor)</td><td>shunt</td><td>synchronous voltage source; Q control with current nearly independent of V → better than SVC at low voltage; faster, smaller</td></tr>
+<tr><td><b>TCSC</b> (thyristor-controlled series capacitor)</td><td>series</td><td>varies line reactance → controls P, damps oscillations, mitigates SSR. First FACTS in India: TCSC on Kanpur–Ballabgarh 400 kV</td></tr>
+<tr><td><b>SSSC</b></td><td>series</td><td>injects a voltage in quadrature with line current (VSC-based series compensator)</td></tr>
+<tr><td><b>UPFC</b> (STATCOM + SSSC with common DC link)</td><td>series + shunt</td><td>controls <mark>V, line impedance and phase angle</mark> together → P and Q independently; most versatile</td></tr>
+<tr><td>IPFC</td><td>series–series</td><td>balances power between several lines</td></tr>
+<tr><td>TCPAR / TCPST</td><td>series</td><td>thyristor-controlled phase shifter → angle control</td></tr></table>
+<p class="rem">Loading limits FACTS help overcome: thermal, dielectric (voltage), stability (transient, dynamic, voltage collapse, SSR).</p>
+
+<!-- ============================== CHAPTER 11 ============================== -->
+<section class="chap" data-head="11 · Distribution Systems">
+  <div class="cn">11</div><h1>Distribution Systems</h1>
+  <p class="lead">Feeders, distributors and service mains; radial, ring and interconnected schemes; DC and AC distributor calculations; requirements and design.</p>
+  <div class="fig" data-fig="psradial"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Parts &amp; requirements</li><li>Connection schemes</li><li>Overhead vs underground</li><li>DC 2-wire &amp; 3-wire</li><li>Distributor fed at one end</li><li>Fed at both ends</li><li>Uniform loading</li><li>Ring distributor</li><li>AC distribution calculations</li><li>Boosters &amp; voltage regulation</li></ol></div>
+  <p class="wt">★ Often asked: feeder designed for current, distributor for voltage drop, ±6 %, uniform load drop IR/2, both ends IR/8, power loss i²rl³/3 and /12, 3-φ 4-wire secondary.</p>
+</section>
+
+<h2>11.1 Parts &amp; requirements</h2>
+<ul><li><b>Feeder</b>: conductor from substation to distribution point; <mark>no tappings</mark>, so current is the same along it → designed by <b>current-carrying capacity</b>.</li>
+<li><b>Distributor</b>: conductor from which tappings are taken for consumers; current varies along it → designed by <b>voltage drop</b> (statutory limit <mark class="p">±6 %</mark> at consumer terminals).</li>
+<li><b>Service mains</b>: small cable from distributor to the consumer's meter.</li>
+<li>Primary distribution 11/22/33 kV (3-φ 3-wire); secondary distribution <b>415/230 V, 3-φ 4-wire</b> from Δ/Y<sub>n</sub> distribution transformers (single-phase loads between line and neutral, balanced as far as possible).</li>
+<li>Requirements: proper voltage, availability of power on demand, reliability, low cost, safety.</li></ul>
+
+<h2>11.2 Connection schemes</h2>
+<table class="t"><tr><th>Scheme</th><th>Feature</th></tr>
+<tr><td><b>Radial</b></td><td>separate feeders radiate from one substation and feed distributors at one end only. Simple, cheap. A fault cuts supply to everyone beyond it; end consumers get large voltage fluctuations. Used for rural / low-density areas</td></tr>
+<tr><td><b>Ring main</b></td><td>feeder forms a closed loop through the area, fed from one substation; each distributor fed by <mark>two paths</mark> → fewer voltage fluctuations, more reliable. Used in cities</td></tr>
+<tr><td><b>Interconnected</b></td><td>ring fed by two or more substations / generating stations → highest reliability, reserve capacity shared, better efficiency</td></tr></table>
+<p class="rem">Overhead distribution is 5–10 times cheaper; underground is safer, neater, fewer faults, longer life (~50 years vs ~25), but costly, hard to locate faults and extend. Underground used in crowded cities.</p>
+
+<h2>11.3 DC distribution</h2>
+<ul><li><b>2-wire</b>: one outgoing, one return; lamps &amp; motors in parallel.</li>
+<li><b>3-wire</b>: two outers + earthed neutral; 2V between outers (motors), V between outer and neutral (lamps). Unbalanced load → neutral carries difference current; <b>balancer</b> (two coupled DC machines) keeps the voltages equal.</li></ul>
+
+<h2>11.4 Distributor fed at one end — concentrated loads</h2>
+<ul><li>Current in each section = sum of all loads beyond it. Total drop = Σ (section current × section resistance of go + return).</li>
+<li>Minimum voltage at the <mark>far end</mark>.</li></ul>
+
+<h2>11.5 Distributor fed at both ends</h2>
+<div class="fig" data-fig="psdist2"></div>
+<div class="box der"><b class="tag">Method</b><ol><li>Assume current I<sub>A</sub> enters from end A; write each section current in terms of I<sub>A</sub>.</li><li>Equal voltages: total drop from A to B = 0. Unequal: drop A to B = V<sub>A</sub> − V<sub>B</sub>. Solve for I<sub>A</sub>.</li><li>The load point that receives current from both sides is the point of <b>minimum potential</b>.</li></ol><div class="res">Advantages over one-end feed: smaller conductor for the same drop, supply maintained if one feed fails.</div></div>
+<p class="rem"><b>Ring distributor</b> = distributor fed at both ends with equal voltages, the two ends joined. Same method: Σ drops round the loop = 0. An interconnector between two points reduces the drop further (use Thevenin's theorem).</p>
+
+<h2>11.6 Uniformly loaded distributor</h2>
+<div class="fig" data-fig="psuniform"></div>
+<div class="box f"><b class="tag">Formula · i A/m, r Ω/m (go + return), length l, I = il, R = rl</b><div class="eq">Fed at one end: drop at x = ir(lx − x²/2) &nbsp;;&nbsp; <b>total drop = irl²/2 = IR/2</b></div><div class="eq">(= drop as if the whole load were concentrated at the middle) &nbsp;;&nbsp; power loss = i²rl³/3 = I²R/3</div><div class="eq">Fed at both ends (equal voltage): drop at x = (ir/2)(lx − x²) &nbsp;;&nbsp; <b>max drop = irl²/8 = IR/8</b> at the middle</div><div class="eq">power loss = i²rl³/12</div></div>
+<p class="trap"><b>× Trap:</b> feeding a uniformly loaded distributor from both ends cuts the maximum drop to one-quarter (IR/8 vs IR/2) and the loss to one-quarter.</p>
+
+<h2>11.7 AC distribution calculations</h2>
+<ul><li>Same method as DC but add currents and drops as <b>phasors</b> (impedance R + jX, load pf).</li>
+<li>Power factors may be referred to the <b>receiving-end voltage</b> (all load currents measured from V<sub>B</sub>) or to the <b>respective load voltages</b> (each angle measured from its own load voltage — needs step-by-step calculation from the far end).</li></ul>
+
+<h2>11.8 Boosters &amp; voltage regulation in distribution</h2>
+<ul><li><b>DC series booster</b>: a series DC generator in the feeder, driven at constant speed; voltage ∝ feeder current → compensates the IR drop automatically (works on the linear part of its characteristic).</li>
+<li>AC: feeder voltage regulators (induction regulators, step-voltage regulators), booster transformers, shunt capacitors, OLTC at the substation.</li></ul>
+
+<!-- ============================== CHAPTER 12 ============================== -->
+<section class="chap" data-head="12 · Load Flow Studies">
+  <div class="cn">12</div><h1>Load Flow Studies</h1>
+  <p class="lead">Bus admittance matrix, power flow equations, the three bus types and the iterative methods — Gauss–Seidel, Newton–Raphson, decoupled and fast decoupled — plus the Z-bus building algorithm.</p>
+  <div class="fig" data-fig="psbus"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Purpose</li><li>Y-bus formation</li><li>Power flow equations</li><li>Bus classification</li><li>Gauss–Seidel</li><li>Newton–Raphson</li><li>Decoupled &amp; fast decoupled</li><li>Comparison</li><li>Z-bus &amp; building algorithm</li></ol></div>
+  <p class="wt">★ Often asked: Y<sub>ii</sub> = Σ y connected, Y<sub>ij</sub> = −y<sub>ij</sub>, sparsity, slack/PV/PQ known quantities, Jacobian size 2(n − 1) − m, acceleration factor 1.6, NR quadratic convergence, Z-bus 4 modifications.</p>
+</section>
+
+<h2>12.1 Purpose</h2>
+<p>Find the steady-state voltage magnitude and angle at every bus, then the real &amp; reactive power flows and losses in every line, for a given load and generation. Needed for planning, operation, contingency analysis, economic dispatch and as the starting point for fault and stability studies.</p>
+
+<h2>12.2 Bus admittance matrix (Y-bus)</h2>
+<div class="box f"><b class="tag">Formula · by inspection (lines as nominal π)</b><div class="eq"><b>Y<sub>ii</sub></b> (self / driving-point) = sum of all admittances connected to bus i, including half line-charging y<sub>i0</sub></div><div class="eq"><b>Y<sub>ij</sub> = Y<sub>ji</sub> = −y<sub>ij</sub></b> (mutual / transfer) — negative of the admittance between i and j; 0 if not connected</div><div class="eq">I<sub>bus</sub> = Y<sub>bus</sub> V<sub>bus</sub> &nbsp;;&nbsp; I<sub>i</sub> = Σ<sub>k</sub> Y<sub>ik</sub>V<sub>k</sub></div></div>
+<ul><li>Properties: n × n, <mark>symmetric</mark> (no phase shifters), <mark>sparse</mark> (90–95 % zeros for large systems), diagonally dominant; easy to form and modify.</li>
+<li>Removing a line between i and j changes only four elements (Y<sub>ii</sub>, Y<sub>jj</sub>, Y<sub>ij</sub>, Y<sub>ji</sub>). Number of non-zero off-diagonal elements = 2 × number of lines.</li>
+<li>Off-nominal tap transformer (ratio a): π model with series y/a, shunt y(1 − a)/a² and y(a − 1)/a.</li>
+<li>Singular transformation: Y<sub>bus</sub> = A<sup>T</sup> y A (A = bus incidence matrix, y = primitive admittance matrix).</li></ul>
+
+<h2>12.3 Power flow equations</h2>
+<div class="box f"><b class="tag">Formula · bus i (Y<sub>ik</sub> = |Y<sub>ik</sub>|∠θ<sub>ik</sub>, V<sub>k</sub> = |V<sub>k</sub>|∠δ<sub>k</sub>)</b><div class="eq">S<sub>i</sub><sup>*</sup> = P<sub>i</sub> − jQ<sub>i</sub> = V<sub>i</sub><sup>*</sup> Σ<sub>k</sub> Y<sub>ik</sub>V<sub>k</sub></div><div class="eq"><b>P<sub>i</sub> = Σ<sub>k</sub> |V<sub>i</sub>||V<sub>k</sub>||Y<sub>ik</sub>| cos(θ<sub>ik</sub> − δ<sub>i</sub> + δ<sub>k</sub>)</b></div><div class="eq"><b>Q<sub>i</sub> = −Σ<sub>k</sub> |V<sub>i</sub>||V<sub>k</sub>||Y<sub>ik</sub>| sin(θ<sub>ik</sub> − δ<sub>i</sub> + δ<sub>k</sub>)</b></div><div class="eq">P<sub>i</sub> = P<sub>Gi</sub> − P<sub>Di</sub> (net injection) — non-linear algebraic equations → solved iteratively</div></div>
+
+<h2>12.4 Bus classification</h2>
+<table class="keep t"><tr><th>Bus</th><th>Specified</th><th>To find</th><th>Note</th></tr>
+<tr><td><b>Slack / swing / reference</b></td><td>|V|, δ (usually 1∠0°)</td><td>P, Q</td><td>only one; a large generator; supplies the unknown <mark>losses</mark></td></tr>
+<tr><td><b>PV (generator / voltage-controlled)</b></td><td>P, |V|</td><td>Q, δ</td><td>Q limits checked; if a limit is hit, Q is fixed at the limit and the bus becomes <b>PQ</b></td></tr>
+<tr><td><b>PQ (load)</b></td><td>P, Q</td><td>|V|, δ</td><td>most buses; also generator bus with fixed Q</td></tr></table>
+<p class="rem">Voltage-controlled buses also include buses with SVC / synchronous condenser / tap changer controlling voltage. Equations to solve: (n − 1) P equations + (n − 1 − m) Q equations, m = number of PV buses.</p>
+
+<h2>12.5 Gauss–Seidel method</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">V<sub>i</sub><sup>(k+1)</sup> = (1/Y<sub>ii</sub>)[ (P<sub>i</sub> − jQ<sub>i</sub>)/V<sub>i</sub><sup>*(k)</sup> − Σ<sub>j&lt;i</sub> Y<sub>ij</sub>V<sub>j</sub><sup>(k+1)</sup> − Σ<sub>j&gt;i</sub> Y<sub>ij</sub>V<sub>j</sub><sup>(k)</sup> ]</div><div class="eq">Acceleration: V<sub>acc</sub> = V<sup>(k)</sup> + α(V<sup>(k+1)</sup> − V<sup>(k)</sup>), α ≈ <mark class="p">1.6</mark> (1.4–1.7)</div></div>
+<div class="box der"><b class="tag">Method</b><ol><li>Form Y-bus; flat start V = 1∠0° at PQ buses, |V| specified with δ = 0 at PV buses.</li><li>PQ bus: update V with the formula, using the newest values at once (that is the "Seidel" part).</li><li>PV bus: first compute Q<sub>i</sub> from current voltages; check limits; update V and then <b>reset |V| to the specified value</b> keeping the new angle.</li><li>Repeat till max |ΔV| &lt; ε (e.g. 0.0001 pu); then find slack P, Q and line flows.</li></ol><div class="res">Simple, little memory, but linear convergence; iterations grow with system size.</div></div>
+
+<h2>12.6 Newton–Raphson method</h2>
+<div class="box f"><b class="tag">Formula · polar form</b><div class="eq">[ΔP ; ΔQ] = [J₁ J₂ ; J₃ J₄] [Δδ ; Δ|V|] &nbsp;;&nbsp; J₁ = ∂P/∂δ, J₂ = ∂P/∂|V|, J₃ = ∂Q/∂δ, J₄ = ∂Q/∂|V|</div><div class="eq">ΔP = P<sub>spec</sub> − P<sub>calc</sub> (mismatch); update δ ← δ + Δδ, |V| ← |V| + Δ|V|</div><div class="eq">Jacobian order = <b>2(n − 1) − m</b> (n buses, m PV buses)</div></div>
+<ul><li><b>Quadratic convergence</b> — 3 to 5 iterations regardless of system size; more reliable for large / heavily loaded systems.</li>
+<li>Jacobian must be recomputed and factorised (LU, sparse techniques) every iteration — more work per iteration and more memory. Jacobian is sparse but <b>not symmetric</b>.</li>
+<li>Sensitive to the starting values (flat start usually fine).</li></ul>
+
+<h2>12.7 Decoupled &amp; fast decoupled load flow</h2>
+<ul><li>Physics: P depends mainly on δ, Q mainly on |V| → neglect J₂ and J₃ (<b>decoupled</b>): ΔP = J₁Δδ, ΔQ = J₄Δ|V|.</li>
+<li><b>Fast decoupled (Stott)</b>: further assume cos δ<sub>ij</sub> ≈ 1, sin δ<sub>ij</sub> ≈ 0, G<sub>ij</sub> ≪ B<sub>ij</sub>, Q<sub>i</sub> ≪ B<sub>ii</sub>V<sub>i</sub>² →</li></ul>
+<div class="box f"><b class="tag">Formula · FDLF</b><div class="eq">[ΔP/|V|] = [B′][Δδ] &nbsp;;&nbsp; [ΔQ/|V|] = [B″][Δ|V|]</div><div class="eq">B′, B″ = constant matrices from −B of Y-bus — <mark>factorised once only</mark></div></div>
+<table class="t"><tr><th>Item</th><th>GS</th><th>NR</th><th>FDLF</th></tr>
+<tr><td>Convergence</td><td>linear, slow</td><td><b>quadratic</b></td><td>geometric (fast)</td></tr>
+<tr><td>Iterations (large system)</td><td>many (∝ n)</td><td>3–5</td><td>2–5 (more than NR, each very cheap)</td></tr>
+<tr><td>Time per iteration</td><td>least</td><td>most</td><td>small</td></tr>
+<tr><td>Memory</td><td>least</td><td>most</td><td>less than NR</td></tr>
+<tr><td>Best for</td><td>small systems</td><td>large, accurate studies</td><td>contingency / on-line studies</td></tr></table>
+
+<h2>12.8 Z-bus and the building algorithm</h2>
+<ul><li>Z<sub>bus</sub> = Y<sub>bus</sub><sup>−1</sup>; a <mark>full</mark> (dense) symmetric matrix. Diagonal Z<sub>ii</sub> = <b>Thevenin impedance</b> seen at bus i → used directly for fault calculation (I<sub>f</sub> = V<sub>pre</sub>/(Z<sub>ii</sub> + Z<sub>f</sub>)).</li>
+<li>Elements are open-circuit driving-point (Z<sub>ii</sub>) and transfer (Z<sub>ij</sub>) impedances.</li></ul>
+<table class="t"><tr><th>Add branch Z<sub>b</sub></th><th>Modification</th></tr>
+<tr><td>1. New bus p to reference</td><td>order +1: new row/column zeros, Z<sub>pp</sub> = Z<sub>b</sub></td></tr>
+<tr><td>2. New bus p to old bus k</td><td>order +1: new row/column = copy of row/column k, Z<sub>pp</sub> = Z<sub>kk</sub> + Z<sub>b</sub></td></tr>
+<tr><td>3. Old bus k to reference</td><td>do type 2, then eliminate the new row (Kron reduction): Z<sub>ij,new</sub> = Z<sub>ij</sub> − Z<sub>ik</sub>Z<sub>kj</sub>/(Z<sub>kk</sub> + Z<sub>b</sub>)</td></tr>
+<tr><td>4. Between old buses j and k</td><td>Z<sub>new</sub> = Z<sub>old</sub> − (col j − col k)(row j − row k)/(Z<sub>b</sub> + Z<sub>jj</sub> + Z<sub>kk</sub> − 2Z<sub>jk</sub>)</td></tr></table>
+<p class="tip"><b>Exam tip:</b> always start building Z-bus with an element connected to the reference bus (type 1).</p>
+
+<!-- ============================== CHAPTER 13 ============================== -->
+<section class="chap" data-head="13 · Faults &amp; Symmetrical Components">
+  <div class="cn">13</div><h1>Faults &amp; Symmetrical Components</h1>
+  <p class="lead">Short circuits on lines and generators, sub-transient to steady currents, symmetrical components, sequence impedances and networks, the four unsymmetrical faults, fault MVA, current-limiting reactors and neutral earthing.</p>
+  <div class="fig" data-fig="psseq"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Types &amp; frequency of faults</li><li>Symmetrical fault on a line (DC offset)</li><li>Synchronous machine: X″, X′, X</li><li>Loaded machine faults</li><li>Short-circuit MVA &amp; reactors</li><li>Symmetrical components</li><li>Sequence impedances</li><li>Sequence networks</li><li>LG, LL, LLG, LLL</li><li>Fault analysis with Z-bus</li><li>Neutral earthing</li></ol></div>
+  <p class="wt">★ Often asked: a = 1∠120°, I<sub>a0</sub> = (I<sub>a</sub> + I<sub>b</sub> + I<sub>c</sub>)/3, LG I<sub>f</sub> = 3E/(Z₁ + Z₂ + Z₀ + 3Z<sub>n</sub>), LL √3E/(Z₁ + Z₂), transformer zero-sequence connections, Z₀ of line ≈ 3Z₁, Petersen coil L = 1/(3ω²C).</p>
+</section>
+
+<h2>13.1 Types &amp; frequency of faults</h2>
+<table class="keep t"><tr><th>Fault</th><th>Kind</th><th>Occurrence</th><th>Severity</th></tr>
+<tr><td>Single line-to-ground (LG)</td><td>unsymmetrical</td><td><mark class="p">70–80 %</mark> (most common)</td><td>least (usually)</td></tr>
+<tr><td>Line-to-line (LL)</td><td>unsymmetrical</td><td>10–15 %</td><td>medium</td></tr>
+<tr><td>Double line-to-ground (LLG)</td><td>unsymmetrical</td><td>~10 %</td><td>severe</td></tr>
+<tr><td>Three-phase (LLL / LLLG)</td><td><mark>symmetrical</mark> (balanced)</td><td>~5 % (rarest)</td><td><b>most severe</b> (usually); used to rate breakers</td></tr></table>
+<ul><li><b>Shunt (short-circuit) faults</b> raise current, drop voltage and pf. <b>Series (open-conductor) faults</b> — broken conductor, blown fuse, one pole of breaker open — reduce current, may raise voltage.</li>
+<li>Causes: insulation failure, lightning, birds, trees, wind, ice, human error, ageing.</li></ul>
+<p class="trap"><b>× Trap:</b> at the terminals of a solidly earthed generator (Z₀ &lt; Z₁ = Z₂) the LG fault current 3E/(2Z₁ + Z₀) is <i>more</i> than the 3-φ fault current E/Z₁. That is why generator neutrals are earthed through impedance.</p>
+
+<h2>13.2 Symmetrical fault on a line — DC offset</h2>
+<div class="box f"><b class="tag">Formula · R-L circuit, v = V<sub>m</sub> sin(ωt + α) switched at t = 0</b><div class="eq">i(t) = (V<sub>m</sub>/|Z|)[sin(ωt + α − θ) − sin(α − θ) e<sup>−Rt/L</sup>] (θ = tan⁻¹ ωL/R)</div><div class="eq">No DC offset if switched at α = θ; maximum offset at α − θ = −90°: first peak ≈ <b>2 × symmetrical peak</b> (doubling effect)</div><div class="eq">Momentary (first-peak) current ≈ 1.6 × symmetrical RMS (used for breaker making / momentary rating)</div></div>
+<div class="fig" data-fig="psdcoff"></div>
+
+<h2>13.3 Synchronous machine short circuit</h2>
+<div class="fig" data-fig="psxdd"></div>
+<table class="t"><tr><th>Period</th><th>Reactance</th><th>Why</th></tr>
+<tr><td><b>Sub-transient</b> (first 1–3 cycles)</td><td>X″<sub>d</sub> = X<sub>l</sub> + 1/(1/X<sub>a</sub> + 1/X<sub>f</sub> + 1/X<sub>dw</sub>) — smallest</td><td>damper and field windings oppose flux change</td></tr>
+<tr><td><b>Transient</b> (up to ~1–2 s)</td><td>X′<sub>d</sub> = X<sub>l</sub> + 1/(1/X<sub>a</sub> + 1/X<sub>f</sub>)</td><td>damper current died out (high R)</td></tr>
+<tr><td><b>Steady state</b></td><td>X<sub>d</sub> = X<sub>l</sub> + X<sub>a</sub> — largest</td><td>field induced current also died out</td></tr></table>
+<div class="box f"><b class="tag">Formula</b><div class="eq">X″<sub>d</sub> &lt; X′<sub>d</sub> &lt; X<sub>d</sub> &nbsp;⇒&nbsp; I″ = E/X″<sub>d</sub> &gt; I′ = E/X′<sub>d</sub> &gt; I = E/X<sub>d</sub></div><div class="eq">Typical turbo-alternator (pu): X″<sub>d</sub> 0.1–0.2, X′<sub>d</sub> 0.2–0.35, X<sub>d</sub> 1.0–2.0</div></div>
+<ul><li>Breaker <b>breaking</b> duty uses I″ or I′ (after contact parting, ~ 3–5 cycles); <b>making / momentary</b> duty uses peak I″ with DC offset. Relay settings use I′ or steady current.</li>
+<li>Loaded machine before fault: use internal voltages E″ = V<sub>t</sub> + jX″<sub>d</sub>I<sub>L</sub> (generator), E″ = V<sub>t</sub> − jX″<sub>d</sub>I<sub>L</sub> (motor); or Thevenin: I<sub>f</sub> = V<sub>prefault</sub>/Z<sub>th</sub> and add pre-fault load current.</li>
+<li>Motors (synchronous and induction) <b>feed</b> fault current for a few cycles (stored energy).</li></ul>
+
+<h2>13.4 Short-circuit MVA &amp; current-limiting reactors</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>Fault MVA = MVA<sub>base</sub> / X<sub>pu</sub></b> (X<sub>pu</sub> = total pu reactance to the fault) = √3 V<sub>L</sub>I<sub>f</sub></div><div class="eq">I<sub>f</sub> = I<sub>base</sub>/X<sub>pu</sub> = I<sub>FL</sub> × 100/%X</div></div>
+<ul><li>Reactors (air-cored, so they do not saturate) limit fault MVA to what breakers can handle and localise the trouble.</li>
+<li><b>Generator reactors</b>: in series with each generator (modern machines have enough X → rarely used; constant loss). <b>Feeder reactors</b>: in each feeder; fault on one feeder does not pull down bus voltage; no protection for bus faults. <b>Bus-bar reactors</b>: between bus sections — <b>ring system</b> (each generator to its own section, reactors between sections) or <b>tie-bar system</b> (sections joined via reactors to a common tie-bar; doubles effective reactance). Bus-bar reactors give least loss in normal operation.</li></ul>
+
+<h2>13.5 Symmetrical components (Fortescue)</h2>
+<div class="box f"><b class="tag">Formula · a = 1∠120° = −0.5 + j0.866 ; a² = 1∠240° ; 1 + a + a² = 0 ; a³ = 1</b><div class="eq">I<sub>a</sub> = I<sub>a0</sub> + I<sub>a1</sub> + I<sub>a2</sub> &nbsp;;&nbsp; I<sub>b</sub> = I<sub>a0</sub> + a²I<sub>a1</sub> + aI<sub>a2</sub> &nbsp;;&nbsp; I<sub>c</sub> = I<sub>a0</sub> + aI<sub>a1</sub> + a²I<sub>a2</sub></div><div class="eq"><b>I<sub>a0</sub> = (I<sub>a</sub> + I<sub>b</sub> + I<sub>c</sub>)/3</b> &nbsp;;&nbsp; <b>I<sub>a1</sub> = (I<sub>a</sub> + aI<sub>b</sub> + a²I<sub>c</sub>)/3</b> &nbsp;;&nbsp; <b>I<sub>a2</sub> = (I<sub>a</sub> + a²I<sub>b</sub> + aI<sub>c</sub>)/3</b></div><div class="eq">Neutral current I<sub>n</sub> = 3I<sub>a0</sub> &nbsp;;&nbsp; S = 3(V<sub>a0</sub>I<sub>a0</sub>* + V<sub>a1</sub>I<sub>a1</sub>* + V<sub>a2</sub>I<sub>a2</sub>*)</div></div>
+<ul><li><b>Positive</b>: equal, 120° apart, same sequence as supply (abc); present in normal and fault conditions.</li>
+<li><b>Negative</b>: equal, 120° apart, opposite sequence (acb); only with unbalance — heats rotors (negative-sequence relay).</li>
+<li><b>Zero</b>: equal and in phase; need a return path (neutral / earth); cannot exist in line currents of a 3-wire (ungrounded) system or in delta line currents (they circulate inside the delta). Line-to-line voltages never contain zero sequence.</li></ul>
+
+<h2>13.6 Sequence impedances</h2>
+<table class="keep t"><tr><th>Element</th><th>Z₁</th><th>Z₂</th><th>Z₀</th></tr>
+<tr><td>Synchronous generator</td><td>X″<sub>d</sub> (or X′<sub>d</sub>, X<sub>d</sub>)</td><td>≈ (X″<sub>d</sub> + X″<sub>q</sub>)/2, &lt; Z₁</td><td>≈ leakage only (smallest); + 3Z<sub>n</sub> in the network</td></tr>
+<tr><td>Transformer (static)</td><td>Z<sub>leak</sub></td><td>= Z₁</td><td>= Z₁ if a zero-sequence path exists, else ∞</td></tr>
+<tr><td>Transmission line (static)</td><td>Z<sub>s</sub> − Z<sub>m</sub></td><td>= Z₁</td><td>Z<sub>s</sub> + 2Z<sub>m</sub> ≈ <mark>2–3.5 × Z₁</mark> (earth return)</td></tr>
+<tr><td>Induction motor</td><td>depends on slip</td><td>small (slip 2 − s)</td><td>∞ if ungrounded</td></tr></table>
+<p class="rem">For any <b>static</b> symmetrical element Z₁ = Z₂. For rotating machines generally Z₁ &gt; Z₂ &gt; Z₀. Only the zero-sequence network contains 3Z<sub>n</sub>; only the positive-sequence network contains the source EMF.</p>
+<table class="t"><tr><th>Transformer connection</th><th>Zero-sequence equivalent</th></tr>
+<tr><td>Y<sub>g</sub> – Y<sub>g</sub></td><td>Z₀ connects P to Q (path through)</td></tr>
+<tr><td>Y<sub>g</sub> – Δ</td><td>Z₀ from Y<sub>g</sub> side to reference; Δ side <b>open</b></td></tr>
+<tr><td>Y (ungrounded) – any</td><td>open from the Y side</td></tr>
+<tr><td>Δ – Δ</td><td>open on both sides (current circulates inside)</td></tr>
+<tr><td>Y<sub>g</sub> through Z<sub>n</sub></td><td>add 3Z<sub>n</sub> in series on that side</td></tr></table>
+
+<h2>13.7 Fault formulae (E = pre-fault phase voltage, fault on phase a, Z<sub>f</sub> fault impedance)</h2>
+<div class="fig" data-fig="psfaultnet"></div>
+<div class="box f"><b class="tag">Formula · LG (phase a to ground)</b><div class="eq">Conditions: I<sub>b</sub> = I<sub>c</sub> = 0, V<sub>a</sub> = Z<sub>f</sub>I<sub>a</sub> → I<sub>a1</sub> = I<sub>a2</sub> = I<sub>a0</sub>, networks in <mark>series</mark></div><div class="eq"><b>I<sub>a1</sub> = E / (Z₁ + Z₂ + Z₀ + 3Z<sub>f</sub>)</b> &nbsp;;&nbsp; <b>I<sub>f</sub> = I<sub>a</sub> = 3I<sub>a1</sub></b> (Z₀ includes 3Z<sub>n</sub>)</div></div>
+<div class="fig" data-fig="psLG"></div>
+<div class="box f"><b class="tag">Formula · LL (phases b and c)</b><div class="eq">I<sub>a</sub> = 0, I<sub>b</sub> = −I<sub>c</sub>, V<sub>b</sub> − V<sub>c</sub> = Z<sub>f</sub>I<sub>b</sub> → I<sub>a0</sub> = 0, I<sub>a1</sub> = −I<sub>a2</sub>; positive ∥ negative</div><div class="eq"><b>I<sub>a1</sub> = E / (Z₁ + Z₂ + Z<sub>f</sub>)</b> &nbsp;;&nbsp; <b>I<sub>f</sub> = I<sub>b</sub> = −j√3 I<sub>a1</sub></b> → |I<sub>f</sub>| = √3E/(Z₁ + Z₂ + Z<sub>f</sub>)</div><div class="eq">No zero sequence → independent of neutral earthing; |I<sub>LL</sub>| = (√3/2) I<sub>3φ</sub> when Z₁ = Z₂</div></div>
+<div class="box f"><b class="tag">Formula · LLG (b, c to ground)</b><div class="eq">I<sub>a</sub> = 0, V<sub>b</sub> = V<sub>c</sub> = Z<sub>f</sub>(I<sub>b</sub> + I<sub>c</sub>) → I<sub>a0</sub> + I<sub>a1</sub> + I<sub>a2</sub> = 0</div><div class="eq"><b>I<sub>a1</sub> = E / [Z₁ + Z₂(Z₀ + 3Z<sub>f</sub>)/(Z₂ + Z₀ + 3Z<sub>f</sub>)]</b></div><div class="eq">I<sub>a2</sub> = −I<sub>a1</sub>(Z₀ + 3Z<sub>f</sub>)/(Z₂ + Z₀ + 3Z<sub>f</sub>) &nbsp;;&nbsp; I<sub>a0</sub> = −I<sub>a1</sub>Z₂/(Z₂ + Z₀ + 3Z<sub>f</sub>) &nbsp;;&nbsp; <b>I<sub>f</sub> = I<sub>b</sub> + I<sub>c</sub> = 3I<sub>a0</sub></b></div><div class="eq">Ungrounded neutral (Z₀ = ∞) → LLG becomes LL</div></div>
+<div class="box f"><b class="tag">Formula · LLL (symmetrical)</b><div class="eq"><b>I<sub>f</sub> = E / (Z₁ + Z<sub>f</sub>)</b>; only positive sequence; LLLG = LLL (balanced, I<sub>n</sub> = 0)</div></div>
+<div class="box star"><b class="tag">★ Frequently asked</b><ul><li>If LG fault current = 3-φ fault current at generator terminals → Z₀ + 3Z<sub>n</sub> = Z₁ (Z₁ = Z₂) — used to choose the neutral reactance.</li><li>Fault MVA (LG) = 3 × MVA<sub>base</sub>/(Z₁ + Z₂ + Z₀) (pu).</li><li>From test values: E/Z₁ = I<sub>3φ</sub>; √3E/(Z₁ + Z₂) = I<sub>LL</sub>; 3E/(Z₁ + Z₂ + Z₀) = I<sub>LG</sub> → solve for Z₁, Z₂, Z₀.</li></ul></div>
+
+<h2>13.8 Fault analysis with Z-bus</h2>
+<div class="box f"><b class="tag">Formula · fault at bus q</b><div class="eq">I<sub>f</sub> = V<sub>q</sub><sup>0</sup> / (Z<sub>qq</sub> + Z<sub>f</sub>)</div><div class="eq">Post-fault bus voltages: V<sub>i</sub> = V<sub>i</sub><sup>0</sup> − Z<sub>iq</sub>I<sub>f</sub> &nbsp;;&nbsp; line current I<sub>ij</sub> = (V<sub>i</sub> − V<sub>j</sub>)/z<sub>ij</sub></div><div class="eq">Unsymmetrical: use Z<sub>qq</sub> of each sequence Z-bus in the LG/LL/LLG formulae</div></div>
+
+<h2>13.9 Neutral earthing (system grounding)</h2>
+<table class="t"><tr><th>Method</th><th>Points</th></tr>
+<tr><td><b>Ungrounded (isolated)</b></td><td>LG fault → healthy phases rise to <b>√3 V<sub>ph</sub></b> (line voltage); capacitive fault current 3I<sub>C</sub> causes <mark>arcing ground</mark> (over-voltages 5–6 × V<sub>ph</sub>); earth faults hard to detect</td></tr>
+<tr><td><b>Solid</b> (effective)</td><td>Z<sub>n</sub> = 0; healthy phase voltage ≤ 80 % of line voltage when <mark>X₀/X₁ ≤ 3 and R₀/X₁ ≤ 1</mark> → "80 % arresters"; large fault current, easy relaying. Used ≤ 33 kV distribution and on EHV systems (220 kV and above)</td></tr>
+<tr><td><b>Resistance</b></td><td>limits earth-fault current; damps arcing ground; used for generators and 3.3–22 kV; I²R loss in R during fault; improves stability (power absorbed)</td></tr>
+<tr><td><b>Reactance</b></td><td>limits fault current; X₀/X₁ &gt; 3; less loss than resistance</td></tr>
+<tr><td><b>Resonant (Petersen coil / arc suppression coil)</b></td><td>L tuned to line capacitance: <b>L = 1/(3ω²C)</b> → inductive fault current cancels capacitive current → arc extinguishes itself; used on lines with frequent transient earth faults (33–132 kV). Coil short-time rated</td></tr>
+<tr><td>Earthing transformer</td><td><b>zig-zag</b> (or Y<sub>g</sub>–Δ) transformer gives a neutral for an ungrounded/Δ system</td></tr>
+<tr><td>Voltage-transformer earthing</td><td>high impedance, mainly for generators (detects earth fault)</td></tr></table>
+<p class="rem">Equipment earthing (bonding of metal frames) is for human safety; system/neutral earthing is for the system (stable neutral, protection, over-voltage control). Each generator neutral is usually earthed separately; with several generators on one bus often only one is earthed.</p>
+
+<!-- ============================== CHAPTER 14 ============================== -->
+<section class="chap" data-head="14 · Power System Stability">
+  <div class="cn">14</div><h1>Power System Stability</h1>
+  <p class="lead">Ability of synchronous machines to stay in step: steady-state, transient and dynamic stability, the swing equation, inertia constant, equal-area criterion, critical clearing and how to improve stability.</p>
+  <div class="fig" data-fig="pseac"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Types of stability</li><li>Steady-state stability</li><li>Swing equation &amp; H</li><li>Multi-machine equivalents</li><li>Synchronising power &amp; natural frequency</li><li>Equal-area criterion</li><li>Applications of EAC</li><li>Critical clearing angle &amp; time</li><li>Numerical solution</li><li>Improving stability</li><li>Voltage stability</li></ol></div>
+  <p class="wt">★ Often asked: P<sub>max</sub> = EV/X, H = KE/S, M = GH/πf, (H/πf)d²δ/dt² = P<sub>m</sub> − P<sub>e</sub>, A₁ = A₂, cos δ<sub>cr</sub> = (π − 2δ₀) sin δ₀ − cos δ₀, t<sub>cr</sub> = √(2H(δ<sub>cr</sub> − δ₀)/πfP<sub>m</sub>), H<sub>eq</sub> of parallel machines.</p>
+</section>
+
+<h2>14.1 Types of stability</h2>
+<table class="t"><tr><th>Type</th><th>Disturbance</th><th>Study</th></tr>
+<tr><td><b>Steady-state</b></td><td>small, gradual load changes</td><td>linearised; limit P<sub>max</sub> = EV/X at δ = 90°</td></tr>
+<tr><td><b>Transient</b></td><td>large, sudden: faults, line switching, loss of generator/load</td><td>non-linear swing equation; first swing (~1 s); EAC</td></tr>
+<tr><td><b>Dynamic</b> (small-signal)</td><td>small disturbances over longer time with AVR, governor</td><td>oscillations damped by PSS</td></tr>
+<tr><td>Voltage stability</td><td>heavy loading, VAR shortage</td><td>P-V / Q-V curves; voltage collapse</td></tr>
+<tr><td>Frequency stability</td><td>large generation–load imbalance</td><td>governor, load shedding</td></tr></table>
+<p class="rem">Steady-state limit &gt; transient limit (transient stability limit is reached sooner because the fault reduces power transfer). The transient stability limit is usually defined at δ ≈ 30–45° of normal operation.</p>
+
+<h2>14.2 Steady-state stability</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">P = (EV/X) sin δ &nbsp;;&nbsp; <b>P<sub>max</sub> = EV/X</b> (δ = 90°) &nbsp;;&nbsp; stable while dP/dδ &gt; 0 (0 &lt; δ &lt; 90°)</div><div class="eq">With resistance: max at δ = θ (impedance angle); P<sub>max</sub> = EV/Z − V²R/Z²</div></div>
+<ul><li>Raise the limit: higher E and V (excitation, voltage level), lower X (parallel lines, bundled conductors, <b>series capacitors</b>, lower-reactance machines/transformers), fast-acting AVR (dynamic limit).</li></ul>
+
+<h2>14.3 Swing equation &amp; inertia constant</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>H = stored kinetic energy at synchronous speed (MJ) / machine rating (MVA)</b> (seconds) = ½Jω<sub>s</sub>²/S</div><div class="eq">M = Jω<sub>s</sub> = 2HS/ω<sub>s</sub> = <b>HS/(πf)</b> MJ-s/elec-rad = HS/(180f) MJ-s/elec-deg</div><div class="eq"><b>M d²δ/dt² = P<sub>m</sub> − P<sub>e</sub> = P<sub>a</sub></b> &nbsp;;&nbsp; in pu on machine base: <b>(H/πf) d²δ/dt² = P<sub>m</sub> − P<sub>max</sub> sin δ</b> (δ in rad)</div><div class="eq">Change of base: H<sub>new</sub> = H<sub>old</sub> × S<sub>machine</sub>/S<sub>base,new</sub></div></div>
+<ul><li>Typical H: turbo-alternators (thermal) <mark class="p">4–9 s</mark> (2-pole ~ 6–9), hydro <mark class="p">2–4 s</mark>, synchronous condenser 1–1.25 s. Larger H → slower swings → more stable.</li>
+<li>Swing equation is a <b>non-linear second-order differential</b> equation (sin δ term) — no closed-form solution; solved graphically (EAC) or numerically.</li>
+<li>Motor: same equation with P<sub>a</sub> = P<sub>e</sub> − P<sub>m</sub> (electrical input minus shaft load).</li></ul>
+
+<h2>14.4 Multi-machine equivalents</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Machines swinging together (coherent, same bus): <b>H<sub>eq</sub> = (H₁S₁ + H₂S₂ + …)/S<sub>base</sub></b> (M<sub>eq</sub> = M₁ + M₂)</div><div class="eq">Two machines swinging against each other (non-coherent, on common base): <b>H<sub>eq</sub> = H₁H₂/(H₁ + H₂)</b>, P<sub>m,eq</sub> = (H₂P<sub>m1</sub> − H₁P<sub>m2</sub>)/(H₁ + H₂)</div></div>
+
+<h2>14.5 Synchronising power &amp; natural frequency</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Synchronising power coefficient <b>P<sub>s</sub> = dP/dδ = P<sub>max</sub> cos δ₀</b> (pu/elec rad) — "stiffness" of the coupling</div><div class="eq">Small oscillations: <b>ω<sub>n</sub> = √(πf P<sub>s</sub>/H)</b> rad/s &nbsp;;&nbsp; f<sub>n</sub> = ω<sub>n</sub>/2π (typically 1–2 Hz)</div><div class="eq">Synchronising torque T<sub>s</sub> = P<sub>s</sub>/ω<sub>s</sub></div></div>
+<ul><li>P<sub>s</sub> is maximum at no load (δ = 0) and zero at δ = 90°. Over-excited machine (bigger E) is more stiffly coupled.</li>
+<li>Rotor oscillations about the new equilibrium = <b>hunting</b>; damped by damper (amortisseur) windings.</li></ul>
+
+<h2>14.6 Equal-area criterion (single machine – infinite bus)</h2>
+<ul><li>Derived from the swing equation: dδ/dt = √((2/M)∫P<sub>a</sub>dδ); the rotor stops (dδ/dt = 0) only if ∫P<sub>a</sub>dδ = 0.</li>
+<li><b>A₁ (accelerating area, P<sub>m</sub> &gt; P<sub>e</sub>) = A₂ (decelerating area, P<sub>e</sub> &gt; P<sub>m</sub>)</b>. Stable if the available decelerating area up to δ<sub>max</sub> = π − δ₁ is ≥ A₁.</li>
+<li>Valid for <mark>one machine vs infinite bus or two machines</mark>; assumes constant P<sub>m</sub> (governor slow), constant E′ behind X′<sub>d</sub>, no damping, losses neglected. Not applicable to multi-machine systems.</li></ul>
+
+<h2>14.7 Applications of EAC</h2>
+<table class="t"><tr><th>Case</th><th>Result</th></tr>
+<tr><td>Sudden increase of input / load from P₀ to P₁</td><td>rotor overshoots to δ₂ &gt; δ₁ (A₁ = A₂); maximum step without losing step: A₁ = A₂ with δ₂ = π − δ₁</td></tr>
+<tr><td>Fault at a bus (P<sub>e</sub> = 0 during fault), original system restored</td><td>cos δ<sub>cr</sub> = (π − 2δ₀) sin δ₀ − cos δ₀</td></tr>
+<tr><td>Fault on one of two parallel lines, cleared by opening it</td><td>three curves: pre-fault P<sub>max1</sub>, during fault P<sub>max2</sub> (reduced), post-fault P<sub>max3</sub> (P<sub>max2</sub> &lt; P<sub>max3</sub> &lt; P<sub>max1</sub>)</td></tr>
+<tr><td>Fault at the sending end of a line (bus) &amp; line tripped</td><td>P<sub>max2</sub> = 0; post-fault with one line</td></tr>
+<tr><td>Auto-reclosing</td><td>adds decelerating area if reclosure is successful</td></tr></table>
+<div class="box f"><b class="tag">Formula · general critical clearing angle</b><div class="eq">δ<sub>max</sub> = π − sin⁻¹(P<sub>m</sub>/P<sub>max3</sub>)</div><div class="eq"><b>cos δ<sub>cr</sub> = [P<sub>m</sub>(δ<sub>max</sub> − δ₀) + P<sub>max3</sub> cos δ<sub>max</sub> − P<sub>max2</sub> cos δ₀] / (P<sub>max3</sub> − P<sub>max2</sub>)</b> (angles in rad)</div><div class="eq">Bus fault (P<sub>max2</sub> = 0, P<sub>max3</sub> = P<sub>max1</sub>): cos δ<sub>cr</sub> = (π − 2δ₀) sin δ₀ − cos δ₀</div></div>
+
+<h2>14.8 Critical clearing time</h2>
+<div class="box f"><b class="tag">Formula · only when P<sub>e</sub> = 0 during the fault (P<sub>a</sub> = P<sub>m</sub> constant)</b><div class="eq">δ = δ₀ + (πf P<sub>m</sub>/2H) t² &nbsp;⇒&nbsp; <b>t<sub>cr</sub> = √(2H(δ<sub>cr</sub> − δ₀) / (πf P<sub>m</sub>))</b> (δ in rad)</div></div>
+<ul><li>If the fault is cleared before t<sub>cr</sub> the system is stable. For faults with P<sub>e</sub> ≠ 0, t<sub>cr</sub> is found by step-by-step solution.</li>
+<li>Fault clearing time = relay time + breaker time; modern EHV: 3–5 cycles (60–100 ms).</li></ul>
+<div class="fig" data-fig="psswing"></div>
+
+<h2>14.9 Numerical solution of the swing equation</h2>
+<ul><li><b>Point-by-point (step-by-step)</b> method: assume P<sub>a</sub> constant over each small interval Δt (≈ 0.05 s); Δδ<sub>n</sub> = Δδ<sub>n−1</sub> + (Δt)²P<sub>a(n−1)</sub>/M; at a discontinuity (fault applied/cleared) use the average of P<sub>a</sub> before and after.</li>
+<li>Also modified Euler, Runge–Kutta (4th order) for multi-machine studies. Plot δ vs t = <b>swing curve</b>: δ reaching a maximum and turning back → stable (first swing); δ increasing without limit → unstable.</li></ul>
+
+<h2>14.10 Improving transient stability</h2>
+<ul><li><mark>Faster fault clearing</mark>: fast relays, fast breakers (SF₆, 2–3 cycles).</li>
+<li><b>Auto-reclosing</b> (most faults are transient), <b>single-pole switching</b> (healthy phases keep transferring power).</li>
+<li>Raise P<sub>max</sub>: higher voltage, lower X (more parallel lines, bundled conductors, series capacitors), high-speed excitation (high ceiling voltage), <b>power system stabiliser</b> (PSS) for damping.</li>
+<li>Reduce accelerating power: <b>fast valving</b> of turbines, <b>braking resistors</b> (dynamic braking), generator tripping, controlled system separation, load shedding.</li>
+<li>Higher inertia (H) machines; neutral earthing through resistance (fault power absorbed in R); HVDC links with fast power modulation; FACTS (TCSC, SVC, STATCOM).</li></ul>
+
+<h2>14.11 Voltage stability</h2>
+<ul><li>Ability to keep acceptable voltages at all buses after a disturbance. Caused mainly by <b>shortage of reactive power</b> and heavy loading; OLTC actions and induction motor loads can accelerate collapse.</li>
+<li><b>P-V (nose) curve</b>: as load rises, V falls slowly then sharply; the nose point = maximum loadability. <b>Q-V curve</b>: dQ/dV &gt; 0 stable.</li>
+<li>Remedies: reactive compensation near loads (SVC, STATCOM, capacitors), blocking OLTCs, under-voltage load shedding.</li></ul>
+
+<!-- ============================== CHAPTER 15 ============================== -->
+<section class="chap" data-head="15 · Switchgear: Circuit Breakers, Fuses &amp; Isolators">
+  <div class="cn">15</div><h1>Switchgear: Circuit Breakers, Fuses &amp; Isolators</h1>
+  <p class="lead">How an arc forms and is extinguished, restriking and recovery voltages, current chopping and resistance switching, breaker ratings, the main types of breaker, fuses and isolators.</p>
+  <div class="fig" data-fig="psrrrv"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Switchgear family</li><li>Arc formation</li><li>Arc interruption theories</li><li>Restriking &amp; recovery voltage, RRRV</li><li>Current chopping &amp; capacitive switching</li><li>Resistance switching</li><li>Ratings</li><li>Types of breakers</li><li>SF₆ &amp; vacuum in detail</li><li>Fuses</li><li>Isolators, LV breakers</li></ol></div>
+  <p class="wt">★ Often asked: f<sub>n</sub> = 1/2π√(LC), peak restriking 2V<sub>m</sub>, RRRV, current chopping V = i√(L/C), R = ½√(L/C), making = 2.55 × breaking, SF₆ electronegative, vacuum best for 11–33 kV, HRC fuse, isolator off-load.</p>
+</section>
+
+<h2>15.1 The switchgear family</h2>
+<table class="t"><tr><th>Device</th><th>Operates under</th><th>Breaking capacity</th></tr>
+<tr><td><b>Isolator</b> (disconnector)</td><td><mark>no load only</mark> (off-load) — gives visible isolation for maintenance</td><td>zero</td></tr>
+<tr><td>Load-break switch</td><td>normal load</td><td>full-load current</td></tr>
+<tr><td><b>Fuse</b></td><td>faults / overloads only (one-time)</td><td>high (HRC)</td></tr>
+<tr><td><b>Circuit breaker</b></td><td>no load, full load and <b>fault</b>; manual or automatic (relay)</td><td>3-φ short-circuit MVA at its location</td></tr></table>
+<p class="rem">Sequence to de-energise: <b>open breaker → open isolators → close earth switch</b>. To energise: open earth switch → close isolators → close breaker. Isolators are interlocked with the breaker.</p>
+
+<h2>15.2 Arc formation</h2>
+<ul><li>When contacts part on fault current, the contact area shrinks → current density and temperature soar; the tiny gap has a huge field (V/d) → <b>field emission</b> and <b>thermal emission</b> start the arc; <b>thermal ionisation</b> keeps it going.</li>
+<li>Arc = column of ionised gas (plasma), resistive (unity pf), negative resistance characteristic (resistance falls as current/temperature rises).</li>
+<li>Arc conductance depends on number of free electrons, arc diameter, and inversely on arc length. De-ionisation by <b>recombination</b>, <b>diffusion</b>, <b>cooling</b> and sweeping away of ions.</li>
+<li><b>Arcing time</b> = contact separation to arc extinction. <b>Opening time</b> = trip signal to contact separation. Breaker operating (interrupting) time = opening + arcing time. Total clearing time = relay time + breaker time.</li></ul>
+
+<h2>15.3 Arc interruption</h2>
+<ul><li><b>High-resistance method</b>: increase arc resistance (lengthen, cool, split, constrict the arc) until current falls to zero. Used for <b>DC breakers</b> and low-capacity AC (air-break, MCB with arc chutes / splitters). Large energy dissipated.</li>
+<li><b>Low-resistance (current-zero) method</b>: for AC; keep arc resistance low until the natural current zero (100 times per second at 50 Hz), then make the gap recover dielectric strength faster than the voltage rises across it, so the arc does not restrike.</li>
+<li><b>Slepian's recovery-rate theory</b>: arc is extinguished if the rate of rise of dielectric strength of the gap exceeds the rate of rise of restriking voltage. Ignores energy balance.</li>
+<li><b>Cassie's / energy-balance theory</b>: arc is extinguished if heat removed from the gap exceeds the heat generated (i²r) just after current zero.</li></ul>
+
+<h2>15.4 Restriking &amp; recovery voltage</h2>
+<ul><li><b>Restriking voltage (TRV)</b>: the transient voltage across the contacts just after current zero (high-frequency oscillation of system L and C).</li>
+<li><b>Recovery voltage</b>: the normal power-frequency voltage across the open contacts after the transients die out.</li>
+<li><b>Active recovery voltage</b>: instantaneous value of recovery voltage at the instant of arc extinction = k₁k₂V<sub>m</sub> sin φ (φ = fault pf angle, ~90°; k₁ armature reaction factor ≤ 1; k₂ = 1 earthed fault &amp; neutral, <mark>1.5 first-pole-to-clear</mark> otherwise).</li>
+<li>Arc voltage: voltage across contacts during arcing (low, nearly in phase with current, rectangular).</li></ul>
+<div class="box f"><b class="tag">Formula · fault at breaker terminal (L = source, C = stray)</b><div class="eq">v<sub>r</sub> = V<sub>m</sub>(1 − cos ω<sub>n</sub>t), <b>f<sub>n</sub> = 1/(2π√(LC))</b></div><div class="eq">Peak restriking voltage = <b>2V<sub>m</sub></b> at t = π√(LC) = 1/(2f<sub>n</sub>)</div><div class="eq">Max RRRV = V<sub>m</sub>ω<sub>n</sub> = V<sub>m</sub>/√(LC) (at t = (π/2)√(LC)) &nbsp;;&nbsp; <b>average RRRV = 2V<sub>m</sub>/(π√(LC)) = 4f<sub>n</sub>V<sub>m</sub></b></div></div>
+<ul><li>RRRV (kV/µs) depends on circuit L and C, not on the breaker. Severe for short-line faults and faults near large reactors.</li></ul>
+
+<h2>15.5 Current chopping &amp; capacitive switching</h2>
+<ul><li><b>Current chopping</b>: when interrupting small inductive currents (transformer magnetising current, reactor current) a breaker with strong extinguishing power (air-blast, vacuum) forces the current to zero <mark>before</mark> its natural zero. Energy ½Li² in L transfers to C: <b>v = i√(L/C)</b> → dangerous over-voltage, may cause restrikes.</li>
+<li><b>Capacitive current</b> (unloaded lines, cables, capacitor banks): after interruption the capacitor keeps V<sub>m</sub>; half a cycle later the contact voltage is 2V<sub>m</sub>; if it restrikes, voltages escalate to 3V<sub>m</sub>, 5V<sub>m</sub> …. Breakers must be <b>restrike-free</b> (SF₆, vacuum).</li></ul>
+
+<h2>15.6 Resistance switching</h2>
+<ul><li>A resistor (often with a sphere gap) across the breaker contacts damps the TRV oscillations, reduces RRRV and chopping over-voltage, helps the breaker interrupt.</li>
+<li>Critical damping value <b>R = ½√(L/C)</b>; R &lt; ½√(L/C) → over-damped (no oscillation). Damped frequency f = (1/2π)√(1/LC − 1/(4R²C²)).</li>
+<li><b>Pre-insertion resistors</b> are used when <i>closing</i> EHV lines to limit switching surges.</li></ul>
+
+<h2>15.7 Ratings of a circuit breaker</h2>
+<div class="fig" data-fig="psbreaking"></div>
+<table class="t"><tr><th>Rating</th><th>Meaning</th></tr>
+<tr><td>Rated voltage, frequency, normal current</td><td>continuous duty (RMS)</td></tr>
+<tr><td><b>Breaking capacity (symmetrical)</b></td><td>RMS of AC component of fault current at contact separation; MVA = √3 × V × I<sub>sym</sub></td></tr>
+<tr><td>Asymmetrical breaking</td><td>RMS including DC component: √(I<sub>ac</sub>² + I<sub>dc</sub>²)</td></tr>
+<tr><td><b>Making capacity</b></td><td>peak of first major loop when closing on a fault: <mark>2.55 × symmetrical breaking current</mark> (= 1.8 × √2)</td></tr>
+<tr><td>Short-time current rating</td><td>RMS current carried for 1 s or 3 s without damage (thermal &amp; mechanical); for coordination with relays</td></tr>
+<tr><td>Operating duty</td><td>O – 3 min – CO – 3 min – CO (non-auto-reclose) or O – 0.3 s – CO – 3 min – CO (auto-reclose); O = open, CO = close then open</td></tr></table>
+
+<h2>15.8 Types of circuit breakers</h2>
+<table class="keep t"><tr><th>Type</th><th>Medium</th><th>Range</th><th>Points</th></tr>
+<tr><td>Air-break (ACB)</td><td>air at atmospheric pressure</td><td>LV up to ~15 kV</td><td>arc runners, arc chutes, magnetic blow-out; no fire risk</td></tr>
+<tr><td>Bulk oil (BOCB, dead tank)</td><td>transformer oil</td><td>up to 66 kV (old)</td><td>oil both quenches and insulates; fire risk, maintenance; arc decomposes oil → <b>hydrogen</b> (~70 %) cools arc</td></tr>
+<tr><td>Minimum oil (MOCB, live tank)</td><td>little oil; porcelain for insulation</td><td>3.3–132 kV (old)</td><td>less oil, less fire risk</td></tr>
+<tr><td>Air-blast (ABCB)</td><td>compressed air (20–30 bar)</td><td>132–400 kV (old)</td><td>axial / cross / radial blast; fast; noisy; compressor plant; current chopping</td></tr>
+<tr><td><b>SF₆</b></td><td>sulphur hexafluoride gas</td><td><mark>33 kV to 765 kV</mark> (dominant HV/EHV)</td><td>puffer / self-blast; restrike-free; low maintenance; GIS</td></tr>
+<tr><td><b>Vacuum (VCB)</b></td><td>vacuum (10⁻⁵ to 10⁻⁷ torr)</td><td><mark>3.3–33 kV</mark> (some to 72 kV)</td><td>tiny contact gap, long life, maintenance-free; may chop current</td></tr></table>
+
+<h2>15.9 SF₆ and vacuum breakers</h2>
+<ul><li><b>SF₆</b>: colourless, odourless, non-toxic, non-flammable, heavy (5× air); dielectric strength <mark>2.5–3 × air</mark> at same pressure (~89 kV/cm); <b>electronegative</b> — captures free electrons forming heavy negative ions → very fast recovery of dielectric strength; good heat transfer. Arc products (lower fluorides, metal fluorides) are toxic &amp; corrosive → filters; gas liquefies at low temperature/high pressure (heaters); strong greenhouse gas → leak monitoring.</li>
+<li><b>GIS</b> (gas-insulated substation): whole switchyard in SF₆-filled metal enclosures — ~10 % of the space of an air-insulated yard; for cities, hydro caverns.</li>
+<li><b>Vacuum</b>: dielectric strength very high for small gaps (~10 mm at 33 kV); arc is a metal-vapour plasma from the contacts; at current zero the vapour condenses on shields in microseconds → very fast recovery; contacts of Cu–Cr; spiral / axial-magnetic-field contacts keep the arc diffuse. Ideal for frequent switching (capacitor banks, motors, arc furnaces). Creating good vacuum is costly at high voltage.</li></ul>
+<p class="tip"><b>Exam tip:</b> highest dielectric strength per gap → vacuum; best arc-quenching gas → SF₆; current chopping → air-blast &amp; vacuum; fire hazard → oil.</p>
+
+<h2>15.10 Fuses</h2>
+<ul><li>Cheapest protection: element melts when I²t exceeds its limit. Inverse time-current characteristic; no relay needed; one-time device.</li>
+<li>Element materials: tin, lead, zinc (low melting point), copper, <b>silver</b> (HRC — stable, no oxidation, high conductivity).</li>
+<li><b>Rewirable (kit-kat)</b>: cheap, domestic; poor discrimination, deteriorates. <b>HRC cartridge</b>: silver element in quartz sand in a ceramic body — sand absorbs arc energy; <b>current limiting</b> (cuts off before first peak), high breaking capacity, reliable, no maintenance. <b>Drop-out / expulsion fuse</b>: on 11 kV distribution transformers (boric acid / fibre produces gas).</li></ul>
+<div class="box f"><b class="tag">Formula · fuse terms</b><div class="eq">Fusing factor = minimum fusing current / current rating (&gt; 1; ≈ 1.25–1.5 HRC, ~2 rewirable)</div><div class="eq">Total operating time = pre-arcing (melting) time + arcing time &nbsp;;&nbsp; fusing current ∝ d<sup>3/2</sup> (Preece's law)</div></div>
+<ul><li>Cut-off current = peak current actually reached (≪ prospective current for HRC). Prospective current = RMS current that would flow if the fuse were a link.</li></ul>
+
+<h2>15.11 LV protective devices</h2>
+<ul><li><b>MCB</b>: thermal (bimetal) trip for overload + magnetic trip for short circuit; curves B (3–5 I<sub>n</sub>), C (5–10 I<sub>n</sub>), D (10–20 I<sub>n</sub>).</li>
+<li><b>MCCB</b>: larger currents (up to ~2500 A), adjustable trips.</li>
+<li><b>RCCB / ELCB</b>: trips on residual (earth leakage) current — <mark class="p">30 mA</mark> for human protection, 100–300 mA for fire protection.</li></ul>
+
+<!-- ============================== CHAPTER 16 ============================== -->
+<section class="chap" data-head="16 · Protective Relays &amp; Protection Schemes">
+  <div class="cn">16</div><h1>Protective Relays &amp; Protection Schemes</h1>
+  <p class="lead">Relays of every kind, protection of each equipment, lightning, earthing and sub-stations.</p>
+  <div class="fig" data-fig="psidmt"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Requirements &amp; zones</li><li>CT, PT, CVT</li><li>Relay terms, PSM, TMS</li><li>Relay types</li><li>Over-current relays &amp; grading</li><li>Directional relays</li><li>Distance relays</li><li>Differential protection</li><li>Transformer protection</li><li>Generator protection</li><li>Bus-bar protection</li><li>Feeder / line protection</li><li>Lightning protection &amp; arresters</li><li>Insulation coordination</li><li>Earthing</li><li>Sub-stations</li></ol></div>
+  <p class="wt">★ Often asked: PSM, IDMT formula, impedance / reactance / mho choice, 3 zones, Merz–Price, Buchholz, 2nd-harmonic restraint, negative-sequence &amp; loss-of-field relays, ZnO, BIL.</p>
+</section>
+
+<h2>16.1 Requirements &amp; zones of protection</h2>
+<table class="t"><tr><th>Quality</th><th>Meaning</th></tr>
+<tr><td><b>Selectivity</b> (discrimination)</td><td>trip only the faulty section, nothing more</td></tr>
+<tr><td><b>Speed</b></td><td>clear fast — less damage, better stability</td></tr>
+<tr><td><b>Sensitivity</b></td><td>detect the smallest fault current in its zone</td></tr>
+<tr><td><b>Reliability</b> = dependability + security</td><td>operate when needed (dependability); never operate when not needed (security)</td></tr>
+<tr><td>Simplicity, economy</td><td>fewest components; protection cost a few % of equipment cost</td></tr></table>
+<ul><li>System divided into overlapping <b>zones</b> (generator, transformer, bus, line, motor); each zone's boundary is at a CT; adjacent zones <mark>overlap around circuit breakers</mark> so no part is left unprotected.</li>
+<li><b>Primary protection</b>: first line, fast. <b>Back-up</b>: operates with a time delay if primary fails — <b>local back-up</b> (in the same station, breaker-failure scheme) or <b>remote back-up</b> (relay at the next station upstream; disconnects more).</li>
+<li><b>Unit protection</b> (differential, pilot): responds only to faults inside its zone — cannot give back-up. <b>Non-unit</b> (over-current, distance): sees faults beyond its zone → provides back-up.</li></ul>
+
+<h2>16.2 Instrument transformers</h2>
+<ul><li><b>CT</b>: series device, secondary 1 A or 5 A; <mark>never open-circuit the secondary</mark> while primary carries current (no back mmf → core saturates → very high voltage, heating). Burden in VA. Bar-primary (single turn) for high currents.</li>
+<li><b>Metering CT</b>: accurate up to ~120 % of rated current, saturates early (protects meters). <b>Protection CT</b>: must stay accurate up to many times rated current → higher knee-point voltage, bigger core (accuracy class 5P10, 5P20; PS class).</li>
+<li>Core-balance CT (CBCT): all three phases pass through one core → measures residual (earth-fault) current. Summation CT adds several currents.</li>
+<li><b>PT / VT</b>: shunt device, secondary <mark class="p">110 V</mark> line (63.5 V phase); <mark>never short the secondary</mark>. Used up to ~132 kV.</li>
+<li><b>CVT</b> (capacitor voltage transformer): capacitor divider + small transformer, for 132 kV and above — cheaper; also couples <b>PLCC</b> carrier signals to the line. Line (wave) trap: parallel LC tuned to carrier frequency, blocks carrier from the substation bus, passes 50 Hz.</li></ul>
+
+<h2>16.3 Relay terms</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Pick-up current = rated CT secondary × current (plug) setting</div><div class="eq"><b>PSM = fault current in relay coil / pick-up current</b> = I<sub>f</sub> / (CT ratio × plug setting × rated secondary)</div><div class="eq">Actual operating time = time from curve at that PSM × <b>TMS</b> (time multiplier setting, 0.05–1)</div><div class="eq">Reset (drop-off) ratio = reset value / pick-up value (&lt; 1; electromechanical attraction 0.6–0.9 DC, 0.9–0.95 AC; induction ≈ 0.95–1)</div></div>
+<ul><li>Operating time: fault start to relay contact closing. Reset time: fault cleared to relay back to normal. Burden: VA consumed by the relay on the CT/PT.</li>
+<li>Over-reach: relay operates for faults beyond its set reach (security problem). Under-reach: fails to operate for faults inside (dependability problem).</li></ul>
+
+<h2>16.4 Relay types by construction</h2>
+<table class="t"><tr><th>Type</th><th>Points</th></tr>
+<tr><td>Electromagnetic attraction (plunger, hinged armature, balanced beam)</td><td>AC &amp; DC; instantaneous; F ∝ I²; on AC force pulsates at 2f (chatter) → shading ring; poor reset ratio</td></tr>
+<tr><td>Induction disc (shaded pole / watt-hour type)</td><td><mark>AC only</mark>; torque ∝ φ₁φ₂ sin α; inherently inverse-time; IDMT over-current, directional</td></tr>
+<tr><td>Induction cup</td><td>light rotor, high torque → fast (≈ 1–2 cycles); directional, distance (mho, reactance)</td></tr>
+<tr><td>Thermal</td><td>bimetal; motor overload</td></tr>
+<tr><td>Static (solid-state)</td><td>comparators (amplitude / phase), low burden, fast, no moving parts</td></tr>
+<tr><td><b>Numerical (microprocessor)</b></td><td>samples &amp; computes; many functions in one box, self-check, fault &amp; disturbance recording, communication (IEC 61850)</td></tr></table>
+<div class="box f"><b class="tag">Formula · universal torque equation</b><div class="eq">T = K₁I² + K₂V² + K₃VI cos(θ − τ) + K (spring)</div><div class="eq">OC relay: K₁ &gt; 0 only · directional: K₃ · impedance: K₁ &gt; 0, K₂ &lt; 0 · reactance: K₁ &gt; 0, K₃ &lt; 0 with τ = 90° · mho: K₃ &gt; 0, K₂ &lt; 0</div></div>
+
+<h2>16.5 Over-current relays</h2>
+<table class="t"><tr><th>Characteristic</th><th>Operating time</th><th>Use</th></tr>
+<tr><td>Instantaneous</td><td>≈ 0.1 s, no intentional delay</td><td>high-set unit; far from source</td></tr>
+<tr><td>Definite time</td><td>fixed (× TMS) whatever the current</td><td>when fault level varies widely</td></tr>
+<tr><td><b>IDMT (normal inverse)</b></td><td><b>t = 0.14 × TMS / (PSM<sup>0.02</sup> − 1)</b>; becomes definite at high PSM (core saturation) — 3 s at PSM 10 for TMS 1</td><td>distribution feeders</td></tr>
+<tr><td>Very inverse</td><td>t = 13.5 × TMS / (PSM − 1)</td><td>where fault current falls a lot with distance</td></tr>
+<tr><td>Extremely inverse</td><td>t = 80 × TMS / (PSM² − 1)</td><td>coordination with fuses, motor starting, cold load</td></tr></table>
+<ul><li><b>Grading of radial feeders</b>: by <b>time</b> (relay nearest the source slowest — long delays near source), by <b>current</b> (settings rise towards source — poor when fault current changes little along the line), or <b>both</b> with IDMT relays (best). Grading (discrimination) margin ≈ 0.3–0.4 s (breaker time + overshoot + safety).</li>
+<li>Complete protection of a 3-φ circuit: <mark>2 over-current + 1 earth-fault relay</mark> (earth-fault relay in the residual circuit, set at 20–40 %).</li>
+<li>Not suitable alone for transmission lines (reach varies with source impedance); used in distribution, motors, transformers (back-up).</li></ul>
+<p class="trap"><b>× Trap:</b> higher PSM → shorter time; higher TMS → longer time (time ∝ TMS).</p>
+
+<h2>16.6 Directional relays</h2>
+<ul><li>Trip only when power/current flows in a set direction (relative to a polarising voltage). Torque T = K VI cos(θ − τ) − K₀; τ = maximum torque angle (MTA).</li>
+<li>Connections: 90° (quadrature, most used — current I<sub>a</sub> with voltage V<sub>bc</sub>), 30°, 60°. Using another phase's voltage avoids the <b>dead zone</b> (close-in fault → V ≈ 0 → no torque).</li>
+<li>Uses: <b>reverse-power</b> protection (generator motoring), parallel feeders &amp; ring mains (directional relays at the receiving end, non-directional at the sending end), interconnectors.</li>
+<li>Ring main: relays graded clockwise and anticlockwise separately (directional relays at each breaker pointing away from the bus).</li></ul>
+
+<h2>16.7 Distance relays</h2>
+<div class="fig" data-fig="psrx"></div>
+<ul><li>Compare V and I at the relay: Z<sub>seen</sub> = V/I ∝ distance to the fault. Operate when Z<sub>seen</sub> &lt; Z<sub>set</sub> (within reach). Relay Z<sub>seen</sub> (secondary) = Z<sub>primary</sub> × CT ratio / PT ratio.</li></ul>
+<table class="t"><tr><th>Relay</th><th>R-X characteristic</th><th>Directional?</th><th>Arc resistance</th><th>Power swing</th><th>Best for</th></tr>
+<tr><td><b>Impedance</b> (voltage-restrained OC)</td><td>circle centred at origin</td><td>no (needs directional unit)</td><td>moderate effect</td><td>moderate</td><td><mark>medium lines</mark></td></tr>
+<tr><td><b>Reactance</b> (directionally restrained OC)</td><td>straight line X = const</td><td>no</td><td><mark>not affected</mark></td><td><b>most affected</b> (also trips on load)</td><td><mark>short lines</mark>, earth faults</td></tr>
+<tr><td><b>Mho</b> (admittance)</td><td>circle through origin</td><td><mark>inherently directional</mark></td><td>most affected</td><td><b>least affected</b> (least area)</td><td><mark>long lines</mark></td></tr></table>
+<div class="fig" data-fig="pszones"></div>
+<table class="t"><tr><th>Zone</th><th>Reach</th><th>Time</th></tr>
+<tr><td>Zone 1</td><td>80–90 % of own line (not 100 %, to avoid over-reach from CT/PT errors)</td><td>instantaneous</td></tr>
+<tr><td>Zone 2</td><td>100 % own line + ~50 % of next (shortest) line</td><td>~0.3–0.5 s</td></tr>
+<tr><td>Zone 3</td><td>100 % own + 100 % next + ~20 % beyond (remote back-up)</td><td>~0.6–1 s</td></tr></table>
+<ul><li>With one-end infeed only ~80 % of the line gets high-speed tripping; with both ends ~60 %. Carrier inter-tripping gives 100 % fast clearance.</li>
+<li>Problems: arc resistance (under-reach), power swings (blocking relays), load encroachment on zone 3 (use lenticular / quadrilateral characteristics), infeed effect, mutual coupling, fuse failure of PT.</li>
+<li>Offset mho is used for <b>loss of excitation</b> of generators and as a back-up/starting element.</li></ul>
+
+<h2>16.8 Differential protection</h2>
+<div class="fig" data-fig="psdiff"></div>
+<ul><li><b>Merz–Price circulating current</b>: CTs at both ends, secondaries joined by pilot wires, relay across equipotential points. Normal / through fault: I₁ = I₂ → no current in relay. Internal fault: (I₁ − I₂) flows → trips. Unit protection, fast, selective.</li>
+<li>Problems: CT mismatch &amp; saturation on heavy <b>through faults</b>, pilot-wire impedance, transformer ratio &amp; phase shift, tap changing, magnetising inrush.</li>
+<li><b>Percentage (biased) differential</b>: restraining coil carries the through current (I₁ + I₂)/2, operating coil (I₁ − I₂). Trips when I<sub>op</sub> &gt; slope × I<sub>restraint</sub> + I<sub>min</sub>. Slope 5–15 % generators &amp; bus, 20–45 % transformers &amp; lines.</li>
+<li><b>Voltage-balance</b> (opposed voltage) type: CT secondaries in series opposition; relay in series with pilots — used for feeders (Translay is a variant).</li></ul>
+<div class="fig" data-fig="psbias"></div>
+
+<h2>16.9 Transformer protection</h2>
+<ul><li><b>Differential</b> (above ~5 MVA) — CT connections <mark>opposite</mark> to the power transformer: Y side CTs in Δ, Δ side CTs in Y (corrects 30° shift and removes zero sequence); CT ratios chosen to balance currents (interposing CTs if needed).</li>
+<li><b>Magnetising inrush</b> on switching: up to 6–10 × full load, only on one side → looks like an internal fault. Rich in <b>2nd harmonic</b> (DC offset, unsymmetrical) → <mark>2nd-harmonic restraint</mark> (or time delay / kick fuse). Over-excitation (V/f high) → 5th-harmonic restraint.</li>
+<li><b>Buchholz relay</b> (oil-immersed transformers with conservator, usually &gt; 500–750 kVA): in the pipe between tank and conservator. Upper float → <b>alarm</b> on slow gas accumulation (incipient faults: core-bolt insulation, inter-turn, poor joints). Lower flap / float → <b>trip</b> on oil surge (severe internal fault). Gas analysis tells the fault type.</li>
+<li>Restricted earth-fault (REF) for star windings; over-current &amp; earth-fault back-up; over-fluxing (V/f) relay; temperature (oil &amp; winding temperature indicators); pressure relief device; sudden-pressure relay.</li></ul>
+<div class="fig" data-fig="psbuch"></div>
+<table class="t"><tr><th>Power transformer</th><th>Its CTs</th></tr>
+<tr><td>Y / Δ</td><td>Δ / Y</td></tr><tr><td>Δ / Y</td><td>Y / Δ</td></tr><tr><td>Y / Y</td><td>Δ / Δ</td></tr><tr><td>Δ / Δ</td><td>Y / Y</td></tr></table>
+
+<h2>16.10 Generator protection</h2>
+<table class="t"><tr><th>Abnormality</th><th>Protection</th></tr>
+<tr><td>Stator phase &amp; earth faults</td><td><b>differential (Merz–Price)</b>; restricted earth fault; 100 % stator earth fault (3rd harmonic / injection) — with resistance-earthed neutral ~ 5–15 % of winding near neutral is unprotected: unprotected fraction = R<sub>n</sub>I<sub>set</sub>/V<sub>ph</sub></td></tr>
+<tr><td>Stator inter-turn fault</td><td>split-phase (transverse differential) protection</td></tr>
+<tr><td><b>Unbalanced load</b></td><td><mark>negative-sequence relay</mark> (I₂²t = K) — rotor surface heating by double-frequency currents</td></tr>
+<tr><td>Rotor (field) earth fault</td><td>rotor earth-fault relay (first fault alarm; second fault → unbalance, vibration)</td></tr>
+<tr><td><b>Loss of excitation</b></td><td><mark>offset mho relay</mark> (impedance moves into 4th quadrant); machine runs as induction generator drawing VAR</td></tr>
+<tr><td><b>Loss of prime mover</b> (motoring)</td><td><mark>reverse-power relay</mark> (watt-metric, directional, with time delay)</td></tr>
+<tr><td>Over-speed, over-voltage</td><td>over-speed device on governor; over-voltage relay (hydro sets)</td></tr>
+<tr><td>Overload / overheating</td><td>RTDs / thermocouples embedded in stator; thermal relays</td></tr>
+<tr><td>Pole slipping, under/over frequency, back-up</td><td>pole-slip relay, frequency relays, voltage-restrained OC</td></tr></table>
+
+<h2>16.11 Bus-bar protection</h2>
+<ul><li>Bus faults are rare but very severe (fault level highest). Schemes: back-up by remote OC/distance relays (slow), <b>differential (circulating current)</b> with all incoming and outgoing CTs, <b>high-impedance differential</b> (stable against CT saturation), <b>frame-leakage (fault bus)</b> protection for metal-clad switchgear (frame insulated and earthed through a CT), check zone to prevent false trips, numerical low-impedance bus protection.</li></ul>
+
+<h2>16.12 Feeder &amp; line protection</h2>
+<ul><li><b>Radial feeders</b>: time / current graded OC + EF relays. <b>Parallel feeders</b>: non-directional at sending end, directional at receiving end. <b>Ring mains</b>: directional OC graded both ways.</li>
+<li><b>Transmission lines</b>: distance protection (main), with carrier aided schemes; directional earth-fault; auto-reclosure (most faults are transient — 80–90 %).</li>
+<li><b>Pilot-wire differential</b> for short lines (up to ~15–30 km): Merz–Price, Translay; drawbacks — pilot cost, induced voltages, supervision.</li>
+<li><b>Carrier-current protection</b> (PLCC, 50–500 kHz over the line itself via CVT + line trap): <b>directional comparison</b> (compare fault direction at both ends) and <b>phase comparison</b> (compare phase of currents at both ends; in-phase within the zone → trip). Gives 100 % high-speed clearance on EHV lines. Optical fibre (OPGW) now widely used.</li></ul>
+
+<h2>16.13 Lightning protection &amp; arresters</h2>
+<ul><li>Direct strokes on lines → protect with <b>overhead earth (shield) wires</b> above the conductors (shielding angle ≈ 30°), low <b>tower-footing resistance</b> (&lt; 10 Ω, counterpoise) to avoid back-flashover. Substations: earth wires / lightning masts.</li>
+<li><b>Lightning arresters (surge diverters)</b>: no current at normal voltage; conduct to earth at over-voltage; stop conducting (reseal) after the surge. Placed as close as possible to the equipment protected (transformer).</li></ul>
+<table class="t"><tr><th>Arrester</th><th>Points</th></tr>
+<tr><td>Rod gap</td><td>cheapest; no follow-current interruption; affected by weather; steep waves pass</td></tr>
+<tr><td>Horn gap</td><td>arc rises and lengthens up the horns and breaks itself; slow</td></tr>
+<tr><td>Expulsion type</td><td>fibre tube gas blows the arc out; distribution lines up to 33 kV</td></tr>
+<tr><td>Valve type (SiC)</td><td>series spark gaps + non-linear SiC blocks (I ∝ V<sup>n</sup>, n ≈ 2–6)</td></tr>
+<tr><td><b>Metal-oxide (ZnO) — gapless</b></td><td><mark>most used today</mark>; very non-linear (n ≈ 25–50), practically no leakage at normal voltage → no series gap needed, fast response, high energy absorption</td></tr></table>
+<div class="fig" data-fig="psla"></div>
+<ul><li>Arrester voltage rating ≈ coefficient of earthing × highest system voltage (line): <b>80 % arrester</b> on effectively earthed systems, 100 % on isolated neutral systems. Surge absorber (e.g. Ferranti surge absorber, capacitor + inductor) reduces steepness of the wave rather than diverting it.</li></ul>
+
+<h2>16.14 Insulation coordination</h2>
+<div class="fig" data-fig="pslavt"></div>
+<ul><li>Matching the insulation strengths of equipment with the protective level of arresters so that a surge is <mark>always diverted by the arrester before it can damage equipment</mark>, and flashover (if any) occurs only at chosen places (line insulators/gaps), not inside transformers.</li>
+<li><b>BIL</b> (basic impulse insulation level): crest of standard 1.2/50 µs impulse the equipment withstands. Typical: 11 kV → 75 kVp, 33 kV → 170 kVp, 132 kV → 550/650 kVp, 220 kV → 900/1050 kVp, 400 kV → 1425/1550 kVp.</li>
+<li>Protective margin between arrester protective level and equipment BIL ≈ 20–25 %. Volt-time curve of protective device must lie <b>below</b> that of the equipment at all times.</li>
+<li>Order of insulation strength: bus/line insulators &gt; breaker &gt; transformer &gt; lightning arrester (lowest).</li></ul>
+
+<h2>16.15 Earthing</h2>
+<ul><li>Purposes: safety of people (touch voltage), path for fault current so relays operate, stable neutral, discharge lightning and static.</li>
+<li>Electrodes: <b>pipe earthing</b> (GI pipe in charcoal + salt; most common), <b>plate earthing</b> (Cu / GI plate), rod, strip, <b>earth mat / grid</b> in sub-stations. Salt and charcoal keep the soil moist and conductive.</li>
+<li>Typical earth resistance: large power station ≤ 0.5 Ω, major sub-station ≤ 1 Ω, small sub-station ≤ 2 Ω, distribution transformer ≤ 5 Ω, tower footing ≤ 10 Ω.</li>
+<li><b>Step potential</b> (between feet 1 m apart) and <b>touch potential</b> (hand to feet) must be below tolerable limits; reduced by earth mat with close mesh, gravel layer on the surface.</li>
+<li>Earth resistance measured by fall-of-potential (three-electrode) method, megger earth tester (62 % rule).</li></ul>
+
+<h2>16.16 Sub-stations</h2>
+<ul><li>Types by service: step-up, primary / secondary grid, distribution, switching, converting (HVDC), industrial. By design: outdoor (air-insulated), indoor, GIS, pole-mounted (up to 250 kVA, 11 kV), plinth-mounted.</li>
+<li>Main equipment: bus-bars, isolators, breakers, CT, PT/CVT, power transformers, lightning arresters, wave trap, capacitor banks, reactors, earth switches, relay &amp; control panels, batteries (DC supply for trip coils), earthing.</li></ul>
+<table class="t"><tr><th>Bus scheme</th><th>Points</th></tr>
+<tr><td>Single bus</td><td>cheapest, simplest; bus fault or maintenance → whole station off</td></tr>
+<tr><td>Single bus sectionalised</td><td>sectionaliser breaker; half stays on</td></tr>
+<tr><td>Main &amp; transfer bus</td><td>any breaker can be taken out for maintenance using bus-coupler</td></tr>
+<tr><td>Double bus (double breaker)</td><td>very flexible, costly</td></tr>
+<tr><td><b>Breaker-and-a-half</b></td><td>3 breakers for 2 circuits; high reliability — EHV (400 kV) stations</td></tr>
+<tr><td>Ring (mesh) bus</td><td>each circuit between two breakers; no bus fault loses everything</td></tr></table>
+
+<!-- ============================== CHAPTER 17 ============================== -->
+<section class="chap" data-head="17 · Economic Operation &amp; Frequency Control">
+  <div class="cn">17</div><h1>Economic Operation &amp; Frequency Control</h1>
+  <p class="lead">Sharing load among units at minimum fuel cost, transmission losses and the penalty factor, unit commitment, load-frequency control, and system monitoring by SCADA and the smart grid.</p>
+  <div class="fig" data-fig="psic"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Cost &amp; incremental cost curves</li><li>Constraints</li><li>Dispatch without losses</li><li>Generator limits</li><li>Dispatch with losses &amp; penalty factor</li><li>B-coefficients</li><li>Unit commitment &amp; hydro-thermal</li><li>Load-frequency control</li><li>Two-area system</li><li>SCADA, EMS &amp; smart grid</li></ol></div>
+  <p class="wt">★ Often asked: dF/dP = 2aP + b, equal incremental cost λ, L<sub>i</sub> = 1/(1 − ∂P<sub>L</sub>/∂P<sub>i</sub>), P<sub>L</sub> = ΣΣP<sub>i</sub>B<sub>ij</sub>P<sub>j</sub>, droop R, Δf = −ΔP<sub>D</sub>/(D + 1/R), ACE.</p>
+</section>
+
+<h2>17.1 Cost &amp; incremental cost</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Fuel cost F<sub>i</sub> = a<sub>i</sub>P<sub>i</sub>² + b<sub>i</sub>P<sub>i</sub> + c<sub>i</sub> Rs/h</div><div class="eq"><b>Incremental cost IC<sub>i</sub> = dF<sub>i</sub>/dP<sub>i</sub> = 2a<sub>i</sub>P<sub>i</sub> + b<sub>i</sub></b> Rs/MWh</div><div class="eq">Heat rate = heat input / output; incremental heat rate × fuel cost = incremental cost</div></div>
+<ul><li>Input–output curve is convex; incremental cost rises with output. Only fuel (running) cost is considered; fixed costs are not.</li>
+<li>Constraints: <b>equality</b> — power balance ΣP<sub>Gi</sub> = P<sub>D</sub> + P<sub>L</sub> (load-flow equations); <b>inequality</b> — P<sub>min</sub> ≤ P<sub>G</sub> ≤ P<sub>max</sub> (P<sub>min</sub> from boiler flame stability, P<sub>max</sub> thermal), Q limits, voltage limits, angle limits, tap limits, spinning reserve.</li></ul>
+
+<h2>17.2 Economic dispatch neglecting losses</h2>
+<div class="box f"><b class="tag">Formula · Lagrange multiplier λ</b><div class="eq">Minimise F<sub>T</sub> = ΣF<sub>i</sub> subject to ΣP<sub>i</sub> = P<sub>D</sub></div><div class="eq"><b>dF₁/dP₁ = dF₂/dP₂ = … = λ</b> (equal incremental cost) &nbsp;;&nbsp; P<sub>i</sub> = (λ − b<sub>i</sub>)/(2a<sub>i</sub>)</div><div class="eq">λ = [P<sub>D</sub> + Σ b<sub>i</sub>/2a<sub>i</sub>] / [Σ 1/2a<sub>i</sub>]</div></div>
+<div class="box der"><b class="tag">Method · with generator limits</b><ol><li>Solve for λ and all P<sub>i</sub> ignoring limits.</li><li>If a unit violates a limit, fix it at that limit.</li><li>Share the remaining load among the other units at equal incremental cost; re-check limits.</li></ol><div class="res">Units at a limit run at a different IC; all others run at the same λ.</div></div>
+<p class="tip"><b>Exam tip:</b> when total load rises by ΔP, each free unit's share is in proportion to 1/a<sub>i</sub> (inverse of the slope of its IC line).</p>
+
+<h2>17.3 Dispatch with transmission losses</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">ΣP<sub>i</sub> = P<sub>D</sub> + P<sub>L</sub> &nbsp;;&nbsp; <b>(dF<sub>i</sub>/dP<sub>i</sub>) × L<sub>i</sub> = λ</b> (coordination equation)</div><div class="eq"><b>Penalty factor L<sub>i</sub> = 1 / (1 − ∂P<sub>L</sub>/∂P<sub>i</sub>)</b> (∂P<sub>L</sub>/∂P<sub>i</sub> = incremental transmission loss, ITL)</div><div class="eq">Loss formula (Kron / George): <b>P<sub>L</sub> = Σ<sub>i</sub>Σ<sub>j</sub> P<sub>i</sub>B<sub>ij</sub>P<sub>j</sub></b> (MW, B in MW⁻¹), B<sub>ij</sub> = B<sub>ji</sub></div><div class="eq">Two units: P<sub>L</sub> = B₁₁P₁² + 2B₁₂P₁P₂ + B₂₂P₂² &nbsp;;&nbsp; ∂P<sub>L</sub>/∂P₁ = 2B₁₁P₁ + 2B₁₂P₂</div></div>
+<ul><li>A plant far from the load has larger ∂P<sub>L</sub>/∂P<sub>i</sub> → larger penalty factor → it is <mark>loaded less</mark> than its IC alone would suggest. A plant at the load centre has L = 1.</li>
+<li>B-coefficients assume constant load pattern, constant voltages and pf; they are recomputed when the system changes much.</li>
+<li>Methods: λ-iteration, gradient, Newton, dynamic programming; on-line by EMS.</li></ul>
+
+<h2>17.4 Unit commitment &amp; hydro-thermal coordination</h2>
+<ul><li><b>Unit commitment</b>: decide which units to keep ON in each hour (start-up / shut-down costs, minimum up/down times, spinning reserve, crew). Methods: priority list (by full-load average cost), dynamic programming, Lagrangian relaxation. Economic dispatch then shares load among committed units.</li>
+<li><b>Hydro-thermal coordination</b>: use the limited water over the period so that total thermal fuel cost is minimum — water has a "value" γ (Rs per m³); hydro used more at peak hours. Long-range (seasonal) and short-range (daily) scheduling.</li></ul>
+
+<h2>17.5 Load-frequency control (LFC)</h2>
+<div class="fig" data-fig="psdroop"></div>
+<ul><li>Frequency falls when generation &lt; load (energy taken from rotating inertia). P–f loop is controlled by governors; Q–V loop by AVR — the two are nearly decoupled.</li>
+<li><b>Primary control</b>: speed governor with <b>droop</b> R (Hz/MW or pu, typically <mark class="p">4–5 %</mark>) — shares load change among all units in proportion to rating/R; leaves a steady-state frequency error.</li>
+<li><b>Secondary control (AGC)</b>: integral of area control error changes the governor set points (speed changer) → brings frequency back to 50 Hz and tie-line flows to schedule. <b>Tertiary</b>: economic dispatch resets the set points.</li>
+<li>Free governor mode, spinning reserve, under-frequency load shedding relays (UFR) and df/dt relays protect the grid.</li></ul>
+<div class="box f"><b class="tag">Formula · single area</b><div class="eq">Load frequency sensitivity D = ∂P<sub>D</sub>/∂f (pu MW/Hz) &nbsp;;&nbsp; area frequency response β = D + 1/R</div><div class="eq"><b>Δf<sub>ss</sub> = −ΔP<sub>D</sub> / (D + 1/R)</b> (uncontrolled; ΔP<sub>D</sub> in pu, R in Hz/pu MW) &nbsp;;&nbsp; with integral control Δf<sub>ss</sub> = 0</div><div class="eq">Several units: 1/R<sub>eq</sub> = 1/R₁ + 1/R₂ + … ; unit share ΔP<sub>Gi</sub> = −Δf/R<sub>i</sub></div><div class="eq">Power system time constant T<sub>ps</sub> = 2H/(fD); gain K<sub>ps</sub> = 1/D</div></div>
+<div class="box f"><b class="tag">Formula · two areas (tie line)</b><div class="eq">Δf = −(ΔP<sub>D1</sub> + ΔP<sub>D2</sub>)/(β₁ + β₂) &nbsp;;&nbsp; ΔP<sub>tie,12</sub> = (β₁ΔP<sub>D2</sub> − β₂ΔP<sub>D1</sub>)/(β₁ + β₂)</div><div class="eq"><b>ACE = ΔP<sub>tie</sub> + B Δf</b> (B = frequency bias ≈ β); each area's AGC drives its own ACE to zero</div><div class="eq">Tie-line synchronising coefficient T₁₂ = (|V₁||V₂|/X₁₂) cos(δ₁ − δ₂)</div></div>
+
+<h2>17.6 SCADA, EMS &amp; smart grid</h2>
+<ul><li><b>SCADA</b> (supervisory control and data acquisition): <b>RTUs</b> / IEDs at sub-stations collect analog (V, I, P, Q, f) and status (breaker open/closed) data → communication (PLCC, microwave, fibre, GPRS) → <b>master station</b> with HMI → operator monitors and controls breakers remotely; alarms, event logging, trends.</li>
+<li><b>EMS</b> (energy management system) functions on top of SCADA: state estimation, load forecasting, AGC, economic dispatch, unit commitment, contingency / security analysis, optimal power flow. <b>DMS</b> for distribution.</li>
+<li><b>PLC</b>: programmable logic controller (CPU, memory, I/O modules) for local automation; ladder logic.</li>
+<li><b>WAMS</b>: phasor measurement units (PMUs) give GPS time-synchronised phasors (synchrophasors) many times a second — wide-area monitoring of angle and oscillations.</li>
+<li><b>Smart grid</b>: two-way flow of power and information — <b>smart meters / AMI</b> (advanced metering infrastructure, ToD tariff, remote reading), demand response &amp; peak-load management, outage management, distribution automation, integration of renewables and storage, micro-grids, EV charging, self-healing networks; reduces T&amp;D (AT&amp;C) losses and improves reliability.</li>
+<li>Indian grid operation: NLDC → RLDCs → SLDCs (load despatch centres); Tamil Nadu SLDC (TNEB / TANTRANSCO) schedules state generation.</li></ul>
+
+<!-- ============================== FORMULA SHEET ============================== -->
+<section class="chap fs-open" data-head="Formula Sheet">
+  <div class="cn">★</div><h1>Formula Sheet</h1>
+  <p class="lead">The whole subject in a few pages. Read this on the morning of the exam.</p>
+  <div class="fig" data-fig="pscover"></div>
+</section>
+<table class="t fs"><tr><th>Topic</th><th>Formula / fact</th></tr>
+<tr><td>Per-unit</td><td>Z<sub>base</sub> = kV²/MVA; Z<sub>pu</sub> = Z(Ω)·MVA/kV²; new = old × (MVA<sub>n</sub>/MVA<sub>o</sub>)(kV<sub>o</sub>/kV<sub>n</sub>)²; transformer pu same both sides; fault MVA = MVA<sub>base</sub>/Z<sub>pu</sub></td></tr>
+<tr><td>Why HV</td><td>loss &amp; conductor volume ∝ 1/(V² cos²φ); P<sub>max</sub> ∝ V²</td></tr>
+<tr><td>Thermal</td><td>η<sub>overall</sub> = η<sub>th</sub> × η<sub>el</sub>; 1 kWh = 860 kcal; heat rate = 860/η; economiser → feed water, air preheater → air; ESP → fly ash</td></tr>
+<tr><td>Hydro</td><td>P = 9.81QHη kW; N<sub>s</sub> = N√P/H<sup>5/4</sup>; Pelton (high H, low N<sub>s</sub>), Francis (medium), Kaplan (low H, high N<sub>s</sub>); surge tank → water hammer</td></tr>
+<tr><td>Nuclear</td><td>k = 1 critical; moderator slows, control rods absorb (Cd, B); PHWR natural U + D₂O; FBR no moderator, Na coolant</td></tr>
+<tr><td>Solar / wind</td><td>FF = V<sub>m</sub>I<sub>m</sub>/V<sub>oc</sub>I<sub>sc</sub>; P = ½ρAv³C<sub>p</sub>; Betz 16/27 = 0.593; λ = ωR/v</td></tr>
+<tr><td>Load factors</td><td>LF = avg/max; DF = max demand/connected (≤ 1); diversity = Σ max/group max (≥ 1); plant capacity factor = avg/capacity; utilisation = max/capacity</td></tr>
+<tr><td>pf correction</td><td>Q<sub>C</sub> = P(tan φ₁ − tan φ₂); economic pf sin φ₂ = y/x; Δ bank needs ⅓ the C of Y</td></tr>
+<tr><td>Conductors</td><td>N = 3n² − 3n + 1; D = (2n − 1)d; 3-φ 3-wire = 0.5/cos²φ of DC 2-wire (same V to earth); Kelvin: variable annual cost = annual loss cost</td></tr>
+<tr><td>Sag</td><td>S = wl²/8T; unequal: x₁ = l/2 − Th/wl; w<sub>t</sub> = √((w + w<sub>i</sub>)² + w<sub>w</sub>²); vertical sag = S cos θ; w<sub>i</sub> = ρπt(d + t), w<sub>w</sub> = p(d + 2t)</td></tr>
+<tr><td>Corona</td><td>g₀ = 30 kV/cm peak (21.2 rms); V<sub>c</sub> = m₀g₀δr ln(d/r); δ = 3.92b/(273 + t); P = (242.2/δ)(f + 25)√(r/d)(V − V<sub>c</sub>)² × 10⁻⁵ kW/km/ph</td></tr>
+<tr><td>Skin depth</td><td>δ = 1/√(πfµσ); R<sub>ac</sub> &gt; R<sub>dc</sub></td></tr>
+<tr><td>Inductance</td><td>r′ = 0.7788r; L = 2×10⁻⁷ ln(D<sub>m</sub>/D<sub>s</sub>) H/m; loop = 4×10⁻⁷ ln(D/r′); D<sub>eq</sub> = ∛(D<sub>ab</sub>D<sub>bc</sub>D<sub>ca</sub>); flat = 1.26D</td></tr>
+<tr><td>Capacitance</td><td>C<sub>n</sub> = 2πε₀/ln(D<sub>eq</sub>/r); single-φ C<sub>ab</sub> = πε₀/ln(D/r) = C<sub>n</sub>/2; I<sub>C</sub> = ωC<sub>n</sub>V<sub>ph</sub>; earth ↑ C</td></tr>
+<tr><td>Bundles</td><td>2: √(r′d); 3: ∛(r′d²); 4: 1.09 ⁴√(r′d³); L ↓, C ↑, corona ↓, SIL ↑</td></tr>
+<tr><td>ABCD</td><td>AD − BC = 1; A = D symmetric; short: [1 Z; 0 1]; π: A = 1 + YZ/2, B = Z, C = Y(1 + YZ/4); T: B = Z(1 + YZ/4), C = Y; long: cosh γl, Z<sub>C</sub> sinh γl, sinh γl/Z<sub>C</sub></td></tr>
+<tr><td>Regulation</td><td>(V<sub>S</sub>/|A| − V<sub>R</sub>)/V<sub>R</sub>; short ≈ R cos φ ± X sin φ; max (= Z<sub>pu</sub>) at φ = θ; zero at leading φ = 90° − θ</td></tr>
+<tr><td>Long line</td><td>γ = √(zy) = α + jβ; Z<sub>C</sub> = √(z/y) = √(L/C); v = 1/√(LC); λ = 6000 km at 50 Hz; Ferranti V<sub>R</sub> = V<sub>S</sub>/cos βl</td></tr>
+<tr><td>SIL</td><td>SIL = V<sub>L</sub>²/Z<sub>C</sub>; Z<sub>C</sub> ≈ 400 Ω OH, 40 Ω cable; &lt; SIL → VAR source; &gt; SIL → sink</td></tr>
+<tr><td>Power flow</td><td>P = V<sub>S</sub>V<sub>R</sub> sin δ/X; Q<sub>R</sub> = V<sub>R</sub>(V<sub>S</sub> cos δ − V<sub>R</sub>)/X; P<sub>R,max</sub> at δ = β; P → angle, Q → |V|</td></tr>
+<tr><td>Travelling waves</td><td>ρ = (Z₂ − Z₁)/(Z₂ + Z₁); τ = 2Z₂/(Z₁ + Z₂); open end 2V, short end 2I; matched no reflection; C end: 2V(1 − e<sup>−t/ZC</sup>)</td></tr>
+<tr><td>Voltage control</td><td>ΔV ≈ XΔQ/V; series C: X<sub>L</sub> − X<sub>C</sub>; over-excited sync. motor = capacitor; OLTC with diverter</td></tr>
+<tr><td>String</td><td>V₂ = V₁(1 + k); V₃ = V₁(1 + 3k + k²); η = V/(nV<sub>max</sub>); guard ring C<sub>n</sub> = nC₁/(N − n)</td></tr>
+<tr><td>Cable</td><td>R<sub>ins</sub> = (ρ/2πl) ln(R/r); C = 2πε<sub>r</sub>ε₀l/ln(D/d); g<sub>max</sub> = 2V/(d ln(D/d)); D/d = e; ε₁d = ε₂d₁ = ε₃d₂; C<sub>N</sub> = C<sub>e</sub> + 3C<sub>c</sub>; loss ωCV² tan δ</td></tr>
+<tr><td>HVDC</td><td>V<sub>d</sub> = 1.35V<sub>L</sub> cos α − (3/π)X<sub>c</sub>I<sub>d</sub>; harmonics AC np ± 1, DC np; I₁ = 0.78I<sub>d</sub>; P<sub>dc</sub>/P<sub>ac</sub> = 0.94/cos φ; break-even 500–800 km OH, 30–50 km cable</td></tr>
+<tr><td>Distribution</td><td>uniform, one end: drop IR/2, loss I²R/3; both ends: IR/8, loss i²rl³/12; feeder → current, distributor → drop (±6 %)</td></tr>
+<tr><td>Load flow</td><td>Y<sub>ii</sub> = Σy, Y<sub>ij</sub> = −y<sub>ij</sub>; slack (V,δ), PV (P,|V|), PQ (P,Q); GS α ≈ 1.6; NR Jacobian 2(n − 1) − m; FDLF B′, B″ constant</td></tr>
+<tr><td>Machine reactances</td><td>X″<sub>d</sub> &lt; X′<sub>d</sub> &lt; X<sub>d</sub>; making ≈ 2 × symmetrical peak (2.55 × I<sub>sym</sub> RMS)</td></tr>
+<tr><td>Symm. components</td><td>a = 1∠120°; I<sub>a0</sub> = (I<sub>a</sub> + I<sub>b</sub> + I<sub>c</sub>)/3; I<sub>a1</sub> = (I<sub>a</sub> + aI<sub>b</sub> + a²I<sub>c</sub>)/3; I<sub>a2</sub> = (I<sub>a</sub> + a²I<sub>b</sub> + aI<sub>c</sub>)/3; I<sub>n</sub> = 3I<sub>a0</sub></td></tr>
+<tr><td>Faults</td><td>LG: 3E/(Z₁ + Z₂ + Z₀ + 3Z<sub>f</sub>); LL: √3E/(Z₁ + Z₂ + Z<sub>f</sub>); LLG: I<sub>a1</sub> = E/[Z₁ + Z₂∥(Z₀ + 3Z<sub>f</sub>)], I<sub>f</sub> = 3I<sub>a0</sub>; LLL: E/Z₁; Z-bus: V/(Z<sub>qq</sub> + Z<sub>f</sub>)</td></tr>
+<tr><td>Sequence Z</td><td>static: Z₁ = Z₂; line Z₀ ≈ 3Z₁; generator Z₁ &gt; Z₂ &gt; Z₀; Y<sub>g</sub>–Δ: Z₀ to ref on Y side, open on Δ side</td></tr>
+<tr><td>Earthing</td><td>effective: X₀/X₁ ≤ 3, R₀/X₁ ≤ 1 → 80 % arrester; Petersen L = 1/(3ω²C); isolated → √3 rise, arcing ground</td></tr>
+<tr><td>Stability</td><td>H = KE/S; M = HS/πf; (H/πf)d²δ/dt² = P<sub>m</sub> − P<sub>e</sub>; P<sub>s</sub> = P<sub>max</sub> cos δ₀; ω<sub>n</sub> = √(πfP<sub>s</sub>/H); H<sub>eq</sub> = ΣH<sub>i</sub>S<sub>i</sub>/S<sub>b</sub> or H₁H₂/(H₁ + H₂)</td></tr>
+<tr><td>EAC</td><td>A₁ = A₂; bus fault cos δ<sub>cr</sub> = (π − 2δ₀) sin δ₀ − cos δ₀; δ<sub>max</sub> = π − sin⁻¹(P<sub>m</sub>/P<sub>max3</sub>); t<sub>cr</sub> = √(2H(δ<sub>cr</sub> − δ₀)/(πfP<sub>m</sub>))</td></tr>
+<tr><td>Breaker</td><td>f<sub>n</sub> = 1/2π√(LC); peak TRV 2V<sub>m</sub>; avg RRRV = 2V<sub>m</sub>/(π√(LC)); max RRRV = V<sub>m</sub>/√(LC); chopping v = i√(L/C); R = ½√(L/C); making = 2.55 I<sub>sym</sub>; MVA = √3VI<sub>sym</sub></td></tr>
+<tr><td>Relays</td><td>PSM = I<sub>relay</sub>/pick-up; IDMT t = 0.14TMS/(PSM<sup>0.02</sup> − 1); VI 13.5/(PSM − 1); EI 80/(PSM² − 1); Z<sub>sec</sub> = Z<sub>pri</sub> × CT/PT ratio</td></tr>
+<tr><td>Distance</td><td>reactance → short, impedance → medium, mho → long; Z1 80 % inst., Z2 +50 % ~0.3 s, Z3 +100 % +20 % ~1 s</td></tr>
+<tr><td>Differential</td><td>trip if I₁ − I₂ &gt; slope × (I₁ + I₂)/2; transformer CTs opposite connection; inrush → 2nd harmonic; Buchholz upper alarm, lower trip</td></tr>
+<tr><td>Generator</td><td>negative sequence → unbalance; offset mho → loss of field; reverse power → motoring; unprotected winding = R<sub>n</sub>I<sub>set</sub>/V<sub>ph</sub></td></tr>
+<tr><td>ELD</td><td>dF/dP = 2aP + b = λ; with loss (dF<sub>i</sub>/dP<sub>i</sub>)L<sub>i</sub> = λ; L<sub>i</sub> = 1/(1 − ∂P<sub>L</sub>/∂P<sub>i</sub>); P<sub>L</sub> = ΣΣP<sub>i</sub>B<sub>ij</sub>P<sub>j</sub></td></tr>
+<tr><td>LFC</td><td>Δf = −ΔP<sub>D</sub>/(D + 1/R); 1/R<sub>eq</sub> = Σ1/R<sub>i</sub>; ACE = ΔP<sub>tie</sub> + BΔf; integral control → zero Δf</td></tr></table>
+
+<h2>Last-day checklist</h2>
+<ol class="steps"><li>Z<sub>base</sub> = kV²/MVA; change of base squares the kV ratio; transformer pu is the same on both sides; fault MVA = base/Z<sub>pu</sub>.</li><li>Loss ∝ 1/V²cos²φ; 3-φ 3-wire needs 75 % of single-phase copper (same line voltage).</li><li>Overall thermal efficiency = thermal × electrical (≈ 30 %); economiser = feed water; condenser = biggest loss.</li><li>P = 9.81QHη; Pelton high head, Kaplan low head; surge tank = water hammer; pumped storage = peak.</li><li>Moderator slows, control rods absorb; FBR: no moderator, sodium coolant; PHWR: natural U + D₂O. Wind P ∝ v³, Betz 59.3 %.</li><li>Load factor = avg/max; diversity ≥ 1; demand factor ≤ 1; capacitor kVAR = P(tan φ₁ − tan φ₂).</li><li>ACSR = steel strength + Al current; S = wl²/8T; corona 30 kV/cm peak; worse in rain &amp; at altitude; bundling cures corona.</li><li>r′ = 0.7788r; L = 0.2 ln(D/r′) mH/km; C uses r; transposition balances phases.</li><li>AD − BC = 1; short line regulation max at load angle = line angle, zero/negative at leading pf.</li><li>Ferranti: light load, long line; cure shunt reactor. SIL = V²/Z<sub>C</sub>, Z<sub>C</sub> ≈ 400 Ω (OH), 40 Ω (cable).</li><li>Open end doubles voltage; short end doubles current; OH → cable lowers voltage.</li><li>Series C raises P<sub>max</sub> &amp; stability (SSR risk); shunt C raises voltage and pf.</li><li>Disc nearest the line is most stressed; guard ring equalises; pin type ≤ 33 kV, disc ≈ 11 kV each.</li><li>Cable g<sub>max</sub> at conductor; D/d = e; highest ε innermost; C<sub>N</sub> = C<sub>e</sub> + 3C<sub>c</sub>.</li><li>HVDC: no stability limit, no charging, needs VAR (50–60 %), 12-pulse harmonics 11, 13 (AC) &amp; 12 (DC); bipolar most common.</li><li>Uniform distributor: IR/2 one end, IR/8 both ends. Slack (V,δ), PV (P,V), PQ (P,Q); NR quadratic, GS α = 1.6; Z-bus diagonal = Thevenin Z.</li><li>LG most frequent; LLL most severe (except LG at solidly earthed generator); LG series, LL parallel (no zero), LLG positive + (negative ∥ zero).</li><li>Line Z₀ ≈ 3Z₁; Y<sub>g</sub>–Δ zero sequence: path on Y side only; Petersen L = 1/3ω²C.</li><li>EAC A₁ = A₂; faster clearing, auto-reclosing, higher V, lower X, higher H improve stability.</li><li>Peak TRV 2V<sub>m</sub>; chopping v = i√(L/C), damped by R = ½√(L/C); making = 2.55 × breaking; SF₆ electronegative; vacuum for 11–33 kV; isolator off-load only.</li><li>IDMT 0.14/(PSM<sup>0.02</sup> − 1); reactance–short, impedance–medium, mho–long; zone 1 = 80 %.</li><li>Transformer: CTs opposite connection, 2nd-harmonic restraint for inrush, Buchholz alarm + trip. Generator: negative-sequence, loss-of-field (offset mho), reverse power.</li><li>ZnO gapless arrester near transformer; BIL &gt; arrester level by ~20 %; earth resistance: station 0.5–1 Ω.</li><li>Equal incremental cost λ; penalty factor 1/(1 − ITL); droop 4–5 %; Δf = −ΔP/(D + 1/R); ACE = ΔP<sub>tie</sub> + BΔf.</li></ol>
+<p class="tip end"><b>All the best!</b> Now take the <b>Power Systems – Test 1</b> on FreeTestSeries and check yourself.</p>

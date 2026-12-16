@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Build a notebook PDF and the page images used by the flipbook.
 # Needs: node + playwright (Chromium), poppler-utils (pdftoppm), python3 + Pillow.
-# Usage: tools/notebook/build.sh [slug]   (run from the repository root; slug: circuits | digital-electronics | control-systems | power-electronics | analog-electronics | em-fields | measurements)
+# Usage: tools/notebook/build.sh [slug]   (run from the repository root; slug: circuits | digital-electronics | control-systems | power-electronics | analog-electronics | em-fields | measurements | power-systems)
 set -euo pipefail
 here=$(cd "$(dirname "$0")" && pwd)
 slug=${1:-circuits}
