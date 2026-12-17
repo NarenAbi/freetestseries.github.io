@@ -12,7 +12,8 @@ const SUBJECTS = {
   "measurements": { title: "Measurements & Instrumentation", content: "content-meas.html", figs: ["figs-meas.js"] },
   "power-systems": { title: "Power Systems", content: "content-ps.html", figs: ["figs-ps.js"] },
   "communication": { title: "Communication Systems", content: "content-comm.html", figs: ["figs-comm.js"] },
-  "processors": { title: "Digital Processors", content: "content-dp.html", figs: ["figs-dp.js"] }
+  "processors": { title: "Digital Processors", content: "content-dp.html", figs: ["figs-dp.js"] },
+  "machines": { title: "Electrical Machines", content: "content-mach.html", figs: ["figs-mach.js"] }
 };
 (async () => {
   const out = path.resolve(process.argv[2] || "out"); fs.mkdirSync(out, { recursive: true });

@@ -1,0 +1,1014 @@
+<!-- Electrical Machines – handwritten-style short notes (theory, formulas, tables, graphs; no worked examples).
+     Same block kinds as content-dp.html. -->
+
+<section class="cover" data-head="">
+  <div class="cv-top">TNPSC AE (Electrical) · TANGEDCO · Electrical Machines</div>
+  <h1>Electrical<br><span>Machines</span></h1>
+  <div class="cv-sub">Handwritten-style short notes<br>transformers · DC · induction · synchronous · special</div>
+  <div class="fig" data-fig="mccover"></div>
+  <div class="cv-chips"><span class="r">17 chapters</span><span class="g">flux → torque</span><span class="b">every formula boxed</span></div>
+  <div class="cv-copy"><b>© 2026 · All rights reserved</b><span>RK Sir · Electrical Nest (RK Electrical Grid) with Kumudhini Ma'am (Asst. Prof.)</span><small>These notes — text, formulas, figures and layout — are our original work. No part may be copied, printed, reproduced, uploaded or shared in any form without our written permission.</small></div>
+  <div class="cv-author">Written by RK Sir · Electrical Nest <small>(RK Electrical Grid) with Kumudhini Ma'am (Asst. Prof.)</small></div>
+  <div class="cv-foot">FreeTestSeries · free revision notes · edition Dec 2026</div>
+</section>
+
+<section class="key" data-head="How to read these notes">
+  <h2>How to read these notes</h2>
+  <p>Every colour and box has one fixed meaning. Learn the code once, then your eyes find things fast.</p>
+  <div class="box f"><b class="tag">Formula</b>A result you must <b>memorise</b>. Blue ink, boxed.</div>
+  <div class="box star"><b class="tag">★ Frequently asked</b>Asked again and again in TNPSC / TANGEDCO / GATE papers. Revise these the night before.</div>
+  <div class="box der"><b class="tag">Method</b><ol><li>Numbered steps for a procedure or test.</li><li>Do it once on paper with a pen.</li></ol><div class="res">Final rule written here.</div></div>
+  <p class="rem"><b>Remember:</b> a short point that clears a common doubt.</p>
+  <p class="trap"><b>× Trap:</b> a mistake students make in the exam hall.</p>
+  <p class="tip"><b>Exam tip:</b> a shortcut that saves time.</p>
+  <p><mark>Yellow</mark> = key words in options. <mark class="g">Green</mark> = conditions. <mark class="p">Pink</mark> = numbers to remember.</p>
+  <h3>The syllabus in one line</h3>
+  <p>Magnetic circuits &amp; energy conversion – single- and three-phase transformers (tests, regulation, efficiency, connections, parallel operation, auto-transformer) – DC machines (generators, motors, starting, speed control, testing) – induction motors (3-φ and 1-φ, torque–slip, circle diagram, starting, speed control, induction generator) – synchronous machines (regulation, parallel operation, synchronous motor) – special machines.</p>
+  <p class="tip"><b>Plan:</b> ch 1–5 transformers, 6–9 DC, 10–13 induction, 14–16 synchronous, 17 special. Draw every phasor once, then take the test.</p>
+</section>
+
+<!-- ============================== CHAPTER 1 ============================== -->
+<section class="chap" data-head="1 · Magnetic Circuits &amp; Energy Conversion">
+  <div class="cn">1</div><h1>Magnetic Circuits &amp; Energy Conversion</h1>
+  <p class="lead">Every machine is a magnetic circuit with coils. Learn MMF, reluctance, the B–H curve, losses in iron and the energy idea behind force and torque — the rest of the book stands on this.</p>
+  <div class="fig" data-fig="mcmagckt"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>MMF, reluctance, Ohm's law of magnetics</li><li>Magnetic vs electric circuit</li><li>Air gap and fringing</li><li>B–H curve &amp; materials</li><li>Hysteresis and eddy losses</li><li>Induced EMF — static and dynamic</li><li>Inductance</li><li>Force &amp; rules (Fleming, Lenz)</li><li>Energy, co-energy, force</li><li>Singly and doubly excited systems</li></ol></div>
+  <p class="wt">★ Often asked: φ = NI/ℜ, ℜ = l/μA, air gap takes most MMF, Steinmetz W<sub>h</sub> = ηB<sub>m</sub><sup>1.6</sup>fV, W<sub>e</sub> ∝ B<sub>m</sub>²f²t², laminations reduce eddy loss, L = N²/ℜ, F = ½i²dL/dx, energy is stored mainly in the air gap.</p>
+</section>
+
+<h2>1.1 MMF, reluctance, Ohm's law of magnetics</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">MMF F = N I (ampere-turns) = H l &nbsp;·&nbsp; H = NI/l (AT/m)</div><div class="eq">B = μ₀μ<sub>r</sub>H &nbsp;·&nbsp; φ = B A &nbsp;·&nbsp; μ₀ = 4π × 10<sup>−7</sup> H/m</div><div class="eq">Reluctance ℜ = l/(μ₀μ<sub>r</sub>A) (AT/Wb) &nbsp;·&nbsp; <b>φ = F/ℜ</b> &nbsp;·&nbsp; permeance = 1/ℜ</div><div class="eq">Series: ℜ = ℜ₁ + ℜ₂ + … &nbsp;·&nbsp; parallel: 1/ℜ = 1/ℜ₁ + 1/ℜ₂ (like resistors)</div></div>
+<ul><li>μ<sub>r</sub> of iron/steel ≈ <mark class="p">2000–6000</mark> (CRGO higher); air μ<sub>r</sub> = 1.</li>
+<li>Direction of flux round a coil: <b>right-hand grip (cork-screw) rule</b> — fingers along current, thumb gives flux.</li></ul>
+
+<h2>1.2 Magnetic circuit vs electric circuit</h2>
+<table class="keep t"><tr><th>Magnetic</th><th>Electric</th></tr>
+<tr><td>MMF (AT)</td><td>EMF (V)</td></tr><tr><td>flux φ (Wb)</td><td>current I (A)</td></tr><tr><td>reluctance ℜ (AT/Wb)</td><td>resistance R (Ω)</td></tr><tr><td>permeance, permeability μ</td><td>conductance, conductivity σ</td></tr><tr><td>flux density B (T)</td><td>current density J (A/m²)</td></tr><tr><td>MMF drop φℜ</td><td>voltage drop IR</td></tr>
+<tr><th colspan="2">Differences</th></tr>
+<tr><td>flux does not "flow"; no energy lost in maintaining it</td><td>current flows; I²R loss as long as it flows</td></tr>
+<tr><td>no perfect magnetic insulator (air carries flux) → leakage</td><td>good insulators exist</td></tr>
+<tr><td>μ varies with B (saturation) → non-linear</td><td>R constant at fixed temperature</td></tr>
+<tr><td>residual flux remains when MMF removed</td><td>current becomes zero</td></tr></table>
+
+<h2>1.3 Air gap and fringing</h2>
+<ul><li>NI = H<sub>c</sub>l<sub>c</sub> + H<sub>g</sub>l<sub>g</sub>. Since ℜ<sub>c</sub>/ℜ<sub>g</sub> = l<sub>c</sub>/(μ<sub>r</sub>l<sub>g</sub>) ≪ 1, the <mark>air gap needs most of the MMF</mark> — core reluctance is often neglected.</li>
+<li>Air gap makes the B–H relation more linear and stores most of the field energy.</li>
+<li><b>Fringing</b>: flux bulges at the gap → effective gap area bigger (add gap length to each side) → gap B slightly less than core B.</li>
+<li><b>Leakage flux</b>: flux not following the intended path. Leakage factor = total flux/useful flux ≈ 1.1–1.25.</li></ul>
+<p class="tip"><b>Exam tip:</b> μ<sub>r</sub> = ∞ means "no MMF drop in iron" — all AT go to the gaps.</p>
+
+<h2>1.4 B–H curve &amp; magnetic materials</h2>
+<div class="fig" data-fig="mcbh"></div>
+<ul><li>Three zones: initial, <b>linear</b> (μ nearly constant), <b>saturation</b> (μ falls → behaves like air). Machines work just above the knee for economy.</li>
+<li><b>Soft</b> magnetic (narrow loop, low H<sub>c</sub>): silicon steel, CRGO, ferrite, mumetal → cores of transformers and machines.</li>
+<li><b>Hard</b> magnetic (wide loop, high B<sub>r</sub> and H<sub>c</sub>): alnico, ferrite magnets, NdFeB, SmCo → permanent magnets, hysteresis-motor rotors.</li>
+<li>Silicon (≈ 3–4 %) raises resistivity (less eddy loss), lowers hysteresis and ageing. <b>CRGO</b> (cold-rolled grain-oriented) has low loss and high B along the rolling direction (1.5–1.7 T).</li>
+<li>Ferrites: very high resistivity → used at high frequency (SMPS transformers).</li></ul>
+
+<h2>1.5 Core (iron) losses</h2>
+<div class="fig" data-fig="mchyst"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Hysteresis (Steinmetz): <b>W<sub>h</sub> = η B<sub>m</sub><sup>x</sup> f V</b> &nbsp;·&nbsp; x ≈ 1.6 (1.5–2.5)</div><div class="eq">Eddy current: <b>W<sub>e</sub> = K<sub>e</sub> B<sub>m</sub>² f² t² V</b> &nbsp;·&nbsp; t = lamination thickness</div><div class="eq">With V/f fixed (B<sub>m</sub> fixed): W<sub>h</sub> ∝ f, W<sub>e</sub> ∝ f² → W<sub>i</sub>/f = A + Bf</div><div class="eq">At fixed f: W<sub>h</sub> ∝ V<sup>1.6</sup>, W<sub>e</sub> ∝ V² &nbsp;·&nbsp; at fixed V: W<sub>h</sub> ∝ f<sup>−0.6</sup>, W<sub>e</sub> independent of f</div></div>
+<ul><li>Hysteresis loss = area of B–H loop × volume × frequency. Reduce by <b>low-loss material</b> (Si-steel, CRGO).</li>
+<li>Eddy loss: induced circulating currents in the core. Reduce by <b>thin insulated laminations</b> (0.35–0.5 mm, varnish/oxide) and high resistivity.</li>
+<li>Both together = <b>iron / core / no-load loss</b>, practically constant at constant V and f.</li></ul>
+<p class="trap"><b>× Trap:</b> eddy loss at constant <i>voltage</i> does not change with frequency (B<sub>m</sub> ∝ V/f cancels f²); at constant <i>flux density</i> it goes as f².</p>
+
+<h2>1.6 Induced EMF — Faraday and Lenz</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">e = −N dφ/dt = −dλ/dt &nbsp;·&nbsp; λ = Nφ (Wb-turns)</div><div class="eq">Statically induced (transformer emf): φ = φ<sub>m</sub>sin ωt → E<sub>rms</sub> = <b>4.44 f N φ<sub>m</sub></b>, lags φ by 90°</div><div class="eq">Dynamically induced (speed / rotational emf): <b>e = B l v sin θ</b> (θ = 90° in machines → e = Blv)</div></div>
+<ul><li><b>Lenz's law</b>: the induced emf opposes the cause (change of flux) — a consequence of conservation of energy.</li>
+<li><b>Fleming's right-hand rule</b> (generator): thumb = motion, first finger = field, middle finger = induced emf/current.</li>
+<li><b>Fleming's left-hand rule</b> (motor): thumb = force, first finger = field, middle finger = current. Force <b>F = B I l</b> (N).</li>
+<li>Transformer works on statically induced emf; DC machine and alternator on dynamically induced emf; induction machine on both.</li></ul>
+
+<h2>1.7 Inductance</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">L = λ/i = Nφ/i = <b>N²/ℜ = N²μA/l</b> → L ∝ N²</div><div class="eq">M = N₂φ₁₂/i₁ = N₁N₂/ℜ &nbsp;·&nbsp; M = k√(L₁L₂), 0 ≤ k ≤ 1</div><div class="eq">Stored energy W = ½ L i² = ½ λ i</div></div>
+
+<h2>1.8 Electromechanical energy conversion</h2>
+<div class="fig" data-fig="mcenergy"></div>
+<ul><li>Energy balance: <b>electrical input = mechanical output + increase in stored field energy + losses (heat)</b>.</li>
+<li>Three principles: <b>induction</b> (emf from changing flux), <b>interaction</b> (force on current in a field, F = BIl), <b>alignment</b> (iron moves to the minimum-reluctance position — reluctance torque).</li>
+<li>Field energy W<sub>f</sub> = ∫ i dλ (area <i>above</i> the λ–i curve); co-energy W'<sub>f</sub> = ∫ λ di (area <i>below</i>). For a linear system W<sub>f</sub> = W'<sub>f</sub> = ½Li².</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Force F = −∂W<sub>f</sub>(λ, x)/∂x = +∂W'<sub>f</sub>(i, x)/∂x</div><div class="eq">Linear: <b>F = ½ i² dL/dx</b> &nbsp;·&nbsp; torque <b>T = ½ i² dL/dθ</b></div><div class="eq">Doubly excited: T = ½i₁²dL₁/dθ + ½i₂²dL₂/dθ + i₁i₂ dM/dθ</div></div>
+<ul><li>The first two terms are <b>reluctance torque</b> (exist only if inductance varies with position — salient poles); the i₁i₂dM/dθ term is the <b>alignment (excitation) torque</b> of all normal machines.</li>
+<li>Energy is stored mainly in the <mark>air gap</mark>; a machine must have an air gap to convert energy (iron stores little because μ is large).</li>
+<li>Singly excited devices (one coil): relays, solenoids, reluctance motor, stepper. Doubly excited: DC machine, synchronous machine, induction machine.</li></ul>
+<p class="rem"><b>Remember:</b> any machine can work as a generator or a motor — the same energy-conversion process runs in either direction.</p>
+
+<!-- ============================== CHAPTER 2 ============================== -->
+<section class="chap" data-head="2 · Single-Phase Transformer">
+  <div class="cn">2</div><h1>Single-Phase Transformer</h1>
+  <p class="lead">A static device that changes voltage and current at the same frequency by mutual induction. Construction, EMF equation, ideal and practical transformer, phasors and the equivalent circuit.</p>
+  <div class="fig" data-fig="mcxfmr"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Principle and construction</li><li>Core type vs shell type</li><li>EMF equation &amp; ratios</li><li>Ideal transformer</li><li>No-load operation</li><li>On-load operation, MMF balance</li><li>Practical transformer</li><li>Referring impedances</li><li>Equivalent circuits</li><li>Phasors, per unit</li><li>Cooling &amp; accessories</li></ol></div>
+  <p class="wt">★ Often asked: E = 4.44fNφ<sub>m</sub>, a = V₁/V₂ = I₂/I₁, φ<sub>m</sub> ∝ V/f, R'₂ = a²R₂, I₀ 2–5 % at pf 0.1–0.2, Buchholz relay, silica-gel breather.</p>
+</section>
+
+<h2>2.1 Principle and construction</h2>
+<ul><li>Works on <b>mutual induction</b> (Faraday): AC in the primary → alternating flux in the core → emf in the secondary. <mark>No moving parts</mark> → efficiency 95–99 %.</li>
+<li>It transfers power at the <b>same frequency</b>; it cannot change frequency or work on steady DC (on DC: no back emf → very large current → burns).</li>
+<li>Core: CRGO laminations 0.35 mm (power) or 0.5 mm, E–I or L or U shapes; joints staggered (interleaved) to reduce reluctance.</li>
+<li><b>Stepped (cruciform) core</b> with circular coils: better space use, less copper, less mean turn length than square core.</li>
+<li>Windings: copper or aluminium. <mark>LV winding next to the core</mark> (less insulation needed); HV outside. Concentric (cylindrical) in core type, sandwich/disc (pancake) in shell type.</li></ul>
+
+<h2>2.2 Core type vs shell type</h2>
+<div class="fig" data-fig="mccoreshell"></div>
+<table class="keep t"><tr><th>Point</th><th>Core type</th><th>Shell type</th></tr>
+<tr><td>Arrangement</td><td><b>windings surround the core</b> (2 limbs)</td><td><b>core surrounds the windings</b> (3 limbs, winding on centre)</td></tr>
+<tr><td>Flux paths</td><td>single magnetic path</td><td>two parallel paths (side limbs carry φ/2)</td></tr>
+<tr><td>Winding</td><td>cylindrical, concentric</td><td>sandwich (disc)</td></tr>
+<tr><td>Leakage</td><td>more</td><td>less</td></tr>
+<tr><td>Mechanical strength on short circuit</td><td>less</td><td>more (well braced)</td></tr>
+<tr><td>Maintenance / cooling</td><td>easy, better cooling</td><td>difficult</td></tr>
+<tr><td>Suited for</td><td>high voltage, power transformers</td><td>low voltage, high current</td></tr></table>
+
+<h2>2.3 EMF equation &amp; ratios</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>E₁ = 4.44 f N₁ φ<sub>m</sub></b> = 4.44 f N₁ B<sub>m</sub>A<sub>i</sub> &nbsp;·&nbsp; E₂ = 4.44 f N₂ φ<sub>m</sub></div><div class="eq">EMF per turn = 4.44 f φ<sub>m</sub> (same for both windings)</div><div class="eq">Turns ratio a = N₁/N₂ = E₁/E₂ ≈ V₁/V₂ = I₂/I₁ &nbsp;·&nbsp; k = N₂/N₁ = 1/a</div><div class="eq">φ<sub>m</sub> = V/(4.44fN) → <b>φ<sub>m</sub> ∝ V/f</b></div></div>
+<ul><li>4.44 = form factor (1.11) × 4 → valid for sinusoidal flux.</li>
+<li>If V and f both change in proportion, B<sub>m</sub> stays the same. Raising V alone (or lowering f alone) → over-fluxing, more magnetising current and iron loss.</li>
+<li>kVA rating (not kW) because losses depend on V (iron) and I (copper), not on load power factor.</li></ul>
+<p class="trap"><b>× Trap:</b> a 50 Hz transformer at 60 Hz, same V → B<sub>m</sub> falls by 5/6 → iron loss falls, it works; at 40 Hz same V → B<sub>m</sub> rises → overheating.</p>
+
+<h2>2.4 Ideal transformer</h2>
+<ul><li>Assumptions: zero winding resistance, no leakage flux, infinite core permeability (zero magnetising current), no core loss.</li>
+<li>Then V₁I₁ = V₂I₂ (power in = power out), V₁/V₂ = N₁/N₂, I₁/I₂ = N₂/N₁, and Z seen at primary = a²Z<sub>L</sub> (impedance matching).</li></ul>
+
+<h2>2.5 No-load operation</h2>
+<div class="fig" data-fig="mcnoload"></div>
+<ul><li>Secondary open: primary draws <b>I₀ = 2–5 %</b> of full-load current. I₀ has two parts:</li>
+<li><b>I<sub>μ</sub></b> magnetising component — in phase with φ, lags V by 90°, sets up the flux.</li>
+<li><b>I<sub>w</sub></b> working (core-loss) component — in phase with V, supplies hysteresis + eddy loss.</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq">I₀ = √(I<sub>w</sub>² + I<sub>μ</sub>²) &nbsp;·&nbsp; I<sub>w</sub> = I₀cos φ₀ &nbsp;·&nbsp; I<sub>μ</sub> = I₀sin φ₀</div><div class="eq">W₀ = V₁I₀cos φ₀ = core loss &nbsp;·&nbsp; R₀ = V₁/I<sub>w</sub> &nbsp;·&nbsp; X₀ = V₁/I<sub>μ</sub></div></div>
+<p class="rem"><b>Remember:</b> no-load pf is very low (0.1–0.2 lag) because I<sub>μ</sub> ≫ I<sub>w</sub>. Because of saturation and hysteresis, I<sub>μ</sub> is <b>peaky</b> (rich in 3rd harmonic) when the flux is sinusoidal.</p>
+
+<h2>2.6 On load — MMF balance</h2>
+<ul><li>Load current I₂ sets up MMF N₂I₂ opposing the flux. The primary draws extra <b>load component I'₁</b> so that N₁I'₁ = N₂I₂ → net MMF and mutual flux stay almost constant from no load to full load.</li>
+<li>I₁ = I₀ + I'₁ (phasor sum). Because flux is constant, <b>core loss is constant</b> at all loads.</li>
+<li>The transformer is a <b>constant-flux, constant-power</b> device: whatever the secondary demands, the primary supplies (plus losses).</li></ul>
+
+<h2>2.7 Leakage and the practical transformer</h2>
+<ul><li>Part of each winding's flux does not link the other: <b>leakage flux</b> → leakage reactances X₁, X₂ in series with the windings.</li>
+<li>Leakage flux is through air → X₁, X₂ are constant (linear). Reduce leakage by interleaving (sandwich) windings and keeping windings close.</li>
+<li>Practical transformer = ideal transformer + R₁, X₁, R₂, X₂ + shunt branch R₀ ∥ X₀.</li></ul>
+
+<h2>2.8 Referring impedances</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Secondary to primary: <b>R'₂ = a²R₂</b>, X'₂ = a²X₂, V'₂ = aV₂, I'₂ = I₂/a</div><div class="eq">Primary to secondary: R'₁ = R₁/a², X'₁ = X₁/a²</div><div class="eq">R<sub>01</sub> = R₁ + a²R₂ &nbsp;·&nbsp; X<sub>01</sub> = X₁ + a²X₂ &nbsp;·&nbsp; R<sub>02</sub> = R<sub>01</sub>/a² &nbsp;·&nbsp; Z<sub>02</sub> = Z<sub>01</sub>/a²</div></div>
+<p class="tip"><b>Exam tip:</b> going to the HV side, impedance gets bigger (multiply by turns-ratio squared); going to the LV side, smaller. Per-unit impedance is the same on both sides.</p>
+
+<h2>2.9 Equivalent circuits</h2>
+<div class="fig" data-fig="mcequiv"></div>
+<ul><li><b>Exact</b> (T-circuit): R₁, X₁ — shunt R₀ ∥ X₀ — R'₂, X'₂ — load.</li>
+<li><b>Approximate</b>: shunt branch moved to the supply terminals (I₀ is small) → series R<sub>01</sub>, X<sub>01</sub>. Used for regulation and efficiency.</li>
+<li>Simplest: neglect shunt branch completely → only Z<sub>eq</sub> (short-circuit studies, regulation).</li></ul>
+
+<h2>2.10 Phasor diagram on load</h2>
+<div class="fig" data-fig="mcphasorlag"></div>
+<ul><li>Lagging load: E₂ = V₂ + I₂R<sub>02</sub> + jI₂X<sub>02</sub> → E₂ &gt; V₂ (voltage falls on load).</li>
+<li>Leading load with enough capacitive current: V₂ can be <b>greater</b> than E₂ (negative regulation).</li></ul>
+
+<h2>2.11 Per-unit values</h2>
+<ul><li>%R = I<sub>FL</sub>R<sub>eq</sub>/V × 100 = full-load Cu loss/rating × 100; %X = I<sub>FL</sub>X<sub>eq</sub>/V × 100; %Z = √(%R² + %X²).</li>
+<li>Typical power transformer: Z = <mark class="p">4–10 %</mark>, mostly reactance (X/R ≈ 5–20). Short-circuit current = I<sub>FL</sub>/Z<sub>pu</sub>.</li></ul>
+
+<h2>2.12 Cooling and accessories</h2>
+<table class="t"><tr><th>Code</th><th>Meaning</th><th>Use</th></tr>
+<tr><td>AN / AF</td><td>air natural / air forced (dry type)</td><td>small, indoor</td></tr>
+<tr><td><b>ONAN</b></td><td>oil natural, air natural (radiators)</td><td>up to a few MVA</td></tr>
+<tr><td>ONAF</td><td>oil natural, air forced (fans)</td><td>medium</td></tr>
+<tr><td>OFAF</td><td>oil forced (pump), air forced</td><td>large</td></tr>
+<tr><td>OFWF / ODWF</td><td>oil forced, water forced (heat exchanger)</td><td>very large, hydro stations</td></tr></table>
+<ul><li><b>Transformer oil</b> (mineral): insulates and cools. Dielectric strength ≥ 30 kV (2.5 mm gap); moisture lowers it sharply.</li>
+<li><b>Conservator</b>: small tank above the main tank — allows oil expansion/contraction, keeps main tank full, reduces oil surface exposed to air.</li>
+<li><b>Breather</b>: <mark>silica gel</mark> absorbs moisture from air entering the conservator (blue → pink when wet).</li>
+<li><b>Buchholz relay</b>: gas-operated, in the pipe between tank and conservator; upper float → <b>alarm</b> for slow (incipient) faults, lower flap → <b>trip</b> for severe faults. Only for oil-filled transformers with conservator (&gt; 500–750 kVA).</li>
+<li><b>Explosion vent</b> (pressure relief), temperature indicators (oil &amp; winding), <b>tap changer</b> (off-load / on-load OLTC on HV side, ±10 % in steps), bushings.</li></ul>
+
+<!-- ============================== CHAPTER 3 ============================== -->
+<section class="chap" data-head="3 · Transformer Losses, Tests, Regulation &amp; Efficiency">
+  <div class="cn">3</div><h1>Losses, Tests, Regulation &amp; Efficiency</h1>
+  <p class="lead">How we find the equivalent-circuit values without loading a big transformer, and the two performance numbers every paper asks: voltage regulation and efficiency.</p>
+  <div class="fig" data-fig="mcoctest"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Losses</li><li>Open-circuit test</li><li>Short-circuit test</li><li>Separation of core losses</li><li>Sumpner's (back-to-back) test</li><li>Polarity test</li><li>Voltage regulation</li><li>Efficiency &amp; maximum efficiency</li><li>All-day efficiency</li></ol></div>
+  <p class="wt">★ Often asked: OC on LV side → core loss &amp; shunt branch; SC on HV side → Cu loss &amp; series branch; regulation = %R cos φ ± %X sin φ; zero regulation only at leading pf; max regulation when φ = θ<sub>Z</sub>; η<sub>max</sub> when Cu loss = iron loss; load at η<sub>max</sub> = √(P<sub>i</sub>/P<sub>cu,FL</sub>); η is highest at upf.</p>
+</section>
+
+<h2>3.1 Losses</h2>
+<table class="keep t"><tr><th>Loss</th><th>Depends on</th><th>Nature</th></tr>
+<tr><td>Core / iron (hysteresis + eddy)</td><td>V and f (flux)</td><td><b>constant</b> at all loads</td></tr>
+<tr><td>Copper I²R</td><td>(load)²</td><td><b>variable</b> → x²P<sub>cu,FL</sub></td></tr>
+<tr><td>Stray load loss</td><td>leakage flux eddy currents in tank, clamps</td><td>small, with load</td></tr>
+<tr><td>Dielectric loss</td><td>insulation, oil (high V)</td><td>very small</td></tr></table>
+<p class="rem"><b>Remember:</b> transformers have no friction or windage loss — that is why η is so high.</p>
+
+<h2>3.2 Open-circuit (no-load) test</h2>
+<div class="box der"><b class="tag">Method</b><ol><li>Instruments on the <b>LV side</b>; HV side open (convenient voltage, safety).</li><li>Apply rated voltage at rated frequency.</li><li>Read V₀, I₀, W₀.</li></ol><div class="res">W₀ = core loss (Cu loss of I₀ negligible) → cos φ₀ = W₀/V₀I₀, R₀ = V₀/I<sub>w</sub>, X₀ = V₀/I<sub>μ</sub></div></div>
+<div class="fig" data-fig="mcsctest"></div>
+
+<h2>3.3 Short-circuit test</h2>
+<div class="box der"><b class="tag">Method</b><ol><li>Instruments on the <b>HV side</b>; LV side shorted by a thick link.</li><li>Raise voltage slowly from zero until <b>rated current</b> flows — only 5–10 % of rated voltage is needed.</li><li>Read V<sub>sc</sub>, I<sub>sc</sub>, W<sub>sc</sub>.</li></ol><div class="res">W<sub>sc</sub> = full-load Cu loss (flux tiny → core loss negligible) → R<sub>eq</sub> = W<sub>sc</sub>/I<sub>sc</sub>², Z<sub>eq</sub> = V<sub>sc</sub>/I<sub>sc</sub>, X<sub>eq</sub> = √(Z² − R²)</div></div>
+<ul><li>If the SC test is done at current I<sub>sc</sub> ≠ I<sub>FL</sub>: P<sub>cu,FL</sub> = W<sub>sc</sub>(I<sub>FL</sub>/I<sub>sc</sub>)².</li>
+<li>% impedance = V<sub>sc</sub>/V<sub>rated</sub> × 100; short-circuit pf = R<sub>eq</sub>/Z<sub>eq</sub>.</li></ul>
+<p class="trap"><b>× Trap:</b> SC test at full voltage would draw I<sub>FL</sub>/Z<sub>pu</sub> ≈ 10–25 × rated current — always start from zero voltage.</p>
+
+<h2>3.4 Separation of hysteresis and eddy loss</h2>
+<div class="fig" data-fig="mcsep"></div>
+<ul><li>Run no-load tests at different f keeping <b>V/f constant</b> (B<sub>m</sub> constant). Plot W<sub>i</sub>/f against f: straight line, intercept A (hysteresis), slope B (eddy). W<sub>h</sub> = Af, W<sub>e</sub> = Bf².</li></ul>
+
+<h2>3.5 Sumpner's (back-to-back / heat-run) test</h2>
+<ul><li>Needs <b>two identical transformers</b>. Primaries in parallel on rated V (gives 2 × core loss); secondaries in <b>series opposition</b>, fed from an auxiliary low-voltage source to circulate rated current (gives 2 × Cu loss).</li>
+<li>Both losses occur together for a long time → true <b>temperature rise</b> (heat-run) with only the losses drawn from supply.</li></ul>
+
+<h2>3.6 Polarity test</h2>
+<ul><li>Join one HV and one LV terminal; apply V to HV; voltmeter across the other two ends. Reading V₁ − V₂ → <b>subtractive</b> polarity (same dot); V₁ + V₂ → <b>additive</b>. DC kick test (battery + galvanometer) works for any size.</li>
+<li>Needed before parallel operation and three-phase connection.</li></ul>
+
+<h2>3.7 Voltage regulation</h2>
+<div class="fig" data-fig="mcreg"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq">%VR = (E₂ − V₂)/V₂ × 100 = (V<sub>no-load</sub> − V<sub>full-load</sub>)/V<sub>full-load</sub> × 100</div><div class="eq"><b>VR ≈ x(%R cos φ ± %X sin φ)</b> &nbsp;(+ lagging, − leading; x = fraction of full load)</div><div class="eq">Exact: VR = ε<sub>r</sub>cos φ ± ε<sub>x</sub>sin φ + (ε<sub>x</sub>cos φ ∓ ε<sub>r</sub>sin φ)²/2</div><div class="eq">Maximum VR when <b>φ = θ<sub>Z</sub></b> (cos φ = R/Z, lagging) → VR<sub>max</sub> = %Z</div><div class="eq">Zero VR when tan φ = %R/%X, <b>leading</b> (cos φ = X/Z)</div></div>
+<ul><li>upf: VR = %R. Zero-pf lag: VR = %X. Lower regulation is better (ideal 0). Distribution transformers: low regulation (small Z); power transformers: higher Z to limit fault current.</li></ul>
+<p class="trap"><b>× Trap:</b> zero or negative regulation is possible only on a <b>leading</b> (capacitive) load — never at upf or lag.</p>
+
+<h2>3.8 Efficiency</h2>
+<div class="fig" data-fig="mceff"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>η = x S cos φ / (x S cos φ + P<sub>i</sub> + x² P<sub>cu,FL</sub>)</b></div><div class="eq">η<sub>max</sub> when <b>Cu loss = iron loss</b> → x = √(P<sub>i</sub>/P<sub>cu,FL</sub>) &nbsp;·&nbsp; kVA at η<sub>max</sub> = rating × x</div><div class="eq">total loss at η<sub>max</sub> = 2P<sub>i</sub> &nbsp;·&nbsp; I at η<sub>max</sub> = √(P<sub>i</sub>/R<sub>eq</sub>)</div><div class="eq">For a given load, η is highest at <b>unity pf</b> (lag or lead same)</div></div>
+<ul><li>Power transformers (always near full load): designed for η<sub>max</sub> near full load. <b>Distribution transformers</b> (light load most of the day): designed for η<sub>max</sub> at ≈ 50–70 % load → <b>low iron loss</b>.</li></ul>
+
+<h2>3.9 All-day (energy) efficiency</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">η<sub>all-day</sub> = output kWh in 24 h / (output kWh + 24 P<sub>i</sub> + Σ Cu-loss kWh)</div></div>
+<ul><li>Core loss runs all 24 hours; Cu loss only when loaded. All-day efficiency is always less than the commercial (power) efficiency. Distribution transformers are judged by it.</li></ul>
+<p class="tip"><b>Exam tip:</b> "same η at two loads" problems → write two equations in P<sub>i</sub> and P<sub>cu</sub>, solve. Product of the two load fractions = P<sub>i</sub>/P<sub>cu,FL</sub>.</p>
+
+<!-- ============================== CHAPTER 4 ============================== -->
+<section class="chap" data-head="4 · Three-Phase Transformers">
+  <div class="cn">4</div><h1>Three-Phase Transformers</h1>
+  <p class="lead">Bank or single unit, core forms, the four connections and their uses, vector groups, harmonics and tertiary winding, open-delta, Scott and zig-zag, and switching inrush.</p>
+  <div class="fig" data-fig="mcclock"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Bank vs single unit</li><li>Core forms</li><li>Y-y, Δ-Δ, Y-Δ, Δ-Y</li><li>Vector groups (clock notation)</li><li>Third harmonics</li><li>Tertiary winding</li><li>Open delta (V-V)</li><li>Scott (T) connection</li><li>Zig-zag</li><li>Inrush current</li></ol></div>
+  <p class="wt">★ Often asked: Δ-Y step-up at generating station and as distribution transformer (Dyn11), Y-Δ step-down at receiving end, Y-y needs tertiary Δ, open-delta capacity 57.7 % &amp; utilisation 86.6 %, Scott teaser 86.6 % turns, inrush rich in 2nd harmonic, vector groups for parallel operation.</p>
+</section>
+
+<h2>4.1 Bank of three single-phase units vs one three-phase unit</h2>
+<table class="keep t"><tr><th>Bank (3 × 1-φ)</th><th>Single 3-φ unit</th></tr>
+<tr><td>costlier (≈ 15 % more), more space</td><td>cheaper, lighter, less iron, higher η</td></tr>
+<tr><td>one spare (1/3 rating) enough; faulty unit replaced easily → more reliable</td><td>whole unit out on a fault; spare = full rating</td></tr>
+<tr><td>V-V (open delta) operation possible with two units</td><td>not possible</td></tr>
+<tr><td>easier transport (very large ratings, hilly sites)</td><td>transport difficult when huge</td></tr></table>
+
+<h2>4.2 Core forms</h2>
+<ul><li><b>Three-limb core type</b>: fluxes of the three limbs add to zero; third-harmonic (in-phase) flux cannot return through iron → forced through air/tank → small. EMF nearly sinusoidal even in Y-y.</li>
+<li><b>Five-limb core</b> (and shell type, and banks): provide an iron return path for 3rd-harmonic and zero-sequence flux → large 3rd-harmonic voltages in Y-y unless a delta exists. Five-limb used for very large units to reduce height (transport).</li></ul>
+
+<h2>4.3 The four connections</h2>
+<table class="keep t"><tr><th>Connection</th><th>Line-voltage ratio (phase ratio a)</th><th>Advantages</th><th>Drawbacks / use</th></tr>
+<tr><td><b>Y-y</b></td><td>a</td><td>fewest turns, least insulation (V<sub>ph</sub> = V<sub>L</sub>/√3); neutral available</td><td>3rd-harmonic voltages, <b>oscillating neutral</b>, unbalanced load problems → needs grounded neutral or <b>tertiary Δ</b>; small HV units</td></tr>
+<tr><td><b>Δ-Δ</b></td><td>a</td><td>3rd-harmonic current circulates in Δ → sinusoidal emf; can run in V-V if one unit fails</td><td>no neutral; more turns &amp; insulation; LV high-current units</td></tr>
+<tr><td><b>Y-Δ</b></td><td>a√3 : 1 → V₂ = V₁/(√3 a)</td><td>Δ on LV kills 3rd harmonics; neutral on HV can be earthed</td><td>±30° shift; <b>step-down at receiving end</b> of transmission line</td></tr>
+<tr><td><b>Δ-Y</b></td><td>a : √3 → V₂ = √3V₁/a</td><td>gives neutral on LV for 3-φ 4-wire; no 3rd-harmonic problem; earth-fault relay works</td><td>±30° shift; <b>step-up at generating station</b> and <b>distribution transformer</b> (Dyn11)</td></tr></table>
+<p class="tip"><b>Exam tip:</b> same phase-turns ratio → Δ-Y gives the highest secondary line voltage (√3 ×), Y-Δ the lowest (1/√3 ×).</p>
+
+<h2>4.4 Vector groups (clock notation)</h2>
+<ul><li>HV line-voltage phasor = minute hand at 12; LV phasor = hour hand. The clock hour = phase shift/30°. Capital letter = HV winding, small = LV, n = neutral brought out.</li></ul>
+<table class="t"><tr><th>Group</th><th>Shift</th><th>Members</th></tr>
+<tr><td>1</td><td>0° (12 o'clock)</td><td>Yy0, Dd0, Dz0</td></tr>
+<tr><td>2</td><td>180° (6 o'clock)</td><td>Yy6, Dd6, Dz6</td></tr>
+<tr><td>3</td><td>−30° (1 o'clock, LV lags)</td><td>Dy1, Yd1, Yz1</td></tr>
+<tr><td>4</td><td>+30° (11 o'clock, LV leads)</td><td>Dy11, Yd11, Yz11</td></tr></table>
+<p class="rem"><b>Remember:</b> only transformers of the <b>same vector group</b> (same phase shift) can be paralleled; groups 3 and 4 can be paralleled by swapping phase connections on both sides.</p>
+
+<h2>4.5 Third harmonics</h2>
+<div class="fig" data-fig="mcpeaky"></div>
+<ul><li>Sinusoidal flux needs a <b>peaky</b> magnetising current containing 3rd (and other odd) harmonics. 3rd harmonics of the three phases are <b>in phase</b> (co-phasal), like zero sequence: 3×120° = 360°.</li>
+<li>If the connection gives them no path (Y-y with isolated neutral), the current is sinusoidal → <b>flat-topped flux</b> with 3rd-harmonic flux → 3rd-harmonic emf in each phase → neutral oscillates at 2f, phase voltages distorted (line voltages still sinusoidal).</li>
+<li>Paths: Δ winding anywhere, or neutral earthed on supply side.</li>
+<li>Harmonic order n = 3m (3, 9, 15) zero-sequence; 6m − 1 (5, 11) negative; 6m + 1 (7, 13) positive sequence.</li></ul>
+
+<h2>4.6 Tertiary (stabilising) winding</h2>
+<ul><li>A third, <b>delta-connected</b> winding on Y-y (or Y-y-Δ) transformers.</li>
+<li>Uses: provides path for 3rd-harmonic currents (sinusoidal emf), <b>stabilises the neutral</b> under unbalanced loads and earth faults, allows earth-fault relays to work, supplies auxiliary load (station supply), connects shunt capacitors/reactors (synchronous condenser).</li>
+<li>Rating usually 1/3 of main winding.</li></ul>
+
+<h2>4.7 Open delta (V-V)</h2>
+<div class="fig" data-fig="mcopendelta"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq">S<sub>V-V</sub> = √3 V<sub>L</sub>I<sub>ph</sub> = √3 × (rating of one unit)</div><div class="eq">S<sub>V-V</sub>/S<sub>Δ-Δ</sub> = √3/3 = <b>0.577 (57.7 %)</b></div><div class="eq">Utilisation factor = √3/2 = <b>0.866 (86.6 %)</b> of installed 2 units</div><div class="eq">Unit pf: cos(30° + φ) and cos(30° − φ)</div></div>
+<ul><li>Used as emergency operation, or when load is expected to grow (third unit added later).</li></ul>
+
+<h2>4.8 Scott (T) connection — 3-phase to 2-phase</h2>
+<div class="fig" data-fig="mcscott"></div>
+<ul><li>Two single-phase units: <b>main</b> (N₁ turns, centre-tapped, across two lines) and <b>teaser</b> (<mark class="p">0.866 N₁</mark> = √3/2 N₁ turns, from the third line to the main's centre tap).</li>
+<li>Secondaries give two voltages 90° apart (2-φ) — electric furnaces, two-phase traction loads; works in reverse also.</li>
+<li>Neutral point on the teaser at 1/3 of its turns from the main centre tap. Balanced 2-φ load → balanced 3-φ currents. Utilisation 86.6 % with identical units.</li></ul>
+
+<h2>4.9 Zig-zag (interconnected star)</h2>
+<ul><li>Each phase winding split in two halves on different limbs, connected in series opposition. Used as <b>earthing (grounding) transformer</b> to create a neutral for an ungrounded (Δ) system, and to cancel 3rd harmonics/unbalance. Needs 15.5 % more turns than ordinary star for same voltage.</li></ul>
+
+<h2>4.10 Magnetising inrush</h2>
+<div class="fig" data-fig="mcinrush"></div>
+<ul><li>Switching on at voltage zero demands flux to start from −φ<sub>m</sub>; flux starts at 0 (plus residual) → rises to <b>2φ<sub>m</sub></b> (+ residual) → deep saturation → inrush <mark class="p">6–8 × I<sub>FL</sub></mark> (up to 10 ×), decaying in several cycles (seconds for large units).</li>
+<li>Worst at voltage zero; least at voltage peak. Contains a DC component and strong <b>2nd harmonic</b> → differential relay uses <b>2nd-harmonic restraint</b> to avoid false tripping.</li>
+<li>Over-excitation (high V/f) gives 5th-harmonic-rich current → 5th-harmonic blocking.</li></ul>
+
+<!-- ============================== CHAPTER 5 ============================== -->
+<section class="chap" data-head="5 · Parallel Operation &amp; Auto-Transformer">
+  <div class="cn">5</div><h1>Parallel Operation &amp; Auto-Transformer</h1>
+  <p class="lead">Conditions for sharing load without circulating currents, how load divides, and the auto-transformer with its copper saving.</p>
+  <div class="fig" data-fig="mcpar"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Why parallel</li><li>Necessary and desirable conditions</li><li>Load sharing</li><li>Unequal voltage ratios</li><li>Auto-transformer: principle</li><li>Conducted and transformed power</li><li>Copper saving</li><li>Merits, demerits, uses</li><li>Two-winding transformer as auto-transformer</li></ol></div>
+  <p class="wt">★ Often asked: same polarity &amp; phase sequence &amp; vector group (essential), same voltage ratio, same p.u. impedance and X/R ratio (desirable); S<sub>A</sub> = S<sub>L</sub>Z<sub>B</sub>/(Z<sub>A</sub> + Z<sub>B</sub>); auto-transformer Cu saving = k (= V₂/V₁) × Cu of two-winding; economical when k → 1.</p>
+</section>
+
+<h2>5.1 Why parallel operation</h2>
+<ul><li>Load more than one unit's rating; reliability (one unit out, others carry on); better efficiency at light load (switch off a unit); smaller spare; staged expansion.</li></ul>
+
+<h2>5.2 Conditions</h2>
+<table class="keep t"><tr><th>Condition</th><th>If not met</th></tr>
+<tr><td><b>Same polarity</b> (essential)</td><td>dead short circuit through the secondaries</td></tr>
+<tr><td><b>Same phase sequence and same phase shift / vector group</b> (essential, 3-φ)</td><td>large circulating current; cannot parallel</td></tr>
+<tr><td>Same voltage ratio (desirable)</td><td>circulating current even at no load → extra Cu loss, unequal loading</td></tr>
+<tr><td>Same per-unit impedance on own rating (desirable)</td><td>load not shared in proportion to kVA → one overloads</td></tr>
+<tr><td>Same X/R ratio (desirable)</td><td>units work at different pf; total output &lt; arithmetic sum</td></tr></table>
+
+<h2>5.3 Load sharing (equal voltage ratios)</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>S<sub>A</sub> = S<sub>L</sub> · Z<sub>B</sub>/(Z<sub>A</sub> + Z<sub>B</sub>)</b> &nbsp;·&nbsp; S<sub>B</sub> = S<sub>L</sub> · Z<sub>A</sub>/(Z<sub>A</sub> + Z<sub>B</sub>) (phasors)</div><div class="eq">Z in ohms (same side) or in p.u. on a <b>common base</b>: Z<sub>new</sub> = Z<sub>old</sub> × S<sub>base,new</sub>/S<sub>base,old</sub></div><div class="eq">Equal p.u. impedance on own ratings → sharing ∝ kVA ratings</div></div>
+<ul><li>Lower impedance transformer takes more load (current divides inversely as impedance).</li>
+<li>Maximum load without overload: find which unit reaches its rating first.</li></ul>
+
+<h2>5.4 Unequal voltage ratios</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">No-load circulating current I<sub>c</sub> = (E<sub>A</sub> − E<sub>B</sub>)/(Z<sub>A</sub> + Z<sub>B</sub>)</div></div>
+<ul><li>Even 1 % difference in ratio with 5 % impedances gives 10 % circulating current. On load, the unit with higher emf carries more.</li></ul>
+
+<h2>5.5 Auto-transformer</h2>
+<div class="fig" data-fig="mcauto"></div>
+<ul><li>One winding, part of it common to primary and secondary → <b>electrically connected</b>. Power reaches the load partly by <b>conduction</b> and partly by <b>induction</b> (transformer action).</li>
+<li>Common section carries (I₂ − I₁) only (step-down) → thinner conductor.</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq">k = V₂/V₁ = N₂/N₁ = I₁/I₂ (k &lt; 1 step-down)</div><div class="eq">Conducted power = <b>k</b> × input &nbsp;·&nbsp; transformed power = <b>(1 − k)</b> × input</div><div class="eq">Cu in auto = (1 − k) × Cu in two-winding &nbsp;·&nbsp; <b>saving = k</b> × Cu of two-winding</div><div class="eq">Two-winding unit S reconnected as auto: S<sub>auto</sub> = S/(1 − k) (k = LV/HV of auto)</div></div>
+<ul><li>Same losses in kW but much larger kVA → efficiency of the auto connection is higher. Lower impedance → better regulation but <b>higher fault current</b>.</li></ul>
+<table class="keep t"><tr><th>Merits</th><th>Demerits</th></tr>
+<tr><td>less copper and core, cheaper, smaller</td><td><b>no electrical isolation</b> — LV side can rise to HV if common part opens</td></tr>
+<tr><td>higher η, lower leakage reactance, better regulation</td><td>higher short-circuit current</td></tr>
+<tr><td>smooth variable voltage (variac)</td><td>economical only when ratio near 1 (≤ 3:1)</td></tr></table>
+<ul><li><b>Uses</b>: interconnecting systems of close voltages (e.g. 220/132 kV, 400/220 kV), <b>starting induction &amp; synchronous motors</b>, boosters in feeders, variac in labs, voltage regulators.</li></ul>
+<p class="tip"><b>Exam tip:</b> a 2000/200 V, 20 kVA unit connected additively → 2000/2200 V auto, rating 2200 × 100 A = 220 kVA (11 ×). Its losses stay the same, so η rises.</p>
+
+<!-- ============================== CHAPTER 6 ============================== -->
+<section class="chap" data-head="6 · DC Machine: Construction, Windings &amp; EMF">
+  <div class="cn">6</div><h1>DC Machine: Construction, Windings &amp; EMF</h1>
+  <p class="lead">Parts of a DC machine, lap and wave windings, the commutator's job, the EMF and torque equations and the kinds of excitation.</p>
+  <div class="fig" data-fig="mcdcparts"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Parts and materials</li><li>Commutator action</li><li>Lap and wave windings</li><li>Equalisers and dummy coils</li><li>EMF equation</li><li>Torque equation</li><li>Methods of excitation</li></ol></div>
+  <p class="wt">★ Often asked: E = PφZN/60A, A = P (lap), A = 2 (wave), lap for low V high I, wave for high V low I, equaliser rings in lap, dummy coils in wave, T = 0.159 PφZI<sub>a</sub>/A, armature laminated, yoke not, commutator converts AC to DC.</p>
+</section>
+
+<h2>6.1 Parts and materials</h2>
+<table class="keep t"><tr><th>Part</th><th>Material / feature</th><th>Job</th></tr>
+<tr><td>Yoke (frame)</td><td>cast iron (small), cast/rolled steel (large); not laminated</td><td>mechanical support, return path of flux</td></tr>
+<tr><td>Pole core &amp; pole shoe</td><td>laminated steel; shoe spreads flux</td><td>carries field coil, reduces gap reluctance</td></tr>
+<tr><td>Field winding</td><td>shunt: many turns of thin wire; series: few turns of thick wire</td><td>produces main flux</td></tr>
+<tr><td>Armature core</td><td><b>laminated</b> silicon steel (0.35–0.5 mm), slotted</td><td>carries conductors; laminated because flux reverses → eddy loss</td></tr>
+<tr><td>Armature winding</td><td>copper, former-wound coils in slots</td><td>emf and torque</td></tr>
+<tr><td>Commutator</td><td>hard-drawn copper segments insulated by <b>mica</b></td><td>mechanical rectifier (AC in coils ↔ DC at brushes)</td></tr>
+<tr><td>Brushes</td><td><b>carbon / electro-graphite</b> (high contact resistance helps commutation, self-lubricating)</td><td>collect current</td></tr>
+<tr><td>Interpoles</td><td>narrow poles between main poles, in series with armature</td><td>sparkless commutation</td></tr></table>
+<p class="rem"><b>Remember:</b> the emf in each armature coil is always <b>AC</b>; the commutator + brushes make the external voltage DC.</p>
+
+<h2>6.2 Windings</h2>
+<div class="fig" data-fig="mcwind"></div>
+<table class="keep t"><tr><th>Point</th><th>Lap</th><th>Wave</th></tr>
+<tr><td>Parallel paths A</td><td><b>A = P</b> (simplex); mP (multiplex)</td><td><b>A = 2</b> always (simplex); 2m</td></tr>
+<tr><td>Brushes</td><td>P brushes</td><td>2 enough (P allowed)</td></tr>
+<tr><td>Commutator pitch</td><td>Y<sub>c</sub> = ±1</td><td>Y<sub>c</sub> = (C ± 1)/(P/2)</td></tr>
+<tr><td>Suited for</td><td><mark>low voltage, high current</mark></td><td><mark>high voltage, low current</mark></td></tr>
+<tr><td>Special need</td><td><b>equaliser rings</b> (circulating current from unequal path emfs)</td><td><b>dummy coils</b> sometimes (mechanical balance); no equalisers</td></tr></table>
+<ul><li>Back pitch Y<sub>b</sub> and front pitch Y<sub>f</sub> are odd; lap: Y<sub>b</sub> − Y<sub>f</sub> = ±2; wave: Y<sub>b</sub> + Y<sub>f</sub> = 2Y<sub>c</sub>. Full-pitch coil span = pole pitch = Z/P.</li>
+<li>Current per conductor = I<sub>a</sub>/A.</li></ul>
+
+<h2>6.3 EMF and torque equations</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>E = PφZN/(60A)</b> = K<sub>a</sub>φω, K<sub>a</sub> = PZ/(2πA)</div><div class="eq">Generator: E<sub>g</sub> = V + I<sub>a</sub>R<sub>a</sub> (+ brush drop) &nbsp;·&nbsp; Motor: E<sub>b</sub> = V − I<sub>a</sub>R<sub>a</sub></div><div class="eq"><b>T = PφZI<sub>a</sub>/(2πA)</b> = 0.159 PφZI<sub>a</sub>/A = K<sub>a</sub>φI<sub>a</sub> &nbsp;·&nbsp; E I<sub>a</sub> = T ω</div><div class="eq">T (N·m) = 9.55 E I<sub>a</sub>/N &nbsp;·&nbsp; shaft T = 9.55 P<sub>out</sub>/N</div></div>
+<p class="tip"><b>Exam tip:</b> for the same machine, changing lap → wave multiplies E by P/2 (same N) — or the speed needed for the same E falls by 2/P.</p>
+
+<h2>6.4 Methods of excitation</h2>
+<div class="fig" data-fig="mcexcite"></div>
+<ul><li><b>Separately excited</b>: field from an independent DC source (wide voltage range, Ward-Leonard, lab).</li>
+<li><b>Self-excited</b>: <b>shunt</b> (field across armature, I<sub>a</sub> = I<sub>L</sub> + I<sub>sh</sub> for generator), <b>series</b> (I<sub>a</sub> = I<sub>se</sub> = I<sub>L</sub>), <b>compound</b> — short shunt (shunt across armature only) or long shunt (shunt across armature + series field).</li>
+<li>Cumulative compound: series flux aids shunt flux. Differential: series flux opposes.</li>
+<li>Permanent-magnet DC machines: small ratings, no field loss.</li></ul>
+
+<!-- ============================== CHAPTER 7 ============================== -->
+<section class="chap" data-head="7 · DC Generator">
+  <div class="cn">7</div><h1>DC Generator</h1>
+  <p class="lead">Armature reaction, commutation and its cures, voltage build-up of a shunt generator, the three characteristics of each type, and parallel operation.</p>
+  <div class="fig" data-fig="mcarmrxn"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Armature reaction</li><li>Demagnetising and cross-magnetising AT</li><li>Commutation</li><li>Interpoles &amp; compensating winding</li><li>Characteristics</li><li>Voltage build-up, critical resistance &amp; speed</li><li>Characteristics of each type</li><li>Applications</li><li>Parallel operation</li><li>Maximum power &amp; efficiency</li></ol></div>
+  <p class="wt">★ Often asked: armature reaction is cross-magnetising + demagnetising, MNA shifts forward in generator, interpoles in series with armature and of next main-pole polarity (generator), compensating winding in pole faces, critical field resistance = slope of OCC tangent, residual flux needed, series generator as booster, differential compound for welding.</p>
+</section>
+
+<h2>7.1 Armature reaction</h2>
+<ul><li>Effect of armature MMF on the main field. Armature MMF axis lies along the brush axis (interpolar / quadrature axis).</li>
+<li><b>Cross-magnetising</b>: distorts the field — flux crowds at one pole tip (trailing tip in generator), weakens at the other. Magnetic neutral axis (MNA) shifts <b>in the direction of rotation for a generator</b>, <b>against rotation for a motor</b>.</li>
+<li><b>Demagnetising</b>: due to saturation of the crowded tip, net flux per pole falls → E falls (generator), speed rises (motor). If brushes are shifted, a direct demagnetising component appears.</li>
+<li>Effects: lower emf, sparking (commutating coil cuts flux), flashover risk at high load.</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Brush lead θ (mech) → demagnetising AT/pole = Z I<sub>c</sub> θ/360 &nbsp;·&nbsp; cross AT/pole = Z I<sub>c</sub>(1/(2P) − θ/360)</div><div class="eq">I<sub>c</sub> = I<sub>a</sub>/A (conductor current) &nbsp;·&nbsp; with θ in electrical degrees: AT<sub>d</sub> = (Z I<sub>a</sub>/AP)(θ<sub>e</sub>/180)</div></div>
+
+<h2>7.2 Commutation</h2>
+<div class="fig" data-fig="mccomm"></div>
+<ul><li>Reversal of current in a coil (from +I<sub>c</sub> to −I<sub>c</sub>) while its segments are short-circuited by a brush, in time T<sub>c</sub> = brush width / peripheral speed of commutator.</li>
+<li>Coil self-inductance opposes the change → <b>reactance voltage</b> L·2I<sub>c</sub>/T<sub>c</sub> → current not reversed in time → <b>under (delayed) commutation</b> → <mark>sparking at the trailing brush edge</mark>.</li>
+<li>Methods of improving: <b>resistance commutation</b> (carbon brushes, high contact resistance), <b>emf commutation</b> (inject a voltage opposing reactance voltage: brush shift or <b>interpoles</b>).</li></ul>
+
+<h2>7.3 Interpoles and compensating winding</h2>
+<table class="keep t"><tr><th>Interpoles (commutating poles)</th><th>Compensating winding</th></tr>
+<tr><td>narrow poles midway between main poles</td><td>conductors in slots of the main pole faces</td></tr>
+<tr><td>winding in <b>series with armature</b> → effect proportional to load, any direction</td><td>in series with armature, current opposite to armature conductors under the pole</td></tr>
+<tr><td>polarity: generator → same as <b>next</b> main pole ahead (in direction of rotation); motor → same as previous main pole</td><td>neutralises armature reaction under the pole faces → no distortion, prevents <b>flashover</b></td></tr>
+<tr><td>neutralise cross-field in commutating zone + supply commutating emf → sparkless commutation</td><td>used in large machines with heavy/fluctuating loads (rolling mills); costly</td></tr></table>
+<p class="tip"><b>Exam tip:</b> interpoles act only in the interpolar (commutating) zone; compensating winding acts only under the pole faces. Large machines need both.</p>
+
+<h2>7.4 Characteristics</h2>
+<ul><li><b>No-load / open-circuit / magnetisation characteristic (OCC)</b>: E₀ vs I<sub>f</sub> at constant speed (starts at residual voltage).</li>
+<li><b>Internal (total)</b>: E vs I<sub>a</sub> (after armature reaction).</li>
+<li><b>External (load)</b>: V vs I<sub>L</sub> — the one used in practice. V = E − I<sub>a</sub>R<sub>a</sub> − armature-reaction drop.</li></ul>
+
+<h2>7.5 Voltage build-up of a self-excited (shunt) generator</h2>
+<div class="fig" data-fig="mcocc"></div>
+<div class="box der"><b class="tag">Method</b><ol><li>Residual flux gives a small residual emf.</li><li>It drives a small field current; field connected so that its flux <b>aids</b> the residual flux.</li><li>More flux → more emf → more field current … stops where the field-resistance line cuts the OCC.</li></ol><div class="res">Conditions: residual flux present · correct field connection (polarity) · R<sub>f</sub> &lt; critical resistance · speed &gt; critical speed · (generator on no load or high-resistance load)</div></div>
+<ul><li><b>Critical field resistance</b> = slope of the tangent to the linear part of the OCC at that speed. <b>Critical speed</b> = speed at which the given R<sub>f</sub> becomes critical: N<sub>c</sub>/N = R<sub>f</sub>/R<sub>c</sub>.</li>
+<li>Lost residual magnetism → "<b>flashing the field</b>" from a battery.</li>
+<li>Series generator builds up only when load resistance is below critical (it needs load current).</li>
+<li>If the generator fails to build up: reverse field connections, reduce R<sub>f</sub>, raise speed, check residual magnetism and brush contact.</li></ul>
+
+<h2>7.6 External characteristics of each type</h2>
+<div class="fig" data-fig="mcgenext"></div>
+<table class="t"><tr><th>Type</th><th>V on load</th><th>Reason / use</th></tr>
+<tr><td>Separately excited</td><td>small droop</td><td>I<sub>a</sub>R<sub>a</sub> + armature reaction; lab, Ward-Leonard, electroplating (wide range)</td></tr>
+<tr><td>Shunt</td><td>more droop; curve <b>turns back</b> (breakdown) — short-circuit current small (only residual)</td><td>I<sub>f</sub> also falls; battery charging, excitation of alternators, lighting</td></tr>
+<tr><td>Series</td><td>rises with load (unsaturated), then falls</td><td>rising part → <b>booster</b> in DC feeders; drooping part → constant current (arc lamps)</td></tr>
+<tr><td>Cumulative compound</td><td>level / over / under-compound</td><td>over-compound compensates line drop (traction, long feeders); level → constant voltage</td></tr>
+<tr><td>Differential compound</td><td>falls steeply (near constant current)</td><td><b>arc welding</b></td></tr></table>
+<p class="rem"><b>Remember:</b> degree of compounding is adjusted by a low-resistance <b>diverter</b> in parallel with the series field.</p>
+<div class="fig" data-fig="mcseriesgen"></div>
+
+<h2>7.7 Parallel operation</h2>
+<ul><li>Conditions: same polarity, same (no-load) terminal voltage, similar drooping characteristics (similar % regulation). Shunt generators share load well — stable (drooping).</li>
+<li>Load transfer: raise field of the incoming machine, weaken field of the outgoing one.</li>
+<li>Compound generators need an <b>equaliser bar</b> joining series fields (otherwise unstable: the one taking more load gets even more).</li>
+<li>Load sharing: I₁ = (E₁ − V)/R<sub>a1</sub>, I₂ = (E₂ − V)/R<sub>a2</sub>, I₁ + I₂ = I<sub>L</sub>.</li></ul>
+
+<h2>7.8 Maximum power and efficiency</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Max power output when V = E/2 (I<sub>a</sub> = E/2R<sub>a</sub>) → η = 50 % (never used)</div><div class="eq">Max efficiency when <b>variable (I²R) loss = constant loss</b> → I<sub>a</sub> = √(P<sub>const</sub>/R<sub>a</sub>)</div></div>
+
+<!-- ============================== CHAPTER 8 ============================== -->
+<section class="chap" data-head="8 · DC Motor">
+  <div class="cn">8</div><h1>DC Motor</h1>
+  <p class="lead">Back emf, torque and speed relations, characteristics of shunt, series and compound motors, starters, speed control and electric braking.</p>
+  <div class="fig" data-fig="mcmotchar"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Principle &amp; back emf</li><li>Speed and torque equations</li><li>Power flow</li><li>Characteristics</li><li>Applications</li><li>Need of starters</li><li>3-point and 4-point starters</li><li>Speed control</li><li>Ward-Leonard</li><li>Braking</li><li>Reversal</li></ol></div>
+  <p class="wt">★ Often asked: N ∝ E<sub>b</sub>/φ, series motor T ∝ I<sub>a</sub>² (before saturation) — never start on no load, shunt motor ≈ constant speed, field control gives speed above base (constant power), armature control below base (constant torque), 3-point starter NVC in field, 4-point NVC across supply, regenerative braking needs E &gt; V, plugging gives the fastest stop.</p>
+</section>
+
+<h2>8.1 Principle and back emf</h2>
+<ul><li>Current-carrying armature conductors in the field feel force F = BIl (Fleming's left-hand rule) → torque.</li>
+<li>Rotating conductors cut flux → <b>back emf</b> E<sub>b</sub> opposing V. E<sub>b</sub> makes the motor self-regulating: more load → speed falls → E<sub>b</sub> falls → more I<sub>a</sub> → more torque.</li>
+<li>At start E<sub>b</sub> = 0 → I<sub>a</sub> = V/R<sub>a</sub> (very large) → starter needed.</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq">V = E<sub>b</sub> + I<sub>a</sub>R<sub>a</sub> &nbsp;·&nbsp; <b>N = (V − I<sub>a</sub>R<sub>a</sub>)/(Kφ)</b> → N ∝ E<sub>b</sub>/φ</div><div class="eq">N₂/N₁ = (E<sub>b2</sub>/E<sub>b1</sub>)(φ₁/φ₂) &nbsp;·&nbsp; T₂/T₁ = (φ₂I<sub>a2</sub>)/(φ₁I<sub>a1</sub>)</div><div class="eq">Gross mechanical power = E<sub>b</sub>I<sub>a</sub> &nbsp;·&nbsp; max when E<sub>b</sub> = V/2 (not used: η &lt; 50 %)</div><div class="eq">%speed regulation = (N<sub>0</sub> − N<sub>FL</sub>)/N<sub>FL</sub> × 100</div></div>
+<div class="fig" data-fig="mcdcflow"></div>
+
+<h2>8.2 Characteristics</h2>
+<table class="keep t"><tr><th>Motor</th><th>T vs I<sub>a</sub></th><th>N vs I<sub>a</sub></th><th>N vs T</th></tr>
+<tr><td><b>Shunt</b> (φ ≈ constant)</td><td>T ∝ I<sub>a</sub> (straight)</td><td>slight droop (5–15 %) → "constant speed"</td><td>slight droop</td></tr>
+<tr><td><b>Series</b> (φ ∝ I<sub>a</sub>)</td><td><b>T ∝ I<sub>a</sub>²</b> before saturation, ∝ I<sub>a</sub> after</td><td>N ∝ 1/I<sub>a</sub> — <mark>dangerous at no load</mark></td><td>hyperbolic: high T at low N</td></tr>
+<tr><td>Cumulative compound</td><td>between shunt and series</td><td>definite no-load speed, falls more than shunt</td><td>—</td></tr>
+<tr><td>Differential compound</td><td>poor</td><td>speed may rise with load → unstable</td><td>rarely used</td></tr></table>
+<p class="trap"><b>× Trap:</b> never start a series motor without load or drive it by belt (belt may slip → runaway). Shunt motor field must never open while running (φ → residual → speed dangerously high).</p>
+
+<h2>8.3 Applications</h2>
+<table class="t"><tr><th>Motor</th><th>Applications</th></tr>
+<tr><td>Shunt</td><td>lathes, centrifugal pumps, fans, blowers, conveyors, machine tools, spinning/weaving (constant speed)</td></tr>
+<tr><td>Series</td><td><b>electric traction</b>, cranes, hoists, trolleys, lifts (high starting torque)</td></tr>
+<tr><td>Cumulative compound</td><td>presses, shears, rolling mills, punching, elevators (heavy intermittent loads, flywheel)</td></tr></table>
+
+<h2>8.4 Starters</h2>
+<div class="fig" data-fig="mcstarter"></div>
+<ul><li>Starting current limited to <mark class="p">1.5–2 × I<sub>FL</sub></mark> by a resistance in series with the armature, cut out in steps as E<sub>b</sub> builds up. Small motors (&lt; 1 kW, high R<sub>a</sub>) may start direct.</li>
+<li><b>3-point starter</b> (L, F, A): no-volt coil (NVC) in series with the shunt field — releases the handle if supply fails <i>or field opens</i>; overload coil (OLC) shorts NVC on overload. Drawback: with field-rheostat speed control, weak field current may release the handle.</li>
+<li><b>4-point starter</b> (L, F, A, + line): NVC with protective resistance connected <b>directly across the supply</b> → field control does not affect it (but no protection for open field).</li>
+<li>Series motors: 2-point starter. Large motors: automatic (contactor, time-delay) starters.</li></ul>
+
+<h2>8.5 Speed control</h2>
+<div class="fig" data-fig="mcspeed"></div>
+<table class="keep t"><tr><th>Method</th><th>Range</th><th>Nature</th><th>Remarks</th></tr>
+<tr><td><b>Field (flux) control</b> — rheostat in shunt field / diverter across series field</td><td><mark>above base speed</mark> (up to ≈ 3–4 ×)</td><td>constant power</td><td>efficient, cheap; limited by commutation and armature reaction</td></tr>
+<tr><td><b>Armature resistance control</b> — rheostat in series with armature</td><td>below base speed</td><td>constant torque</td><td>wasteful (I²R), poor regulation, speed changes with load</td></tr>
+<tr><td><b>Armature voltage control</b> — variable V (Ward-Leonard, chopper, controlled rectifier)</td><td>below (and above with field) base, both directions</td><td>constant torque</td><td>smooth, wide range, good regulation</td></tr>
+<tr><td>Series motors also: series-parallel (traction), tapped field</td><td>—</td><td>—</td><td>2 motors: series → ¼ speed, parallel → full</td></tr></table>
+
+<h2>8.6 Ward-Leonard system</h2>
+<div class="fig" data-fig="mcward"></div>
+<ul><li>Separately excited motor fed by its own generator driven by an induction motor. Generator field control → armature voltage from zero to rated (both polarities) → speed from zero to base in both directions; motor field control → above base.</li>
+<li>Very smooth, wide range, regenerative braking inherent. Drawbacks: 3 machines → high cost, low overall efficiency. <b>Ward-Leonard-Ilgner</b>: with flywheel for fluctuating loads (rolling mills, mine winders). Uses: elevators, paper mills, excavators.</li></ul>
+
+<h2>8.7 Electric braking</h2>
+<table class="keep t"><tr><th>Method</th><th>How</th><th>Remarks</th></tr>
+<tr><td><b>Regenerative</b></td><td>load drives the motor above no-load speed → E<sub>b</sub> &gt; V → power returned to supply</td><td>most efficient; cannot stop the motor; lifts, cranes lowering loads, traction downhill. Not directly for series motor</td></tr>
+<tr><td><b>Dynamic (rheostatic)</b></td><td>armature disconnected from supply and connected to a resistor; field kept excited → generator</td><td>energy wasted in resistor; braking torque falls with speed</td></tr>
+<tr><td><b>Plugging (counter-current)</b></td><td>armature connections reversed → V + E<sub>b</sub> drives current; resistance added to limit current</td><td>fastest stop, most wasteful; must be disconnected at zero speed (or it reverses)</td></tr></table>
+<p class="rem"><b>Remember:</b> to reverse a DC motor, reverse <b>either</b> the armature or the field connections — not both. Reversing supply polarity of a shunt or series motor does not reverse it.</p>
+
+<!-- ============================== CHAPTER 9 ============================== -->
+<section class="chap" data-head="9 · DC Machine Losses, Efficiency &amp; Testing">
+  <div class="cn">9</div><h1>DC Machine Losses, Efficiency &amp; Testing</h1>
+  <p class="lead">Where power is lost in a DC machine and how losses and efficiency are found: brake test, Swinburne, Hopkinson, field test and retardation test.</p>
+  <div class="inch"><b>In this chapter</b><ol><li>Losses</li><li>Efficiency and its maximum</li><li>Brake test</li><li>Swinburne's test</li><li>Hopkinson's test</li><li>Field test (series machines)</li><li>Retardation test</li></ol></div>
+  <p class="wt">★ Often asked: constant losses = iron + friction &amp; windage + shunt field Cu, η<sub>max</sub> when armature Cu loss = constant loss, Swinburne is a no-load test not for series motors, Hopkinson needs two identical machines (regenerative, back-to-back), field test for series machines.</p>
+</section>
+
+<h2>9.1 Losses</h2>
+<table class="keep t"><tr><th>Loss</th><th>Where</th><th>Nature</th></tr>
+<tr><td>Armature Cu loss I<sub>a</sub>²R<sub>a</sub> (30–40 % of total)</td><td>armature</td><td>variable</td></tr>
+<tr><td>Series-field Cu loss, interpole Cu loss</td><td>series windings</td><td>variable</td></tr>
+<tr><td>Shunt-field Cu loss VI<sub>sh</sub></td><td>shunt field</td><td>constant</td></tr>
+<tr><td>Brush contact loss V<sub>b</sub>I<sub>a</sub> (≈ 1 V per brush, 2 V total)</td><td>brushes</td><td>variable</td></tr>
+<tr><td>Iron loss (hysteresis + eddy)</td><td><b>armature core</b> (flux reverses as it rotates) and pole faces</td><td>constant (at constant speed &amp; flux)</td></tr>
+<tr><td>Mechanical: friction (bearings, brushes) + windage</td><td>rotating parts</td><td>constant</td></tr>
+<tr><td>Stray load loss</td><td>flux distortion, eddy in conductors</td><td>≈ 1 % of output</td></tr></table>
+<ul><li><b>Stray (rotational) loss</b> = iron + mechanical. <b>Constant loss</b> = stray loss + shunt-field Cu loss.</li></ul>
+<p class="trap"><b>× Trap (correcting a common book line):</b> a DC machine <b>does</b> have hysteresis loss — in the <b>armature core</b>, whose magnetisation reverses every time a conductor passes a pair of poles (frequency f = PN/120). Only the stationary field poles carry steady flux and have no hysteresis loss.</p>
+<div class="box f"><b class="tag">Formula</b><div class="eq">η = output/(output + constant loss + I<sub>a</sub>²R<sub>a</sub>) &nbsp;·&nbsp; η<sub>max</sub> when I<sub>a</sub>²R<sub>a</sub> = constant loss</div><div class="eq">Mechanical η = T<sub>shaft</sub>/T<sub>gross</sub> &nbsp;·&nbsp; electrical η = E<sub>b</sub>I<sub>a</sub>/VI (motor)</div></div>
+
+<h2>9.2 Tests</h2>
+<table class="keep t"><tr><th>Test</th><th>Type</th><th>How</th><th>Merits / limits</th></tr>
+<tr><td><b>Brake test</b></td><td>direct</td><td>belt/brake on pulley: T = (W₁ − W₂) r g; output = 2πNT/60</td><td>actual η; small motors only (heat, wasted energy); good for series motors</td></tr>
+<tr><td><b>Swinburne's</b></td><td>indirect, <b>no-load</b></td><td>run as motor at rated V and speed on no load; input V I₀ − armature Cu loss = constant loss; then predict η at any load (motor &amp; generator)</td><td>cheap, quick; ignores change of iron loss with load (armature reaction), no temperature-rise or commutation check; <mark>not for series machines</mark> (run away on no load)</td></tr>
+<tr><td><b>Hopkinson's</b> (regenerative, back-to-back)</td><td>indirect, full load</td><td>two <b>identical</b> shunt machines coupled; one motor, one generator feeding the motor; supply gives only losses</td><td>full-load heat run with little power; commutation &amp; temperature checked; needs two identical machines. η = √(I₂/I₁) if equal efficiencies</td></tr>
+<tr><td><b>Field's test</b></td><td>indirect</td><td>two identical <b>series</b> machines coupled, fields in series (same excitation)</td><td>for traction (series) motors</td></tr>
+<tr><td><b>Retardation (running-down)</b></td><td>indirect</td><td>run above speed, cut supply, record speed fall dN/dt</td><td>gives stray (rotational) losses; W = (2π/60)² I N dN/dt</td></tr></table>
+
+<!-- ============================== CHAPTER 10 ============================== -->
+<section class="chap" data-head="10 · Three-Phase Induction Motor: Principle &amp; Equivalent Circuit">
+  <div class="cn">10</div><h1>Three-Phase Induction Motor: Principle &amp; Circuit</h1>
+  <p class="lead">The rotating magnetic field, why the rotor turns, slip and rotor frequency, construction of cage and slip-ring rotors, the equivalent circuit and the power flow.</p>
+  <div class="fig" data-fig="mcrmf"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Rotating magnetic field</li><li>Principle and self-starting</li><li>Slip and rotor frequency</li><li>Construction: stator, cage &amp; slip-ring rotors</li><li>Rotor emf, current and pf</li><li>Equivalent circuit</li><li>Power flow &amp; the 1 : s : (1 − s) rule</li><li>Transformer vs induction motor</li></ol></div>
+  <p class="wt">★ Often asked: N<sub>s</sub> = 120f/P, RMF = 1.5φ<sub>m</sub>, s = (N<sub>s</sub> − N)/N<sub>s</sub>, f<sub>r</sub> = sf, rotor field is stationary w.r.t. stator field, P<sub>g</sub> : P<sub>cu2</sub> : P<sub>m</sub> = 1 : s : (1 − s), rotor Cu loss = s × air-gap power, swapping two supply lines reverses rotation, rotor never reaches N<sub>s</sub>.</p>
+</section>
+
+<h2>10.1 Rotating magnetic field</h2>
+<ul><li>Three windings displaced 120° in space carrying currents displaced 120° in time → a field of <b>constant magnitude 1.5 φ<sub>m</sub></b> rotating at synchronous speed.</li>
+<li>Direction follows the phase sequence → <mark>interchange any two supply lines to reverse</mark> rotation.</li>
+<li>A single-phase winding gives only a pulsating field (two half-amplitude fields rotating opposite — Ch 13).</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>N<sub>s</sub> = 120 f / P</b> rpm &nbsp;·&nbsp; 50 Hz: 2P 3000, 4P 1500, 6P 1000, 8P 750</div><div class="eq">Resultant MMF = (3/2) F<sub>m</sub> (m-phase: (m/2)F<sub>m</sub>)</div></div>
+
+<h2>10.2 Principle</h2>
+<ul><li>RMF cuts the stationary rotor conductors → emf (Faraday) → current in the closed rotor → force (F = BIl) → torque in the <b>direction of the RMF</b> (Lenz: to reduce relative speed).</li>
+<li>Rotor speed N &lt; N<sub>s</sub> always as a motor — at N<sub>s</sub> no cutting, no emf, no torque. Hence "asynchronous machine". <b>Self-starting</b> (3-φ).</li>
+<li>It is a <b>rotating transformer</b> with a short-circuited, rotating secondary; energy reaches the rotor only by induction.</li></ul>
+
+<h2>10.3 Slip and rotor frequency</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>s = (N<sub>s</sub> − N)/N<sub>s</sub></b> &nbsp;·&nbsp; N = N<sub>s</sub>(1 − s)</div><div class="eq">Rotor frequency <b>f<sub>r</sub> = s f</b> = P(N<sub>s</sub> − N)/120</div><div class="eq">Rotor emf E<sub>2s</sub> = s E<sub>2</sub> &nbsp;·&nbsp; rotor reactance X<sub>2s</sub> = s X<sub>2</sub> (E<sub>2</sub>, X<sub>2</sub> at standstill)</div></div>
+<ul><li>Full-load slip ≈ <mark class="p">2–6 %</mark> (small for large motors). At start s = 1, f<sub>r</sub> = f.</li>
+<li>Rotor field speed w.r.t. rotor = sN<sub>s</sub>; w.r.t. stator = sN<sub>s</sub> + N = N<sub>s</sub> → stator and rotor fields are <b>stationary relative to each other</b> → steady torque at any speed.</li>
+<li>Slip can be measured by counting rotor current (or magnetic needle) oscillations: s = f<sub>r</sub>/f, or stroboscope.</li></ul>
+
+<h2>10.4 Construction</h2>
+<table class="keep t"><tr><th>Point</th><th>Squirrel-cage rotor</th><th>Slip-ring (wound / phase-wound) rotor</th></tr>
+<tr><td>Rotor winding</td><td>Al/Cu bars short-circuited by end rings (die-cast Al in small motors); slots <b>skewed</b></td><td>3-φ star winding, same poles as stator, ends to 3 slip rings + brushes</td></tr>
+<tr><td>External resistance</td><td>not possible</td><td>possible → high starting torque, low starting current, speed control</td></tr>
+<tr><td>Starting torque / current</td><td>low T<sub>st</sub>, high I<sub>st</sub> (5–7 × I<sub>FL</sub>)</td><td>high T<sub>st</sub>, low I<sub>st</sub></td></tr>
+<tr><td>Cost, robustness, maintenance</td><td>cheap, rugged, almost no maintenance, no sparking</td><td>costly, brushes &amp; slip rings need care</td></tr>
+<tr><td>η, pf</td><td>higher</td><td>slightly lower</td></tr>
+<tr><td>Use</td><td><b>90 % of all motors</b>: pumps, fans, compressors, lathes</td><td>cranes, hoists, lifts, compressors with heavy starting loads</td></tr></table>
+<ul><li><b>Skewing</b> rotor slots: reduces magnetic hum/noise, gives smoother torque, reduces <b>cogging</b> (magnetic locking); slightly increases leakage reactance.</li>
+<li>Air gap kept <b>as small as possible</b> (0.4–1 mm) → less magnetising current → better pf. Large gap → poor pf.</li>
+<li>Stator: laminated slotted core; 3-φ distributed winding (star or delta).</li></ul>
+
+<h2>10.5 Rotor current and power factor</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">I₂ = sE₂/√(R₂² + (sX₂)²) = E₂/√((R₂/s)² + X₂²)</div><div class="eq">Rotor pf cos φ₂ = R₂/√(R₂² + (sX₂)²)</div></div>
+<ul><li>Low slip (normal running): R₂ ≫ sX₂ → I₂ ∝ s, rotor pf ≈ 1. High slip (start): I₂ ≈ E₂/X₂ (nearly constant), rotor pf low ∝ 1/s.</li>
+<li>No-load current of an IM ≈ <mark class="p">25–40 %</mark> of I<sub>FL</sub> (air gap) vs 2–5 % in a transformer; no-load pf ≈ 0.1–0.2.</li></ul>
+
+<h2>10.6 Equivalent circuit (per phase, referred to stator)</h2>
+<div class="fig" data-fig="mcimeq"></div>
+<ul><li>Like a transformer with load resistance R'₂(1 − s)/s, which represents the <b>mechanical output</b>. R'₂/s = R'₂ + R'₂(1 − s)/s.</li>
+<li>Approximate circuit: shunt branch moved to the input terminals (less accurate than for a transformer because I₀ is large).</li>
+<li>Thevenin form (for torque): V<sub>th</sub> = V₁X₀/(X₁ + X₀), Z<sub>th</sub> = (R₁ + jX₁) ∥ jX₀.</li></ul>
+
+<h2>10.7 Power flow</h2>
+<div class="fig" data-fig="mcimflow"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Air-gap power P<sub>g</sub> = 3I₂'²R₂'/s = T ω<sub>s</sub></div><div class="eq">Rotor Cu loss = 3I₂'²R₂' = <b>s P<sub>g</sub></b> &nbsp;·&nbsp; gross mechanical P<sub>m</sub> = <b>(1 − s) P<sub>g</sub></b> = T ω</div><div class="eq"><b>P<sub>g</sub> : P<sub>cu2</sub> : P<sub>m</sub> = 1 : s : (1 − s)</b></div><div class="eq">Torque T = P<sub>g</sub>/ω<sub>s</sub> = 9.55 P<sub>g</sub>/N<sub>s</sub> (air-gap torque) &nbsp;·&nbsp; rotor η ≈ 1 − s</div></div>
+<ul><li>Rotor iron loss is negligible at normal running (f<sub>r</sub> small). Stator losses = stator Cu + stator iron. Mechanical loss = friction + windage.</li></ul>
+<p class="tip"><b>Exam tip:</b> if 3 % slip and air-gap power 100 kW → rotor Cu 3 kW, gross mechanical 97 kW. Running a motor at high slip wastes power in the rotor.</p>
+
+<h2>10.8 Transformer vs induction motor</h2>
+<table class="t"><tr><th>Transformer</th><th>Induction motor</th></tr>
+<tr><td>closed iron path, no gap → I₀ 2–5 %</td><td>air gap → I₀ 25–40 %, lower pf</td></tr>
+<tr><td>secondary stationary, same f</td><td>rotor rotates, f<sub>r</sub> = sf</td></tr>
+<tr><td>output electrical</td><td>output mechanical (R'₂(1 − s)/s)</td></tr>
+<tr><td>leakage small, η 97–99 %</td><td>more leakage, η 85–95 %, friction &amp; windage</td></tr></table>
+
+<!-- ============================== CHAPTER 11 ============================== -->
+<section class="chap" data-head="11 · Torque–Slip, Tests &amp; Circle Diagram">
+  <div class="cn">11</div><h1>Torque–Slip, Tests &amp; Circle Diagram</h1>
+  <p class="lead">The torque equation, maximum and starting torque, the torque–slip curve with its three regions, and how the no-load and blocked-rotor tests give the circle diagram.</p>
+  <div class="fig" data-fig="mcts"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Torque equation</li><li>Starting torque</li><li>Maximum torque</li><li>Torque–slip curve and regions</li><li>Effect of rotor resistance</li><li>Effect of supply voltage and frequency</li><li>Torque ratios</li><li>No-load and blocked-rotor tests</li><li>Circle diagram</li></ol></div>
+  <p class="wt">★ Often asked: T ∝ sV²R₂/(R₂² + s²X₂²), T<sub>max</sub> = kV²/2X₂ independent of R₂, s<sub>m</sub> = R₂/X₂, T<sub>st</sub> = T<sub>max</sub> when R₂ = X₂, T ∝ V², T ∝ s at low slip, T ∝ 1/s at high slip, T/T<sub>max</sub> = 2/(s/s<sub>m</sub> + s<sub>m</sub>/s), T<sub>max</sub> 2–3 × T<sub>FL</sub>.</p>
+</section>
+
+<h2>11.1 Torque equation</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>T = (3/ω<sub>s</sub>) · s E₂² R₂ / (R₂² + s²X₂²)</b> (stator impedance neglected)</div><div class="eq">T ∝ φ I₂ cos φ₂ &nbsp;·&nbsp; E₂ ∝ V → <b>T ∝ V²</b> at a given slip</div><div class="eq">Starting (s = 1): T<sub>st</sub> = (3/ω<sub>s</sub>) E₂²R₂/(R₂² + X₂²)</div><div class="eq">Maximum: <b>s<sub>m</sub> = R₂/X₂</b> → <b>T<sub>max</sub> = (3/ω<sub>s</sub>) E₂²/(2X₂)</b> — independent of R₂</div><div class="eq">With stator impedance: s<sub>m</sub> = R'₂/√(R<sub>th</sub>² + (X<sub>th</sub> + X'₂)²)</div></div>
+
+<h2>11.2 Torque ratios (memorise)</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>T/T<sub>max</sub> = 2/(s/s<sub>m</sub> + s<sub>m</sub>/s)</b> = 2 s s<sub>m</sub>/(s² + s<sub>m</sub>²)</div><div class="eq">T<sub>st</sub>/T<sub>max</sub> = 2s<sub>m</sub>/(1 + s<sub>m</sub>²)</div><div class="eq">T<sub>st</sub>/T<sub>FL</sub> = (I<sub>st</sub>/I<sub>FL</sub>)² s<sub>FL</sub> (from T ∝ I₂²R₂/s)</div></div>
+<p class="tip"><b>Exam tip:</b> starting torque = maximum torque needs R₂ = X₂ (s<sub>m</sub> = 1). For a slip-ring motor, the external resistance per phase = X₂ − R₂.</p>
+
+<h2>11.3 Torque–slip curve</h2>
+<ul><li><b>Low-slip region</b> (0 to s<sub>m</sub>, normal running): R₂ ≫ sX₂ → <b>T ∝ s</b> (almost straight) — stable region (dT/ds &gt; 0, i.e. torque falls as speed rises).</li>
+<li><b>High-slip region</b> (s<sub>m</sub> to 1): sX₂ ≫ R₂ → <b>T ∝ 1/s</b> (rectangular hyperbola) — unstable for constant-torque loads.</li>
+<li>T<sub>max</sub> = <b>pull-out / breakdown torque</b>, 2–3 × T<sub>FL</sub>. If load exceeds it, the motor stalls.</li>
+<li>Regions: <b>motoring</b> 0 &lt; s &lt; 1; <b>generating</b> s &lt; 0 (speed above N<sub>s</sub>); <b>braking / plugging</b> 1 &lt; s &lt; 2 (rotor driven against the field). Maximum torque in generating mode is slightly larger than in motoring (stator drop).</li></ul>
+<div class="fig" data-fig="mctsr2"></div>
+
+<h2>11.4 Effect of changes</h2>
+<table class="keep t"><tr><th>Change</th><th>T<sub>max</sub></th><th>s<sub>m</sub></th><th>T<sub>st</sub></th></tr>
+<tr><td>R₂ ↑ (slip-ring)</td><td>same</td><td>↑ ∝ R₂</td><td>↑ (until R₂ = X₂)</td></tr>
+<tr><td>V ↓</td><td>∝ V²</td><td>same</td><td>∝ V²</td></tr>
+<tr><td>f ↑ (V fixed)</td><td>∝ 1/f² (approx.)</td><td>∝ 1/f</td><td>falls</td></tr>
+<tr><td>V/f constant</td><td>≈ same (above low f)</td><td>∝ 1/f (slip speed same)</td><td>rises as f falls</td></tr></table>
+<p class="trap"><b>× Trap:</b> V falls by 10 % → torque at the same slip falls to 81 %; the motor slows, slip and current rise, so a reduced voltage overheats a loaded motor.</p>
+
+<h2>11.5 No-load (running light) test</h2>
+<ul><li>Rated V and f, no load. Read V, I₀, W₀. W₀ = stator iron + friction &amp; windage + small stator Cu (I₀²R₁). Separating: plot W₀ against V, extrapolate to V = 0 → friction &amp; windage.</li>
+<li>Gives the shunt branch R₀, X₀ (I<sub>w</sub>, I<sub>μ</sub>) and the no-load point of the circle diagram.</li></ul>
+
+<h2>11.6 Blocked-rotor (locked-rotor) test</h2>
+<ul><li>Rotor locked; reduced voltage until rated current flows. Read V<sub>sc</sub>, I<sub>sc</sub>, W<sub>sc</sub> → W<sub>sc</sub> ≈ total Cu loss at that current.</li>
+<li>Z<sub>eq</sub> = V<sub>sc</sub>/I<sub>sc</sub>, R<sub>eq</sub> = W<sub>sc</sub>/(3I<sub>sc</sub>²), X<sub>eq</sub> = √(Z² − R²); R'₂ = R<sub>eq</sub> − R₁ (R₁ by DC test × 1.1–1.2); X₁ ≈ X'₂ = X<sub>eq</sub>/2 (cage: split by design class).</li>
+<li>Short-circuit current at rated V: I<sub>SN</sub> = I<sub>sc</sub> × V/V<sub>sc</sub>; it gives the short-circuit point of the circle diagram. Like the OC and SC tests of a transformer.</li></ul>
+
+<h2>11.7 Circle diagram</h2>
+<div class="fig" data-fig="mccircle"></div>
+<ul><li>With constant parameters, the tip of the stator current phasor moves on a <b>circle</b> as slip changes (approximate circuit: diameter = V/X<sub>eq</sub>).</li>
+<li>Built from no-load point O' (I₀, φ₀) and short-circuit point A (I<sub>SN</sub>, φ<sub>sc</sub>); centre on a line through O' parallel to the horizontal (perpendicular to V).</li>
+<li><b>Output line</b> O'A, <b>torque line</b> O'B (B divides the short-circuit Cu loss into stator and rotor parts). Vertical intercepts from a working point P: to output line → output; to torque line → torque (synchronous watts); total → input.</li>
+<li>Gives full-load current, pf, η, slip, maximum output, maximum torque, starting torque — <mark>graphically, without loading the motor</mark>.</li></ul>
+
+<!-- ============================== CHAPTER 12 ============================== -->
+<section class="chap" data-head="12 · Induction Motor Starting, Speed Control &amp; Induction Generator">
+  <div class="cn">12</div><h1>Starting, Speed Control &amp; Induction Generator</h1>
+  <p class="lead">Why a starter is needed and the starters, the ways of changing speed, cogging and crawling, double-cage and deep-bar rotors, and the induction machine as a generator.</p>
+  <div class="fig" data-fig="mcstardelta"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Starters: DOL, auto-transformer, star-delta, rotor resistance</li><li>Speed control &amp; cascade</li><li>Cogging &amp; crawling</li><li>Deep-bar &amp; double cage</li><li>Induction generator</li></ol></div>
+  <p class="wt">★ Often asked: star-delta 1/3 current &amp; torque, auto-transformer x², cascade 120f/(P₁ + P₂), V/f keeps flux constant, crawling at N<sub>s</sub>/7, cogging, induction generator needs VAR.</p>
+</section>
+
+<h2>12.1 Starting</h2>
+<ul><li>At start s = 1: like a short-circuited transformer → I<sub>st</sub> = <mark class="p">5–7 × I<sub>FL</sub></mark> at rated V, causing voltage dips for other consumers. Starters reduce applied voltage (cage) or add rotor resistance (slip ring).</li></ul>
+<table class="keep t"><tr><th>Starter</th><th>Line current at start (I<sub>sc</sub> = DOL current)</th><th>Starting torque</th><th>Use</th></tr>
+<tr><td><b>DOL</b> (direct-on-line)</td><td>I<sub>sc</sub></td><td>T<sub>st</sub> = (I<sub>sc</sub>/I<sub>FL</sub>)²s<sub>FL</sub>T<sub>FL</sub></td><td>small motors (≤ 5–7.5 kW), stiff supply</td></tr>
+<tr><td>Stator resistance / reactor (voltage xV)</td><td>x I<sub>sc</sub></td><td>x² × DOL</td><td>cheap, poor (torque falls more than current)</td></tr>
+<tr><td><b>Auto-transformer</b> (tap x)</td><td><b>x² I<sub>sc</sub></b> (motor current x I<sub>sc</sub>)</td><td><b>x² × DOL</b></td><td>large cage motors; any tap; best torque per line ampere</td></tr>
+<tr><td><b>Star-delta</b></td><td><b>I<sub>sc</sub>/3</b> (of DOL in delta)</td><td><b>1/3 × DOL</b></td><td>motors designed to run in delta; = auto-transformer with x = 1/√3 = 0.577</td></tr>
+<tr><td><b>Rotor resistance</b></td><td>low</td><td>high (up to T<sub>max</sub>)</td><td>slip-ring motors only; best starting</td></tr>
+<tr><td>Soft starter (thyristor AC voltage controller), VFD</td><td>adjustable</td><td>adjustable</td><td>smooth, modern</td></tr></table>
+<div class="box f"><b class="tag">Formula</b><div class="eq">T<sub>st</sub>/T<sub>FL</sub> = (I<sub>st,motor</sub>/I<sub>FL</sub>)² s<sub>FL</sub></div><div class="eq">Star-delta: T<sub>st</sub>/T<sub>FL</sub> = (1/3)(I<sub>sc</sub>/I<sub>FL</sub>)² s<sub>FL</sub> &nbsp;·&nbsp; Auto-transformer: = x²(I<sub>sc</sub>/I<sub>FL</sub>)² s<sub>FL</sub></div></div>
+<p class="trap"><b>× Trap:</b> in the auto-transformer starter, supply (line) current is x² I<sub>sc</sub> but the <b>motor</b> current is x I<sub>sc</sub>. Questions on "current taken from the supply" use x².</p>
+
+<h2>12.2 Speed control</h2>
+<p>N = (120f/P)(1 − s): change <b>f</b>, <b>P</b> or <b>s</b>.</p>
+<table class="keep t"><tr><th>Method</th><th>Side</th><th>Features</th></tr>
+<tr><td><b>Pole changing</b> (consequent poles, two windings)</td><td>stator</td><td>cage motors only (rotor adapts); two or four fixed speeds (2 : 1 with one winding); lifts, machine tools</td></tr>
+<tr><td><b>Stator voltage control</b></td><td>stator</td><td>T ∝ V²; narrow range below rated; fans/pumps (T ∝ N²); high slip → losses</td></tr>
+<tr><td><b>Supply frequency, V/f control</b> (inverter, VFD)</td><td>stator</td><td>keeps flux constant (V/f constant) below base; above base V fixed, f ↑ → field weakening (constant power); wide, efficient; most used today</td></tr>
+<tr><td><b>Rotor resistance</b></td><td>rotor (slip ring)</td><td>below N<sub>s</sub> only; simple but wasteful (rotor η ≈ 1 − s), poor regulation; cranes</td></tr>
+<tr><td><b>Injecting emf in rotor</b> / slip power recovery (Kramer, Scherbius)</td><td>rotor</td><td>slip power returned to supply (static Scherbius) or to shaft (Kramer) → efficient</td></tr>
+<tr><td><b>Cascade (concatenation)</b></td><td>two motors</td><td>four speeds possible</td></tr></table>
+<div class="fig" data-fig="mcvf"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Cumulative cascade: N = 120f/(P<sub>A</sub> + P<sub>B</sub>) &nbsp;·&nbsp; differential: N = 120f/(P<sub>A</sub> − P<sub>B</sub>)</div><div class="eq">Possible speeds: 120f/P<sub>A</sub>, 120f/P<sub>B</sub>, 120f/(P<sub>A</sub> + P<sub>B</sub>), 120f/(P<sub>A</sub> − P<sub>B</sub>)</div><div class="eq">Rotor-resistance control at constant torque: s ∝ R₂ (low-slip region)</div></div>
+
+<h2>12.3 Cogging and crawling</h2>
+<div class="fig" data-fig="mccrawl"></div>
+<ul><li><b>Cogging (magnetic locking)</b>: motor refuses to start when stator and rotor slot numbers are equal (or have integral ratio) — teeth lock at minimum reluctance. Cure: choose N<sub>stator slots</sub> ≠ N<sub>rotor slots</sub>, <b>skew</b> the rotor.</li>
+<li><b>Crawling</b>: motor runs stably at about <b>1/7 of N<sub>s</sub></b> — the 7th space-harmonic field (rotating forward at N<sub>s</sub>/7) produces a torque dip; 5th harmonic rotates backward (braking). Space harmonics of order 6k ± 1. Cure: <b>short-pitched &amp; distributed winding</b>, proper slot combination, skewing.</li></ul>
+
+<h2>12.4 Deep-bar and double-cage rotors</h2>
+<div class="fig" data-fig="mcdcage"></div>
+<ul><li><b>Double cage</b>: <b>outer cage</b> — high resistance, low leakage reactance (small bars, brass); <b>inner cage</b> — low resistance, high reactance (big copper bars deep in iron).</li>
+<li>At start (f<sub>r</sub> = f) inner reactance is high → current flows in the <b>outer</b> high-R cage → high starting torque, low starting current. At running (f<sub>r</sub> small) reactance is negligible → current flows in the <b>inner</b> low-R cage → high efficiency, low slip.</li>
+<li><b>Deep bar</b>: same idea by skin effect in a tall narrow bar.</li>
+<li>Order of starting torque: ordinary cage &lt; deep bar &lt; double cage &lt; slip ring. Double cage: slightly lower pf and η than single cage.</li></ul>
+<table class="t"><tr><th>NEMA class</th><th>Starting torque</th><th>Starting current</th><th>Use</th></tr>
+<tr><td>A</td><td>normal</td><td>high</td><td>fans, pumps</td></tr><tr><td>B</td><td>normal</td><td>low</td><td>general purpose (most common)</td></tr><tr><td>C (double cage)</td><td>high</td><td>low</td><td>compressors, conveyors</td></tr><tr><td>D (high R)</td><td>very high, high slip</td><td>low</td><td>punch presses, shears, flywheel loads</td></tr></table>
+
+<h2>12.5 Induction generator</h2>
+<ul><li>Drive the induction machine above N<sub>s</sub> (s negative) by a prime mover → power flows to the supply.</li>
+<li>Cannot produce its own reactive power — it <b>draws magnetising VAR</b> from the grid (grid-connected) or from <b>capacitor banks</b> (self-excited, isolated). Frequency set by the grid; no synchronising, no hunting.</li>
+<li>Merits: rugged, cheap, no DC excitation, no synchronising, runs over a speed range. Demerits: needs reactive power, leading pf output, poor voltage regulation when isolated.</li>
+<li>Uses: <b>wind turbines</b> (cage and doubly-fed DFIG), mini-hydro, regenerative braking of lifts and cranes.</li></ul>
+<p class="rem"><b>Remember:</b> induction generator delivers active power but absorbs reactive power — it always operates at a leading pf as seen from the generator.</p>
+
+<!-- ============================== CHAPTER 13 ============================== -->
+<section class="chap" data-head="13 · Single-Phase Induction Motors">
+  <div class="cn">13</div><h1>Single-Phase Induction Motors</h1>
+  <p class="lead">Why a single-phase motor is not self-starting (double revolving field theory), the equivalent circuit, and the split-phase, capacitor and shaded-pole motors with their uses.</p>
+  <div class="fig" data-fig="mcdrf"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Double revolving field theory</li><li>Cross-field theory</li><li>Equivalent circuit</li><li>Split-phase motor</li><li>Capacitor-start</li><li>Capacitor-start capacitor-run</li><li>Permanent split capacitor</li><li>Shaded-pole motor</li><li>Comparison &amp; applications</li><li>Reversing</li></ol></div>
+  <p class="wt">★ Often asked: pulsating field = two fields of φ<sub>m</sub>/2 rotating opposite, net starting torque zero, backward slip 2 − s, centrifugal switch opens at 70–80 % speed, capacitor start gives ≈ 90° shift and highest starting torque, shaded pole rotates from unshaded to shaded part and cannot be reversed, ceiling fans use PSC.</p>
+</section>
+
+<h2>13.1 Double revolving field theory</h2>
+<ul><li>A single-phase winding gives a <b>pulsating</b> (stationary-axis) field φ<sub>m</sub>cos ωt = two fields of <b>φ<sub>m</sub>/2</b> rotating in opposite directions at N<sub>s</sub> (Ferraris).</li>
+<li>At standstill both torques are equal and opposite → <mark>no starting torque</mark> (motor hums). Once pushed in any direction, the forward torque exceeds the backward torque → it runs in that direction.</li>
+<li>Slip w.r.t. forward field = s; w.r.t. backward field = <b>2 − s</b>. Backward torque makes the full-load slip and losses larger than in a 3-φ motor; maximum torque is reached at lower slip.</li>
+<li><b>Cross-field theory</b> (alternative): rotor speed emf creates a cross field in quadrature → rotating field once running.</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Forward rotor impedance (½ values): 0.5(R'₂/s + jX'₂) ∥ 0.5jX₀ &nbsp;·&nbsp; backward: 0.5(R'₂/(2 − s) + jX'₂) ∥ 0.5jX₀</div><div class="eq">T = (I₁²/ω<sub>s</sub>)(R<sub>f</sub> − R<sub>b</sub>) &nbsp;·&nbsp; P<sub>m</sub> = I₁²(R<sub>f</sub> − R<sub>b</sub>)(1 − s)</div></div>
+
+<h2>13.2 Starting methods — split the phase</h2>
+<div class="fig" data-fig="mccapstart"></div>
+<p>Add an <b>auxiliary (starting) winding</b> 90° electrical in space from the main winding and make its current out of phase with the main current → rotating field at start.</p>
+<table class="keep t"><tr><th>Motor</th><th>How the phase is split</th><th>Phase angle</th><th>Starting T (× T<sub>FL</sub>)</th><th>Uses</th></tr>
+<tr><td><b>Resistance split-phase</b></td><td>aux: few turns thin wire (high R/X); centrifugal switch cuts it at 70–80 % speed</td><td>≈ 20–30°</td><td>1.5–2</td><td>washing machines, fans, blowers, grinders, small pumps</td></tr>
+<tr><td><b>Capacitor-start</b></td><td>electrolytic capacitor in series with aux; switched out</td><td>≈ 80–90°</td><td><b>3–4.5 (highest)</b></td><td>compressors (refrigerator, AC), pumps, conveyors</td></tr>
+<tr><td><b>Capacitor-start capacitor-run</b> (two-value)</td><td>large C<sub>s</sub> (start) + small oil-paper C<sub>r</sub> (run, permanent)</td><td>≈ 90°</td><td>high</td><td>compressors, pumps — quiet, high η and pf</td></tr>
+<tr><td><b>Permanent split capacitor (PSC)</b></td><td>one small run capacitor always in circuit, no switch</td><td>≈ 90° at run</td><td>low (0.5–1)</td><td><b>ceiling fans</b>, blowers, ACs — quiet, good pf, speed control by voltage</td></tr>
+<tr><td><b>Shaded pole</b></td><td>copper shading ring on part of each salient pole; induced current delays flux in the shaded part</td><td>small</td><td>very low (0.3–0.5)</td><td>table fans, hair dryers, toys, record players, &lt; 40 W</td></tr></table>
+<div class="fig" data-fig="mcshaded"></div>
+<ul><li>Shaded pole: field moves from the <b>unshaded to the shaded</b> part → rotation in that direction; <b>cannot be reversed</b> (without a second set of rings). Low pf, low η (5–35 %), but very cheap and rugged.</li>
+<li>Capacitor for a 90° shift between I<sub>a</sub> and I<sub>m</sub> (I<sub>m</sub> lags V by θ<sub>m</sub>): <b>X<sub>C</sub> = X<sub>a</sub> + R<sub>a</sub> cot θ<sub>m</sub></b> (aux impedance R<sub>a</sub> + jX<sub>a</sub>). For maximum starting torque per ampere the angle chosen is a little less than 90°.</li>
+<li><b>Reversing</b> a split-phase or capacitor motor: reverse the connections of either the main or the auxiliary winding.</li>
+<li>Centrifugal switch failing to open → auxiliary winding burns (it is short-time rated).</li></ul>
+<p class="rem"><b>Remember:</b> electrolytic capacitors (start) are short-time rated; oil-filled paper capacitors (run) are continuous. Capacitor motors have better pf than split-phase motors.</p>
+
+<!-- ============================== CHAPTER 14 ============================== -->
+<section class="chap" data-head="14 · Synchronous Generator: Construction, EMF &amp; Armature Reaction">
+  <div class="cn">14</div><h1>Synchronous Generator: EMF &amp; Armature Reaction</h1>
+  <p class="lead">Salient and cylindrical rotors, armature windings with pitch and distribution factors, the EMF equation, harmonics, armature reaction at different power factors and the phasor diagram.</p>
+  <div class="fig" data-fig="mcrotors"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Construction &amp; rotor types</li><li>Why stationary armature</li><li>Excitation systems</li><li>Winding terms</li><li>Pitch &amp; distribution factors</li><li>EMF equation</li><li>Harmonics and their removal</li><li>Armature reaction</li><li>Synchronous reactance &amp; phasor diagram</li></ol></div>
+  <p class="wt">★ Often asked: N = 120f/P, salient pole for hydro (low speed, many poles, damper bars), cylindrical for turbo (2–4 poles), k<sub>p</sub> = cos(α/2), k<sub>d</sub> = sin(mγ/2)/(m sin(γ/2)), E = 4.44 k<sub>w</sub> f φ T<sub>ph</sub>, 5/6 pitch kills 5th, 2/3 pitch kills 3rd, armature reaction: upf cross, lag demagnetising, lead magnetising, X<sub>s</sub> = X<sub>l</sub> + X<sub>ar</sub>.</p>
+</section>
+
+<h2>14.1 Construction</h2>
+<table class="keep t"><tr><th>Point</th><th>Salient-pole rotor</th><th>Cylindrical (non-salient, round) rotor</th></tr>
+<tr><td>Prime mover</td><td><b>hydro turbines</b>, diesel engines</td><td><b>steam / gas turbines</b> (turbo-alternators)</td></tr>
+<tr><td>Speed, poles</td><td>low (75–750 rpm), many poles (8–60+)</td><td>high (1500/3000 rpm), <b>2 or 4 poles</b></td></tr>
+<tr><td>Shape</td><td>large diameter, short axial length</td><td>small diameter (≤ 1.2 m), long axial length</td></tr>
+<tr><td>Air gap</td><td><b>non-uniform</b> → X<sub>d</sub> &gt; X<sub>q</sub>, reluctance torque</td><td><b>uniform</b> → X<sub>d</sub> = X<sub>q</sub> = X<sub>s</sub></td></tr>
+<tr><td>Damper winding</td><td>needed (bars in pole faces)</td><td>not separately needed (solid rotor &amp; slot wedges act as dampers)</td></tr>
+<tr><td>Windage, noise</td><td>more</td><td>less, better balance</td></tr>
+<tr><td>Flux wave</td><td>shaped by pole shoe</td><td>by distributed field winding — more sinusoidal</td></tr></table>
+<ul><li><b>Stationary armature, rotating field</b> because: only two slip rings at low voltage (field DC) instead of three high-voltage ones; armature insulation easier when stationary; better cooling of the armature; rotor lighter; higher speed possible; armature can be star-connected for high voltages (11–33 kV).</li>
+<li>Stator core: laminated Si-steel with ventilating ducts; 3-φ double-layer, short-pitched, distributed winding, star with earthed neutral.</li>
+<li>Large turbo-alternators: <b>hydrogen cooling</b> (low density → low windage, high thermal conductivity, 7–14 × air), water-cooled stator conductors.</li></ul>
+
+<h2>14.2 Excitation systems</h2>
+<ul><li><b>DC exciter</b> (shunt-wound on same shaft, + pilot exciter) — older.</li>
+<li><b>Static excitation</b>: thyristor rectifier fed from the generator terminals through a transformer, slip rings → fast response.</li>
+<li><b>Brushless excitation</b>: AC exciter with rotating armature + rotating diode rectifier on the shaft → no slip rings or brushes (large modern units).</li>
+<li>AVR (automatic voltage regulator) controls field current to hold terminal voltage.</li></ul>
+
+<h2>14.3 Winding terms</h2>
+<ul><li>Pole pitch = 180° electrical = slots/pole. Slot angle γ = 180°P/S (electrical) = 180°/(slots per pole). Slots per pole per phase m = S/(P × phases).</li>
+<li>Electrical degrees = (P/2) × mechanical degrees. Full-pitch coil spans 180°; <b>short-pitched (chorded)</b> coil spans less by α.</li>
+<li>Phase spread: 60° (normal 3-φ) or 120°. Integral-slot vs fractional-slot windings.</li></ul>
+
+<h2>14.4 Pitch and distribution factors</h2>
+<div class="fig" data-fig="mcpitch"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Pitch (coil-span) factor <b>k<sub>p</sub> = cos(α/2)</b> (α = angle short of full pitch) = sin(coil span/2)</div><div class="eq">Distribution (breadth) factor <b>k<sub>d</sub> = sin(mγ/2) / (m sin(γ/2))</b></div><div class="eq">Winding factor k<sub>w</sub> = k<sub>p</sub>k<sub>d</sub> (&lt; 1)</div><div class="eq">n-th harmonic: k<sub>pn</sub> = cos(nα/2), k<sub>dn</sub> = sin(nmγ/2)/(m sin(nγ/2))</div><div class="eq">Uniformly distributed (m → ∞): k<sub>d</sub> = sin(σ/2)/(σ/2), σ = phase spread (60° → 0.955)</div></div>
+<ul><li>Short pitching: saves copper (shorter end connections), reduces harmonics, slightly lowers fundamental emf.</li>
+<li>To eliminate the n-th harmonic: <b>α = 180°/n</b> → coil span = (1 − 1/n) × pole pitch. 5th: 4/5 pitch (α = 36°); 7th: 6/7; 3rd: 2/3 pitch (60°). <b>5/6 pitch</b> (α = 30°) is the common compromise reducing both 5th and 7th.</li>
+<li>3rd harmonics (and multiples) do not appear in line voltages of a star winding; in delta they circulate.</li></ul>
+
+<h2>14.5 EMF equation</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>E<sub>ph</sub> = 4.44 k<sub>p</sub> k<sub>d</sub> f φ T<sub>ph</sub></b> = 2.22 k<sub>w</sub> f φ Z<sub>ph</sub> &nbsp;(T<sub>ph</sub> = turns/phase = Z<sub>ph</sub>/2)</div><div class="eq"><b>f = PN/120</b> &nbsp;·&nbsp; E<sub>L</sub> = √3E<sub>ph</sub> (star)</div><div class="eq">n-th harmonic: E<sub>n</sub> = 4.44 k<sub>pn</sub>k<sub>dn</sub>(nf)φ<sub>n</sub>T<sub>ph</sub> &nbsp;·&nbsp; E<sub>rms</sub> = √(E₁² + E₃² + E₅² + …)</div></div>
+<ul><li>Other causes of harmonics: non-sinusoidal gap flux, slot harmonics (order 2mk ± 1, reduced by skewing and fractional slots).</li></ul>
+
+<h2>14.6 Armature reaction</h2>
+<div class="fig" data-fig="mcar"></div>
+<table class="keep t"><tr><th>Load pf (generator)</th><th>Armature MMF w.r.t. field</th><th>Effect</th></tr>
+<tr><td>Unity</td><td>90° (along q-axis)</td><td><b>cross-magnetising</b> (distortion)</td></tr>
+<tr><td>Zero pf <b>lagging</b></td><td>directly opposing (d-axis)</td><td><b>demagnetising</b> → more I<sub>f</sub> needed, E falls</td></tr>
+<tr><td>Zero pf <b>leading</b></td><td>aiding (d-axis)</td><td><b>magnetising</b> → V rises</td></tr>
+<tr><td>Lagging (0 &lt; φ &lt; 90°)</td><td>—</td><td>cross + demagnetising</td></tr></table>
+<p class="rem"><b>Remember:</b> for a synchronous <b>motor</b> it is the opposite: lagging current magnetises, leading current demagnetises. Over-excited machines (generator or motor) <b>supply</b> lagging VARs; under-excited ones <b>absorb</b> them.</p>
+
+<h2>14.7 Synchronous reactance and phasor diagram</h2>
+<div class="fig" data-fig="mcaltph"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq">X<sub>s</sub> = X<sub>l</sub> (leakage) + X<sub>ar</sub> (armature reaction) &nbsp;·&nbsp; Z<sub>s</sub> = R<sub>a</sub> + jX<sub>s</sub></div><div class="eq">Generator: <b>E = V + I<sub>a</sub>(R<sub>a</sub> + jX<sub>s</sub>)</b> &nbsp;·&nbsp; Motor: E = V − I<sub>a</sub>(R<sub>a</sub> + jX<sub>s</sub>)</div><div class="eq">E² = (V cos φ + I R<sub>a</sub>)² + (V sin φ ± I X<sub>s</sub>)² (+ lag, − lead)</div></div>
+<ul><li>δ = <b>load (power, torque) angle</b> between E and V; generator: E leads V; motor: E lags V. Internal pf angle ψ = angle between E and I.</li>
+<li>X<sub>s</sub> usually 1–2 p.u. (turbo), R<sub>a</sub> ≪ X<sub>s</sub>. Saturated X<sub>s</sub> &lt; unsaturated X<sub>s</sub>.</li>
+<li>Transient reactances: X''<sub>d</sub> (sub-transient) &lt; X'<sub>d</sub> (transient) &lt; X<sub>d</sub> (steady) → fault current largest in the first cycles.</li></ul>
+
+<!-- ============================== CHAPTER 15 ============================== -->
+<section class="chap" data-head="15 · Alternator Regulation, Power &amp; Parallel Operation">
+  <div class="cn">15</div><h1>Regulation, Power &amp; Parallel Operation</h1>
+  <p class="lead">OCC, SCC and short-circuit ratio; the four methods of predetermining regulation; power–angle relations; two-reaction theory and the slip test; synchronising and load sharing.</p>
+  <div class="fig" data-fig="mcoccscc"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Regulation, OCC, SCC, SCR</li><li>EMF, MMF, ZPF, ASA methods</li><li>Power &amp; reactive power</li><li>Two-reaction theory, slip test</li><li>Synchronising</li><li>Load sharing</li></ol></div>
+  <p class="wt">★ Often asked: EMF pessimistic, MMF optimistic, ZPF accurate; SCC straight; SCR = 1/X<sub>d</sub>; P = EV sin δ/X<sub>s</sub>; slip test X<sub>d</sub>, X<sub>q</sub>; steam sets kW, excitation sets kVAR.</p>
+</section>
+
+<h2>15.1 Voltage regulation</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">%VR = (E₀ − V)/V × 100 (E₀ = no-load voltage at the same I<sub>f</sub> and speed)</div></div>
+<div class="fig" data-fig="mcextalt"></div>
+<ul><li>Lagging pf: positive and large; upf: small positive; leading: can be negative.</li>
+<li>Large alternators cannot be loaded to measure it → <b>predetermined</b> from OC and SC tests.</li></ul>
+
+<h2>15.2 OCC, SCC and short-circuit ratio</h2>
+<ul><li><b>OCC</b>: E₀ vs I<sub>f</sub> at rated speed (bends due to saturation). <b>SCC</b>: I<sub>sc</sub> vs I<sub>f</sub>, terminals shorted — a <b>straight line</b> because the armature reaction is almost purely demagnetising (zero pf lag) → low flux, no saturation.</li>
+<li>Z<sub>s</sub> = E<sub>oc</sub>/I<sub>sc</sub> at the same I<sub>f</sub>; X<sub>s</sub> = √(Z<sub>s</sub>² − R<sub>a</sub>²) (R<sub>a,eff</sub> ≈ 1.2–1.6 × R<sub>dc</sub>).</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>SCR</b> = I<sub>f</sub> for rated V on OC / I<sub>f</sub> for rated I on SC = <b>1/X<sub>d</sub>(p.u., saturated)</b></div></div>
+<ul><li>High SCR (0.8–1.2 hydro): low X<sub>d</sub> → better regulation, <b>higher stability limit</b>, larger air gap, bigger &amp; costlier machine, higher fault current. Turbo: SCR 0.5–0.7.</li></ul>
+
+<h2>15.3 Methods of predetermining regulation</h2>
+<table class="keep t"><tr><th>Method</th><th>Tests</th><th>Idea</th><th>Result</th></tr>
+<tr><td><b>EMF / synchronous impedance</b></td><td>OC + SC + R<sub>a</sub></td><td>replace armature reaction by a voltage drop I X<sub>s</sub>; unsaturated Z<sub>s</sub> used</td><td><b>pessimistic</b> (too high VR)</td></tr>
+<tr><td><b>MMF / ampere-turn</b></td><td>OC + SC</td><td>replace leakage drop by MMF; add field AT (for V + IR<sub>a</sub>) and armature AT (from SCC) at 90° + φ</td><td><b>optimistic</b> (too low VR)</td></tr>
+<tr><td><b>ZPF / Potier triangle</b></td><td>OC + ZPF (full-load current at zero pf lag) + SC point</td><td>Potier triangle gives <b>X<sub>l</sub></b> (leakage) and <b>armature reaction MMF</b> separately; saturation taken into account</td><td><b>most accurate</b></td></tr>
+<tr><td><b>ASA (American Standards)</b></td><td>OC + SC + ZPF</td><td>modification of MMF method with saturation correction</td><td>accurate, standard</td></tr>
+<tr><td>Saturated synchronous reactance</td><td>OC + SC</td><td>use X<sub>s</sub> at the actual saturation level</td><td>good</td></tr></table>
+<ul><li>ZPF characteristic is the OCC shifted down by I X<sub>l</sub> and right by the armature-reaction MMF (Potier triangle sides).</li>
+<li>Potier reactance X<sub>p</sub> ≈ X<sub>l</sub> (slightly larger in salient machines).</li></ul>
+
+<h2>15.4 Power and reactive power (cylindrical, R<sub>a</sub> = 0)</h2>
+<div class="fig" data-fig="mcpangle"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>P = (E V/X<sub>s</sub>) sin δ</b> per phase &nbsp;·&nbsp; P<sub>max</sub> = EV/X<sub>s</sub> at δ = 90° (steady-state stability limit)</div><div class="eq">Q = (V/X<sub>s</sub>)(E cos δ − V) &nbsp;(generator: + = supplying lagging VAR)</div><div class="eq">Synchronising power P<sub>sy</sub> = dP/dδ = (EV/X<sub>s</sub>) cos δ &nbsp;·&nbsp; T<sub>sy</sub> = P<sub>sy</sub>/ω<sub>s</sub></div><div class="eq">With R<sub>a</sub>: P<sub>max</sub> (generator output) at δ = θ<sub>Z</sub> = tan⁻¹(X<sub>s</sub>/R<sub>a</sub>)</div><div class="eq">Salient: <b>P = (EV/X<sub>d</sub>) sin δ + (V²/2)(1/X<sub>q</sub> − 1/X<sub>d</sub>) sin 2δ</b></div></div>
+<ul><li>The sin 2δ term is the <b>reluctance power</b> — exists even with zero excitation (E = 0); peak power of salient machine occurs at δ &lt; 90°.</li>
+<li>Stiffness (synchronising power) is largest at δ = 0 and zero at 90°; over-excitation increases it. Normal operating δ ≈ 20–35°.</li></ul>
+
+<h2>15.5 Two-reaction theory and slip test</h2>
+<ul><li>In a salient-pole machine armature MMF is split into d-axis (I<sub>d</sub>, through low-reluctance pole axis) and q-axis (I<sub>q</sub>, through high-reluctance interpolar gap) parts: X<sub>d</sub> = X<sub>l</sub> + X<sub>ad</sub>, X<sub>q</sub> = X<sub>l</sub> + X<sub>aq</sub>, <b>X<sub>d</sub> &gt; X<sub>q</sub></b> (X<sub>q</sub> ≈ 0.6–0.7 X<sub>d</sub>).</li>
+<li>E = V + I<sub>a</sub>R<sub>a</sub> + jI<sub>d</sub>X<sub>d</sub> + jI<sub>q</sub>X<sub>q</sub>; tan ψ = (V sin φ + I X<sub>q</sub>)/(V cos φ + I R<sub>a</sub>), ψ = φ + δ.</li></ul>
+<div class="box der"><b class="tag">Method</b><ol><li><b>Slip test</b>: drive the rotor slightly below/above N<sub>s</sub>, field <b>open</b>, apply reduced balanced positive-sequence voltage to the armature.</li><li>Armature MMF slides slowly past the poles → V and I oscillate at slip frequency.</li></ol><div class="res">X<sub>d</sub> = V<sub>max</sub>/I<sub>min</sub> (MMF on d-axis) &nbsp;·&nbsp; X<sub>q</sub> = V<sub>min</sub>/I<sub>max</sub></div></div>
+<ul><li>Other: maximum-lagging-current test (X<sub>q</sub> = V/I<sub>max</sub>), sudden short-circuit test (X''<sub>d</sub>, X'<sub>d</sub> from the oscillogram envelope), negative-sequence and zero-sequence tests. X<sub>2</sub> ≈ (X''<sub>d</sub> + X''<sub>q</sub>)/2, X<sub>0</sub> smallest.</li></ul>
+
+<h2>15.6 Synchronising (paralleling) an alternator</h2>
+<div class="fig" data-fig="mclamps"></div>
+<div class="box der"><b class="tag">Method</b><ol><li>Same <b>terminal voltage</b> (adjust field of incoming machine).</li><li>Same <b>frequency</b> (adjust prime-mover speed; incoming slightly faster).</li><li>Same <b>phase sequence</b> (check once at installation).</li><li>Voltages <b>in phase</b> at the instant of closing.</li></ol><div class="res">Close the breaker at the moment of synchronism — lamps dark / synchroscope pointer at 12 o'clock, moving slowly in the "fast" direction.</div></div>
+<ul><li><b>Three dark lamps</b>: all lamps flicker together; close when all dark (drawback: lamps dark over a range of voltage; doesn't show fast/slow). Wrong phase sequence → lamps go dark one after another.</li>
+<li><b>Two bright one dark</b> (Siemens): rotating light shows fast/slow. <b>Synchroscope</b>: pointer speed = frequency difference, direction = fast/slow.</li>
+<li>Wrong synchronising → large circulating current, mechanical shock, possible damage.</li></ul>
+
+<h2>15.7 Load sharing and the infinite bus</h2>
+<table class="keep t"><tr><th>Change on an alternator connected to infinite bus</th><th>Effect</th></tr>
+<tr><td>Increase <b>prime-mover input</b> (steam / water)</td><td>δ increases → <b>active power (kW)</b> output increases; frequency stays fixed by the bus</td></tr>
+<tr><td>Increase <b>excitation</b></td><td>E increases → <b>reactive power (lagging kVAR)</b> output increases, pf more lagging; kW unchanged</td></tr>
+<tr><td>Decrease excitation (under-excite)</td><td>absorbs reactive power, leading pf; too low → loss of synchronism</td></tr></table>
+<ul><li>Infinite bus: constant V and f, zero impedance — one machine cannot change them.</li>
+<li>Two machines in parallel: kW sharing decided by governor droop characteristics (f = f₀ − droop × P); kVAR sharing by excitation. Circulating current from unequal excitation is reactive (synchronising current).</li>
+<li>Losses: armature Cu, field Cu, core, friction &amp; windage (with H₂ cooling: low), stray. η of large alternators 97–99 %.</li></ul>
+
+<!-- ============================== CHAPTER 16 ============================== -->
+<section class="chap" data-head="16 · Synchronous Motor">
+  <div class="cn">16</div><h1>Synchronous Motor</h1>
+  <p class="lead">Why it is not self-starting and how it is started, behaviour with load and excitation, V-curves, power-factor correction, hunting and damper windings, and applications.</p>
+  <div class="fig" data-fig="mcvcurve"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Principle — magnetic locking</li><li>Not self-starting</li><li>Starting methods</li><li>Effect of load</li><li>Effect of excitation, V-curves</li><li>Synchronous condenser</li><li>Power &amp; maximum torque</li><li>Hunting &amp; damper winding</li><li>Applications &amp; comparison with IM</li></ol></div>
+  <p class="wt">★ Often asked: runs only at N<sub>s</sub> (speed regulation zero), not self-starting (average torque zero), started as induction motor through damper winding, over-excited → leading pf (synchronous condenser), V-curve minimum armature current at upf, inverted-V is pf, hunting reduced by dampers, pull-out at δ = 90°, field shorted through resistance while starting.</p>
+</section>
+
+<h2>16.1 Principle and starting problem</h2>
+<ul><li>Stator RMF at N<sub>s</sub> + DC-excited rotor poles. Once rotor runs at N<sub>s</sub>, opposite poles <b>lock magnetically</b> → it runs at exactly <b>N<sub>s</sub></b> at all loads (until pull-out). Speed regulation = 0.</li>
+<li>At standstill the RMF sweeps past the rotor poles 100 times a second (50 Hz) → torque alternates → <mark>average torque zero → not self-starting</mark>.</li></ul>
+<table class="t"><tr><th>Starting method</th><th>How</th></tr>
+<tr><td><b>Damper (amortisseur) winding — as induction motor</b></td><td>cage bars in pole faces start it as an induction motor near N<sub>s</sub>; then DC field is switched on and the rotor pulls into step. Field winding <b>shorted through a resistance</b> during start (prevents very high induced voltage and helps torque)</td></tr>
+<tr><td>Pony (auxiliary) motor</td><td>small IM (fewer poles) or DC motor brings it to near N<sub>s</sub>, then synchronised (no load at start)</td></tr>
+<tr><td>Slip-ring induction-synchronous (synduction) motor</td><td>wound rotor started with resistances, then DC fed — high starting torque</td></tr>
+<tr><td>Variable-frequency supply</td><td>start at low frequency, raise slowly (modern drives)</td></tr></table>
+
+<h2>16.2 Effect of load</h2>
+<ul><li>Load increases → rotor falls back (δ increases) while still running at N<sub>s</sub> → more armature current and power. P = (VE/X<sub>s</sub>) sin δ.</li>
+<li>Maximum (pull-out) power at δ = 90° (R<sub>a</sub> = 0). Beyond it, the motor falls out of step and stops (or runs as an induction motor on dampers). Pull-out torque ∝ VE — increase excitation to raise it.</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq">V = E + I<sub>a</sub>(R<sub>a</sub> + jX<sub>s</sub>) (motor) &nbsp;·&nbsp; P<sub>in</sub> = 3VI cos φ &nbsp;·&nbsp; P<sub>m</sub> = 3EI cos(δ − φ)</div><div class="eq">P<sub>dev</sub> = (3EV/X<sub>s</sub>) sin δ &nbsp;·&nbsp; T = P<sub>dev</sub>/ω<sub>s</sub></div></div>
+
+<h2>16.3 Effect of excitation — V-curves</h2>
+<ul><li>At constant load (constant active power), varying I<sub>f</sub> changes only the reactive part of I<sub>a</sub>:</li>
+<li><b>Normal excitation</b> (E cos δ ≈ V): upf, minimum I<sub>a</sub>.</li>
+<li><b>Under-excited</b>: draws lagging current (absorbs VAR) — like an inductor.</li>
+<li><b>Over-excited</b>: draws <b>leading</b> current (supplies lagging VAR) — like a capacitor.</li>
+<li>I<sub>a</sub> vs I<sub>f</sub> → <b>V-curves</b> (one per load, minimum at upf, higher curve for higher load); pf vs I<sub>f</sub> → <b>inverted V-curves</b>. The upf points move right with load (more excitation needed).</li></ul>
+
+<h2>16.4 Synchronous condenser and pf correction</h2>
+<ul><li>Over-excited synchronous motor running <b>without mechanical load</b> → draws nearly zero-pf leading current → <b>synchronous condenser (phase modifier)</b>. Provides smooth, stepless VAR control (both absorb and supply), voltage support at receiving end of lines.</li>
+<li>Compared with static capacitors: continuous control, can absorb VAR, no harmonic resonance issue, no switching transients; but costly, losses, maintenance, rotating.</li>
+<li>Over-excited synchronous motor driving a load (e.g. compressor) also improves plant pf — "two jobs at once".</li></ul>
+
+<h2>16.5 Hunting and damper winding</h2>
+<div class="fig" data-fig="mchunt"></div>
+<ul><li><b>Hunting (phase swinging)</b>: oscillation of the rotor about the new equilibrium δ after a sudden load change, fault or supply variation — because of rotor inertia. Speed swings above and below N<sub>s</sub>.</li>
+<li>Effects: current and power surges, mechanical stress, may lead to loss of synchronism; worse if oscillation frequency ≈ natural frequency (resonance).</li>
+<li><b>Damper winding</b>: short-circuited bars in pole faces. No current at N<sub>s</sub>; when the rotor swings, slip-frequency currents flow and produce a torque opposing the swing → damping. Also helps starting and suppresses negative-sequence fields.</li>
+<li>Other remedies: flywheel, designing for higher synchronising power, avoiding sudden load changes.</li>
+<li>Natural frequency f<sub>n</sub> = (1/2π)√(P<sub>sy</sub>ω<sub>s</sub>/(2H)) ∝ √(P<sub>sy</sub>/H).</li></ul>
+
+<h2>16.6 Applications and comparison</h2>
+<ul><li>Constant-speed drives: large compressors, pumps, rolling mills, cement mills, paper mills, fans, motor-generator sets; pf correction; clocks and timers (small reluctance/hysteresis types).</li></ul>
+<table class="keep t"><tr><th>Synchronous motor</th><th>Induction motor</th></tr>
+<tr><td>constant speed N<sub>s</sub></td><td>speed falls slightly with load</td></tr>
+<tr><td>not self-starting</td><td>self-starting</td></tr>
+<tr><td>pf adjustable (lag, unity, lead) by excitation</td><td>always lagging</td></tr>
+<tr><td>needs DC excitation</td><td>no DC</td></tr>
+<tr><td>torque ∝ V (less sensitive to voltage dips)</td><td>torque ∝ V²</td></tr>
+<tr><td>higher η at low speed, larger sizes; costlier for small ratings</td><td>cheaper, simpler, rugged</td></tr>
+<tr><td>hunting possible</td><td>no hunting</td></tr></table>
+
+<!-- ============================== CHAPTER 17 ============================== -->
+<section class="chap" data-head="17 · Special Machines">
+  <div class="cn">17</div><h1>Special Machines</h1>
+  <p class="lead">Stepper, servo, reluctance, hysteresis, universal and AC series, repulsion, PMDC, BLDC and switched reluctance motors — principle, key numbers and uses.</p>
+  <div class="fig" data-fig="mcstep"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Stepper motors</li><li>Servo motors</li><li>Reluctance &amp; hysteresis</li><li>Universal &amp; AC series</li><li>Repulsion, PMDC, BLDC</li><li>SRM &amp; linear IM</li></ol></div>
+  <p class="wt">★ Often asked: β = 360°/(mN<sub>r</sub>), steps/rev = 360/β, PM has detent torque, AC servo high R/X, hysteresis T<sub>st</sub> = T<sub>run</sub>, universal motor for mixers &amp; drills.</p>
+</section>
+
+<h2>17.1 Stepper motors</h2>
+<ul><li>Converts <b>digital pulses into discrete angular steps</b> — each pulse one step; position by number of pulses, speed by pulse rate. <b>Open-loop</b> position control (no feedback), error non-cumulative.</li></ul>
+<table class="keep t"><tr><th>Type</th><th>Rotor</th><th>Features</th></tr>
+<tr><td><b>Variable reluctance (VR)</b></td><td>soft-iron toothed, no magnet</td><td>moves to minimum reluctance; small step angles, fast response, low inertia; <b>no detent torque</b>; single-stack or multi-stack</td></tr>
+<tr><td><b>Permanent magnet (PM)</b></td><td>permanent-magnet poles</td><td>direction depends on current polarity; <b>detent torque</b> (holds position unexcited); larger steps (7.5–90°); lower stepping rate</td></tr>
+<tr><td><b>Hybrid</b></td><td>axially magnetised PM with toothed caps</td><td>combines both: very small steps (<b>1.8°</b>, 0.9°), high torque, detent torque; most used</td></tr></table>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Step angle <b>β = 360°/(m N<sub>r</sub>)</b> = (N<sub>s</sub> − N<sub>r</sub>) × 360°/(N<sub>s</sub> N<sub>r</sub>) &nbsp;(m = phases or stacks, N<sub>r</sub> = rotor teeth)</div><div class="eq">Resolution = steps/rev = 360°/β &nbsp;·&nbsp; speed n = β f/360° rps (f = pulses/s)</div><div class="eq">Half-step mode: β/2 &nbsp;·&nbsp; micro-stepping: β/k</div></div>
+<div class="fig" data-fig="mcstepchar"></div>
+<ul><li><b>Holding torque</b>: max torque to move an excited stopped motor. <b>Detent torque</b>: same with no excitation (PM/hybrid only). <b>Pull-in</b> (start-stop) range: can start/stop without losing steps; <b>pull-out (slew)</b> range: can run but not start at that rate. Slewing = high-speed stepping.</li>
+<li>Excitation modes: one-phase-on (full step), two-phase-on (more torque), half step (alternating).</li>
+<li>Uses: printers, plotters, disk drives, CNC machines, robots, watches, cameras, X-Y tables.</li>
+<li>Drawbacks: resonance at some rates, limited power, can miss steps if overloaded.</li></ul>
+
+<h2>17.2 Servo motors</h2>
+<div class="fig" data-fig="mcservo"></div>
+<ul><li>Used in <b>closed-loop</b> position/speed control. Need: <b>low inertia</b> (long, small-diameter rotor), high torque/inertia ratio, fast response, linear torque–speed with negative slope, smooth operation at low speed and reversal.</li>
+<li><b>DC servo</b>: separately excited/PM; armature-controlled (constant field, fast — preferred) or field-controlled (low power control, slower). Large outputs.</li>
+<li><b>AC servo (two-phase induction)</b>: reference (fixed) winding + control winding 90° apart; rotor of <b>high resistance</b> (high R/X, drag-cup or thin cage) → linear, negative-slope torque–speed (built-in damping) and no single-phasing run (stops when control voltage removed). Low power (≤ few hundred W): instruments, radar, computers, robots.</li>
+<li>Synchros (transmitter, control transformer) are error detectors used with servo systems.</li></ul>
+
+<h2>17.3 Reluctance motor</h2>
+<ul><li>Stator like a 1-φ (split-phase/capacitor) or 3-φ IM; rotor is a cage rotor with some teeth removed (salient). Starts as an induction motor, pulls into synchronism by <b>reluctance torque</b> (no DC excitation).</li>
+<li>Constant speed, low pf and η, larger size for a given output. Uses: electric clocks, timers, recorders, signalling devices, teleprinters.</li></ul>
+
+<h2>17.4 Hysteresis motor</h2>
+<ul><li>Smooth cylindrical rotor of <b>hard magnetic material</b> (chrome/cobalt steel, alnico) — no teeth, no winding. Torque from hysteresis (rotor magnetisation lags the RMF) + eddy current at start.</li>
+<li>Hysteresis torque ∝ loop area, <b>independent of speed</b> → <mark>starting torque = running torque</mark>; synchronises smoothly with any load inertia; <b>noiseless</b> (no slots/teeth).</li>
+<li>Uses: electric clocks, sound recorders, record players, tape drives, gyros, timing devices.</li></ul>
+
+<h2>17.5 Universal and AC series motors</h2>
+<div class="fig" data-fig="mcunivts"></div>
+<ul><li>A series motor runs on AC because torque ∝ I² (both φ and I reverse together) — unidirectional, pulsating at 2f.</li>
+<li>Modifications for AC: <b>laminated</b> field and yoke (eddy), <b>fewer field turns</b> (reactance), more armature conductors, <b>compensating winding</b> (conductively or inductively coupled) to cancel armature reaction reactance and improve pf, carbon brushes/narrow segments for commutation.</li>
+<li><b>Universal motor</b>: small series motor working on AC or DC at nearly the same speed; very high speed (3000–20 000 rpm), high starting torque, high power/weight. Non-compensated (≤ ¾ kW, concentrated poles) or compensated (distributed field). Uses: <b>mixers, food processors, vacuum cleaners, portable drills, hair dryers, sewing machines</b>.</li>
+<li>AC series (compensated) motors: traction at low frequency (16⅔ / 25 Hz).</li></ul>
+
+<h2>17.6 Repulsion motor</h2>
+<ul><li>1-φ stator, DC-type armature with commutator whose brushes are <b>short-circuited</b>; brush axis shifted from field axis (best ≈ 15–25°). Torque by repulsion of similar poles. Speed and direction controlled by brush shift.</li>
+<li>High starting torque, series characteristics. Variants: repulsion-start induction-run, repulsion-induction. Uses: hoists, compressors, printing presses (now largely replaced).</li></ul>
+
+<h2>17.7 PMDC motor</h2>
+<ul><li>Field by permanent magnets (ferrite, NdFeB) → no field winding or loss, smaller, higher η. Shunt-like characteristics; speed control only by armature voltage (no field weakening above rated speed); risk of demagnetisation by large armature currents.</li>
+<li>Uses: toys, wipers, car window/seat motors, small fans, computer drives, cordless tools.</li></ul>
+
+<h2>17.8 BLDC motor</h2>
+<ul><li>Permanent-magnet rotor, 3-φ stator winding switched electronically (inverter) using rotor position from <b>Hall sensors</b> (or back-emf sensing) — an "inside-out" DC motor with electronic commutation.</li>
+<li>Trapezoidal back emf (BLDC) vs sinusoidal (PMSM). No brushes → no sparking, long life, low maintenance, high η, high speed, low noise, good heat dissipation (winding on stator).</li>
+<li>Uses: ceiling fans (BLDC fans), computer fans, disk drives, drones, electric vehicles, e-bikes, medical equipment. Drawback: needs electronic controller, costlier.</li></ul>
+
+<h2>17.9 Switched reluctance motor (SRM) and linear induction motor</h2>
+<ul><li><b>SRM</b>: doubly salient (e.g. 6/4, 8/6), windings only on stator, rotor plain laminated iron; phases switched in sequence by a converter; torque ∝ i² dL/dθ (unidirectional current). Rugged, cheap, high speed, fault tolerant; torque ripple and noise.</li>
+<li><b>Linear induction motor (LIM)</b>: an IM "cut and rolled flat" — produces linear force. Synchronous velocity v<sub>s</sub> = 2τf (τ = pole pitch). Large air gap → low pf and η; end effects. Uses: maglev trains, conveyors, sliding doors, metal pumping.</li></ul>
+<table class="t"><tr><th>Need</th><th>Choose</th></tr>
+<tr><td>Digital positioning, open loop</td><td>stepper</td></tr><tr><td>Closed-loop fast position control</td><td>servo</td></tr><tr><td>Constant speed, tiny, silent</td><td>hysteresis</td></tr><tr><td>Constant speed, tiny, cheap</td><td>reluctance</td></tr><tr><td>High speed AC/DC portable tool</td><td>universal</td></tr><tr><td>Efficient, brushless, long life</td><td>BLDC</td></tr></table>
+
+<!-- ============================== FORMULA SHEET ============================== -->
+<section class="chap fs-open" data-head="Formula sheet">
+  <div class="cn">∑</div><h1>Formula Sheet</h1>
+  <p class="lead">Every number and formula of the book on a few pages — read these the night before the exam.</p>
+  <div class="fig" data-fig="mcfs"></div>
+</section>
+<table class="t fs"><tr><th>Topic</th><th>Facts &amp; formulas</th></tr>
+<tr><td>Magnetics</td><td>F = NI = Hl; ℜ = l/μA; φ = F/ℜ; B = μH; L = N²/ℜ; M = k√(L₁L₂); W = ½Li²; F = ½i²dL/dx; T = ½i²dL/dθ; gap takes most AT; μ<sub>r</sub> iron 2000–6000</td></tr>
+<tr><td>Iron loss</td><td>W<sub>h</sub> = ηB<sub>m</sub><sup>1.6</sup>fV; W<sub>e</sub> = KB<sub>m</sub>²f²t²; V/f const → W<sub>i</sub> = Af + Bf²; fixed V: W<sub>e</sub> independent of f; laminations 0.35–0.5 mm; Si 3–4 %</td></tr>
+<tr><td>EMF</td><td>transformer 4.44fNφ<sub>m</sub>; speed emf Blv; φ<sub>m</sub> ∝ V/f; Fleming right = generator, left = motor; Lenz = energy conservation</td></tr>
+<tr><td>Transformer</td><td>a = N₁/N₂ = V₁/V₂ = I₂/I₁; R'₂ = a²R₂; I₀ 2–5 %, cos φ₀ 0.1–0.2; I<sub>w</sub> = I₀cos φ₀; LV near core; core type (HV) vs shell (LV, high I); kVA rating</td></tr>
+<tr><td>Tests</td><td>OC (LV side, rated V) → core loss, R₀, X₀; SC (HV side, rated I, 5–10 % V) → Cu loss, R<sub>eq</sub>, X<sub>eq</sub>; P<sub>cu</sub> ∝ I²; Sumpner = 2 identical units, heat run; polarity: V₁ − V₂ subtractive</td></tr>
+<tr><td>Regulation</td><td>VR = x(%R cos φ ± %X sin φ); max at φ = θ<sub>Z</sub> (= %Z); zero at leading tan φ = R/X; upf VR = %R</td></tr>
+<tr><td>Efficiency</td><td>η = xS cos φ/(xS cos φ + P<sub>i</sub> + x²P<sub>cu</sub>); η<sub>max</sub>: P<sub>cu</sub> = P<sub>i</sub>, x = √(P<sub>i</sub>/P<sub>cu,FL</sub>); best at upf; all-day: kWh over 24 h; distribution → low P<sub>i</sub></td></tr>
+<tr><td>3-φ transformer</td><td>Δ-Y step-up &amp; distribution (Dyn11); Y-Δ step-down; Y-y needs tertiary Δ; groups 0°, 180°, −30° (1), +30° (11); V-V 57.7 %, UF 86.6 %; Scott teaser 0.866N, neutral at 1/3; inrush 6–8 × with 2nd harmonic</td></tr>
+<tr><td>Parallel &amp; auto</td><td>essential: polarity, phase sequence, vector group; S<sub>A</sub> = S<sub>L</sub>Z<sub>B</sub>/(Z<sub>A</sub> + Z<sub>B</sub>); I<sub>c</sub> = ΔE/(Z<sub>A</sub> + Z<sub>B</sub>); auto: conducted k, transformed 1 − k, Cu saving k, S<sub>auto</sub> = S/(1 − k)</td></tr>
+<tr><td>DC basics</td><td>E = PφZN/60A; T = PφZI<sub>a</sub>/2πA = 0.159PφZI<sub>a</sub>/A; lap A = P (equalisers), wave A = 2 (dummy coils); E<sub>g</sub> = V + I<sub>a</sub>R<sub>a</sub>; E<sub>b</sub> = V − I<sub>a</sub>R<sub>a</sub></td></tr>
+<tr><td>DC generator</td><td>MNA shifts with rotation; interpoles series with armature, polarity of next pole; compensating winding in pole faces; R<sub>c</sub> = OCC tangent slope; N<sub>c</sub>/N = R<sub>f</sub>/R<sub>c</sub>; series → booster, diff. compound → welding; max power at V = E/2</td></tr>
+<tr><td>DC motor</td><td>N ∝ E<sub>b</sub>/φ; shunt T ∝ I<sub>a</sub>, constant speed; series T ∝ I<sub>a</sub>², N ∝ 1/I<sub>a</sub> (no load dangerous) → traction, cranes; field control above base (const P), armature below (const T)</td></tr>
+<tr><td>Starters &amp; braking</td><td>I<sub>st</sub> limited to 1.5–2 ×; 3-point NVC in field, 4-point NVC across supply; regenerative E &gt; V; dynamic → resistor; plugging fastest; reverse armature or field</td></tr>
+<tr><td>DC testing</td><td>constant loss = iron + mech + shunt Cu; η<sub>max</sub>: I<sub>a</sub>²R<sub>a</sub> = constant loss; Swinburne no-load (not series); Hopkinson 2 identical, regenerative; Field's test series; retardation → stray loss</td></tr>
+<tr><td>Induction motor</td><td>N<sub>s</sub> = 120f/P; RMF 1.5φ<sub>m</sub>; s = (N<sub>s</sub> − N)/N<sub>s</sub>; f<sub>r</sub> = sf; E<sub>2s</sub> = sE₂; X<sub>2s</sub> = sX₂; full-load s 2–6 %; I₀ 25–40 %; load R'₂(1 − s)/s</td></tr>
+<tr><td>IM power</td><td>P<sub>g</sub> : P<sub>cu2</sub> : P<sub>m</sub> = 1 : s : (1 − s); T = P<sub>g</sub>/ω<sub>s</sub>; rotor η ≈ 1 − s</td></tr>
+<tr><td>IM torque</td><td>T = 3sE₂²R₂/ω<sub>s</sub>(R₂² + s²X₂²); T ∝ V²; s<sub>m</sub> = R₂/X₂; T<sub>max</sub> = 3E₂²/(2ω<sub>s</sub>X₂) independent of R₂; T/T<sub>max</sub> = 2ss<sub>m</sub>/(s² + s<sub>m</sub>²); T<sub>st</sub> = T<sub>max</sub> when R₂ = X₂; low s: T ∝ s; high s: T ∝ 1/s; regions s &lt; 0 gen, 0–1 motor, 1–2 brake</td></tr>
+<tr><td>IM tests</td><td>no-load → iron + mech, R₀, X₀; blocked rotor → R<sub>eq</sub>, X<sub>eq</sub>; R'₂ = R<sub>eq</sub> − R₁; circle diagram from both (output line, torque line)</td></tr>
+<tr><td>IM starting</td><td>DOL I<sub>sc</sub> 5–7 ×; T<sub>st</sub>/T<sub>FL</sub> = (I<sub>st</sub>/I<sub>FL</sub>)²s<sub>FL</sub>; star-delta → 1/3 current &amp; torque; auto-transformer x² (line), x (motor); 0.577 tap = star-delta; rotor resistance for slip ring</td></tr>
+<tr><td>IM speed</td><td>pole changing (cage), V control (fans), V/f (VFD), rotor R (slip ring, lossy), slip-power recovery, cascade 120f/(P<sub>A</sub> ± P<sub>B</sub>); crawling at N<sub>s</sub>/7 (7th harmonic); cogging slots equal → skew</td></tr>
+<tr><td>Cage &amp; generator</td><td>double cage: outer high R low X (start), inner low R high X (run); torque order cage &lt; deep bar &lt; double cage &lt; slip ring; induction generator s &lt; 0, needs VAR (capacitors), wind</td></tr>
+<tr><td>1-φ IM</td><td>two fields φ<sub>m</sub>/2; backward slip 2 − s; split-phase 1.5–2 T<sub>FL</sub>; capacitor start 3–4.5 T<sub>FL</sub> (≈ 90°); PSC fans; shaded pole unshaded → shaded, not reversible, ≤ 40 W; centrifugal switch at 70–80 % N</td></tr>
+<tr><td>Alternator</td><td>f = PN/120; salient hydro / cylindrical turbo (2–4 P); k<sub>p</sub> = cos(α/2); k<sub>d</sub> = sin(mγ/2)/m sin(γ/2); E = 4.44k<sub>w</sub>fφT<sub>ph</sub>; remove n-th harmonic α = 180°/n; 5/6 pitch common</td></tr>
+<tr><td>Armature reaction</td><td>generator: upf cross, lag demag, lead mag (motor opposite); X<sub>s</sub> = X<sub>l</sub> + X<sub>ar</sub>; E = V + I(R<sub>a</sub> + jX<sub>s</sub>); X''<sub>d</sub> &lt; X'<sub>d</sub> &lt; X<sub>d</sub></td></tr>
+<tr><td>Regulation</td><td>EMF pessimistic, MMF optimistic, ZPF (Potier) accurate → X<sub>l</sub> &amp; armature AT; SCC straight; SCR = 1/X<sub>d,pu</sub> (hydro 1, turbo 0.6); high SCR = stable, costly</td></tr>
+<tr><td>Power</td><td>P = EV sin δ/X<sub>s</sub>; P<sub>max</sub> at 90°; Q = V(E cos δ − V)/X<sub>s</sub>; P<sub>sy</sub> = (EV/X<sub>s</sub>)cos δ; salient + (V²/2)(1/X<sub>q</sub> − 1/X<sub>d</sub>)sin 2δ; slip test X<sub>d</sub> = V<sub>max</sub>/I<sub>min</sub>, X<sub>q</sub> = V<sub>min</sub>/I<sub>max</sub></td></tr>
+<tr><td>Parallel</td><td>same V, f, phase sequence, phase; dark lamps / synchroscope; governor → kW, excitation → kVAR; infinite bus fixes V &amp; f</td></tr>
+<tr><td>Sync motor</td><td>speed N<sub>s</sub> only; not self-starting (dampers, pony motor, VFD); field shorted through R while starting; over-excited → leading (condenser); V-curve min at upf; pull-out δ = 90°; hunting → dampers, flywheel</td></tr>
+<tr><td>Special</td><td>β = 360/(mN<sub>r</sub>) = (N<sub>s</sub> − N<sub>r</sub>)360/(N<sub>s</sub>N<sub>r</sub>); steps = 360/β; n = βf/360; hybrid 1.8°; PM has detent; AC servo high R/X; hysteresis T<sub>st</sub> = T<sub>run</sub>, silent; universal AC/DC high speed; BLDC Hall sensors; LIM v = 2τf</td></tr></table>
+
+<h2>Last-day checklist</h2>
+<ol class="steps"><li>φ = NI/ℜ; air gap takes most AT; L = N²/ℜ; F = ½i²dL/dx; energy stored mainly in the gap.</li><li>W<sub>h</sub> ∝ B<sup>1.6</sup>f, W<sub>e</sub> ∝ B²f²t²; laminations cut eddy loss; Si-steel / CRGO cut hysteresis.</li><li>Transformer E = 4.44fNφ<sub>m</sub>; φ<sub>m</sub> ∝ V/f; no change in frequency; no DC operation; I₀ 2–5 % at pf 0.1–0.2.</li><li>R'₂ = a²R₂ going to HV; per-unit impedance same on both sides; LV winding near core.</li><li>OC on LV at rated V → core loss; SC on HV at rated I (5–10 % V) → Cu loss; Sumpner = heat run.</li><li>VR = %R cos φ ± %X sin φ; max at φ = θ<sub>Z</sub>; zero/negative only on leading pf.</li><li>η<sub>max</sub> when Cu loss = iron loss at x = √(P<sub>i</sub>/P<sub>cu</sub>); η best at upf; distribution transformers judged by all-day η.</li><li>Δ-Y step-up and distribution (Dyn11); Y-Δ step-down; Y-y needs tertiary; V-V 57.7 % &amp; 86.6 %; Scott 0.866.</li><li>Inrush 6–8 × with 2nd harmonic → harmonic restraint; Buchholz alarm (slow) &amp; trip (severe); silica-gel breather.</li><li>Parallel: polarity, sequence, vector group are must; load shares inversely as impedance; auto-transformer saves k of copper, no isolation.</li><li>DC: E = PφZN/60A; lap A = P, wave A = 2; equalisers lap, dummy coils wave; carbon brushes; mica insulation.</li><li>Armature reaction cross + demag; interpoles &amp; compensating winding in series with armature; delayed commutation sparks.</li><li>Build-up: residual flux, correct polarity, R<sub>f</sub> &lt; R<sub>c</sub>, N &gt; N<sub>c</sub>; shunt characteristic turns back; series → booster; diff. compound → welding.</li><li>Motor N ∝ E<sub>b</sub>/φ; series T ∝ I², never no load; shunt constant speed; cumulative compound for presses.</li><li>3-point vs 4-point starter (NVC position); field control above base, armature below; Ward-Leonard both directions.</li><li>Braking: regenerative (E &gt; V), dynamic (resistor), plugging (fastest); Swinburne not for series; Hopkinson 2 identical.</li><li>IM: N<sub>s</sub> = 120f/P; s 2–6 %; f<sub>r</sub> = sf; swap two lines to reverse; 1 : s : (1 − s).</li><li>T ∝ V²; s<sub>m</sub> = R₂/X₂; T<sub>max</sub> independent of R₂; T<sub>st</sub> = T<sub>max</sub> at R₂ = X₂; T ∝ s (low slip), 1/s (high slip).</li><li>Star-delta 1/3; auto-transformer x²; T<sub>st</sub>/T<sub>FL</sub> = (I<sub>st</sub>/I<sub>FL</sub>)²s<sub>FL</sub>; V/f keeps flux constant; cascade 120f/(P₁ + P₂).</li><li>Crawling at 1/7 speed (7th harmonic, cure short pitch); cogging (equal slots, cure skew); double cage outer high R.</li><li>Induction generator: s &lt; 0, needs reactive power, wind; 1-φ IM not self-starting, capacitor start ≈ 90° &amp; highest T<sub>st</sub>, shaded pole not reversible.</li><li>Alternator: salient hydro, cylindrical turbo; k<sub>p</sub> = cos(α/2); E = 4.44k<sub>w</sub>fφT; lag pf demagnetises; X<sub>s</sub> = X<sub>l</sub> + X<sub>ar</sub>.</li><li>EMF pessimistic, MMF optimistic, ZPF accurate; SCC straight; SCR = 1/X<sub>d</sub>; P = EV sin δ/X<sub>s</sub>; X<sub>d</sub> &gt; X<sub>q</sub> from slip test.</li><li>Synchronise: V, f, sequence, phase; governor sets kW, field sets kVAR; sync motor over-excited → leading, V-curves, hunting → dampers.</li><li>Stepper β = 360/(mN<sub>r</sub>); hybrid 1.8°; AC servo high R/X; hysteresis silent T<sub>st</sub> = T<sub>run</sub>; universal for mixers &amp; drills; BLDC electronic commutation.</li></ol>
+<p class="tip end"><b>All the best!</b> Now take the <b>Electrical Machines – Test 1</b> on FreeTestSeries and check yourself.</p>
