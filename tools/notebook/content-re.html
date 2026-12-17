@@ -1,0 +1,925 @@
+<!-- Renewable Energy Sources & Storage Devices – handwritten-style short notes (theory, formulas, tables, graphs; no worked examples).
+     Same block kinds as content-mach.html. -->
+
+<section class="cover" data-head="">
+  <div class="cv-top">TNPSC AE (Electrical) · TANGEDCO · Renewable Energy</div>
+  <h1>Renewable<br><span>Energy &amp; Storage</span></h1>
+  <div class="cv-sub">Handwritten-style short notes<br>solar · PV · MPPT · wind · hydel · fuel cells · storage</div>
+  <div class="fig" data-fig="recover"></div>
+  <div class="cv-chips"><span class="r">18 chapters</span><span class="g">sun → socket</span><span class="b">every formula boxed</span></div>
+  <div class="cv-copy"><b>© 2026 · All rights reserved</b><span>RK Sir · Electrical Nest (RK Electrical Grid) with Kumudhini Ma'am (Asst. Prof.)</span><small>These notes — text, formulas, figures and layout — are our original work. No part may be copied, printed, reproduced, uploaded or shared in any form without our written permission.</small></div>
+  <div class="cv-author">Written by RK Sir · Electrical Nest <small>(RK Electrical Grid) with Kumudhini Ma'am (Asst. Prof.)</small></div>
+  <div class="cv-foot">FreeTestSeries · free revision notes · edition Dec 2026</div>
+</section>
+
+<section class="key" data-head="How to read these notes">
+  <h2>How to read these notes</h2>
+  <p>Every colour and box has one fixed meaning. Learn the code once, then your eyes find things fast.</p>
+  <div class="box f"><b class="tag">Formula</b>A result you must <b>memorise</b>. Blue ink, boxed.</div>
+  <div class="box star"><b class="tag">★ Frequently asked</b>Asked again and again in TNPSC / TANGEDCO / other AE papers. Revise these the night before.</div>
+  <div class="box der"><b class="tag">Method</b><ol><li>Numbered steps for a procedure or a quick sum.</li><li>Do it once on paper with a pen.</li></ol><div class="res">Final rule written here.</div></div>
+  <p class="rem"><b>Remember:</b> a short point that clears a common doubt.</p>
+  <p class="trap"><b>× Trap:</b> a mistake students make in the exam hall.</p>
+  <p class="tip"><b>Exam tip:</b> a shortcut that saves time.</p>
+  <p><mark>Yellow</mark> = key words in options. <mark class="g">Green</mark> = conditions. <mark class="p">Pink</mark> = numbers to remember.</p>
+  <h3>The syllabus in one line</h3>
+  <p>Renewable energy – sources and features – solar radiation spectrum – radiation measurement – solar PV cell: principle, types, MPPT – microhydel – wind energy: components and turbine types – fuel cells – batteries: types and characteristics – super capacitors.</p>
+  <p class="tip"><b>Plan:</b> ch 1 sources, 2–5 sun &amp; radiation, 6–9 PV &amp; MPPT, 10 hydel, 11–13 wind, 14 other sources, 15 fuel cells, 16–17 storage, 18 smart grid &amp; EVs. Questions here are short and factual — the numbers in pink win marks.</p>
+</section>
+
+<!-- ============================== CHAPTER 1 ============================== -->
+<section class="chap" data-head="1 · Energy Sources &amp; Their Features">
+  <div class="cn">1</div><h1>Energy Sources &amp; Their Features</h1>
+  <p class="lead">Before any formula, know the family tree: what is renewable, why it is different from coal and gas, and where India and Tamil Nadu stand. One-mark questions love this chapter.</p>
+  <div class="fig" data-fig="retree"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Conventional vs non-conventional</li><li>Renewable vs non-renewable</li><li>Features of renewable sources</li><li>Merits and limitations</li><li>Where each source comes from</li><li>India &amp; Tamil Nadu facts</li><li>Key bodies and schemes</li></ol></div>
+  <p class="wt">★ Often asked: odd-one-out (natural gas, coal, uranium are NOT renewable), "inexhaustible but dilute and intermittent", MNRE, almost every source comes from the sun except geothermal, tidal and nuclear, Muppandal, Kamuthi.</p>
+</section>
+
+<h2>1.1 Two ways to classify energy</h2>
+<table class="keep t"><tr><th>Basis</th><th>Group A</th><th>Group B</th></tr>
+<tr><td>Can nature refill it in a human lifetime?</td><td><b>Renewable</b>: solar, wind, hydro, biomass, tidal, wave, ocean thermal, geothermal</td><td><b>Non-renewable</b>: coal, oil, natural gas, nuclear fuel (uranium, thorium)</td></tr>
+<tr><td>How long has it been used on a large scale?</td><td><b>Conventional</b>: coal, oil, gas, large hydro, nuclear</td><td><b>Non-conventional</b>: solar, wind, small hydro, biomass, tidal, geothermal, fuel cells, hydrogen</td></tr>
+<tr><td>Is it found in nature or made?</td><td><b>Primary</b>: coal, sunlight, wind, crude oil</td><td><b>Secondary</b> (carriers): electricity, hydrogen, petrol, steam</td></tr>
+<tr><td>Who uses it?</td><td><b>Commercial</b>: coal, oil, electricity</td><td><b>Non-commercial</b>: firewood, cow-dung, agricultural waste</td></tr></table>
+<p class="trap"><b>× Trap:</b> <b>large hydro</b> is renewable but <b>conventional</b>. <b>Nuclear</b> is conventional and <b>non-renewable</b> (uranium is mined and used up). Natural gas is a fossil fuel — never renewable.</p>
+<p class="rem"><b>Remember:</b> in India, "renewable energy" in policy means solar, wind, <b>small hydro (≤ 25 MW)</b>, bio-power and waste-to-energy. Hydro above 25 MW is counted separately as large hydro.</p>
+
+<h2>1.2 Where does each source come from?</h2>
+<table class="keep t"><tr><th>Origin</th><th>Sources</th></tr>
+<tr><td><b>Sun</b> (direct)</td><td>solar thermal, solar PV</td></tr>
+<tr><td><b>Sun</b> (indirect)</td><td>wind (uneven heating of air), hydro (evaporation → rain), biomass (photosynthesis), wave (wind on sea), OTEC (warm surface water), fossil fuels (ancient biomass)</td></tr>
+<tr><td><b>Moon + sun gravity</b></td><td>tidal energy</td></tr>
+<tr><td><b>Earth's interior heat</b></td><td>geothermal (radioactive decay inside the earth)</td></tr>
+<tr><td><b>Atomic nucleus</b></td><td>nuclear fission / fusion</td></tr></table>
+<p class="tip"><b>Exam tip:</b> "Which source does NOT come from the sun?" → <mark>geothermal</mark>, <mark>tidal</mark> or <mark>nuclear</mark>.</p>
+
+<h2>1.3 Features of renewable sources</h2>
+<div class="box star"><b class="tag">★ Frequently asked</b>Renewable sources (sun, wind) are <mark>inexhaustible, free and clean</mark>, but <mark>dilute</mark> (low energy per m²), <mark>intermittent</mark> (day/night, season, weather) and <mark>site-specific</mark>. So they need large area, <b>storage</b> and good forecasting.</div>
+<table class="keep t"><tr><th>Merits</th><th>Limitations</th></tr>
+<tr><td>never run out; fuel is free</td><td>low energy density → large land / collector area</td></tr>
+<tr><td>no CO₂, SO₂, NOₓ while running; helps climate goals</td><td>intermittent and variable → needs storage or back-up</td></tr>
+<tr><td>low running and maintenance cost</td><td>high capital cost per kW (falling fast)</td></tr>
+<tr><td>modular; quick to install; suits remote villages (decentralised)</td><td>low capacity factor (PV ≈ <mark class="p">17–20 %</mark>, wind ≈ <mark class="p">25–35 %</mark>)</td></tr>
+<tr><td>reduces fuel imports; energy security; rural jobs</td><td>grid problems: forecasting, voltage/frequency control, low inertia</td></tr></table>
+
+<h2>1.4 India &amp; Tamil Nadu facts (one-mark zone)</h2>
+<ul><li>Ministry: <b>MNRE</b> — Ministry of New and Renewable Energy (began as DNES 1982 → MNES 1992 → MNRE 2006). Finance arm: <b>IREDA</b>.</li>
+<li>National institutes: <b>NISE</b> (solar, Gurugram), <b>NIWE</b> (wind, <mark>Chennai</mark>), <b>NIBE</b> (bio-energy, Kapurthala). Tamil Nadu nodal agency: <b>TEDA</b>.</li>
+<li><b>National Solar Mission</b> (JNNSM) launched <mark class="p">2010</mark>. Target: <mark class="p">500 GW</mark> non-fossil capacity by <mark class="p">2030</mark>; net-zero by <mark class="p">2070</mark>.</li>
+<li>Schemes: <b>PM-KUSUM</b> (solar pumps for farmers), <b>PM Surya Ghar</b> (rooftop solar for homes), <b>Green Energy Corridor</b> (transmission for RE).</li>
+<li><b>International Solar Alliance</b> (ISA) — launched by India and France, headquarters <mark>Gurugram</mark>.</li>
+<li>India gets ~<mark class="p">300</mark> clear sunny days and <mark class="p">4–7 kWh/m²/day</mark> of solar energy.</li>
+<li>Tamil Nadu is a leader in <b>wind</b>: <mark>Muppandal</mark> (Kanyakumari) — one of India's largest wind farms; Aralvaimozhi pass. Strong winds in the south-west monsoon (June–Sept).</li>
+<li><b>Kamuthi</b> solar plant (Ramanathapuram, TN) — <mark class="p">648 MW</mark>, once the world's largest single-site plant (2016). Big solar parks: Bhadla (Rajasthan), Pavagada (Karnataka).</li></ul>
+<p class="rem"><b>Remember:</b> capacity numbers change every year; the exam asks the <b>names</b> (MNRE, NIWE Chennai, Muppandal, Kamuthi) more than the exact MW.</p>
+
+<!-- ============================== CHAPTER 2 ============================== -->
+<section class="chap" data-head="2 · The Sun &amp; the Solar Radiation Spectrum">
+  <div class="cn">2</div><h1>The Sun &amp; the Solar Radiation Spectrum</h1>
+  <p class="lead">The sun is a fusion furnace at about 5800 K. Learn its numbers, the solar constant, how the spectrum is shared between UV, visible and infrared, and what the atmosphere does to it.</p>
+  <div class="fig" data-fig="respectrum"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>The sun — fusion and numbers</li><li>Black-body laws (Wien, Stefan)</li><li>Solar constant</li><li>The spectrum: UV, visible, IR</li><li>Atmosphere: absorption and scattering</li><li>Beam, diffuse, global radiation</li><li>Air mass</li><li>Irradiance vs irradiation</li></ol></div>
+  <p class="wt">★ Often asked: fusion of hydrogen into helium, solar constant 1367 W/m², λ<sub>max</sub> ≈ 0.5 μm, ~half the energy is visible, albedo 30 %, beam vs diffuse, AM 1.5 at STC, global = beam + diffuse.</p>
+</section>
+
+<h2>2.1 The sun in numbers</h2>
+<ul><li>Energy source: <mark>nuclear fusion</mark> — four hydrogen nuclei fuse into one helium nucleus; the mass lost becomes energy (E = mc²).</li>
+<li>Core temperature ≈ 8–40 million K; effective <b>surface (black-body) temperature ≈ <mark class="p">5762–5800 K</mark></b>.</li>
+<li>Sun diameter ≈ 1.39 × 10⁹ m; mean sun–earth distance ≈ <mark class="p">1.496 × 10¹¹ m</mark> (1 AU); light takes ~8.3 min to reach us.</li>
+<li>Earth's orbit is slightly elliptical → radiation outside the atmosphere varies by about <mark class="p">±3.3 %</mark> over the year (highest in early January).</li></ul>
+
+<h2>2.2 Black-body laws you need</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Wien's law: λ<sub>max</sub> T = <b>2898 μm·K</b> → sun (T ≈ 5800 K): λ<sub>max</sub> ≈ <b>0.5 μm</b> (green-blue)</div><div class="eq">Stefan–Boltzmann: E = σT⁴ &nbsp;·&nbsp; σ = 5.67 × 10<sup>−8</sup> W/m²K⁴</div><div class="eq">Photon energy: E = hc/λ &nbsp;·&nbsp; <b>E (eV) = 1.24 / λ (μm)</b></div></div>
+<p class="rem"><b>Remember:</b> the hotter the body, the shorter λ<sub>max</sub>. Earth (~288 K) radiates at ~10 μm (far infrared) — that is why glass and greenhouse gases trap heat.</p>
+
+<h2>2.3 Solar constant</h2>
+<div class="box star"><b class="tag">★ Solar constant I<sub>sc</sub></b>Energy received per second on 1 m² <b>normal to the sun's rays</b>, <b>outside the atmosphere</b>, at the <b>mean sun–earth distance</b>: <mark class="p">I<sub>sc</sub> = 1367 W/m²</mark> (WMO standard; older books 1353 W/m²; recent satellite value ≈ 1361 W/m²) ≈ 4.92 MJ/m²h.</div>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Extraterrestrial on day n: I<sub>0n</sub> = I<sub>sc</sub> [1 + 0.033 cos(360 n / 365)]</div></div>
+<p class="trap"><b>× Trap:</b> the solar constant is <b>not</b> what reaches the ground. At the surface, clear-sky noon irradiance is about <mark class="p">1000 W/m²</mark> — that is why PV is rated at 1000 W/m².</p>
+
+<h2>2.4 The solar spectrum</h2>
+<table class="keep t"><tr><th>Band</th><th>Wavelength</th><th>Share of energy (outside atmosphere)</th></tr>
+<tr><td>Ultraviolet (UV)</td><td>&lt; 0.38 μm</td><td>≈ <mark class="p">7 %</mark></td></tr>
+<tr><td>Visible</td><td>0.38 – 0.78 μm</td><td>≈ <mark class="p">47 %</mark></td></tr>
+<tr><td>Infrared (IR)</td><td>&gt; 0.78 μm</td><td>≈ <mark class="p">46 %</mark></td></tr></table>
+<ul><li>Useful solar spectrum: about <b>0.25 to 3 μm</b> (short-wave). Almost all the energy lies below 4 μm.</li>
+<li>AM0 spectrum = outside atmosphere (used for space cells); AM1.5 = standard ground spectrum (used for PV ratings).</li></ul>
+
+<h2>2.5 What the atmosphere does</h2>
+<div class="fig" data-fig="rebeam"></div>
+<table class="keep t"><tr><th>Process</th><th>By what</th><th>Effect</th></tr>
+<tr><td>Absorption</td><td><b>Ozone</b> (UV), <b>water vapour</b> and <b>CO₂</b> (IR bands)</td><td>removes energy, makes "dips" in the ground spectrum</td></tr>
+<tr><td>Scattering (Rayleigh)</td><td>air molecules (size ≪ λ); ∝ 1/λ⁴</td><td>blue sky; produces <b>diffuse</b> radiation</td></tr>
+<tr><td>Scattering (Mie)</td><td>dust, aerosols, droplets</td><td>haze, white sky</td></tr>
+<tr><td>Reflection</td><td>clouds, ground</td><td>earth's <b>albedo ≈ <mark class="p">30 %</mark></b> of incoming sunlight is reflected back to space</td></tr></table>
+
+<h2>2.6 Beam, diffuse and global radiation</h2>
+<ul><li><b>Beam (direct) radiation</b> — reaches the ground <mark>without change of direction</mark>; casts sharp shadows; only this can be focused by concentrators.</li>
+<li><b>Diffuse radiation</b> — scattered by the atmosphere; comes from the whole sky dome; no shadow. On a cloudy day almost all is diffuse.</li>
+<li><b>Global (total) radiation</b> on a horizontal surface = beam component + diffuse.</li>
+<li><b>Albedo / reflected radiation</b> — reflected from the ground onto a tilted panel (snow ≈ 0.8, grass ≈ 0.2).</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq">I<sub>g</sub> = I<sub>b</sub> cos θ<sub>z</sub> + I<sub>d</sub> &nbsp;&nbsp;(on a horizontal surface; θ<sub>z</sub> = zenith angle)</div><div class="eq">On a tilted plate: I<sub>T</sub> = I<sub>b</sub>R<sub>b</sub> + I<sub>d</sub>(1 + cos β)/2 + ρ I<sub>g</sub>(1 − cos β)/2</div></div>
+
+<h2>2.7 Air mass</h2>
+<div class="fig" data-fig="reairmass"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Air mass m = path length through atmosphere / vertical path = <b>1 / cos θ<sub>z</sub> = sec θ<sub>z</sub></b></div><div class="eq">AM0 = outside atmosphere &nbsp;·&nbsp; AM1 = sun overhead (θ<sub>z</sub> = 0) &nbsp;·&nbsp; <b>AM1.5 ↔ θ<sub>z</sub> = 48.2°</b> &nbsp;·&nbsp; AM2 ↔ θ<sub>z</sub> = 60°</div></div>
+<p class="tip"><b>Exam tip:</b> larger air mass → longer path → more absorption and scattering → less and "redder" light (morning, evening, winter).</p>
+
+<h2>2.8 Words that sound alike</h2>
+<table class="keep t"><tr><th>Term</th><th>Meaning</th><th>Unit</th></tr>
+<tr><td><b>Irradiance</b> (G)</td><td>power falling per unit area at an instant</td><td>W/m²</td></tr>
+<tr><td><b>Irradiation / insolation</b> (H)</td><td>energy per unit area over a time (hour, day)</td><td>J/m², kWh/m²</td></tr>
+<tr><td><b>Peak sun hours</b> (PSH)</td><td>daily insolation ÷ 1 kW/m² (hours of "standard" sun)</td><td>h/day</td></tr></table>
+<p class="rem"><b>Remember:</b> insolation = <b>in</b>coming <b>sol</b>ar r<b>a</b>diation. 5 kWh/m²/day = 5 peak sun hours.</p>
+
+<!-- ============================== CHAPTER 3 ============================== -->
+<section class="chap" data-head="3 · Sun–Earth Angles">
+  <div class="cn">3</div><h1>Sun–Earth Angles</h1>
+  <p class="lead">To point a panel or predict sunlight on it, you need a handful of angles. Learn their definitions, ranges and three formulas — declination, zenith and day length.</p>
+  <div class="fig" data-fig="reangles"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Latitude, longitude</li><li>Declination</li><li>Hour angle</li><li>Zenith, altitude, azimuth</li><li>Angle of incidence on a tilted surface</li><li>Sunrise, sunset, day length</li><li>Local solar time</li><li>Best tilt and trackers</li></ol></div>
+  <p class="wt">★ Often asked: hour angle 15° per hour (10 a.m. → 30°), δ = 23.45 sin[360(284 + n)/365], δ = 0 at equinoxes, cos θ<sub>z</sub> formula, day length 2ω<sub>s</sub>/15, tilt ≈ latitude.</p>
+</section>
+
+<h2>3.1 The angles and their ranges</h2>
+<table class="keep t"><tr><th>Angle</th><th>Definition</th><th>Range / value</th></tr>
+<tr><td>Latitude φ</td><td>angle of the place north/south of the equator</td><td>−90° to +90° (north +). Chennai ≈ 13° N</td></tr>
+<tr><td><b>Declination δ</b></td><td>angle between the sun's rays and the equatorial plane</td><td><mark class="p">−23.45° to +23.45°</mark></td></tr>
+<tr><td><b>Hour angle ω</b></td><td>angle the earth must rotate to bring the sun over the local meridian</td><td><mark class="p">15° per hour</mark>; 0 at solar noon; morning −, afternoon + (book convention)</td></tr>
+<tr><td>Zenith θ<sub>z</sub></td><td>angle between sun's rays and the vertical</td><td>0° (overhead) to 90° (horizon)</td></tr>
+<tr><td>Altitude α</td><td>angle of sun above horizon</td><td>α = 90° − θ<sub>z</sub></td></tr>
+<tr><td>Solar azimuth γ<sub>s</sub></td><td>direction of the sun on the horizontal plane measured from south</td><td>−180° to +180°</td></tr>
+<tr><td>Slope (tilt) β</td><td>angle of the panel from horizontal</td><td>0°–180°</td></tr>
+<tr><td>Surface azimuth γ</td><td>direction the panel faces, measured from south</td><td>0 for south-facing</td></tr>
+<tr><td>Incidence θ</td><td>angle between the sun's rays and the normal to the panel</td><td>θ = 0 gives maximum power</td></tr></table>
+
+<h2>3.2 Declination over the year</h2>
+<div class="fig" data-fig="redecl"></div>
+<div class="box f"><b class="tag">Formula (Cooper)</b><div class="eq">δ = 23.45° sin [ 360 (284 + n) / 365 ] &nbsp;&nbsp;(n = day of year, 1 Jan = 1)</div></div>
+<table class="keep t"><tr><th>Day</th><th>δ</th><th>Event</th></tr>
+<tr><td>21 March</td><td>0°</td><td>spring (vernal) equinox — day = night everywhere</td></tr>
+<tr><td>21 June</td><td>+23.45°</td><td>summer solstice — longest day in north</td></tr>
+<tr><td>22 September</td><td>0°</td><td>autumn equinox</td></tr>
+<tr><td>22 December</td><td>−23.45°</td><td>winter solstice — shortest day in north</td></tr></table>
+<p class="rem"><b>Remember:</b> 23.45° is the tilt of the earth's axis. That tilt — not the distance to the sun — causes the seasons.</p>
+
+<h2>3.3 Hour angle and solar time</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">ω = 15° × (solar time − 12 h) &nbsp;→ 10 a.m. → |ω| = 30°; 3 p.m. → ω = 45°</div><div class="eq">Local apparent (solar) time = standard time ± 4 min × (L<sub>st</sub> − L<sub>loc</sub>) + E</div><div class="eq">India: L<sub>st</sub> = <b>82.5° E</b>; for places east of it add 4 min per degree, west subtract. E = equation of time (±16 min)</div></div>
+
+<h2>3.4 The key cosine formulas</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Zenith: <b>cos θ<sub>z</sub> = sin φ sin δ + cos φ cos δ cos ω</b></div><div class="eq">South-facing panel tilted β (northern hemisphere): cos θ = sin(φ − β) sin δ + cos(φ − β) cos δ cos ω</div><div class="eq">Tilt factor for beam: R<sub>b</sub> = cos θ / cos θ<sub>z</sub></div></div>
+<p class="tip"><b>Exam tip:</b> a panel tilted at β = φ behaves like a horizontal panel at the <b>equator</b> — that is why "tilt = latitude" works best over the whole year.</p>
+
+<h2>3.5 Sunrise, sunset, day length</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Sunset hour angle: <b>ω<sub>s</sub> = cos<sup>−1</sup>(−tan φ tan δ)</b></div><div class="eq">Day length: <b>N = 2ω<sub>s</sub> / 15</b> hours &nbsp;·&nbsp; at the equator (φ = 0) or equinox (δ = 0): N = 12 h</div></div>
+
+<h2>3.6 Best tilt and tracking</h2>
+<ul><li>Fixed panel: face <b>south</b> (in the northern hemisphere), tilt <mark>β ≈ latitude</mark> for best annual output; <b>φ + 15°</b> for winter, <b>φ − 15°</b> for summer.</li>
+<li><b>Single-axis tracker</b> (east → west through the day): about <mark class="p">15–25 %</mark> more energy. <b>Dual-axis</b> (also follows season): ~30–40 % more; needed for concentrators.</li>
+<li>Concentrators use only <b>beam</b> radiation, so they must track; flat PV panels also use diffuse and need not track.</li></ul>
+
+<!-- ============================== CHAPTER 4 ============================== -->
+<section class="chap" data-head="4 · Measuring Solar Radiation">
+  <div class="cn">4</div><h1>Measuring Solar Radiation</h1>
+  <p class="lead">Three instruments, three quantities: pyranometer → global, pyrheliometer → beam, sunshine recorder → hours of sun. Add a shading ring and a pyranometer gives diffuse. This is a sure question every year.</p>
+  <div class="fig" data-fig="repyrano"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Pyranometer</li><li>Shading ring → diffuse</li><li>Pyrheliometer</li><li>Sunshine recorder</li><li>Other instruments</li><li>Estimating radiation from sunshine hours</li></ol></div>
+  <p class="wt">★ Often asked: global → pyranometer, beam → pyrheliometer, diffuse → pyranometer + shading ring, duration → Campbell–Stokes, sensing element = thermopile, albedometer, Angstrom equation.</p>
+</section>
+
+<h2>4.1 The instruments at a glance</h2>
+<div class="box star"><b class="tag">★ Match the instrument</b><table class="keep t"><tr><th>Instrument</th><th>Measures</th><th>Key feature</th></tr>
+<tr><td><b>Pyranometer</b> (solarimeter)</td><td><mark>global</mark> (beam + diffuse) on a plane, from the full hemisphere (2π sr)</td><td>black (or black-and-white) <b>thermopile</b> under one or two <b>glass domes</b>; output a few μV per W/m²</td></tr>
+<tr><td>Pyranometer + <b>shading ring / band</b> (or shadow ball)</td><td><mark>diffuse</mark></td><td>ring blocks the sun's disc all day; correct for the sky it hides</td></tr>
+<tr><td><b>Pyrheliometer</b></td><td><mark>beam (direct normal)</mark></td><td>long collimating tube, narrow view (~5.7°), always pointed at the sun by a tracker</td></tr>
+<tr><td><b>Sunshine recorder</b> (Campbell–Stokes)</td><td><mark>duration</mark> of bright sunshine</td><td>glass sphere focuses sun → burns a trace on a calibrated card</td></tr>
+<tr><td>Albedometer</td><td>reflected (ground) radiation</td><td>two pyranometers: one up, one facing down</td></tr>
+<tr><td>Net radiometer / pyrgeometer</td><td>net all-wave / long-wave (IR) radiation</td><td>used in weather studies</td></tr></table></div>
+
+<h2>4.2 Pyranometer — working</h2>
+<ul><li>Sunlight heats a <b>black receiver</b>; the "hot" junctions of a <b>thermopile</b> touch it, "cold" junctions touch a white surface or the body. ΔT → a small emf ∝ irradiance (Seebeck effect).</li>
+<li>Glass dome: passes 0.3–3 μm (short-wave), keeps off wind and rain, blocks long-wave IR from the sky.</li>
+<li>Types: <b>Eppley</b> (black-and-white segments), <b>Kipp &amp; Zonen</b> (all-black). Cheap <b>silicon-cell (photodiode) pyranometers</b> respond only to 0.4–1.1 μm — fine for PV sites.</li>
+<li>Good pyranometer: cosine response (reading ∝ cos θ), quick response, stable, temperature compensated.</li></ul>
+
+<h2>4.3 Pyrheliometer — working</h2>
+<div class="fig" data-fig="repyrhelio"></div>
+<ul><li>Black detector at the end of a tube with apertures → sees only the sun's disc and a little ring around it.</li>
+<li><b>Ångström compensation pyrheliometer</b>: two identical strips — one in sun, one shaded and electrically heated until both are at the same temperature; heating power = absorbed radiation. It is the <b>primary (absolute) standard</b>.</li>
+<li>Others: Abbot silver-disc pyrheliometer; Eppley normal-incidence pyrheliometer (NIP, thermopile).</li></ul>
+
+<h2>4.4 Sunshine recorder</h2>
+<ul><li><b>Campbell–Stokes</b>: a glass sphere (~10 cm) acts as a lens; when the sun is bright (above ~120 W/m² beam) it burns a line on a card. Length of burnt trace = hours of bright sunshine.</li>
+<li>Cards differ for summer, winter and equinox (the sun's path changes).</li></ul>
+
+<h2>4.5 Estimating radiation (no instrument)</h2>
+<div class="box f"><b class="tag">Formula (Ångström–Prescott)</b><div class="eq">H̄ / H̄<sub>c</sub> = a + b (n̄ / N̄) &nbsp;&nbsp;or with extraterrestrial H̄<sub>0</sub>: H̄/H̄<sub>0</sub> = a + b (n̄/N̄)</div><div class="eq">n̄ = measured sunshine hours, N̄ = maximum possible (day length), a ≈ 0.25, b ≈ 0.5 (site constants)</div></div>
+<p class="rem"><b>Remember:</b> India's radiation data network is run by the <b>IMD</b> (India Meteorological Department) and NIWE (Solar Radiation Resource Assessment stations).</p>
+<p class="trap"><b>× Trap:</b> an <b>anemometer</b> measures wind speed and a <b>wind vane</b> measures wind direction — they are not radiation instruments. A <b>pyrometer</b> measures high temperature, not sunlight.</p>
+
+<!-- ============================== CHAPTER 5 ============================== -->
+<section class="chap" data-head="5 · Solar Thermal at a Glance">
+  <div class="cn">5</div><h1>Solar Thermal at a Glance</h1>
+  <p class="lead">Before PV, the simplest use of sunlight is heat. Know the collector types, the concentration ratio, the solar pond and how solar thermal power plants work — options in PV questions often mix these in.</p>
+  <div class="fig" data-fig="refpc"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Flat-plate collector</li><li>Evacuated tube collector</li><li>Concentrators and concentration ratio</li><li>Solar thermal power plants</li><li>Solar pond</li><li>Other uses</li></ol></div>
+  <p class="wt">★ Often asked: parts of a flat-plate collector, selective coating (high α, low ε), greenhouse effect of glass, parabolic trough / dish / tower, concentration ratio, solar pond lower convective zone.</p>
+</section>
+
+<h2>5.1 Flat-plate collector (FPC)</h2>
+<ul><li>Parts: <b>glazing</b> (toughened glass, 1–2 sheets) → <b>absorber plate</b> (copper/aluminium, black) with <b>riser tubes</b> → <b>insulation</b> (glass wool) → casing.</li>
+<li>Glass passes short-wave sunlight but stops the long-wave IR from the hot plate → <b>greenhouse effect</b>.</li>
+<li><b>Selective coating</b> (black chrome, black nickel): <mark>high absorptivity α (~0.95)</mark> for sunlight, <mark>low emissivity ε (~0.1)</mark> for IR → less radiation loss.</li>
+<li>Uses both beam and diffuse; no tracking; temperature up to ~<mark class="p">80–100 °C</mark> — water heaters, drying.</li>
+<li><b>Thermosyphon</b> water heater: hot water rises to the tank by natural circulation (tank above collector) — no pump.</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Useful heat: Q<sub>u</sub> = A<sub>c</sub>F<sub>R</sub>[S − U<sub>L</sub>(T<sub>i</sub> − T<sub>a</sub>)] &nbsp;·&nbsp; efficiency η = Q<sub>u</sub> / (A<sub>c</sub> I<sub>T</sub>)</div><div class="eq">Q = ṁ c<sub>p</sub> (T<sub>out</sub> − T<sub>in</sub>)</div></div>
+<p class="rem"><b>Remember:</b> collector efficiency falls as the plate gets hotter (more loss to the surroundings).</p>
+
+<h2>5.2 Evacuated tube collector (ETC)</h2>
+<ul><li>Absorber inside a glass tube with <b>vacuum</b> → no convection or conduction loss. Works on cloudy and cold days; 100–150 °C. Common in Indian rooftop water heaters.</li></ul>
+
+<h2>5.3 Concentrating collectors</h2>
+<div class="fig" data-fig="reconc"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Concentration ratio C = aperture area / absorber (receiver) area</div><div class="eq">Max: 2-D (trough) C<sub>max</sub> = 1/sin θ<sub>s</sub> ≈ <b>215</b>; 3-D (dish) C<sub>max</sub> = 1/sin²θ<sub>s</sub> ≈ <b>46 000</b> (θ<sub>s</sub> = 0.267°, half-angle of sun)</div></div>
+<table class="keep t"><tr><th>Type</th><th>Focus</th><th>C</th><th>Temperature</th></tr>
+<tr><td>Parabolic trough (line focus)</td><td>line — tube with oil</td><td>10–80</td><td>300–400 °C</td></tr>
+<tr><td>Linear Fresnel</td><td>line — flat mirror strips</td><td>10–40</td><td>250–350 °C</td></tr>
+<tr><td>Parabolic dish (+ Stirling engine)</td><td>point</td><td>500–2000</td><td>up to 750–1000 °C+</td></tr>
+<tr><td>Central receiver / power tower (heliostats)</td><td>point on a tower</td><td>300–1500</td><td>500–1000 °C (molten salt)</td></tr></table>
+<p class="trap"><b>× Trap:</b> concentrators use <b>only beam</b> radiation and must <b>track</b> the sun. Diffuse light cannot be focused.</p>
+
+<h2>5.4 Solar thermal power and the solar pond</h2>
+<ul><li>CSP plant: concentrator → heats oil / molten salt → steam generator → turbine → alternator (Rankine cycle). <b>Molten salt storage</b> lets it run after sunset — an edge over PV.</li>
+<li><b>Solar pond</b>: salt-gradient pond, 1–2 m deep. Three layers: <b>upper convective zone</b> (fresh, cool), <b>non-convective (gradient) zone</b> (acts as insulation — dense salty water can't rise), <b>lower convective (storage) zone</b> (saturated brine, 70–90 °C). Heat drawn from the bottom runs a low-temperature (organic Rankine) engine. Efficiency very low (~1–2 % electric).</li>
+<li>Other uses: solar cooker (box type ~100–140 °C), dryer, still (distillation), space heating, refrigeration (absorption).</li></ul>
+
+<!-- ============================== CHAPTER 6 ============================== -->
+<section class="chap" data-head="6 · The Solar (PV) Cell — Principle">
+  <div class="cn">6</div><h1>The Solar (PV) Cell — Principle</h1>
+  <p class="lead">A solar cell is a large p-n junction diode that light turns into a current source. Master the equivalent circuit and the I–V curve: V<sub>oc</sub>, I<sub>sc</sub>, maximum power point, fill factor and efficiency — the favourite numericals.</p>
+  <div class="fig" data-fig="repn"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Photovoltaic effect</li><li>Band gap and cut-off wavelength</li><li>Why efficiency is limited</li><li>Equivalent circuit and equation</li><li>I–V and P–V curves</li><li>V<sub>oc</sub>, I<sub>sc</sub>, FF, η</li><li>Effect of irradiance</li><li>Effect of temperature</li><li>STC and NOCT</li></ol></div>
+  <p class="wt">★ Often asked: photovoltaic effect, photon energy ≥ band gap, Si E<sub>g</sub> = 1.12 eV, V<sub>oc</sub> ≈ 0.6 V, ideal R<sub>s</sub> = 0 and R<sub>sh</sub> = ∞, FF = V<sub>m</sub>I<sub>m</sub>/V<sub>oc</sub>I<sub>sc</sub>, η = P<sub>m</sub>/(GA), I<sub>sc</sub> ∝ G, temperature ↑ → V<sub>oc</sub> ↓, STC 1000 W/m², 25 °C, AM1.5.</p>
+</section>
+
+<h2>6.1 How light makes electricity</h2>
+<div class="box der"><b class="tag">Photovoltaic effect — 4 steps</b><ol><li>A photon with energy <b>hν ≥ E<sub>g</sub></b> is absorbed in the semiconductor and creates an <b>electron–hole pair</b>.</li><li>Carriers made within a diffusion length of the junction reach the <b>depletion region</b>.</li><li>The <b>built-in electric field</b> sweeps electrons to the n-side and holes to the p-side.</li><li>Charges pile up → voltage across the cell (V<sub>oc</sub>); with a load connected a current flows (light-generated current I<sub>L</sub>).</li></ol><div class="res">Light → electricity directly, no moving parts, no heat engine. Output is <b>DC</b>.</div></div>
+<ul><li>Structure: thin heavily-doped <b>n⁺ emitter</b> (front, ~0.3 μm) on a thick <b>p-type base</b>; metal grid fingers on top, full metal at back; <b>anti-reflection coating</b> (SiN<sub>x</sub>, blue) and <b>surface texturing</b> to trap light.</li>
+<li>Under light, the cell works in the <b>fourth quadrant</b> of the diode I–V curve — it <b>delivers</b> power.</li></ul>
+
+<h2>6.2 Band gap, cut-off and limits</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Photon energy E = hν = hc/λ &nbsp;·&nbsp; <b>E (eV) = 1.24/λ (μm)</b></div><div class="eq">Cut-off wavelength λ<sub>c</sub> = 1.24/E<sub>g</sub> μm &nbsp;→ Si: 1.24/1.12 ≈ <b>1.1 μm</b></div></div>
+<table class="keep t"><tr><th>Material</th><th>E<sub>g</sub> (eV)</th><th>Note</th></tr>
+<tr><td>Ge</td><td>0.67</td><td>too small (low V<sub>oc</sub>)</td></tr>
+<tr><td><b>Si (crystalline)</b></td><td><mark class="p">1.12</mark></td><td>most used (&gt; 90 % of market)</td></tr>
+<tr><td>GaAs</td><td>1.42</td><td>near ideal; space cells</td></tr>
+<tr><td>CdTe</td><td>1.45–1.5</td><td>thin film</td></tr>
+<tr><td>CIGS</td><td>1.0–1.7</td><td>thin film, tunable</td></tr>
+<tr><td>a-Si:H</td><td>1.7–1.8</td><td>thin film, calculators</td></tr></table>
+<ul><li>Losses that cap efficiency: photons with E &lt; E<sub>g</sub> pass through (not absorbed); photon energy above E<sub>g</sub> is lost as <b>heat</b> (thermalisation); reflection; recombination; contact shading; series resistance.</li>
+<li><b>Shockley–Queisser limit</b> for a single junction ≈ <mark class="p">33 %</mark> (best gap ≈ 1.3–1.4 eV); for Si ≈ 29–30 %. Multi-junction cells beat it.</li></ul>
+
+<h2>6.3 Equivalent circuit</h2>
+<div class="fig" data-fig="reeqckt"></div>
+<div class="box f"><b class="tag">Formula (single-diode model)</b><div class="eq">I = I<sub>L</sub> − I<sub>0</sub>[ e<sup>q(V + IR<sub>s</sub>)/(nkT)</sup> − 1 ] − (V + IR<sub>s</sub>)/R<sub>sh</sub></div><div class="eq">Ideal cell (R<sub>s</sub> = 0, R<sub>sh</sub> = ∞): I = I<sub>L</sub> − I<sub>0</sub>(e<sup>V/(nV<sub>T</sub>)</sup> − 1), V<sub>T</sub> = kT/q ≈ 25.9 mV at 300 K</div></div>
+<table class="keep t"><tr><th>Element</th><th>Represents</th><th>Ideal</th><th>Bad value does</th></tr>
+<tr><td>I<sub>L</sub> (current source)</td><td>light-generated current ∝ irradiance</td><td>—</td><td>—</td></tr>
+<tr><td>Diode, I<sub>0</sub></td><td>p-n junction; I<sub>0</sub> = reverse saturation current</td><td>small I<sub>0</sub></td><td>large I<sub>0</sub> → low V<sub>oc</sub></td></tr>
+<tr><td><b>R<sub>s</sub></b> (series)</td><td>bulk, contacts, fingers</td><td><mark>0</mark></td><td>flattens curve near V<sub>oc</sub>, lowers FF</td></tr>
+<tr><td><b>R<sub>sh</sub></b> (shunt)</td><td>leakage paths, crystal defects</td><td><mark>∞</mark></td><td>tilts curve near I<sub>sc</sub>, lowers FF</td></tr></table>
+
+<h2>6.4 I–V and P–V curves</h2>
+<div class="fig" data-fig="reiv"></div>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Short-circuit current: I<sub>sc</sub> ≈ I<sub>L</sub> (V = 0) &nbsp;·&nbsp; Open-circuit voltage: <b>V<sub>oc</sub> = (nkT/q) ln(I<sub>L</sub>/I<sub>0</sub> + 1)</b></div><div class="eq"><b>Fill factor FF = V<sub>m</sub>I<sub>m</sub> / (V<sub>oc</sub>I<sub>sc</sub>)</b> &nbsp;·&nbsp; P<sub>max</sub> = FF · V<sub>oc</sub> · I<sub>sc</sub></div><div class="eq"><b>Efficiency η = P<sub>max</sub> / (G × A)</b> = FF V<sub>oc</sub> I<sub>sc</sub> / (G A)</div></div>
+<ul><li>Maximum power point (MPP) is the "<b>knee</b>" of the I–V curve; on the P–V curve it is the peak where <b>dP/dV = 0</b>.</li>
+<li>Typical Si cell: V<sub>oc</sub> ≈ <mark class="p">0.6 V</mark>, V<sub>m</sub> ≈ 0.5 V, current density ≈ 35–40 mA/cm², FF ≈ <mark class="p">0.70–0.85</mark>. A 156 mm cell gives ~9–10 A.</li>
+<li>FF is the "squareness" of the curve = area of the inner (MPP) rectangle ÷ outer rectangle V<sub>oc</sub> × I<sub>sc</sub>. FF is always &lt; 1.</li></ul>
+
+<h2>6.5 Effect of irradiance and temperature</h2>
+<div class="fig" data-fig="regt"></div>
+<div class="box star"><b class="tag">★ Learn the directions</b><table class="keep t"><tr><th>Change</th><th>I<sub>sc</sub></th><th>V<sub>oc</sub></th><th>P<sub>max</sub></th></tr>
+<tr><td>Irradiance G ↑</td><td>↑ <b>in proportion</b> (I<sub>sc</sub> ∝ G)</td><td>↑ slightly (∝ ln G)</td><td>↑ almost ∝ G</td></tr>
+<tr><td>Temperature T ↑</td><td>↑ very slightly (+0.05 %/°C)</td><td>↓ <b>appreciably</b> (≈ −2.2 mV/°C per Si cell, −0.3 %/°C)</td><td>↓ (≈ <mark class="p">−0.4 to −0.5 %/°C</mark>)</td></tr></table></div>
+<p class="tip"><b>Exam tip:</b> I<sub>sc</sub> at a new irradiance = I<sub>sc,STC</sub> × G/1000. So 8 A at 1000 W/m² → 4.8 A at 600 W/m². Panels give <b>more</b> power on a cold sunny day.</p>
+
+<h2>6.6 Rating conditions</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>STC</b> (standard test conditions): G = <b>1000 W/m²</b>, cell temperature <b>25 °C</b>, spectrum <b>AM 1.5</b> → rated "W<sub>p</sub>" (watt-peak)</div><div class="eq"><b>NOCT</b>: G = 800 W/m², ambient 20 °C, wind 1 m/s, open back → cell temp ≈ 45 ± 3 °C</div><div class="eq">Cell temperature: T<sub>c</sub> = T<sub>a</sub> + (NOCT − 20)/800 × G</div><div class="eq">Power at T<sub>c</sub>: P = P<sub>STC</sub> (G/1000)[1 + γ(T<sub>c</sub> − 25)], γ ≈ −0.004 /°C</div></div>
+<p class="trap"><b>× Trap:</b> STC uses <b>cell</b> temperature 25 °C, not air temperature. In real Indian summer cells run at 55–65 °C, so a "250 W<sub>p</sub>" panel often gives about 200 W.</p>
+
+<!-- ============================== CHAPTER 7 ============================== -->
+<section class="chap" data-head="7 · Types of PV Cells, Modules &amp; Arrays">
+  <div class="cn">7</div><h1>Types of PV Cells, Modules &amp; Arrays</h1>
+  <p class="lead">Know the generations of solar cells with their efficiency ranking, how cells build up into modules and arrays, and why bypass and blocking diodes are fitted. Shading questions come from here.</p>
+  <div class="fig" data-fig="recma"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Generations of PV technology</li><li>Mono, poly, thin film — comparison</li><li>Advanced cells</li><li>Cell → module → array</li><li>Series and parallel connection</li><li>Mismatch, shading, hot spots</li><li>Bypass and blocking diodes</li><li>Module data sheet</li></ol></div>
+  <p class="wt">★ Often asked: highest commercial efficiency = monocrystalline, thin-film materials (CdTe, CIGS, a-Si), cell → module → array, 36 cells × 0.6 V = 21.6 V, bypass diode prevents hot spots, blocking diode stops reverse current at night.</p>
+</section>
+
+<h2>7.1 Generations and types</h2>
+<table class="keep t"><tr><th>Type</th><th>How made</th><th>Module η</th><th>Notes</th></tr>
+<tr><td><b>Monocrystalline Si</b> (1st gen)</td><td>single crystal ingot by <b>Czochralski</b> process, sliced into wafers; uniform dark black, rounded corners</td><td><mark class="p">19–23 %</mark></td><td><b>highest commercial η</b>; costlier; PERC, TOPCon, HJT variants</td></tr>
+<tr><td><b>Polycrystalline (multi) Si</b></td><td>molten Si cast in blocks; blue "flake" look, square cells</td><td>15–18 %</td><td>cheaper, slightly lower η; grain boundaries</td></tr>
+<tr><td><b>Amorphous Si (a-Si:H)</b> (2nd gen, thin film)</td><td>deposited by PECVD on glass/steel, ~1 μm</td><td>6–9 %</td><td>cheap, flexible, good in diffuse light; <b>Staebler–Wronski</b> light-induced degradation</td></tr>
+<tr><td><b>CdTe</b> (thin film)</td><td>vapour deposition on glass</td><td>16–19 %</td><td>lowest cost per W<sub>p</sub>; cadmium is toxic</td></tr>
+<tr><td><b>CIGS / CIS</b> (thin film)</td><td>Cu-In-Ga-Se co-evaporation / sputtering</td><td>14–18 %</td><td>flexible; indium scarce</td></tr>
+<tr><td><b>GaAs / multi-junction</b> (3rd gen)</td><td>stacked junctions (e.g. InGaP/GaAs/Ge) — each takes part of the spectrum</td><td><mark class="p">30–40 %+</mark> (lab ≈ 47 %)</td><td>very costly; space satellites, concentrator PV</td></tr>
+<tr><td>Emerging</td><td>perovskite, dye-sensitised (Grätzel), organic, quantum-dot</td><td>lab 10–26 %</td><td>cheap processes; stability issues</td></tr></table>
+<p class="rem"><b>Remember:</b> ranking of efficiency: multi-junction &gt; mono-Si &gt; poly-Si ≈ CdTe ≈ CIGS &gt; a-Si. Thin film = less material, lower η, better temperature behaviour.</p>
+<ul><li><b>Bifacial</b> modules collect light on both sides (+5–20 % from ground reflection). <b>Half-cut</b> cells cut I²R loss and shading loss.</li></ul>
+
+<h2>7.2 Cell → module → panel → array</h2>
+<ul><li><b>Cell</b>: basic unit, ~0.5–0.6 V. <b>Module</b>: cells in series (and sometimes parallel), sealed between glass and backsheet with EVA, aluminium frame, junction box. <b>Panel</b>: modules mounted together. <b>Array</b>: whole set of panels/strings for one system.</li>
+<li>Common modules: <b>36 cells</b> (nominal "12 V" — V<sub>oc</sub> ≈ 21–22 V, V<sub>m</sub> ≈ 17–18 V, right to charge a 12 V battery), 60 cells, 72 cells (V<sub>oc</sub> ≈ 45 V), now 120/144 half-cells.</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Series (N<sub>s</sub> cells/modules): <b>V adds</b>, I same &nbsp;·&nbsp; Parallel (N<sub>p</sub> strings): <b>I adds</b>, V same</div><div class="eq">Array: V<sub>oc</sub> = N<sub>s</sub>V<sub>oc,cell</sub>, I<sub>sc</sub> = N<sub>p</sub>I<sub>sc,cell</sub>, P = N<sub>s</sub>N<sub>p</sub>P<sub>cell</sub></div></div>
+
+<h2>7.3 Shading, mismatch and diodes</h2>
+<div class="fig" data-fig="rebypass"></div>
+<ul><li>In a series string the <b>weakest (shaded) cell limits the current</b>. The other cells force current through it → it gets <b>reverse-biased</b>, dissipates power and heats up → <b>hot spot</b> (can crack glass, burn backsheet).</li>
+<li><b>Bypass diode</b>: connected in <b>antiparallel</b> across a group of cells (usually 3 diodes per module, one per 18–24 cells) inside the junction box. When the group is shaded it conducts and carries the string current around it. Prevents hot spots; the P–V curve then shows <b>multiple peaks</b>.</li>
+<li><b>Blocking diode</b>: in <b>series</b> with each string (or between PV and battery). Prevents reverse current from the battery into the panel at <b>night</b>, and from healthy strings into a shaded/faulty parallel string. (Modern charge controllers do this electronically; fuses also protect strings.)</li></ul>
+<div class="box star"><b class="tag">★ Don't mix them up</b><b>Bypass</b> → across cells, parallel, against <mark>shading / hot spot</mark>. <b>Blocking</b> → in series with string, against <mark>reverse current at night</mark>.</div>
+
+<h2>7.4 Reading a module data sheet</h2>
+<p>P<sub>max</sub> (W<sub>p</sub>), V<sub>mp</sub>, I<sub>mp</sub>, V<sub>oc</sub>, I<sub>sc</sub> at STC; module efficiency; temperature coefficients of P<sub>max</sub>, V<sub>oc</sub>, I<sub>sc</sub>; NOCT; maximum system voltage (1000/1500 V); power tolerance (0/+5 W); warranty (~25 years, ≥ 80 % power); degradation ≈ 0.5–0.7 %/year. Standards: IEC 61215, IEC 61730; BIS (IS 14286).</p>
+
+<!-- ============================== CHAPTER 8 ============================== -->
+<section class="chap" data-head="8 · PV Systems — Stand-alone, Grid-tied &amp; Sizing">
+  <div class="cn">8</div><h1>PV Systems — Stand-alone, Grid-tied &amp; Sizing</h1>
+  <p class="lead">Panels alone don't run a house. Learn the blocks of stand-alone, grid-connected and hybrid systems, the job of each block, and the quick sizing formulas used in energy numericals.</p>
+  <div class="fig" data-fig="restand"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Stand-alone system</li><li>Grid-connected system</li><li>Hybrid system</li><li>Charge controllers</li><li>Inverters — types and functions</li><li>Anti-islanding and grid codes</li><li>Energy and sizing formulas</li><li>Performance ratio, CUF</li><li>Applications</li></ol></div>
+  <p class="wt">★ Often asked: energy = P<sub>rated</sub> × peak sun hours, stand-alone needs battery + charge controller, grid-tied needs anti-islanding, net metering, CUF, MPPT vs PWM controller, string vs central vs micro-inverter.</p>
+</section>
+
+<h2>8.1 Three system types</h2>
+<table class="keep t"><tr><th>System</th><th>Blocks</th><th>Used for</th></tr>
+<tr><td><b>Stand-alone (off-grid)</b></td><td>PV array → <b>charge controller</b> → <b>battery</b> → DC loads / inverter → AC loads</td><td>remote homes, street lights, telecom towers, solar pumps (direct, no battery)</td></tr>
+<tr><td><b>Grid-connected (on-grid)</b></td><td>PV array → <b>grid-tie inverter</b> (with MPPT) → <b>net / bi-directional meter</b> → grid; no battery</td><td>rooftops, solar parks; cheapest per kWh</td></tr>
+<tr><td><b>Hybrid</b></td><td>PV + battery + grid and/or diesel / wind; hybrid inverter manages all</td><td>back-up during outages, microgrids</td></tr></table>
+<div class="fig" data-fig="regrid"></div>
+
+<h2>8.2 Charge controller</h2>
+<ul><li>Jobs: stop <b>over-charging</b> (cut at ~14.4 V for a 12 V lead-acid), stop <b>deep discharge</b> (low-voltage disconnect ~11.5 V), block night reverse current, temperature compensation.</li>
+<li><b>PWM controller</b>: simple switch; pulls the panel down to battery voltage → wastes the extra voltage; cheap; for small systems.</li>
+<li><b>MPPT controller</b>: DC-DC converter that holds the panel at V<sub>mp</sub> and converts the extra voltage into extra current → <mark class="p">10–30 %</mark> more energy, allows high-voltage strings.</li></ul>
+
+<h2>8.3 Inverters</h2>
+<table class="keep t"><tr><th>Type</th><th>Where</th><th>Merit / demerit</th></tr>
+<tr><td><b>Central</b></td><td>one big unit for the whole plant (100 kW–MW)</td><td>cheap per W; one MPPT for all → mismatch loss; single point of failure</td></tr>
+<tr><td><b>String</b></td><td>one per string or few strings</td><td>several MPPTs; common in rooftops and plants</td></tr>
+<tr><td><b>Micro-inverter</b></td><td>one per module</td><td>MPPT per module, best under shading, safe low DC; costly</td></tr>
+<tr><td>Power optimiser</td><td>DC-DC at each module + string inverter</td><td>middle path</td></tr></table>
+<ul><li>Grid-tie inverter jobs: MPPT, DC→AC, <b>synchronise</b> with grid (PLL), pure sine with low THD (&lt; 5 %), power factor control, <b>anti-islanding</b>, monitoring.</li>
+<li>Off-grid inverter: square / modified sine (cheap) or pure sine wave; makes its own voltage and frequency.</li>
+<li>Efficiency of modern inverters ≈ <mark class="p">95–98 %</mark>.</li></ul>
+<div class="box star"><b class="tag">★ Islanding</b>If the grid trips but the PV inverter keeps feeding the local feeder, that section becomes an "<b>island</b>" — dangerous for line-men and equipment. A grid-tie inverter must detect loss of grid (voltage / frequency out of window, ROCOF, phase jump, active frequency drift) and <b>disconnect within ~2 s</b> → <mark>anti-islanding protection</mark>.</div>
+<ul><li><b>Net metering</b>: one bi-directional meter; bill on (import − export). <b>Gross metering</b>: all generation sold at a fixed tariff, consumption billed separately.</li></ul>
+
+<h2>8.4 Energy and sizing formulas</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>Daily energy = P<sub>rated</sub> (kW<sub>p</sub>) × peak sun hours × derating</b> (derating ≈ 0.75–0.8)</div><div class="eq">Array size (kW<sub>p</sub>) = daily load (kWh) / (PSH × system efficiency)</div><div class="eq">Number of modules = array W<sub>p</sub> / module W<sub>p</sub> &nbsp;·&nbsp; N<sub>s</sub> = system voltage / module V<sub>mp</sub></div><div class="eq">Battery Ah = daily load (Wh) × days of autonomy / (V<sub>battery</sub> × DOD × η<sub>battery</sub>)</div><div class="eq">Inverter rating ≥ total connected AC load (×1.25 margin; consider surge of motors)</div></div>
+<div class="box f"><b class="tag">Formula — plant performance</b><div class="eq"><b>CUF</b> (capacity utilisation factor) = annual energy (kWh) / (rated kW × 8760)</div><div class="eq">Performance ratio PR = actual yield / ideal yield (from irradiance) ≈ 0.75–0.85</div><div class="eq">Specific yield = kWh per kW<sub>p</sub> per year (India ≈ 1400–1600)</div></div>
+<p class="tip"><b>Exam tip:</b> 1 kW<sub>p</sub> in India ≈ <mark class="p">4–5 kWh/day</mark> ≈ 1500 kWh/year. Rooftop needs about <mark class="p">10 m²</mark> per kW<sub>p</sub>; ground plant ~1.6–2 ha (4–5 acres) per MW.</p>
+
+<h2>8.5 Applications and problems</h2>
+<ul><li>Uses: rooftops, solar parks, water pumping (PM-KUSUM), street lights, telecom, rail coaches, satellites, canal-top and floating solar, agrivoltaics.</li>
+<li>Grid issues: intermittency (cloud passage ramps), duck curve, voltage rise on LV feeders, reverse power flow, harmonics, no inertia → need forecasting, storage, smart inverters (Volt/VAR), and LVRT (low-voltage ride-through).</li>
+<li>Maintenance: cleaning dust (soiling loss 5–25 %), checking connections, hot-spot thermography.</li></ul>
+
+<!-- ============================== CHAPTER 9 ============================== -->
+<section class="chap" data-head="9 · Maximum Power Point Tracking (MPPT)">
+  <div class="cn">9</div><h1>Maximum Power Point Tracking (MPPT)</h1>
+  <p class="lead">The MPP moves with sunlight and temperature, but a load sits wherever its own line cuts the I–V curve. An MPPT is a DC-DC converter whose duty cycle is adjusted so the panel always "sees" its optimum resistance.</p>
+  <div class="fig" data-fig="reloadline"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Why MPPT is needed</li><li>Impedance matching with a converter</li><li>Converter input resistance</li><li>Perturb &amp; Observe</li><li>Incremental conductance</li><li>Fractional V<sub>oc</sub> and I<sub>sc</sub></li><li>Other methods</li><li>Partial shading and global MPP</li><li>Comparison table</li></ol></div>
+  <p class="wt">★ Often asked: MPPT is a DC-DC converter with controlled duty cycle, P&amp;O rule (power up → keep going), IncCond condition dI/dV = −I/V, left of MPP increase V, V<sub>mp</sub> ≈ 0.76 V<sub>oc</sub>, partial shading → many peaks.</p>
+</section>
+
+<h2>9.1 Why MPPT?</h2>
+<ul><li>Operating point = where the <b>load line</b> (slope 1/R) cuts the I–V curve. For only one R does it hit the MPP: <b>R<sub>opt</sub> = V<sub>mp</sub>/I<sub>mp</sub></b>.</li>
+<li>G and T keep changing → R<sub>opt</sub> keeps changing. A battery fixes V; a resistor fixes R — both miss the MPP most of the time.</li>
+<li>Solution (maximum power transfer): put a <b>DC-DC converter</b> between PV and load and change its <b>duty cycle D</b> so that the input resistance seen by the panel equals R<sub>opt</sub>.</li></ul>
+<div class="box f"><b class="tag">Formula — input resistance seen by the PV (CCM, lossless)</b><div class="eq">Buck: R<sub>in</sub> = R<sub>L</sub> / D² &nbsp;(only R<sub>in</sub> ≥ R<sub>L</sub>)</div><div class="eq">Boost: R<sub>in</sub> = R<sub>L</sub>(1 − D)² &nbsp;(only R<sub>in</sub> ≤ R<sub>L</sub>)</div><div class="eq">Buck-boost / Ćuk / SEPIC: R<sub>in</sub> = R<sub>L</sub>(1 − D)²/D² &nbsp;(any value — tracks everywhere)</div></div>
+<p class="rem"><b>Remember:</b> increasing D in a <b>boost</b> converter lowers R<sub>in</sub> → pulls the panel <b>voltage down</b>. Grid-tie systems usually use a boost stage then the inverter.</p>
+
+<h2>9.2 Perturb and Observe (P&amp;O) / hill climbing</h2>
+<div class="fig" data-fig="repo"></div>
+<div class="box der"><b class="tag">P&amp;O rule</b><ol><li>Measure V and I → P = VI.</li><li>Perturb the voltage (or duty) by a small step ΔV.</li><li>If <b>P increased</b> → next step in the <mark class="g">same direction</mark>.</li><li>If <b>P decreased</b> → <mark class="g">reverse</mark> the direction.</li></ol><div class="res">Climbs the P–V hill; settles by oscillating around the MPP.</div></div>
+<ul><li>Merits: simplest, cheap, needs no panel data. Demerits: <b>steady oscillation</b> about MPP (lost power), can move the wrong way under <b>rapidly changing irradiance</b>, trapped at a local peak under shading. Big step = fast but more ripple; small step = slow but accurate (→ variable-step P&amp;O).</li>
+<li>"Hill climbing" = same idea but perturbs the duty cycle directly.</li></ul>
+
+<h2>9.3 Incremental conductance (IncCond)</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">P = VI → dP/dV = I + V dI/dV &nbsp;·&nbsp; at MPP dP/dV = 0 → <b>dI/dV = −I/V</b></div><div class="eq">Left of MPP: dI/dV &gt; −I/V (dP/dV &gt; 0) → <b>increase V</b> &nbsp;·&nbsp; Right of MPP: dI/dV &lt; −I/V (dP/dV &lt; 0) → <b>decrease V</b></div></div>
+<ul><li>Compares <b>incremental conductance</b> (dI/dV) with <b>instantaneous conductance</b> (I/V). Can <b>stop</b> at the MPP (no oscillation in theory) and handles fast-changing irradiance better than P&amp;O. Needs more computation (a microcontroller/DSP).</li></ul>
+<p class="tip"><b>Exam tip:</b> on the P–V curve, if the operating point is on the <b>rising</b> (left) side → raise V; on the <b>falling</b> (right) side → lower V.</p>
+
+<h2>9.4 Fractional methods (quick and approximate)</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Fractional open-circuit voltage: <b>V<sub>mp</sub> ≈ k<sub>1</sub> V<sub>oc</sub></b>, k<sub>1</sub> ≈ <mark class="p">0.71–0.80</mark> (≈ 0.76 for c-Si)</div><div class="eq">Fractional short-circuit current: <b>I<sub>mp</sub> ≈ k<sub>2</sub> I<sub>sc</sub></b>, k<sub>2</sub> ≈ <mark class="p">0.78–0.92</mark></div></div>
+<ul><li>Panel is briefly opened (or shorted) to measure V<sub>oc</sub> (or I<sub>sc</sub>) → power is lost during the measurement; never exactly at MPP. Very cheap; often uses a small pilot cell.</li></ul>
+
+<h2>9.5 Other methods and partial shading</h2>
+<ul><li>Constant voltage (fixed V reference), ripple-correlation control, look-up table, fuzzy logic, neural network, <b>particle swarm optimisation</b> (PSO) and other "global" searches.</li>
+<li>Under <b>partial shading</b> bypass diodes give <b>several local peaks</b> on the P–V curve. P&amp;O and IncCond may lock on a local peak → use a periodic full-curve scan or PSO to find the <b>global MPP</b>.</li></ul>
+<table class="keep t"><tr><th>Method</th><th>Panel data needed?</th><th>Speed</th><th>Accuracy</th><th>Cost</th></tr>
+<tr><td>P&amp;O / hill climbing</td><td>no</td><td>medium</td><td>oscillates</td><td>low</td></tr>
+<tr><td>Incremental conductance</td><td>no</td><td>medium–fast</td><td>good</td><td>medium</td></tr>
+<tr><td>Fractional V<sub>oc</sub> / I<sub>sc</sub></td><td>yes (k)</td><td>fast</td><td>approximate</td><td>lowest</td></tr>
+<tr><td>Fuzzy / neural / PSO</td><td>training / tuning</td><td>fast</td><td>high; finds global peak</td><td>high</td></tr></table>
+<p class="rem"><b>Remember:</b> wind turbines also have MPPT — they hold the <b>optimum tip-speed ratio</b> (ch 12). The idea is the same: keep the source at its power peak.</p>
+
+<!-- ============================== CHAPTER 10 ============================== -->
+<section class="chap" data-head="10 · Microhydel (Small Hydro) Power">
+  <div class="cn">10</div><h1>Microhydel (Small Hydro) Power</h1>
+  <p class="lead">Small streams with a fall can light a whole village. Learn the size classes, the power formula, the run-of-river layout, which turbine suits which head, and how a micro plant holds its frequency without a governor.</p>
+  <div class="fig" data-fig="rehydro"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Classification by size</li><li>Power formula</li><li>Layout and components</li><li>Classification by head</li><li>Turbine choice and specific speed</li><li>Generators for micro plants</li><li>Electronic load controller</li><li>Merits and limits</li></ol></div>
+  <p class="wt">★ Often asked: micro ≤ 100 kW, mini up to 2 MW, small hydro ≤ 25 MW, P = 9.81 QHη kW, cross-flow (Banki) turbine, self-excited induction generator with capacitors, electronic load controller with dump load.</p>
+</section>
+
+<h2>10.1 Size classes (India / MNRE)</h2>
+<table class="keep t"><tr><th>Class</th><th>Capacity</th></tr>
+<tr><td>Pico hydel</td><td>up to ~5 kW</td></tr>
+<tr><td><b>Micro hydel</b></td><td><mark class="p">up to 100 kW</mark></td></tr>
+<tr><td><b>Mini hydel</b></td><td><mark class="p">101 kW – 2 MW</mark></td></tr>
+<tr><td><b>Small hydro</b></td><td><mark class="p">up to 25 MW</mark> (counted as renewable, handled by MNRE)</td></tr>
+<tr><td>Large hydro</td><td>&gt; 25 MW (Ministry of Power)</td></tr></table>
+
+<h2>10.2 Power formula</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>P = ρ g Q H η</b> watts &nbsp;→ with ρ = 1000 kg/m³: <b>P = 9.81 Q H η kW</b> (Q in m³/s, H in m)</div><div class="eq">Overall η = η<sub>turbine</sub> × η<sub>generator</sub> × η<sub>penstock/drive</sub> ≈ <mark class="p">0.6–0.8</mark> for micro plants</div><div class="eq">Net head = gross head − friction loss in penstock &nbsp;·&nbsp; Q from Q = A v (velocity–area method)</div><div class="eq">Rough rule: P (kW) ≈ 7 × Q × H (taking η ≈ 0.7)</div></div>
+<p class="tip"><b>Exam tip:</b> to find η: η = P / (9.81 Q H). Check units — litres/s ÷ 1000 = m³/s.</p>
+
+<h2>10.3 Run-of-river layout</h2>
+<ul><li><b>Weir / diversion</b> → <b>intake</b> (with trash rack) → <b>channel</b> (power canal, gentle slope) → <b>desilting (settling) tank</b> → <b>forebay</b> (small tank before penstock, holds water level, stops air entry) → <b>penstock</b> (steep pipe; HDPE, PVC or steel) → <b>powerhouse</b> (turbine + generator + controller) → <b>tailrace</b> back to the stream.</li>
+<li>Mostly <b>run-of-river</b>: no big dam, little storage, so output follows stream flow (season!).</li></ul>
+
+<h2>10.4 Turbine choice</h2>
+<div class="fig" data-fig="returbsel"></div>
+<table class="keep t"><tr><th>Turbine</th><th>Kind</th><th>Head</th><th>Specific speed N<sub>s</sub></th></tr>
+<tr><td><b>Pelton</b> wheel</td><td>impulse (jet on buckets)</td><td>high (&gt; 50 m micro; up to 1000 m+)</td><td>low (≈ 8–30 per jet)</td></tr>
+<tr><td>Turgo</td><td>impulse (jet at angle)</td><td>medium–high</td><td>20–70</td></tr>
+<tr><td><b>Cross-flow (Banki–Michell)</b></td><td>impulse (water crosses drum twice)</td><td>low–medium (5–100 m)</td><td>20–80</td></tr>
+<tr><td><b>Francis</b></td><td>reaction (mixed flow)</td><td>medium (10–300 m)</td><td>50–250</td></tr>
+<tr><td><b>Propeller / Kaplan</b></td><td>reaction (axial; Kaplan = adjustable blades)</td><td>low (2–30 m)</td><td>250–850</td></tr>
+<tr><td>Pump as turbine (PAT)</td><td>reverse-run centrifugal pump</td><td>medium</td><td>cheap for micro</td></tr></table>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Specific speed N<sub>s</sub> = N √P / H<sup>5/4</sup> (N in rpm, P in kW, H in m)</div></div>
+<div class="box star"><b class="tag">★ Cross-flow turbine</b>Popular in micro hydel: <mark>simple construction</mark> (can be made in a local workshop), cheap, and a <mark>flat efficiency curve</mark> — good efficiency even at part flow (by splitting the inlet into sections).</div>
+<p class="rem"><b>Remember:</b> high head → Pelton (impulse, low N<sub>s</sub>); low head + large flow → Kaplan (reaction, high N<sub>s</sub>); Francis in between.</p>
+
+<h2>10.5 Generators and control</h2>
+<ul><li>Grid-connected: <b>synchronous generator</b> (with governor) or <b>induction generator</b> (takes magnetising VAR from the grid, very simple).</li>
+<li>Isolated village plant: <b>self-excited induction generator (SEIG)</b> — a squirrel-cage motor driven above synchronous speed with <b>capacitor bank</b> for excitation. Cheap, rugged, brushless, no synchronising; but poor voltage regulation and needs residual magnetism.</li>
+<li><b>Electronic load controller (ELC)</b>: a mechanical governor is costly for micro plants. Instead the turbine runs at full flow all the time and the ELC (thyristor/IGBT) diverts surplus power to a <b>ballast (dump) load</b> — water or air heater — so that <b>consumer load + dump load = constant</b> → speed and frequency stay constant. For SEIG the same idea is called an IGC (induction generator controller).</li></ul>
+<table class="keep t"><tr><th>Merits</th><th>Limitations</th></tr>
+<tr><td>no fuel, long life (30–50 years), low O&amp;M</td><td>output depends on season (dry-season flow)</td></tr>
+<tr><td>no big reservoir → little displacement, low environmental impact</td><td>site-specific; hilly regions only</td></tr>
+<tr><td>local material and labour; electrifies remote hill villages</td><td>silt, floods, small market for power</td></tr>
+<tr><td>η 60–80 %, predictable, high capacity factor vs solar/wind</td><td>cost per kW high for very small units</td></tr></table>
+
+<!-- ============================== CHAPTER 11 ============================== -->
+<section class="chap" data-head="11 · Wind Energy — Resource &amp; Power">
+  <div class="cn">11</div><h1>Wind Energy — Resource &amp; Power</h1>
+  <p class="lead">Wind power grows with the <b>cube</b> of speed — the single most-asked fact. Add the Betz limit, power coefficient, tip-speed ratio, height law and site selection, and you can answer almost every wind numerical.</p>
+  <div class="fig" data-fig="rebetz"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Origin of wind</li><li>Power in the wind</li><li>Betz limit</li><li>Power coefficient C<sub>p</sub></li><li>Tip-speed ratio</li><li>C<sub>p</sub>–λ curves</li><li>Wind speed vs height</li><li>Wind speed distribution</li><li>Measuring wind</li><li>Site selection</li></ol></div>
+  <p class="wt">★ Often asked: P = ½ρAv³, double speed → 8 × power, double diameter → 4 ×, Betz 16/27 = 59.3 %, λ = ωR/v, practical C<sub>p</sub> 0.35–0.45, anemometer, site with high mean speed (not coal!).</p>
+</section>
+
+<h2>11.1 Where wind comes from</h2>
+<ul><li><b>Uneven heating</b> of the earth's surface by the sun → pressure differences → air moves (only ~1–2 % of solar energy becomes wind). Earth's rotation (Coriolis), land–sea breezes, mountain–valley winds shape it.</li>
+<li>India: strong winds in the <b>south-west monsoon</b> (May–Sept). Best states: Tamil Nadu, Gujarat, Karnataka, Maharashtra, Rajasthan. TN sites: Muppandal, Aralvaimozhi, Palghat gap (Coimbatore), Shencottah gap, Kayathar.</li></ul>
+
+<h2>11.2 Power in the wind</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Mass flow ṁ = ρAv → kinetic power <b>P = ½ ρ A v³</b> watts</div><div class="eq">Power density P/A = ½ ρ v³ (W/m²) &nbsp;·&nbsp; A = πD²/4 (HAWT) &nbsp;·&nbsp; ρ ≈ <b>1.225 kg/m³</b> (sea level, 15 °C)</div><div class="eq">Turbine output: <b>P<sub>T</sub> = ½ ρ A v³ C<sub>p</sub></b> × η<sub>gear</sub> × η<sub>gen</sub></div></div>
+<div class="box star"><b class="tag">★ The scaling rules</b><ul><li>v doubles → P × <mark class="p">8</mark> (v³). v up 10 % → P up ~33 %.</li><li>Rotor <b>diameter</b> doubles → P × <mark class="p">4</mark> (D²). Radius doubles → × 4.</li><li>Air density ↓ with altitude and temperature → P ↓ in proportion (ρ = p/RT).</li></ul></div>
+<p class="trap"><b>× Trap:</b> average power is <b>not</b> ½ρA(v̄)³. Because of the cube, the mean of v³ is larger than (mean v)³ — about <b>1.9 ×</b> for a Rayleigh wind (energy pattern factor).</p>
+
+<h2>11.3 Betz limit</h2>
+<div class="box der"><b class="tag">Betz idea (actuator disc)</b><ol><li>Upstream speed v₁, at rotor v, downstream v₂. Rotor speed v = (v₁ + v₂)/2.</li><li>Power extracted P = ½ρAv(v₁² − v₂²).</li><li>Maximum when <b>v₂ = v₁/3</b> → rotor speed v = 2v₁/3 (axial induction factor a = 1/3).</li></ol><div class="res">C<sub>p,max</sub> = <b>16/27 = 0.593 (59.3 %)</b> — no turbine can capture more than 59.3 % of the wind's power.</div></div>
+<ul><li>If the turbine took all the energy (v₂ = 0) the air would stop and pile up — no flow. If it took none (v₂ = v₁) — no power. Best in between.</li>
+<li>Practical C<sub>p</sub>: modern 3-blade HAWT <mark class="p">0.40–0.50</mark>; overall (with gearbox, generator) ≈ 0.35–0.45.</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Power coefficient C<sub>p</sub> = P<sub>rotor</sub> / (½ρAv³) &nbsp;·&nbsp; Thrust on rotor F = ½ρAv² C<sub>T</sub></div><div class="eq">Torque coefficient C<sub>Q</sub> = C<sub>p</sub> / λ &nbsp;·&nbsp; Torque T = P/ω</div></div>
+
+<h2>11.4 Tip-speed ratio and C<sub>p</sub>–λ curves</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>λ = blade-tip speed / wind speed = ωR / v = πDN / (60 v)</b> (N in rpm)</div></div>
+<div class="fig" data-fig="recplambda"></div>
+<table class="keep t"><tr><th>Rotor</th><th>Best λ</th><th>C<sub>p,max</sub></th><th>Torque / use</th></tr>
+<tr><td>Savonius (drag)</td><td>≈ 1</td><td>0.15–0.2</td><td>high starting torque; small pumps, ventilators</td></tr>
+<tr><td>American multi-blade (farm)</td><td>1–2</td><td>≈ 0.3</td><td><b>high starting torque, low λ</b>; water pumping</td></tr>
+<tr><td>Darrieus (lift, VAWT)</td><td>5–6</td><td>0.30–0.40</td><td>not self-starting</td></tr>
+<tr><td><b>3-blade HAWT</b></td><td><mark class="p">6–8</mark></td><td>0.45–0.50</td><td>electricity — standard design</td></tr>
+<tr><td>2-blade / 1-blade</td><td>8–15</td><td>0.40–0.47</td><td>faster, noisier</td></tr></table>
+<p class="rem"><b>Remember:</b> <b>more blades → lower λ, higher starting torque</b> (good for pumps). <b>Fewer blades → higher λ, faster, better for generators</b>. Solidity = blade area ÷ swept area — high solidity = slow rotor.</p>
+
+<h2>11.5 Wind speed vs height (wind shear)</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Power law: <b>v₂/v₁ = (h₂/h₁)<sup>α</sup></b>, α ≈ <mark class="p">1/7 (0.14)</mark> for open land (higher for towns/forest)</div><div class="eq">So power ∝ h<sup>3α</sup> ≈ h<sup>0.43</sup> &nbsp;·&nbsp; Log law: v ∝ ln(h/z₀), z₀ = roughness length</div></div>
+<p class="tip"><b>Exam tip:</b> that is why towers are tall (80–140 m hub height) — wind is faster and smoother higher up, away from ground friction and turbulence.</p>
+
+<h2>11.6 Wind speed distribution</h2>
+<div class="fig" data-fig="reweibull"></div>
+<ul><li><b>Weibull</b> distribution with shape factor <b>k</b> and scale factor <b>c</b> (m/s) describes hourly wind speeds. <b>Rayleigh</b> = Weibull with <b>k = 2</b> (needs only the mean speed).</li>
+<li>Most frequent speed &lt; mean speed &lt; speed carrying most energy.</li>
+<li><b>Wind rose</b>: polar chart of how often wind blows from each direction — used to lay out the farm.</li></ul>
+
+<h2>11.7 Measuring wind</h2>
+<ul><li><b>Anemometer</b> → speed: <b>cup</b> (most common, 3 cups), propeller, <b>sonic</b> (ultrasonic, no moving parts), hot-wire, LiDAR/SoDAR (remote, laser/sound). <b>Wind vane</b> → direction.</li>
+<li>Measured on a met mast at hub height for at least one year before building a farm.</li></ul>
+
+<h2>11.8 Site selection</h2>
+<table class="keep t"><tr><th>Look for</th><th>Avoid</th></tr>
+<tr><td>high annual mean wind speed (&gt; 6–7 m/s at hub)</td><td>obstacles: buildings, trees (turbulence)</td></tr>
+<tr><td>open plains, hill tops, mountain passes / gaps, coasts, offshore</td><td>bird migration routes, airports, radar</td></tr>
+<tr><td>firm ground for foundations; road access for long blades</td><td>houses too close (noise, shadow flicker)</td></tr>
+<tr><td>nearby grid / substation; low land cost</td><td>extreme gusts, cyclones, icing</td></tr></table>
+<p class="trap"><b>× Trap:</b> "availability of coal / cooling water" is <b>not</b> a wind-farm factor — that is for thermal plants.</p>
+<ul><li>Spacing in a farm: ~<b>3–5 rotor diameters</b> across the wind, <b>5–10 D</b> along the wind (wake loss).</li></ul>
+
+<!-- ============================== CHAPTER 12 ============================== -->
+<section class="chap" data-head="12 · Wind Turbines — Components &amp; Types">
+  <div class="cn">12</div><h1>Wind Turbines — Components &amp; Types</h1>
+  <p class="lead">Open the nacelle and name every part; then compare horizontal- and vertical-axis machines, lift and drag, the power curve with its three speeds, and how pitch, stall and yaw keep the machine safe.</p>
+  <div class="fig" data-fig="rehawt"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Parts of a HAWT</li><li>Upwind vs downwind</li><li>Lift vs drag machines</li><li>VAWT: Savonius, Darrieus, H-rotor</li><li>HAWT vs VAWT</li><li>Power curve: cut-in, rated, cut-out</li><li>Power control: pitch, stall, active stall</li><li>Yaw control and brakes</li><li>Offshore and small wind</li></ol></div>
+  <p class="wt">★ Often asked: yaw turns the nacelle into the wind, pitch limits power above rated speed, VAWT needs no yaw, Savonius = drag + self-starting, Darrieus = lift + not self-starting, lift-type more efficient, cut-in ~3–4 m/s, cut-out ~25 m/s.</p>
+</section>
+
+<h2>12.1 Parts of a horizontal-axis wind turbine</h2>
+<table class="keep t"><tr><th>Part</th><th>Job</th></tr>
+<tr><td><b>Blades</b> (2–3; GRP / carbon fibre)</td><td>aerofoil; lift turns the rotor</td></tr>
+<tr><td><b>Hub</b> (+ pitch bearings and motors)</td><td>holds blades; turns them for pitch control</td></tr>
+<tr><td><b>Low-speed shaft</b></td><td>rotor speed 10–30 rpm</td></tr>
+<tr><td><b>Gearbox</b></td><td>steps up speed ~1 : 50–100 to ~1500 rpm for a 4-pole generator; heaviest, most failure-prone part (no gearbox in direct-drive)</td></tr>
+<tr><td><b>High-speed shaft + mechanical (disc) brake</b></td><td>parking / emergency stop</td></tr>
+<tr><td><b>Generator</b></td><td>SCIG, DFIG or PMSG (ch 13)</td></tr>
+<tr><td><b>Controller</b> + converter, transformer</td><td>start/stop, pitch, yaw, grid connection</td></tr>
+<tr><td><b>Anemometer + wind vane</b> (on nacelle)</td><td>speed and direction signals to controller</td></tr>
+<tr><td><b>Yaw drive + yaw motor + yaw bearing</b></td><td><mark>turns the nacelle so the rotor faces the wind</mark></td></tr>
+<tr><td><b>Nacelle</b></td><td>housing on top of the tower for all the above</td></tr>
+<tr><td><b>Tower</b> (tubular steel / lattice / concrete) + foundation</td><td>lifts rotor into faster wind</td></tr></table>
+<ul><li><b>Upwind</b> rotor (in front of tower): standard; needs active yaw. <b>Downwind</b> rotor: self-aligns (free yaw) but suffers <b>tower shadow</b> → fatigue and noise.</li></ul>
+
+<h2>12.2 Lift vs drag</h2>
+<table class="keep t"><tr><th>Lift-type</th><th>Drag-type</th></tr>
+<tr><td>aerofoil blades; force ⟂ to relative wind (like an aircraft wing)</td><td>wind pushes on cups / plates (like a sail)</td></tr>
+<tr><td>blade speed can be <b>many times</b> the wind speed (λ = 5–10)</td><td>blade speed can never exceed wind speed (λ &lt; 1)</td></tr>
+<tr><td><b>high C<sub>p</sub> (0.4–0.5)</b> → all modern turbines</td><td>low C<sub>p</sub> (≤ 0.2); simple, high torque</td></tr>
+<tr><td>examples: 3-blade HAWT, Darrieus, H-rotor</td><td>examples: Savonius, cup anemometer, old Persian mills</td></tr></table>
+<p class="rem"><b>Remember:</b> lift-type is more efficient <b>because</b> its blades move faster than the wind and meet it at a good angle of attack.</p>
+
+<h2>12.3 Vertical-axis turbines</h2>
+<div class="fig" data-fig="revawt"></div>
+<table class="keep t"><tr><th>Type</th><th>Shape</th><th>Merits</th><th>Demerits</th></tr>
+<tr><td><b>Savonius</b></td><td>two half-drums forming an "S"</td><td>drag-type, <b>self-starting</b>, high torque, works in turbulent wind, simple</td><td>low efficiency (C<sub>p</sub> ~0.15–0.2), heavy</td></tr>
+<tr><td><b>Darrieus</b> ("egg-beater")</td><td>curved (troposkein) aerofoil blades</td><td>lift-type, higher C<sub>p</sub> (~0.35), high λ</td><td><b>not self-starting</b> (needs motor / Savonius helper), torque ripple, guy wires</td></tr>
+<tr><td>H-rotor / Giromill</td><td>straight vertical blades on arms</td><td>simpler blades; variable pitch possible</td><td>arm drag, fatigue</td></tr></table>
+<table class="keep t"><tr><th>HAWT</th><th>VAWT</th></tr>
+<tr><td>higher efficiency, standard for MW turbines</td><td>lower efficiency</td></tr>
+<tr><td>needs <b>yaw</b> mechanism</td><td><mark>accepts wind from any direction — no yaw</mark></td></tr>
+<tr><td>gearbox and generator up on the tower</td><td>gearbox and generator <b>at ground level</b> — easy maintenance</td></tr>
+<tr><td>tall tower → faster wind</td><td>rotor near ground → slower, turbulent wind; cyclic stress</td></tr></table>
+
+<h2>12.4 Power curve</h2>
+<div class="fig" data-fig="repowercurve"></div>
+<div class="box star"><b class="tag">★ Three speeds</b><ul><li><b>Cut-in speed</b> (~<mark class="p">3–4 m/s</mark>): turbine starts giving power.</li><li><b>Rated speed</b> (~<mark class="p">11–15 m/s</mark>): rated power reached; above this power is held constant.</li><li><b>Cut-out (furling) speed</b> (~<mark class="p">25 m/s</mark>): turbine is stopped, blades feathered, to avoid damage. Survival speed ~ 50–60 m/s.</li></ul></div>
+<ul><li>Region I (below cut-in): no power. Region II (cut-in → rated): <b>MPPT</b> — P ∝ v³; vary rotor speed ∝ wind speed to hold optimum λ. Region III (rated → cut-out): <b>power limiting</b> by pitch/stall. Region IV: shut down.</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Capacity factor = annual energy / (rated power × 8760 h) → wind ≈ <b>25–35 %</b> (offshore up to 45–50 %)</div></div>
+
+<h2>12.5 Power and speed control</h2>
+<table class="keep t"><tr><th>Method</th><th>How</th><th>Note</th></tr>
+<tr><td><b>Pitch control</b></td><td>blades rotated about their long axis to <b>reduce angle of attack</b> (feather) above rated speed</td><td>precise; keeps power at rating; aids start-up and emergency stop; used in all large turbines</td></tr>
+<tr><td><b>Passive stall</b></td><td>fixed blades twisted so that above rated speed flow <b>separates (stalls)</b> and lift falls</td><td>no moving parts; less exact; older fixed-speed turbines</td></tr>
+<tr><td>Active stall</td><td>blades pitched slightly the <b>other</b> way into deeper stall</td><td>combination</td></tr>
+<tr><td><b>Yaw control</b></td><td>turns nacelle into the wind (or out of it in storms — furling)</td><td>small turbines use a tail vane</td></tr>
+<tr><td>Brakes</td><td>aerodynamic (tip brakes, feathering) + mechanical disc brake</td><td>parking, emergencies</td></tr></table>
+<p class="trap"><b>× Trap:</b> <b>pitch</b> = rotating each blade (limits power). <b>Yaw</b> = rotating the whole nacelle (faces the wind). Don't swap them.</p>
+<ul><li><b>Offshore</b>: stronger, steadier wind, bigger turbines (10–15 MW), no land issues — but costly foundations, cables, corrosion, maintenance. India's first offshore zones: Gujarat and <b>Tamil Nadu</b> (Gulf of Mannar).</li>
+<li><b>Small wind</b> (&lt; 100 kW): tail-vane yaw, PMSG + rectifier + battery; used in hybrid systems with PV.</li></ul>
+
+<!-- ============================== CHAPTER 13 ============================== -->
+<section class="chap" data-head="13 · Wind Generators &amp; Grid Connection">
+  <div class="cn">13</div><h1>Wind Generators &amp; Grid Connection</h1>
+  <p class="lead">Four standard turbine types, from the simple fixed-speed induction generator to the full-converter permanent-magnet machine. Know what each needs from the grid and how big its converter is.</p>
+  <div class="fig" data-fig="redfig"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Fixed vs variable speed</li><li>Type 1: SCIG fixed speed</li><li>Type 2: wound-rotor, variable slip</li><li>Type 3: DFIG</li><li>Type 4: full converter (PMSG)</li><li>Comparison table</li><li>Grid issues and ride-through</li></ol></div>
+  <p class="wt">★ Often asked: SCIG draws reactive power → capacitor bank, DFIG converter ≈ 30 % of rating with ±30 % speed range, PMSG direct drive needs no gearbox and uses a full-rated converter, variable speed allows MPPT.</p>
+</section>
+
+<h2>13.1 Fixed vs variable speed</h2>
+<ul><li><b>Fixed speed</b>: generator tied straight to the grid → rotor speed almost constant (slip ~1–2 %) → λ optimum at only one wind speed; gusts hit the gearbox; flicker. Simple, cheap.</li>
+<li><b>Variable speed</b>: power converter decouples rotor speed from grid frequency → hold optimum λ (MPPT), 5–10 % more energy, less stress and noise, controllable P and Q. Costlier.</li></ul>
+<div class="box f"><b class="tag">Formula — wind MPPT</b><div class="eq">Keep λ = λ<sub>opt</sub> → ω<sub>opt</sub> = λ<sub>opt</sub> v / R &nbsp;·&nbsp; P<sub>max</sub> = K<sub>opt</sub> ω³ (torque reference T = K<sub>opt</sub> ω²)</div></div>
+
+<h2>13.2 The four types</h2>
+<table class="keep t"><tr><th>Type</th><th>Generator</th><th>Converter</th><th>Speed range</th><th>Key points</th></tr>
+<tr><td><b>1</b></td><td>squirrel-cage induction (SCIG)</td><td>none (soft-starter)</td><td>fixed (±1 %)</td><td><mark>draws reactive power</mark> → <b>capacitor bank</b>; stall control; "Danish concept"; gearbox</td></tr>
+<tr><td><b>2</b></td><td>wound-rotor IG + variable rotor resistance</td><td>small chopper on rotor R</td><td>~0–10 % above sync</td><td>"OptiSlip"; rotor-R loss; still needs capacitors</td></tr>
+<tr><td><b>3</b></td><td><b>doubly fed IG (DFIG)</b></td><td>back-to-back converter in <b>rotor</b> circuit, ≈ <mark class="p">25–30 %</mark> of rating</td><td><mark class="p">±30 %</mark> of sync</td><td>stator direct to grid; controls P and Q; cheap converter; slip rings and gearbox need maintenance; most common in India</td></tr>
+<tr><td><b>4</b></td><td><b>PMSG</b> (or wound-field SG / SCIG)</td><td><b>full-rated</b> (100 %) back-to-back converter</td><td>0–100 %</td><td>multi-pole PMSG → <b>direct drive, no gearbox</b>; best grid support; costly magnets &amp; converter</td></tr></table>
+<ul><li>Induction generator works when driven <b>above synchronous speed</b> (negative slip). Power through DFIG rotor = slip × stator power → small converter.</li>
+<li>Grid-side converter of Types 3 &amp; 4 keeps DC-link voltage constant and can supply reactive power.</li></ul>
+
+<h2>13.3 Grid issues of wind</h2>
+<ul><li>Variability and forecasting errors → reserves needed. Voltage flicker (fixed speed), harmonics (converters), weak rural grids, reduced system inertia.</li>
+<li><b>LVRT / FRT</b> (low-voltage / fault ride-through): grid codes need turbines to <b>stay connected</b> through short voltage dips and inject reactive current; DFIG uses a <b>crowbar</b> to protect its rotor converter.</li>
+<li>Remedies: STATCOM / SVC, storage, forecasting, pooling over large areas, hybrid wind–solar parks.</li></ul>
+
+<!-- ============================== CHAPTER 14 ============================== -->
+<section class="chap" data-head="14 · Biomass, Geothermal &amp; Ocean Energy">
+  <div class="cn">14</div><h1>Biomass, Geothermal &amp; Ocean Energy</h1>
+  <p class="lead">"Sources and features" also means the smaller renewables. One crisp page each: how biomass becomes fuel, what is in biogas, the kinds of geothermal plant, and how tides, waves and ocean heat give power.</p>
+  <div class="fig" data-fig="rebiogas"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Biomass and conversion routes</li><li>Biogas and digesters</li><li>Gasification</li><li>Geothermal energy</li><li>Tidal energy</li><li>Wave energy</li><li>OTEC</li><li>Hydrogen as energy carrier</li></ol></div>
+  <p class="wt">★ Often asked: biomass renewable because of photosynthesis, biogas ≈ 55–65 % methane, anaerobic digestion, floating drum (KVIC) vs fixed dome (Deenbandhu), producer gas CO + H₂, tidal energy by moon's gravity, tidal E ∝ R², OTEC needs ΔT ≥ 20 °C.</p>
+</section>
+
+<h2>14.1 Biomass</h2>
+<ul><li>Organic matter made by <b>photosynthesis</b>: 6CO₂ + 6H₂O + light → C₆H₁₂O₆ + 6O₂. Renewable because it is <mark>grown again continuously</mark>; "carbon-neutral" — CO₂ released on burning was taken from the air while growing.</li>
+<li>Sources: wood, crop residue (rice husk, bagasse, straw), animal dung, municipal solid waste, energy crops, algae. Photosynthesis efficiency is low (~1 %).</li></ul>
+<table class="keep t"><tr><th>Route</th><th>Process</th><th>Product</th></tr>
+<tr><td>Direct combustion</td><td>burn in boilers</td><td>heat / steam → power (bagasse <b>co-generation</b> in sugar mills)</td></tr>
+<tr><td><b>Gasification</b> (thermo-chemical)</td><td>partial burning with limited air, 800–1000 °C</td><td><b>producer gas</b>: CO + H₂ (+ N₂, CH₄), CV ≈ 4–6 MJ/m³ → engines</td></tr>
+<tr><td>Pyrolysis</td><td>heating <b>without</b> air</td><td>charcoal, bio-oil, gas</td></tr>
+<tr><td><b>Anaerobic digestion</b> (bio-chemical)</td><td>bacteria break down wet waste <b>without oxygen</b></td><td><b>biogas</b></td></tr>
+<tr><td>Fermentation</td><td>yeast on sugar / starch</td><td>ethanol (blended in petrol — E20)</td></tr>
+<tr><td>Transesterification</td><td>vegetable oil + methanol + catalyst</td><td>biodiesel (+ glycerine)</td></tr></table>
+
+<h2>14.2 Biogas</h2>
+<div class="box star"><b class="tag">★ Biogas facts</b><ul><li>Composition: <mark class="p">CH₄ 55–65 %</mark>, CO₂ 30–40 %, traces of H₂S, N₂, H₂, moisture.</li><li>Calorific value ≈ <mark class="p">20–25 MJ/m³</mark> (~5000 kcal/m³).</li><li>Three stages: <b>hydrolysis → acid formation (acidogenesis) → methane formation (methanogenesis)</b>.</li><li>Best conditions: temperature ~<b>35 °C</b> (mesophilic), pH <b>6.8–7.5</b>, C/N ratio <b>25–30 : 1</b>, solids 8–10 % (dung : water ≈ 1 : 1).</li><li>Slurry left over = excellent manure.</li></ul></div>
+<table class="keep t"><tr><th>Floating drum (KVIC)</th><th>Fixed dome (Janata / Deenbandhu)</th></tr>
+<tr><td>steel gas holder floats on slurry and rises with gas</td><td>brick/concrete dome; gas stored under dome</td></tr>
+<tr><td>gas at <b>constant pressure</b></td><td>gas pressure varies</td></tr>
+<tr><td>costlier; drum rusts, needs painting</td><td>cheaper, long life, underground (warmer)</td></tr></table>
+
+<h2>14.3 Geothermal</h2>
+<ul><li>Heat from the earth's interior (radioactive decay); temperature rises ~<b>25–30 °C per km</b> depth. Available day and night → base load, high capacity factor.</li>
+<li>Resources: <b>hydrothermal</b> (dry steam, wet steam, hot water), geo-pressured, <b>hot dry rock</b> (enhanced geothermal — inject water), magma.</li>
+<li>Plants: <b>dry steam</b> (direct to turbine — Larderello, Italy 1904, the first), <b>flash steam</b> (hot water flashed to steam), <b>binary cycle</b> (low-temperature water heats a low-boiling fluid like isobutane — organic Rankine).</li>
+<li>Problems: H₂S smell, dissolved minerals (scaling, corrosion), land subsidence, site-specific. India: <b>Puga valley</b> (Ladakh), Tattapani (Chhattisgarh), Manikaran (HP).</li></ul>
+
+<h2>14.4 Tidal energy</h2>
+<div class="fig" data-fig="retidal"></div>
+<ul><li>Cause: <mark>gravitational pull of the moon (mainly) and the sun</mark> + earth's rotation. Two high tides a day; period ≈ <b>12 h 25 min</b>.</li>
+<li><b>Spring tide</b> (sun, moon, earth in line — new/full moon): largest range. <b>Neap tide</b> (at right angles): smallest.</li>
+<li>Schemes: <b>single basin – single effect</b> (generate on ebb only), single basin – double effect (both ways), double basin (more continuous), and <b>tidal stream</b> turbines (underwater "wind turbines").</li>
+<li>Need a large range (&gt; 5 m) and a bay that can be closed. Examples: <b>La Rance</b> (France, 240 MW), Sihwa (Korea, 254 MW). India: Gulf of <b>Kutch</b>, Gulf of <b>Khambhat</b>, Sundarbans.</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Energy per tide (filling or emptying): E = ½ ρ g A R² &nbsp;(A = basin area, R = tidal range) → <b>E ∝ R²</b></div><div class="eq">Average power ≈ ρ g A R² / T (T ≈ 12.4 h for two operations per cycle)</div></div>
+
+<h2>14.5 Wave energy and OTEC</h2>
+<ul><li><b>Wave</b> power comes from wind blowing over the sea (indirect solar). Power per metre of wave front: <b>P = ρg²H²T/(64π)</b> ≈ 0.5 H²T kW/m → <b>∝ H²T</b>. Devices: <b>oscillating water column</b> (OWC — air pushed through a Wells turbine; India's Vizhinjam plant, Kerala), point absorber (buoy), attenuator (Pelamis), overtopping.</li>
+<li><b>OTEC</b> (ocean thermal energy conversion): uses the <mark>temperature difference</mark> between warm surface water (~25–28 °C) and cold deep water (~5 °C at 1000 m). Needs <b>ΔT ≥ 20 °C</b> → tropical seas.</li>
+<li>OTEC cycles: <b>closed</b> (Anderson — ammonia as working fluid), <b>open</b> (Claude — warm sea water flashed in vacuum; gives fresh water too), hybrid. Carnot limit ≈ ΔT/T ≈ 7 %; actual 2–3 %. NIOT Chennai runs OTEC-based desalination at Kavaratti (Lakshadweep).</li></ul>
+
+<h2>14.6 Hydrogen as an energy carrier</h2>
+<ul><li>Made by <b>electrolysis</b> of water (green H₂ when power is renewable), steam reforming of methane (grey/blue H₂), biomass gasification. Highest energy per kg (~<b>120–142 MJ/kg</b>) but low per litre.</li>
+<li>Stored as compressed gas (350–700 bar), liquid (−253 °C), metal hydrides. Used in fuel cells (next chapter). India: <b>National Green Hydrogen Mission</b> (2023).</li></ul>
+
+<!-- ============================== CHAPTER 15 ============================== -->
+<section class="chap" data-head="15 · Fuel Cells">
+  <div class="cn">15</div><h1>Fuel Cells</h1>
+  <p class="lead">A fuel cell is "a battery that never runs down as long as fuel is fed". Learn the reactions, why it beats the Carnot limit, the polarisation curve, and the six types with their electrolytes and temperatures — a favourite table.</p>
+  <div class="fig" data-fig="refc"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Principle and reactions</li><li>Ideal voltage and efficiency</li><li>Polarisation (V–I) curve</li><li>Types of fuel cells</li><li>Fuel cell stack and system</li><li>Merits, demerits, applications</li><li>Fuel cell vs battery</li></ol></div>
+  <p class="wt">★ Often asked: converts chemical energy directly to electricity, H₂ at anode and O₂ at cathode, by-product water, PEMFC low temperature (polymer membrane), SOFC highest temperature, ideal 1.23 V, practical 0.6–0.8 V, normal operation in the ohmic region, not Carnot-limited, silent.</p>
+</section>
+
+<h2>15.1 Principle</h2>
+<div class="box f"><b class="tag">Reactions (acid electrolyte, e.g. PEM)</b><div class="eq">Anode (−, fuel): H₂ → 2H⁺ + 2e⁻ &nbsp;(oxidation)</div><div class="eq">Cathode (+, air): ½O₂ + 2H⁺ + 2e⁻ → H₂O &nbsp;(reduction)</div><div class="eq">Overall: <b>H₂ + ½O₂ → H₂O + electricity + heat</b></div></div>
+<ul><li>Electrons go through the <b>external circuit</b> (load); ions go through the <b>electrolyte</b>; catalyst (platinum) on porous electrodes speeds the reaction. It is <b>reverse electrolysis</b>.</li>
+<li>Output is <b>DC</b>; needs a DC-DC converter and inverter for AC loads.</li></ul>
+
+<h2>15.2 Voltage and efficiency</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq">Ideal (reversible) voltage <b>E = −ΔG / (nF)</b> = 237 kJ/mol ÷ (2 × 96 485) ≈ <b>1.23 V</b> at 25 °C</div><div class="eq">Max (thermodynamic) efficiency <b>η = ΔG/ΔH = 237/286 ≈ 83 %</b> (HHV)</div><div class="eq">Practical: open circuit ≈ 1.0 V; on load ≈ <mark class="p">0.6–0.8 V</mark> per cell &nbsp;·&nbsp; Stack V = N × V<sub>cell</sub></div><div class="eq">Electrical η ≈ 40–60 %; with heat use (CHP) 80–90 %</div></div>
+<p class="rem"><b>Remember:</b> a fuel cell is an electrochemical device, <b>not a heat engine</b> → <b>not limited by Carnot efficiency</b>. That is its big advantage over diesel/thermal plants.</p>
+
+<h2>15.3 Polarisation curve</h2>
+<div class="fig" data-fig="republar"></div>
+<table class="keep t"><tr><th>Region</th><th>Cause</th><th>Shape</th></tr>
+<tr><td><b>Activation</b> polarisation (low current)</td><td>energy barrier of the electrode reaction (slow kinetics, mainly cathode)</td><td>steep initial drop</td></tr>
+<tr><td><b>Ohmic</b> polarisation (middle)</td><td>resistance of electrolyte to ions and of electrodes to electrons</td><td>straight, gentle slope — <mark>normal operating region</mark></td></tr>
+<tr><td><b>Concentration</b> (mass-transport) polarisation (high current)</td><td>reactant can't reach the electrode fast enough</td><td>sharp fall at the end</td></tr></table>
+<ul><li>Also fuel crossover / internal current → open-circuit voltage below 1.23 V. Power curve peaks near the end of the ohmic region; operate a little before it for good efficiency.</li></ul>
+
+<h2>15.4 Types of fuel cells</h2>
+<div class="box star"><b class="tag">★ The table to learn</b><table class="keep t"><tr><th>Type</th><th>Electrolyte</th><th>Ion</th><th>Temp (°C)</th><th>Use / note</th></tr>
+<tr><td><b>PEMFC</b> (proton exchange membrane)</td><td>solid <b>polymer</b> (Nafion)</td><td>H⁺</td><td><mark class="p">60–100</mark></td><td>cars, buses, portable; quick start; Pt catalyst; CO poisons it</td></tr>
+<tr><td>DMFC (direct methanol)</td><td>polymer</td><td>H⁺</td><td>60–120</td><td>small portable; liquid fuel</td></tr>
+<tr><td><b>AFC</b> (alkaline)</td><td><b>KOH</b> solution</td><td>OH⁻</td><td>60–90 (up to 250)</td><td>Apollo / space shuttle; η up to 60–70 %; CO₂ poisons it → pure H₂, O₂</td></tr>
+<tr><td><b>PAFC</b> (phosphoric acid)</td><td>liquid <b>H₃PO₄</b></td><td>H⁺</td><td>150–200</td><td><b>first commercial</b>; stationary CHP (~200 kW units)</td></tr>
+<tr><td><b>MCFC</b> (molten carbonate)</td><td>molten Li/K <b>carbonate</b></td><td>CO₃²⁻</td><td>~<mark class="p">650</mark></td><td>large plants; internal reforming; Ni catalyst (no Pt); needs CO₂ at cathode</td></tr>
+<tr><td><b>SOFC</b> (solid oxide)</td><td>ceramic <b>YSZ</b> (yttria-stabilised zirconia)</td><td>O²⁻</td><td><mark class="p">800–1000</mark> (highest)</td><td>CHP, utility; fuel flexible (CH₄, CO); slow start; η 50–60 %</td></tr></table></div>
+<p class="tip"><b>Exam tip:</b> low temperature → polymer/alkaline, needs platinum and pure H₂. High temperature (MCFC, SOFC) → cheap catalysts, can "reform" natural gas inside, but slow start and material stress.</p>
+
+<h2>15.5 System, merits and uses</h2>
+<ul><li>Fuel cell <b>stack</b> (cells in series with bipolar plates) + <b>fuel processor / reformer</b> (CH₄ + H₂O → CO + 3H₂) + air supply + water &amp; heat management + <b>power conditioner</b> (DC-DC + inverter).</li></ul>
+<table class="keep t"><tr><th>Merits</th><th>Demerits</th></tr>
+<tr><td>high efficiency, not Carnot-limited, good at part load</td><td>high cost (Pt, membranes)</td></tr>
+<tr><td><b>silent</b>, no moving parts in the stack, low maintenance</td><td>hydrogen production, storage and safety</td></tr>
+<tr><td>very low emissions (only water with H₂)</td><td>limited life (catalyst poisoning, degradation)</td></tr>
+<tr><td>modular — W to MW; heat usable (CHP)</td><td>slow start (high-temperature types); slow response → paired with battery/supercap</td></tr></table>
+<ul><li>Uses: fuel-cell vehicles (FCEV), buses, spacecraft, telecom back-up, CHP for buildings, submarines, forklifts.</li></ul>
+<table class="keep t"><tr><th>Fuel cell</th><th>Battery</th></tr>
+<tr><td>energy stored in external fuel tank — runs as long as fuel flows</td><td>energy stored inside — must be recharged</td></tr>
+<tr><td>size of power (stack) and energy (tank) chosen separately</td><td>power and energy tied together</td></tr>
+<tr><td>refuel in minutes</td><td>recharge in hours</td></tr></table>
+
+<!-- ============================== CHAPTER 16 ============================== -->
+<section class="chap" data-head="16 · Batteries — Types &amp; Characteristics">
+  <div class="cn">16</div><h1>Batteries — Types &amp; Characteristics</h1>
+  <p class="lead">Every off-grid and EV question needs these terms: Ah, C-rate, SOC, DOD, energy density, cycle life. Then learn lead-acid inside out, and Ni-Cd, Ni-MH and Li-ion by their voltages and quirks.</p>
+  <div class="fig" data-fig="releadacid"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Primary vs secondary</li><li>Battery terms and formulas</li><li>Series and parallel banks</li><li>Discharge curve and Peukert</li><li>Lead-acid battery</li><li>Charging methods</li><li>Ni-Cd and Ni-MH</li><li>Lithium-ion</li><li>Other batteries (NaS, flow)</li><li>Comparison and BMS</li></ol></div>
+  <p class="wt">★ Often asked: capacity in Ah, 0.5 C on 100 Ah = 50 A, series → V adds, Ah same, lead-acid electrolyte dilute H₂SO₄, 6 cells = 12 V, memory effect = Ni-Cd, Li-ion 3.6–3.7 V, vent plugs let gases out, hydrometer checks charge.</p>
+</section>
+
+<h2>16.1 Primary vs secondary</h2>
+<table class="keep t"><tr><th>Primary (non-rechargeable)</th><th>Secondary (rechargeable / storage)</th></tr>
+<tr><td>reaction not reversible; use and throw</td><td>reaction reversible by charging</td></tr>
+<tr><td>zinc–carbon (Leclanché, 1.5 V), alkaline (1.5 V), lithium coin (3 V), silver oxide, zinc–air, mercury</td><td><b>lead-acid</b>, Ni-Cd, Ni-MH, <b>Li-ion</b>, NaS, flow batteries</td></tr>
+<tr><td>watches, remotes, toys</td><td>vehicles, UPS, solar, EVs, phones</td></tr></table>
+
+<h2>16.2 Terms and formulas</h2>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>Capacity</b> (Ah) = I × t &nbsp;·&nbsp; Energy (Wh) = V × Ah</div><div class="eq"><b>C-rate</b>: I = C-rate × Ah → 100 Ah at 0.5 C = 50 A (2 h); at C/10 = 10 A (10 h)</div><div class="eq"><b>SOC + DOD = 100 %</b> (state of charge + depth of discharge)</div><div class="eq">Ah (coulombic) η = Ah out / Ah in &nbsp;·&nbsp; Wh (energy) η = Wh out / Wh in (always lower)</div><div class="eq">Energy density = Wh/kg (specific) or Wh/L &nbsp;·&nbsp; Power density = W/kg</div><div class="eq">Usable energy = rated Wh × DOD<sub>max</sub></div></div>
+<ul><li><b>Cycle life</b>: number of charge–discharge cycles before capacity drops to 80 %. Shallower DOD → many more cycles.</li>
+<li><b>Self-discharge</b>: loss when idle (lead-acid ~3–5 %/month, Ni-Cd ~10–20 %, Li-ion ~2 %).</li>
+<li>Terminal voltage = EMF − I r<sub>internal</sub> (discharge), EMF + I r (charge). <b>Cut-off voltage</b> = lowest safe voltage.</li></ul>
+<div class="box f"><b class="tag">Formula — banks</b><div class="eq"><b>Series</b>: V adds, Ah same → two 12 V 100 Ah = <b>24 V, 100 Ah</b></div><div class="eq"><b>Parallel</b>: Ah adds, V same → two 12 V 100 Ah = <b>12 V, 200 Ah</b> &nbsp;·&nbsp; energy (Wh) doubles either way</div></div>
+
+<h2>16.3 Discharge behaviour</h2>
+<div class="fig" data-fig="redischarge"></div>
+<ul><li>Higher discharge current → <b>less</b> capacity delivered and lower voltage. Low temperature → less capacity.</li></ul>
+<div class="box f"><b class="tag">Formula (Peukert)</b><div class="eq">t = H (C / IH)<sup>k</sup> &nbsp;or &nbsp; I<sup>k</sup>t = constant; k ≈ 1.1–1.3 (lead-acid), ≈ 1.05 (Li-ion); k = 1 for ideal</div></div>
+
+<h2>16.4 Lead-acid battery</h2>
+<table class="keep t"><tr><th>Item</th><th>Value</th></tr>
+<tr><td>Positive plate</td><td><b>lead peroxide PbO₂</b> (chocolate brown)</td></tr>
+<tr><td>Negative plate</td><td><b>spongy lead Pb</b> (grey)</td></tr>
+<tr><td>Electrolyte</td><td><b>dilute sulphuric acid H₂SO₄</b>; sp. gravity <mark class="p">1.25–1.28</mark> charged, ~1.12–1.15 discharged</td></tr>
+<tr><td>Cell voltage</td><td>nominal <mark class="p">2.0 V</mark> (2.1–2.2 V full); discharge end 1.75–1.8 V; charging up to 2.4–2.6 V</td></tr>
+<tr><td>12 V battery</td><td><mark class="p">6 cells</mark> in series</td></tr>
+<tr><td>Ah η / Wh η</td><td>~85–90 % / ~70–80 %</td></tr>
+<tr><td>Energy density</td><td>30–40 Wh/kg (heavy); cycle life 300–1500</td></tr></table>
+<div class="box f"><b class="tag">Reaction</b><div class="eq">PbO₂ + Pb + 2H₂SO₄ &nbsp;⇌<sub>charge</sub><sup>discharge</sup>&nbsp; 2PbSO₄ + 2H₂O</div></div>
+<ul><li>On discharge both plates turn to <b>lead sulphate</b> and acid becomes water → <b>specific gravity falls</b> → measured with a <b>hydrometer</b> (tells the state of charge).</li>
+<li>Near end of charge water splits → H₂ and O₂ (<b>gassing</b>) → <b>vent plugs</b> let gases out (and allow topping up with distilled water). Keep sparks away.</li>
+<li>Faults: <b>sulphation</b> (left discharged → hard PbSO₄ crystals, capacity lost), water loss, acid stratification, plate shedding, grid corrosion.</li>
+<li>Kinds: <b>flooded (vented)</b>, <b>tubular</b> (deep-cycle, solar &amp; inverter), <b>SLI</b> (starting, lighting, ignition — thin plates, high current), <b>VRLA / SMF</b> (sealed: AGM or gel; gas recombines).</li></ul>
+
+<h2>16.5 Charging methods</h2>
+<ul><li><b>Constant current</b>: simple; must reduce near full. <b>Constant voltage</b>: current falls by itself. <b>CC–CV</b> (two-stage): standard for Li-ion and modern lead-acid.</li>
+<li><b>Trickle / float</b>: small current to hold full charge (UPS, standby). <b>Boost</b>: fast charge. <b>Equalising</b>: controlled overcharge to balance cells (flooded lead-acid).</li>
+<li>Charging stage for lead-acid: bulk (CC) → absorption (CV ≈ 14.4 V) → float (≈ 13.5–13.8 V).</li></ul>
+
+<h2>16.6 Nickel and lithium batteries</h2>
+<table class="keep t"><tr><th>Battery</th><th>Electrodes / electrolyte</th><th>Cell V</th><th>Points</th></tr>
+<tr><td><b>Ni-Cd</b></td><td>+ NiOOH, − Cd; KOH</td><td>1.2</td><td>rugged, long life, good at low temperature and high rate; <mark><b>memory effect</b></mark>; Cd toxic</td></tr>
+<tr><td><b>Ni-MH</b></td><td>+ NiOOH, − metal hydride; KOH</td><td>1.2</td><td>30–40 % more capacity than Ni-Cd; less memory; high self-discharge; hybrid cars (Prius)</td></tr>
+<tr><td><b>Li-ion</b></td><td>+ LiCoO₂ / NMC / LiFePO₄; − graphite; organic electrolyte with LiPF₆</td><td><mark class="p">3.6–3.7</mark> (4.2 full, ~3.0 cut-off)</td><td>150–250 Wh/kg, η ~95 %, no memory, low self-discharge, 1000–5000 cycles; needs <b>BMS</b>; <b>thermal runaway</b> risk</td></tr>
+<tr><td>LiFePO₄ (LFP)</td><td>iron phosphate cathode</td><td>3.2</td><td>safest, longest life (3000–6000), lower energy; solar storage, buses</td></tr>
+<tr><td>Sodium–sulphur (NaS)</td><td>molten Na and S, β-alumina</td><td>~2.0</td><td>runs at ~300–350 °C; grid storage</td></tr>
+<tr><td><b>Flow (vanadium redox, VRFB)</b></td><td>liquid electrolytes in tanks pumped through a stack</td><td>~1.4</td><td>energy (tank size) and power (stack) set separately; very long life; grid scale</td></tr></table>
+<ul><li>Li-ion works by <b>Li⁺ ions shuttling</b> between electrodes ("rocking-chair"): to the graphite anode on charge, back to the cathode on discharge.</li>
+<li><b>Memory effect</b>: Ni-Cd repeatedly part-discharged "remembers" the smaller capacity — cure by full discharge cycles.</li>
+<li><b>BMS</b> (battery management system): monitors cell voltage, current, temperature; estimates SOC/SOH; <b>cell balancing</b>; protects from over-charge, over-discharge, over-current and over-temperature.</li></ul>
+<table class="keep t"><tr><th></th><th>Lead-acid</th><th>Ni-Cd</th><th>Ni-MH</th><th>Li-ion</th></tr>
+<tr><td>Wh/kg</td><td>30–40</td><td>40–60</td><td>60–120</td><td>150–250</td></tr>
+<tr><td>Cycle life</td><td>300–1500</td><td>1000–2000</td><td>500–1000</td><td>1000–5000</td></tr>
+<tr><td>Cost</td><td>lowest</td><td>medium</td><td>medium</td><td>high (falling)</td></tr></table>
+
+<!-- ============================== CHAPTER 17 ============================== -->
+<section class="chap" data-head="17 · Super Capacitors &amp; Energy Storage">
+  <div class="cn">17</div><h1>Super Capacitors &amp; Energy Storage</h1>
+  <p class="lead">Supercapacitors store charge electrostatically in a double layer — huge power, tiny energy, a million cycles. Then see every storage technology side by side on the Ragone plot and in one comparison table.</p>
+  <div class="fig" data-fig="reedlc"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Why we need storage</li><li>Supercapacitor — structure</li><li>Types: EDLC, pseudo, hybrid</li><li>Formulas</li><li>Supercap vs battery</li><li>Applications</li><li>Ragone plot</li><li>Pumped hydro, CAES, flywheel, SMES, hydrogen, thermal</li><li>Comparison table</li></ol></div>
+  <p class="wt">★ Often asked: EDLC stores energy electrostatically in the double layer, activated-carbon electrodes (huge surface area), E = ½CV², higher power density and lower energy density than a battery, cell 2.5–2.7 V, pumped hydro is the most used bulk storage.</p>
+</section>
+
+<h2>17.1 Why storage?</h2>
+<ul><li>Smooth the ups and downs of solar and wind; shift energy (day → night); peak shaving; frequency regulation; back-up; black start; defer new lines; EVs.</li>
+<li>Classes: <b>mechanical</b> (pumped hydro, CAES, flywheel), <b>electrochemical</b> (batteries), <b>electrical</b> (supercapacitor, SMES), <b>chemical</b> (hydrogen), <b>thermal</b> (molten salt, ice).</li></ul>
+
+<h2>17.2 Supercapacitor (ultracapacitor)</h2>
+<ul><li>Two porous <b>activated-carbon electrodes</b> (surface area ~<mark class="p">1000–2000 m²/g</mark>) soaked in electrolyte, with a thin porous <b>separator</b>. At each electrode a <b>Helmholtz double layer</b> forms — ions on one side, charge on the electrode on the other — separated by only ~<b>1 nm</b>.</li>
+<li>C = εA/d with huge A and tiny d → farads to thousands of farads. Two double layers in series.</li>
+<li>Storage is <mark>electrostatic</mark> (no chemical reaction in EDLC) → very fast, very long life.</li></ul>
+<table class="keep t"><tr><th>Type</th><th>How it stores</th><th>Note</th></tr>
+<tr><td><b>EDLC</b> (electric double-layer)</td><td>electrostatic, carbon electrodes</td><td>most common; 10⁵–10⁶ cycles</td></tr>
+<tr><td>Pseudocapacitor</td><td>fast surface redox (faradaic) — RuO₂, MnO₂, conducting polymers</td><td>more energy, fewer cycles</td></tr>
+<tr><td>Hybrid (e.g. Li-ion capacitor)</td><td>one battery-type + one capacitor-type electrode</td><td>in-between</td></tr></table>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>E = ½ C V²</b> &nbsp;(100 F at 2.7 V → 364.5 J)</div><div class="eq">Cell voltage ≈ <b>2.5–2.7 V</b> (organic), ~1 V (aqueous) → series strings: n equal cells → C/n, V × n</div><div class="eq">Usable energy from V to V/2 = ¾ of stored energy &nbsp;·&nbsp; V falls linearly with charge: V = Q/C</div><div class="eq">Max power P<sub>max</sub> = V² / (4 ESR)</div></div>
+
+<h2>17.3 Supercapacitor vs battery</h2>
+<div class="box star"><b class="tag">★ Compare</b><table class="keep t"><tr><th></th><th>Supercapacitor</th><th>Li-ion battery</th></tr>
+<tr><td>Energy density</td><td><b>low</b> 5–10 Wh/kg</td><td>high 150–250 Wh/kg</td></tr>
+<tr><td>Power density</td><td><b>very high</b> 5–20 kW/kg</td><td>0.3–1.5 kW/kg</td></tr>
+<tr><td>Charge time</td><td>seconds</td><td>tens of minutes – hours</td></tr>
+<tr><td>Cycle life</td><td>10⁵–10⁶</td><td>10³–5 × 10³</td></tr>
+<tr><td>Efficiency</td><td>95–98 %</td><td>~90–95 %</td></tr>
+<tr><td>Self-discharge</td><td>high</td><td>low</td></tr>
+<tr><td>Voltage</td><td>falls linearly with charge</td><td>nearly flat</td></tr>
+<tr><td>Temperature range</td><td>wide (−40 to +65 °C)</td><td>narrower</td></tr></table></div>
+<ul><li>Uses: <b>regenerative braking</b> (buses, metro, cranes), engine starting, memory/RTC back-up, camera flash, smoothing PV/wind fluctuations, UPS bridge, pitch-control back-up in wind turbines, hybrid storage with batteries (supercap takes the peaks, battery the energy).</li></ul>
+
+<h2>17.4 Ragone plot</h2>
+<div class="fig" data-fig="reragone"></div>
+<p class="rem"><b>Remember:</b> on a Ragone plot (power density vs energy density, log–log): <b>capacitors</b> top-left (high power, tiny energy) → <b>supercapacitors</b> → <b>batteries</b> → <b>fuel cells</b> bottom-right (high energy, low power). Diagonal lines = discharge time.</p>
+
+<h2>17.5 Other storage technologies</h2>
+<table class="keep t"><tr><th>Technology</th><th>Principle</th><th>η (round trip)</th><th>Points</th></tr>
+<tr><td><b>Pumped hydro</b></td><td>pump water uphill at off-peak, generate at peak; E = mgh</td><td>70–85 %</td><td><mark>most widely used</mark> bulk storage (~90 % of world storage); site-specific. India: Kadamparai (TN, 400 MW), Srisailam, Purulia</td></tr>
+<tr><td>CAES (compressed air)</td><td>air compressed into caverns; released through gas turbine</td><td>40–70 %</td><td>Huntorf (Germany), McIntosh (USA)</td></tr>
+<tr><td><b>Flywheel</b></td><td>E = ½ I ω²; spinning rotor in vacuum on magnetic bearings</td><td>85–95 %</td><td>fast response, many cycles; high self-discharge; frequency regulation, UPS</td></tr>
+<tr><td><b>SMES</b></td><td>E = ½ L I² in a superconducting coil (DC, cryogenic)</td><td>~95 %</td><td>instant response; very costly; power quality</td></tr>
+<tr><td>Batteries (BESS)</td><td>electrochemical</td><td>75–95 %</td><td>fast, modular; Li-ion dominates new projects</td></tr>
+<tr><td>Hydrogen</td><td>electrolyser → store H₂ → fuel cell / turbine</td><td>30–40 %</td><td>seasonal / long-term storage</td></tr>
+<tr><td>Thermal</td><td>molten salt, chilled water, ice</td><td>—</td><td>with CSP plants; cooling loads</td></tr></table>
+<p class="tip"><b>Exam tip:</b> fastest response → supercap, SMES, flywheel. Biggest energy and longest duration → pumped hydro, CAES, hydrogen.</p>
+
+<!-- ============================== CHAPTER 18 ============================== -->
+<section class="chap" data-head="18 · Smart Grid, Microgrid &amp; Electric Vehicles">
+  <div class="cn">18</div><h1>Smart Grid, Microgrid &amp; Electric Vehicles</h1>
+  <p class="lead">Renewables and storage come together in the smart grid. Know its features and devices, what a microgrid is, the EV family, charging, and the difference between G2V and V2G.</p>
+  <div class="fig" data-fig="resmart"></div>
+  <div class="inch"><b>In this chapter</b><ol><li>Smart grid — features</li><li>Smart grid technologies</li><li>Demand response</li><li>Microgrid</li><li>EV types</li><li>EV parts and motors</li><li>Charging and connectors</li><li>G2V, V2G, V2H</li><li>EV formulas</li></ol></div>
+  <p class="wt">★ Often asked: smart grid = two-way digital communication, PMU measures phasors, demand response = consumers shift use, microgrid can island, BEV / HEV / PHEV / FCEV, Li-ion in EVs, regenerative braking, V2G needs bidirectional charger, range = usable kWh ÷ Wh/km.</p>
+</section>
+
+<h2>18.1 Smart grid</h2>
+<ul><li>An electricity network that uses <mark>two-way digital communication, sensors and automatic control</mark> to monitor and manage generation, transmission, distribution and consumption — "self-healing", efficient, reliable, and able to absorb large amounts of renewable energy.</li></ul>
+<table class="keep t"><tr><th>Conventional grid</th><th>Smart grid</th></tr>
+<tr><td>one-way power and little data</td><td>two-way power and two-way communication</td></tr>
+<tr><td>centralised generation</td><td>centralised + distributed (rooftop PV, storage, EVs)</td></tr>
+<tr><td>electromechanical meters, manual reading</td><td>smart meters, AMI</td></tr>
+<tr><td>few sensors; manual restoration</td><td>sensors everywhere; self-healing, automatic restoration</td></tr>
+<tr><td>passive consumers</td><td>active "prosumers"; demand response</td></tr></table>
+<table class="keep t"><tr><th>Technology</th><th>What it does</th></tr>
+<tr><td><b>AMI</b> + smart meter</td><td>two-way meter: interval data, remote reading / connect, time-of-day tariff, prepaid</td></tr>
+<tr><td><b>PMU</b> (phasor measurement unit) / WAMS</td><td>measures <b>magnitude and phase angle</b> of V and I, time-stamped by <b>GPS</b>, at widely separated points (synchrophasors)</td></tr>
+<tr><td>SCADA / DMS / OMS</td><td>remote monitoring and control; distribution and outage management</td></tr>
+<tr><td>Distribution automation</td><td>auto reclosers, sectionalisers — fault isolation, self-healing</td></tr>
+<tr><td>Energy storage, EV integration, DER management</td><td>balance variable renewables</td></tr>
+<tr><td>Communication</td><td>PLC, RF mesh, GPRS/4G, fibre, Zigbee (home)</td></tr></table>
+<ul><li><b>Demand response</b>: <mark>consumers change their electricity use</mark> (shift or cut load) in response to price signals or utility requests during peaks. Time-of-day (ToD), real-time pricing, critical-peak pricing, direct load control.</li>
+<li>Benefits: lower losses and peaks, quicker restoration, theft detection, easier renewable integration. India: National Smart Grid Mission (2015); smart-meter roll-out under RDSS.</li></ul>
+
+<h2>18.2 Microgrid</h2>
+<div class="fig" data-fig="remicro"></div>
+<ul><li>A <mark>local group of distributed generators, storage and loads</mark> with its own control, that can run <b>connected to the main grid</b> or <b>islanded</b> (on its own) — switching at the <b>point of common coupling (PCC)</b> by a static switch.</li>
+<li>Types: AC, DC (suits PV, batteries, LED loads — fewer conversions), hybrid. Control: master–slave, droop (P–f, Q–V), central controller.</li>
+<li>Uses: campuses, hospitals, military bases, islands, remote villages. Benefits: reliability, local use of renewables, lower losses.</li></ul>
+<p class="rem"><b>Remember:</b> an <b>intentional</b> island (planned microgrid) is good; <b>unintentional</b> islanding of a grid-tie inverter is dangerous (ch 8).</p>
+
+<h2>18.3 Electric vehicles</h2>
+<table class="keep t"><tr><th>Type</th><th>Drive</th><th>Energy source</th></tr>
+<tr><td><b>BEV</b> (battery EV)</td><td>electric motor only; <mark>no engine</mark></td><td>battery charged from the grid</td></tr>
+<tr><td><b>HEV</b> (hybrid)</td><td>engine + motor</td><td>petrol; small battery charged by engine and braking (no plug)</td></tr>
+<tr><td><b>PHEV</b> (plug-in hybrid)</td><td>engine + motor</td><td>bigger battery charged from the grid + petrol</td></tr>
+<tr><td><b>FCEV</b> (fuel cell EV)</td><td>electric motor</td><td>hydrogen fuel cell + small battery</td></tr></table>
+<ul><li>Hybrid layouts: <b>series</b> (engine only drives generator), <b>parallel</b> (engine and motor both drive wheels), series–parallel (power-split).</li>
+<li>Parts: battery pack + BMS, <b>traction inverter</b>, motor, on-board charger, DC-DC converter (for 12 V auxiliaries), thermal management.</li>
+<li>Motors: <b>PMSM / BLDC</b> (most cars and two-wheelers — high efficiency and power density), induction motor (Tesla early models — robust, no magnets), switched reluctance (cheap, noisy).</li>
+<li>Battery: <b>Li-ion</b> (NMC for range, LFP for safety and life) — high energy density and long cycle life.</li>
+<li><b>Regenerative braking</b>: <mark>the traction motor works as a generator</mark> while braking, converting kinetic energy into electricity that recharges the battery (supercap may help).</li></ul>
+
+<h2>18.4 Charging and grid links</h2>
+<table class="keep t"><tr><th>Charging</th><th>Power</th><th>Time</th></tr>
+<tr><td>AC slow (Level 1, home socket)</td><td>~2–3.3 kW</td><td>8–12 h</td></tr>
+<tr><td>AC (Level 2, wall box)</td><td>7–22 kW</td><td>3–6 h</td></tr>
+<tr><td><b>DC fast</b> (off-board charger)</td><td>25–350 kW</td><td>20–60 min (to 80 %)</td></tr></table>
+<ul><li>Connectors: Type 2 (AC), <b>CCS2</b> and CHAdeMO (DC), Bharat AC-001 / DC-001, GB/T. Battery swapping for 2/3-wheelers.</li>
+<li><b>G2V</b> (grid-to-vehicle) = ordinary charging. <b>V2G</b> (vehicle-to-grid) = parked EVs <mark>send power back</mark> to support the grid at peaks. <b>V2H / V2B</b> = power a home / building. V2G needs a <b>bidirectional converter with communication</b> to the utility.</li>
+<li>Smart charging: shift charging to off-peak / solar hours to avoid overloading distribution transformers.</li></ul>
+<div class="box f"><b class="tag">Formula</b><div class="eq"><b>Range (km) = usable battery energy (Wh) / consumption (Wh/km)</b> → 60 kWh ÷ 150 Wh/km = 400 km</div><div class="eq">Charging time ≈ battery kWh × (ΔSOC) / (charger kW × η)</div><div class="eq">Tractive power P = F v; F = rolling + aerodynamic (½ρC<sub>d</sub>Av²) + gradient (mg sin θ) + acceleration (ma)</div></div>
+
+<!-- ============================== FORMULA SHEET ============================== -->
+<section class="chap fs-open" data-head="Formula sheet">
+  <div class="cn">∑</div><h1>Formula Sheet</h1>
+  <p class="lead">Every number and formula of the book on a few pages — read these the night before the exam.</p>
+  <div class="fig" data-fig="refs"></div>
+</section>
+<table class="t fs"><tr><th>Topic</th><th>Facts &amp; formulas</th></tr>
+<tr><td>Sources</td><td>renewable: solar, wind, hydro, biomass, tidal, wave, OTEC, geothermal; NOT: coal, oil, gas, nuclear; not from sun: geothermal, tidal, nuclear; MNRE; NIWE Chennai; NISE Gurugram; 500 GW by 2030; small hydro ≤ 25 MW</td></tr>
+<tr><td>Sun</td><td>fusion H → He; T<sub>surface</sub> ≈ 5800 K; λ<sub>max</sub>T = 2898 μm·K → 0.5 μm; E = σT⁴; E(eV) = 1.24/λ(μm); 1 AU = 1.496 × 10¹¹ m; I<sub>sc</sub> = 1367 W/m²; I<sub>0n</sub> = I<sub>sc</sub>[1 + 0.033 cos(360n/365)]</td></tr>
+<tr><td>Spectrum</td><td>UV ≈ 7 %, visible ≈ 47 %, IR ≈ 46 %; albedo ≈ 30 %; ground ≈ 1000 W/m²; India 4–7 kWh/m²/day; Rayleigh ∝ 1/λ⁴</td></tr>
+<tr><td>Radiation</td><td>I<sub>g</sub> = I<sub>b</sub> cos θ<sub>z</sub> + I<sub>d</sub>; m = sec θ<sub>z</sub>; AM1.5 ↔ 48.2°; PSH = kWh/m²/day ÷ 1 kW/m²</td></tr>
+<tr><td>Angles</td><td>δ = 23.45 sin[360(284 + n)/365]; ω = 15°/h; cos θ<sub>z</sub> = sin φ sin δ + cos φ cos δ cos ω; tilted: φ → φ − β; ω<sub>s</sub> = cos<sup>−1</sup>(−tan φ tan δ); N = 2ω<sub>s</sub>/15; LAT = IST ± 4(82.5 − L) + E; tilt ≈ φ</td></tr>
+<tr><td>Instruments</td><td>pyranometer → global (thermopile); + shade ring → diffuse; pyrheliometer → beam; Campbell–Stokes → hours; Ångström H/H<sub>c</sub> = a + b n/N</td></tr>
+<tr><td>Solar thermal</td><td>FPC ≤ 100 °C; selective coating high α low ε; C = A<sub>aperture</sub>/A<sub>receiver</sub>; trough 215 max, dish 46 000 max; concentrators use beam only; solar pond lower zone stores heat</td></tr>
+<tr><td>PV cell</td><td>hν ≥ E<sub>g</sub>; Si 1.12 eV, λ<sub>c</sub> 1.1 μm; I = I<sub>L</sub> − I<sub>0</sub>(e<sup>qV/nkT</sup> − 1) − V/R<sub>sh</sub>; V<sub>oc</sub> = (nkT/q) ln(I<sub>L</sub>/I<sub>0</sub> + 1); ideal R<sub>s</sub> = 0, R<sub>sh</sub> = ∞; V<sub>oc</sub> ≈ 0.6 V; SQ limit 33 %</td></tr>
+<tr><td>PV performance</td><td>FF = V<sub>m</sub>I<sub>m</sub>/V<sub>oc</sub>I<sub>sc</sub> (0.7–0.85); η = P<sub>m</sub>/(GA); I<sub>sc</sub> ∝ G; V<sub>oc</sub> ∝ ln G; T ↑ → V<sub>oc</sub> ↓ (−2.2 mV/°C), P ↓ 0.4–0.5 %/°C; STC 1000 W/m², 25 °C, AM1.5; NOCT 800 W/m², 20 °C, 1 m/s; T<sub>c</sub> = T<sub>a</sub> + (NOCT − 20)G/800</td></tr>
+<tr><td>Cell types</td><td>multi-junction 30–40 % &gt; mono 19–23 % &gt; poly 15–18 % ≈ CdTe ≈ CIGS &gt; a-Si 6–9 %; Czochralski → mono; thin film: a-Si, CdTe, CIGS</td></tr>
+<tr><td>Arrays</td><td>series V adds, parallel I adds; 36 cells × 0.6 = 21.6 V; bypass diode (antiparallel) → hot spot; blocking diode (series) → night reverse current</td></tr>
+<tr><td>Systems</td><td>E = kW<sub>p</sub> × PSH × 0.75–0.8; CUF = kWh/(kW × 8760); PR 0.75–0.85; 1 kW<sub>p</sub> ≈ 4–5 kWh/day, ~10 m²; Ah = Wh × days/(V × DOD × η); anti-islanding; net metering</td></tr>
+<tr><td>MPPT</td><td>R<sub>opt</sub> = V<sub>m</sub>/I<sub>m</sub>; buck R<sub>in</sub> = R<sub>L</sub>/D²; boost R<sub>L</sub>(1 − D)²; buck-boost R<sub>L</sub>(1 − D)²/D²; P&amp;O: P ↑ same way, P ↓ reverse; IncCond dI/dV = −I/V, left → raise V; V<sub>m</sub> ≈ 0.71–0.8 V<sub>oc</sub>; I<sub>m</sub> ≈ 0.78–0.92 I<sub>sc</sub>; shading → many peaks</td></tr>
+<tr><td>Microhydel</td><td>pico ≤ 5 kW, micro ≤ 100 kW, mini ≤ 2 MW, small ≤ 25 MW; P = 9.81QHη kW; N<sub>s</sub> = N√P/H<sup>5/4</sup>; Pelton high head, Francis medium, Kaplan low; cross-flow for micro; SEIG + capacitors; ELC + dump load</td></tr>
+<tr><td>Wind</td><td>P = ½ρAv³; ρ = 1.225; v × 2 → P × 8; D × 2 → P × 4; Betz 16/27 = 0.593 (v₂ = v₁/3); C<sub>p</sub> 0.4–0.5; λ = ωR/v = πDN/60v; 3-blade λ 6–8; v₂/v₁ = (h₂/h₁)<sup>1/7</sup>; Rayleigh k = 2; CF 25–35 %</td></tr>
+<tr><td>Turbines</td><td>yaw → faces wind; pitch → limits power; cut-in 3–4, rated 11–15, cut-out 25 m/s; Savonius drag, self-start; Darrieus lift, not self-start; VAWT no yaw; lift &gt; drag efficiency; multi-blade high torque low λ</td></tr>
+<tr><td>Generators</td><td>Type 1 SCIG + capacitors; Type 2 variable rotor R; Type 3 DFIG converter ~30 %, ±30 % speed; Type 4 full converter PMSG, no gearbox; LVRT; crowbar</td></tr>
+<tr><td>Other sources</td><td>biogas CH₄ 55–65 %, 20–25 MJ/m³, 35 °C, pH 6.8–7.5, C/N 25–30; KVIC floating drum, Deenbandhu fixed dome; producer gas CO + H₂; tidal E = ½ρgAR²; wave ∝ H²T; OTEC ΔT ≥ 20 °C; geothermal 25–30 °C/km</td></tr>
+<tr><td>Fuel cells</td><td>H₂ + ½O₂ → H₂O; E = −ΔG/nF = 1.23 V; η<sub>max</sub> = ΔG/ΔH = 83 %; 0.6–0.8 V on load; activation → ohmic → concentration; PEM 80 °C, AFC KOH, PAFC 200 °C, MCFC 650 °C, SOFC 800–1000 °C</td></tr>
+<tr><td>Batteries</td><td>Ah = It; Wh = V × Ah; I = C-rate × Ah; SOC + DOD = 100 %; series V adds, parallel Ah adds; Peukert I<sup>k</sup>t = const; lead-acid 2 V, 6 cells = 12 V, H₂SO₄ 1.25–1.28; Ni-Cd 1.2 V memory; Li-ion 3.6–3.7 V; LFP 3.2 V</td></tr>
+<tr><td>Storage</td><td>E = ½CV² (supercap 2.7 V); E = ½Iω² (flywheel); E = ½LI² (SMES); E = mgh (pumped hydro, 70–85 %); supercap: high power, low energy, 10⁶ cycles; Ragone: cap → supercap → battery → fuel cell</td></tr>
+<tr><td>Smart grid &amp; EV</td><td>two-way communication; PMU = phasors with GPS time; demand response; microgrid islands at PCC; BEV, HEV, PHEV, FCEV; regen braking; V2G bidirectional; range = kWh/(Wh/km)</td></tr></table>
+
+<h2>Last-day checklist</h2>
+<ol class="steps"><li>Renewable vs conventional; natural gas and nuclear are not renewable; geothermal, tidal, nuclear don't come from the sun.</li><li>Features: inexhaustible, clean, but dilute, intermittent, site-specific → storage needed.</li><li>MNRE, IREDA, NIWE Chennai, NISE, TEDA; Muppandal (wind), Kamuthi (solar); 500 GW by 2030.</li><li>Sun: fusion, 5800 K, λ<sub>max</sub> 0.5 μm, solar constant 1367 W/m², albedo 30 %, ~47 % visible.</li><li>Beam = no change of direction; diffuse = scattered; global = beam + diffuse; air mass sec θ<sub>z</sub>; STC uses AM1.5.</li><li>δ ±23.45°, zero at equinoxes; ω = 15°/h; cos θ<sub>z</sub> formula; day length 2ω<sub>s</sub>/15; tilt ≈ latitude, face south.</li><li>Pyranometer global, + shading ring diffuse, pyrheliometer beam, Campbell–Stokes hours, thermopile sensor.</li><li>FPC with selective coating ≤ 100 °C; concentrators need beam &amp; tracking; solar pond 3 zones.</li><li>PV effect: hν ≥ E<sub>g</sub>; Si 1.12 eV, 1.1 μm, V<sub>oc</sub> 0.6 V; ideal R<sub>s</sub> 0, R<sub>sh</sub> ∞; MPP = knee.</li><li>FF = V<sub>m</sub>I<sub>m</sub>/V<sub>oc</sub>I<sub>sc</sub>; η = P<sub>m</sub>/GA; I<sub>sc</sub> ∝ G; heat lowers V<sub>oc</sub> and P.</li><li>Mono highest commercial η; CdTe, CIGS, a-Si thin film; multi-junction for space.</li><li>Cell → module → array; series adds V; bypass diode vs hot spot; blocking diode vs night reverse current.</li><li>Off-grid needs battery + charge controller; grid-tie needs anti-islanding and net meter; E = kW<sub>p</sub> × PSH.</li><li>MPPT = DC-DC converter with variable duty; P&amp;O keeps direction if power rises; IncCond dI/dV = −I/V; V<sub>m</sub> ≈ 0.76 V<sub>oc</sub>.</li><li>Micro ≤ 100 kW; P = 9.81 QHη kW; cross-flow turbine; SEIG + capacitors; ELC with dump load.</li><li>Wind P ∝ v³, ∝ D²; Betz 59.3 %; λ = ωR/v; shear exponent 1/7; anemometer; site with high mean speed.</li><li>Yaw faces wind, pitch limits power; cut-in, rated, cut-out; VAWT no yaw; Savonius self-starts, Darrieus doesn't.</li><li>SCIG needs VAR; DFIG converter 30 %; PMSG direct drive full converter; variable speed → MPPT.</li><li>Biogas 55–65 % CH₄, anaerobic; tidal by moon, E ∝ R²; OTEC ΔT 20 °C; wave ∝ H²T.</li><li>Fuel cell: H₂ anode, O₂ cathode, water; 1.23 V ideal; not Carnot-limited; PEM lowest, SOFC highest temperature; work in ohmic region.</li><li>Ah capacity; C-rate; SOC + DOD = 100 %; series V adds, parallel Ah adds.</li><li>Lead-acid: PbO₂ / Pb / dilute H₂SO₄, 2 V, 6 cells, hydrometer, vent plugs, sulphation.</li><li>Ni-Cd memory effect; Li-ion 3.6–3.7 V, BMS, thermal runaway; LFP safest.</li><li>Supercap: double layer, activated carbon, E = ½CV², 2.7 V, high power low energy, 10⁶ cycles; pumped hydro most used storage.</li><li>Smart grid two-way; PMU; demand response; microgrid islanding; BEV/PHEV/FCEV; V2G bidirectional; range = kWh ÷ Wh/km.</li></ol>
+<p class="tip end"><b>All the best!</b> Now take the <b>Renewable Energy Sources and Storage Devices – Test 1</b> on FreeTestSeries and check yourself.</p>

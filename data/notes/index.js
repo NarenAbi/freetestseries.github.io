@@ -37,6 +37,7 @@ window.NOTES_INDEX = [
   { slug: "communication", subject: "Communication Systems", glyph: "AM", tone: "b", status: "ready", quick: false,
     summary: "Propagation & antennas, AM, DSB-SC, SSB, VSB, FM & PM, detectors, superheterodyne receiver, noise & noise figure, sampling, PCM, DM, line codes, ASK/FSK/PSK/QAM, information theory & coding, FDM/TDM, power line carrier communication (PLCC).", topics: 14, updated: "2026-12-16",
     book: { dir: "notes/communication/", pages: 101, w: 875, h: 1240, edition: "Dec 2026" } },
-  { slug: "renewable-energy", subject: "Renewable Energy Sources and Storage Devices", glyph: "☀", tone: "y", status: "soon",
-    summary: "Solar PV, MPPT, wind, biomass, fuel cells, batteries and energy storage." }
+  { slug: "renewable-energy", subject: "Renewable Energy Sources and Storage Devices", glyph: "☀", tone: "y", status: "ready", quick: false,
+    summary: "Solar radiation, PV cells, MPPT, microhydel, wind turbines, fuel cells, batteries, supercapacitors, smart grid and EVs — 18 chapters of handwritten notes.",
+    topics: 18, updated: "2026-12-17", book: { dir: "notes/renewable-energy/", pages: 90, w: 875, h: 1240, edition: "Dec 2026" } }
 ];
