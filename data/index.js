@@ -64,6 +64,18 @@ window.TEST_INDEX = [
     duration: 180
   },
   {
+    id: "tnpsc-ae-full-mock-06",
+    exam: "TNPSC AE",
+    category: "full",
+    subject: "Full Mock",
+    number: 6,
+    title: "Full Mock Test 6",
+    description: "Designed strictly as per the TNPSC AE (Electrical) exam syllabus to give you the actual exam experience. 200 questions · 300 marks · 3 hours · no negative marking. Keep calm, read each question carefully, understand it and answer. All the best!",
+    questions: 200,
+    marks: 300,
+    duration: 180
+  },
+  {
     id: "tnpsc-ae-circuits-01",
     exam: "TNPSC AE",
     category: "subject",
