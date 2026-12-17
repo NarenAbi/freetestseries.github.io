@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Quick Revision Notes – TNPSC AE Electrical</title>
+  <title>Study Roadmap · Notes – TNPSC AE Electrical</title>
   <meta name="description" content="Free quick revision notes and formula sheets for every TNPSC AE Electrical subject.">
   <meta name="theme-color" content="#0b1022">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1022'/%3E%3Cpath d='M18 4 8 18h7l-2 10 10-14h-7z' fill='%2319d3b7'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=24">
+  <link rel="stylesheet" href="css/style.css?v=26">
 </head>
 <body class="notes-page">
   <header class="nav solid notes-nav" id="nav">
@@ -29,29 +29,57 @@
     </div>
   </header>
 
-  <section class="notes-hero">
-    <div class="wrap">
-      <p class="pill"><span class="dot"></span> Quick revision · formula sheets</p>
-      <h1>Revise every subject <span class="grad">in minutes</span></h1>
-      <p class="lead">Short notes, key formulas, exam tips and common mistakes, subject by subject. Tick each topic as you revise it.</p>
-      <label class="notes-search">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="notes-q" type="search" placeholder="Search a subject or topic…" autocomplete="off" aria-label="Search notes">
-      </label>
-      <ul class="notes-stats" id="notes-stats"></ul>
-    </div>
-    <div class="notes-hero-art" aria-hidden="true">
-      <svg viewBox="0 0 600 200" preserveAspectRatio="none"><g><path class="w r" d="M-300 100 C -250 20, -200 20, -150 100 S -50 180, 0 100 C 50 20, 100 20, 150 100 S 250 180, 300 100 C 350 20, 400 20, 450 100 S 550 180, 600 100 C 650 20, 700 20, 750 100 S 850 180, 900 100 C 950 20, 1000 20, 1050 100 S 1150 180, 1200 100"/></g><g><path class="w y" transform="translate(-100 0)" d="M-300 100 C -250 20, -200 20, -150 100 S -50 180, 0 100 C 50 20, 100 20, 150 100 S 250 180, 300 100 C 350 20, 400 20, 450 100 S 550 180, 600 100 C 650 20, 700 20, 750 100 S 850 180, 900 100 C 950 20, 1000 20, 1050 100 S 1150 180, 1200 100"/></g><g><path class="w b" transform="translate(-200 0)" d="M-300 100 C -250 20, -200 20, -150 100 S -50 180, 0 100 C 50 20, 100 20, 150 100 S 250 180, 300 100 C 350 20, 400 20, 450 100 S 550 180, 600 100 C 650 20, 700 20, 750 100 S 850 180, 900 100 C 950 20, 1000 20, 1050 100 S 1150 180, 1200 100"/></g></svg>
-    </div>
-  </section>
+  <main class="quest library" id="library">
+    <div class="quest-sky" aria-hidden="true"></div>
+    <div class="formula-sky" id="formula-sky" aria-hidden="true"></div>
+    <div class="quest-floor" aria-hidden="true"></div>
+    <div class="wrap quest-inner">
+      <div class="section-head quest-head lib-head">
+        <p class="quest-kicker"><span class="bolt">📚</span> Your Study Roadmap</p>
+        <h1>Read, revise and <span class="grad">get exam ready</span></h1>
+        <p class="muted">Handwritten-style notebooks for every subject of the TNPSC AE Electrical syllabus. Start with any subject you like, read a few pages every day, and test yourself after each notebook. Every page you read brings you one step closer to your goal.</p>
+      </div>
 
-  <main class="band alt notes-main">
-    <div class="wrap">
-      <div id="subject-grid" class="subject-grid"></div>
-      <p class="muted notes-empty hidden" id="notes-empty">No subject matches your search.</p>
+      <div class="lib-cr copyright-slot compact"></div>
+
+      <div class="hud" id="lib-hud" aria-live="polite"></div>
+      <div class="mission" id="lib-next"></div>
+
+      <div class="world" id="lib-world">
+        <div class="world-head">
+          <span class="world-tag">Your notebooks</span>
+          <h3>Subject-wise Notes</h3>
+          <p>Tap a notebook to open it. Your reading progress is saved, so you can always continue from where you stopped.</p>
+        </div>
+        <div class="map-stage" id="lib-stage">
+          <div class="map lib-map" id="lib-map"></div>
+        </div>
+      </div>
+
+      <div class="gate lib-gate" id="lib-gate"></div>
+
+      <ul class="quest-legend">
+        <li><i class="lg done"></i> Finished</li>
+        <li><i class="lg live"></i> Reading</li>
+        <li><i class="lg next"></i> Suggested next</li>
+        <li><i class="lg new"></i> Not started</li>
+        <li><i class="lg soon"></i> Coming soon</li>
+      </ul>
+
+      <details class="list-view">
+        <summary>Prefer a simple list? Show all subjects</summary>
+        <label class="notes-search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="notes-q" type="search" placeholder="Search a subject or topic…" autocomplete="off" aria-label="Search notes">
+        </label>
+        <div id="subject-grid" class="subject-grid"></div>
+        <p class="muted notes-empty hidden" id="notes-empty">No subject matches your search.</p>
+      </details>
     </div>
-    <div class="wrap"><div class="community-slot"></div></div>
   </main>
+  <section class="band alt">
+    <div class="wrap"><div class="community-slot"></div></div>
+  </section>
 
   <footer class="footer">
     <div class="wrap footer-grid">
@@ -71,9 +99,13 @@
   <script src="js/firebase-config.js?v=5"></script>
   <script src="js/auth.js?v=5"></script>
   <script src="js/fx.js?v=5"></script>
+  <script src="data/aliases.js?v=3"></script>
+  <script src="js/storage.js?v=5"></script>
+  <script>document.write('<script src="data/index.js?t=' + Date.now().toString(36) + '"><\/script>');</script>
+  <script src="js/quest.js?v=3"></script>
   <script src="js/notes-common.js?v=1"></script>
-  <script src="js/notes.js?v=4"></script>
-  <script src="js/copyright.js?v=2"></script>
+  <script src="js/notes.js?v=5"></script>
+  <script src="js/copyright.js?v=3"></script>
   <script src="js/community.js?v=2"></script>
 </body>
 </html>

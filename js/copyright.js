@@ -32,8 +32,7 @@
   function readMs(html) { return Math.round((words(html) / WPM * 60 + START_S) * 1000); }
 
   function showNotice(kind) {
-    var key = "fts:notice:" + kind;
-    try { if (sessionStorage.getItem(key)) return; sessionStorage.setItem(key, "1"); } catch (e) {}
+    // Shown every time a test or a notebook is opened (the owners asked for it at every start).
     var ms = readMs(noticeText), secs = Math.ceil(ms / 1000);
     var box = document.createElement("div");
     box.className = "cr-notice"; box.setAttribute("role", "dialog"); box.setAttribute("aria-modal", "true"); box.setAttribute("aria-label", "Copyright notice");
@@ -51,7 +50,7 @@
   }
 
   // Pages marked data-wait keep the notices hidden until their content has loaded (no flash),
-  // then call FTS.ready(kind) to reveal them and open the timed notice once per session.
+  // then call FTS.ready(kind) to reveal them and open the timed notice.
   window.FTS = window.FTS || {};
   window.FTS.readingTimeMs = function () { return readMs(noticeText); };
   window.FTS.ready = function (kind) {

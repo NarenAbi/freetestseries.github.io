@@ -44,6 +44,12 @@ window.Quest = (function () {
     });
   };
 
+  // Subject-wise tests that go with a notebook (e.g. "digital-electronics" → Analog and Digital Electronics tests).
+  const testsForNote = (slug) => {
+    const subj = Object.keys(LOOK).find((k) => LOOK[k].notes.includes(slug));
+    return subj ? tests().filter((t) => t.category !== "full" && t.subject === subj).sort((a, b) => (a.number || 0) - (b.number || 0)) : [];
+  };
+
   // Build the whole game state from the test list + attempts (+ unfinished tests).
   function build(attempts) {
     const all = tests();
@@ -196,5 +202,5 @@ window.Quest = (function () {
     document.querySelector(".qpop-later").onclick = close;
   }
 
-  return { build, recommend, popup, close, starRow, btns, notesFor, afterTest, pctOf, stars, PASS, STAR };
+  return { build, recommend, popup, close, starRow, btns, notesFor, testsForNote, afterTest, pctOf, stars, PASS, STAR };
 })();

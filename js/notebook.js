@@ -43,7 +43,21 @@
     $("bb-prev").disabled = $("bb-first").disabled = i === 0;
     $("bb-next").disabled = Math.max(...pair) >= total;
     try { localStorage.setItem(KEY, i); } catch (e) {}
+    track(Math.max(...pair));
     loadAround(i);
+  }
+
+  // Reading progress for the Notes roadmap (new keys only; nothing older is changed):
+  // highest page reached, the notebook opened last, and the days on which the student studied.
+  function track(page) {
+    try {
+      const mk = "ets:bookmax:" + slug, prev = parseInt(localStorage.getItem(mk), 10) || 0;
+      if (page > prev) localStorage.setItem(mk, page);
+      localStorage.setItem("ets:booklast", JSON.stringify({ slug, at: Date.now() }));
+      const d = new Date(), day = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+      const days = JSON.parse(localStorage.getItem("ets:readdays") || "[]");
+      if (days[days.length - 1] !== day) { days.push(day); localStorage.setItem("ets:readdays", JSON.stringify(days.slice(-90))); }
+    } catch (e) {}
   }
 
   function size() {
