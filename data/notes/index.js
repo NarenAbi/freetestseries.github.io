@@ -39,5 +39,5 @@ window.NOTES_INDEX = [
     book: { dir: "notes/communication/", pages: 101, w: 875, h: 1240, edition: "Dec 2026" } },
   { slug: "renewable-energy", subject: "Renewable Energy Sources and Storage Devices", glyph: "☀", tone: "y", status: "ready", quick: false,
     summary: "Solar radiation, PV cells, MPPT, microhydel, wind turbines, fuel cells, batteries, supercapacitors, smart grid and EVs — 18 chapters of handwritten notes.",
-    topics: 18, updated: "2026-12-17", book: { dir: "notes/renewable-energy/", pages: 90, w: 875, h: 1240, edition: "Dec 2026" } }
+    topics: 18, updated: "2026-12-17", book: { dir: "notes/renewable-energy/", pages: 92, w: 875, h: 1240, edition: "Dec 2026" } }
 ];
