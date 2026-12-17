@@ -446,7 +446,7 @@
         <div class="row gap">
           <button class="btn primary" id="btn-solutions">View Solutions</button>
           <a class="btn ghost" href="test.html?id=${encodeURIComponent(testId)}">Retake Test</a>
-          <a class="btn ghost" href="index.html">All Tests</a>
+          <a class="btn ghost" href="index.html#tests">Quest Map</a>
         </div>
       </div>`;
     show("view-result");
@@ -455,6 +455,7 @@
     else requestAnimationFrame(() => requestAnimationFrame(() => ring.style.setProperty("--p", pct)));
     FX.countUp(ring.querySelectorAll("[data-count]"));
     if (fresh && pct >= 50) setTimeout(FX.confetti, 500);
+    if (fresh && window.Quest) setTimeout(() => Quest.afterTest(testId, pct), 1800);
     $("btn-solutions").onclick = () => renderSolutions(res, "all");
   }
 

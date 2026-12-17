@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=22">
+  <link rel="stylesheet" href="css/style.css?v=23">
 </head>
 <body class="home">
   <header class="nav" id="nav">
@@ -44,7 +44,7 @@
         <h1>Crack <span class="grad">TNPSC AE Electrical</span> with real exam practice</h1>
         <p class="lead">Timed mock tests in an exam-hall interface, with instant scores, section-wise analysis and step-by-step solutions for every question.</p>
         <div class="hero-cta">
-          <a class="btn primary lg cta-main" href="#tests">Take a free mock test →</a>
+          <a class="btn primary lg cta-main" href="#tests">Start your quest →</a>
         </div>
         <ul class="hero-stats" id="hero-stats"></ul>
       </div>
@@ -93,18 +93,58 @@
       </div>
     </section>
 
-    <!-- TESTS -->
-    <section class="band alt" id="tests">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <h2>Free mock tests</h2>
-          <p class="muted">Pick a test and start right away. Your progress is saved if the page closes.</p>
+    <!-- TESTS: Power Grid Quest (game roadmap) -->
+    <section class="quest" id="tests">
+      <div class="quest-sky" aria-hidden="true"></div>
+      <div class="quest-floor" aria-hidden="true"></div>
+      <div class="wrap quest-inner">
+        <div class="section-head quest-head reveal">
+          <p class="quest-kicker"><span class="bolt">⚡</span> Power Grid Quest</p>
+          <h2>Your road to <span class="grad">Assistant Engineer</span></h2>
+          <p class="muted">Every subject is a station on the grid. Clear a subject test with <b>60 %</b> to energise its station, collect stars, rise through the ranks — then enter the Full Mock Arena.</p>
         </div>
-        <div class="filters hidden" id="filters"></div>
-        <h3 class="group-head" id="full-mocks">Full Mock Tests <span class="muted">· full syllabus, exam length</span></h3>
-        <div id="full-list" class="test-grid"></div>
-        <h3 class="group-head" id="subject-tests">Subject-wise Tests <span class="muted">· one subject at a time</span></h3>
-        <div id="test-list" class="test-grid"></div>
+
+        <div class="hud" id="quest-hud" aria-live="polite"></div>
+        <div class="mission" id="quest-next"></div>
+
+        <div class="world" id="subject-tests">
+          <div class="world-head reveal">
+            <span class="world-tag">World 1</span>
+            <h3>Subject Stations</h3>
+            <p>Start anywhere you feel ready. The glowing ring shows the station we recommend next.</p>
+          </div>
+          <div class="map-stage" id="map-stage">
+            <div class="map" id="quest-map"></div>
+          </div>
+        </div>
+
+        <div class="gate reveal" id="arena-gate"></div>
+
+        <div class="world arena" id="full-mocks">
+          <div class="world-head reveal">
+            <span class="world-tag gold">World 2</span>
+            <h3>Full Mock Arena</h3>
+            <p>Boss levels: 200 questions · 300 marks · 3 hours — the real exam experience.</p>
+          </div>
+          <div class="arena-row" id="quest-arena"></div>
+        </div>
+
+        <ul class="quest-legend">
+          <li><i class="lg done"></i> Energised (60 %+)</li>
+          <li><i class="lg next"></i> Recommended next</li>
+          <li><i class="lg retry"></i> Recharge suggested</li>
+          <li><i class="lg live"></i> In progress</li>
+          <li><span class="qstars"><i class="on">★</i></span> 40 % · <span class="qstars"><i class="on">★</i><i class="on">★</i></span> 60 % · <span class="qstars"><i class="on">★</i><i class="on">★</i><i class="on">★</i></span> 80 %</li>
+        </ul>
+
+        <details class="list-view">
+          <summary>Prefer a simple list? Show all tests</summary>
+          <div class="filters hidden" id="filters"></div>
+          <h3 class="group-head">Full Mock Tests <span class="muted">· full syllabus, exam length</span></h3>
+          <div id="full-list" class="test-grid"></div>
+          <h3 class="group-head">Subject-wise Tests <span class="muted">· one subject at a time</span></h3>
+          <div id="test-list" class="test-grid"></div>
+        </details>
       </div>
     </section>
 
@@ -222,7 +262,9 @@
   <script src="data/aliases.js?v=3"></script>
   <script src="js/storage.js?v=5"></script>
   <script src="js/fx.js?v=5"></script>
-  <script src="js/home.js?v=6"></script>
+  <script>document.write('<script src="data/notes/index.js?t=' + Date.now().toString(36) + '"><\/script>');</script>
+  <script src="js/quest.js?v=1"></script>
+  <script src="js/home.js?v=8"></script>
   <script src="vendor/three.min.js?v=4" defer></script>
   <script src="js/hero3d.js?v=5" defer></script>
   <script src="js/copyright.js?v=2"></script>

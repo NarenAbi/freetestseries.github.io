@@ -72,9 +72,143 @@
     }).join("");
   }
 
+
+  // ---------- Power Grid Quest (game roadmap) ----------
+  let questState = null;
+  function renderQuest(attempts) {
+    const G = Quest.build(attempts || []);
+    const rec = attempts ? Quest.recommend(G) : null;
+    questState = G;
+    const r = G.rank, span = r.next ? r.next - r.from : 1, into = r.next ? Math.min(100, Math.round(((r.xp - r.from) / span) * 100)) : 100;
+    document.getElementById("quest-hud").innerHTML = `
+      <div class="hud-tile rank tilt"><span class="hud-ico">${r.icon}</span><div><small>Rank ${r.level}</small><b>${esc(r.name)}</b>
+        <div class="hud-bar"><i style="width:${into}%"></i></div><small>${r.xp} XP${r.next ? ` · ${r.next - r.xp} XP to ${esc(r.nextName)}` : " · top rank!"}</small></div></div>
+      <div class="hud-tile tilt"><span class="hud-ico">⚡</span><div><small>Stations energised</small><b>${G.cleared} / ${G.stations.length}</b>
+        <div class="hud-bar teal"><i style="width:${G.stations.length ? Math.round(G.cleared / G.stations.length * 100) : 0}%"></i></div><small>grid power ${G.stations.length ? Math.round(G.cleared / G.stations.length * 100) : 0} %</small></div></div>
+      <div class="hud-tile tilt"><span class="hud-ico star">★</span><div><small>Stars collected</small><b>${G.stars} / ${G.maxStars}</b>
+        <div class="hud-bar gold"><i style="width:${G.maxStars ? Math.round(G.stars / G.maxStars * 100) : 0}%"></i></div><small>3 stars = 80 % or more</small></div></div>`;
+
+    // Next mission
+    const next = document.getElementById("quest-next");
+    next.innerHTML = rec ? `
+      <div class="mission-card ${rec.kind}">
+        <div class="mission-orb" aria-hidden="true"><span>${rec.kind === "retry" ? "↻" : rec.kind === "arena" ? "⚔" : rec.kind === "resume" ? "▶" : "➜"}</span></div>
+        <div class="mission-copy"><p class="mission-label">${rec.kind === "retry" ? "Recommended for you" : rec.kind === "resume" ? "Unfinished mission" : "Your next mission"}</p>
+          <h3>${esc(rec.title)}</h3><p>${esc(rec.text)}</p></div>
+        <div class="mission-actions">${Quest.btns(rec.actions)}</div>
+      </div>` : `<div class="mission-card loading"><p class="muted">Loading your progress…</p></div>`;
+
+    // Recommended station (glowing ring)
+    const recSt = rec && rec.title.match(/Level (\d+)/) ? +rec.title.match(/Level (\d+)/)[1] : null;
+
+    // World 1 map
+    const map = document.getElementById("quest-map");
+    map.innerHTML = `<svg class="map-wire" aria-hidden="true"></svg>` + G.stations.map((st, i) => {
+      const state = st.inProgress ? "live" : st.cleared ? "done" : st.tried ? "retry" : "fresh";
+      return `
+      <button class="station ${state} ${recSt === st.n ? "next" : ""} tone-${st.tone}" type="button" data-st="${i}" style="--i:${i}">
+        <span class="st-lv">LV ${st.n}</span>
+        <span class="st-coin"><span class="st-face"><span class="st-glyph">${esc(st.glyph)}</span></span>
+          ${state === "done" ? `<span class="st-badge ok">✓</span>` : state === "retry" ? `<span class="st-badge re">↻</span>` : state === "live" ? `<span class="st-badge live">▶</span>` : ""}</span>
+        <span class="st-shadow"></span>
+        <span class="st-card"><b>${esc(st.short)}</b>
+          ${Quest.starRow(Math.min(3, Math.max(...st.levels.map((l) => l.stars))))}
+          <small>${st.levels.length} test${st.levels.length > 1 ? "s" : ""}${st.bestPct != null ? ` · best ${st.bestPct}%` : ""}</small></span>
+      </button>`;
+    }).join("");
+    layoutMap();
+
+    // Gate + World 2
+    const need = G.arenaNeed, have = Math.min(G.cleared, need);
+    document.getElementById("arena-gate").innerHTML = `
+      <div class="gate-arch ${G.arenaReady ? "open" : ""}">
+        <span class="gate-ico">${G.arenaReady ? "🔓" : "🔐"}</span>
+        <div><b>${G.arenaReady ? "Arena gate is open — you are ready for full mocks!" : `Arena gate opens at ${need} energised stations`}</b>
+          <div class="hud-bar gold"><i style="width:${Math.round(have / need * 100)}%"></i></div>
+          <small>${have} / ${need} stations${G.arenaReady ? "" : " · full mocks are open to everyone, but they count most after the subject stations"}</small></div>
+      </div>`;
+    document.getElementById("quest-arena").innerHTML = G.mocks.map((l, i) => `
+      <a class="boss tilt ${l.best ? "played" : ""} ${l.inProgress ? "live" : ""}" href="test.html?id=${encodeURIComponent(l.t.id)}" style="--i:${i}">
+        <span class="boss-shield"><span>${l.t.number || i + 1}</span></span>
+        <b>${esc(l.t.title)}</b>
+        ${Quest.starRow(l.stars)}
+        <small>${l.inProgress ? "▶ In progress" : l.best ? `Best ${l.best.score}/${l.t.marks} (${l.best.pct}%)` : `${l.t.questions} Qs · ${l.t.duration / 60} h`}</small>
+        <span class="boss-go">${l.inProgress ? "Resume" : l.best ? "Fight again" : "Enter"} →</span>
+      </a>`).join("");
+    FX.bindTilt(document.getElementById("tests"));
+  }
+
+  // Place stations on a winding path and draw the power line between them.
+  function layoutMap() {
+    const map = document.getElementById("quest-map");
+    if (!map || !questState) return;
+    const nodes = [...map.querySelectorAll(".station")];
+    const W = map.clientWidth, narrow = W < 640;
+    const cols = narrow ? [0.27, 0.73] : [0.14, 0.38, 0.62, 0.86];
+    const rowH = narrow ? 190 : 150;
+    const pts = nodes.map((n, i) => {
+      // snake: left→right on even rows, right→left on odd rows (desktop); zig-zag on phones
+      let x;
+      if (narrow) x = cols[i % 2];
+      else { const row = Math.floor(i / 4), k = i % 4; x = cols[row % 2 ? 3 - k : k]; }
+      const y = narrow ? 80 + i * rowH : 90 + Math.floor(i / 4) * 300 + (i % 2) * 36;
+      n.style.left = (x * 100) + "%"; n.style.top = y + "px";
+      return [x * W, y];
+    });
+    const H = (pts.length ? Math.max(...pts.map((p) => p[1])) : 0) + (narrow ? 150 : 170);
+    map.style.height = H + "px";
+    const svg = map.querySelector(".map-wire");
+    svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+    const seg = (a, b) => {
+      const dy = (b[1] - a[1]) / 2, dx = (b[0] - a[0]) / 2;
+      return Math.abs(b[1] - a[1]) > 60 ? `M${a[0]},${a[1]} C${a[0]},${a[1] + dy} ${b[0]},${b[1] - dy} ${b[0]},${b[1]}`
+        : `M${a[0]},${a[1]} C${a[0] + dx},${a[1] - 50} ${b[0] - dx},${b[1] - 50} ${b[0]},${b[1]}`;
+    };
+    let base = "", live = "";
+    for (let i = 0; i + 1 < pts.length; i++) {
+      const d = seg(pts[i], pts[i + 1]);
+      base += `<path d="${d}"/>`;
+      if (questState.stations[i].cleared) live += `<path d="${d}"/>`;
+    }
+    svg.innerHTML = `<g class="wire-base">${base}</g><g class="wire-glow">${live}</g><g class="wire-live">${live}</g>`;
+  }
+  let lmT; window.addEventListener("resize", () => { clearTimeout(lmT); lmT = setTimeout(layoutMap, 120); });
+
+  // Station details pop-up
+  document.getElementById("quest-map").addEventListener("click", (e) => {
+    const b = e.target.closest(".station"); if (!b || !questState) return;
+    const st = questState.stations[+b.dataset.st];
+    const notes = Quest.notesFor(st.subject);
+    Quest.popup(`
+      <div class="qpop-orb tone-${st.tone}"><span>${esc(st.glyph)}</span></div>
+      <p class="qpop-kicker">World 1 · Level ${st.n}</p>
+      <h2>${esc(st.subject)}</h2>
+      <p class="qpop-sub">${st.cleared ? "⚡ Station energised — aim for 3 stars in every test!" : st.tried ? `Best so far ${st.bestPct}% — reach ${Quest.PASS}% to energise this station.` : "Read the notes, then take the test. Score 60 % to energise this station."}</p>
+      <ul class="qlevels">${st.levels.map((l) => `
+        <li><span class="ql-n">${l.t.number || ""}</span>
+          <div><b>${esc(l.t.title)}</b><small>${l.t.questions} questions · ${l.t.marks} marks · ${l.t.duration} min</small></div>
+          <div class="ql-r">${Quest.starRow(l.stars)}<small>${l.best ? `Best ${l.best.score}/${l.t.marks}` : "Not played"}</small></div>
+          <a class="btn ${l.best ? "glass" : "primary"} small" href="test.html?id=${encodeURIComponent(l.t.id)}">${l.inProgress ? "Resume" : l.best ? "Play again" : "Start"} →</a></li>`).join("")}
+      </ul>
+      ${notes.length ? `<p class="qpop-label">📘 Power up first</p><div class="qpop-actions">${notes.map((n) => `<a class="btn glass" href="${n.href}">Notes: ${esc(n.title)}</a>`).join("")}</div>` : ""}
+      <p class="qpop-tip">💡 Answer the familiar questions first, then come back to the rest. Don't spend too long on one question.</p>`, { cls: "station-pop" });
+  });
+
+  // Gentle 3D parallax of the map board
+  const stage = document.getElementById("map-stage");
+  if (stage && !FX.reduce && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+    stage.addEventListener("pointermove", (e) => {
+      const r = stage.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+      stage.style.setProperty("--rx", (8 - y * 4).toFixed(2) + "deg"); stage.style.setProperty("--ry", (x * 5).toFixed(2) + "deg");
+    });
+    stage.addEventListener("pointerleave", () => { stage.style.removeProperty("--rx"); stage.style.removeProperty("--ry"); });
+  }
+
   async function renderHistory() {
     history.innerHTML = `<p class="muted">Loading your attempts…</p>`;
     const attempts = await Store.attempts();
+    renderQuest(attempts);
     attemptsByTest = {};
     attempts.forEach((a) => {
       const id = resolve(a.testId);
@@ -145,6 +279,7 @@
   Auth.requireLogin().then(async (u) => {
     showUser(u);
     renderTests();
+    renderQuest(null);
     FX.bindTilt(document);
     FX.reveal();
     FX.countUp(document.querySelectorAll("#hero-stats [data-count]"));
