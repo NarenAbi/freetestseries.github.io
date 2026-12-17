@@ -446,7 +446,7 @@
         <div class="row gap">
           <button class="btn primary" id="btn-solutions">View Solutions</button>
           <a class="btn ghost" href="test.html?id=${encodeURIComponent(testId)}">Retake Test</a>
-          <a class="btn ghost" href="index.html#tests">Quest Map</a>
+          <a class="btn ghost" href="index.html#tests">My Roadmap</a>
         </div>
       </div>`;
     show("view-result");

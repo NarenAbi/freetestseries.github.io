@@ -79,12 +79,13 @@
     const G = Quest.build(attempts || []);
     const rec = attempts ? Quest.recommend(G) : null;
     questState = G;
-    const r = G.rank, span = r.next ? r.next - r.from : 1, into = r.next ? Math.min(100, Math.round(((r.xp - r.from) / span) * 100)) : 100;
+    const r = G.rank, span = r.next ? r.next - r.from : 1, into = r.next ? Math.min(100, Math.round(((r.done - r.from) / span) * 100)) : 100;
+    const left = r.next ? r.next - r.done : 0;
     document.getElementById("quest-hud").innerHTML = `
-      <div class="hud-tile rank tilt"><span class="hud-ico">${r.icon}</span><div><small>Rank ${r.level}</small><b>${esc(r.name)}</b>
-        <div class="hud-bar"><i style="width:${into}%"></i></div><small>${r.xp} XP${r.next ? ` · ${r.next - r.xp} XP to ${esc(r.nextName)}` : " · top rank!"}</small></div></div>
-      <div class="hud-tile tilt"><span class="hud-ico">⚡</span><div><small>Stations energised</small><b>${G.cleared} / ${G.stations.length}</b>
-        <div class="hud-bar teal"><i style="width:${G.stations.length ? Math.round(G.cleared / G.stations.length * 100) : 0}%"></i></div><small>grid power ${G.stations.length ? Math.round(G.cleared / G.stations.length * 100) : 0} %</small></div></div>
+      <div class="hud-tile rank tilt"><span class="hud-ico">${r.icon}</span><div><small>Your preparation stage</small><b>${esc(r.name)}</b>
+        <div class="hud-bar"><i style="width:${into}%"></i></div><small>${r.next ? `Complete ${left} more subject${left > 1 ? "s" : ""} to reach “${esc(r.nextName)}”` : "Keep revising with full mock tests"}</small></div></div>
+      <div class="hud-tile tilt"><span class="hud-ico">⚡</span><div><small>Subjects completed</small><b>${G.cleared} / ${G.stations.length}</b>
+        <div class="hud-bar teal"><i style="width:${G.stations.length ? Math.round(G.cleared / G.stations.length * 100) : 0}%"></i></div><small>${G.taken ? `${G.taken} test${G.taken > 1 ? "s" : ""} taken · average score ${G.avg}%` : "Score 60 % or more to complete a subject"}</small></div></div>
       <div class="hud-tile tilt"><span class="hud-ico star">★</span><div><small>Stars collected</small><b>${G.stars} / ${G.maxStars}</b>
         <div class="hud-bar gold"><i style="width:${G.maxStars ? Math.round(G.stars / G.maxStars * 100) : 0}%"></i></div><small>3 stars = 80 % or more</small></div></div>`;
 
@@ -93,13 +94,13 @@
     next.innerHTML = rec ? `
       <div class="mission-card ${rec.kind}">
         <div class="mission-orb" aria-hidden="true"><span>${rec.kind === "retry" ? "↻" : rec.kind === "arena" ? "⚔" : rec.kind === "resume" ? "▶" : "➜"}</span></div>
-        <div class="mission-copy"><p class="mission-label">${rec.kind === "retry" ? "Recommended for you" : rec.kind === "resume" ? "Unfinished mission" : "Your next mission"}</p>
+        <div class="mission-copy"><p class="mission-label">${rec.kind === "retry" ? "Recommended for you" : rec.kind === "resume" ? "Continue where you left off" : "Your next step"}</p>
           <h3>${esc(rec.title)}</h3><p>${esc(rec.text)}</p></div>
         <div class="mission-actions">${Quest.btns(rec.actions)}</div>
       </div>` : `<div class="mission-card loading"><p class="muted">Loading your progress…</p></div>`;
 
     // Recommended station (glowing ring)
-    const recSt = rec && rec.title.match(/Level (\d+)/) ? +rec.title.match(/Level (\d+)/)[1] : null;
+    const recSt = rec && rec.n ? rec.n : null;
 
     // World 1 map
     const map = document.getElementById("quest-map");
@@ -107,7 +108,7 @@
       const state = st.inProgress ? "live" : st.cleared ? "done" : st.tried ? "retry" : "fresh";
       return `
       <button class="station ${state} ${recSt === st.n ? "next" : ""} tone-${st.tone}" type="button" data-st="${i}" style="--i:${i}">
-        <span class="st-lv">LV ${st.n}</span>
+        <span class="st-lv">Subject ${st.n}</span>
         <span class="st-coin"><span class="st-face"><span class="st-glyph">${esc(st.glyph)}</span></span>
           ${state === "done" ? `<span class="st-badge ok">✓</span>` : state === "retry" ? `<span class="st-badge re">↻</span>` : state === "live" ? `<span class="st-badge live">▶</span>` : ""}</span>
         <span class="st-shadow"></span>
@@ -123,9 +124,9 @@
     document.getElementById("arena-gate").innerHTML = `
       <div class="gate-arch ${G.arenaReady ? "open" : ""}">
         <span class="gate-ico">${G.arenaReady ? "🔓" : "🔐"}</span>
-        <div><b>${G.arenaReady ? "Arena gate is open — you are ready for full mocks!" : `Arena gate opens at ${need} energised stations`}</b>
+        <div><b>${G.arenaReady ? "Great progress — you are ready for the full mock tests!" : `Full mock tests are recommended after completing ${need} subjects`}</b>
           <div class="hud-bar gold"><i style="width:${Math.round(have / need * 100)}%"></i></div>
-          <small>${have} / ${need} stations${G.arenaReady ? "" : " · full mocks are open to everyone, but they count most after the subject stations"}</small></div>
+          <small>${have} of ${need} subjects completed${G.arenaReady ? "" : " · full mock tests are open to everyone, but they help most after the subject-wise tests"}</small></div>
       </div>`;
     document.getElementById("quest-arena").innerHTML = G.mocks.map((l, i) => `
       <a class="boss tilt ${l.best ? "played" : ""} ${l.inProgress ? "live" : ""}" href="test.html?id=${encodeURIComponent(l.t.id)}" style="--i:${i}">
@@ -133,7 +134,7 @@
         <b>${esc(l.t.title)}</b>
         ${Quest.starRow(l.stars)}
         <small>${l.inProgress ? "▶ In progress" : l.best ? `Best ${l.best.score}/${l.t.marks} (${l.best.pct}%)` : `${l.t.questions} Qs · ${l.t.duration / 60} h`}</small>
-        <span class="boss-go">${l.inProgress ? "Resume" : l.best ? "Fight again" : "Enter"} →</span>
+        <span class="boss-go">${l.inProgress ? "Continue" : l.best ? "Take again" : "Start"} →</span>
       </a>`).join("");
     FX.bindTilt(document.getElementById("tests"));
   }
@@ -181,16 +182,16 @@
     const notes = Quest.notesFor(st.subject);
     Quest.popup(`
       <div class="qpop-orb tone-${st.tone}"><span>${esc(st.glyph)}</span></div>
-      <p class="qpop-kicker">World 1 · Level ${st.n}</p>
+      <p class="qpop-kicker">Subject ${st.n} of ${questState.stations.length}</p>
       <h2>${esc(st.subject)}</h2>
-      <p class="qpop-sub">${st.cleared ? "⚡ Station energised — aim for 3 stars in every test!" : st.tried ? `Best so far ${st.bestPct}% — reach ${Quest.PASS}% to energise this station.` : "Read the notes, then take the test. Score 60 % to energise this station."}</p>
+      <p class="qpop-sub">${st.cleared ? "✓ Completed — well done! Keep practising to earn 3 stars (80 % or more) in every test." : st.tried ? `Your best score so far is ${st.bestPct}%. Revise the notes and aim for ${Quest.PASS}% or more to complete this subject.` : `Read the notes first, then take the test. Score ${Quest.PASS}% or more to complete this subject.`}</p>
       <ul class="qlevels">${st.levels.map((l) => `
         <li><span class="ql-n">${l.t.number || ""}</span>
           <div><b>${esc(l.t.title)}</b><small>${l.t.questions} questions · ${l.t.marks} marks · ${l.t.duration} min</small></div>
-          <div class="ql-r">${Quest.starRow(l.stars)}<small>${l.best ? `Best ${l.best.score}/${l.t.marks}` : "Not played"}</small></div>
-          <a class="btn ${l.best ? "glass" : "primary"} small" href="test.html?id=${encodeURIComponent(l.t.id)}">${l.inProgress ? "Resume" : l.best ? "Play again" : "Start"} →</a></li>`).join("")}
+          <div class="ql-r">${Quest.starRow(l.stars)}<small>${l.best ? `Best ${l.best.score}/${l.t.marks}` : "Not attempted yet"}</small></div>
+          <a class="btn ${l.best ? "glass" : "primary"} small" href="test.html?id=${encodeURIComponent(l.t.id)}">${l.inProgress ? "Continue" : l.best ? "Take again" : "Start"} →</a></li>`).join("")}
       </ul>
-      ${notes.length ? `<p class="qpop-label">📘 Power up first</p><div class="qpop-actions">${notes.map((n) => `<a class="btn glass" href="${n.href}">Notes: ${esc(n.title)}</a>`).join("")}</div>` : ""}
+      ${notes.length ? `<p class="qpop-label">📘 Revise before the test</p><div class="qpop-actions">${notes.map((n) => `<a class="btn glass" href="${n.href}">Notes: ${esc(n.title)}</a>`).join("")}</div>` : ""}
       <p class="qpop-tip">💡 Answer the familiar questions first, then come back to the rest. Don't spend too long on one question.</p>`, { cls: "station-pop" });
   });
 

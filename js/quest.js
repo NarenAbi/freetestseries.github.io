@@ -1,6 +1,6 @@
-// "Power Grid Quest": game-style roadmap logic shared by the home page and the test result page.
+// Preparation roadmap logic shared by the home page and the test result page.
 // Reads the test list (window.TEST_INDEX) and the student's attempts (from Store); it never changes
-// saved history. Subjects become "stations" (World 1), full mocks the "Arena" (World 2).
+// saved history. Step 1 = subject-wise tests, Step 2 = full mock tests.
 window.Quest = (function () {
   const PASS = 60;              // % needed to energise (clear) a station
   const STAR = [40, 60, 80];    // % for 1, 2, 3 stars
@@ -14,20 +14,21 @@ window.Quest = (function () {
     "Renewable Energy Sources and Storage Devices"
   ];
   const LOOK = {
-    "Electrical Circuits": { glyph: "Ω", tone: "r", short: "Circuits", notes: ["circuits"] },
-    "Electric and Magnetic Fields": { glyph: "∇", tone: "y", short: "EM Fields", notes: ["em-fields"] },
-    "Measurements and Instrumentation": { glyph: "⏚", tone: "b", short: "Measurements", notes: ["measurements"] },
-    "Electrical Machines": { glyph: "⚙", tone: "t", short: "Machines", notes: ["machines"] },
+    "Electrical Circuits": { glyph: "Ω", tone: "r", short: "Electrical Circuits", notes: ["circuits"] },
+    "Electric and Magnetic Fields": { glyph: "∇", tone: "y", short: "Electromagnetic Fields", notes: ["em-fields"] },
+    "Measurements and Instrumentation": { glyph: "⏚", tone: "b", short: "Measurements & Instrumentation", notes: ["measurements"] },
+    "Electrical Machines": { glyph: "⚙", tone: "t", short: "Electrical Machines", notes: ["machines"] },
     "Power Systems": { glyph: "kV", tone: "r", short: "Power Systems", notes: ["power-systems"] },
-    "Control Systems": { glyph: "G(s)", tone: "y", short: "Control", notes: ["control-systems"] },
-    "Analog and Digital Electronics": { glyph: "▷|", tone: "b", short: "Electronics", notes: ["analog-electronics", "digital-electronics"] },
-    "Power Electronics and Drives": { glyph: "SCR", tone: "t", short: "Power Electronics", notes: ["power-electronics"] },
-    "Digital Processors and Communication": { glyph: "μP", tone: "r", short: "Processors & Comm", notes: ["processors", "communication"] },
-    "Renewable Energy Sources and Storage Devices": { glyph: "☀", tone: "y", short: "Renewables", notes: ["renewable-energy"] }
+    "Control Systems": { glyph: "G(s)", tone: "y", short: "Control Systems", notes: ["control-systems"] },
+    "Analog and Digital Electronics": { glyph: "▷|", tone: "b", short: "Analog & Digital Electronics", notes: ["analog-electronics", "digital-electronics"] },
+    "Power Electronics and Drives": { glyph: "SCR", tone: "t", short: "Power Electronics & Drives", notes: ["power-electronics"] },
+    "Digital Processors and Communication": { glyph: "μP", tone: "r", short: "Processors & Communication", notes: ["processors", "communication"] },
+    "Renewable Energy Sources and Storage Devices": { glyph: "☀", tone: "y", short: "Renewable Energy", notes: ["renewable-energy"] }
   };
-  const RANKS = [
-    [0, "Trainee", "🔌"], [150, "Apprentice Lineman", "🪛"], [500, "Junior Engineer", "⚡"],
-    [1200, "Assistant Engineer", "🏅"], [2500, "Executive Engineer", "🏆"], [4000, "Chief Engineer", "👑"]
+  // Preparation stage, decided by the number of subjects completed (60 %+).
+  const STAGES = [
+    [0, "Getting Started", "🌱"], [1, "Building Strong Basics", "📘"], [3, "Gaining Confidence", "💪"],
+    [6, "Almost Exam Ready", "🎯"], [10, "Exam Ready", "🏆"]
   ];
 
   const resolve = (id) => (window.resolveTestId ? window.resolveTestId(id) : id);
@@ -79,13 +80,16 @@ window.Quest = (function () {
     });
     const mocks = all.filter((t) => t.category === "full").sort((a, b) => (a.number || 0) - (b.number || 0)).map(level);
     const cleared = stations.filter((s) => s.cleared).length;
-    const xp = Object.keys(best).reduce((x, id) => x + Math.round(best[id].score), 0) + cleared * 50;
-    let r = 0; RANKS.forEach((k, i) => { if (xp >= k[0]) r = i; });
-    const rank = { name: RANKS[r][1], icon: RANKS[r][2], level: r + 1, xp,
-      next: RANKS[r + 1] ? RANKS[r + 1][0] : null, from: RANKS[r][0], nextName: RANKS[r + 1] ? RANKS[r + 1][1] : null };
+    const stg = STAGES.map((k) => [Math.min(k[0], subjects.length), k[1], k[2]]);
+    let r = 0; stg.forEach((k, i) => { if (cleared >= k[0] && (i === 0 || k[0] > stg[i - 1][0])) r = i; });
+    const nx = stg.slice(r + 1).find((k) => k[0] > cleared);
+    const rank = { name: stg[r][1], icon: stg[r][2], done: cleared, from: stg[r][0],
+      next: nx ? nx[0] : null, nextName: nx ? nx[1] : null };
+    const taken = Object.keys(best).length;
+    const avg = taken ? Math.round(Object.keys(best).reduce((x, id) => x + best[id].pct, 0) / taken) : null;
     const allLevels = stations.flatMap((s) => s.levels).concat(mocks);
     return {
-      stations, mocks, cleared, rank, byId, last,
+      stations, mocks, cleared, rank, byId, last, taken, avg,
       arenaReady: cleared >= Math.min(ARENA_AFTER, stations.length),
       arenaNeed: Math.min(ARENA_AFTER, stations.length),
       stars: allLevels.reduce((x, l) => x + l.stars, 0), maxStars: allLevels.length * 3,
@@ -100,19 +104,19 @@ window.Quest = (function () {
     const firstOpen = (skip) => G.stations.find((s) => !s.cleared && s !== skip);
     const untaken = (st) => st.levels.find((l) => !l.best);
     const resume = G.stations.flatMap((s) => s.levels).concat(G.mocks).find((l) => l.inProgress);
-    if (resume) return { kind: "resume", title: `Resume: ${resume.t.title}`,
-      text: "You left this mission half-way. Your answers and time are saved — jump back in.",
-      actions: [{ label: "Resume mission", href: href(resume.t), primary: true }] };
+    if (resume) return { kind: "resume", title: `Continue: ${resume.t.title}`,
+      text: "You started this test earlier. Your answers and remaining time are saved, so you can continue from where you stopped.",
+      actions: [{ label: "Continue the test", href: href(resume.t), primary: true }] };
 
     const arena = () => {
       const m = G.mocks.find((l) => !l.best) || G.mocks.slice().sort((a, b) => a.best.pct - b.best.pct)[0];
-      return m ? { kind: "arena", title: `Boss level: ${m.t.title}`,
-        text: `You have energised ${G.cleared} of ${G.stations.length} stations. Time for the full 3-hour exam experience in the Full Mock Arena!`,
-        actions: [{ label: `Enter ${m.t.title}`, href: href(m.t), primary: true }] } : null;
+      return m ? { kind: "arena", title: `You are ready for ${m.t.title}`,
+        text: `You have completed ${G.cleared} of ${G.stations.length} subjects. Now take a full mock test to experience the real 3-hour exam and check your overall preparation.`,
+        actions: [{ label: `Start ${m.t.title}`, href: href(m.t), primary: true }] } : null;
     };
     const go = (st, why) => {
       const l = untaken(st) || st.levels[0];
-      return { kind: "next", title: `Next station: Level ${st.n} · ${st.short}`, text: why,
+      return { kind: "next", n: st.n, title: `Next subject: ${st.subject}`, text: why,
         actions: [{ label: `Start ${l.t.title}`, href: href(l.t), primary: true },
           ...notesFor(st.subject).slice(0, 1).map((n) => ({ label: "Read the notes first", href: n.href }))] };
     };
@@ -120,27 +124,27 @@ window.Quest = (function () {
     const a = G.latest;
     if (!a) {
       const st = G.stations[0];
-      return st ? go(st, "Every journey starts with one station. Begin with Level 1, or pick any subject you are ready for — the map is yours.") : arena();
+      return st ? go(st, "Begin with Electrical Circuits, or choose any subject you feel ready for. Read the notes first, then take the test — one subject at a time.") : arena();
     }
     const t = G.byId[resolve(a.testId)], p = pctOf(a.score, t);
     if (t.category !== "full") {
       const st = stationOf(t);
       if (p < PASS) {
         const other = untaken(st);
-        return { kind: "retry", title: `Recharge ${st.short} (Level ${st.n})`,
-          text: `Your last score was ${p}%. Revise the ${st.short} notes, fix the questions you missed, then ${other ? "try the next test of the same subject" : "take the test again"} — ${PASS}% energises this station.`,
+        return { kind: "retry", n: st.n, title: `Strengthen ${st.subject}`,
+          text: `Your last score was ${p}%. Good effort! Revise the notes, go through the solutions of the questions you missed, then ${other ? "take the next test in the same subject" : "take the test again"}. Aim for ${PASS}% or more to complete this subject.`,
           actions: [{ label: other ? `Start ${other.t.title}` : `Retake ${t.title}`, href: href(other ? other.t : t), primary: true },
             ...notesFor(st.subject).map((n) => ({ label: `Revise: ${n.title}`, href: n.href }))] };
       }
       const nx = firstOpen(st);
-      if (nx) return go(nx, `${st.short} is energised with ${p}%! ⚡ Carry the power forward to the next station.`);
-      return arena() || go(st, "All stations are energised!");
+      if (nx) return go(nx, `Well done! You scored ${p}% in ${st.subject}. Keep the momentum going with the next subject.`);
+      return arena() || go(st, "All subjects are completed — excellent work!");
     }
     // Last attempt was a full mock
     const weak = G.stations.filter((s) => s.tried).sort((x, y) => x.bestPct - y.bestPct)[0];
     const open = firstOpen();
-    if (p < PASS && (open || weak)) return go(open || weak, `Full mock score: ${p}%. Strengthen a weak station before your next full mock.`);
-    return arena() || go(G.stations[0], "Keep practising!");
+    if (p < PASS && (open || weak)) return go(open || weak, `Your full mock score was ${p}%. Strengthen your weaker subjects with subject-wise tests before your next full mock.`);
+    return arena() || go(G.stations[0], "Keep practising — every test makes you stronger.");
   }
 
   // ---------- 3D pop-up ----------
@@ -175,18 +179,18 @@ window.Quest = (function () {
     if (!t) return;
     const s = stars(pct), rec = recommend(G);
     const st = t.category === "full" ? null : G.stations.find((x) => x.subject === t.subject);
-    const head = pct >= PASS ? (t.category === "full" ? "Arena battle won!" : "Station energised!") : "Mission complete — recharge needed";
+    const head = pct >= PASS ? (t.category === "full" ? "Excellent full mock performance!" : "Subject completed — well done!") : "Good effort — let's strengthen this subject";
     const lk = st ? st : { glyph: "★", tone: "y" };
     popup(`
       <div class="qpop-orb tone-${lk.tone}"><span>${esc(lk.glyph)}</span></div>
-      <p class="qpop-kicker">${st ? `World 1 · Level ${st.n} · ${esc(st.short)}` : "World 2 · Full Mock Arena"}</p>
+      <p class="qpop-kicker">${st ? `Subject-wise test · ${esc(st.subject)}` : "Full mock test"}</p>
       <h2>${head}</h2>
       ${starRow(s)}
-      <p class="qpop-score"><b>${pct}%</b> in ${esc(t.title)} · <span>${G.rank.icon} ${esc(G.rank.name)} · ${G.rank.xp} XP</span></p>
+      <p class="qpop-score"><b>${pct}%</b> in ${esc(t.title)}</p><p class="qpop-sub">Your stage: ${G.rank.icon} <b>${esc(G.rank.name)}</b> · ${G.cleared} of ${G.stations.length} subjects completed</p>
       <div class="qpop-next">
-        <p class="qpop-label">${rec.kind === "retry" ? "🔁 Recommended" : rec.kind === "arena" ? "🏟️ Next" : "🗺️ Next mission"}</p>
+        <p class="qpop-label">${rec.kind === "retry" ? "📘 Recommended for you" : "➜ Your next step"}</p>
         <h3>${esc(rec.title)}</h3><p>${esc(rec.text)}</p>
-        <div class="qpop-actions">${btns(rec.actions)}<a class="btn glass" href="index.html#tests">Open the map</a></div>
+        <div class="qpop-actions">${btns(rec.actions)}<a class="btn glass" href="index.html#tests">View my roadmap</a></div>
       </div>
       <button class="link qpop-later" type="button">Review my result first</button>`, { cls: pct >= PASS ? "win" : "retry" });
     document.querySelector(".qpop-later").onclick = close;

@@ -925,7 +925,7 @@ body.notice-open { overflow: hidden; }
 @media (max-width: 560px) { .crn-card { padding: 1.3rem 1.1rem 1rem; } .crn-card p { font-size: .96rem; } }
 @media (prefers-reduced-motion: reduce) { .cr-notice { animation: none; } }
 
-/* ================= Power Grid Quest (game roadmap) ================= */
+/* ================= Preparation roadmap (Tests section) ================= */
 .quest { position: relative; overflow: hidden; color: #e8ecff; padding: clamp(56px, 7vw, 100px) max(4vw, 16px) clamp(60px, 7vw, 110px);
   background: radial-gradient(1200px 600px at 50% -10%, #23307a 0%, transparent 60%), linear-gradient(180deg, #070b1c 0%, #0b1130 55%, #0a0f26 100%); }
 .quest-sky { position: absolute; inset: 0; pointer-events: none; opacity: .8;
@@ -1049,10 +1049,10 @@ body.notice-open { overflow: hidden; }
 .station.fresh.tone-t .st-face { border-color: #19d3b7; }
 .station.next .st-coin::before { content: ""; position: absolute; inset: -12px; border-radius: 50%; border: 3px solid #ffd24d;
   box-shadow: 0 0 20px rgba(255, 210, 77, .8), inset 0 0 14px rgba(255, 210, 77, .5); animation: ringPulse 1.6s ease-out infinite; }
-.station.next .st-coin::after { content: "START HERE"; position: absolute; left: 50%; top: -34px; transform: translateX(-50%); white-space: nowrap;
+.station.next .st-coin::after { content: "SUGGESTED NEXT"; position: absolute; left: 50%; top: -34px; transform: translateX(-50%); white-space: nowrap;
   font-size: .62rem; font-weight: 900; letter-spacing: .1em; padding: .15rem .5rem; border-radius: 6px; color: #3a2600; background: #ffd24d; box-shadow: 0 4px 12px rgba(255, 210, 77, .5); }
-.station.next.retry .st-coin::after { content: "TRY AGAIN"; }
-.station.next.live .st-coin::after { content: "RESUME"; }
+.station.next.retry .st-coin::after { content: "PRACTISE AGAIN"; }
+.station.next.live .st-coin::after { content: "CONTINUE"; }
 .station.next .st-lv { display: none; }
 @keyframes ringPulse { 0% { transform: scale(.92); opacity: 1; } 100% { transform: scale(1.25); opacity: 0; } }
 
