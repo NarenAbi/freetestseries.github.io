@@ -75,6 +75,19 @@
 
   // ---------- Power Grid Quest (game roadmap) ----------
   let questState = null;
+  // Analog score meter: 270° dial with score bands, a filled arc and a needle at the best score.
+  function meterSvg(best) {
+    const pct = best == null ? 0 : Math.max(0, Math.min(100, best));
+    const arc = (from, to, cls) => `<circle class="${cls}" cx="60" cy="60" r="44" pathLength="100" stroke-dasharray="${(to - from) * 0.75} 100" stroke-dashoffset="${-from * 0.75}"/>`;
+    const ticks = Array.from({ length: 11 }, (_, k) => `<line class="mt-tick${k % 5 ? "" : " major"}" x1="104" y1="60" x2="${k % 5 ? 98 : 95}" y2="60" transform="rotate(${135 + k * 27} 60 60)"/>`).join("");
+    return `<svg class="mt-svg" viewBox="0 0 120 120" aria-hidden="true">
+      <g transform="rotate(135 60 60)">${arc(0, 40, "z z1")}${arc(40, 60, "z z2")}${arc(60, 80, "z z3")}${arc(80, 100, "z z4")}
+        ${best != null ? `<circle class="mt-fill" cx="60" cy="60" r="44" pathLength="100" stroke-dasharray="${pct * 0.75} 100"/>` : ""}</g>
+      ${ticks}
+      <g class="mt-needle" style="--a:${135 + pct * 2.7}deg"><path d="M52 55 L102 60 L52 65 Z"/><circle cx="60" cy="60" r="4"/></g>
+    </svg>`;
+  }
+
   function renderQuest(attempts) {
     const G = Quest.build(attempts || []);
     const rec = attempts ? Quest.recommend(G) : null;
@@ -109,7 +122,10 @@
       return `
       <button class="station ${state} ${recSt === st.n ? "next" : ""} tone-${st.tone}" type="button" data-st="${i}" style="--i:${i}">
         <span class="st-lv">Subject ${st.n}</span>
-        <span class="st-coin"><span class="st-face"><span class="st-glyph">${esc(st.glyph)}</span></span>
+        <span class="st-coin meter">${meterSvg(st.bestPct)}
+          <span class="mt-cap"><span class="st-glyph">${esc(st.glyph)}</span></span>
+          <span class="mt-read">${st.bestPct != null ? `${st.bestPct}%` : "NEW"}</span>
+          <span class="mt-glass"></span>
           ${state === "done" ? `<span class="st-badge ok">✓</span>` : state === "retry" ? `<span class="st-badge re">↻</span>` : state === "live" ? `<span class="st-badge live">▶</span>` : ""}</span>
         <span class="st-shadow"></span>
         <span class="st-card"><b>${esc(st.short)}</b>
