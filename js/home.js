@@ -10,8 +10,11 @@
   const tests = window.TEST_INDEX;
   tests.forEach((t) => { byId[t.id] = t; });
   const qCount = tests.reduce((t, x) => t + x.questions, 0);
+  const notesList = (window.NOTES_INDEX || []).filter((n) => n.status === "ready" && n.book);
+  const notePages = notesList.reduce((t, n) => t + n.book.pages, 0);
+  const subjTests = tests.filter((t) => t.category !== "full"), fullTests = tests.filter((t) => t.category === "full");
   document.getElementById("hero-stats").innerHTML = [
-    [tests.length, "Mock tests"], [qCount, "Questions"], [11, "Subjects"], ["₹0", "Forever"]
+    [tests.length, "Practice tests"], [qCount, "Questions"], [notesList.length, "Notebooks"], ["₹0", "Forever"]
   ].map(([n, l]) => `<li><b data-count="${typeof n === "number" ? n : ""}">${n}</b><span>${l}</span></li>`).join("");
 
   const ICON = {
@@ -35,6 +38,75 @@
       <span class="f-icon"><svg viewBox="0 0 24 24" aria-hidden="true">${ICON[ic]}</svg></span>
       <h3>${t}</h3><p>${d}</p>
     </div>`).join("");
+
+  // "Everything you need" tiles and the exam pattern strip
+  const kit = [
+    ["📝", "t", "Subject-wise tests", `${subjTests.length} tests`, "Practise one subject at a time and strengthen your weak areas before the big exam.", "#subject-tests", "Start a subject test"],
+    ["🏆", "y", "Full mock tests", `${fullTests.length} full papers`, "200 questions · 300 marks · 3 hours. Feel the real exam, beat the clock and check your overall preparation.", "#full-mocks", "Take a full mock"],
+    ["📚", "b", "Revision notebooks", `${notesList.length} subjects · ${notePages} pages`, "Handwritten-style short notes with every formula, graph and exam tip. Read on any device.", "notes.html", "Open the notes"],
+    ["💡", "r", "Solutions & analysis", "Every question", "Instant score, accuracy and section-wise analysis, with a clear step-by-step solution for every question.", "#how", "See how it works"]
+  ];
+  document.getElementById("kit-grid").innerHTML = kit.map(([ic, tone, t, n, d, href, cta], i) => `
+    <a class="kit-card tilt reveal tone-${tone}" href="${href}" style="--d:${i * 90}ms">
+      <span class="kit-ico"><span>${ic}</span></span>
+      <b class="kit-n">${n}</b>
+      <h3>${t}</h3><p>${d}</p>
+      <span class="kit-go">${cta} →</span>
+    </a>`).join("");
+  document.getElementById("pattern").innerHTML = `
+    <span class="pt-label">The real exam pattern</span>
+    ${[["200", "questions"], ["300", "marks"], ["1½", "marks each"], ["3 h", "duration"], ["0", "negative marks"]].map(([b, l]) => `<span class="pt-item"><b>${b}</b><small>${l}</small></span>`).join("")}`;
+  const ntFacts = document.getElementById("nt-facts");
+  if (ntFacts) ntFacts.innerHTML = [[notesList.length, "subjects"], [notePages, "pages"], ["Free", "to read"]].map(([b, l]) => `<li><b>${b}</b><span>${l}</span></li>`).join("");
+
+  // 3D syllabus wheel: every subject, with its notebook and its test
+  (function syllabus() {
+    const ring = document.getElementById("syl-ring"), stage = document.getElementById("syl-stage");
+    if (!ring || !window.Quest) return;
+    const subs = Quest.build([]).stations;
+    const n = subs.length; if (!n) return;
+    ring.innerHTML = subs.map((st, i) => {
+      const nb = Quest.notesFor(st.subject), t = st.levels[0];
+      return `<div class="syl-card tone-${st.tone}" style="--k:${i}">
+        <span class="syl-sphere"><span>${esc(st.glyph)}</span></span>
+        <small>Subject ${st.n}</small><b>${esc(st.subject)}</b>
+        <span class="syl-meta">${st.levels.length} test${st.levels.length > 1 ? "s" : ""}${nb.length ? ` · ${nb.length} notebook${nb.length > 1 ? "s" : ""}` : ""}</span>
+        <span class="syl-acts">${nb.length ? `<a class="syl-a" href="${nb[0].href}">Notes</a>` : ""}${t ? `<a class="syl-a test" href="test.html?id=${encodeURIComponent(t.t.id)}">Test</a>` : ""}</span>
+      </div>`;
+    }).join("");
+    const step = 360 / n;
+    let rot = 0, target = null, paused = false, drag = null;
+    const radius = () => { const w = ring.firstElementChild.offsetWidth; return Math.round((w / 2) / Math.tan(Math.PI / n) + 26); };
+    let R = radius();
+    const cards = [...ring.children];
+    const front = () => ((Math.round(-rot / step) % n) + n) % n;
+    const draw = () => {
+      ring.style.transform = `translateZ(${-R}px) rotateY(${rot}deg)`;
+      cards.forEach((c, i) => {
+        c.style.transform = `rotateY(${i * step}deg) translateZ(${R}px)`;
+        const d = Math.abs((((i * step + rot) % 360) + 540) % 360 - 180);   // 0 = facing the student
+        c.classList.toggle("front", d < step / 2);
+        c.style.opacity = d > 100 ? 0.25 : 1;
+      });
+      const f = subs[front()]; document.getElementById("syl-name").textContent = f ? f.subject : "";
+    };
+    const tick = () => {
+      if (target != null) { rot += (target - rot) * 0.12; if (Math.abs(target - rot) < 0.05) { rot = target; target = null; } }
+      else if (!paused && !drag && !FX.reduce) rot -= 0.06;
+      draw(); requestAnimationFrame(tick);
+    };
+    const go = (dir) => { target = Math.round((target != null ? target : rot) / step) * step + dir * step; };
+    document.getElementById("syl-prev").onclick = () => go(1);
+    document.getElementById("syl-next").onclick = () => go(-1);
+    stage.addEventListener("pointerenter", () => { paused = true; });
+    stage.addEventListener("pointerleave", () => { paused = false; });
+    stage.addEventListener("pointerdown", (e) => { if (e.target.closest("a")) return; drag = { x: e.clientX, r: rot }; target = null; stage.setPointerCapture(e.pointerId); });
+    stage.addEventListener("pointermove", (e) => { if (drag) rot = drag.r + (e.clientX - drag.x) * 0.35; });
+    const end = () => { if (drag) { drag = null; target = Math.round(rot / step) * step; } };
+    stage.addEventListener("pointerup", end); stage.addEventListener("pointercancel", end);
+    window.addEventListener("resize", () => { R = radius(); });
+    draw(); requestAnimationFrame(tick);
+  })();
 
   let attemptsByTest = {};
 
@@ -144,14 +216,21 @@
           <div class="hud-bar gold"><i style="width:${Math.round(have / need * 100)}%"></i></div>
           <small>${have} of ${need} subjects completed${G.arenaReady ? "" : " · full mock tests are open to everyone, but they help most after the subject-wise tests"}</small></div>
       </div>`;
-    document.getElementById("quest-arena").innerHTML = G.mocks.map((l, i) => `
-      <a class="boss tilt ${l.best ? "played" : ""} ${l.inProgress ? "live" : ""}" href="test.html?id=${encodeURIComponent(l.t.id)}" style="--i:${i}">
-        <span class="boss-shield"><span>${l.t.number || i + 1}</span></span>
-        <b>${esc(l.t.title)}</b>
+    document.getElementById("quest-arena").innerHTML = G.mocks.map((l, i) => {
+      const no = String(l.t.number || i + 1).padStart(2, "0");
+      const stamp = l.inProgress ? ["live", "In progress"] : l.best ? [l.best.pct >= Quest.PASS ? "pass" : "try", `Best ${l.best.pct}%`] : ["ready", "Ready"];
+      return `
+      <a class="ticket tilt ${l.best ? "played" : ""} ${l.inProgress ? "live" : ""}" href="test.html?id=${encodeURIComponent(l.t.id)}" style="--i:${i}">
+        <span class="tk-head"><small>Hall ticket</small><b>Full Mock Test</b></span>
+        <span class="tk-no">${no}</span>
+        <span class="tk-rows"><span><b>${l.t.questions}</b>questions</span><span><b>${l.t.marks}</b>marks</span><span><b>${l.t.duration / 60} h</b>time</span></span>
+        <span class="tk-stamp ${stamp[0]}">${stamp[1]}</span>
         ${Quest.starRow(l.stars)}
-        <small>${l.inProgress ? "▶ In progress" : l.best ? `Best ${l.best.score}/${l.t.marks} (${l.best.pct}%)` : `${l.t.questions} Qs · ${l.t.duration / 60} h`}</small>
-        <span class="boss-go">${l.inProgress ? "Continue" : l.best ? "Take again" : "Start"} →</span>
-      </a>`).join("");
+        <span class="tk-bar"><i style="width:${l.best ? l.best.pct : 0}%"></i></span>
+        <span class="tk-code" aria-hidden="true"></span>
+        <span class="tk-go">${l.inProgress ? "Continue" : l.best ? "Take again" : "Enter the hall"} →</span>
+      </a>`;
+    }).join("");
     FX.bindTilt(document.getElementById("tests"));
   }
 
@@ -234,31 +313,41 @@
     });
     renderTests();
     if (!attempts.length) {
-      history.innerHTML = `<div class="empty"><p>You haven't taken a test yet.</p><a class="btn primary" href="#tests">Take your first mock</a></div>`;
+      history.innerHTML = `<div class="cheer empty-cheer"><span aria-hidden="true">🚀</span><p>Your journey starts with one test. Pick any subject you feel ready for — your scores and progress will appear right here.</p><a class="cta-3d" href="#subject-tests"><span class="cta-face">Take your first test</span><span class="cta-arrow" aria-hidden="true">→</span></a></div>`;
       return;
     }
     const avgAcc = Math.round(attempts.reduce((t, a) => t + (a.accuracy || 0), 0) / attempts.length);
     const totalTime = attempts.reduce((t, a) => t + (a.timeTaken || 0), 0);
+    const pctOf = (a) => (a.maxScore ? Math.max(0, Math.round((a.score / a.maxScore) * 100)) : 0);
+    const sorted = attempts.slice().sort((x, y) => y.at - x.at);
+    const last = sorted[0], prev = sorted.find((a, k) => k > 0 && resolve(a.testId) === resolve(last.testId)) || sorted[1];
+    const lp = pctOf(last), pp = prev ? pctOf(prev) : null;
+    const cheer = pp == null ? "Great start! Every test you take shows you exactly what to revise next."
+      : lp > pp ? `You improved from ${pp}% to ${lp}% — your hard work is paying off. Keep going!`
+      : lp === pp ? `Steady at ${lp}%. Revise the questions you missed and push for the next level!`
+      : `Your last score was ${lp}%. Every expert has off days — read the solutions, revise the notes and try again.`;
+    const bestP = Math.max(...attempts.map(pctOf));
     history.innerHTML = `
-      <ul class="my-stats">
-        <li><b>${attempts.length}</b><span>Tests taken</span></li>
-        <li><b>${Object.keys(attemptsByTest).length}</b><span>Different tests</span></li>
-        <li><b>${avgAcc}%</b><span>Average accuracy</span></li>
-        <li><b>${fmtTime(totalTime / 1000)}</b><span>Practice time</span></li>
-      </ul>
-      <div class="table-wrap"><table class="table">
-        <thead><tr><th>Test</th><th class="num">Score</th><th class="num">Accuracy</th><th>Date</th><th></th></tr></thead>
-        <tbody>
-          ${attempts.map((a) => `
-            <tr>
-              <td>${esc((byId[resolve(a.testId)] || a).title)}</td>
-              <td class="num"><b>${esc(a.score)}</b> / ${esc(a.maxScore)}</td>
-              <td class="num">${esc(a.accuracy)}%</td>
-              <td class="nowrap">${new Date(a.at).toLocaleDateString()}</td>
-              <td class="nowrap"><a href="test.html?id=${encodeURIComponent(resolve(a.testId))}&attempt=${encodeURIComponent(a.at)}">Result &amp; solutions →</a></td>
-            </tr>`).join("")}
-        </tbody>
-      </table></div>`;
+      <div class="hud my-hud">
+        <div class="hud-tile tilt"><span class="hud-ico">📝</span><div><small>Tests taken</small><b>${attempts.length}</b><small>${Object.keys(attemptsByTest).length} different tests</small></div></div>
+        <div class="hud-tile tilt"><span class="hud-ico star">🎯</span><div><small>Average accuracy</small><b>${avgAcc}%</b><div class="hud-bar gold"><i style="width:${avgAcc}%"></i></div></div></div>
+        <div class="hud-tile tilt"><span class="hud-ico">🏅</span><div><small>Best score</small><b>${bestP}%</b><div class="hud-bar teal"><i style="width:${bestP}%"></i></div></div></div>
+        <div class="hud-tile tilt"><span class="hud-ico fire">⏱</span><div><small>Practice time</small><b>${fmtTime(totalTime / 1000)}</b><small>time well spent</small></div></div>
+      </div>
+      <div class="cheer"><span aria-hidden="true">🌟</span><p>${esc(cheer)}</p></div>
+      <ul class="att-list">
+        ${sorted.map((a, k) => {
+          const t = byId[resolve(a.testId)], p = pctOf(a), cls = p >= 60 ? "good" : p >= 40 ? "mid" : "low";
+          return `
+          <li class="att ${cls}" style="--i:${Math.min(k, 12)}">
+            <span class="att-meter mini-meter" style="--mt:${p >= 60 ? "#19d3b7" : p >= 40 ? "#ffb020" : "#ff5a6e"}">${meterSvg(p)}<b>${p}%</b></span>
+            <div class="att-main"><b>${esc((t || a).title)}</b>
+              <small>${t && t.category === "full" ? "Full mock test" : "Subject-wise test"} · ${new Date(a.at).toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" })}</small>
+              <span class="att-chips"><span>Score <b>${esc(a.score)}</b> / ${esc(a.maxScore)}</span><span>Accuracy <b>${esc(a.accuracy)}%</b></span>${a.timeTaken ? `<span>Time <b>${fmtTime(a.timeTaken / 1000)}</b></span>` : ""}</span></div>
+            <a class="btn glass small" href="test.html?id=${encodeURIComponent(resolve(a.testId))}&attempt=${encodeURIComponent(a.at)}">Result &amp; solutions →</a>
+          </li>`;
+        }).join("")}
+      </ul>`;
   }
 
   function setFilter(exam) {

@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=28">
+  <link rel="stylesheet" href="css/style.css?v=29">
 </head>
 <body class="home">
   <header class="nav" id="nav">
@@ -42,9 +42,10 @@
       <div class="hero-copy">
         <p class="pill"><span class="dot"></span> 100% free · free student account</p>
         <h1>Crack <span class="grad">TNPSC AE Electrical</span> with real exam practice</h1>
-        <p class="lead">Timed mock tests in an exam-hall interface, with instant scores, section-wise analysis and step-by-step solutions for every question.</p>
+        <p class="lead">Subject-wise tests, full mock tests and handwritten revision notes — with instant scores, section-wise analysis and step-by-step solutions for every question.</p>
         <div class="hero-cta">
-          <a class="btn primary lg cta-main" href="#tests">Start preparing →</a>
+          <a class="cta-3d" href="#tests"><span class="cta-face">Start preparing</span><span class="cta-arrow" aria-hidden="true">→</span></a>
+          <a class="cta-3d ghost" href="notes.html"><span class="cta-face">📚 Revision notes</span></a>
         </div>
         <ul class="hero-stats" id="hero-stats"></ul>
       </div>
@@ -57,38 +58,32 @@
   </section>
 
   <main>
-    <!-- EXAM TRACKS -->
-    <section class="band" id="tracks">
-      <div class="wrap">
+    <!-- WHAT YOU GET + SYLLABUS -->
+    <section class="quest kit" id="tracks">
+      <div class="quest-sky" aria-hidden="true"></div>
+      <div class="wrap quest-inner">
         <div class="section-head reveal">
-          <h2>Your exam</h2>
-          <p class="muted">Every test follows the official TNPSC pattern and marking scheme.</p>
+          <p class="quest-kicker"><span class="bolt">⚡</span> TNPSC AE Electrical · all in one place</p>
+          <h2>Everything you need to <span class="grad">crack the exam</span></h2>
+          <p class="muted">Learn a subject, practise it, check your score, fix your weak areas — and repeat. Everything here is free, and new tests and notes keep getting added.</p>
         </div>
-        <div class="tracks">
-          <article class="track tilt reveal" data-exam="TNPSC AE">
-            <div class="track-glow tnpsc"></div>
-            <div class="track-top"><span class="exam-tag tnpsc">TNPSC AE</span><span class="track-icon">⚡</span></div>
-            <h3>TNPSC Assistant Engineer (Electrical)</h3>
-            <ul class="facts">
-              <li><b>200</b><span>Questions</span></li>
-              <li><b>300</b><span>Marks</span></li>
-              <li><b>3 h</b><span>Paper I</span></li>
-            </ul>
-            <p class="muted">Degree-standard Electrical Engineering MCQs. No negative marking.</p>
-            <button class="btn ghost block" data-go="TNPSC AE">See TNPSC tests →</button>
-          </article>
-          <article class="track tilt reveal subjects-card">
-            <div class="track-glow gate"></div>
-            <div class="track-top"><span class="exam-tag gate">Syllabus</span><span class="track-icon">∿</span></div>
-            <h3>All 11 subjects of Paper I</h3>
-            <ul class="subject-list">
-              <li>Electric Circuits</li><li>Electromagnetic Fields</li><li>Measurements &amp; Instrumentation</li>
-              <li>Control Systems</li><li>Electrical Machines</li><li>Power Systems</li>
-              <li>Analog &amp; Digital Electronics</li><li>Power Electronics &amp; Drives</li><li>Microprocessors</li>
-              <li>Signals &amp; Communication</li><li>Renewable Energy &amp; Utilization</li>
-            </ul>
-            <p class="muted">Full mocks follow the official subject weightage; subject tests go deep into one area.</p>
-          </article>
+        <div class="kit-grid" id="kit-grid"></div>
+        <div class="pattern reveal" id="pattern"></div>
+
+        <div class="syl reveal" id="syllabus">
+          <div class="world-head">
+            <span class="world-tag">Your syllabus</span>
+            <h3>Every subject of Paper I</h3>
+            <p>Spin the wheel and pick a subject. Each one has its own notebook and subject-wise test.</p>
+          </div>
+          <div class="syl-stage" id="syl-stage">
+            <div class="syl-ring" id="syl-ring"></div>
+          </div>
+          <div class="syl-ctrl">
+            <button class="syl-btn" id="syl-prev" type="button" aria-label="Previous subject">‹</button>
+            <span id="syl-name" class="syl-name" aria-live="polite"></span>
+            <button class="syl-btn" id="syl-next" type="button" aria-label="Next subject">›</button>
+          </div>
         </div>
       </div>
     </section>
@@ -124,10 +119,14 @@
         <div class="world arena" id="full-mocks">
           <div class="world-head reveal">
             <span class="world-tag gold">Step 2</span>
-            <h3>Full Mock Tests</h3>
-            <p>200 questions · 300 marks · 3 hours — just like the real exam.</p>
+            <h3>Full Mock Tests · the exam hall</h3>
+            <p>Collect your hall ticket and sit the full paper: 200 questions · 300 marks · 3 hours — just like the real exam.</p>
           </div>
-          <div class="arena-row" id="quest-arena"></div>
+          <div class="hall">
+            <div class="hall-lights" aria-hidden="true"><i></i><i></i><i></i></div>
+            <div class="arena-row tickets" id="quest-arena"></div>
+            <div class="hall-floor" aria-hidden="true"></div>
+          </div>
         </div>
 
         <ul class="quest-legend">
@@ -150,17 +149,22 @@
     </section>
 
     <!-- NOTES TEASER -->
-    <section class="band" id="notes-teaser">
-      <div class="wrap notes-teaser reveal">
+    <section class="quest library-teaser" id="notes-teaser">
+      <div class="quest-sky" aria-hidden="true"></div>
+      <div class="wrap notes-teaser dark reveal">
         <div class="nt-copy">
-          <p class="note-kicker">New · Quick revision</p>
-          <h2>Short notes &amp; formula sheets for every subject</h2>
-          <p class="muted">Handwritten-style notebooks with every formula, graph, table and exam trap. Flip through them page by page, on any device.</p>
-          <a class="btn primary lg cta-main" href="notes.html">Open revision notes →</a>
+          <p class="quest-kicker"><span class="bolt">📚</span> Study roadmap</p>
+          <h2>Handwritten notes for <span class="grad">every subject</span></h2>
+          <p class="muted">Every formula, graph, table and exam tip in beautiful notebooks you can flip page by page — on your phone or computer. Your reading progress is saved, so you always continue from where you stopped.</p>
+          <ul class="nt-facts" id="nt-facts"></ul>
+          <a class="cta-3d" href="notes.html"><span class="cta-face">Open revision notes</span><span class="cta-arrow" aria-hidden="true">→</span></a>
         </div>
-        <div class="nt-art" aria-hidden="true">
-          <span class="glyph big tone-r">Ω</span><span class="glyph big tone-y">∇</span><span class="glyph big tone-b">G(s)</span>
-          <span class="glyph big tone-t">⚙</span><span class="glyph big tone-r">kV</span><span class="glyph big tone-b">μP</span>
+        <div class="nt-orbit" aria-hidden="true">
+          <span class="nt-sun"><span>📖</span></span>
+          <span class="nt-path p1"><span class="nt-pl tone-r">Ω</span></span>
+          <span class="nt-path p2"><span class="nt-pl tone-y">∇</span></span>
+          <span class="nt-path p3"><span class="nt-pl tone-b">G(s)</span></span>
+          <span class="nt-path p4"><span class="nt-pl tone-t">kV</span></span>
         </div>
       </div>
     </section>
@@ -226,9 +230,11 @@
     </section>
 
     <!-- HISTORY -->
-    <section class="band" id="history-band">
-      <div class="wrap">
+    <section class="quest history-q" id="history-band">
+      <div class="quest-sky" aria-hidden="true"></div>
+      <div class="wrap quest-inner">
         <div class="section-head reveal">
+          <p class="quest-kicker"><span class="bolt">📈</span> Your progress journey</p>
           <h2>My attempts</h2>
           <p class="muted" id="history-note">Saved only in this browser.</p>
         </div>
@@ -265,7 +271,7 @@
   <script src="js/fx.js?v=5"></script>
   <script>document.write('<script src="data/notes/index.js?t=' + Date.now().toString(36) + '"><\/script>');</script>
   <script src="js/quest.js?v=3"></script>
-  <script src="js/home.js?v=10"></script>
+  <script src="js/home.js?v=12"></script>
   <script src="vendor/three.min.js?v=4" defer></script>
   <script src="js/hero3d.js?v=5" defer></script>
   <script src="js/copyright.js?v=3"></script>
