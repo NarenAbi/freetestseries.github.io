@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=30">
+  <link rel="stylesheet" href="css/style.css?v=31">
 </head>
 <body class="home">
   <header class="nav" id="nav">
@@ -207,13 +207,32 @@
       <div class="wrap reveal"><div class="community-slot"></div></div>
     </section>
 
-    <section class="band" id="features">
-      <div class="wrap">
+    <section class="quest exam-sim" id="features">
+      <div class="quest-sky" aria-hidden="true"></div>
+      <div class="wrap quest-inner">
         <div class="section-head reveal">
-          <h2>Everything the real exam has</h2>
+          <p class="quest-kicker"><span class="bolt">🖥️</span> Real exam experience</p>
+          <h2>Everything <span class="grad">the real exam has</span></h2>
           <p class="muted">Practise the interface as much as the syllabus, so exam day feels familiar.</p>
         </div>
-        <div class="features" id="feature-list"></div>
+        <div class="sim-grid">
+          <div class="sim-stage reveal" aria-hidden="true">
+            <div class="sim-screen">
+              <div class="sim-bar"><span class="sim-dots"><i></i><i></i><i></i></span><b>Full Mock Test 1</b><span class="sim-timer" id="sim-timer">02:59:59</span></div>
+              <div class="sim-body">
+                <div class="sim-q">
+                  <small>Question 12 of 200 · 1½ marks</small>
+                  <p>The power factor of a purely resistive circuit is</p>
+                  <ul class="sim-opts" id="sim-opts"><li><i>A</i>0</li><li><i>B</i>0.5</li><li><i>C</i>1</li><li><i>D</i>0.707</li><li><i>E</i>Answer not known</li></ul>
+                  <div class="sim-btns"><span>Mark for review</span><span class="go">Save &amp; next →</span></div>
+                </div>
+                <div class="sim-pal" id="sim-pal"></div>
+              </div>
+            </div>
+            <div class="sim-stand"></div>
+          </div>
+          <div class="features sim-feats" id="feature-list"></div>
+        </div>
       </div>
     </section>
 
@@ -304,7 +323,7 @@
   <script src="js/fx.js?v=5"></script>
   <script>document.write('<script src="data/notes/index.js?t=' + Date.now().toString(36) + '"><\/script>');</script>
   <script src="js/quest.js?v=3"></script>
-  <script src="js/home.js?v=15"></script>
+  <script src="js/home.js?v=16"></script>
   <script src="vendor/three.min.js?v=4" defer></script>
   <script src="js/hero3d.js?v=5" defer></script>
   <script src="js/copyright.js?v=3"></script>

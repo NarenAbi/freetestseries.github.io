@@ -32,11 +32,27 @@
     ["book", "Worked solutions", "A clear explanation for every question, filterable by wrong or skipped."],
     ["phone", "Your history, anywhere", "Sign in on any phone or computer to see every past attempt and its solutions."]
   ];
+  const fTones = ["r", "t", "y", "b", "t", "r"];
   document.getElementById("feature-list").innerHTML = features.map(([ic, t, d], i) => `
-    <div class="feature tilt reveal" style="--d:${i * 70}ms">
+    <div class="feature sim-feat tilt reveal tone-${fTones[i]}" style="--d:${i * 70}ms">
       <span class="f-icon"><svg viewBox="0 0 24 24" aria-hidden="true">${ICON[ic]}</svg></span>
-      <h3>${t}</h3><p>${d}</p>
+      <div><h3>${t}</h3><p>${d}</p></div>
     </div>`).join("");
+  // Live exam-screen demo: ticking timer, palette filling in, an option being chosen
+  const simPal = document.getElementById("sim-pal");
+  if (simPal) {
+    const st = ["ans", "ans", "not", "ans", "rev", "ans", "ans", "not", "ans", "ans", "rev", "cur"];
+    simPal.innerHTML = Array.from({ length: 30 }, (_, k) => `<i class="${st[k] || ""}">${k + 1}</i>`).join("");
+    let left = 3 * 3600 - 1, step = 0; const tEl = document.getElementById("sim-timer"), opts = document.querySelectorAll("#sim-opts li"), cells = simPal.querySelectorAll("i");
+    const pad = (n) => String(n).padStart(2, "0");
+    if (!FX.reduce) setInterval(() => {
+      left = left > 0 ? left - 1 : 3 * 3600 - 1;
+      tEl.textContent = `${pad(Math.floor(left / 3600))}:${pad(Math.floor(left / 60) % 60)}:${pad(left % 60)}`;
+      step++;
+      if (step % 3 === 0) { opts.forEach((o) => o.classList.remove("pick")); opts[2].classList.toggle("pick", step % 6 === 0); }
+      if (step % 2 === 0) { const c = cells[12 + (step / 2) % 18]; c.className = ["ans", "ans", "rev", "not"][(step / 2) % 4]; }
+    }, 1000);
+  }
 
 
   // Exam names flip in the hero headline
