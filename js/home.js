@@ -11,7 +11,6 @@
   tests.forEach((t) => { byId[t.id] = t; });
   const qCount = tests.reduce((t, x) => t + x.questions, 0);
   const notesList = (window.NOTES_INDEX || []).filter((n) => n.status === "ready" && n.book);
-  const notePages = notesList.reduce((t, n) => t + n.book.pages, 0);
   const subjTests = tests.filter((t) => t.category !== "full"), fullTests = tests.filter((t) => t.category === "full");
   document.getElementById("hero-stats").innerHTML = [
     [tests.length, "Practice tests"], [qCount, "Questions"], [notesList.length, "Notebooks"], ["₹0", "Forever"]
@@ -67,7 +66,7 @@
   const kit = [
     ["📝", "t", "Subject-wise tests", `${subjTests.length} tests`, "Practise one subject at a time and strengthen your weak areas before the big exam.", "#subject-tests", "Start a subject test"],
     ["🏆", "y", "Full mock tests", `${fullTests.length} full papers`, "200 questions · 300 marks · 3 hours. Feel the real exam, beat the clock and check your overall preparation.", "#full-mocks", "Take a full mock"],
-    ["📚", "b", "Revision notebooks", `${notesList.length} subjects · ${notePages} pages`, "Handwritten-style short notes with every formula, graph and exam tip. Read on any device.", "notes.html", "Open the notes"],
+    ["📚", "b", "Revision notebooks", `${notesList.length} subjects`, "Handwritten-style short notes with every formula, graph and exam tip. Read on any device.", "notes.html", "Open the notes"],
     ["💡", "r", "Solutions & analysis", "Every question", "Instant score, accuracy and section-wise analysis, with a clear step-by-step solution for every question.", "#how", "See how it works"]
   ];
   document.getElementById("kit-grid").innerHTML = kit.map(([ic, tone, t, n, d, href, cta], i) => `
@@ -81,7 +80,7 @@
     <span class="pt-label">TNPSC / TNEB AE exam pattern</span>
     ${[["200", "questions"], ["300", "marks"], ["1½", "marks each"], ["3 h", "duration"], ["0", "negative marks"]].map(([b, l]) => `<span class="pt-item"><b>${b}</b><small>${l}</small></span>`).join("")}`;
   const ntFacts = document.getElementById("nt-facts");
-  if (ntFacts) ntFacts.innerHTML = [[notesList.length, "subjects"], [notePages, "pages"], ["Free", "to read"]].map(([b, l]) => `<li><b>${b}</b><span>${l}</span></li>`).join("");
+  if (ntFacts) ntFacts.innerHTML = [[notesList.length, "subjects"], ["Every", "formula & graph"], ["Free", "to read"]].map(([b, l]) => `<li><b>${b}</b><span>${l}</span></li>`).join("");
 
   // 3D syllabus wheel: every subject, with its notebook and its test
   (function syllabus() {
