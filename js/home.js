@@ -52,7 +52,7 @@
   if (ladder) ladder.innerHTML = [
     ["📖", "Chapter-wise tests", "Master one chapter at a time, topic by topic.", 0, ""],
     ["🧩", "Subject-wise tests", "Complete one full subject and strengthen weak areas.", subjTests.length, "#subject-tests"],
-    ["🔗", "Section & combined-subject tests", "Mix related subjects, just like exam sections.", 0, ""],
+    ["🔗", "Combined subject tests", "Two or more related subjects together in one test.", 0, ""],
     ["🏆", "Full mock tests", "The complete paper with the real time limit.", fullTests.length, "#full-mocks"]
   ].map(([ico, h, p, n, href], i) => `
     <li class="lstep tilt" style="--s:${i}">
