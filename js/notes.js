@@ -112,11 +112,14 @@
       return `
       <button class="nb ${st} ${sug === b.s.slug ? "next" : ""} tone-${tone}" type="button" data-i="${i}" style="--i:${i};--p:${b.p.pct}" ${st === "soon" ? "aria-disabled=\"true\"" : ""}>
         <span class="st-lv">Notebook ${b.n}</span>
-        <span class="nb-book">
-          <span class="nb-pages"></span>
-          <span class="nb-cover"><span class="nb-glyph">${esc(b.s.glyph || "⚡")}</span><span class="nb-lines"></span></span>
-          <span class="nb-spine"></span>
-          ${st === "done" ? `<span class="st-badge ok">✓</span>` : st === "live" ? `<span class="nb-ribbon"></span>` : ""}
+        <span class="nb-planet">
+          <span class="nb-halo"></span>
+          <svg class="nb-ring" viewBox="0 0 120 120" aria-hidden="true"><circle class="nb-track" cx="60" cy="60" r="54"/>
+            <circle class="nb-fill" cx="60" cy="60" r="54" pathLength="100" stroke-dasharray="${Math.max(b.p.pct, st === "done" ? 100 : 0)} 100"/>
+            ${Array.from({ length: 12 }, (_, k) => `<line class="nb-tick" x1="60" y1="2" x2="60" y2="7" transform="rotate(${k * 30} 60 60)"/>`).join("")}</svg>
+          <span class="nb-orbit"><span class="nb-electron"></span></span>
+          <span class="nb-sphere"><span class="nb-glyph">${esc(b.s.glyph || "⚡")}</span></span>
+          ${st === "done" ? `<span class="st-badge ok">✓</span>` : st === "live" ? `<span class="nb-pct">${b.p.pct}%</span>` : ""}
         </span>
         <span class="st-shadow"></span>
         <span class="st-card"><b>${esc(b.s.subject)}</b>
@@ -179,7 +182,7 @@
     const el = e.target.closest(".nb"); if (!el) return;
     const b = books[+el.dataset.i], s = b.s, p = b.p;
     if (p.state === "soon") {
-      Quest.popup(`<div class="qpop-orb lib-orb tone-${esc(s.tone || "t")}"><span>${esc(s.glyph || "⚡")}</span></div>
+      Quest.popup(`<div class="qpop-orb tone-${esc(s.tone || "t")}"><span>${esc(s.glyph || "⚡")}</span></div>
         <p class="qpop-kicker">Notebook ${b.n} of ${books.length}</p><h2>${esc(s.subject)}</h2>
         <p class="qpop-sub">This notebook is being written and will be added soon. Meanwhile, keep revising the other subjects!</p>`, { cls: "lib-pop" });
       return;
@@ -189,7 +192,7 @@
     const best = (t) => { const l = G.stations.flatMap((x) => x.levels).find((l) => l.t.id === t.id); return l && l.best ? l.best : null; };
     const left = p.total - p.read, days = Math.max(1, Math.ceil(left / 10));
     Quest.popup(`
-      <div class="qpop-orb lib-orb tone-${esc(s.tone || "t")}"><span>${esc(s.glyph || "⚡")}</span></div>
+      <div class="qpop-orb tone-${esc(s.tone || "t")}"><span>${esc(s.glyph || "⚡")}</span></div>
       <p class="qpop-kicker">Notebook ${b.n} of ${books.length}</p>
       <h2>${esc(s.subject)}</h2>
       <p class="qpop-sub">${esc(s.summary || "")}</p>
