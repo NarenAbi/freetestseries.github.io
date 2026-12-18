@@ -28,7 +28,7 @@
   const features = [
     ["timer", "Real countdown timer", "Auto-submits at zero and turns red in the last 5 minutes."],
     ["grid", "Exam-style palette", "Answered, not answered, not visited and marked for review, colour-coded."],
-    ["types", "Real TNPSC pattern", "Five options including (E) Answer not known, 1½ marks each, no negative marking."],
+    ["types", "Real exam pattern", "Five options including (E) Answer not known, 1½ marks each, no negative marking."],
     ["chart", "Instant analysis", "Score, accuracy and a subject-wise breakdown of every attempt."],
     ["book", "Worked solutions", "A clear explanation for every question, filterable by wrong or skipped."],
     ["phone", "Your history, anywhere", "Sign in on any phone or computer to see every past attempt and its solutions."]
@@ -38,6 +38,30 @@
       <span class="f-icon"><svg viewBox="0 0 24 24" aria-hidden="true">${ICON[ic]}</svg></span>
       <h3>${t}</h3><p>${d}</p>
     </div>`).join("");
+
+
+  // Exam names flip in the hero headline
+  const flip = document.getElementById("flipper");
+  if (flip && !FX.reduce) {
+    const words = flip.querySelectorAll("span"); let k = 0;
+    setInterval(() => { words[k].classList.remove("on"); words[k].classList.add("out"); const old = words[k];
+      setTimeout(() => old.classList.remove("out"), 700); k = (k + 1) % words.length; words[k].classList.add("on"); }, 2600);
+  }
+  // Test-series ladder: chapter → subject → combined → full mock
+  const ladder = document.getElementById("ladder");
+  if (ladder) ladder.innerHTML = [
+    ["📖", "Chapter-wise tests", "Master one chapter at a time, topic by topic.", 0, ""],
+    ["🧩", "Subject-wise tests", "Complete one full subject and strengthen weak areas.", subjTests.length, "#subject-tests"],
+    ["🔗", "Section & combined-subject tests", "Mix related subjects, just like exam sections.", 0, ""],
+    ["🏆", "Full mock tests", "The complete paper with the real time limit.", fullTests.length, "#full-mocks"]
+  ].map(([ico, h, p, n, href], i) => `
+    <li class="lstep tilt" style="--s:${i}">
+      ${href ? `<a href="${href}">` : "<div>"}
+        <span class="lstep-no">Step ${i + 1}</span><span class="lstep-ico">${ico}</span>
+        <b>${h}</b><small>${p}</small>
+        <span class="ex-st ${n ? "live" : "soon"}">${n ? `${n} live now` : "Coming soon"}</span>
+      ${href ? "</a>" : "</div>"}
+    </li>`).join("");
 
   // "Everything you need" tiles and the exam pattern strip
   const kit = [
@@ -54,7 +78,7 @@
       <span class="kit-go">${cta} →</span>
     </a>`).join("");
   document.getElementById("pattern").innerHTML = `
-    <span class="pt-label">The real exam pattern</span>
+    <span class="pt-label">TNPSC / TNEB AE exam pattern</span>
     ${[["200", "questions"], ["300", "marks"], ["1½", "marks each"], ["3 h", "duration"], ["0", "negative marks"]].map(([b, l]) => `<span class="pt-item"><b>${b}</b><small>${l}</small></span>`).join("")}`;
   const ntFacts = document.getElementById("nt-facts");
   if (ntFacts) ntFacts.innerHTML = [[notesList.length, "subjects"], [notePages, "pages"], ["Free", "to read"]].map(([b, l]) => `<li><b>${b}</b><span>${l}</span></li>`).join("");
