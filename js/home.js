@@ -264,16 +264,19 @@
     document.getElementById("quest-arena").innerHTML = G.mocks.map((l, i) => {
       const no = String(l.t.number || i + 1).padStart(2, "0");
       const stamp = l.inProgress ? ["live", "In progress"] : l.best ? [l.best.pct >= Quest.PASS ? "pass" : "try", `Best ${l.best.pct}%`] : ["ready", "Ready"];
+      const pct = l.best ? l.best.pct : 0, C = 2 * Math.PI * 54;
       return `
-      <a class="ticket tilt ${l.best ? "played" : ""} ${l.inProgress ? "live" : ""}" href="test.html?id=${encodeURIComponent(l.t.id)}" style="--i:${i}">
-        <span class="tk-head"><small>Hall ticket</small><b>Full Mock Test</b></span>
-        <span class="tk-no">${no}</span>
-        <span class="tk-rows"><span><b>${l.t.questions}</b>questions</span><span><b>${l.t.marks}</b>marks</span><span><b>${l.t.duration / 60} h</b>time</span></span>
-        <span class="tk-stamp ${stamp[0]}">${stamp[1]}</span>
+      <a class="fm tilt ${l.best ? "played" : ""} ${l.inProgress ? "live" : ""}" href="test.html?id=${encodeURIComponent(l.t.id)}" style="--i:${i}">
+        <span class="fm-top"><small>Full Mock Test</small><span class="tk-stamp ${stamp[0]}">${stamp[1]}</span></span>
+        <span class="fm-medal" aria-hidden="true">
+          <span class="fm-orbit"><i></i></span>
+          <svg class="fm-ring" viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" class="bg"/>${pct ? `<circle cx="60" cy="60" r="54" class="fg" stroke-dasharray="${(C * pct / 100).toFixed(1)} ${C.toFixed(1)}"/>` : ""}</svg>
+          <span class="fm-core"><small>Test</small><b>${no}</b></span>
+        </span>
+        <span class="fm-sub">${l.best ? `Your best: <b>${l.best.pct}%</b>` : "All subjects · real exam pattern"}</span>
+        <span class="fm-stats"><span><b>${l.t.questions}</b>questions</span><span><b>${l.t.marks}</b>marks</span><span><b>${l.t.duration / 60} h</b>time</span></span>
         ${Quest.starRow(l.stars)}
-        <span class="tk-bar"><i style="width:${l.best ? l.best.pct : 0}%"></i></span>
-        <span class="tk-code" aria-hidden="true"></span>
-        <span class="tk-go">${l.inProgress ? "Continue" : l.best ? "Take again" : "Enter the hall"} →</span>
+        <span class="fm-go">${l.inProgress ? "Continue the test" : l.best ? "Take it again" : "Start the full test"} →</span>
       </a>`;
     }).join("");
     // Step 1: chapter-wise tests — one track of 3D chapter milestones per subject
