@@ -76,6 +76,19 @@ window.TEST_INDEX = [
     duration: 180
   },
   {
+    id: "tnpsc-ae-combined-01",
+    exam: "TNPSC AE",
+    category: "combined",
+    subject: "Combined",
+    subjects: ["Electrical Circuits", "Electric and Magnetic Fields", "Electrical Machines"],
+    number: 1,
+    title: "Combined Subject Test 1 – Circuits, Fields & Machines",
+    description: "Electrical Circuits, Electric & Magnetic Fields and Electrical Machines together in one paper, designed strictly as per the syllabus with plenty of diagram questions. 200 questions · 300 marks · 3 hours · no negative marking. Keep calm, read each question carefully, understand it and answer. All the best!",
+    questions: 200,
+    marks: 300,
+    duration: 180
+  },
+  {
     id: "tnpsc-ae-circuits-01",
     exam: "TNPSC AE",
     category: "subject",

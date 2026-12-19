@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=31">
+  <link rel="stylesheet" href="css/style.css?v=35">
 </head>
 <body class="home">
   <header class="nav" id="nav">
@@ -129,7 +129,7 @@
         <div class="section-head quest-head reveal">
           <p class="quest-kicker"><span class="bolt">🎯</span> Your Preparation Roadmap</p>
           <h2>Step by step to <span class="grad">Assistant Engineer</span></h2>
-          <p class="muted">Start with the subject-wise tests and strengthen one subject at a time. Score <b>60 %</b> or more to complete a subject, earn stars as your scores improve, and then take the full mock tests for the real exam experience.</p>
+          <p class="muted">Start with the subject-wise tests and strengthen one subject at a time. Score <b>60 %</b> or more to complete a subject, earn stars as your scores improve, then try the combined subject tests, and finally take the full mock tests for the real exam experience.</p>
         </div>
 
         <div class="lib-cr copyright-slot compact"></div>
@@ -147,11 +147,20 @@
           </div>
         </div>
 
+        <div class="world combos-world" id="combined-tests">
+          <div class="world-head reveal">
+            <span class="world-tag teal">Step 2</span>
+            <h3>Combined Subject Tests</h3>
+            <p>Related subjects joined together in one paper. Revise them side by side and learn to switch quickly between topics, just like in the real exam.</p>
+          </div>
+          <div class="combo-row" id="quest-combos"></div>
+        </div>
+
         <div class="gate reveal" id="arena-gate"></div>
 
         <div class="world arena" id="full-mocks">
           <div class="world-head reveal">
-            <span class="world-tag gold">Step 2</span>
+            <span class="world-tag gold">Step 3</span>
             <h3>Full Mock Tests · the exam hall</h3>
             <p>Collect your hall ticket and sit the full paper: 200 questions · 300 marks · 3 hours — just like the real exam.</p>
           </div>
@@ -175,6 +184,8 @@
           <div class="filters hidden" id="filters"></div>
           <h3 class="group-head">Full Mock Tests <span class="muted">· full syllabus, exam length</span></h3>
           <div id="full-list" class="test-grid"></div>
+          <h3 class="group-head">Combined Subject Tests <span class="muted">· related subjects together</span></h3>
+          <div id="combo-list" class="test-grid"></div>
           <h3 class="group-head">Subject-wise Tests <span class="muted">· one subject at a time</span></h3>
           <div id="test-list" class="test-grid"></div>
         </details>
@@ -322,8 +333,8 @@
   <script src="js/storage.js?v=5"></script>
   <script src="js/fx.js?v=5"></script>
   <script>document.write('<script src="data/notes/index.js?t=' + Date.now().toString(36) + '"><\/script>');</script>
-  <script src="js/quest.js?v=3"></script>
-  <script src="js/home.js?v=16"></script>
+  <script src="js/quest.js?v=5"></script>
+  <script src="js/home.js?v=17"></script>
   <script src="vendor/three.min.js?v=4" defer></script>
   <script src="js/hero3d.js?v=5" defer></script>
   <script src="js/copyright.js?v=3"></script>

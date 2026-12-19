@@ -11,7 +11,8 @@
   tests.forEach((t) => { byId[t.id] = t; });
   const qCount = tests.reduce((t, x) => t + x.questions, 0);
   const notesList = (window.NOTES_INDEX || []).filter((n) => n.status === "ready" && n.book);
-  const subjTests = tests.filter((t) => t.category !== "full"), fullTests = tests.filter((t) => t.category === "full");
+  const subjTests = tests.filter((t) => t.category !== "full" && t.category !== "combined"), fullTests = tests.filter((t) => t.category === "full"),
+    comboTests = tests.filter((t) => t.category === "combined");
   document.getElementById("hero-stats").innerHTML = [
     [tests.length, "Practice tests"], [qCount, "Questions"], [notesList.length, "Notebooks"], ["₹0", "Forever"]
   ].map(([n, l]) => `<li><b data-count="${typeof n === "number" ? n : ""}">${n}</b><span>${l}</span></li>`).join("");
@@ -67,7 +68,7 @@
   if (ladder) ladder.innerHTML = [
     ["📖", "Chapter-wise tests", "Master one chapter at a time, topic by topic.", 0, ""],
     ["🧩", "Subject-wise tests", "Complete one full subject and strengthen weak areas.", subjTests.length, "#subject-tests"],
-    ["🔗", "Combined subject tests", "Two or more related subjects together in one test.", 0, ""],
+    ["🔗", "Combined subject tests", "Two or more related subjects together in one test.", comboTests.length, "#combined-tests"],
     ["🏆", "Full mock tests", "The complete paper with the real time limit.", fullTests.length, "#full-mocks"]
   ].map(([ico, h, p, n, href], i) => `
     <li class="lstep tilt" style="--s:${i}">
@@ -152,7 +153,9 @@
   function renderTests() {
     const shown = tests.filter((t) => filter === "all" || t.exam === filter);
     fullList.innerHTML = cards(shown.filter((t) => t.category === "full")) || `<p class="muted">No full mock tests yet.</p>`;
-    list.innerHTML = cards(shown.filter((t) => t.category !== "full")) || `<p class="muted">No subject tests yet.</p>`;
+    const comboList = document.getElementById("combo-list");
+    if (comboList) { comboList.innerHTML = cards(shown.filter((t) => t.category === "combined")) || `<p class="muted">No combined tests yet.</p>`; FX.bindTilt(comboList); }
+    list.innerHTML = cards(shown.filter((t) => t.category !== "full" && t.category !== "combined")) || `<p class="muted">No subject tests yet.</p>`;
     FX.bindTilt(fullList);
     FX.bindTilt(list);
   }
@@ -168,7 +171,7 @@
       return `
         <article class="card test-card tilt reveal in" style="--d:${i * 80}ms">
           <div class="tc-top">
-            <span class="exam-tag ${gate ? "gate" : "tnpsc"}">${esc(t.category === "full" ? "Full mock" : (t.subject || t.exam))}</span>
+            <span class="exam-tag ${gate ? "gate" : "tnpsc"}">${esc(t.category === "full" ? "Full mock" : t.category === "combined" ? "Combined test" : (t.subject || t.exam))}</span>
             ${badge}
           </div>
           <h3>${esc(t.title)}</h3>
@@ -270,6 +273,23 @@
         <span class="tk-go">${l.inProgress ? "Continue" : l.best ? "Take again" : "Enter the hall"} →</span>
       </a>`;
     }).join("");
+    const comboEl = document.getElementById("quest-combos");
+    if (comboEl) comboEl.innerHTML = (G.combos || []).map((l, i) => {
+      const subs = (l.t.subjects || []).map((s) => ({ s, k: Quest.look(s), st: G.stations.find((x) => x.subject === s) }));
+      const stamp = l.inProgress ? ["live", "In progress"] : l.best ? [l.best.pct >= Quest.PASS ? "pass" : "try", `Best ${l.best.pct}%`] : ["ready", "New"];
+      return `
+      <a class="combo tilt ${l.best ? "played" : ""} ${l.inProgress ? "live" : ""}" href="test.html?id=${encodeURIComponent(l.t.id)}" style="--i:${i}">
+        <span class="cb-top"><small>Combined test</small><b>${String(l.t.number || i + 1).padStart(2, "0")}</b><span class="tk-stamp ${stamp[0]}">${stamp[1]}</span></span>
+        <span class="cb-chain" aria-hidden="true">
+          ${subs.map((x, j) => `${j ? '<i class="cb-link"><em></em></i>' : ""}<span class="cb-orb tone-${x.k.tone} ${x.st && x.st.cleared ? "done" : ""}"><span>${esc(x.k.glyph)}</span></span>`).join("")}
+        </span>
+        <span class="cb-names">${subs.map((x) => `<span>${esc(x.k.short)}${x.st && x.st.cleared ? " ✓" : ""}</span>`).join("")}</span>
+        <span class="tk-rows"><span><b>${l.t.questions}</b>questions</span><span><b>${l.t.marks}</b>marks</span><span><b>${l.t.duration / 60} h</b>time</span></span>
+        ${Quest.starRow(l.stars)}
+        <span class="tk-bar"><i style="width:${l.best ? l.best.pct : 0}%"></i></span>
+        <span class="cb-go">${l.inProgress ? "Continue" : l.best ? "Take again" : "Start the combined test"} →</span>
+      </a>`;
+    }).join("") || `<p class="muted">Combined tests are coming soon.</p>`;
     FX.bindTilt(document.getElementById("tests"));
   }
 
@@ -381,7 +401,7 @@
           <li class="att ${cls}" style="--i:${Math.min(k, 12)}">
             <span class="att-meter mini-meter" style="--mt:${p >= 60 ? "#19d3b7" : p >= 40 ? "#ffb020" : "#ff5a6e"}">${meterSvg(p)}<b>${p}%</b></span>
             <div class="att-main"><b>${esc((t || a).title)}</b>
-              <small>${t && t.category === "full" ? "Full mock test" : "Subject-wise test"} · ${new Date(a.at).toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" })}</small>
+              <small>${t && t.category === "full" ? "Full mock test" : t && t.category === "combined" ? "Combined subject test" : "Subject-wise test"} · ${new Date(a.at).toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" })}</small>
               <span class="att-chips"><span>Score <b>${esc(a.score)}</b> / ${esc(a.maxScore)}</span><span>Accuracy <b>${esc(a.accuracy)}%</b></span>${a.timeTaken ? `<span>Time <b>${fmtTime(a.timeTaken / 1000)}</b></span>` : ""}</span></div>
             <a class="btn glass small" href="test.html?id=${encodeURIComponent(resolve(a.testId))}&attempt=${encodeURIComponent(a.at)}">Result &amp; solutions →</a>
           </li>`;
