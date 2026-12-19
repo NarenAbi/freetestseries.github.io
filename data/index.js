@@ -89,6 +89,19 @@ window.TEST_INDEX = [
     duration: 180
   },
   {
+    id: "tnpsc-ae-combined-02",
+    exam: "TNPSC AE",
+    category: "combined",
+    subject: "Combined",
+    subjects: ["Power Systems", "Control Systems", "Analog and Digital Electronics"],
+    number: 2,
+    title: "Combined Subject Test 2 – Power Systems, Control Systems & Electronics",
+    description: "Power Systems, Control Systems, Analog Electronics and Digital Electronics together in one paper, designed strictly as per the syllabus with plenty of diagram and graph questions. 200 questions · 300 marks · 3 hours · no negative marking. Keep calm, read each question carefully, understand it and answer. All the best!",
+    questions: 200,
+    marks: 300,
+    duration: 180
+  },
+  {
     id: "tnpsc-ae-circuits-01",
     exam: "TNPSC AE",
     category: "subject",
