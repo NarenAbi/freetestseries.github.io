@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="vendor/page-flip/stPageFlip.css?v=1">
-  <link rel="stylesheet" href="css/style.css?v=36">
+  <link rel="stylesheet" href="css/style.css?v=37">
 </head>
 <body class="book-page" data-wait="1">
   <header class="nav solid notes-nav" id="nav">
@@ -43,6 +43,15 @@
       </div>
     </div>
 
+    <div class="bk-now hidden" id="bk-now">
+      <button class="bkn-main" id="bkn-open" type="button" aria-label="Open the chapter map">
+        <span class="bkn-orb" id="bkn-orb">1</span>
+        <span class="bkn-txt"><small id="bkn-kicker">Chapter 1</small><b id="bkn-title">–</b>
+          <span class="bkn-meta"><span class="bkn-mini"><i id="bkn-fill"></i></span><em id="bkn-left"></em></span></span>
+      </button>
+      <button class="bkn-map" id="bkn-map" type="button">📑 <span>Chapters</span></button>
+    </div>
+
     <div class="book-stage" id="stage">
       <div class="book-wrap" id="wrap"><div id="book"></div></div>
       <p class="book-msg hidden" id="book-msg"></p>
@@ -54,14 +63,35 @@
       <label class="bb-page"><input id="bb-input" type="number" min="1" inputmode="numeric" aria-label="Page number"> <span id="bb-total">/ –</span></label>
       <button class="bb big" id="bb-next" type="button" aria-label="Next page">▶</button>
       <span class="bb-sep"></span>
+      <button class="bb" id="bb-toc" type="button" aria-label="Chapters and contents">📑 <span>Chapters</span></button>
+      <button class="bb" id="bb-mark" type="button" aria-label="Bookmark this page" aria-pressed="false"><b class="bm-ico">☆</b> <span>Bookmark</span></button>
       <button class="bb" id="bb-zoom" type="button" aria-label="Zoom page">🔍 <span>Zoom</span></button>
+      <button class="bb" id="bb-warm" type="button" aria-label="Warm reading light" aria-pressed="false">🌙 <span>Warm light</span></button>
       <button class="bb" id="bb-full" type="button" aria-label="Full screen">⛶ <span>Full screen</span></button>
     </div>
     <div class="book-progress" aria-hidden="true"><span id="bp-bar"></span></div>
-    <p class="book-hint" id="book-hint">Swipe or tap the page edge to turn · ← → keys on a laptop · 🔍 Zoom for small text</p>
+    <div class="bk-segs hidden" id="bk-segs" aria-label="Chapters – tap one to jump there"></div>
+    <p class="book-hint" id="book-hint">Swipe or tap the page edge to turn · tap the middle of a page to zoom in · 📑 Chapters to jump anywhere · ← → keys on a laptop</p>
     <div class="wrap community-slot compact"></div>
   </main>
   <footer class="footer footer-min"><div class="copyright-slot"></div></footer>
+
+  <div class="toc-scrim hidden" id="toc-scrim"></div>
+  <aside class="toc-drawer" id="toc" aria-label="Chapter map" aria-hidden="true">
+    <div class="td-head">
+      <div><small>Chapter map</small><h2 id="td-subject">Notebook</h2></div>
+      <button class="bb" id="td-close" type="button" aria-label="Close the chapter map">✕</button>
+    </div>
+    <div class="td-score" id="td-score"></div>
+    <label class="td-search"><span aria-hidden="true">🔎</span><input id="td-q" type="search" placeholder="Find a topic… e.g. Thevenin" autocomplete="off" aria-label="Find a topic"></label>
+    <div class="td-tabs" role="tablist">
+      <button class="on" id="td-t1" type="button" role="tab" aria-selected="true">Chapters</button>
+      <button id="td-t2" type="button" role="tab" aria-selected="false">★ Bookmarks <em id="td-bmn"></em></button>
+    </div>
+    <div class="td-list" id="td-list"></div>
+    <div class="td-foot copyright-slot compact"></div>
+  </aside>
+  <div class="bk-toast" id="bk-toast" role="status" aria-live="polite"></div>
 
   <div class="zoom hidden" id="zoom" role="dialog" aria-modal="true" aria-label="Zoomed page">
     <div class="zoom-bar">
@@ -84,7 +114,7 @@
   <script src="js/auth.js?v=5"></script>
   <script src="js/notes-common.js?v=1"></script>
   <script src="vendor/page-flip/page-flip.browser.js?v=1"></script>
-  <script src="js/notebook.js?v=5"></script>
+  <script src="js/notebook.js?v=6"></script>
   <script src="js/copyright.js?v=3"></script>
   <script src="js/community.js?v=2"></script>
 </body>

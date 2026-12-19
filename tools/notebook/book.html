@@ -135,6 +135,26 @@ section.cover .fig { margin: 3mm 0; }
 section.key h2 { margin-top: 0; }
 section.key .box { margin: 4mm 0 3mm; }
 .tip.end { margin-top: 5mm; font-size: 15px; }
+
+/* contents page + chapter edge tabs */
+.etab { position: absolute; right: 0; width: 6.2mm; display: grid; place-items: center; border-radius: 3mm 0 0 3mm; color: #fff;
+  font: 700 13px/1 var(--title); box-shadow: -.6mm .4mm 0 rgba(0,0,0,.12); }
+.etab.on { width: 7.4mm; font-size: 15px; }
+section.toc h1 { font: 700 40px/1 var(--title); color: var(--blue); margin: 1mm 0 1mm; }
+section.toc h1 span { color: var(--red); }
+section.toc .lead { font-size: 13.2px; color: #4a5378; margin-bottom: 2.6mm; }
+.tc { list-style: none; padding: 0; margin: 0; }
+.tc li { display: flex; align-items: baseline; gap: 2.2mm; margin: 0; padding: .55mm 0; font-size: 13.6px; line-height: 1.22; }
+.tc .n { flex: none; width: 6.4mm; height: 6.4mm; display: inline-grid; place-items: center; align-self: center; color: #fff; font: 700 13.5px/1 var(--title);
+  border-radius: 52% 48% 55% 45% / 46% 55% 45% 54%; }
+.tc .t { font-weight: 700; color: var(--ink); }
+.tc .d { flex: 1; min-width: 4mm; border-bottom: 2px dotted rgba(31,44,92,.35); transform: translateY(-1mm); }
+.tc .p { flex: none; font: 700 16px/1 var(--title); color: var(--blue); min-width: 7mm; text-align: right; }
+.tc.dense li { padding: .2mm 0; font-size: 12.6px; }
+.toc-foot { position: absolute; left: 0; right: 0; bottom: 0; }
+.toc-foot .tip { margin: 0 0 2mm; font-size: 13px; }
+.toc-foot .cr { padding: 1.2mm 3mm; border: 1.8px solid var(--red); border-radius: var(--sketch); background: rgba(214,58,47,.05); font: 600 11.4px/1.32 var(--title); color: #6b7290; }
+.toc-foot .cr b { color: var(--red); font-size: 13px; }
 </style>
 </head>
 <body>
@@ -150,7 +170,7 @@ section.key .box { margin: 4mm 0 3mm; }
   drawFigs();
   await document.fonts.ready;
   const src = document.getElementById("src"), book = document.getElementById("book");
-  let body = null, head = "", count = 0, forceNew = true;
+  let body = null, head = "", count = 0, forceNew = true, tocPage = null;
   function newPage() {
     count++;
     const p = document.createElement("div"); p.className = "page";
@@ -192,7 +212,9 @@ section.key .box { margin: 4mm 0 3mm; }
       head = el.dataset.head || ""; newPage(); body.appendChild(el);
       body.parentElement.classList.add("is-" + el.className.split(" ")[0]);
       if (el.matches(".cover")) body.parentElement.querySelector(".phead").style.display = "none";
-      forceNew = !el.matches(".chap"); continue;
+      forceNew = !el.matches(".chap");
+      if (el.matches(".key")) { head = "Contents"; tocPage = newPage(); forceNew = true; }
+      continue;
     }
     if (forceNew) { newPage(); forceNew = false; }
     body.appendChild(el);
@@ -205,6 +227,35 @@ section.key .box { margin: 4mm 0 3mm; }
     if (over()) console.warn("BLOCK TOO TALL on page " + count + ": " + el.textContent.slice(0, 60));
   }
   document.querySelectorAll(".pbody").forEach(b => { if (b.scrollHeight > b.clientHeight + 1) console.warn("OVERFLOW page", b.parentElement.querySelector(".pfoot").textContent); });
+  // ---- chapter map: where every chapter and topic starts (after layout, so the page numbers are exact) ----
+  const TONES = ["#d63a2f", "#1d3d8f", "#13866f", "#7a2fb5", "#e07b00", "#c2185b", "#00838f", "#5d4037"];
+  const pages = [...book.querySelectorAll(".page")], toc = [];
+  const clean = (t) => t.replace(/\s+/g, " ").trim();
+  pages.forEach((pg, i) => {
+    const ch = pg.querySelector("section.chap");
+    if (ch) toc.push({ n: clean(ch.querySelector(".cn").textContent), title: clean(ch.querySelector("h1").textContent), page: i + 1, fs: ch.classList.contains("fs-open"), topics: [] });
+    if (toc.length) pg.querySelectorAll(".pbody h2").forEach((h) => toc[toc.length - 1].topics.push({ t: clean(h.textContent), page: i + 1 }));
+  });
+  toc.forEach((c, k) => { c.end = k + 1 < toc.length ? toc[k + 1].page - 1 : count; c.color = c.fs ? "#e0a800" : TONES[k % TONES.length]; });
+  // Edge tabs: every page of a chapter carries its coloured tab, stepped down the page edge like a thumb index.
+  const step = Math.min(12.5, 176 / toc.length);
+  toc.forEach((c, k) => {
+    for (let pn = c.page; pn <= c.end; pn++) {
+      const t = document.createElement("div"); t.className = "etab" + (pn === c.page ? " on" : "");
+      t.style.cssText = `top:${(12 + k * step).toFixed(2)}mm;height:${(step - 0.9).toFixed(2)}mm;background:${c.color}`;
+      t.textContent = c.n; pages[pn - 1].appendChild(t);
+    }
+  });
+  if (tocPage) {
+    const b = tocPage.querySelector(".pbody");
+    b.innerHTML = `<section class="toc"><h1>Contents <span>·</span> <small style="font-size:24px;color:var(--purple)">Chapter map</small></h1>
+      <p class="lead">Every chapter and the page it starts on. Each chapter has its own <b>coloured tab</b> on the page edge, so you always know where you are. Go one chapter at a time — you've got this!</p>
+      <ol class="tc${toc.length > 17 ? " dense" : ""}">${toc.map((c) => `<li><span class="n" style="background:${c.color}">${c.n}</span><span class="t">${c.title}</span><span class="d"></span><span class="p">${c.page}</span></li>`).join("")}</ol>
+      <div class="toc-foot"><div class="tip"><b>Study plan:</b> read a chapter → redraw its graphs → take its test on the website → revise the ★ boxes and the formula sheet before the exam.</div>
+      <div class="cr"><b>© 2026 · All rights reserved.</b> RK Sir · Electrical Nest (RK Electrical Grid) with Kumudhini Ma'am (Asst. Prof.). These notes are our original work — please do not copy, print or share them.</div></div></section>`;
+    if (b.scrollHeight > b.clientHeight + 1) console.warn("OVERFLOW contents page");
+  }
+  window.TOC = toc;
   window.PAGES = count; document.body.dataset.ready = "1";
 })();
 </script>

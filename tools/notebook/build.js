@@ -29,7 +29,8 @@ const SUBJECTS = {
   const b = await chromium.launch(); const p = await b.newPage();
   const logs = []; p.on("console", m => logs.push(m.type() + ": " + m.text())); p.on("pageerror", e => logs.push("ERROR " + e.message));
   await p.goto("file://" + tmp); await p.waitForSelector("body[data-ready='1']", { timeout: 90000 });
-  console.log("pages:", await p.evaluate(() => window.PAGES)); logs.forEach(l => console.log(l));
+  console.log("pages:", await p.evaluate(() => window.PAGES));
+  fs.writeFileSync(path.join(out, "toc.json"), JSON.stringify(await p.evaluate(() => window.TOC))); logs.forEach(l => console.log(l));
   await p.pdf({ path: path.join(out, slug + "-notes.pdf"), preferCSSPageSize: true, printBackground: true });
   await b.close(); fs.unlinkSync(tmp);
 })();
