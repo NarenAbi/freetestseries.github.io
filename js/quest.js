@@ -1,6 +1,6 @@
 // Preparation roadmap logic shared by the home page and the test result page.
 // Reads the test list (window.TEST_INDEX) and the student's attempts (from Store); it never changes
-// saved history. Step 1 = subject-wise tests, Step 2 = combined subject tests, Step 3 = full mock tests.
+// saved history. Step 1 = chapter-wise tests, Step 2 = subject-wise tests, Step 3 = combined subject tests, Step 4 = full mock tests.
 window.Quest = (function () {
   const PASS = 60;              // % needed to energise (clear) a station
   const STAR = [40, 60, 80];    // % for 1, 2, 3 stars
@@ -45,7 +45,8 @@ window.Quest = (function () {
   };
 
   // Subject-wise tests that go with a notebook (e.g. "digital-electronics" → Analog and Digital Electronics tests).
-  const isSubj = (t) => t.category !== "full" && t.category !== "combined";
+  const isSubj = (t) => t.category !== "full" && t.category !== "combined" && t.category !== "chapter";
+  const isChap = (t) => t.category === "chapter";
   const testsForNote = (slug) => {
     const subj = Object.keys(LOOK).find((k) => LOOK[k].notes.includes(slug));
     return subj ? tests().filter((t) => isSubj(t) && t.subject === subj).sort((a, b) => (a.number || 0) - (b.number || 0)) : [];
@@ -86,6 +87,17 @@ window.Quest = (function () {
       };
     });
     const mocks = all.filter((t) => t.category === "full").sort((a, b) => (a.number || 0) - (b.number || 0)).map(level);
+    // Chapter-wise tests (Level 1), grouped by subject in syllabus order
+    const chapSubjects = [...new Set(all.filter(isChap).map((t) => t.subject))]
+      .sort((a, b) => (ORDER.indexOf(a) + 1 || 99) - (ORDER.indexOf(b) + 1 || 99));
+    const chapters = chapSubjects.map((s) => {
+      const levels = all.filter((t) => isChap(t) && t.subject === s)
+        .sort((a, b) => (a.chapter || a.number || 0) - (b.chapter || b.number || 0)).map(level);
+      return { subject: s, ...look(s), levels,
+        done: levels.filter((l) => l.best && l.best.pct >= PASS).length, tried: levels.some((l) => l.best),
+        stars: levels.reduce((x, l) => x + l.stars, 0), maxStars: levels.length * 3,
+        next: levels.find((l) => !l.best || l.best.pct < PASS) || null };
+    });
     const combos = all.filter((t) => t.category === "combined").sort((a, b) => (a.number || 0) - (b.number || 0)).map(level);
     const cleared = stations.filter((s) => s.cleared).length;
     const stg = STAGES.map((k) => [Math.min(k[0], subjects.length), k[1], k[2]]);
@@ -95,9 +107,9 @@ window.Quest = (function () {
       next: nx ? nx[0] : null, nextName: nx ? nx[1] : null };
     const taken = Object.keys(best).length;
     const avg = taken ? Math.round(Object.keys(best).reduce((x, id) => x + best[id].pct, 0) / taken) : null;
-    const allLevels = stations.flatMap((s) => s.levels).concat(combos, mocks);
+    const allLevels = chapters.flatMap((c) => c.levels).concat(stations.flatMap((s) => s.levels), combos, mocks);
     return {
-      stations, mocks, combos, cleared, rank, byId, last, taken, avg,
+      stations, chapters, mocks, combos, cleared, rank, byId, last, taken, avg,
       arenaReady: cleared >= Math.min(ARENA_AFTER, stations.length),
       arenaNeed: Math.min(ARENA_AFTER, stations.length),
       stars: allLevels.reduce((x, l) => x + l.stars, 0), maxStars: allLevels.length * 3,
@@ -111,7 +123,7 @@ window.Quest = (function () {
     const stationOf = (t) => G.stations.find((s) => s.subject === t.subject);
     const firstOpen = (skip) => G.stations.find((s) => !s.cleared && s !== skip);
     const untaken = (st) => st.levels.find((l) => !l.best);
-    const resume = G.stations.flatMap((s) => s.levels).concat(G.combos || [], G.mocks).find((l) => l.inProgress);
+    const resume = (G.chapters || []).flatMap((c) => c.levels).concat(G.stations.flatMap((s) => s.levels), G.combos || [], G.mocks).find((l) => l.inProgress);
     if (resume) return { kind: "resume", title: `Continue: ${resume.t.title}`,
       text: "You started this test earlier. Your answers and remaining time are saved, so you can continue from where you stopped.",
       actions: [{ label: "Continue the test", href: href(resume.t), primary: true }] };
@@ -129,8 +141,15 @@ window.Quest = (function () {
           ...notesFor(st.subject).slice(0, 1).map((n) => ({ label: "Read the notes first", href: n.href }))] };
     };
 
+    const chap = (l, title, why, extra = []) => ({ kind: "next", title, text: why,
+      actions: [{ label: `Start Chapter ${l.t.chapter || l.t.number}`, href: href(l.t), primary: true }, ...extra] });
+
     const a = G.latest;
     if (!a) {
+      const tr = (G.chapters || [])[0];
+      if (tr && tr.levels[0]) return chap(tr.levels[0], `Start with ${tr.subject} · Chapter ${tr.levels[0].t.chapter || 1}`,
+        `Begin with the chapter-wise tests and master one chapter at a time. Read the notes for the chapter first, then take its 30-question test. You can also choose any subject you feel ready for.`,
+        notesFor(tr.subject).slice(0, 1).map((n) => ({ label: "Read the notes first", href: n.href })));
       const st = G.stations[0];
       return st ? go(st, "Begin with Electrical Circuits, or choose any subject you feel ready for. Read the notes first, then take the test — one subject at a time.") : arena();
     }
@@ -141,6 +160,17 @@ window.Quest = (function () {
       if (p < PASS && (open || weak)) return go(open || weak, `Your combined test score was ${p}%. Strengthen each subject with its subject-wise test and notes, then try the combined test again.`);
       if (open && !G.arenaReady) return go(open, `Well done! You scored ${p}% in the combined test. Keep building your base: complete the subject-wise test in ${open.subject} next.`);
       return arena() || go(G.stations[0], `Well done! You scored ${p}% in the combined test. Keep practising — every test makes you stronger.`);
+    }
+    if (t.category === "chapter") {
+      const tr = (G.chapters || []).find((c) => c.subject === t.subject), st = stationOf(t), no = t.chapter || t.number;
+      if (p < PASS) return { kind: "retry", title: `Strengthen Chapter ${no}: ${t.chapterTitle || t.subject}`,
+        text: `Your score was ${p}%. Good effort! Read this chapter again in the notes, go through the solutions of the questions you missed, and then take the chapter test again. Aim for ${PASS}% or more to complete this chapter.`,
+        actions: [{ label: `Retake Chapter ${no}`, href: href(t), primary: true },
+          ...notesFor(t.subject).slice(0, 1).map((n) => ({ label: `Revise: ${n.title}`, href: n.href }))] };
+      const nx = tr && tr.levels.find((l) => l.t.id !== t.id && (!l.best || l.best.pct < PASS));
+      if (nx) return chap(nx, `Next: Chapter ${nx.t.chapter || nx.t.number} · ${nx.t.chapterTitle || nx.t.title}`,
+        `Well done! You scored ${p}% in Chapter ${no}. Keep the momentum going with the next chapter of ${t.subject}.`);
+      if (st) return go(st, `Excellent! You have completed all the chapters of ${t.subject}. Now take the subject-wise test to check the whole subject together.`);
     }
     if (t.category !== "full") {
       const st = stationOf(t);
@@ -193,12 +223,13 @@ window.Quest = (function () {
     const t = G.byId[resolve(testId)];
     if (!t) return;
     const s = stars(pct), rec = recommend(G);
-    const st = t.category === "full" || t.category === "combined" ? null : G.stations.find((x) => x.subject === t.subject);
-    const head = pct >= PASS ? (t.category === "full" ? "Excellent full mock performance!" : t.category === "combined" ? "Excellent combined test performance!" : "Subject completed — well done!") : (t.category === "combined" ? "Good effort — let's strengthen these subjects" : "Good effort — let's strengthen this subject");
-    const lk = st ? st : { glyph: "★", tone: "y" };
+    const ch = t.category === "chapter";
+    const st = t.category === "full" || t.category === "combined" || ch ? null : G.stations.find((x) => x.subject === t.subject);
+    const head = pct >= PASS ? (t.category === "full" ? "Excellent full mock performance!" : t.category === "combined" ? "Excellent combined test performance!" : ch ? "Chapter completed — well done!" : "Subject completed — well done!") : (t.category === "combined" ? "Good effort — let's strengthen these subjects" : ch ? "Good effort — let's strengthen this chapter" : "Good effort — let's strengthen this subject");
+    const lk = st ? st : ch ? look(t.subject) : { glyph: "★", tone: "y" };
     popup(`
       <div class="qpop-orb tone-${lk.tone}"><span>${esc(lk.glyph)}</span></div>
-      <p class="qpop-kicker">${st ? `Subject-wise test · ${esc(st.subject)}` : t.category === "combined" ? "Combined subject test" : "Full mock test"}</p>
+      <p class="qpop-kicker">${st ? `Subject-wise test · ${esc(st.subject)}` : ch ? `Chapter-wise test · ${esc(t.subject)}` : t.category === "combined" ? "Combined subject test" : "Full mock test"}</p>
       <h2>${head}</h2>
       ${starRow(s)}
       <p class="qpop-score"><b>${pct}%</b> in ${esc(t.title)}</p><p class="qpop-sub">Your stage: ${G.rank.icon} <b>${esc(G.rank.name)}</b> · ${G.cleared} of ${G.stations.length} subjects completed</p>
@@ -211,5 +242,5 @@ window.Quest = (function () {
     document.querySelector(".qpop-later").onclick = close;
   }
 
-  return { isSubj, look, build, recommend, popup, close, starRow, btns, notesFor, testsForNote, afterTest, pctOf, stars, PASS, STAR };
+  return { isSubj, isChap, look, build, recommend, popup, close, starRow, btns, notesFor, testsForNote, afterTest, pctOf, stars, PASS, STAR };
 })();

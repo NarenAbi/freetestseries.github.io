@@ -1,5 +1,6 @@
 // List of tests shown on the home page.
-// category: "full" = full-length mock tests (Paper I pattern); "subject" = subject-wise tests.
+// category: "full" = full-length mock tests (Paper I pattern); "subject" = subject-wise tests;
+// "combined" = combined subject tests; "chapter" = chapter-wise tests (Level 1; add chapter + chapterTitle).
 // Subject-wise tests are named "<subject> – Test <number>". The next paper on the same
 // subject should use the same subject name with number 2 (id e.g. tnpsc-ae-machines-02).
 window.TEST_INDEX = [
@@ -113,6 +114,62 @@ window.TEST_INDEX = [
     questions: 200,
     marks: 300,
     duration: 180
+  },
+  {
+    id: "tnpsc-ae-circuits-ch1",
+    exam: "TNPSC AE",
+    category: "chapter",
+    subject: "Electrical Circuits",
+    chapter: 1,
+    chapterTitle: "DC Circuits & Network Analysis",
+    number: 1,
+    title: "Electrical Circuits · Chapter 1 – DC Circuits & Network Analysis",
+    description: "Circuit elements, series–parallel circuits, voltage and current division, source transformation, star–delta, Kirchhoff's laws, mesh and nodal analysis with supermesh, supernode and dependent sources, network graphs, and energy in L and C. 30 questions with diagram problems and step-by-step solutions. Master this chapter, then move to the next with confidence!",
+    questions: 30,
+    marks: 45,
+    duration: 30
+  },
+  {
+    id: "tnpsc-ae-circuits-ch2",
+    exam: "TNPSC AE",
+    category: "chapter",
+    subject: "Electrical Circuits",
+    chapter: 2,
+    chapterTitle: "Network Theorems (DC & AC)",
+    number: 2,
+    title: "Electrical Circuits · Chapter 2 – Network Theorems (DC & AC)",
+    description: "Thevenin, Norton, superposition, maximum power transfer (DC and AC), reciprocity, Millman, substitution, compensation and duality — including circuits with dependent sources. 30 questions with diagram problems and step-by-step solutions. Master this chapter, then move to the next with confidence!",
+    questions: 30,
+    marks: 45,
+    duration: 30
+  },
+  {
+    id: "tnpsc-ae-circuits-ch3",
+    exam: "TNPSC AE",
+    category: "chapter",
+    subject: "Electrical Circuits",
+    chapter: 3,
+    chapterTitle: "Transients, AC Circuits & Resonance",
+    number: 3,
+    title: "Electrical Circuits · Chapter 3 – Transients, AC Circuits & Resonance",
+    description: "RL, RC and RLC transients with initial and final conditions and damping, Laplace methods, phasors, RMS and average values, AC power, power factor correction, and series and parallel resonance. 30 questions with diagram problems and step-by-step solutions. Master this chapter, then move to the next with confidence!",
+    questions: 30,
+    marks: 45,
+    duration: 30
+  },
+  {
+    id: "tnpsc-ae-circuits-ch4",
+    exam: "TNPSC AE",
+    category: "chapter",
+    subject: "Electrical Circuits",
+    chapter: 4,
+    chapterTitle: "Three-Phase Circuits, Two-Port Networks & Coupled Circuits",
+    number: 4,
+    title: "Electrical Circuits · Chapter 4 – Three-Phase Circuits, Two-Port Networks & Coupled Circuits",
+    description: "Star and delta loads, phase sequence, neutral current, three-phase power and the two-wattmeter method, z, y, h and ABCD parameters, and coupled coils with mutual inductance. 30 questions with diagram problems and step-by-step solutions. Master this chapter, then move to the next with confidence!",
+    questions: 30,
+    marks: 45,
+    duration: 30
   },
   {
     id: "tnpsc-ae-circuits-01",

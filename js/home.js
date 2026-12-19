@@ -11,7 +11,8 @@
   tests.forEach((t) => { byId[t.id] = t; });
   const qCount = tests.reduce((t, x) => t + x.questions, 0);
   const notesList = (window.NOTES_INDEX || []).filter((n) => n.status === "ready" && n.book);
-  const subjTests = tests.filter((t) => t.category !== "full" && t.category !== "combined"), fullTests = tests.filter((t) => t.category === "full"),
+  const chapTests = tests.filter((t) => t.category === "chapter");
+  const subjTests = tests.filter((t) => t.category !== "full" && t.category !== "combined" && t.category !== "chapter"), fullTests = tests.filter((t) => t.category === "full"),
     comboTests = tests.filter((t) => t.category === "combined");
   document.getElementById("hero-stats").innerHTML = [
     [tests.length, "Practice tests"], [qCount, "Questions"], [notesList.length, "Notebooks"], ["₹0", "Forever"]
@@ -66,7 +67,7 @@
   // Test-series ladder: chapter → subject → combined → full mock
   const ladder = document.getElementById("ladder");
   if (ladder) ladder.innerHTML = [
-    ["📖", "Chapter-wise tests", "Master one chapter at a time, topic by topic.", 0, ""],
+    ["📖", "Chapter-wise tests", "Master one chapter at a time, topic by topic.", chapTests.length, "#chapter-tests"],
     ["🧩", "Subject-wise tests", "Complete one full subject and strengthen weak areas.", subjTests.length, "#subject-tests"],
     ["🔗", "Combined subject tests", "Two or more related subjects together in one test.", comboTests.length, "#combined-tests"],
     ["🏆", "Full mock tests", "The complete paper with the real time limit.", fullTests.length, "#full-mocks"]
@@ -155,7 +156,9 @@
     fullList.innerHTML = cards(shown.filter((t) => t.category === "full")) || `<p class="muted">No full mock tests yet.</p>`;
     const comboList = document.getElementById("combo-list");
     if (comboList) { comboList.innerHTML = cards(shown.filter((t) => t.category === "combined")) || `<p class="muted">No combined tests yet.</p>`; FX.bindTilt(comboList); }
-    list.innerHTML = cards(shown.filter((t) => t.category !== "full" && t.category !== "combined")) || `<p class="muted">No subject tests yet.</p>`;
+    const chapList = document.getElementById("chapter-list");
+    if (chapList) { chapList.innerHTML = cards(shown.filter((t) => t.category === "chapter")) || `<p class="muted">No chapter tests yet.</p>`; FX.bindTilt(chapList); }
+    list.innerHTML = cards(shown.filter((t) => t.category !== "full" && t.category !== "combined" && t.category !== "chapter")) || `<p class="muted">No subject tests yet.</p>`;
     FX.bindTilt(fullList);
     FX.bindTilt(list);
   }
@@ -171,7 +174,7 @@
       return `
         <article class="card test-card tilt reveal in" style="--d:${i * 80}ms">
           <div class="tc-top">
-            <span class="exam-tag ${gate ? "gate" : "tnpsc"}">${esc(t.category === "full" ? "Full mock" : t.category === "combined" ? "Combined test" : (t.subject || t.exam))}</span>
+            <span class="exam-tag ${gate ? "gate" : "tnpsc"}">${esc(t.category === "full" ? "Full mock" : t.category === "combined" ? "Combined test" : t.category === "chapter" ? `Chapter test · ${t.subject}` : (t.subject || t.exam))}</span>
             ${badge}
           </div>
           <h3>${esc(t.title)}</h3>
@@ -273,6 +276,42 @@
         <span class="tk-go">${l.inProgress ? "Continue" : l.best ? "Take again" : "Enter the hall"} →</span>
       </a>`;
     }).join("");
+    // Step 1: chapter-wise tests — one track of 3D chapter milestones per subject
+    const chapEl = document.getElementById("quest-chapters");
+    if (chapEl) {
+      const nb = (s) => Quest.notesFor(s)[0];
+      chapEl.innerHTML = (G.chapters || []).map((tr, k) => {
+        const n = nb(tr.subject), pct = tr.levels.length ? Math.round(tr.done / tr.levels.length * 100) : 0;
+        return `
+        <div class="ch-track tone-${tr.tone}" style="--i:${k}">
+          <div class="ch-head">
+            <span class="cb-orb tone-${tr.tone} ${tr.done === tr.levels.length ? "done" : ""}"><span>${esc(tr.glyph)}</span></span>
+            <div class="ch-title"><small>${tr.levels.length} chapters · 30 questions each</small><b>${esc(tr.subject)}</b>
+              <span class="ch-prog"><i style="width:${pct}%"></i></span>
+              <small>${tr.done} of ${tr.levels.length} chapters completed · ★ ${tr.stars} / ${tr.maxStars}</small></div>
+            ${n ? `<a class="ch-notes" href="${n.href}">📘 Read the notes</a>` : ""}
+          </div>
+          <ol class="ch-path">
+            ${tr.levels.map((l, j) => {
+              const state = l.inProgress ? "live" : l.best ? (l.best.pct >= Quest.PASS ? "done" : "retry") : "fresh";
+              const no = l.t.chapter || j + 1;
+              return `
+            <li class="ch-step ${state} ${tr.next === l ? "next" : ""}" style="--j:${j}">
+              <a class="tilt" href="test.html?id=${encodeURIComponent(l.t.id)}">
+                <span class="ch-coin"><span class="ch-face"><small>Chapter</small><b>${no}</b></span>
+                  ${state === "done" ? `<span class="st-badge ok">✓</span>` : state === "retry" ? `<span class="st-badge re">↻</span>` : state === "live" ? `<span class="st-badge live">▶</span>` : ""}</span>
+                <span class="ch-name">${esc(l.t.chapterTitle || l.t.title)}</span>
+                <span class="ch-meta">${l.t.questions} Qs · ${l.t.marks} marks · ${l.t.duration} min</span>
+                ${Quest.starRow(l.stars)}
+                <span class="ch-best">${l.inProgress ? "In progress" : l.best ? `Best ${l.best.pct}%` : "New"}</span>
+                <span class="ch-go">${l.inProgress ? "Continue" : l.best ? (l.best.pct >= Quest.PASS ? "Take again" : "Try again") : "Start"} →</span>
+              </a>
+            </li>`;
+            }).join("")}
+          </ol>
+        </div>`;
+      }).join("") + `<p class="ch-soon">✨ Chapter-wise tests for more subjects are on the way. Until then, every subject has its subject-wise test in Step 2.</p>`;
+    }
     const comboEl = document.getElementById("quest-combos");
     if (comboEl) comboEl.innerHTML = (G.combos || []).map((l, i) => {
       const subs = (l.t.subjects || []).map((s) => ({ s, k: Quest.look(s), st: G.stations.find((x) => x.subject === s) }));
@@ -401,7 +440,7 @@
           <li class="att ${cls}" style="--i:${Math.min(k, 12)}">
             <span class="att-meter mini-meter" style="--mt:${p >= 60 ? "#19d3b7" : p >= 40 ? "#ffb020" : "#ff5a6e"}">${meterSvg(p)}<b>${p}%</b></span>
             <div class="att-main"><b>${esc((t || a).title)}</b>
-              <small>${t && t.category === "full" ? "Full mock test" : t && t.category === "combined" ? "Combined subject test" : "Subject-wise test"} · ${new Date(a.at).toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" })}</small>
+              <small>${t && t.category === "full" ? "Full mock test" : t && t.category === "combined" ? "Combined subject test" : t && t.category === "chapter" ? "Chapter-wise test" : "Subject-wise test"} · ${new Date(a.at).toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" })}</small>
               <span class="att-chips"><span>Score <b>${esc(a.score)}</b> / ${esc(a.maxScore)}</span><span>Accuracy <b>${esc(a.accuracy)}%</b></span>${a.timeTaken ? `<span>Time <b>${fmtTime(a.timeTaken / 1000)}</b></span>` : ""}</span></div>
             <a class="btn glass small" href="test.html?id=${encodeURIComponent(resolve(a.testId))}&attempt=${encodeURIComponent(a.at)}">Result &amp; solutions →</a>
           </li>`;
