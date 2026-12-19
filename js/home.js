@@ -283,7 +283,7 @@
         <span class="cb-chain" aria-hidden="true">
           ${subs.map((x, j) => `${j ? '<i class="cb-link"><em></em></i>' : ""}<span class="cb-orb tone-${x.k.tone} ${x.st && x.st.cleared ? "done" : ""}"><span>${esc(x.k.glyph)}</span></span>`).join("")}
         </span>
-        <span class="cb-names">${subs.map((x) => `<span>${esc(x.k.short)}${x.st && x.st.cleared ? " ✓" : ""}</span>`).join("")}</span>
+        <span class="cb-names" style="--n:${subs.length}">${subs.map((x) => `<span>${esc(x.k.short)}${x.st && x.st.cleared ? " ✓" : ""}</span>`).join("")}</span>
         <span class="tk-rows"><span><b>${l.t.questions}</b>questions</span><span><b>${l.t.marks}</b>marks</span><span><b>${l.t.duration / 60} h</b>time</span></span>
         ${Quest.starRow(l.stars)}
         <span class="tk-bar"><i style="width:${l.best ? l.best.pct : 0}%"></i></span>

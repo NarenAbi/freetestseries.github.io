@@ -102,6 +102,19 @@ window.TEST_INDEX = [
     duration: 180
   },
   {
+    id: "tnpsc-ae-combined-03",
+    exam: "TNPSC AE",
+    category: "combined",
+    subject: "Combined",
+    subjects: ["Measurements and Instrumentation", "Power Electronics and Drives", "Digital Processors and Communication", "Renewable Energy Sources and Storage Devices"],
+    number: 3,
+    title: "Combined Subject Test 3 – Measurements, Power Electronics, Processors, Communication & Renewable Energy",
+    description: "Measurements & Instrumentation, Power Electronics & Drives, Digital Processors & DSP, Communication and Renewable Energy together in one paper, designed strictly as per the syllabus with plenty of diagram and graph questions. 200 questions · 300 marks · 3 hours · no negative marking. Keep calm, read each question carefully, understand it and answer. All the best!",
+    questions: 200,
+    marks: 300,
+    duration: 180
+  },
+  {
     id: "tnpsc-ae-circuits-01",
     exam: "TNPSC AE",
     category: "subject",
