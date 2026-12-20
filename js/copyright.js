@@ -6,7 +6,7 @@
     '<div class="cr-card">' +
       '<div class="cr-badge" aria-hidden="true">©</div>' +
       '<div class="cr-body">' +
-        '<div class="cr-top"><b>© ' + Y + ' · All rights reserved</b><span class="cr-chip">Original content</span></div>' +
+        '<div class="cr-top"><b>Copyright ' + Y + ' · All rights reserved</b><span class="cr-chip">Original content</span></div>' +
         '<p class="cr-names">' + names + '</p>' +
         '<p class="cr-text">All question papers, question banks, answers, solutions, revision notes, notebooks and figures on this website are our original work and belong to us. ' +
         'Copying, reproducing, republishing, selling or sharing them in any form — print, PDF, screenshots, apps or other websites — without our written permission is strictly prohibited.</p>' +

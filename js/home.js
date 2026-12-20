@@ -82,10 +82,12 @@
 
   // "Everything you need" tiles and the exam pattern strip
   const kit = [
-    ["📝", "t", "Subject-wise tests", `${subjTests.length} tests`, "Practise one subject at a time and strengthen your weak areas before the big exam.", "#subject-tests", "Start a subject test"],
+    ["📖", "g", "Chapter-wise tests", `${chapTests.length} tests`, "30 questions · 30 minutes. Master one chapter at a time, topic by topic, as per the syllabus.", "#chapter-tests", "Start a chapter test"],
+    ["📝", "t", "Subject-wise tests", `${subjTests.length} tests`, "Complete one full subject in a single test and strengthen your weak areas before the big exam.", "#subject-tests", "Start a subject test"],
+    ["🔗", "p", "Combined subject tests", `${comboTests.length} tests`, "Related subjects together in one paper. Learn to switch quickly between topics, just like the real exam.", "#combined-tests", "Try a combined test"],
     ["🏆", "y", "Full mock tests", `${fullTests.length} full papers`, "200 questions · 300 marks · 3 hours. Feel the real exam, beat the clock and check your overall preparation.", "#full-mocks", "Take a full mock"],
-    ["📚", "b", "Revision notebooks", `${notesList.length} subjects`, "Handwritten-style short notes with every formula, graph and exam tip. Read on any device.", "notes.html", "Open the notes"],
-    ["💡", "r", "Solutions & analysis", "Every question", "Instant score, accuracy and section-wise analysis, with a clear step-by-step solution for every question.", "#how", "See how it works"]
+    ["📚", "b", "Revision notebooks", `${notesList.length} notebooks`, "Handwritten-style short notes with every formula, graph and exam tip, for every subject. Read on any device.", "notes.html", "Open the notes"],
+    ["💡", "r", "Solutions & analysis", "Every question", "Instant score, accuracy and subject-wise analysis, with a clear step-by-step solution for every question.", "#how", "See how it works"]
   ];
   document.getElementById("kit-grid").innerHTML = kit.map(([ic, tone, t, n, d, href, cta], i) => `
     <a class="kit-card tilt reveal tone-${tone}" href="${href}" style="--d:${i * 90}ms">
@@ -98,7 +100,7 @@
     <span class="pt-label">TNPSC / TNEB AE exam pattern</span>
     ${[["200", "questions"], ["300", "marks"], ["1½", "marks each"], ["3 h", "duration"], ["0", "negative marks"]].map(([b, l]) => `<span class="pt-item"><b>${b}</b><small>${l}</small></span>`).join("")}`;
   const ntFacts = document.getElementById("nt-facts");
-  if (ntFacts) ntFacts.innerHTML = [[notesList.length, "subjects"], ["Every", "formula & graph"], ["Free", "to read"]].map(([b, l]) => `<li><b>${b}</b><span>${l}</span></li>`).join("");
+  if (ntFacts) ntFacts.innerHTML = [[notesList.length, "notebooks"], ["Every", "formula & graph"], ["Free", "to read"]].map(([b, l]) => `<li><b>${b}</b><span>${l}</span></li>`).join("");
 
   // 3D syllabus wheel: every subject, with its notebook and its test
   (function syllabus() {
@@ -111,7 +113,7 @@
       return `<div class="syl-card tone-${st.tone}" style="--k:${i}">
         <span class="syl-sphere"><span>${esc(st.glyph)}</span></span>
         <small>Subject ${st.n}</small><b>${esc(st.subject)}</b>
-        <span class="syl-meta">${st.levels.length} test${st.levels.length > 1 ? "s" : ""}${nb.length ? ` · ${nb.length} notebook${nb.length > 1 ? "s" : ""}` : ""}</span>
+        <span class="syl-meta">${(() => { const c = chapTests.filter((x) => x.subject === st.subject).length; return (c ? `${c} chapter tests<br>` : "") + `${st.levels.length} subject test${st.levels.length > 1 ? "s" : ""}`; })()}${nb.length ? `<br>${nb.length} notebook${nb.length > 1 ? "s" : ""}` : ""}</span>
         <span class="syl-acts">${nb.length ? `<a class="syl-a" href="${nb[0].href}">Notes</a>` : ""}${t ? `<a class="syl-a test" href="test.html?id=${encodeURIComponent(t.t.id)}">Test</a>` : ""}</span>
       </div>`;
     }).join("");
@@ -313,7 +315,7 @@
             }).join("")}
           </ol>
         </div>`;
-      }).join("") + `<p class="ch-soon">✨ Chapter-wise tests for more subjects are on the way. Until then, every subject has its subject-wise test in Step 2.</p>`;
+      }).join("") + `<p class="ch-soon">✨ Every subject now has its chapter-wise tests. More chapter tests will keep getting added — finish a subject\'s chapters, then take its subject-wise test in Step 2.</p>`;
     }
     const comboEl = document.getElementById("quest-combos");
     if (comboEl) comboEl.innerHTML = (G.combos || []).map((l, i) => {

@@ -1329,6 +1329,7 @@ body.notice-open { overflow: hidden; }
 /* ================= Home page 3D refresh ================= */
 .tone-r { --tc: #ff6b6b; --tc2: #b8233a; } .tone-y { --tc: #ffd24d; --tc2: #b8860b; }
 .tone-b { --tc: #6aa8ff; --tc2: #2f54eb; } .tone-t { --tc: #3ee6c8; --tc2: #0b7d6c; }
+.tone-g { --tc: #7ee36a; --tc2: #2f8f1f; } .tone-p { --tc: #c49bff; --tc2: #6b3fd1; }
 
 /* 3D call-to-action buttons */
 .cta-3d { position: relative; display: inline-flex; align-items: center; gap: .7rem; min-height: 50px; padding: .75rem 1.25rem .75rem 1.35rem;
@@ -1355,7 +1356,7 @@ body.notice-open { overflow: hidden; }
 
 /* Everything-you-need kit */
 .kit .section-head { text-align: center; }
-.kit-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; max-width: 1100px; margin: 26px auto 0; perspective: 900px; }
+.kit-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; max-width: 1100px; margin: 26px auto 0; perspective: 900px; }
 .kit-card { position: relative; display: flex; flex-direction: column; gap: .35rem; padding: 22px 18px 18px; border-radius: 20px; text-decoration: none; color: #e8ecff;
   background: linear-gradient(165deg, rgba(255, 255, 255, .1), rgba(255, 255, 255, .02)); border: 1px solid rgba(255, 255, 255, .12);
   box-shadow: 0 18px 36px rgba(0, 0, 0, .4), inset 0 1px 0 rgba(255, 255, 255, .12); transform-style: preserve-3d; overflow: hidden; transition: border-color .2s, box-shadow .2s; }
