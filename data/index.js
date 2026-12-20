@@ -566,6 +566,48 @@ window.TEST_INDEX = [
     duration: 30
   },
   {
+    id: "tnpsc-ae-digital-ch6",
+    exam: "TNPSC AE",
+    category: "chapter",
+    subject: "Analog and Digital Electronics",
+    chapter: 6,
+    chapterTitle: "Number Systems, Codes, Logic Gates & Logic Families",
+    number: 6,
+    title: "Analog & Digital Electronics · Chapter 6 – Number Systems, Codes, Logic Gates & Logic Families",
+    description: "Number systems, codes, logic gates, universal gates and logic families (DTL, TTL, ECL, MOS, CMOS). 30 questions with diagram problems and step-by-step solutions. Master this chapter, then move to the next with confidence!",
+    questions: 30,
+    marks: 45,
+    duration: 30
+  },
+  {
+    id: "tnpsc-ae-digital-ch7",
+    exam: "TNPSC AE",
+    category: "chapter",
+    subject: "Analog and Digital Electronics",
+    chapter: 7,
+    chapterTitle: "Boolean Algebra, K-Map Simplification & Combinational Circuits",
+    number: 7,
+    title: "Analog & Digital Electronics · Chapter 7 – Boolean Algebra, K-Map Simplification & Combinational Circuits",
+    description: "Boolean laws, De Morgan, K-maps, adders, subtractors, MUX, DEMUX, encoders, decoders, comparators and parity. 30 questions with diagram problems and step-by-step solutions. Master this chapter, then move to the next with confidence!",
+    questions: 30,
+    marks: 45,
+    duration: 30
+  },
+  {
+    id: "tnpsc-ae-digital-ch8",
+    exam: "TNPSC AE",
+    category: "chapter",
+    subject: "Analog and Digital Electronics",
+    chapter: 8,
+    chapterTitle: "Latches, Flip-Flops, Counters, Registers & Memories",
+    number: 8,
+    title: "Analog & Digital Electronics · Chapter 8 – Latches, Flip-Flops, Counters, Registers & Memories",
+    description: "Latches, flip-flops, counters, shift registers and memories (RAM, ROM, PLA, PAL, FPGA). 30 questions with diagram problems and step-by-step solutions. Master this chapter, then move to the next with confidence!",
+    questions: 30,
+    marks: 45,
+    duration: 30
+  },
+  {
     id: "tnpsc-ae-electronics-01",
     exam: "TNPSC AE",
     category: "subject",
