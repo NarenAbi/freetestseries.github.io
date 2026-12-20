@@ -1898,3 +1898,4 @@ body.notice-open .bk-toast { display: none; }
   .fm-stats { padding: 0 8px; gap: 4px; } .fm-stats b { font-size: .9rem; } .fm-stats span { font-size: .52rem; letter-spacing: .02em; } .fm-go { margin: 2px 8px 0; font-size: .8rem; } .fm-top { padding: 10px 10px 0; } .fm-top small { font-size: .6rem; letter-spacing: .1em; } }
 @media (max-width: 380px) { .arena-row.fms { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .fm, .fm::before, .fm-medal, .fm-orbit { animation: none !important; } }
+.gs-soon { display: inline-block; margin-top: .55rem; padding: .3rem .8rem; border-radius: 999px; font-size: .88rem; font-weight: 700; color: #ffd24d; background: rgba(255, 210, 77, .1); border: 1px solid rgba(255, 210, 77, .35); }
