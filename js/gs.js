@@ -22,7 +22,7 @@
   const ready = G.days.filter((d) => d.ready);
   document.getElementById("gs-chips").innerHTML = [
     ["🗓️", `${G.days.length} daily tests`], ["❓", `${(ready.length * 30).toLocaleString()} exam-pattern questions`],
-    ["🏁", `${(window.GS_MOCKS && GS_MOCKS.mocks.length) || 4} full mock tests`], ["💡", "Solutions that teach"]
+    ["🏁", `${(window.GS_MOCKS && GS_MOCKS.mocks.length) || 4} full mock tests`], ["📚", "Revision notebooks"], ["💡", "Solutions that teach"]
   ].map(([i, t]) => `<li><span>${i}</span>${t}</li>`).join("");
 
   const orbits = document.getElementById("gs-orbits");

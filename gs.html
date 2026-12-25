@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=46">
+  <link rel="stylesheet" href="css/style.css?v=48">
 </head>
 <body class="gs-page">
   <header class="nav solid" id="nav">
@@ -59,6 +59,15 @@
       <div class="lib-cr copyright-slot compact"></div>
       <div class="hud gs-hud" id="gs-hud" aria-live="polite"></div>
       <div class="mission" id="gs-next"></div>
+
+      <section class="gs-notes" id="gs-notes">
+        <div class="world-head">
+          <span class="world-tag">Read first, then test</span>
+          <h3>📚 General Studies Revision Notebooks</h3>
+          <p>Handwritten-style notebooks for every GS unit, written strictly to the syllabus — formulas, methods, years and key facts with colour highlights and an index. Read a chapter, then take that day's test while it is fresh in your mind.</p>
+        </div>
+        <div class="gs-shelfwrap" id="gs-shelf"></div>
+      </section>
 
       <div class="world gs-world" id="gs-journey">
         <div class="world-head">
@@ -122,8 +131,10 @@
   <script src="js/storage.js?v=5"></script>
   <script>document.write('<script src="data/gs-index.js?t=' + Date.now().toString(36) + '"><\/script>');</script>
   <script>document.write('<script src="data/gs-mocks.js?t=' + Date.now().toString(36) + '"><\/script>');</script>
+  <script>document.write('<script src="data/notes/index.js?t=' + Date.now().toString(36) + '"><\/script>');</script>
   <script src="js/notes-common.js?v=1"></script>
-  <script src="js/gs.js?v=5"></script>
+  <script src="js/gs.js?v=6"></script>
+  <script src="js/gsnotes.js?v=1"></script>
   <script src="js/copyright.js?v=3"></script>
   <script src="js/community.js?v=2"></script>
 </body>

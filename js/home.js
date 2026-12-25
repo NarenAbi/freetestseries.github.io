@@ -10,7 +10,7 @@
   const tests = window.TEST_INDEX;
   tests.forEach((t) => { byId[t.id] = t; });
   const qCount = tests.reduce((t, x) => t + x.questions, 0);
-  const notesList = (window.NOTES_INDEX || []).filter((n) => n.status === "ready" && n.book);
+  const notesList = (window.NOTES_INDEX || []).filter((n) => n.status === "ready" && n.book && n.group !== "gs");
   const chapTests = tests.filter((t) => t.category === "chapter");
   const subjTests = tests.filter((t) => t.category !== "full" && t.category !== "combined" && t.category !== "chapter"), fullTests = tests.filter((t) => t.category === "full"),
     comboTests = tests.filter((t) => t.category === "combined");

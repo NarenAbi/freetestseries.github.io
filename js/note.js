@@ -125,7 +125,7 @@
     }
 
     // Previous / next subject that has notes.
-    const ready = subjects.filter((s) => s.status === "ready");
+    const ready = subjects.filter((s) => s.status === "ready" && s.group !== "gs");
     const at = ready.findIndex((s) => s.slug === slug);
     const prev = ready[at - 1], next = ready[at + 1];
     document.getElementById("note-pager").innerHTML = `

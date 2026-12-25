@@ -3,7 +3,7 @@
 // ets:book:<slug> (page open last time), ets:booklast (notebook opened last) and ets:readdays (days studied).
 (function () {
   const { esc, revised, showUser, fmtDate } = NotesKit;
-  const subjects = window.NOTES_INDEX || [];
+  const subjects = (window.NOTES_INDEX || []).filter((s) => s.group !== "gs");
   const grid = document.getElementById("subject-grid");
   const empty = document.getElementById("notes-empty");
   const q = document.getElementById("notes-q");

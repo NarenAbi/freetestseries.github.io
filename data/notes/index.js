@@ -39,5 +39,12 @@ window.NOTES_INDEX = [
     book: { dir: "notes/communication/", pages: 102, w: 1167, h: 1653, edition: "Dec 2026" } },
   { slug: "renewable-energy", subject: "Renewable Energy Sources and Storage Devices", glyph: "☀", tone: "y", status: "ready", quick: false,
     summary: "Solar radiation, PV cells, MPPT, microhydel, wind turbines, fuel cells, batteries, supercapacitors, smart grid and EVs — 18 chapters of handwritten notes.",
-    topics: 18, updated: "2026-12-17", book: { dir: "notes/renewable-energy/", pages: 93, w: 1167, h: 1653, edition: "Dec 2026" } }
+    topics: 18, updated: "2026-12-17", book: { dir: "notes/renewable-energy/", pages: 93, w: 1167, h: 1653, edition: "Dec 2026" } },
+  // General Studies notebooks (group "gs"): shown on the GS page and in the GS shelf of the Notes page, not in the electrical roadmap.
+  { slug: "gs-aptitude", group: "gs", subject: "Aptitude", glyph: "%", tone: "y", status: "ready", quick: false,
+    summary: "Simplification, percentage, HCF & LCM, ratio & proportion, simple & compound interest, area, volume, time & work — every formula and shortcut, calculator-free.",
+    topics: 9, updated: "2026-12-25", book: { dir: "notes/gs-aptitude/", pages: 40, w: 1167, h: 1653, edition: "Dec 2026" } },
+  { slug: "gs-reasoning", group: "gs", subject: "Reasoning", glyph: "?", tone: "p", status: "ready", quick: false,
+    summary: "Number & letter series, coding, analogy, blood relations, directions, ranking & puzzles, calendar & clock, dice, visual reasoning and logic — a method for every type.",
+    topics: 12, updated: "2026-12-25", book: { dir: "notes/gs-reasoning/", pages: 38, w: 1167, h: 1653, edition: "Dec 2026" } }
 ];
