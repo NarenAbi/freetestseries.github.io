@@ -99,6 +99,45 @@
     {
      "type": "mcq",
      "marks": 1.5,
+     "text": "The largest four-digit number which leaves remainder 3 when divided by 4, 7 and 13 is",
+     "options": [
+      "9138",
+      "9318",
+      "9381",
+      "9831"
+     ],
+     "answer": 3,
+     "explanation": "LCM(4, 7, 13) = 364. 9999 ÷ 364 = 27 rem 171 → 9999 − 171 = 9828 is divisible by all → 9828 + 3 = <mark class=\"key\">9831</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Find the largest multiple of the LCM, then add the remainder.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The breadth of a rectangular field is 60% of its length. If its perimeter is 800 m, what is its area?",
+     "options": [
+      "18,750 sq.m",
+      "37,500 sq.m",
+      "40,000 sq.m",
+      "48,000 sq.m"
+     ],
+     "answer": 1,
+     "explanation": "2(l + 0.6l) = 800 → 3.2l = 800 → l = 250 m, b = 150 m → area = <mark class=\"key\">37,500 sq.m</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Perimeter of a rectangle = 2(l + b).</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "A machine costs ₹18,000 and depreciates at 16⅔% every year. Its value after 2 years will be",
+     "options": [
+      "₹12,000",
+      "₹12,500",
+      "₹15,000",
+      "₹13,500"
+     ],
+     "answer": 1,
+     "explanation": "16⅔% = 1/6, so each year it keeps 5/6 of its value → 18000 × 5/6 × 5/6 = <mark class=\"key\">₹12,500</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Depreciation: P(1 − r/100)ⁿ.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
      "text": "Find the smallest five-digit number exactly divisible by 16, 24, 36 and 54.",
      "options": [
       "10432",
@@ -173,45 +212,6 @@
      ],
      "answer": 0,
      "explanation": "a² − b² = (a + b)(a − b). Dividing by (a + b) leaves a − b = 4356 − 2171 = <mark class=\"key\">2185</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Look for algebraic identities before multiplying big numbers.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "A motorcycle was worth ₹70,000 two years ago. It depreciates at 4% per annum. Find its present value.",
-     "options": [
-      "₹67,000",
-      "₹50,000",
-      "₹64,512",
-      "₹66,000"
-     ],
-     "answer": 2,
-     "explanation": "70,000 × 0.96 = 67,200 → × 0.96 = <mark class=\"key\">₹64,512</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Depreciation: value = P(1 − r/100)<sup>n</sup>.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The LCM of two consecutive prime numbers is equal to their",
-     "options": [
-      "Sum",
-      "Product",
-      "Difference",
-      "HCF"
-     ],
-     "answer": 1,
-     "explanation": "Two different primes are co-prime (HCF 1), so LCM = <mark class=\"key\">product</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Example: 5 and 7 → LCM 35.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The ratio of the area of a circle to the area of its semicircle is",
-     "options": [
-      "1 : 2",
-      "2 : 1",
-      "4 : 1",
-      "1 : 4"
-     ],
-     "answer": 1,
-     "explanation": "Semicircle = half the circle → πr² : πr²/2 = <mark class=\"key\">2 : 1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Perimeter of a semicircle = πr + 2r.</li></ul></div>"
     }
    ]
   },

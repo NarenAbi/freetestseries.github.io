@@ -21,6 +21,45 @@
     {
      "type": "mcq",
      "marks": 1.5,
+     "text": "The ratio of the surface area of a sphere to the total surface area of a hemisphere of the same radius is",
+     "options": [
+      "4 : 3",
+      "4 : 5",
+      "1 : 2",
+      "2 : 1"
+     ],
+     "answer": 0,
+     "explanation": "Sphere 4πr² : hemisphere (2πr² + πr²) = 3πr² → <mark class=\"key\">4 : 3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Hemisphere TSA includes the flat circular face.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Find the number which is 15% less than 240.",
+     "options": [
+      "220",
+      "200",
+      "215",
+      "204"
+     ],
+     "answer": 3,
+     "explanation": "15% of 240 = 36 → 240 − 36 = <mark class=\"key\">204</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Quick way: 85% of 240 = 0.85 × 240 = 204.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "If a : b = 2 : 3 and b : c = 5 : 7, find a : b : c.",
+     "options": [
+      "21 : 15 : 10",
+      "15 : 10 : 21",
+      "10 : 15 : 21",
+      "21 : 10 : 15"
+     ],
+     "answer": 2,
+     "explanation": "Make b equal: a : b = 10 : 15 and b : c = 15 : 21 → a : b : c = <mark class=\"key\">10 : 15 : 21</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Multiply each ratio so that the common term (b) becomes the LCM (15).</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
      "text": "If the price of an article increases from ₹80 to ₹100, the percentage increase is",
      "options": [
       "15%",
@@ -173,45 +212,6 @@
      ],
      "answer": 2,
      "explanation": "Total 100; below 30 = 65 → more than 30 = 100 − 65 = <mark class=\"key\">35</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Less than' tables are cumulative frequencies — subtract to find a group.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "If a set S has n elements, the number of non-empty proper subsets of S is",
-     "options": [
-      "2ⁿ",
-      "n²",
-      "2ⁿ − 1",
-      "2ⁿ − 2"
-     ],
-     "answer": 3,
-     "explanation": "Total subsets = 2ⁿ. Remove the empty set and S itself → <mark class=\"key\">2ⁿ − 2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Proper subsets (including ∅) = 2ⁿ − 1.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "A sum at compound interest amounts to ₹800 in 3 years and ₹840 in 4 years. The rate of interest per annum is",
-     "options": [
-      "2½%",
-      "4%",
-      "5%",
-      "6⅔%"
-     ],
-     "answer": 2,
-     "explanation": "In the 4th year ₹800 earns ₹40 → 40/800 × 100 = <mark class=\"key\">5%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Under CI, each year's interest is earned on the previous year's amount.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "A and B together can do a work in 30 days. B alone can do it in 40 days. A alone can do it in",
-     "options": [
-      "100 days",
-      "140 days",
-      "120 days",
-      "180 days"
-     ],
-     "answer": 2,
-     "explanation": "A = 1/30 − 1/40 = (4 − 3)/120 = 1/120 → <mark class=\"key\">120 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Units: work = 120; A+B 4/day, B 3/day → A 1/day.</li></ul></div>"
     }
    ]
   },

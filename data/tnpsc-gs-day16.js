@@ -21,6 +21,45 @@
     {
      "type": "mcq",
      "marks": 1.5,
+     "text": "If 3 persons weave 168 shawls in 14 days, how many shawls will 8 persons weave in 5 days?",
+     "options": [
+      "90",
+      "105",
+      "126",
+      "160"
+     ],
+     "answer": 3,
+     "explanation": "One person makes 168 ÷ (3 × 14) = 4 shawls a day → 8 × 5 × 4 = <mark class=\"key\">160</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Work ∝ persons × days (M₁D₁/W₁ = M₂D₂/W₂).</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The LCM of two numbers is 12 times their HCF. The sum of the HCF and LCM is 403. If one number is 93, find the other.",
+     "options": [
+      "120",
+      "124",
+      "128",
+      "134"
+     ],
+     "answer": 1,
+     "explanation": "HCF + 12·HCF = 403 → HCF = 31, LCM = 372. Other = HCF × LCM ÷ 93 = 31 × 372 ÷ 93 = <mark class=\"key\">124</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of two numbers = HCF × LCM.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The number which exceeds 16% of itself by 42 is",
+     "options": [
+      "50",
+      "52",
+      "58",
+      "60"
+     ],
+     "answer": 0,
+     "explanation": "x − 0.16x = 42 → 0.84x = 42 → x = <mark class=\"key\">50</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: 16% of 50 = 8, and 50 − 8 = 42 ✓</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
      "text": "What is the probability of getting a number greater than 3 when a die is thrown?",
      "options": [
       "1/2",
@@ -173,45 +212,6 @@
      ],
      "answer": 0,
      "explanation": "Let it take T days: Arun works T days, Deepa T − 5 → T/30 + (T − 5)/20 = 1 → 2T + 3T − 15 = 60 → T = <mark class=\"key\">15</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Write each person's share of work and set the total to 1.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The ratio of the surface area of a sphere to the total surface area of a hemisphere of the same radius is",
-     "options": [
-      "4 : 3",
-      "4 : 5",
-      "1 : 2",
-      "2 : 1"
-     ],
-     "answer": 0,
-     "explanation": "Sphere 4πr² : hemisphere (2πr² + πr²) = 3πr² → <mark class=\"key\">4 : 3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Hemisphere TSA includes the flat circular face.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Find the number which is 15% less than 240.",
-     "options": [
-      "220",
-      "200",
-      "215",
-      "204"
-     ],
-     "answer": 3,
-     "explanation": "15% of 240 = 36 → 240 − 36 = <mark class=\"key\">204</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Quick way: 85% of 240 = 0.85 × 240 = 204.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "If a : b = 2 : 3 and b : c = 5 : 7, find a : b : c.",
-     "options": [
-      "21 : 15 : 10",
-      "15 : 10 : 21",
-      "10 : 15 : 21",
-      "21 : 10 : 15"
-     ],
-     "answer": 2,
-     "explanation": "Make b equal: a : b = 10 : 15 and b : c = 15 : 21 → a : b : c = <mark class=\"key\">10 : 15 : 21</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Multiply each ratio so that the common term (b) becomes the LCM (15).</li></ul></div>"
     }
    ]
   },

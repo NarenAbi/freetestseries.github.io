@@ -21,6 +21,45 @@
     {
      "type": "mcq",
      "marks": 1.5,
+     "text": "A motorcycle was worth ₹70,000 two years ago. It depreciates at 4% per annum. Find its present value.",
+     "options": [
+      "₹67,000",
+      "₹50,000",
+      "₹64,512",
+      "₹66,000"
+     ],
+     "answer": 2,
+     "explanation": "70,000 × 0.96 = 67,200 → × 0.96 = <mark class=\"key\">₹64,512</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Depreciation: value = P(1 − r/100)<sup>n</sup>.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The LCM of two consecutive prime numbers is equal to their",
+     "options": [
+      "Sum",
+      "Product",
+      "Difference",
+      "HCF"
+     ],
+     "answer": 1,
+     "explanation": "Two different primes are co-prime (HCF 1), so LCM = <mark class=\"key\">product</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Example: 5 and 7 → LCM 35.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The ratio of the area of a circle to the area of its semicircle is",
+     "options": [
+      "1 : 2",
+      "2 : 1",
+      "4 : 1",
+      "1 : 4"
+     ],
+     "answer": 1,
+     "explanation": "Semicircle = half the circle → πr² : πr²/2 = <mark class=\"key\">2 : 1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Perimeter of a semicircle = πr + 2r.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
      "text": "Senthil bought a car for ₹4,26,000, paid ₹9,000 for transport and ₹15,000 for insurance, and sold it for ₹4,41,000. What is his gain or loss percent?",
      "options": [
       "Gain 5%",
@@ -173,45 +212,6 @@
      ],
      "answer": 0,
      "explanation": "Total = 5 × 28 = 140; p + r + t = 72 → q + s = 68 → mean = <mark class=\"key\">34</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Mean × count = total — always convert means to totals.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The value of a motorcycle 2 years ago was ₹60,000. It depreciates at 5% per annum. Find its present value.",
-     "options": [
-      "₹54,000",
-      "₹54,050",
-      "₹54,500",
-      "₹54,150"
-     ],
-     "answer": 3,
-     "explanation": "60,000 × 0.95 = 57,000 → × 0.95 = <mark class=\"key\">₹54,150</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Two years of r% depreciation: multiply by (1 − r/100) twice.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "A and B invest in a business in the ratio 3 : 2. If 5% of the total profit goes to charity and A's share is ₹855, the total profit is",
-     "options": [
-      "₹1,425",
-      "₹1,576",
-      "₹1,500",
-      "₹1,537.50"
-     ],
-     "answer": 2,
-     "explanation": "A gets 3/5 of 95% = 57% of the profit. 57% = 855 → 1% = 15 → total = <mark class=\"key\">₹1,500</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Take the charity out first, then split the remainder in the ratio.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "A number decreased by 20% gives 80. Find the number.",
-     "options": [
-      "40",
-      "60",
-      "100",
-      "120"
-     ],
-     "answer": 2,
-     "explanation": "80% of x = 80 → x = <mark class=\"key\">100</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>After a decrease of r%, the value is (100 − r)% of the original.</li></ul></div>"
     }
    ]
   },

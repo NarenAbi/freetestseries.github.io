@@ -21,6 +21,45 @@
     {
      "type": "mcq",
      "marks": 1.5,
+     "text": "The value of a motorcycle 2 years ago was ₹60,000. It depreciates at 5% per annum. Find its present value.",
+     "options": [
+      "₹54,000",
+      "₹54,050",
+      "₹54,500",
+      "₹54,150"
+     ],
+     "answer": 3,
+     "explanation": "60,000 × 0.95 = 57,000 → × 0.95 = <mark class=\"key\">₹54,150</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Two years of r% depreciation: multiply by (1 − r/100) twice.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "A and B invest in a business in the ratio 3 : 2. If 5% of the total profit goes to charity and A's share is ₹855, the total profit is",
+     "options": [
+      "₹1,425",
+      "₹1,576",
+      "₹1,500",
+      "₹1,537.50"
+     ],
+     "answer": 2,
+     "explanation": "A gets 3/5 of 95% = 57% of the profit. 57% = 855 → 1% = 15 → total = <mark class=\"key\">₹1,500</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Take the charity out first, then split the remainder in the ratio.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "A number decreased by 20% gives 80. Find the number.",
+     "options": [
+      "40",
+      "60",
+      "100",
+      "120"
+     ],
+     "answer": 2,
+     "explanation": "80% of x = 80 → x = <mark class=\"key\">100</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>After a decrease of r%, the value is (100 − r)% of the original.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
      "text": "If the median of a, 2a, 4a, 6a, 9a (a &gt; 0) is 8, find a.",
      "options": [
       "8",
@@ -173,45 +212,6 @@
      ],
      "answer": 0,
      "explanation": "874 − 598 = 276; 598 = 2 × 276 + 46; 276 = 6 × 46 → HCF = <mark class=\"key\">46</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Euclid's method: divide the larger by the smaller and repeat with the remainder.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The length and breadth of a rectangle are in the ratio 3 : 2, and its perimeter : area = 5 : 9. Find the breadth.",
-     "options": [
-      "6 m",
-      "8 m",
-      "9 m",
-      "13 m"
-     ],
-     "answer": 0,
-     "explanation": "Sides 3x, 2x: perimeter 10x, area 6x². 10x/6x² = 5/9 → 90x = 30x² → x = 3 → breadth = <mark class=\"key\">6 m</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: 9 × 6 rectangle → 30 : 54 = 5 : 9 ✓</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Simplify: 8988 ÷ 8 ÷ 4",
-     "options": [
-      "4494",
-      "561.75",
-      "2247",
-      "280.875"
-     ],
-     "answer": 3,
-     "explanation": "Divide left to right: 8988 ÷ 8 = 1123.5 → ÷ 4 = <mark class=\"key\">280.875</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Same as 8988 ÷ 32.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "If A : B = 3 : 4 and B : C = 8 : 9, find A : C.",
-     "options": [
-      "1 : 3",
-      "3 : 2",
-      "2 : 3",
-      "1 : 2"
-     ],
-     "answer": 2,
-     "explanation": "Make B equal: A : B = 6 : 8, B : C = 8 : 9 → A : C = 6 : 9 = <mark class=\"key\">2 : 3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Or A/C = (A/B) × (B/C) = 3/4 × 8/9 = 2/3.</li></ul></div>"
     }
    ]
   },

@@ -21,6 +21,45 @@
     {
      "type": "mcq",
      "marks": 1.5,
+     "text": "The length and breadth of a rectangle are in the ratio 3 : 2, and its perimeter : area = 5 : 9. Find the breadth.",
+     "options": [
+      "6 m",
+      "8 m",
+      "9 m",
+      "13 m"
+     ],
+     "answer": 0,
+     "explanation": "Sides 3x, 2x: perimeter 10x, area 6x². 10x/6x² = 5/9 → 90x = 30x² → x = 3 → breadth = <mark class=\"key\">6 m</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: 9 × 6 rectangle → 30 : 54 = 5 : 9 ✓</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Simplify: 8988 ÷ 8 ÷ 4",
+     "options": [
+      "4494",
+      "561.75",
+      "2247",
+      "280.875"
+     ],
+     "answer": 3,
+     "explanation": "Divide left to right: 8988 ÷ 8 = 1123.5 → ÷ 4 = <mark class=\"key\">280.875</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Same as 8988 ÷ 32.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "If A : B = 3 : 4 and B : C = 8 : 9, find A : C.",
+     "options": [
+      "1 : 3",
+      "3 : 2",
+      "2 : 3",
+      "1 : 2"
+     ],
+     "answer": 2,
+     "explanation": "Make B equal: A : B = 6 : 8, B : C = 8 : 9 → A : C = 6 : 9 = <mark class=\"key\">2 : 3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Or A/C = (A/B) × (B/C) = 3/4 × 8/9 = 2/3.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
      "text": "₹12,000 deposited at compound interest doubles in 5 years. After 20 years it will become",
      "options": [
       "₹1,20,000",
@@ -173,45 +212,6 @@
      ],
      "answer": 2,
      "explanation": "LCM(12, 18, 21, 28) = 2² × 3² × 7 = 252. 9999 ÷ 252 = 39 rem 171 → 9999 − 171 = <mark class=\"key\">9828</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Greatest n-digit number divisible by k = largest n-digit number − remainder.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "If 3 persons weave 168 shawls in 14 days, how many shawls will 8 persons weave in 5 days?",
-     "options": [
-      "90",
-      "105",
-      "126",
-      "160"
-     ],
-     "answer": 3,
-     "explanation": "One person makes 168 ÷ (3 × 14) = 4 shawls a day → 8 × 5 × 4 = <mark class=\"key\">160</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Work ∝ persons × days (M₁D₁/W₁ = M₂D₂/W₂).</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The LCM of two numbers is 12 times their HCF. The sum of the HCF and LCM is 403. If one number is 93, find the other.",
-     "options": [
-      "120",
-      "124",
-      "128",
-      "134"
-     ],
-     "answer": 1,
-     "explanation": "HCF + 12·HCF = 403 → HCF = 31, LCM = 372. Other = HCF × LCM ÷ 93 = 31 × 372 ÷ 93 = <mark class=\"key\">124</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of two numbers = HCF × LCM.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The number which exceeds 16% of itself by 42 is",
-     "options": [
-      "50",
-      "52",
-      "58",
-      "60"
-     ],
-     "answer": 0,
-     "explanation": "x − 0.16x = 42 → 0.84x = 42 → x = <mark class=\"key\">50</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: 16% of 50 = 8, and 50 − 8 = 42 ✓</li></ul></div>"
     }
    ]
   },
