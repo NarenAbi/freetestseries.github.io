@@ -312,7 +312,7 @@
       "K. Brahmananda Reddy"
      ],
      "answer": 0,
-     "explanation": "<mark class=\"key\">Pranab Mukherjee</mark> never headed a Finance Commission. Mahavir Tyagi — 5th, Brahmananda Reddy — 7th, C. Rangarajan — 12th.<div class=\"pts\"><b>📚 Also know</b><ul><li>Finance Commission: Article 280 · first chairman K.C. Neogy.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Pranab Mukherjee</mark> never headed a Finance Commission. Mahavir Tyagi — 5th, Brahmananda Reddy — 6th, C. Rangarajan — 12th (7th: J.M. Shelat).<div class=\"pts\"><b>📚 Also know</b><ul><li>Finance Commission: Article 280 · first chairman K.C. Neogy.</li></ul></div>"
     },
     {
      "type": "mcq",

@@ -7,7 +7,7 @@ Q("As part of land reforms, the actual abolition of intermediaries (zamindari) f
 
 Q("Who has NEVER been the chairman of a Finance Commission of India?",
   ["Pranab Mukherjee", "Mahavir Tyagi", "C. Rangarajan", "K. Brahmananda Reddy"], "A",
-  "==Pranab Mukherjee== never headed a Finance Commission. Mahavir Tyagi — 5th, Brahmananda Reddy — 7th, C. Rangarajan — 12th.\n"
+  "==Pranab Mukherjee== never headed a Finance Commission. Mahavir Tyagi — 5th, Brahmananda Reddy — 6th, C. Rangarajan — 12th (7th: J.M. Shelat).\n"
   "• Finance Commission: Article 280 · first chairman K.C. Neogy.", y=2019)
 
 Q("Who was the chairman of the 14th Finance Commission?",
