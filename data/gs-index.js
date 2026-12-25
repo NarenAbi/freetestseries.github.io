@@ -143,8 +143,8 @@ window.GS_INDEX = {
    "focus": "Thirukkural — its message, values and relevance",
    "ready": true,
    "mix": [
-    15,
-    0
+    11,
+    4
    ]
   },
   {
@@ -237,7 +237,11 @@ window.GS_INDEX = {
    "unit": "E",
    "topic": "Indian Economy & Development Administration in Tamil Nadu",
    "focus": "Agriculture, land reforms and science and technology in farming",
-   "ready": false
+   "ready": true,
+   "mix": [
+    15,
+    0
+   ]
   },
   {
    "day": 15,
@@ -245,7 +249,11 @@ window.GS_INDEX = {
    "unit": "T",
    "topic": "History, Culture, Heritage & Socio-Political Movements in Tamil Nadu",
    "focus": "Tamil literature from the Sangam age to modern times",
-   "ready": false
+   "ready": true,
+   "mix": [
+    15,
+    0
+   ]
   },
   {
    "day": 16,

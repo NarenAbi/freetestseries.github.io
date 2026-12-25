@@ -9,7 +9,7 @@
  "answerNotKnown": true,
  "instructions": [
   "Day 6 of your 40-day General Studies journey. Today's topic: History, Culture, Heritage & Socio-Political Movements in Tamil Nadu — Thirukkural — its message, values and relevance.",
-  "30 questions · 45 marks · 30 minutes: 15 Aptitude, 0 Reasoning and 15 Tamil Nadu History questions, all from previous TNPSC papers.",
+  "30 questions · 45 marks · 30 minutes: 11 Aptitude, 4 Reasoning and 15 Tamil Nadu History questions, all from previous TNPSC papers.",
   "Each question carries 1½ marks. There is no negative marking. Each question has options (A) to (D) and (E) Answer not known.",
   "This test is made to teach you. After submitting, read every solution — even for the questions you got right — and note the new facts you learn.",
   "Keep calm, read each question carefully, understand it, and then give your answer. All the best!"
@@ -160,58 +160,63 @@
      ],
      "answer": 2,
      "explanation": "Boys 8 → 8 × 1.1 = 8.8; girls 7 → 7 × 1.2 = 8.4.<br>8.8 : 8.4 = 88 : 84 = <mark class=\"key\">22 : 21</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Take the ratio terms as actual numbers (e.g. 80 and 70) to make percentage work easy.</li></ul></div>"
+    }
+   ]
+  },
+  {
+   "name": "🧩 Reasoning",
+   "questions": [
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Find the next number: 5, 10, 13, 26, 29, ?",
+     "options": [
+      "58",
+      "32",
+      "52",
+      "68"
+     ],
+     "answer": 0,
+     "explanation": "Pattern ×2, +3, ×2, +3, ×2 → 29 × 2 = <mark class=\"key\">58</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Alternating operations are common — check two steps at a time.</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "Three numbers are in the ratio 2 : 3 : 5 and their LCM is 1200. Find their HCF.",
+     "text": "Find the odd man out: 1, 144, 16, 25, 49, 81, 121, 36, 65",
      "options": [
-      "80",
-      "50",
-      "60",
-      "40"
+      "1",
+      "49",
+      "121",
+      "65"
      ],
      "answer": 3,
-     "explanation": "Numbers 2k, 3k, 5k → LCM = 30k = 1200 → k = <mark class=\"key\">40</mark> = HCF.<div class=\"pts\"><b>📚 Also know</b><ul><li>The numbers are 80, 120, 200.</li></ul></div>"
+     "explanation": "All are perfect squares except <mark class=\"key\">65</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Learn squares up to 30² — they appear often.</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "The LCM of two numbers is 24 and the numbers are in the ratio 2 : 3. Find their sum.",
+     "text": "Find the odd man out: 1, 125, 8, 216, 1000, 343, 729, 100",
      "options": [
-      "20",
-      "24",
-      "16",
-      "12"
+      "343",
+      "1",
+      "100",
+      "8"
+     ],
+     "answer": 2,
+     "explanation": "All are perfect cubes (1³, 5³, 2³, 6³, 10³, 7³, 9³) except <mark class=\"key\">100</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>100 is a square (10²), not a cube.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Find the odd one out in the series: 4, 5, 7, 10, 14, 18, 25, 32",
+     "options": [
+      "18",
+      "7",
+      "25",
+      "32"
      ],
      "answer": 0,
-     "explanation": "Numbers 2k and 3k → LCM = 6k = 24 → k = 4 → numbers 8 and 12 → sum = <mark class=\"key\">20</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For a ratio a : b with a, b co-prime, LCM = abk.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Find the ratio of 1 kg to 10 g.",
-     "options": [
-      "100 : 1",
-      "1 : 100",
-      "50 : 2",
-      "1000 : 1"
-     ],
-     "answer": 0,
-     "explanation": "1 kg = 1000 g → 1000 : 10 = <mark class=\"key\">100 : 1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Always change both quantities to the same unit before writing a ratio.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Find the simple interest on ₹25,000 at 8% per annum for 3 years.",
-     "options": [
-      "₹12,000",
-      "₹6,000",
-      "₹8,000",
-      "₹4,000"
-     ],
-     "answer": 1,
-     "explanation": "SI = 25000 × 8 × 3 / 100 = 250 × 24 = <mark class=\"key\">₹6,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>8% × 3 years = 24% of the principal.</li></ul></div>"
+     "explanation": "Differences should be 1, 2, 3, 4, 5, 6, 7: 4, 5, 7, 10, 14, 19, 25, 32. So <mark class=\"key\">18</mark> should be 19.<div class=\"pts\"><b>📚 Also know</b><ul><li>Write the differences first — the break in the pattern shows the wrong term.</li></ul></div>"
     }
    ]
   },

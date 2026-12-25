@@ -21,6 +21,58 @@
     {
      "type": "mcq",
      "marks": 1.5,
+     "text": "What is the compound interest on ₹5,000 at 12% per annum for 2 years, compounded annually?",
+     "options": [
+      "₹1,227",
+      "₹1,272",
+      "₹2,172",
+      "₹2,721"
+     ],
+     "answer": 1,
+     "explanation": "Year 1: 12% of 5000 = 600 → 5600. Year 2: 12% of 5600 = 672.<br>CI = 600 + 672 = <mark class=\"key\">₹1,272</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>2-year CI shortcut: SI for 2 years + interest on 1st year's interest = 1200 + 72.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "A mat 80 m long is made by 6 men in 15 days. How long will 16 men take to make a mat 256 m long?",
+     "options": [
+      "14 days",
+      "16 days",
+      "18 days",
+      "20 days"
+     ],
+     "answer": 2,
+     "explanation": "Work ∝ men × days: 6 × 15 / 80 = 16 × D / 256.<br>D = 6 × 15 × 256 / (80 × 16) = <mark class=\"key\">18 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Formula: M₁D₁/W₁ = M₂D₂/W₂.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "P alone can do a work in 6 days and Q alone in 8 days. They took the work for ₹4,800 and, with the help of R, finished it in 3 days. What is R's share?",
+     "options": [
+      "₹580",
+      "₹585",
+      "₹590",
+      "₹600"
+     ],
+     "answer": 3,
+     "explanation": "In 3 days P does 3/6 = 1/2 and Q does 3/8. Together 7/8, so R did 1/8 of the work.<br>R's share = 4800 × 1/8 = <mark class=\"key\">₹600</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Wages are shared in the ratio of work done.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "After a 20% increase the price of urad dal is ₹96 per kg. What was the original price per kg?",
+     "options": [
+      "₹100",
+      "₹80",
+      "₹116",
+      "₹76"
+     ],
+     "answer": 1,
+     "explanation": "Original × 1.2 = 96 → original = 96/1.2 = <mark class=\"key\">₹80</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Do NOT subtract 20% of 96 (that gives 76.80, a common mistake).</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
      "text": "A room is 825 cm long, 675 cm broad and 450 cm high. Find the longest tape that can measure all three dimensions exactly.",
      "options": [
       "44,550 cm",
@@ -160,58 +212,6 @@
      ],
      "answer": 0,
      "explanation": "Total parts = 18. One part = 180/18 = 10.<br>Shares: 10 × 10 = 100 and 8 × 10 = 80 → <mark class=\"key\">100 : 80</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Share = total × (its ratio term / sum of terms).</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Find the simple interest on ₹2,000 at 5% per annum for 2 years.",
-     "options": [
-      "₹200",
-      "₹400",
-      "₹500",
-      "₹600"
-     ],
-     "answer": 0,
-     "explanation": "SI = 2000 × 5 × 2 / 100 = <mark class=\"key\">₹200</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>5% of 2000 = 100 per year → 2 years = 200.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "In how many years will ₹1,600 become ₹1,852.20 at 5% per annum compound interest?",
-     "options": [
-      "2 years",
-      "2½ years",
-      "3 years",
-      "4 years"
-     ],
-     "answer": 2,
-     "explanation": "1600 × 1.05 = 1680 → × 1.05 = 1764 → × 1.05 = 1852.20.<br>So it takes <mark class=\"key\">3 years</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1.05³ = 1.157625 — worth remembering.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "A can do a work in 24 days. A and B together can finish it in 6 days. In how many days can B alone finish it?",
-     "options": [
-      "10 days",
-      "8 days",
-      "6 days",
-      "4 days"
-     ],
-     "answer": 1,
-     "explanation": "B's one-day work = 1/6 − 1/24 = (4 − 1)/24 = 3/24 = 1/8.<br>B alone takes <mark class=\"key\">8 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Units method: work = 24 units; A does 1/day, together 4/day → B does 3/day → 24/3 = 8.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The difference between simple interest and compound interest on ₹8,000 at 10% per annum for 2 years is",
-     "options": [
-      "₹60",
-      "₹70",
-      "₹80",
-      "₹90"
-     ],
-     "answer": 2,
-     "explanation": "For 2 years: CI − SI = P(r/100)<sup>2</sup> = 8000 × (1/10)<sup>2</sup> = <mark class=\"key\">₹80</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>SI = 1600, CI = 8000 × 1.21 − 8000 = 1680 → difference 80.</li></ul></div>"
     }
    ]
   },

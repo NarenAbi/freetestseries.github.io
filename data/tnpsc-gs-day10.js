@@ -21,6 +21,58 @@
     {
      "type": "mcq",
      "marks": 1.5,
+     "text": "One side of a right-angled triangle is twice the other, and the hypotenuse is 10 cm. The area of the triangle is",
+     "options": [
+      "20 cm²",
+      "33.5 cm²",
+      "40 cm²",
+      "50 cm²"
+     ],
+     "answer": 0,
+     "explanation": "Sides a and 2a: a² + 4a² = 100 → a² = 20.<br>Area = ½ × a × 2a = a² = <mark class=\"key\">20 cm²</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Pythagoras: (hypotenuse)² = sum of squares of the other two sides.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The difference between compound and simple interest on a sum for 2 years at 2% per annum is ₹1. The sum is",
+     "options": [
+      "₹2,000",
+      "₹1,500",
+      "₹3,000",
+      "₹2,500"
+     ],
+     "answer": 3,
+     "explanation": "CI − SI (2 years) = P(r/100)<sup>2</sup> → P × (2/100)<sup>2</sup> = 1 → P × 4/10000 = 1 → P = <mark class=\"key\">₹2,500</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For 3 years: CI − SI = P(r/100)<sup>2</sup>(3 + r/100).</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The difference between compound interest (reckoned half-yearly) and simple interest on ₹1,500 for one year at 10% per annum is",
+     "options": [
+      "₹3.50",
+      "₹3.25",
+      "₹3.75",
+      "₹3.80"
+     ],
+     "answer": 2,
+     "explanation": "Half-yearly: 5% for 2 half-years → CI = 1500 × (1.05² − 1) = 1500 × 0.1025 = ₹153.75. SI = ₹150.<br>Difference = <mark class=\"key\">₹3.75</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Shortcut: P × (r/2 ÷ 100)<sup>2</sup> = 1500 × 0.0025 = 3.75.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "If x : y = 2 : 3, find (3x + 2y) : (2x + 5y).",
+     "options": [
+      "2 : 3",
+      "19 : 12",
+      "3 : 2",
+      "12 : 19"
+     ],
+     "answer": 3,
+     "explanation": "Put x = 2, y = 3: (6 + 6) : (4 + 15) = <mark class=\"key\">12 : 19</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Substituting the ratio terms directly is the fastest way.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
      "text": "Three numbers are in the ratio 2 : 3 : 5 and their LCM is 900. Their HCF is",
      "options": [
       "30",
@@ -160,58 +212,6 @@
      ],
      "answer": 0,
      "explanation": "Volume = 4 × 2 × 3 = 24 m³; 1 m³ = 1000 litres → <mark class=\"key\">24,000 litres</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1 litre = 1000 cm³ · 1 m³ = 1000 litres · 1 kL = 1 m³.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The area of a square equals the area of a circle of radius 14 cm. What is the approximate side of the square?",
-     "options": [
-      "20 cm",
-      "25 cm",
-      "15 cm",
-      "30 cm"
-     ],
-     "answer": 1,
-     "explanation": "Circle area = 22/7 × 14 × 14 = 616 cm². Side = √616 ≈ 24.8 ≈ <mark class=\"key\">25 cm</mark><br><span class=\"tip\">💡 Tip: 24² = 576 and 25² = 625, so √616 is just below 25.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Circle: area πr², circumference 2πr.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Ram deposited ₹15,000 as a fixed deposit at 4% simple interest. How much will he get after 73 days?",
-     "options": [
-      "₹16,000",
-      "₹15,000",
-      "₹15,120",
-      "₹15,100"
-     ],
-     "answer": 2,
-     "explanation": "73 days = 73/365 = 1/5 year. SI = 15,000 × 4 × (1/5) / 100 = ₹120.<br>Amount = 15,000 + 120 = <mark class=\"key\">₹15,120</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>73 days = 1/5 year · 146 days = 2/5 · 219 days = 3/5 (365 = 5 × 73).</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "By selling a flower pot for ₹528, a woman gains 20%. At what price should she sell it to gain 25%?",
-     "options": [
-      "₹500",
-      "₹550",
-      "₹553",
-      "₹573"
-     ],
-     "answer": 1,
-     "explanation": "CP = 528 × 100/120 = ₹440. For 25% gain: SP = 440 × 125/100 = <mark class=\"key\">₹550</mark><br><span class=\"tip\">💡 Tip: Direct method: 528 × 125/120 = 550.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>SP = CP × (100 + gain%)/100 · CP = SP × 100/(100 + gain%).</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "What is 25% of 30% of 400?",
-     "options": [
-      "20",
-      "30",
-      "40",
-      "50"
-     ],
-     "answer": 1,
-     "explanation": "30% of 400 = 120; 25% of 120 = <mark class=\"key\">30</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Order does not matter: 25% of 400 = 100, then 30% of 100 = 30.</li></ul></div>"
     }
    ]
   },

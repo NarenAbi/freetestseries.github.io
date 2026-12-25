@@ -21,6 +21,58 @@
     {
      "type": "mcq",
      "marks": 1.5,
+     "text": "Three numbers are in the ratio 2 : 3 : 5 and their LCM is 1200. Find their HCF.",
+     "options": [
+      "80",
+      "50",
+      "60",
+      "40"
+     ],
+     "answer": 3,
+     "explanation": "Numbers 2k, 3k, 5k → LCM = 30k = 1200 → k = <mark class=\"key\">40</mark> = HCF.<div class=\"pts\"><b>📚 Also know</b><ul><li>The numbers are 80, 120, 200.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The LCM of two numbers is 24 and the numbers are in the ratio 2 : 3. Find their sum.",
+     "options": [
+      "20",
+      "24",
+      "16",
+      "12"
+     ],
+     "answer": 0,
+     "explanation": "Numbers 2k and 3k → LCM = 6k = 24 → k = 4 → numbers 8 and 12 → sum = <mark class=\"key\">20</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For a ratio a : b with a, b co-prime, LCM = abk.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Find the ratio of 1 kg to 10 g.",
+     "options": [
+      "100 : 1",
+      "1 : 100",
+      "50 : 2",
+      "1000 : 1"
+     ],
+     "answer": 0,
+     "explanation": "1 kg = 1000 g → 1000 : 10 = <mark class=\"key\">100 : 1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Always change both quantities to the same unit before writing a ratio.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Find the simple interest on ₹25,000 at 8% per annum for 3 years.",
+     "options": [
+      "₹12,000",
+      "₹6,000",
+      "₹8,000",
+      "₹4,000"
+     ],
+     "answer": 1,
+     "explanation": "SI = 25000 × 8 × 3 / 100 = 250 × 24 = <mark class=\"key\">₹6,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>8% × 3 years = 24% of the principal.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
      "text": "A sum at simple interest amounts to ₹815 at the end of the 3rd year and ₹854 at the end of the 4th year. Find the sum.",
      "options": [
       "₹650",
@@ -160,58 +212,6 @@
      ],
      "answer": 2,
      "explanation": "2420/2000 = 1.21 = (1.1)<sup>2</sup> → <mark class=\"key\">2 years</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Remember: 1.1² = 1.21, 1.1³ = 1.331 · 1.05² = 1.1025 · 1.2² = 1.44.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "What is the compound interest on ₹5,000 at 12% per annum for 2 years, compounded annually?",
-     "options": [
-      "₹1,227",
-      "₹1,272",
-      "₹2,172",
-      "₹2,721"
-     ],
-     "answer": 1,
-     "explanation": "Year 1: 12% of 5000 = 600 → 5600. Year 2: 12% of 5600 = 672.<br>CI = 600 + 672 = <mark class=\"key\">₹1,272</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>2-year CI shortcut: SI for 2 years + interest on 1st year's interest = 1200 + 72.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "A mat 80 m long is made by 6 men in 15 days. How long will 16 men take to make a mat 256 m long?",
-     "options": [
-      "14 days",
-      "16 days",
-      "18 days",
-      "20 days"
-     ],
-     "answer": 2,
-     "explanation": "Work ∝ men × days: 6 × 15 / 80 = 16 × D / 256.<br>D = 6 × 15 × 256 / (80 × 16) = <mark class=\"key\">18 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Formula: M₁D₁/W₁ = M₂D₂/W₂.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "P alone can do a work in 6 days and Q alone in 8 days. They took the work for ₹4,800 and, with the help of R, finished it in 3 days. What is R's share?",
-     "options": [
-      "₹580",
-      "₹585",
-      "₹590",
-      "₹600"
-     ],
-     "answer": 3,
-     "explanation": "In 3 days P does 3/6 = 1/2 and Q does 3/8. Together 7/8, so R did 1/8 of the work.<br>R's share = 4800 × 1/8 = <mark class=\"key\">₹600</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Wages are shared in the ratio of work done.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "After a 20% increase the price of urad dal is ₹96 per kg. What was the original price per kg?",
-     "options": [
-      "₹100",
-      "₹80",
-      "₹116",
-      "₹76"
-     ],
-     "answer": 1,
-     "explanation": "Original × 1.2 = 96 → original = 96/1.2 = <mark class=\"key\">₹80</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Do NOT subtract 20% of 96 (that gives 76.80, a common mistake).</li></ul></div>"
     }
    ]
   },

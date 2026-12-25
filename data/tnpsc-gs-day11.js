@@ -21,6 +21,58 @@
     {
      "type": "mcq",
      "marks": 1.5,
+     "text": "The area of a square equals the area of a circle of radius 14 cm. What is the approximate side of the square?",
+     "options": [
+      "20 cm",
+      "25 cm",
+      "15 cm",
+      "30 cm"
+     ],
+     "answer": 1,
+     "explanation": "Circle area = 22/7 × 14 × 14 = 616 cm². Side = √616 ≈ 24.8 ≈ <mark class=\"key\">25 cm</mark><br><span class=\"tip\">💡 Tip: 24² = 576 and 25² = 625, so √616 is just below 25.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Circle: area πr², circumference 2πr.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Ram deposited ₹15,000 as a fixed deposit at 4% simple interest. How much will he get after 73 days?",
+     "options": [
+      "₹16,000",
+      "₹15,000",
+      "₹15,120",
+      "₹15,100"
+     ],
+     "answer": 2,
+     "explanation": "73 days = 73/365 = 1/5 year. SI = 15,000 × 4 × (1/5) / 100 = ₹120.<br>Amount = 15,000 + 120 = <mark class=\"key\">₹15,120</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>73 days = 1/5 year · 146 days = 2/5 · 219 days = 3/5 (365 = 5 × 73).</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "By selling a flower pot for ₹528, a woman gains 20%. At what price should she sell it to gain 25%?",
+     "options": [
+      "₹500",
+      "₹550",
+      "₹553",
+      "₹573"
+     ],
+     "answer": 1,
+     "explanation": "CP = 528 × 100/120 = ₹440. For 25% gain: SP = 440 × 125/100 = <mark class=\"key\">₹550</mark><br><span class=\"tip\">💡 Tip: Direct method: 528 × 125/120 = 550.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>SP = CP × (100 + gain%)/100 · CP = SP × 100/(100 + gain%).</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "What is 25% of 30% of 400?",
+     "options": [
+      "20",
+      "30",
+      "40",
+      "50"
+     ],
+     "answer": 1,
+     "explanation": "30% of 400 = 120; 25% of 120 = <mark class=\"key\">30</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Order does not matter: 25% of 400 = 100, then 30% of 100 = 30.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
      "text": "If x% of 600 is 450, find x.",
      "options": [
       "60",
@@ -160,58 +212,6 @@
      ],
      "answer": 0,
      "explanation": "Days = 12 × (512/180) × (15/32) = (12 × 512 × 15)/(180 × 32) = 92,160/5,760 = <mark class=\"key\">16 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>More work → more days; more workers → fewer days.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Two numbers are in the ratio 2 : 5. If 4 is added to each, the ratio becomes 4 : 9. The numbers are",
-     "options": [
-      "16 and 40",
-      "18 and 45",
-      "20 and 50",
-      "22 and 55"
-     ],
-     "answer": 2,
-     "explanation": "(2k + 4)/(5k + 4) = 4/9 → 18k + 36 = 20k + 16 → k = 10 → <mark class=\"key\">20 and 50</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: 24 : 54 = 4 : 9 ✓</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The greatest 4-digit number exactly divisible by 8, 9 and 12 is",
-     "options": [
-      "9999",
-      "9996",
-      "9696",
-      "9936"
-     ],
-     "answer": 3,
-     "explanation": "LCM(8, 9, 12) = 72. 9999 ÷ 72 leaves 63 → 9999 − 63 = <mark class=\"key\">9936</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Greatest n-digit multiple = largest n-digit number − remainder.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Find the smallest five-digit number exactly divisible by 16, 24, 36 and 54.",
-     "options": [
-      "10432",
-      "10064",
-      "10368",
-      "10362"
-     ],
-     "answer": 2,
-     "explanation": "LCM(16, 24, 36, 54) = 2⁴ × 3³ = 432. Smallest 5-digit multiple: 10000 ÷ 432 ≈ 23.1 → 24 × 432 = <mark class=\"key\">10368</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Take the highest power of each prime to get the LCM.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "If (a + b) : (b + c) : (c + a) = 6 : 7 : 8 and a + b + c = 14, find c.",
-     "options": [
-      "6",
-      "8",
-      "7",
-      "4"
-     ],
-     "answer": 0,
-     "explanation": "Adding: 2(a + b + c) = 21k → 28 = 21k → k = 4/3. Then a + b = 6k = 8.<br>c = (a + b + c) − (a + b) = 14 − 8 = <mark class=\"key\">6</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Adding all three pair-sums gives twice the total.</li></ul></div>"
     }
    ]
   },

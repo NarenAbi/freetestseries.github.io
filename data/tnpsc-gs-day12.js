@@ -21,6 +21,97 @@
     {
      "type": "mcq",
      "marks": 1.5,
+     "text": "Two numbers are in the ratio 2 : 5. If 4 is added to each, the ratio becomes 4 : 9. The numbers are",
+     "options": [
+      "16 and 40",
+      "18 and 45",
+      "20 and 50",
+      "22 and 55"
+     ],
+     "answer": 2,
+     "explanation": "(2k + 4)/(5k + 4) = 4/9 → 18k + 36 = 20k + 16 → k = 10 → <mark class=\"key\">20 and 50</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: 24 : 54 = 4 : 9 ✓</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The greatest 4-digit number exactly divisible by 8, 9 and 12 is",
+     "options": [
+      "9999",
+      "9996",
+      "9696",
+      "9936"
+     ],
+     "answer": 3,
+     "explanation": "LCM(8, 9, 12) = 72. 9999 ÷ 72 leaves 63 → 9999 − 63 = <mark class=\"key\">9936</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Greatest n-digit multiple = largest n-digit number − remainder.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The sum of the digits of a two-digit number is 9. When 27 is added to the number, its digits are reversed. The number is",
+     "options": [
+      "69",
+      "36",
+      "47",
+      "63"
+     ],
+     "answer": 1,
+     "explanation": "Reversing raises the number by 9(b − a) = 27 → b − a = 3; a + b = 9 → a = 3, b = 6 → <mark class=\"key\">36</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: 36 + 27 = 63 ✓</li><li>(10b + a) − (10a + b) = 9(b − a).</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "₹48,000 was lent at simple interest. At the end of 2 years 3 months the amount was ₹55,560. Find the rate of interest per year.",
+     "options": [
+      "6%",
+      "7%",
+      "8%",
+      "9%"
+     ],
+     "answer": 1,
+     "explanation": "SI = 7,560; time = 9/4 years. R = 7,560 × 100 / (48,000 × 9/4) = 7,56,000 / 1,08,000 = <mark class=\"key\">7%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>3 months = 1/4 year.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "There are 50 students in a class. If 14% are absent on a particular day, how many are present?",
+     "options": [
+      "36",
+      "7",
+      "43",
+      "38"
+     ],
+     "answer": 2,
+     "explanation": "Absent = 14% of 50 = 7 → present = 50 − 7 = <mark class=\"key\">43</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Or 86% of 50 = 43.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Find the smallest five-digit number exactly divisible by 16, 24, 36 and 54.",
+     "options": [
+      "10432",
+      "10064",
+      "10368",
+      "10362"
+     ],
+     "answer": 2,
+     "explanation": "LCM(16, 24, 36, 54) = 2⁴ × 3³ = 432. Smallest 5-digit multiple: 10000 ÷ 432 ≈ 23.1 → 24 × 432 = <mark class=\"key\">10368</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Take the highest power of each prime to get the LCM.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "If (a + b) : (b + c) : (c + a) = 6 : 7 : 8 and a + b + c = 14, find c.",
+     "options": [
+      "6",
+      "8",
+      "7",
+      "4"
+     ],
+     "answer": 0,
+     "explanation": "Adding: 2(a + b + c) = 21k → 28 = 21k → k = 4/3. Then a + b = 6k = 8.<br>c = (a + b + c) − (a + b) = 14 − 8 = <mark class=\"key\">6</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Adding all three pair-sums gives twice the total.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
      "text": "In an examination of 480 students, 85% of the girls and 70% of the boys passed. If the overall pass percentage was 75%, how many boys appeared?",
      "options": [
       "370",
@@ -121,97 +212,6 @@
      ],
      "answer": 3,
      "explanation": "Total cost = 4,26,000 + 9,000 + 15,000 = 4,50,000. Loss = 9,000 → 9,000/4,50,000 × 100 = <mark class=\"key\">2% loss</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Overhead expenses are added to the cost price.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The solution of (2x − 1)² = 9 is",
-     "options": [
-      "−1",
-      "2",
-      "−1, 2",
-      "1, 2"
-     ],
-     "answer": 2,
-     "explanation": "2x − 1 = ±3 → x = 2 or x = −1 → <mark class=\"key\">−1, 2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A square equation usually has two roots — check both signs.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "A can do a piece of work in 20 days and B in 30 days. How long will they take together?",
-     "options": [
-      "15 days",
-      "12 days",
-      "20 days",
-      "25 days"
-     ],
-     "answer": 1,
-     "explanation": "Together = ab/(a + b) = 20 × 30 / 50 = <mark class=\"key\">12 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Units: work = 60; A 3/day, B 2/day → 5/day → 12 days.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "₹46,000 was lent at simple interest. At the end of 1 year 9 months the amount was ₹52,440. Find the rate of interest per year.",
-     "options": [
-      "5%",
-      "6%",
-      "7%",
-      "8%"
-     ],
-     "answer": 3,
-     "explanation": "SI = 6,440. Time = 1¾ = 7/4 years. R = 6,440 × 100 / (46,000 × 7/4) = 6,44,000 / 80,500 = <mark class=\"key\">8%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Convert months to years: 9 months = 3/4 year.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "When two dice are rolled, the number of outcomes in which the sum of the faces is 8 is",
-     "options": [
-      "4",
-      "5",
-      "6",
-      "7"
-     ],
-     "answer": 1,
-     "explanation": "(2,6), (3,5), (4,4), (5,3), (6,2) → <mark class=\"key\">5</mark> outcomes (probability 5/36).<div class=\"pts\"><b>📚 Also know</b><ul><li>Sum 7 has the most outcomes (6).</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Find the GCD of 2x² − 18 and x² − 2x − 3.",
-     "options": [
-      "(x − 3)",
-      "(x + 3)",
-      "(x + 1)",
-      "(x − 1)"
-     ],
-     "answer": 0,
-     "explanation": "2x² − 18 = 2(x − 3)(x + 3) and x² − 2x − 3 = (x − 3)(x + 1). Common factor = <mark class=\"key\">(x − 3)</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Factorise each expression fully, then pick the common factors.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "A pie chart of 2,50,000 people shows: literate males 35%, illiterate males 24%, illiterate females 8%, and the rest literate females. What is the difference between the numbers of literate males and literate females?",
-     "options": [
-      "75,000",
-      "1,500",
-      "5,000",
-      "500"
-     ],
-     "answer": 2,
-     "explanation": "Literate females = 100 − 35 − 24 − 8 = 33%. Difference = 35% − 33% = 2% of 2,50,000 = <mark class=\"key\">5,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Work with percentages first, convert to numbers only at the end.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "How many terms of the series 1 + 5 + 9 + … must be taken so that the sum is 190?",
-     "options": [
-      "7",
-      "9",
-      "10",
-      "12"
-     ],
-     "answer": 2,
-     "explanation": "Sₙ = n/2 [2 + 4(n − 1)] = n(2n − 1) = 190 → n = 10 (10 × 19 = 190) → <mark class=\"key\">10 terms</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Sₙ = n/2 [2a + (n − 1)d].</li></ul></div>"
     }
    ]
   },

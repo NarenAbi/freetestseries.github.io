@@ -21,6 +21,97 @@
     {
      "type": "mcq",
      "marks": 1.5,
+     "text": "The solution of (2x − 1)² = 9 is",
+     "options": [
+      "−1",
+      "2",
+      "−1, 2",
+      "1, 2"
+     ],
+     "answer": 2,
+     "explanation": "2x − 1 = ±3 → x = 2 or x = −1 → <mark class=\"key\">−1, 2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A square equation usually has two roots — check both signs.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "A can do a piece of work in 20 days and B in 30 days. How long will they take together?",
+     "options": [
+      "15 days",
+      "12 days",
+      "20 days",
+      "25 days"
+     ],
+     "answer": 1,
+     "explanation": "Together = ab/(a + b) = 20 × 30 / 50 = <mark class=\"key\">12 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Units: work = 60; A 3/day, B 2/day → 5/day → 12 days.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "₹46,000 was lent at simple interest. At the end of 1 year 9 months the amount was ₹52,440. Find the rate of interest per year.",
+     "options": [
+      "5%",
+      "6%",
+      "7%",
+      "8%"
+     ],
+     "answer": 3,
+     "explanation": "SI = 6,440. Time = 1¾ = 7/4 years. R = 6,440 × 100 / (46,000 × 7/4) = 6,44,000 / 80,500 = <mark class=\"key\">8%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Convert months to years: 9 months = 3/4 year.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "When two dice are rolled, the number of outcomes in which the sum of the faces is 8 is",
+     "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "answer": 1,
+     "explanation": "(2,6), (3,5), (4,4), (5,3), (6,2) → <mark class=\"key\">5</mark> outcomes (probability 5/36).<div class=\"pts\"><b>📚 Also know</b><ul><li>Sum 7 has the most outcomes (6).</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Find the GCD of 2x² − 18 and x² − 2x − 3.",
+     "options": [
+      "(x − 3)",
+      "(x + 3)",
+      "(x + 1)",
+      "(x − 1)"
+     ],
+     "answer": 0,
+     "explanation": "2x² − 18 = 2(x − 3)(x + 3) and x² − 2x − 3 = (x − 3)(x + 1). Common factor = <mark class=\"key\">(x − 3)</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Factorise each expression fully, then pick the common factors.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "A pie chart of 2,50,000 people shows: literate males 35%, illiterate males 24%, illiterate females 8%, and the rest literate females. What is the difference between the numbers of literate males and literate females?",
+     "options": [
+      "75,000",
+      "1,500",
+      "5,000",
+      "500"
+     ],
+     "answer": 2,
+     "explanation": "Literate females = 100 − 35 − 24 − 8 = 33%. Difference = 35% − 33% = 2% of 2,50,000 = <mark class=\"key\">5,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Work with percentages first, convert to numbers only at the end.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "How many terms of the series 1 + 5 + 9 + … must be taken so that the sum is 190?",
+     "options": [
+      "7",
+      "9",
+      "10",
+      "12"
+     ],
+     "answer": 2,
+     "explanation": "Sₙ = n/2 [2 + 4(n − 1)] = n(2n − 1) = 190 → n = 10 (10 × 19 = 190) → <mark class=\"key\">10 terms</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Sₙ = n/2 [2a + (n − 1)d].</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
      "text": "The ages of Rahul and Haroon are in the ratio 5 : 7. Four years later the sum of their ages will be 56. Find their present ages.",
      "options": [
       "15, 21",
@@ -121,97 +212,6 @@
      ],
      "answer": 2,
      "explanation": "Five values in order — the middle one is 4a = 8 → a = <mark class=\"key\">2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Median of n (odd) values = the ((n + 1)/2)th value.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The median of 24, 29, 34, 38, 35 and 30 is",
-     "options": [
-      "29",
-      "30",
-      "34",
-      "32"
-     ],
-     "answer": 3,
-     "explanation": "Arrange: 24, 29, 30, 34, 35, 38. Even count → average of 3rd and 4th = (30 + 34)/2 = <mark class=\"key\">32</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Always sort the data before finding the median.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "For which set of numbers are the mean, median and mode all equal?",
-     "options": [
-      "2, 2, 2, 4",
-      "1, 3, 3, 3, 5",
-      "1, 1, 2, 5, 6",
-      "1, 1, 1, 2, 5"
-     ],
-     "answer": 1,
-     "explanation": "1, 3, 3, 3, 5 → mean 15/5 = 3, median 3, mode 3 → <mark class=\"key\">1, 3, 3, 3, 5</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A symmetric distribution has mean = median = mode.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Find the value of (1³ + 2³ + 3³ + … + 15³) − (1 + 2 + 3 + … + 15).",
-     "options": [
-      "14400",
-      "14200",
-      "14280",
-      "14520"
-     ],
-     "answer": 2,
-     "explanation": "Σn = 15 × 16/2 = 120; Σn³ = (Σn)² = 14400. Difference = 14400 − 120 = <mark class=\"key\">14280</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Sum of cubes = (sum of numbers)².</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "If 1 + 2 + 3 + … + n = 666, find n.",
-     "options": [
-      "37",
-      "36",
-      "38",
-      "35"
-     ],
-     "answer": 1,
-     "explanation": "n(n + 1)/2 = 666 → n(n + 1) = 1332 = 36 × 37 → n = <mark class=\"key\">36</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Look for two consecutive numbers near √1332 ≈ 36.5.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The product of two two-digit numbers is 300 and their HCF is 5. The numbers are",
-     "options": [
-      "15, 20",
-      "10, 20",
-      "15, 25",
-      "10, 15"
-     ],
-     "answer": 0,
-     "explanation": "Numbers = 5a, 5b with a, b co-prime: 25ab = 300 → ab = 12 → (3, 4) → <mark class=\"key\">15 and 20</mark> (both two-digit).<div class=\"pts\"><b>📚 Also know</b><ul><li>(1, 12) gives 5 and 60 — 5 is not two-digit.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "How many pairs of numbers between 40 and 100 have HCF 15?",
-     "options": [
-      "3",
-      "4",
-      "5",
-      "6"
-     ],
-     "answer": 1,
-     "explanation": "Multiples of 15 between 40 and 100: 45, 60, 75, 90 (= 15 × 3, 4, 5, 6). Co-prime pairs of (3, 4, 5, 6): (3,4), (3,5), (4,5), (5,6) → <mark class=\"key\">4</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>(3,6) and (4,6) share a factor, so their HCF is more than 15.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Find (8.94³ − 3.56³) ÷ (8.94² + 8.94 × 3.56 + 3.56²).",
-     "options": [
-      "0.538",
-      "5.38",
-      "0.0538",
-      "53.8"
-     ],
-     "answer": 1,
-     "explanation": "a³ − b³ = (a − b)(a² + ab + b²) → result = a − b = 8.94 − 3.56 = <mark class=\"key\">5.38</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Spot the identity — no need to multiply.</li></ul></div>"
     }
    ]
   },

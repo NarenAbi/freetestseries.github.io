@@ -21,6 +21,58 @@
     {
      "type": "mcq",
      "marks": 1.5,
+     "text": "Find the simple interest on ₹2,000 at 5% per annum for 2 years.",
+     "options": [
+      "₹200",
+      "₹400",
+      "₹500",
+      "₹600"
+     ],
+     "answer": 0,
+     "explanation": "SI = 2000 × 5 × 2 / 100 = <mark class=\"key\">₹200</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>5% of 2000 = 100 per year → 2 years = 200.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "In how many years will ₹1,600 become ₹1,852.20 at 5% per annum compound interest?",
+     "options": [
+      "2 years",
+      "2½ years",
+      "3 years",
+      "4 years"
+     ],
+     "answer": 2,
+     "explanation": "1600 × 1.05 = 1680 → × 1.05 = 1764 → × 1.05 = 1852.20.<br>So it takes <mark class=\"key\">3 years</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1.05³ = 1.157625 — worth remembering.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "A can do a work in 24 days. A and B together can finish it in 6 days. In how many days can B alone finish it?",
+     "options": [
+      "10 days",
+      "8 days",
+      "6 days",
+      "4 days"
+     ],
+     "answer": 1,
+     "explanation": "B's one-day work = 1/6 − 1/24 = (4 − 1)/24 = 3/24 = 1/8.<br>B alone takes <mark class=\"key\">8 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Units method: work = 24 units; A does 1/day, together 4/day → B does 3/day → 24/3 = 8.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The difference between simple interest and compound interest on ₹8,000 at 10% per annum for 2 years is",
+     "options": [
+      "₹60",
+      "₹70",
+      "₹80",
+      "₹90"
+     ],
+     "answer": 2,
+     "explanation": "For 2 years: CI − SI = P(r/100)<sup>2</sup> = 8000 × (1/10)<sup>2</sup> = <mark class=\"key\">₹80</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>SI = 1600, CI = 8000 × 1.21 − 8000 = 1680 → difference 80.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
      "text": "A sum at 4% compound interest per annum becomes ₹2,028 in 2 years. Find the principal.",
      "options": [
       "₹1,578",
@@ -160,58 +212,6 @@
      ],
      "answer": 0,
      "explanation": "6 men = 8 women → 1 man = 4/3 women → 9 men = 12 women.<br>So 9 men + 12 women = 24 women. 8 women take 12 days → 24 women take 12 × 8/24 = <mark class=\"key\">4 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Men × days = constant work (M₁D₁ = M₂D₂).</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "One side of a right-angled triangle is twice the other, and the hypotenuse is 10 cm. The area of the triangle is",
-     "options": [
-      "20 cm²",
-      "33.5 cm²",
-      "40 cm²",
-      "50 cm²"
-     ],
-     "answer": 0,
-     "explanation": "Sides a and 2a: a² + 4a² = 100 → a² = 20.<br>Area = ½ × a × 2a = a² = <mark class=\"key\">20 cm²</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Pythagoras: (hypotenuse)² = sum of squares of the other two sides.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The difference between compound and simple interest on a sum for 2 years at 2% per annum is ₹1. The sum is",
-     "options": [
-      "₹2,000",
-      "₹1,500",
-      "₹3,000",
-      "₹2,500"
-     ],
-     "answer": 3,
-     "explanation": "CI − SI (2 years) = P(r/100)<sup>2</sup> → P × (2/100)<sup>2</sup> = 1 → P × 4/10000 = 1 → P = <mark class=\"key\">₹2,500</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For 3 years: CI − SI = P(r/100)<sup>2</sup>(3 + r/100).</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The difference between compound interest (reckoned half-yearly) and simple interest on ₹1,500 for one year at 10% per annum is",
-     "options": [
-      "₹3.50",
-      "₹3.25",
-      "₹3.75",
-      "₹3.80"
-     ],
-     "answer": 2,
-     "explanation": "Half-yearly: 5% for 2 half-years → CI = 1500 × (1.05² − 1) = 1500 × 0.1025 = ₹153.75. SI = ₹150.<br>Difference = <mark class=\"key\">₹3.75</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Shortcut: P × (r/2 ÷ 100)<sup>2</sup> = 1500 × 0.0025 = 3.75.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "If x : y = 2 : 3, find (3x + 2y) : (2x + 5y).",
-     "options": [
-      "2 : 3",
-      "19 : 12",
-      "3 : 2",
-      "12 : 19"
-     ],
-     "answer": 3,
-     "explanation": "Put x = 2, y = 3: (6 + 6) : (4 + 15) = <mark class=\"key\">12 : 19</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Substituting the ratio terms directly is the fastest way.</li></ul></div>"
     }
    ]
   },
