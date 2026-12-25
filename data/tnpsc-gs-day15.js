@@ -21,28 +21,119 @@
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "₹12,000 deposited at compound interest doubles in 5 years. After 20 years it will become",
+     "text": "Find the difference between compound interest and simple interest on ₹9,000 at 10% per annum for 2 years.",
      "options": [
-      "₹1,20,000",
-      "₹1,92,000",
-      "₹1,24,000",
-      "₹96,000"
+      "₹90",
+      "₹80",
+      "₹100",
+      "₹110"
      ],
-     "answer": 1,
-     "explanation": "20 years = 4 doubling periods → 12,000 × 2⁴ = 12,000 × 16 = <mark class=\"key\">₹1,92,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Under CI, money that doubles in n years becomes 2<sup>k</sup> times in kn years.</li></ul></div>"
+     "answer": 0,
+     "explanation": "For 2 years, CI − SI = P(R/100)² = 9000 × 1/100 = <mark class=\"key\">₹90</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For 3 years: P(R/100)² (3 + R/100).</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "Find the volume of a cube of side 5 cm.",
+     "text": "If A : B = 4 : 6 and B : C = 18 : 5, find A : B : C.",
      "options": [
-      "100 cm³",
-      "110 cm³",
-      "125 cm³",
-      "105 cm³"
+      "4 : 6 : 18",
+      "2 : 3 : 9",
+      "4 : 6 : 5",
+      "12 : 18 : 5"
      ],
-     "answer": 2,
-     "explanation": "V = a³ = 5³ = <mark class=\"key\">125 cm³</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Total surface area of a cube = 6a² = 150 cm².</li></ul></div>"
+     "answer": 3,
+     "explanation": "Make B = 18 in both: A : B = 12 : 18; B : C = 18 : 5 → <mark class=\"key\">12 : 18 : 5</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Multiply the first ratio by 3 so the B values match.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Evaluate 123 × 999 + 123.",
+     "options": [
+      "246999",
+      "123000",
+      "246000",
+      "123999"
+     ],
+     "answer": 1,
+     "explanation": "123 × 999 + 123 × 1 = 123 × 1000 = <mark class=\"key\">1,23,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Take the common factor out before multiplying.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The surface areas of two spheres are in the ratio 9 : 25. The ratio of their volumes is",
+     "options": [
+      "8 : 625",
+      "729 : 15625",
+      "27 : 75",
+      "27 : 125"
+     ],
+     "answer": 3,
+     "explanation": "Area ∝ r² → r ratio 3 : 5 → volume ∝ r³ → <mark class=\"key\">27 : 125</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Area ratio → square-root → radius ratio → cube → volume ratio.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The ratio of boys to girls in a class is 5 : 6. If there are 30 boys, how many girls are there?",
+     "options": [
+      "36",
+      "46",
+      "32",
+      "42"
+     ],
+     "answer": 0,
+     "explanation": "5 parts = 30 → 1 part = 6 → girls = 6 × 6 = <mark class=\"key\">36</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Total students = 11 parts = 66.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "A book has 300 pages with 32 lines on each page. How many pages will it have if each page has 24 lines?",
+     "options": [
+      "350",
+      "400",
+      "425",
+      "375"
+     ],
+     "answer": 1,
+     "explanation": "Total lines = 300 × 32 = 9600 → 9600 ÷ 24 = <mark class=\"key\">400 pages</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Fewer lines per page → more pages (inverse proportion).</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Find the missing term: ? : 45 = 35 : 63",
+     "options": [
+      "53",
+      "25",
+      "35",
+      "55"
+     ],
+     "answer": 1,
+     "explanation": "? = 45 × 35 / 63 = 45 × 5/9 = <mark class=\"key\">25</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>35 : 63 = 5 : 9, and 25 : 45 = 5 : 9 ✓</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The sum of four consecutive even positive integers is 1284. Find the smallest.",
+     "options": [
+      "320",
+      "318",
+      "324",
+      "326"
+     ],
+     "answer": 1,
+     "explanation": "x + (x+2) + (x+4) + (x+6) = 4x + 12 = 1284 → x = <mark class=\"key\">318</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Or: average = 321, so the numbers are 318, 320, 322, 324.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Find the sum 7 + 14 + 21 + … + 490.",
+     "options": [
+      "16395",
+      "17395",
+      "18395",
+      "19395"
+     ],
+     "answer": 1,
+     "explanation": "= 7(1 + 2 + … + 70) = 7 × 70 × 71/2 = 7 × 2485 = <mark class=\"key\">17,395</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>490 = 7 × 70, so there are 70 terms.</li></ul></div>"
     },
     {
      "type": "mcq",
@@ -73,145 +164,54 @@
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "The greatest 4-digit number divisible by 20, 25, 40 and 75 is",
+     "text": "If the price of an article increases from ₹80 to ₹100, the percentage increase is",
      "options": [
-      "9600",
-      "3000",
-      "9800",
-      "8540"
-     ],
-     "answer": 0,
-     "explanation": "LCM(20, 25, 40, 75) = 2³ × 3 × 5² = 600. 9999 ÷ 600 → 16 × 600 = <mark class=\"key\">9600</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>The answer must be a multiple of the LCM.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "In a village of 1,21,000 people, the ratio of men to women is 6 : 5. The number of men is",
-     "options": [
-      "33,000",
-      "66,000",
-      "55,000",
-      "44,000"
-     ],
-     "answer": 1,
-     "explanation": "Men = 1,21,000 × 6/11 = 11,000 × 6 = <mark class=\"key\">66,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Women = 55,000; check 66,000 + 55,000 = 1,21,000 ✓</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Three numbers are in the ratio 1 : 2 : 3 and their product is 750. The sum of their squares is",
-     "options": [
-      "350",
-      "600",
-      "450",
-      "400"
-     ],
-     "answer": 0,
-     "explanation": "k × 2k × 3k = 6k³ = 750 → k³ = 125 → k = 5. Numbers 5, 10, 15 → 25 + 100 + 225 = <mark class=\"key\">350</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Remember cubes up to 10³ for such questions.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "A cylinder and a cone have equal radius and height. If the volume of the cylinder is 120 cm³, the volume of the cone is",
-     "options": [
-      "90 cm³",
-      "40 cm³",
-      "30 cm³",
-      "100 cm³"
-     ],
-     "answer": 1,
-     "explanation": "Cone = ⅓ πr²h = ⅓ of the cylinder = 120/3 = <mark class=\"key\">40 cm³</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Hemisphere : cone : cylinder (same r, h = r) = 2 : 1 : 3.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The number which is 15% less than 240 is",
-     "options": [
-      "204",
-      "206",
-      "203",
-      "205"
-     ],
-     "answer": 0,
-     "explanation": "240 × 0.85 = <mark class=\"key\">204</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>15% of 240 = 36 → 240 − 36 = 204.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Two cones have equal volumes and their radii are in the ratio 2 : 1. Find the ratio of their heights.",
-     "options": [
-      "1 : 8",
-      "1 : 4",
-      "2 : 1",
-      "4 : 1"
-     ],
-     "answer": 1,
-     "explanation": "Equal volume → r₁²h₁ = r₂²h₂ → h₁/h₂ = (r₂/r₁)² = 1/4 → <mark class=\"key\">1 : 4</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Height varies inversely as the square of the radius.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "If P = 9, find the value of P(P² + 3P + 3).",
-     "options": [
-      "9",
-      "99",
-      "999",
-      "9999"
-     ],
-     "answer": 2,
-     "explanation": "P³ + 3P² + 3P = (P + 1)³ − 1 = 10³ − 1 = <mark class=\"key\">999</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Spotting (a + 1)³ = a³ + 3a² + 3a + 1 saves the working.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Marks of a group of students — less than 10: 16, less than 20: 38, less than 30: 65, less than 40: 84, less than 50: 100. How many students got more than 30 marks?",
-     "options": [
-      "65",
-      "50",
-      "35",
-      "43"
-     ],
-     "answer": 2,
-     "explanation": "Total 100; below 30 = 65 → more than 30 = 100 − 65 = <mark class=\"key\">35</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Less than' tables are cumulative frequencies — subtract to find a group.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "If a set S has n elements, the number of non-empty proper subsets of S is",
-     "options": [
-      "2ⁿ",
-      "n²",
-      "2ⁿ − 1",
-      "2ⁿ − 2"
+      "15%",
+      "16%",
+      "20%",
+      "25%"
      ],
      "answer": 3,
-     "explanation": "Total subsets = 2ⁿ. Remove the empty set and S itself → <mark class=\"key\">2ⁿ − 2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Proper subsets (including ∅) = 2ⁿ − 1.</li></ul></div>"
+     "explanation": "Increase = 20 on a base of 80 → 20/80 × 100 = <mark class=\"key\">25%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Percentage change is always on the ORIGINAL value. (From 100 to 80 would be a 20% fall.)</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "A sum at compound interest amounts to ₹800 in 3 years and ₹840 in 4 years. The rate of interest per annum is",
+     "text": "Simple interest on a sum is ₹120 at 6% per annum for 2 years. What is the sum if the simple interest is ₹90 at the same rate for 3 years?",
      "options": [
-      "2½%",
-      "4%",
-      "5%",
-      "6⅔%"
+      "₹1,000",
+      "₹1,500",
+      "₹500",
+      "₹750"
      ],
      "answer": 2,
-     "explanation": "In the 4th year ₹800 earns ₹40 → 40/800 × 100 = <mark class=\"key\">5%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Under CI, each year's interest is earned on the previous year's amount.</li></ul></div>"
+     "explanation": "Second case: P = 90 × 100 / (6 × 3) = 9000/18 = <mark class=\"key\">₹500</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>(First case gives P = 120 × 100 / 12 = ₹1,000 — a different sum.)</li><li>P = SI × 100 / (R × T).</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "A and B together can do a work in 30 days. B alone can do it in 40 days. A alone can do it in",
+     "text": "Which number is divisible by 9?",
      "options": [
-      "100 days",
-      "140 days",
-      "120 days",
-      "180 days"
+      "18736804",
+      "83360715",
+      "44679013",
+      "14681439"
      ],
-     "answer": 2,
-     "explanation": "A = 1/30 − 1/40 = (4 − 3)/120 = 1/120 → <mark class=\"key\">120 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Units: work = 120; A+B 4/day, B 3/day → A 1/day.</li></ul></div>"
+     "answer": 3,
+     "explanation": "Digit sums: 37, 33, 34 and 1+4+6+8+1+4+3+9 = 36. Only 36 is a multiple of 9 → <mark class=\"key\">14681439</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Divisible by 9 ⇔ digit sum divisible by 9 (same idea for 3).</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Find the LCM of 72, 108 and 2100.",
+     "options": [
+      "37,800",
+      "2,100",
+      "36,600",
+      "28,400"
+     ],
+     "answer": 0,
+     "explanation": "72 = 2³·3², 108 = 2²·3³, 2100 = 2²·3·5²·7 → LCM = 2³·3³·5²·7 = 8 × 27 × 25 × 7 = <mark class=\"key\">37,800</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Take the highest power of every prime that appears.</li></ul></div>"
     }
    ]
   },

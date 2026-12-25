@@ -249,7 +249,11 @@ window.GS_INDEX = {
    "unit": "T",
    "topic": "History, Culture, Heritage & Socio-Political Movements in Tamil Nadu",
    "focus": "Tamil literature from the Sangam age to modern times",
-   "ready": false
+   "ready": true,
+   "mix": [
+    15,
+    0
+   ]
   },
   {
    "day": 16,
