@@ -21,6 +21,32 @@
     {
      "type": "mcq",
      "marks": 1.5,
+     "text": "The smallest number which is exactly divisible by all the numbers from 1 to 9 is",
+     "options": [
+      "1260",
+      "2520",
+      "5040",
+      "9000"
+     ],
+     "answer": 1,
+     "explanation": "LCM(1 … 9) = 2³ × 3² × 5 × 7 = 8 × 9 × 5 × 7 = <mark class=\"key\">2520</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Take the highest power of each prime ≤ 9: 8 (2³), 9 (3²), 5, 7.</li><li>LCM of 1 to 10 is also 2520.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "A fish tank measures 4 m × 2 m × 3 m. How many litres of water can it hold?",
+     "options": [
+      "24,000 litres",
+      "2,400 litres",
+      "240 litres",
+      "24 litres"
+     ],
+     "answer": 0,
+     "explanation": "Volume = 4 × 2 × 3 = 24 m³; 1 m³ = 1000 litres → <mark class=\"key\">24,000 litres</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1 litre = 1000 cm³ · 1 m³ = 1000 litres · 1 kL = 1 m³.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
      "text": "The area of a square equals the area of a circle of radius 14 cm. What is the approximate side of the square?",
      "options": [
       "20 cm",
@@ -186,32 +212,6 @@
      ],
      "answer": 1,
      "explanation": "Half-yearly rate = 5%. 4851/4400 = 1.1025 = (1.05)² → 2 half-years = <mark class=\"key\">1 year</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Half-yearly: halve the rate, double the periods.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "A mat 180 m long is made by 15 women in 12 days. How long will 32 women take to make a mat 512 m long?",
-     "options": [
-      "16 days",
-      "18 days",
-      "14 days",
-      "12 days"
-     ],
-     "answer": 0,
-     "explanation": "Days = 12 × (512/180) × (15/32) = (12 × 512 × 15)/(180 × 32) = 92,160/5,760 = <mark class=\"key\">16 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>More work → more days; more workers → fewer days.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Two numbers are in the ratio 2 : 5. If 4 is added to each, the ratio becomes 4 : 9. The numbers are",
-     "options": [
-      "16 and 40",
-      "18 and 45",
-      "20 and 50",
-      "22 and 55"
-     ],
-     "answer": 2,
-     "explanation": "(2k + 4)/(5k + 4) = 4/9 → 18k + 36 = 20k + 16 → k = 10 → <mark class=\"key\">20 and 50</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: 24 : 54 = 4 : 9 ✓</li></ul></div>"
     }
    ]
   },

@@ -21,6 +21,32 @@
     {
      "type": "mcq",
      "marks": 1.5,
+     "text": "The ratio of 20 miles to 25 km is (1 mile = 1.6 km)",
+     "options": [
+      "4 : 5",
+      "6 : 5",
+      "32 : 25",
+      "33 : 50"
+     ],
+     "answer": 2,
+     "explanation": "20 miles = 20 × 1.6 = 32 km. Ratio 32 km : 25 km = <mark class=\"key\">32 : 25</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Always change both quantities to the same unit before forming a ratio.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "In what time will ₹2,000 amount to ₹2,420 at 10% per annum compound interest?",
+     "options": [
+      "4 years",
+      "3 years",
+      "2 years",
+      "1 year"
+     ],
+     "answer": 2,
+     "explanation": "2420/2000 = 1.21 = (1.1)<sup>2</sup> → <mark class=\"key\">2 years</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Remember: 1.1² = 1.21, 1.1³ = 1.331 · 1.05² = 1.1025 · 1.2² = 1.44.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
      "text": "What is the compound interest on ₹5,000 at 12% per annum for 2 years, compounded annually?",
      "options": [
       "₹1,227",
@@ -186,32 +212,6 @@
      ],
      "answer": 0,
      "explanation": "3x = 27 × 4 → x = 108/3 = <mark class=\"key\">36</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of extremes = product of means.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The LCM of two numbers is 432 and their HCF is 36. If one number is 108, find the other.",
-     "options": [
-      "124",
-      "144",
-      "120",
-      "146"
-     ],
-     "answer": 1,
-     "explanation": "Product of two numbers = LCM × HCF → 108 × x = 432 × 36.<br>x = 432 × 36 / 108 = 4 × 36 = <mark class=\"key\">144</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>This rule works only for TWO numbers.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Divide 180 in the ratio 10 : 8.",
-     "options": [
-      "100 : 80",
-      "50 : 26",
-      "18 : 2",
-      "1 : 8"
-     ],
-     "answer": 0,
-     "explanation": "Total parts = 18. One part = 180/18 = 10.<br>Shares: 10 × 10 = 100 and 8 × 10 = 80 → <mark class=\"key\">100 : 80</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Share = total × (its ratio term / sum of terms).</li></ul></div>"
     }
    ]
   },

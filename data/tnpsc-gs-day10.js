@@ -21,6 +21,32 @@
     {
      "type": "mcq",
      "marks": 1.5,
+     "text": "A and B undertake to do a piece of work for ₹1,200. A alone can do it in 8 days and B in 6 days. With the help of C, they finish it in 3 days. Find C's share.",
+     "options": [
+      "₹150",
+      "₹100",
+      "₹450",
+      "₹300"
+     ],
+     "answer": 0,
+     "explanation": "In 3 days A does 3/8 and B does 3/6 = 1/2 of the work. C does 1 − 3/8 − 1/2 = 1/8.<br>C's share = 1200 × 1/8 = <mark class=\"key\">₹150</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Shares are in the ratio of work done: A 450, B 600, C 150.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "6 men or 8 women can finish a work in 12 days. In how many days will 9 men and 12 women finish it?",
+     "options": [
+      "4 days",
+      "3 days",
+      "6 days",
+      "5 days"
+     ],
+     "answer": 0,
+     "explanation": "6 men = 8 women → 1 man = 4/3 women → 9 men = 12 women.<br>So 9 men + 12 women = 24 women. 8 women take 12 days → 24 women take 12 × 8/24 = <mark class=\"key\">4 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Men × days = constant work (M₁D₁ = M₂D₂).</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
      "text": "One side of a right-angled triangle is twice the other, and the hypotenuse is 10 cm. The area of the triangle is",
      "options": [
       "20 cm²",
@@ -186,32 +212,6 @@
      ],
      "answer": 2,
      "explanation": "513 = 3³ × 19 and 1134 = 2 × 3⁴ × 7. Common factor = 3³ = <mark class=\"key\">27</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Euclid's method: 1134 = 2 × 513 + 108; 513 = 4 × 108 + 81; 108 = 1 × 81 + 27; 81 = 3 × 27 → HCF 27.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The smallest number which is exactly divisible by all the numbers from 1 to 9 is",
-     "options": [
-      "1260",
-      "2520",
-      "5040",
-      "9000"
-     ],
-     "answer": 1,
-     "explanation": "LCM(1 … 9) = 2³ × 3² × 5 × 7 = 8 × 9 × 5 × 7 = <mark class=\"key\">2520</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Take the highest power of each prime ≤ 9: 8 (2³), 9 (3²), 5, 7.</li><li>LCM of 1 to 10 is also 2520.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "A fish tank measures 4 m × 2 m × 3 m. How many litres of water can it hold?",
-     "options": [
-      "24,000 litres",
-      "2,400 litres",
-      "240 litres",
-      "24 litres"
-     ],
-     "answer": 0,
-     "explanation": "Volume = 4 × 2 × 3 = 24 m³; 1 m³ = 1000 litres → <mark class=\"key\">24,000 litres</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1 litre = 1000 cm³ · 1 m³ = 1000 litres · 1 kL = 1 m³.</li></ul></div>"
     }
    ]
   },

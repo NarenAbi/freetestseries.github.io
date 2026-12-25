@@ -9,7 +9,7 @@
  "answerNotKnown": true,
  "instructions": [
   "Day 6 of your 40-day General Studies journey. Today's topic: History, Culture, Heritage & Socio-Political Movements in Tamil Nadu — Thirukkural — its message, values and relevance.",
-  "30 questions · 45 marks · 30 minutes: 11 Aptitude, 4 Reasoning and 15 Tamil Nadu History questions, all from previous TNPSC papers.",
+  "30 questions · 45 marks · 30 minutes: 10 Aptitude, 5 Reasoning and 15 Tamil Nadu History questions, all from previous TNPSC papers.",
   "Each question carries 1½ marks. There is no negative marking. Each question has options (A) to (D) and (E) Answer not known.",
   "This test is made to teach you. After submitting, read every solution — even for the questions you got right — and note the new facts you learn.",
   "Keep calm, read each question carefully, understand it, and then give your answer. All the best!"
@@ -147,25 +147,38 @@
      ],
      "answer": 1,
      "explanation": "From 5! onwards every factorial ends in 0 (it has 2 × 5).<br>So only 2! + 3! + 4! = 2 + 6 + 24 = 32 matters → unit digit <mark class=\"key\">2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1! + 2! + 3! + 4! = 33, so a sum starting from 1! ends in 3.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The ratio of boys to girls in a college is 8 : 7. If boys increase by 10% and girls by 20%, what is the new ratio?",
-     "options": [
-      "10 : 20",
-      "11 : 12",
-      "22 : 21",
-      "12 : 11"
-     ],
-     "answer": 2,
-     "explanation": "Boys 8 → 8 × 1.1 = 8.8; girls 7 → 7 × 1.2 = 8.4.<br>8.8 : 8.4 = 88 : 84 = <mark class=\"key\">22 : 21</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Take the ratio terms as actual numbers (e.g. 80 and 70) to make percentage work easy.</li></ul></div>"
     }
    ]
   },
   {
    "name": "🧩 Reasoning",
    "questions": [
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The calendar of 2009 is the same as the calendar of",
+     "options": [
+      "2013",
+      "2015",
+      "2017",
+      "2021"
+     ],
+     "answer": 1,
+     "explanation": "2009 is non-leap. Odd days: 2009 (1) + 2010 (1) + 2011 (1) + 2012 (2) + 2013 (1) + 2014 (1) = 7 → <mark class=\"key\">2015</mark> starts on the same day.<div class=\"pts\"><b>📚 Also know</b><ul><li>A non-leap year repeats after 6 or 11 years, depending on where the leap years fall.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Find the odd one: AUDIO, ARISE, AWAKE, VIDEO",
+     "options": [
+      "AUDIO",
+      "ARISE",
+      "AWAKE",
+      "VIDEO"
+     ],
+     "answer": 2,
+     "explanation": "AUDIO, ARISE and VIDEO each have five different letters; <mark class=\"key\">AWAKE</mark> repeats the letter A.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tip: Check letters, vowels and repetitions when words look unrelated.</li></ul></div>"
+    },
     {
      "type": "mcq",
      "marks": 1.5,
@@ -204,19 +217,6 @@
      ],
      "answer": 2,
      "explanation": "All are perfect cubes (1³, 5³, 2³, 6³, 10³, 7³, 9³) except <mark class=\"key\">100</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>100 is a square (10²), not a cube.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Find the odd one out in the series: 4, 5, 7, 10, 14, 18, 25, 32",
-     "options": [
-      "18",
-      "7",
-      "25",
-      "32"
-     ],
-     "answer": 0,
-     "explanation": "Differences should be 1, 2, 3, 4, 5, 6, 7: 4, 5, 7, 10, 14, 19, 25, 32. So <mark class=\"key\">18</mark> should be 19.<div class=\"pts\"><b>📚 Also know</b><ul><li>Write the differences first — the break in the pattern shows the wrong term.</li></ul></div>"
     }
    ]
   },

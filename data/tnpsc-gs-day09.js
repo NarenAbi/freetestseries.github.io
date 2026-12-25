@@ -21,6 +21,32 @@
     {
      "type": "mcq",
      "marks": 1.5,
+     "text": "The LCM of two numbers is 432 and their HCF is 36. If one number is 108, find the other.",
+     "options": [
+      "124",
+      "144",
+      "120",
+      "146"
+     ],
+     "answer": 1,
+     "explanation": "Product of two numbers = LCM × HCF → 108 × x = 432 × 36.<br>x = 432 × 36 / 108 = 4 × 36 = <mark class=\"key\">144</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>This rule works only for TWO numbers.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Divide 180 in the ratio 10 : 8.",
+     "options": [
+      "100 : 80",
+      "50 : 26",
+      "18 : 2",
+      "1 : 8"
+     ],
+     "answer": 0,
+     "explanation": "Total parts = 18. One part = 180/18 = 10.<br>Shares: 10 × 10 = 100 and 8 × 10 = 80 → <mark class=\"key\">100 : 80</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Share = total × (its ratio term / sum of terms).</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
      "text": "Find the simple interest on ₹2,000 at 5% per annum for 2 years.",
      "options": [
       "₹200",
@@ -186,32 +212,6 @@
      ],
      "answer": 3,
      "explanation": "First term t₁ = 1, last term t₂₈ = 4 × 28 − 3 = 109.<br>S = n/2 × (first + last) = 14 × 110 = <mark class=\"key\">1540</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Sₙ = n/2 [2a + (n − 1)d] = n/2 (a + l).</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "A and B undertake to do a piece of work for ₹1,200. A alone can do it in 8 days and B in 6 days. With the help of C, they finish it in 3 days. Find C's share.",
-     "options": [
-      "₹150",
-      "₹100",
-      "₹450",
-      "₹300"
-     ],
-     "answer": 0,
-     "explanation": "In 3 days A does 3/8 and B does 3/6 = 1/2 of the work. C does 1 − 3/8 − 1/2 = 1/8.<br>C's share = 1200 × 1/8 = <mark class=\"key\">₹150</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Shares are in the ratio of work done: A 450, B 600, C 150.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "6 men or 8 women can finish a work in 12 days. In how many days will 9 men and 12 women finish it?",
-     "options": [
-      "4 days",
-      "3 days",
-      "6 days",
-      "5 days"
-     ],
-     "answer": 0,
-     "explanation": "6 men = 8 women → 1 man = 4/3 women → 9 men = 12 women.<br>So 9 men + 12 women = 24 women. 8 women take 12 days → 24 women take 12 × 8/24 = <mark class=\"key\">4 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Men × days = constant work (M₁D₁ = M₂D₂).</li></ul></div>"
     }
    ]
   },

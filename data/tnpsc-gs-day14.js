@@ -21,6 +21,32 @@
     {
      "type": "mcq",
      "marks": 1.5,
+     "text": "If the median of a, 2a, 4a, 6a, 9a (a &gt; 0) is 8, find a.",
+     "options": [
+      "8",
+      "6",
+      "2",
+      "10"
+     ],
+     "answer": 2,
+     "explanation": "Five values in order — the middle one is 4a = 8 → a = <mark class=\"key\">2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Median of n (odd) values = the ((n + 1)/2)th value.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The median of 24, 29, 34, 38, 35 and 30 is",
+     "options": [
+      "29",
+      "30",
+      "34",
+      "32"
+     ],
+     "answer": 3,
+     "explanation": "Arrange: 24, 29, 30, 34, 35, 38. Even count → average of 3rd and 4th = (30 + 34)/2 = <mark class=\"key\">32</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Always sort the data before finding the median.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
      "text": "For which set of numbers are the mean, median and mode all equal?",
      "options": [
       "2, 2, 2, 4",
@@ -186,32 +212,6 @@
      ],
      "answer": 2,
      "explanation": "Make B equal: A : B = 6 : 8, B : C = 8 : 9 → A : C = 6 : 9 = <mark class=\"key\">2 : 3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Or A/C = (A/B) × (B/C) = 3/4 × 8/9 = 2/3.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "₹12,000 deposited at compound interest doubles in 5 years. After 20 years it will become",
-     "options": [
-      "₹1,20,000",
-      "₹1,92,000",
-      "₹1,24,000",
-      "₹96,000"
-     ],
-     "answer": 1,
-     "explanation": "20 years = 4 doubling periods → 12,000 × 2⁴ = 12,000 × 16 = <mark class=\"key\">₹1,92,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Under CI, money that doubles in n years becomes 2<sup>k</sup> times in kn years.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Find the volume of a cube of side 5 cm.",
-     "options": [
-      "100 cm³",
-      "110 cm³",
-      "125 cm³",
-      "105 cm³"
-     ],
-     "answer": 2,
-     "explanation": "V = a³ = 5³ = <mark class=\"key\">125 cm³</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Total surface area of a cube = 6a² = 150 cm².</li></ul></div>"
     }
    ]
   },

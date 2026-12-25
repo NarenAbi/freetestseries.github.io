@@ -143,8 +143,8 @@ window.GS_INDEX = {
    "focus": "Thirukkural — its message, values and relevance",
    "ready": true,
    "mix": [
-    11,
-    4
+    10,
+    5
    ]
   },
   {
@@ -155,8 +155,8 @@ window.GS_INDEX = {
    "focus": "Location, physical features, rivers, monsoon and climate of India",
    "ready": true,
    "mix": [
-    15,
-    0
+    14,
+    1
    ]
   },
   {
@@ -261,7 +261,11 @@ window.GS_INDEX = {
    "unit": "E",
    "topic": "Indian Economy & Development Administration in Tamil Nadu",
    "focus": "Industrial growth, employment and rural welfare programmes",
-   "ready": false
+   "ready": true,
+   "mix": [
+    15,
+    0
+   ]
   },
   {
    "day": 17,
@@ -269,7 +273,11 @@ window.GS_INDEX = {
    "unit": "P",
    "topic": "Indian Polity",
    "focus": "Union Executive — President, Vice-President, Prime Minister",
-   "ready": false
+   "ready": true,
+   "mix": [
+    15,
+    0
+   ]
   },
   {
    "day": 18,

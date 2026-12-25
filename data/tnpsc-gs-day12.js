@@ -21,6 +21,32 @@
     {
      "type": "mcq",
      "marks": 1.5,
+     "text": "A mat 180 m long is made by 15 women in 12 days. How long will 32 women take to make a mat 512 m long?",
+     "options": [
+      "16 days",
+      "18 days",
+      "14 days",
+      "12 days"
+     ],
+     "answer": 0,
+     "explanation": "Days = 12 × (512/180) × (15/32) = (12 × 512 × 15)/(180 × 32) = 92,160/5,760 = <mark class=\"key\">16 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>More work → more days; more workers → fewer days.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Two numbers are in the ratio 2 : 5. If 4 is added to each, the ratio becomes 4 : 9. The numbers are",
+     "options": [
+      "16 and 40",
+      "18 and 45",
+      "20 and 50",
+      "22 and 55"
+     ],
+     "answer": 2,
+     "explanation": "(2k + 4)/(5k + 4) = 4/9 → 18k + 36 = 20k + 16 → k = 10 → <mark class=\"key\">20 and 50</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: 24 : 54 = 4 : 9 ✓</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
      "text": "The greatest 4-digit number exactly divisible by 8, 9 and 12 is",
      "options": [
       "9999",
@@ -186,32 +212,6 @@
      ],
      "answer": 1,
      "explanation": "Semicircle = half the circle → πr² : πr²/2 = <mark class=\"key\">2 : 1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Perimeter of a semicircle = πr + 2r.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Senthil bought a car for ₹4,26,000, paid ₹9,000 for transport and ₹15,000 for insurance, and sold it for ₹4,41,000. What is his gain or loss percent?",
-     "options": [
-      "Gain 5%",
-      "Loss 5%",
-      "Gain 2%",
-      "Loss 2%"
-     ],
-     "answer": 3,
-     "explanation": "Total cost = 4,26,000 + 9,000 + 15,000 = 4,50,000. Loss = 9,000 → 9,000/4,50,000 × 100 = <mark class=\"key\">2% loss</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Overhead expenses are added to the cost price.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The solution of (2x − 1)² = 9 is",
-     "options": [
-      "−1",
-      "2",
-      "−1, 2",
-      "1, 2"
-     ],
-     "answer": 2,
-     "explanation": "2x − 1 = ±3 → x = 2 or x = −1 → <mark class=\"key\">−1, 2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A square equation usually has two roots — check both signs.</li></ul></div>"
     }
    ]
   },

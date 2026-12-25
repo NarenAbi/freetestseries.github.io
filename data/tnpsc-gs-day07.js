@@ -9,7 +9,7 @@
  "answerNotKnown": true,
  "instructions": [
   "Day 7 of your 40-day General Studies journey. Today's topic: Geography of India — Location, physical features, rivers, monsoon and climate of India.",
-  "30 questions · 45 marks · 30 minutes: 15 Aptitude, 0 Reasoning and 15 Geography questions, all from previous TNPSC papers.",
+  "30 questions · 45 marks · 30 minutes: 14 Aptitude, 1 Reasoning and 15 Geography questions, all from previous TNPSC papers.",
   "Each question carries 1½ marks. There is no negative marking. Each question has options (A) to (D) and (E) Answer not known.",
   "This test is made to teach you. After submitting, read every solution — even for the questions you got right — and note the new facts you learn.",
   "Keep calm, read each question carefully, understand it, and then give your answer. All the best!"
@@ -18,6 +18,19 @@
   {
    "name": "🧮 Aptitude",
    "questions": [
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The ratio of boys to girls in a college is 8 : 7. If boys increase by 10% and girls by 20%, what is the new ratio?",
+     "options": [
+      "10 : 20",
+      "11 : 12",
+      "22 : 21",
+      "12 : 11"
+     ],
+     "answer": 2,
+     "explanation": "Boys 8 → 8 × 1.1 = 8.8; girls 7 → 7 × 1.2 = 8.4.<br>8.8 : 8.4 = 88 : 84 = <mark class=\"key\">22 : 21</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Take the ratio terms as actual numbers (e.g. 80 and 70) to make percentage work easy.</li></ul></div>"
+    },
     {
      "type": "mcq",
      "marks": 1.5,
@@ -186,32 +199,24 @@
      ],
      "answer": 1,
      "explanation": "B : C = 65 : 25 = 13 : 5. B is already 13 in both ratios.<br>So A : B : C = <mark class=\"key\">7 : 13 : 5</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>To combine a : b and b : c, make the common term equal (multiply suitably).</li></ul></div>"
-    },
+    }
+   ]
+  },
+  {
+   "name": "🧩 Reasoning",
+   "questions": [
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "The ratio of 20 miles to 25 km is (1 mile = 1.6 km)",
+     "text": "Find the odd one out in the series: 4, 5, 7, 10, 14, 18, 25, 32",
      "options": [
-      "4 : 5",
-      "6 : 5",
-      "32 : 25",
-      "33 : 50"
+      "18",
+      "7",
+      "25",
+      "32"
      ],
-     "answer": 2,
-     "explanation": "20 miles = 20 × 1.6 = 32 km. Ratio 32 km : 25 km = <mark class=\"key\">32 : 25</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Always change both quantities to the same unit before forming a ratio.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "In what time will ₹2,000 amount to ₹2,420 at 10% per annum compound interest?",
-     "options": [
-      "4 years",
-      "3 years",
-      "2 years",
-      "1 year"
-     ],
-     "answer": 2,
-     "explanation": "2420/2000 = 1.21 = (1.1)<sup>2</sup> → <mark class=\"key\">2 years</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Remember: 1.1² = 1.21, 1.1³ = 1.331 · 1.05² = 1.1025 · 1.2² = 1.44.</li></ul></div>"
+     "answer": 0,
+     "explanation": "Differences should be 1, 2, 3, 4, 5, 6, 7: 4, 5, 7, 10, 14, 19, 25, 32. So <mark class=\"key\">18</mark> should be 19.<div class=\"pts\"><b>📚 Also know</b><ul><li>Write the differences first — the break in the pattern shows the wrong term.</li></ul></div>"
     }
    ]
   },

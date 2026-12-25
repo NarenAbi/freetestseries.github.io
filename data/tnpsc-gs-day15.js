@@ -21,6 +21,32 @@
     {
      "type": "mcq",
      "marks": 1.5,
+     "text": "₹12,000 deposited at compound interest doubles in 5 years. After 20 years it will become",
+     "options": [
+      "₹1,20,000",
+      "₹1,92,000",
+      "₹1,24,000",
+      "₹96,000"
+     ],
+     "answer": 1,
+     "explanation": "20 years = 4 doubling periods → 12,000 × 2⁴ = 12,000 × 16 = <mark class=\"key\">₹1,92,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Under CI, money that doubles in n years becomes 2<sup>k</sup> times in kn years.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Find the volume of a cube of side 5 cm.",
+     "options": [
+      "100 cm³",
+      "110 cm³",
+      "125 cm³",
+      "105 cm³"
+     ],
+     "answer": 2,
+     "explanation": "V = a³ = 5³ = <mark class=\"key\">125 cm³</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Total surface area of a cube = 6a² = 150 cm².</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
      "text": "Find the difference between compound interest and simple interest on ₹9,000 at 10% per annum for 2 years.",
      "options": [
       "₹90",
@@ -138,80 +164,54 @@
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "Find the number which is 15% less than 240.",
+     "text": "The greatest four-digit number divisible by each of 12, 18, 21 and 28 is",
      "options": [
-      "220",
-      "200",
-      "215",
-      "204"
-     ],
-     "answer": 3,
-     "explanation": "15% of 240 = 36 → 240 − 36 = <mark class=\"key\">204</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Quick way: 85% of 240 = 0.85 × 240 = 204.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "If a : b = 2 : 3 and b : c = 5 : 7, find a : b : c.",
-     "options": [
-      "21 : 15 : 10",
-      "15 : 10 : 21",
-      "10 : 15 : 21",
-      "21 : 10 : 15"
+      "9848",
+      "9864",
+      "9828",
+      "9636"
      ],
      "answer": 2,
-     "explanation": "Make b equal: a : b = 10 : 15 and b : c = 15 : 21 → a : b : c = <mark class=\"key\">10 : 15 : 21</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Multiply each ratio so that the common term (b) becomes the LCM (15).</li></ul></div>"
+     "explanation": "LCM(12, 18, 21, 28) = 2² × 3² × 7 = 252. 9999 ÷ 252 = 39 rem 171 → 9999 − 171 = <mark class=\"key\">9828</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Greatest n-digit number divisible by k = largest n-digit number − remainder.</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "If the price of an article increases from ₹80 to ₹100, the percentage increase is",
+     "text": "If 3 persons weave 168 shawls in 14 days, how many shawls will 8 persons weave in 5 days?",
      "options": [
-      "15%",
-      "16%",
-      "20%",
-      "25%"
+      "90",
+      "105",
+      "126",
+      "160"
      ],
      "answer": 3,
-     "explanation": "Increase = 20 on a base of 80 → 20/80 × 100 = <mark class=\"key\">25%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Percentage change is always on the ORIGINAL value. (From 100 to 80 would be a 20% fall.)</li></ul></div>"
+     "explanation": "One person makes 168 ÷ (3 × 14) = 4 shawls a day → 8 × 5 × 4 = <mark class=\"key\">160</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Work ∝ persons × days (M₁D₁/W₁ = M₂D₂/W₂).</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "Simple interest on a sum is ₹120 at 6% per annum for 2 years. What is the sum if the simple interest is ₹90 at the same rate for 3 years?",
+     "text": "The LCM of two numbers is 12 times their HCF. The sum of the HCF and LCM is 403. If one number is 93, find the other.",
      "options": [
-      "₹1,000",
-      "₹1,500",
-      "₹500",
-      "₹750"
+      "120",
+      "124",
+      "128",
+      "134"
      ],
-     "answer": 2,
-     "explanation": "Second case: P = 90 × 100 / (6 × 3) = 9000/18 = <mark class=\"key\">₹500</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>(First case gives P = 120 × 100 / 12 = ₹1,000 — a different sum.)</li><li>P = SI × 100 / (R × T).</li></ul></div>"
+     "answer": 1,
+     "explanation": "HCF + 12·HCF = 403 → HCF = 31, LCM = 372. Other = HCF × LCM ÷ 93 = 31 × 372 ÷ 93 = <mark class=\"key\">124</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of two numbers = HCF × LCM.</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "Which number is divisible by 9?",
+     "text": "The number which exceeds 16% of itself by 42 is",
      "options": [
-      "18736804",
-      "83360715",
-      "44679013",
-      "14681439"
-     ],
-     "answer": 3,
-     "explanation": "Digit sums: 37, 33, 34 and 1+4+6+8+1+4+3+9 = 36. Only 36 is a multiple of 9 → <mark class=\"key\">14681439</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Divisible by 9 ⇔ digit sum divisible by 9 (same idea for 3).</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Find the LCM of 72, 108 and 2100.",
-     "options": [
-      "37,800",
-      "2,100",
-      "36,600",
-      "28,400"
+      "50",
+      "52",
+      "58",
+      "60"
      ],
      "answer": 0,
-     "explanation": "72 = 2³·3², 108 = 2²·3³, 2100 = 2²·3·5²·7 → LCM = 2³·3³·5²·7 = 8 × 27 × 25 × 7 = <mark class=\"key\">37,800</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Take the highest power of every prime that appears.</li></ul></div>"
+     "explanation": "x − 0.16x = 42 → 0.84x = 42 → x = <mark class=\"key\">50</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: 16% of 50 = 8, and 50 − 8 = 42 ✓</li></ul></div>"
     }
    ]
   },
