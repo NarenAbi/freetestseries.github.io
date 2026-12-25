@@ -1899,3 +1899,14 @@ body.notice-open .bk-toast { display: none; }
 @media (max-width: 380px) { .arena-row.fms { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .fm, .fm::before, .fm-medal, .fm-orbit { animation: none !important; } }
 .gs-soon { display: inline-block; margin-top: .55rem; padding: .3rem .8rem; border-radius: 999px; font-size: .88rem; font-weight: 700; color: #ffd24d; background: rgba(255, 210, 77, .1); border: 1px solid rgba(255, 210, 77, .35); }
+/* Hero "electric world" caption */
+.world-legend { position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; align-items: center;
+  width: max-content; max-width: 100%; font-size: .78rem; color: #c9d3ff; }
+.world-legend span { padding: .28rem .6rem; border-radius: 99px; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.12); backdrop-filter: blur(4px); font-weight: 600; }
+.world-legend em { flex-basis: 100%; text-align: center; font-style: normal; font-weight: 800; letter-spacing: .04em; font-size: .8rem;
+  background: linear-gradient(90deg, #19d3b7, #ffd36b, #ff7a59, #a78bfa); -webkit-background-clip: text; background-clip: text; color: transparent; }
+@media (max-width: 520px) {
+  .world-legend { gap: .25rem; flex-wrap: nowrap; flex-direction: row; }
+  .world-legend span { font-size: .64rem; padding: .18rem .42rem; white-space: nowrap; }
+  .world-legend em { display: none; }
+}
