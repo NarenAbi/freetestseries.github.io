@@ -107,8 +107,8 @@ window.GS_INDEX = {
    "focus": "Making of the Constitution, Preamble and salient features",
    "ready": true,
    "mix": [
-    11,
-    4
+    10,
+    5
    ]
   },
   {
@@ -117,7 +117,11 @@ window.GS_INDEX = {
    "unit": "H",
    "topic": "History, Culture of India & Indian National Movement",
    "focus": "Indus Valley civilisation to the Guptas",
-   "ready": false
+   "ready": true,
+   "mix": [
+    10,
+    5
+   ]
   },
   {
    "day": 5,
@@ -125,7 +129,11 @@ window.GS_INDEX = {
    "unit": "E",
    "topic": "Indian Economy & Development Administration in Tamil Nadu",
    "focus": "Reserve Bank of India, banking and monetary policy",
-   "ready": false
+   "ready": true,
+   "mix": [
+    15,
+    0
+   ]
   },
   {
    "day": 6,
@@ -133,7 +141,11 @@ window.GS_INDEX = {
    "unit": "T",
    "topic": "History, Culture, Heritage & Socio-Political Movements in Tamil Nadu",
    "focus": "Thirukkural — its message, values and relevance",
-   "ready": false
+   "ready": true,
+   "mix": [
+    15,
+    0
+   ]
   },
   {
    "day": 7,
@@ -141,7 +153,11 @@ window.GS_INDEX = {
    "unit": "G",
    "topic": "Geography of India",
    "focus": "Location, physical features, rivers, monsoon and climate of India",
-   "ready": false
+   "ready": true,
+   "mix": [
+    15,
+    0
+   ]
   },
   {
    "day": 8,

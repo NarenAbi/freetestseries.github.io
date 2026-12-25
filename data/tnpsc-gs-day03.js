@@ -9,7 +9,7 @@
  "answerNotKnown": true,
  "instructions": [
   "Day 3 of your 40-day General Studies journey. Today's topic: Indian Polity — Making of the Constitution, Preamble and salient features.",
-  "30 questions · 45 marks · 30 minutes: 11 Aptitude, 4 Reasoning and 15 Indian Polity questions, all from previous TNPSC papers.",
+  "30 questions · 45 marks · 30 minutes: 10 Aptitude, 5 Reasoning and 15 Indian Polity questions, all from previous TNPSC papers.",
   "Each question carries 1½ marks. There is no negative marking. Each question has options (A) to (D) and (E) Answer not known.",
   "This test is made to teach you. After submitting, read every solution — even for the questions you got right — and note the new facts you learn.",
   "Keep calm, read each question carefully, understand it, and then give your answer. All the best!"
@@ -147,19 +147,6 @@
      ],
      "answer": 2,
      "explanation": "A model keeps the same ratio (direct proportion).<br>Scale = 60 / 6480 = 1/108 → tower = 756 / 108 = <mark class=\"key\">7 ft</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Direct proportion: a/b = c/d → cross-multiply.</li><li>Scale models, maps and recipes all use direct proportion.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Find the single discount equivalent to two successive discounts of 25% and 20% on an article.",
-     "options": [
-      "30%",
-      "50%",
-      "40%",
-      "20%"
-     ],
-     "answer": 2,
-     "explanation": "Take the price as ₹100. After 25% off → ₹75. After 20% off on ₹75 → ₹60.<br>Total discount = 100 − 60 = <mark class=\"key\">40%</mark><br>Shortcut: single discount = a + b − ab/100 = 25 + 20 − 500/100 = 40%.<div class=\"pts\"><b>📚 Also know</b><ul><li>Successive discounts are never simply added (25 + 20 = 45 is the trap).</li><li>The same formula a + b + ab/100 works for successive increases.</li></ul></div>"
     }
    ]
   },
@@ -217,6 +204,19 @@
      ],
      "answer": 2,
      "explanation": "Rearrange the digits from largest to smallest:<br>1089 → 9810 · 8769 → 9876 · 9159 → 9951 · 9249 → 9942.<br>The highest is 9951, which came from <mark class=\"key\">9159</mark><br><span class=\"tip\">💡 Tip: Compare digit by digit from the left — 99… beats 98….</span><div class=\"pts\"><b>📚 Also know</b><ul><li>The largest number from given digits: arrange them in descending order; the smallest: ascending order (but a 0 cannot come first).</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Seeing a boy, Kannan said, 'He is the son of my father's only son.' Who is Kannan to the boy?",
+     "options": [
+      "Son",
+      "Grandson",
+      "Grandfather",
+      "Father"
+     ],
+     "answer": 3,
+     "explanation": "'My father's only son' is Kannan himself. So the boy is Kannan's son → Kannan is his <mark class=\"key\">father</mark>.<br><span class=\"tip\">💡 Tip: Start from the end of the sentence and replace each phrase by a person.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>'My father's only son' = me (if I am male) · 'my mother's only daughter' = me (if I am female).</li></ul></div>"
     }
    ]
   },
