@@ -213,7 +213,11 @@ window.GS_INDEX = {
    "unit": "H",
    "topic": "History, Culture of India & Indian National Movement",
    "focus": "Delhi Sultans, Mughals, Marathas, Vijayanagar and Bahmani kingdoms",
-   "ready": false
+   "ready": true,
+   "mix": [
+    15,
+    0
+   ]
   },
   {
    "day": 13,
