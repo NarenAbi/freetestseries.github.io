@@ -2367,3 +2367,9 @@ a.gsa:hover .gsa-aura { opacity: 1; animation: plasma 2.2s ease-in-out infinite;
 @media (max-width: 900px) { .gsa-row { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 26px; } .gsa { padding-top: 0; } .gsa-cable { display: none; } }
 @media (max-width: 520px) { .gsa-row { grid-template-columns: repeat(2, minmax(0, 1fr)); } .gsa-atom { width: 112px; height: 112px; } .gsa-core { inset: 30px; } .gsa-label b { font-size: .84rem; } }
 @media (prefers-reduced-motion: reduce) { .gauge-dial::before, .rx-plasma, .rx-cring, .rx-sphere::after, .gsa-orbit, .gsa-atom, .gsa-cable .c1, .gsa-grid, .library .mission-card { animation: none !important; } }
+.nav-tabs a { white-space: nowrap; }
+@media (max-width: 1180px) { .nav-tabs:has(+ .nav-links) a { padding: .35rem .7rem; font-size: .86rem; } }
+.nav-links a { white-space: nowrap; }
+@media (max-width: 1080px) { .nav-links { display: none; } .nav-tabs ~ .nav-cta { margin-left: auto; } }
+@media (max-width: 480px) { .nav-tabs ~ .nav-cta { display: none; } }
+.nav-cta { white-space: nowrap; }
