@@ -52,5 +52,8 @@ window.NOTES_INDEX = [
     topics: 12, updated: "2026-12-25", book: { dir: "notes/gs-economy/", pages: 58, w: 1167, h: 1653, edition: "Dec 2026" } },
   { slug: "gs-tn-history", group: "gs", subject: "Tamil Nadu History & Culture", glyph: "த", tone: "r", status: "ready", quick: false,
     summary: "Archaeology (Keezhadi, Adichanallur), Sangam age and literature, Thirukkural, Pallavas and Cholas, Bhakti and modern literature, early revolts, freedom struggle, women leaders, Justice Party, Periyar, Anna and Tamil heritage.",
-    topics: 14, updated: "2026-12-25", book: { dir: "notes/gs-tn-history/", pages: 56, w: 1167, h: 1653, edition: "Dec 2026" } }
+    topics: 14, updated: "2026-12-25", book: { dir: "notes/gs-tn-history/", pages: 56, w: 1167, h: 1653, edition: "Dec 2026" } },
+  { slug: "gs-polity-history", group: "gs", subject: "Indian Polity & Indian History", glyph: "⚖", tone: "b", status: "ready", quick: false,
+    summary: "Part A Polity: Constitution, Preamble, rights, duties, Union and State governments, judiciary, Panchayat Raj, Centre–State relations, elections, Lokpal, RTI, women, consumers and human rights. Part B History: Indus to Guptas, Sultanate, Vijayanagar, Mughals, Marathas, 1857, renaissance, INC, Gandhian era, INA, partition, leaders and Indian culture.",
+    topics: 24, updated: "2026-12-25", book: { dir: "notes/gs-polity-history/", pages: 86, w: 1167, h: 1653, edition: "Dec 2026" } }
 ];

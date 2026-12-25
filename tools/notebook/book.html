@@ -151,6 +151,10 @@ section.toc .lead { font-size: 13.2px; color: #4a5378; margin-bottom: 2.6mm; }
 .tc .d { flex: 1; min-width: 4mm; border-bottom: 2px dotted rgba(31,44,92,.35); transform: translateY(-1mm); }
 .tc .p { flex: none; font: 700 16px/1 var(--title); color: var(--blue); min-width: 7mm; text-align: right; }
 .tc.dense li { padding: .2mm 0; font-size: 12.6px; }
+.tc.xdense li { padding: 0; font-size: 12px; line-height: 1.12; }
+.tc.xdense .n { width: 5.4mm; height: 5.4mm; font-size: 11.5px; }
+.tc.xdense .p { font-size: 14px; }
+section.toc:has(.xdense) .toc-foot .tip { display: none; }
 .toc-foot { position: absolute; left: 0; right: 0; bottom: 0; }
 .toc-foot .tip { margin: 0 0 2mm; font-size: 13px; }
 .toc-foot .cr { padding: 1.2mm 3mm; border: 1.8px solid var(--red); border-radius: var(--sketch); background: rgba(214,58,47,.05); font: 600 11.4px/1.32 var(--title); color: #6b7290; }
@@ -250,7 +254,7 @@ section.toc .lead { font-size: 13.2px; color: #4a5378; margin-bottom: 2.6mm; }
     const b = tocPage.querySelector(".pbody");
     b.innerHTML = `<section class="toc"><h1>Contents <span>·</span> <small style="font-size:24px;color:var(--purple)">Chapter map</small></h1>
       <p class="lead">Every chapter and the page it starts on. Each chapter has its own <b>coloured tab</b> on the page edge, so you always know where you are. Go one chapter at a time — you've got this!</p>
-      <ol class="tc${toc.length > 17 ? " dense" : ""}">${toc.map((c) => `<li><span class="n" style="background:${c.color}">${c.n}</span><span class="t">${c.title}</span><span class="d"></span><span class="p">${c.page}</span></li>`).join("")}</ol>
+      <ol class="tc${toc.length > 17 ? " dense" : ""}${toc.length > 22 ? " xdense" : ""}">${toc.map((c) => `<li><span class="n" style="background:${c.color}">${c.n}</span><span class="t">${c.title}</span><span class="d"></span><span class="p">${c.page}</span></li>`).join("")}</ol>
       <div class="toc-foot"><div class="tip"><b>Study plan:</b> read a chapter → redraw its graphs → take its test on the website → revise the ★ boxes and the formula sheet before the exam.</div>
       <div class="cr"><b>© 2026 · All rights reserved.</b> RK Sir · Electrical Nest (RK Electrical Grid) with Kumudhini Ma'am (Asst. Prof.). These notes are our original work — please do not copy, print or share them.</div></div></section>`;
     if (b.scrollHeight > b.clientHeight + 1) console.warn("OVERFLOW contents page");

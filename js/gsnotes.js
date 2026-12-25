@@ -9,8 +9,7 @@
     { slug: "gs-reasoning", subject: "Reasoning", unit: "Part C · 10 Qs", glyph: "?", c1: "#c77dff", c2: "#6a4cff" },
     { slug: "gs-economy", subject: "Indian Economy & TN Development", unit: "Unit V · 20 Qs", glyph: "₹", c1: "#3ee6c8", c2: "#1a9fb0" },
     { slug: "gs-tn-history", subject: "Tamil Nadu History & Culture", unit: "Unit VI · 20 Qs", glyph: "த", c1: "#ff9f6b", c2: "#e0443f" },
-    { slug: "gs-polity", subject: "Indian Polity", unit: "Unit IV · 15 Qs", glyph: "⚖", c1: "#6aa8ff", c2: "#3b5bdb" },
-    { slug: "gs-history", subject: "Indian History & National Movement", unit: "Unit III · 10 Qs", glyph: "🏛", c1: "#ff7aa8", c2: "#c2255c" },
+    { slug: "gs-polity-history", subject: "Indian Polity & Indian History", unit: "Unit IV + III · 25 Qs", glyph: "⚖", c1: "#6aa8ff", c2: "#3b5bdb" },
     { slug: "gs-geography", subject: "Geography of India", unit: "Unit II · 5 Qs", glyph: "🌏", c1: "#7ee081", c2: "#2f9e44" },
     { slug: "gs-science", subject: "General Science", unit: "Unit I · 5 Qs", glyph: "🔬", c1: "#a3e635", c2: "#4d9e1a" }
   ];
