@@ -215,7 +215,31 @@ window.Quest = (function () {
   const btns = (actions) => actions.map((x) => `<a class="btn ${x.primary ? "primary" : "glass"}" href="${x.href}">${esc(x.label)}</a>`).join("");
 
   // Shown on the result page right after a test is submitted.
+  // General Studies daily tests (not in TEST_INDEX): cheer the student and point to the next day.
+  function afterGS(testId, pct) {
+    const day = parseInt(testId.replace(/^tnpsc-gs-day/, ""), 10) || 1;
+    const next = "tnpsc-gs-day" + String(day + 1).padStart(2, "0");
+    const good = pct >= PASS, last = day >= 40;
+    const tips = good
+      ? "Read the solutions once more and write two new facts in your notebook. Then come back tomorrow for the next day."
+      : "Good effort! Read every solution slowly — the extra facts in each one are your lesson for today. You can retake this day after revising.";
+    popup(`
+      <div class="qpop-orb tone-t"><span>🌅</span></div>
+      <p class="qpop-kicker">General Studies · Day ${day} of 40</p>
+      <h2>${good ? `Day ${day} done — well done!` : `Day ${day} done — keep going!`}</h2>
+      ${starRow(stars(pct))}
+      <p class="qpop-score"><b>${pct}%</b> today</p>
+      <div class="qpop-next">
+        <p class="qpop-label">${good ? "➜ Your next step" : "📘 Recommended for you"}</p>
+        <h3>${good ? (last ? "You have finished all 40 days!" : `Tomorrow: Day ${day + 1}`) : `Revise Day ${day}`}</h3><p>${esc(tips)}</p>
+        <div class="qpop-actions">${good && !last ? `<a class="btn primary" href="test.html?id=${next}">Start Day ${day + 1} now</a>` : `<a class="btn primary" href="test.html?id=${encodeURIComponent(testId)}">Retake Day ${day}</a>`}<a class="btn glass" href="gs.html#gs-journey">View my 40-day plan</a></div>
+      </div>
+      <button class="link qpop-later" type="button">Review my solutions first</button>`, { cls: good ? "win" : "retry" });
+    document.querySelector(".qpop-later").onclick = close;
+  }
+
   async function afterTest(testId, pct) {
+    if (/^tnpsc-gs-day/.test(testId)) return afterGS(testId, pct);
     if (!window.TEST_INDEX || !window.Store) return;
     let attempts = [];
     try { attempts = await Store.attempts(); } catch (e) {}

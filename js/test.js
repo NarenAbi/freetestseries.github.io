@@ -132,7 +132,7 @@
             ? `<button class="btn primary" id="btn-resume">Resume Test (${fmtTime((saved.endTime - Date.now()) / 1000)} left)</button>
                <button class="btn ghost" id="btn-restart">Start Over</button>`
             : `<button class="btn primary" id="btn-start">I am ready – Start Test</button>`}
-          <a class="btn ghost" href="index.html">Back</a>
+          <a class="btn ghost" href="${/^tnpsc-gs-day/.test(testId) ? "gs.html" : "index.html"}">Back</a>
         </div>
       </div>`;
     show("view-instructions");
@@ -446,7 +446,7 @@
         <div class="row gap">
           <button class="btn primary" id="btn-solutions">View Solutions</button>
           <a class="btn ghost" href="test.html?id=${encodeURIComponent(testId)}">Retake Test</a>
-          <a class="btn ghost" href="index.html#tests">My Roadmap</a>
+          ${/^tnpsc-gs-day/.test(testId) ? `<a class="btn ghost" href="gs.html#gs-journey">My 40-day plan</a>` : `<a class="btn ghost" href="index.html#tests">My Roadmap</a>`}
         </div>
       </div>`;
     show("view-result");

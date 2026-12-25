@@ -87,10 +87,11 @@
     ["🔗", "p", "Combined subject tests", `${comboTests.length} tests`, "Related subjects together in one paper. Learn to switch quickly between topics, just like the real exam.", "#combined-tests", "Try a combined test"],
     ["🏆", "y", "Full mock tests", `${fullTests.length} full papers`, "200 questions · 300 marks · 3 hours. Feel the real exam, beat the clock and check your overall preparation.", "#full-mocks", "Take a full mock"],
     ["📚", "b", "Revision notebooks", `${notesList.length} notebooks`, "Handwritten-style short notes with every formula, graph and exam tip, for every subject. Read on any device.", "notes.html", "Open the notes"],
-    ["💡", "r", "Solutions & analysis", "Every question", "Instant score, accuracy and subject-wise analysis, with a clear step-by-step solution for every question.", "#how", "See how it works"]
+    ["💡", "r", "Solutions & analysis", "Every question", "Instant score, accuracy and subject-wise analysis, with a clear step-by-step solution for every question.", "#how", "See how it works"],
+    ["🌅", "t", "General Studies daily tests", "40 days", "30 previous-year TNPSC questions a day — aptitude, reasoning and one GS topic — with friendly solutions that teach.", "gs.html", "Start today's GS test"]
   ];
   document.getElementById("kit-grid").innerHTML = kit.map(([ic, tone, t, n, d, href, cta], i) => `
-    <a class="kit-card tilt reveal tone-${tone}" href="${href}" style="--d:${i * 90}ms">
+    <a class="kit-card tilt reveal tone-${tone}${href === "gs.html" ? " kit-wide" : ""}" href="${href}" style="--d:${i * 90}ms">
       <span class="kit-ico"><span>${ic}</span></span>
       <b class="kit-n">${n}</b>
       <h3>${t}</h3><p>${d}</p>
@@ -445,7 +446,7 @@
           <li class="att ${cls}" style="--i:${Math.min(k, 12)}">
             <span class="att-meter mini-meter" style="--mt:${p >= 60 ? "#19d3b7" : p >= 40 ? "#ffb020" : "#ff5a6e"}">${meterSvg(p)}<b>${p}%</b></span>
             <div class="att-main"><b>${esc((t || a).title)}</b>
-              <small>${t && t.category === "full" ? "Full mock test" : t && t.category === "combined" ? "Combined subject test" : t && t.category === "chapter" ? "Chapter-wise test" : "Subject-wise test"} · ${new Date(a.at).toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" })}</small>
+              <small>${t && t.category === "full" ? "Full mock test" : t && t.category === "combined" ? "Combined subject test" : t && t.category === "chapter" ? "Chapter-wise test" : /^tnpsc-gs-day/.test(a.testId) ? "General Studies daily test" : "Subject-wise test"} · ${new Date(a.at).toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" })}</small>
               <span class="att-chips"><span>Score <b>${esc(a.score)}</b> / ${esc(a.maxScore)}</span><span>Accuracy <b>${esc(a.accuracy)}%</b></span>${a.timeTaken ? `<span>Time <b>${fmtTime(a.timeTaken / 1000)}</b></span>` : ""}</span></div>
             <a class="btn glass small" href="test.html?id=${encodeURIComponent(resolve(a.testId))}&attempt=${encodeURIComponent(a.at)}">Result &amp; solutions →</a>
           </li>`;
