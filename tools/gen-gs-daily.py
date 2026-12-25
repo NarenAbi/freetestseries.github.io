@@ -5,6 +5,7 @@
 # Questions are TNPSC previous-year questions (written cleanly in English), kept in topic pools tools/gs/<unit>_NN.py:
 #   Q(question, [A, B, C, D], "B", explanation, y=2024)      unit files: A (aptitude), R (reasoning), E, T, P, H, G, S
 # Pools are filled into the days in order, most recent years first. `y` is for our own record only (never shown).
+# y=0 marks NEW practice questions in the same style (tools/gen-gs-practice.py and hand-written *_5N.py files); they come after all PYQs.
 # Explanation markup: _{x} ^{x}, \n new line, ==answer== highlight, "Tip:" line, "• fact" lines -> "Also know" box.
 # Usage: python3 tools/gen-gs-daily.py data
 import json, re, html, sys, os, glob
@@ -109,6 +110,7 @@ def expl(s):
         out += '<div class="pts"><b>📚 Also know</b><ul>' + "".join("<li>%s</li>" % inline(p) for p in pts) + "</ul></div>"
     return out
 
+FROZEN = 17   # days already published with previous-year questions only
 norm = lambda t: re.sub(r"[^a-z0-9]+", " ", t.lower()).strip()
 
 def main(outdir):
@@ -123,7 +125,8 @@ def main(outdir):
     totals = Counter()
     for d in days:
         apt, rea, top = pools.get("A", [])[take["A"]:], pools.get("R", [])[take["R"]:], pools.get(d["unit"], [])[take[d["unit"]]:]
-        nr = min(5, len(rea)); na = 15 - nr
+        # Days 1–17 went live with real past-paper questions only; keep them exactly as students saw them.
+        nr = min(5, len([q for q in rea if q["y"] > 0]) if d["day"] <= FROZEN else len(rea)); na = 15 - nr
         d["ready"] = len(apt) >= na and len(top) >= 15
         if not d["ready"]: continue
         qs = [dict(q, sec="A") for q in pull("A", na)] + [dict(q, sec="R") for q in pull("R", nr)] + [dict(q, sec="T") for q in pull(d["unit"], 15)]
@@ -149,7 +152,9 @@ def main(outdir):
           "negativeFraction": 0, "answerNotKnown": True,
           "instructions": [
             "Day %d of your 40-day General Studies journey. Today's topic: %s — %s." % (d["day"], u["name"], d["focus"]),
-            "30 questions · 45 marks · 30 minutes: %d Aptitude, %d Reasoning and 15 %s questions, all from previous TNPSC papers." % (15 - nr, nr, u["short"]),
+            ("30 questions · 45 marks · 30 minutes: %d Aptitude, %d Reasoning and 15 %s questions, all from previous TNPSC papers." % (15 - nr, nr, u["short"])
+             if all(q["y"] for q in qs) else
+             "30 questions · 45 marks · 30 minutes: %d Aptitude, %d Reasoning and 15 %s questions — previous TNPSC questions together with new practice questions set in the same exam pattern." % (15 - nr, nr, u["short"])),
             "Each question carries 1½ marks. There is no negative marking. Each question has options (A) to (D) and (E) Answer not known.",
             "This test is made to teach you. After submitting, read every solution — even for the questions you got right — and note the new facts you learn.",
             "Keep calm, read each question carefully, understand it, and then give your answer. All the best!"

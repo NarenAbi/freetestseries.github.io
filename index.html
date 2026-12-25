@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=41">
+  <link rel="stylesheet" href="css/style.css?v=42">
 </head>
 <body class="home">
   <header class="nav" id="nav">
@@ -67,7 +67,7 @@
         <div class="section-head reveal">
           <p class="quest-kicker"><span class="bolt">🎓</span> One website · every Tamil Nadu electrical exam</p>
           <h2>Prepare for <span class="grad">every Electrical Engineering job</span> in Tamil Nadu</h2>
-          <p class="muted">All these exams test the same core electrical subjects. So every test and every notebook here is <b>common for all of them</b> — whichever exam you are writing, you can start practising right now. <a class="gs-soon" href="gs.html">🌅 New: General Studies daily tests — 40 days of previous-year questions →</a></p>
+          <p class="muted">All these exams test the same core electrical subjects. So every test and every notebook here is <b>common for all of them</b> — whichever exam you are writing, you can start practising right now. <a class="gs-soon" href="gs.html">🌅 New: General Studies daily tests — 40 days in the TNPSC exam pattern →</a></p>
         </div>
         <div class="ex-net reveal">
           <div class="ex-col">
@@ -119,6 +119,29 @@
             <button class="syl-btn" id="syl-next" type="button" aria-label="Next subject">›</button>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- GENERAL STUDIES: 3D 40-day ring portal -->
+    <section class="quest gsp" id="gs-portal">
+      <div class="quest-sky" aria-hidden="true"></div>
+      <div class="wrap quest-inner gsp-grid">
+        <div class="gsp-copy reveal">
+          <p class="quest-kicker"><span class="bolt">🌅</span> New · General Studies</p>
+          <h2>Your <span class="grad">40-day General Studies</span> journey</h2>
+          <p class="muted">One 30-minute test a day — 10 Aptitude, 5 Reasoning and 15 questions from one General Studies topic. Every solution explains the answer and the facts around it, so in 40 days you cover the whole GS syllabus, step by step.</p>
+          <ul class="gsp-facts">
+            <li><b>40</b><span>daily tests</span></li>
+            <li><b>1,200</b><span>exam-pattern questions</span></li>
+            <li><b>8</b><span>GS units by weightage</span></li>
+          </ul>
+          <a class="cta-3d" href="gs.html"><span class="cta-face">Start Day 1 · General Studies</span><span class="cta-arrow" aria-hidden="true">→</span></a>
+        </div>
+        <a class="gsp-stage reveal" href="gs.html" aria-label="Open the 40-day General Studies tests">
+          <span class="gsp-floor" aria-hidden="true"></span>
+          <span class="gsp-ring" id="gsp-ring" aria-hidden="true"></span>
+          <span class="gsp-core" aria-hidden="true"><b>40</b><small>days</small><i>30 Qs a day</i></span>
+        </a>
       </div>
     </section>
 
@@ -345,7 +368,7 @@
   <script src="js/fx.js?v=5"></script>
   <script>document.write('<script src="data/notes/index.js?t=' + Date.now().toString(36) + '"><\/script>');</script>
   <script src="js/quest.js?v=7"></script>
-  <script src="js/home.js?v=21"></script>
+  <script src="js/home.js?v=22"></script>
   <script src="vendor/three.min.js?v=4" defer></script>
   <script src="js/hero3d.js?v=6" defer></script>
   <script src="js/copyright.js?v=3"></script>

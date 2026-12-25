@@ -88,7 +88,7 @@
     ["🏆", "y", "Full mock tests", `${fullTests.length} full papers`, "200 questions · 300 marks · 3 hours. Feel the real exam, beat the clock and check your overall preparation.", "#full-mocks", "Take a full mock"],
     ["📚", "b", "Revision notebooks", `${notesList.length} notebooks`, "Handwritten-style short notes with every formula, graph and exam tip, for every subject. Read on any device.", "notes.html", "Open the notes"],
     ["💡", "r", "Solutions & analysis", "Every question", "Instant score, accuracy and subject-wise analysis, with a clear step-by-step solution for every question.", "#how", "See how it works"],
-    ["🌅", "t", "General Studies daily tests", "40 days", "30 previous-year TNPSC questions a day — aptitude, reasoning and one GS topic — with friendly solutions that teach.", "gs.html", "Start today's GS test"]
+    ["🌅", "t", "General Studies daily tests", "40 days", "30 questions a day in the TNPSC exam pattern — aptitude, reasoning and one GS topic — with friendly solutions that teach.", "gs.html", "Start today's GS test"]
   ];
   document.getElementById("kit-grid").innerHTML = kit.map(([ic, tone, t, n, d, href, cta], i) => `
     <a class="kit-card tilt reveal tone-${tone}${href === "gs.html" ? " kit-wide" : ""}" href="${href}" style="--d:${i * 90}ms">
@@ -496,4 +496,15 @@
     await Store.sync();
     renderHistory();
   });
+})();
+
+// ---------- General Studies 3D ring (40 day-tiles on a turning cylinder) ----------
+(function gsRing() {
+  const el = document.getElementById("gsp-ring");
+  if (!el) return;
+  const SEQ = "ETPHETGPSETHPETEPTGEHSTPETEPHTEPGSTEHPTE";
+  const TONE = { E: "t", T: "y", P: "b", H: "r", G: "g", S: "p" };
+  const ICON = { E: "📈", T: "🛕", P: "⚖️", H: "🏛️", G: "🌏", S: "🔬" };
+  el.innerHTML = SEQ.split("").map((u, i) =>
+    `<span class="gsp-tile tone-${TONE[u]}" style="--i:${i}"><b>${i + 1}</b><em>${ICON[u]}</em></span>`).join("");
 })();

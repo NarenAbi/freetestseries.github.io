@@ -21,7 +21,7 @@
   // ---------- hero ----------
   const ready = G.days.filter((d) => d.ready);
   document.getElementById("gs-chips").innerHTML = [
-    ["🗓️", `${G.days.length} daily tests`], ["❓", `${(ready.length * 30).toLocaleString()} previous-year questions`],
+    ["🗓️", `${G.days.length} daily tests`], ["❓", `${(ready.length * 30).toLocaleString()} exam-pattern questions`],
     ["⏱️", "30 questions · 30 minutes"], ["💡", "Solutions that teach"]
   ].map(([i, t]) => `<li><span>${i}</span>${t}</li>`).join("");
 

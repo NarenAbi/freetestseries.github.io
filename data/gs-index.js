@@ -285,7 +285,11 @@ window.GS_INDEX = {
    "unit": "T",
    "topic": "History, Culture, Heritage & Socio-Political Movements in Tamil Nadu",
    "focus": "Early revolts against British rule in Tamil Nadu",
-   "ready": false
+   "ready": true,
+   "mix": [
+    10,
+    5
+   ]
   },
   {
    "day": 19,
@@ -293,7 +297,11 @@ window.GS_INDEX = {
    "unit": "G",
    "topic": "Geography of India",
    "focus": "Soils, minerals, forests, wildlife, agriculture and transport",
-   "ready": false
+   "ready": true,
+   "mix": [
+    10,
+    5
+   ]
   },
   {
    "day": 20,
@@ -301,7 +309,11 @@ window.GS_INDEX = {
    "unit": "E",
    "topic": "Indian Economy & Development Administration in Tamil Nadu",
    "focus": "Population, poverty, education, health and other social issues",
-   "ready": false
+   "ready": true,
+   "mix": [
+    10,
+    5
+   ]
   },
   {
    "day": 21,
@@ -309,7 +321,11 @@ window.GS_INDEX = {
    "unit": "H",
    "topic": "History, Culture of India & Indian National Movement",
    "focus": "National renaissance and early uprisings against British rule",
-   "ready": false
+   "ready": true,
+   "mix": [
+    10,
+    5
+   ]
   },
   {
    "day": 22,
@@ -317,7 +333,11 @@ window.GS_INDEX = {
    "unit": "S",
    "topic": "General Science",
    "focus": "Chemistry in everyday life — elements, acids, salts and materials",
-   "ready": false
+   "ready": true,
+   "mix": [
+    10,
+    5
+   ]
   },
   {
    "day": 23,
@@ -325,7 +345,11 @@ window.GS_INDEX = {
    "unit": "T",
    "topic": "History, Culture, Heritage & Socio-Political Movements in Tamil Nadu",
    "focus": "Tamil Nadu in the freedom struggle and the role of women",
-   "ready": false
+   "ready": true,
+   "mix": [
+    10,
+    5
+   ]
   },
   {
    "day": 24,
@@ -333,7 +357,11 @@ window.GS_INDEX = {
    "unit": "P",
    "topic": "Indian Polity",
    "focus": "Union Legislature — Parliament",
-   "ready": false
+   "ready": true,
+   "mix": [
+    10,
+    5
+   ]
   },
   {
    "day": 25,
@@ -341,7 +369,11 @@ window.GS_INDEX = {
    "unit": "E",
    "topic": "Indian Economy & Development Administration in Tamil Nadu",
    "focus": "Human development in Tamil Nadu and how it compares with India",
-   "ready": false
+   "ready": true,
+   "mix": [
+    10,
+    5
+   ]
   },
   {
    "day": 26,
@@ -349,7 +381,11 @@ window.GS_INDEX = {
    "unit": "T",
    "topic": "History, Culture, Heritage & Socio-Political Movements in Tamil Nadu",
    "focus": "Justice Party and the non-Brahmin movement",
-   "ready": false
+   "ready": true,
+   "mix": [
+    10,
+    5
+   ]
   },
   {
    "day": 27,
@@ -357,7 +393,11 @@ window.GS_INDEX = {
    "unit": "E",
    "topic": "Indian Economy & Development Administration in Tamil Nadu",
    "focus": "Welfare schemes, reservation policy and social justice in Tamil Nadu",
-   "ready": false
+   "ready": true,
+   "mix": [
+    10,
+    5
+   ]
   },
   {
    "day": 28,
@@ -365,7 +405,11 @@ window.GS_INDEX = {
    "unit": "P",
    "topic": "Indian Polity",
    "focus": "State government, Union Territories and Centre–State relations",
-   "ready": false
+   "ready": true,
+   "mix": [
+    10,
+    5
+   ]
   },
   {
    "day": 29,
@@ -373,7 +417,11 @@ window.GS_INDEX = {
    "unit": "H",
    "topic": "History, Culture of India & Indian National Movement",
    "focus": "Indian National Congress and the Gandhian era",
-   "ready": false
+   "ready": true,
+   "mix": [
+    10,
+    5
+   ]
   },
   {
    "day": 30,
@@ -381,7 +429,11 @@ window.GS_INDEX = {
    "unit": "T",
    "topic": "History, Culture, Heritage & Socio-Political Movements in Tamil Nadu",
    "focus": "Self-Respect Movement and Thanthai Periyar",
-   "ready": false
+   "ready": true,
+   "mix": [
+    10,
+    5
+   ]
   },
   {
    "day": 31,
@@ -389,7 +441,11 @@ window.GS_INDEX = {
    "unit": "E",
    "topic": "Indian Economy & Development Administration in Tamil Nadu",
    "focus": "Economy and geography of Tamil Nadu and its achievements",
-   "ready": false
+   "ready": true,
+   "mix": [
+    10,
+    5
+   ]
   },
   {
    "day": 32,
@@ -397,7 +453,11 @@ window.GS_INDEX = {
    "unit": "P",
    "topic": "Indian Polity",
    "focus": "Judiciary, elections and local government (Panchayat Raj)",
-   "ready": false
+   "ready": true,
+   "mix": [
+    10,
+    5
+   ]
   },
   {
    "day": 33,
@@ -405,7 +465,11 @@ window.GS_INDEX = {
    "unit": "G",
    "topic": "Geography of India",
    "focus": "Population, tribes, disasters, pollution and climate change",
-   "ready": false
+   "ready": true,
+   "mix": [
+    10,
+    5
+   ]
   },
   {
    "day": 34,
@@ -413,7 +477,11 @@ window.GS_INDEX = {
    "unit": "S",
    "topic": "General Science",
    "focus": "Biology — the human body, health, diseases, genetics and ecology",
-   "ready": false
+   "ready": true,
+   "mix": [
+    10,
+    5
+   ]
   },
   {
    "day": 35,
@@ -421,7 +489,11 @@ window.GS_INDEX = {
    "unit": "T",
    "topic": "History, Culture, Heritage & Socio-Political Movements in Tamil Nadu",
    "focus": "Dravidian movement, Perarignar Anna and social reformers",
-   "ready": false
+   "ready": true,
+   "mix": [
+    10,
+    5
+   ]
   },
   {
    "day": 36,
@@ -429,7 +501,11 @@ window.GS_INDEX = {
    "unit": "E",
    "topic": "Indian Economy & Development Administration in Tamil Nadu",
    "focus": "e-Governance, public delivery and general administration in Tamil Nadu",
-   "ready": false
+   "ready": true,
+   "mix": [
+    10,
+    5
+   ]
   },
   {
    "day": 37,
@@ -437,7 +513,11 @@ window.GS_INDEX = {
    "unit": "H",
    "topic": "History, Culture of India & Indian National Movement",
    "focus": "Leaders of the freedom struggle, revolutionary movements and Indian culture",
-   "ready": false
+   "ready": true,
+   "mix": [
+    10,
+    5
+   ]
   },
   {
    "day": 38,
@@ -445,7 +525,11 @@ window.GS_INDEX = {
    "unit": "P",
    "topic": "Indian Polity",
    "focus": "Lokpal, RTI, human rights, consumer protection and constitutional bodies",
-   "ready": false
+   "ready": true,
+   "mix": [
+    10,
+    5
+   ]
   },
   {
    "day": 39,
@@ -453,7 +537,11 @@ window.GS_INDEX = {
    "unit": "T",
    "topic": "History, Culture, Heritage & Socio-Political Movements in Tamil Nadu",
    "focus": "Tamil Nadu history and culture — mixed revision",
-   "ready": false
+   "ready": true,
+   "mix": [
+    10,
+    5
+   ]
   },
   {
    "day": 40,
@@ -461,7 +549,11 @@ window.GS_INDEX = {
    "unit": "E",
    "topic": "Indian Economy & Development Administration in Tamil Nadu",
    "focus": "Economy and Tamil Nadu development — mixed revision",
-   "ready": false
+   "ready": true,
+   "mix": [
+    10,
+    5
+   ]
   }
  ]
 };

@@ -2007,3 +2007,39 @@ body.notice-open .bk-toast { display: none; }
 .nav-tabs .t-short { display: none; }
 @media (max-width: 560px) { .nav-tabs .t-long { display: none; } .nav-tabs .t-short { display: inline; } }
 .kit-card.kit-wide { grid-column: 1 / -1; }
+
+/* ---------- Home: General Studies 3D ring portal ---------- */
+.gsp-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 28px; align-items: center; }
+.gsp-copy h2 { margin: .3rem 0 .6rem; }
+.gsp-facts { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; padding: 0; margin: 18px 0 22px; }
+.gsp-facts li { display: flex; flex-direction: column; min-width: 104px; padding: 10px 14px; border-radius: 14px;
+  background: linear-gradient(160deg, rgba(255,255,255,.09), rgba(255,255,255,.02)); border: 1px solid rgba(255,255,255,.14);
+  box-shadow: 0 10px 24px -12px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.12); transform: perspective(500px) rotateX(8deg); }
+.gsp-facts b { font-size: 1.35rem; color: #fff; background: linear-gradient(90deg, #ffd24d, #3ee6c8); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.gsp-facts span { font-size: .78rem; color: #b9c3e6; }
+.gsp-stage { --R: 250px; position: relative; display: block; height: 380px; perspective: 1100px; text-decoration: none; }
+.gsp-floor { position: absolute; left: 50%; bottom: 22px; width: calc(var(--R) * 2.1); height: 90px; transform: translateX(-50%);
+  background: radial-gradient(closest-side, rgba(62,230,200,.35), transparent); filter: blur(6px); }
+.gsp-ring { position: absolute; left: 50%; top: 50%; width: 0; height: 0; transform-style: preserve-3d;
+  transform: rotateX(-14deg) rotateY(0deg); animation: gspSpin 46s linear infinite; }
+.gsp-stage:hover .gsp-ring, .gsp-stage:focus-visible .gsp-ring { animation-play-state: paused; }
+@keyframes gspSpin { to { transform: rotateX(-14deg) rotateY(-360deg); } }
+.gsp-tile { position: absolute; left: -20px; top: -34px; width: 40px; height: 68px; border-radius: 10px; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 2px; color: #fff; backface-visibility: visible;
+  transform: rotateY(calc(var(--i) * 9deg)) translateZ(var(--R));
+  background: linear-gradient(170deg, var(--tc), var(--tc2)); border: 1px solid rgba(255,255,255,.35);
+  box-shadow: 0 0 18px -4px var(--tc), inset 0 1px 0 rgba(255,255,255,.45); }
+.gsp-tile b { font-size: .95rem; line-height: 1; text-shadow: 0 1px 2px rgba(0,0,0,.45); }
+.gsp-tile em { font-style: normal; font-size: .8rem; }
+.gsp-core { position: absolute; left: 50%; top: 50%; width: 150px; height: 150px; margin: -75px 0 0 -75px; border-radius: 50%;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; color: #fff; text-align: center;
+  background: radial-gradient(circle at 35% 30%, #fff6c9 0%, #ffd24d 18%, #19d3b7 58%, #0b3d6b 100%);
+  box-shadow: 0 0 60px rgba(62,230,200,.55), 0 0 120px rgba(255,210,77,.25), inset -12px -16px 30px rgba(0,0,0,.35);
+  animation: gspPulse 3.6s ease-in-out infinite; }
+.gsp-core b { font-size: 2.6rem; line-height: 1; text-shadow: 0 2px 8px rgba(0,0,0,.35); }
+.gsp-core small { font-size: .9rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.gsp-core i { font-style: normal; font-size: .72rem; opacity: .92; margin-top: 4px; }
+@keyframes gspPulse { 50% { transform: scale(1.05); box-shadow: 0 0 80px rgba(62,230,200,.7), 0 0 150px rgba(255,210,77,.35), inset -12px -16px 30px rgba(0,0,0,.35); } }
+@media (max-width: 860px) { .gsp-grid { grid-template-columns: 1fr; } .gsp-stage { --R: 190px; height: 330px; order: -1; } }
+@media (max-width: 480px) { .gsp-stage { --R: 150px; height: 280px; } .gsp-tile { width: 32px; height: 56px; left: -16px; top: -28px; } .gsp-core { width: 120px; height: 120px; margin: -60px 0 0 -60px; } .gsp-core b { font-size: 2.1rem; } }
+@media (prefers-reduced-motion: reduce) { .gsp-ring, .gsp-core { animation: none; } }
