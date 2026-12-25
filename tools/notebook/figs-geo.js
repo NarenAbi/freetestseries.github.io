@@ -78,7 +78,7 @@
       g.text(150, 62, "Nilgiris", "green", 10, "end", "700"); g.dot(148, 58, "green");
       g.text(256, 40, "Chennai", "blue", 10, "start", "700"); g.dot(248, 36, "blue"); g.text(250, 92, "Kaveri delta", "blue", 10, "start", "700");
       g.text(206, 166, "Kanyakumari", "red", 10, "start", "700");
-      g.text(310, 60, "coast 1076 km", "orange", 12, "start", "700"); g.text(310, 82, "NE monsoon Oct–Dec", "red", 12, "start", "700"); g.text(310, 104, "7 agro-climatic zones", "green", 12, "start", "700"); g.text(310, 126, "38 districts", "purple", 12, "start", "700");
+      g.text(310, 60, "coast 906.9 km", "orange", 12, "start", "700"); g.text(310, 82, "NE monsoon Oct–Dec", "red", 12, "start", "700"); g.text(310, 104, "7 agro-climatic zones", "green", 12, "start", "700"); g.text(310, 126, "38 districts", "purple", 12, "start", "700");
       return g.svg; },
 
     gedis() { const g = mk(450, 150);
@@ -178,7 +178,7 @@
       return g.svg; },
 
     gefs() { const g = mk(440, 70);
-      ["82°30′", "1076", "943", "1972", "V = IR", "pH 7", "46%", "ELISA"].forEach((s, i) => { const c = ["purple", "orange", "red", "green", "blue", "green", "orange", "red"][i]; g.circle(30 + i * 54, 35, 48, c, { fill: "#fff", fillStyle: "solid" }); g.text(30 + i * 54, 40, s, c, 10, "middle", "700"); });
+      ["82°30′", "906.9", "943", "1972", "V = IR", "pH 7", "46%", "ELISA"].forEach((s, i) => { const c = ["purple", "orange", "red", "green", "blue", "green", "orange", "red"][i]; g.circle(30 + i * 54, 35, 48, c, { fill: "#fff", fillStyle: "solid" }); g.text(30 + i * 54, 40, s, c, 10, "middle", "700"); });
       return g.svg; }
   });
 })();
