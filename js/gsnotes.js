@@ -1,4 +1,4 @@
-// General Studies notebook shelf: glowing 3D books on a lit shelf (GS page and Notes page).
+// General Studies notebooks: glowing 3D atoms joined by a live current cable (GS page and Notes page).
 // Ready books come from NOTES_INDEX (group "gs"); the rest of the GS units are shown as "coming soon" in weightage order.
 (function () {
   const el = document.getElementById("gs-shelf");
@@ -25,28 +25,29 @@
 
   const ready = PLAN.filter((p) => idx.some((m) => m.slug === p.slug && m.status === "ready"));
   const next = ready.find((p) => progress(idx.find((m) => m.slug === p.slug)) < 95);
-  el.innerHTML = `<div class="gsb-shelf">` + PLAN.map((p, i) => {
+  el.innerHTML = `<div class="gsa-field"><svg class="gsa-cable" preserveAspectRatio="none" viewBox="0 0 1000 120" aria-hidden="true">
+      <path class="c0" d="M0,70 C90,10 160,10 250,60 S420,115 500,60 S660,5 750,60 S910,115 1000,60"/>
+      <path class="c1" d="M0,70 C90,10 160,10 250,60 S420,115 500,60 S660,5 750,60 S910,115 1000,60"/></svg>
+    <div class="gsa-row">` + PLAN.map((p, i) => {
     const meta = idx.find((m) => m.slug === p.slug && m.status === "ready");
     const pct = meta ? progress(meta) : 0;
     const tag = !meta ? "Coming soon" : pct >= 95 ? "✔ Finished" : pct > 2 ? `Reading · ${pct}%` : next && next.slug === p.slug ? "Start here" : "Ready to read";
     const inner = `
-        <span class="gsb-book" aria-hidden="true">
-          <span class="gsb-cover">
-            <span class="gsb-glyph">${esc(p.glyph)}</span>
-            <b class="gsb-title">${esc(p.subject)}</b>
-            <span class="gsb-unit">${esc(p.unit)}</span>
-            ${meta ? `<span class="gsb-meta">${meta.topics} chapters · ${meta.book.pages} pages</span>` : `<span class="gsb-meta">being written</span>`}
-            <span class="gsb-bar"><i style="width:${pct}%"></i></span>
-          </span>
-          <span class="gsb-spine"><span>${esc(p.subject)}</span></span>
-          <span class="gsb-pages"></span>
-          <span class="gsb-top"></span>
+        <span class="gsa-atom" aria-hidden="true">
+          <span class="gsa-aura"></span>
+          <svg class="gsa-prog" viewBox="0 0 100 100"><circle class="t" cx="50" cy="50" r="47"/><circle class="f" cx="50" cy="50" r="47" pathLength="100" stroke-dasharray="${pct >= 95 ? 100 : pct} 100"/></svg>
+          <span class="gsa-orbit o1"><b></b></span><span class="gsa-orbit o2"><b></b></span><span class="gsa-orbit o3"><b></b></span>
+          <span class="gsa-core"><span class="gsa-glyph">${esc(p.glyph)}</span></span>
         </span>
-        <span class="gsb-tag">${tag}</span>`;
+        <span class="gsa-beam" aria-hidden="true"></span>
+        <span class="gsa-label"><b>${esc(p.subject)}</b>
+          <small>${esc(p.unit)}</small>
+          <small>${meta ? `${meta.topics} chapters · ${meta.book.pages} pages` : "being written"}</small></span>
+        <span class="gsa-tag">${tag}</span>`;
     const style = `style="--c1:${p.c1};--c2:${p.c2};--k:${i}"`;
     return meta
-      ? `<a class="gsb ${next && next.slug === p.slug ? "next" : ""} ${pct >= 95 ? "done" : ""}" href="notebook.html?s=${encodeURIComponent(p.slug)}" ${style} aria-label="Open the ${esc(p.subject)} notebook">${inner}</a>`
-      : `<div class="gsb soon" ${style} aria-label="${esc(p.subject)} notebook, coming soon">${inner}</div>`;
-  }).join("") + `</div><div class="gsb-board" aria-hidden="true"></div>
+      ? `<a class="gsa ${next && next.slug === p.slug ? "next" : ""} ${pct >= 95 ? "done" : ""}" href="notebook.html?s=${encodeURIComponent(p.slug)}" ${style} aria-label="Open the ${esc(p.subject)} notebook">${inner}</a>`
+      : `<div class="gsa soon" ${style} aria-label="${esc(p.subject)} notebook, coming soon">${inner}</div>`;
+  }).join("") + `</div><div class="gsa-grid" aria-hidden="true"></div></div>
     <p class="gsb-note">${ready.length === PLAN.length ? `All ${PLAN.length} notebooks ready — the full GS syllabus is covered · arranged by exam weightage` : `${ready.length} of ${PLAN.length} notebooks ready · arranged by exam weightage · new notebooks are added unit by unit`}</p>`;
 })();

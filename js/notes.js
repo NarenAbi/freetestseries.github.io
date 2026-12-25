@@ -73,14 +73,19 @@
     const pages = ready.reduce((t, b) => t + b.p.total, 0), read = ready.reduce((t, b) => t + b.p.read, 0);
     const done = ready.filter((b) => b.p.state === "done").length, st = streak();
     const pct = pages ? Math.round((read / pages) * 100) : 0;
-    document.getElementById("lib-hud").innerHTML = `
-      <div class="hud-tile tilt"><span class="hud-ico">📖</span><div><small>Pages read</small><b>${read} / ${pages}</b>
-        <div class="hud-bar teal"><i style="width:${pct}%"></i></div><small>${pct}% of all notes${read ? " — keep going!" : " · start with any subject"}</small></div></div>
-      <div class="hud-tile tilt"><span class="hud-ico star">🏁</span><div><small>Notebooks finished</small><b>${done} / ${ready.length}</b>
-        <div class="hud-bar gold"><i style="width:${ready.length ? Math.round(done / ready.length * 100) : 0}%"></i></div><small>Read to the last page to finish a notebook</small></div></div>
-      <div class="hud-tile tilt"><span class="hud-ico fire">🔥</span><div><small>Study streak</small><b>${st.n} day${st.n === 1 ? "" : "s"} in a row</b>
-        <div class="streak-dots">${Array.from({ length: 7 }, (_, i) => `<i class="${i < Math.min(st.n, 7) ? "on" : ""}"></i>`).join("")}</div>
-        <small>${st.today ? "You studied today — well done!" : st.n ? "Read a few pages today to keep your streak" : "Read a few pages every day"}</small></div></div>`;
+    const nb = ready.length ? Math.round(done / ready.length * 100) : 0, sp = Math.round(Math.min(st.n, 7) / 7 * 100);
+    const gauge = (cls, ico, pc, val, label, sub) => `
+      <div class="gauge ${cls}" style="--g:${pc}">
+        <span class="gauge-dial"><svg viewBox="0 0 120 120" aria-hidden="true">
+          <circle class="gt" cx="60" cy="60" r="50"/><circle class="gf" cx="60" cy="60" r="50" pathLength="100" stroke-dasharray="${pc} 100"/>
+          ${Array.from({ length: 24 }, (_, k) => `<line x1="60" y1="3" x2="60" y2="${k % 6 ? 7 : 10}" transform="rotate(${k * 15} 60 60)"/>`).join("")}</svg>
+          <span class="gauge-in"><i>${ico}</i><b>${val}</b></span></span>
+        <span class="gauge-copy"><small>${label}</small><em>${sub}</em></span>
+      </div>`;
+    document.getElementById("lib-hud").innerHTML =
+      gauge("teal", "📖", pct, `${pct}%`, `Pages read · ${read} / ${pages}`, read ? "Keep going!" : "Start with any subject") +
+      gauge("gold", "🏁", nb, `${done}/${ready.length}`, "Notebooks finished", "Read to the last page") +
+      gauge("fire", "🔥", sp, `${st.n}`, `Day${st.n === 1 ? "" : "s"} study streak`, st.today ? "You studied today — well done!" : st.n ? "Read a few pages today" : "Read a few pages every day");
   }
 
   function renderNext() {
@@ -104,31 +109,170 @@
       </div>`;
   }
 
+  // ---------- The knowledge reactor: notebooks orbit a glowing core in 3D ----------
+  const RX = { base: 0, target: null, focus: 0, hover: false, drag: null, idle: 0, raf: 0, vis: true, last: 0, built: false };
   function renderMap() {
     const g = suggestion(), sug = g && g.kind !== "all" ? g.b.s.slug : null;
     const map = document.getElementById("lib-map");
-    map.innerHTML = `<svg class="map-wire" aria-hidden="true"></svg>` + books.map((b, i) => {
-      const st = b.p.state, tone = esc(b.s.tone || "t");
-      return `
-      <button class="nb ${st} ${sug === b.s.slug ? "next" : ""} tone-${tone}" type="button" data-i="${i}" style="--i:${i};--p:${b.p.pct}" ${st === "soon" ? "aria-disabled=\"true\"" : ""}>
-        <span class="st-lv">Notebook ${b.n}</span>
-        <span class="nb-planet">
-          <span class="nb-halo"></span>
-          <svg class="nb-ring" viewBox="0 0 120 120" aria-hidden="true"><circle class="nb-track" cx="60" cy="60" r="54"/>
-            <circle class="nb-fill" cx="60" cy="60" r="54" pathLength="100" stroke-dasharray="${Math.max(b.p.pct, st === "done" ? 100 : 0)} 100"/>
-            ${Array.from({ length: 12 }, (_, k) => `<line class="nb-tick" x1="60" y1="2" x2="60" y2="7" transform="rotate(${k * 30} 60 60)"/>`).join("")}</svg>
-          <span class="nb-orbit"><span class="nb-electron"></span></span>
-          <span class="nb-sphere"><span class="nb-glyph">${esc(b.s.glyph || "⚡")}</span></span>
-          ${st === "done" ? `<span class="st-badge ok">✓</span>` : st === "live" ? `<span class="nb-pct">${b.p.pct}%</span>` : ""}
-        </span>
-        <span class="st-shadow"></span>
-        <span class="st-card"><b>${esc(b.s.subject)}</b>
-          ${st === "soon" ? `<small>Coming soon</small>` : `<span class="nb-bar"><i style="width:${b.p.pct}%"></i></span>
-          <small>${st === "done" ? "Finished ✓" : st === "live" ? `${b.p.read} of ${b.p.total} pages · ${b.p.pct}%` : `${b.p.total} pages · not started`}</small>`}</span>
-      </button>`;
-    }).join("");
-    layout();
+    const ready = books.filter((b) => b.p.state !== "soon");
+    map.innerHTML = `<canvas class="rx-arcs" aria-hidden="true"></canvas>
+      <div class="rx-floor" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="rx-core" aria-hidden="true"><span class="rx-plasma"></span><span class="rx-cring a"></span><span class="rx-cring b"></span><span class="rx-cring c"></span>
+        <span class="rx-core-txt"><b>${ready.length}</b><small>notebooks</small></span></div>` +
+      books.map((b, i) => {
+        const st = b.p.state, tone = esc(b.s.tone || "t"), pct = st === "done" ? 100 : b.p.pct;
+        return `<button class="rx-orb ${st} ${sug === b.s.slug ? "next" : ""} tone-${tone}" type="button" data-i="${i}" style="--i:${i}"
+          aria-label="Notebook ${b.n}: ${esc(b.s.subject)}${st === "soon" ? " (coming soon)" : `, ${pct}% read`}">
+          <span class="rx-ball"><span class="rx-glow"></span>
+            <svg class="rx-ring" viewBox="0 0 100 100" aria-hidden="true"><circle class="t" cx="50" cy="50" r="46"/><circle class="f" cx="50" cy="50" r="46" pathLength="100" stroke-dasharray="${pct} 100"/></svg>
+            <span class="rx-sphere"><span class="rx-glyph">${esc(b.s.glyph || "⚡")}</span></span>
+            ${st === "done" ? `<span class="rx-badge">✓</span>` : ""}</span>
+          <span class="rx-name">${esc(b.s.subject)}</span>
+        </button>`;
+      }).join("") +
+      `<button class="rx-nav prev" type="button" aria-label="Previous notebook">‹</button><button class="rx-nav nextb" type="button" aria-label="Next notebook">›</button>`;
+    if (!RX.built) {
+      const start = sug ? books.findIndex((b) => b.s.slug === sug) : 0;
+      RX.base = -(Math.max(0, start) * 2 * Math.PI / books.length); RX.focus = Math.max(0, start);
+      RX.built = true; bindReactor(map);
+    }
+    place(); readout(true); loop();
   }
+
+  const N = () => books.length || 1;
+  const step = () => 2 * Math.PI / N();
+  function geom(map) {
+    const W = map.clientWidth, H = map.clientHeight, narrow = W < 640;
+    return { W, H, cx: W / 2, cy: H * (narrow ? 0.44 : 0.48), rx: Math.min(W * (narrow ? 0.4 : 0.42), 470), ry: Math.min(W * (narrow ? 0.4 : 0.42), 470) * (narrow ? 0.62 : 0.3), narrow };
+  }
+  function place() {
+    const map = document.getElementById("lib-map"); if (!map) return;
+    const G = geom(map), orbs = map.querySelectorAll(".rx-orb");
+    let best = -2, bi = 0;
+    orbs.forEach((o, i) => {
+      const th = RX.base + i * step(), c = Math.cos(th), d = (c + 1) / 2;
+      const x = G.cx + G.rx * Math.sin(th), y = G.cy + G.ry * c;
+      const sc = (G.narrow ? 0.4 : 0.48) + (G.narrow ? 0.6 : 0.52) * d;
+      o.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) translate(-50%, -50%) scale(${sc.toFixed(3)})`;
+      o.style.zIndex = String(Math.round(d * 100) + (c > 0 ? 60 : 0));
+      o.style.setProperty("--d", d.toFixed(3));
+      if (c > best) { best = c; bi = i; }
+    });
+    orbs.forEach((o, i) => o.classList.toggle("focus", i === bi));
+    if (bi !== RX.focus) { RX.focus = bi; readout(); }
+    RX.G = G;
+  }
+  function goTo(i) {
+    // rotate the shortest way so that notebook i comes to the front
+    const want = -i * step();
+    let diff = (want - RX.base) % (2 * Math.PI);
+    if (diff > Math.PI) diff -= 2 * Math.PI; if (diff < -Math.PI) diff += 2 * Math.PI;
+    RX.target = RX.base + diff; RX.idle = performance.now(); loop();
+  }
+  function loop() {
+    if (RX.raf) return;
+    const tick = (t) => {
+      RX.raf = 0;
+      const dt = Math.min(50, t - (RX.last || t)); RX.last = t;
+      if (RX.target != null) {
+        const k = RX.target - RX.base; RX.base += k * Math.min(1, dt / 140);
+        if (Math.abs(k) < 0.002) { RX.base = RX.target; RX.target = null; }
+      } else if (!RX.drag && !RX.hover && !FX.reduce && t - RX.idle > 6000) {
+        RX.base -= dt * 0.00009;                                      // slow, calm spin
+      }
+      place(); arcs(t);
+      if (RX.vis && !(FX.reduce && RX.target == null)) RX.raf = requestAnimationFrame(tick);
+    };
+    RX.raf = requestAnimationFrame(tick);
+  }
+  // electric arcs from the core to the notebook in front, and a flowing orbit track
+  function arcs(t) {
+    const map = document.getElementById("lib-map"), cv = map && map.querySelector(".rx-arcs"); if (!cv || !RX.G) return;
+    const G = RX.G, dpr = Math.min(2, window.devicePixelRatio || 1);
+    if (cv.width !== Math.round(G.W * dpr) || cv.height !== Math.round(G.H * dpr)) { cv.width = Math.round(G.W * dpr); cv.height = Math.round(G.H * dpr); }
+    const x = cv.getContext("2d"); x.setTransform(dpr, 0, 0, dpr, 0, 0); x.clearRect(0, 0, G.W, G.H);
+    // orbit track with running sparks
+    x.save(); x.strokeStyle = "rgba(124,245,227,.18)"; x.lineWidth = 1.5; x.setLineDash([3, 9]); x.lineDashOffset = -t / 40;
+    x.beginPath(); x.ellipse(G.cx, G.cy, G.rx, G.ry, 0, 0, Math.PI * 2); x.stroke(); x.restore();
+    for (let k = 0; k < 5; k++) {
+      const a = t / 2600 + k * 1.2566, px = G.cx + G.rx * Math.sin(a), py = G.cy + G.ry * Math.cos(a), dd = (Math.cos(a) + 1) / 2;
+      const gr = x.createRadialGradient(px, py, 0, px, py, 10); gr.addColorStop(0, `rgba(180,255,240,${.35 + .6 * dd})`); gr.addColorStop(1, "rgba(180,255,240,0)");
+      x.fillStyle = gr; x.beginPath(); x.arc(px, py, 10, 0, Math.PI * 2); x.fill();
+    }
+    // lightning to the front notebook (and a soft flicker to its neighbours)
+    const th = RX.base + RX.focus * step(), fx = G.cx + G.rx * Math.sin(th), fy = G.cy + G.ry * Math.cos(th);
+    const bolt = (x1, y1, x2, y2, w, col, seed) => {
+      const n = 9; x.beginPath(); x.moveTo(x1, y1);
+      for (let i = 1; i < n; i++) {
+        const f = i / n, j = Math.sin(seed * 13.7 + i * 7.3 + Math.floor(t / 90) * 3.1) * 14 * Math.sin(f * Math.PI);
+        x.lineTo(x1 + (x2 - x1) * f + j, y1 + (y2 - y1) * f + j * .4);
+      }
+      x.lineTo(x2, y2); x.strokeStyle = col; x.lineWidth = w; x.shadowColor = col; x.shadowBlur = 14; x.stroke(); x.shadowBlur = 0;
+    };
+    const coreY = G.cy - (G.narrow ? 6 : 10);
+    if (!FX.reduce) {
+      bolt(G.cx, coreY, fx, fy - 8, 2.2, "rgba(150,240,255,.85)", 1);
+      bolt(G.cx, coreY, fx, fy - 8, 1, "rgba(255,255,255,.9)", 2);
+      if (Math.floor(t / 700) % 3 === 0) {
+        [-1, 1].forEach((s, q) => { const a = th + s * step(), ax = G.cx + G.rx * Math.sin(a), ay = G.cy + G.ry * Math.cos(a); bolt(G.cx, coreY, ax, ay, 1, "rgba(180,160,255,.45)", 3 + q); });
+      }
+    }
+  }
+  function bindReactor(map) {
+    map.addEventListener("click", (e) => {
+      if (RX.moved) { RX.moved = false; return; }
+      if (e.target.closest(".rx-nav.prev")) { goTo((RX.focus - 1 + N()) % N()); return; }
+      if (e.target.closest(".rx-nav.nextb")) { goTo((RX.focus + 1) % N()); return; }
+      const o = e.target.closest(".rx-orb"); if (!o) return;
+      const i = +o.dataset.i;
+      if (i === RX.focus && RX.target == null) openDetails(i); else goTo(i);
+    });
+    map.addEventListener("focusin", (e) => { const o = e.target.closest(".rx-orb"); if (o) goTo(+o.dataset.i); });
+    map.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowRight") { e.preventDefault(); goTo((RX.focus + 1) % N()); }
+      if (e.key === "ArrowLeft") { e.preventDefault(); goTo((RX.focus - 1 + N()) % N()); }
+    });
+    map.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") RX.hover = true; });
+    map.addEventListener("pointerleave", () => { RX.hover = false; RX.idle = performance.now() - 3000; });
+    map.addEventListener("pointerdown", (e) => { RX.drag = { x: e.clientX, b: RX.base, id: e.pointerId }; RX.moved = false; RX.target = null; });
+    window.addEventListener("pointermove", (e) => {
+      if (!RX.drag || e.pointerId !== RX.drag.id) return;
+      const dx = e.clientX - RX.drag.x; if (Math.abs(dx) > 6) RX.moved = true;
+      if (RX.moved) { RX.base = RX.drag.b + dx / Math.max(160, (RX.G ? RX.G.rx : 300)) * 1.1; loop(); }
+    });
+    const up = () => { if (!RX.drag) return; RX.drag = null; RX.idle = performance.now(); if (RX.moved) goTo(nearest()); };
+    window.addEventListener("pointerup", up); window.addEventListener("pointercancel", up);
+    if ("IntersectionObserver" in window) new IntersectionObserver((en) => { RX.vis = en[0].isIntersecting; if (RX.vis) loop(); }).observe(map);
+    document.addEventListener("visibilitychange", () => { RX.vis = !document.hidden; if (RX.vis) loop(); });
+  }
+  function nearest() { let best = -2, bi = 0; for (let i = 0; i < N(); i++) { const c = Math.cos(RX.base + i * step()); if (c > best) { best = c; bi = i; } } return bi; }
+
+  // the glowing read-out under the reactor: details of the notebook in front
+  function readout(force) {
+    const el = document.getElementById("rx-read"); if (!el || !books.length) return;
+    const b = books[RX.focus], s = b.s, p = b.p, st = p.state;
+    const t = Quest.testsForNote(s.slug)[0];
+    el.className = `rx-read tone-${esc(s.tone || "t")} ${st}`;
+    el.innerHTML = `
+      <div class="rx-holo">
+        <span class="rx-holo-orb"><span>${esc(s.glyph || "⚡")}</span></span>
+        <div class="rx-holo-copy">
+          <p class="rx-kick">Notebook ${b.n} of ${books.length}${st === "done" ? " · finished ✓" : st === "live" ? " · reading" : ""}</p>
+          <h4>${esc(s.subject)}</h4>
+          ${st === "soon" ? `<p class="rx-sub">This notebook is being written and will be added soon.</p>` : `
+          <p class="rx-sub">${p.total} pages · ${s.topics || "—"} chapters · ${p.pct}% read</p>
+          <span class="nb-bar"><i style="width:${p.pct}%"></i></span>`}
+        </div>
+        ${st === "soon" ? "" : `<div class="rx-holo-act"><a class="btn primary" href="${href(b)}">${st === "done" ? "Read again" : st === "live" ? `Continue · page ${Math.min(p.resume || 1, p.total)}` : "Open notebook"} →</a>
+          <button class="btn glass" type="button" data-more="${RX.focus}">Details${t ? " & tests" : ""}</button></div>`}
+      </div>
+      <div class="rx-dots" role="tablist" aria-label="Choose a notebook">${books.map((x, i) => `<button type="button" class="${i === RX.focus ? "on" : ""} ${x.p.state}" data-go="${i}" aria-label="${esc(x.s.subject)}"></button>`).join("")}</div>`;
+    if (!force) { el.classList.remove("flash"); void el.offsetWidth; el.classList.add("flash"); }
+  }
+  document.addEventListener("click", (e) => {
+    const go = e.target.closest("#rx-read [data-go]"); if (go) { goTo(+go.dataset.go); return; }
+    const more = e.target.closest("#rx-read [data-more]"); if (more) openDetails(+more.dataset.more);
+  });
 
   function renderGate() {
     const ready = books.filter((b) => b.p.state !== "soon"), done = ready.filter((b) => b.p.state === "done").length;
@@ -143,44 +287,12 @@
       </div>`;
   }
 
-  // Winding path layout (same idea as the test roadmap).
-  function layout() {
-    const map = document.getElementById("lib-map"); if (!map) return;
-    const nodes = [...map.querySelectorAll(".nb")];
-    const W = map.clientWidth, narrow = W < 640;
-    const cols = narrow ? [0.27, 0.73] : [0.14, 0.38, 0.62, 0.86];
-    const pts = nodes.map((n, i) => {
-      let x;
-      if (narrow) x = cols[i % 2];
-      else { const row = Math.floor(i / 4), k = i % 4; x = cols[row % 2 ? 3 - k : k]; }
-      const y = narrow ? 90 + i * 205 : 100 + Math.floor(i / 4) * 310 + (i % 2) * 36;
-      n.style.left = (x * 100) + "%"; n.style.top = y + "px";
-      return [x * W, y];
-    });
-    const H = (pts.length ? Math.max(...pts.map((p) => p[1])) : 0) + (narrow ? 230 : 200);
-    map.style.height = H + "px";
-    const svg = map.querySelector(".map-wire");
-    svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
-    const seg = (a, b) => {
-      const dy = (b[1] - a[1]) / 2, dx = (b[0] - a[0]) / 2;
-      return Math.abs(b[1] - a[1]) > 60 ? `M${a[0]},${a[1]} C${a[0]},${a[1] + dy} ${b[0]},${b[1] - dy} ${b[0]},${b[1]}`
-        : `M${a[0]},${a[1]} C${a[0] + dx},${a[1] - 50} ${b[0] - dx},${b[1] - 50} ${b[0]},${b[1]}`;
-    };
-    let base = "", live = "";
-    for (let i = 0; i + 1 < pts.length; i++) {
-      const d = seg(pts[i], pts[i + 1]);
-      base += `<path d="${d}"/>`;
-      if (books[i].p.state === "done") live += `<path d="${d}"/>`;
-    }
-    svg.innerHTML = `<g class="wire-base">${base}</g><g class="wire-glow">${live}</g><g class="wire-live">${live}</g>`;
-  }
-  let lt; window.addEventListener("resize", () => { clearTimeout(lt); lt = setTimeout(layout, 120); });
+  let lt; window.addEventListener("resize", () => { clearTimeout(lt); lt = setTimeout(place, 120); });
 
   // Notebook details pop-up
   let attempts = [];
-  document.getElementById("lib-map").addEventListener("click", (e) => {
-    const el = e.target.closest(".nb"); if (!el) return;
-    const b = books[+el.dataset.i], s = b.s, p = b.p;
+  function openDetails(i) {
+    const b = books[i], s = b.s, p = b.p;
     if (p.state === "soon") {
       Quest.popup(`<div class="qpop-orb tone-${esc(s.tone || "t")}"><span>${esc(s.glyph || "⚡")}</span></div>
         <p class="qpop-kicker">Notebook ${b.n} of ${books.length}</p><h2>${esc(s.subject)}</h2>
@@ -204,18 +316,9 @@
       <div class="qpop-actions"><a class="btn primary" href="${href(b)}">${p.state === "done" ? "Read again" : p.state === "live" ? `Continue from page ${Math.min(p.resume || 1, p.total)}` : "Start reading"} →</a></div>
       ${tests.length ? `<p class="qpop-label">📝 After reading, test yourself</p><div class="qpop-actions">${tests.map((t) => { const bs = best(t); return `<a class="btn glass" href="test.html?id=${encodeURIComponent(t.id)}">${esc(t.title)}${bs ? ` · best ${bs.pct}%` : ""}</a>`; }).join("")}</div>` : ""}
       <p class="qpop-tip">💡 Read one chapter at a time. At the end of each chapter, recall the key formulas without looking.</p>`, { cls: "lib-pop" });
-  });
-
-  // Gentle 3D tilt of the board, and the floating formula sky
-  const stage = document.getElementById("lib-stage");
-  if (stage && !FX.reduce && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
-    stage.addEventListener("pointermove", (e) => {
-      const r = stage.getBoundingClientRect();
-      const x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
-      stage.style.setProperty("--rx", (8 - y * 4).toFixed(2) + "deg"); stage.style.setProperty("--ry", (x * 5).toFixed(2) + "deg");
-    });
-    stage.addEventListener("pointerleave", () => { stage.style.removeProperty("--rx"); stage.style.removeProperty("--ry"); });
   }
+
+  // Floating formula sky
   function formulaSky() {
     const sky = document.getElementById("formula-sky"); if (!sky || FX.reduce) return;
     const f = ["V = IR", "P = VI cos φ", "Ω", "∮ B·dl = μ₀I", "ω = 2πf", "Z = R + jX", "∇·D = ρ", "E = −dΦ/dt", "τ = RC", "N = 120f/P",
