@@ -2043,3 +2043,16 @@ body.notice-open .bk-toast { display: none; }
 @media (max-width: 860px) { .gsp-grid { grid-template-columns: 1fr; } .gsp-stage { --R: 190px; height: 330px; order: -1; } }
 @media (max-width: 480px) { .gsp-stage { --R: 150px; height: 280px; } .gsp-tile { width: 32px; height: 56px; left: -16px; top: -28px; } .gsp-core { width: 120px; height: 120px; margin: -60px 0 0 -60px; } .gsp-core b { font-size: 2.1rem; } }
 @media (prefers-reduced-motion: reduce) { .gsp-ring, .gsp-core { animation: none; } }
+
+/* ---------- Notes page: 3D knowledge generator hero ---------- */
+.lib-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 1.5rem; align-items: center; }
+.library .lib-hero .lib-head { text-align: left; margin-left: 0; }
+.lib-visual { position: relative; height: clamp(340px, 40vw, 500px); border-radius: 28px; overflow: hidden;
+  background: radial-gradient(60% 55% at 50% 42%, rgba(255,210,77,.16), transparent 70%), radial-gradient(70% 60% at 50% 85%, rgba(62,230,200,.14), transparent 70%); }
+.lib-visual canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 1.2s ease; }
+.lib-visual.ready canvas { opacity: 1; }
+.lib-visual-tag { position: absolute; left: 50%; bottom: 12px; transform: translateX(-50%); white-space: nowrap; font: 600 .8rem var(--head, inherit);
+  color: #fff6d6; padding: 6px 14px; border-radius: 999px; background: rgba(11,16,34,.55); border: 1px solid rgba(255,210,77,.35); backdrop-filter: blur(6px); }
+.lib-visual-tag span { color: #ffd24d; }
+.lib-visual.no-webgl { background: radial-gradient(circle at 50% 40%, #ffd24d 0, rgba(255,210,77,.35) 18%, transparent 40%), radial-gradient(70% 60% at 50% 85%, rgba(62,230,200,.25), transparent 70%); }
+@media (max-width: 900px) { .lib-hero { grid-template-columns: 1fr; } .library .lib-hero .lib-head { text-align: center; margin: 0 auto; } .lib-visual { height: 320px; } }

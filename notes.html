@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=42">
+  <link rel="stylesheet" href="css/style.css?v=43">
 </head>
 <body class="notes-page">
   <header class="nav solid notes-nav" id="nav">
@@ -35,10 +35,16 @@
     <div class="formula-sky" id="formula-sky" aria-hidden="true"></div>
     <div class="quest-floor" aria-hidden="true"></div>
     <div class="wrap quest-inner">
-      <div class="section-head quest-head lib-head">
+      <div class="lib-hero">
+      <div class="section-head quest-head lib-head lib-hero-copy">
         <p class="quest-kicker"><span class="bolt">📚</span> Your Study Roadmap</p>
         <h1>Read, revise and <span class="grad">get exam ready</span></h1>
         <p class="muted">Handwritten-style notebooks for every core Electrical Engineering subject — useful for TNPSC, TNEB and PWD AE, and TRB Lecturer and Assistant Professor exams. Start with any subject you like, read a few pages every day, and test yourself after each notebook. Every page you read brings you one step closer to your goal.</p>
+      </div>
+        <div class="lib-visual" id="lib-visual" aria-hidden="true">
+          <canvas id="lib-canvas"></canvas>
+          <div class="lib-visual-tag"><span>⚡</span> Read a page · light an idea</div>
+        </div>
       </div>
 
       <div class="lib-cr copyright-slot compact"></div>
@@ -106,6 +112,8 @@
   <script src="js/quest.js?v=7"></script>
   <script src="js/notes-common.js?v=1"></script>
   <script src="js/notes.js?v=6"></script>
+  <script src="vendor/three.min.js?v=4" defer></script>
+  <script src="js/notes3d.js?v=1" defer></script>
   <script src="js/copyright.js?v=3"></script>
   <script src="js/community.js?v=2"></script>
 </body>
