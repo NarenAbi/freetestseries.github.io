@@ -55,5 +55,8 @@ window.NOTES_INDEX = [
     topics: 14, updated: "2026-12-25", book: { dir: "notes/gs-tn-history/", pages: 56, w: 1167, h: 1653, edition: "Dec 2026" } },
   { slug: "gs-polity-history", group: "gs", subject: "Indian Polity & Indian History", glyph: "⚖", tone: "b", status: "ready", quick: false,
     summary: "Part A Polity: Constitution, Preamble, rights, duties, Union and State governments, judiciary, Panchayat Raj, Centre–State relations, elections, Lokpal, RTI, women, consumers and human rights. Part B History: Indus to Guptas, Sultanate, Vijayanagar, Mughals, Marathas, 1857, renaissance, INC, Gandhian era, INA, partition, leaders and Indian culture.",
-    topics: 24, updated: "2026-12-25", book: { dir: "notes/gs-polity-history/", pages: 86, w: 1167, h: 1653, edition: "Dec 2026" } }
+    topics: 24, updated: "2026-12-25", book: { dir: "notes/gs-polity-history/", pages: 86, w: 1167, h: 1653, edition: "Dec 2026" } },
+  { slug: "gs-geo-science", group: "gs", subject: "Geography of India & General Science", glyph: "🌏", tone: "g", status: "ready", quick: false,
+    summary: "Part A Geography (Std 10 India units): location and relief, rivers and lakes, monsoon, forests and wildlife, soils and crops, minerals and industries, population and tribes, transport, Tamil Nadu, disasters and environment. Part B Science: scientific temper, universe and space, mechanics, heat, light, sound, electricity, nuclear, chemistry in daily life, cell, genetics, human body, diseases and ecology.",
+    topics: 22, updated: "2026-12-25", book: { dir: "notes/gs-geo-science/", pages: 73, w: 1167, h: 1653, edition: "Dec 2026" } }
 ];

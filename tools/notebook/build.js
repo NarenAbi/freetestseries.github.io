@@ -18,6 +18,7 @@ const SUBJECTS = {
   "gs-aptitude": { title: "GS · Aptitude", content: "content-apt.html", figs: ["figs-apt.js"] },
   "gs-reasoning": { title: "GS · Reasoning", content: "content-rsn.html", figs: ["figs-rsn.js"] },
   "gs-economy": { title: "GS · Indian Economy & TN Development", content: "content-eco.html", figs: ["figs-eco.js"] },
+  "gs-geo-science": { title: "GS · Geography of India & General Science", content: "content-geo.html", figs: ["figs-geo.js"] },
   "gs-polity-history": { title: "GS · Indian Polity & Indian History", content: "content-pol.html", figs: ["figs-pol.js"] },
   "gs-tn-history": { title: "GS · Tamil Nadu History & Culture", content: "content-tnh.html", figs: ["figs-tnh.js"] }
 };

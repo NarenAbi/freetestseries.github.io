@@ -10,8 +10,7 @@
     { slug: "gs-economy", subject: "Indian Economy & TN Development", unit: "Unit V · 20 Qs", glyph: "₹", c1: "#3ee6c8", c2: "#1a9fb0" },
     { slug: "gs-tn-history", subject: "Tamil Nadu History & Culture", unit: "Unit VI · 20 Qs", glyph: "த", c1: "#ff9f6b", c2: "#e0443f" },
     { slug: "gs-polity-history", subject: "Indian Polity & Indian History", unit: "Unit IV + III · 25 Qs", glyph: "⚖", c1: "#6aa8ff", c2: "#3b5bdb" },
-    { slug: "gs-geography", subject: "Geography of India", unit: "Unit II · 5 Qs", glyph: "🌏", c1: "#7ee081", c2: "#2f9e44" },
-    { slug: "gs-science", subject: "General Science", unit: "Unit I · 5 Qs", glyph: "🔬", c1: "#a3e635", c2: "#4d9e1a" }
+    { slug: "gs-geo-science", subject: "Geography of India & General Science", unit: "Unit II + I · 10 Qs", glyph: "🌏", c1: "#7ee081", c2: "#2f9e44" }
   ];
   const idx = (window.NOTES_INDEX || []).filter((s) => s.group === "gs");
   const num = (k) => { try { return parseInt(localStorage.getItem(k), 10); } catch (e) { return NaN; } };
@@ -49,5 +48,5 @@
       ? `<a class="gsb ${next && next.slug === p.slug ? "next" : ""} ${pct >= 95 ? "done" : ""}" href="notebook.html?s=${encodeURIComponent(p.slug)}" ${style} aria-label="Open the ${esc(p.subject)} notebook">${inner}</a>`
       : `<div class="gsb soon" ${style} aria-label="${esc(p.subject)} notebook, coming soon">${inner}</div>`;
   }).join("") + `</div><div class="gsb-board" aria-hidden="true"></div>
-    <p class="gsb-note">${ready.length} of ${PLAN.length} notebooks ready · arranged by exam weightage · new notebooks are added unit by unit</p>`;
+    <p class="gsb-note">${ready.length === PLAN.length ? `All ${PLAN.length} notebooks ready — the full GS syllabus is covered · arranged by exam weightage` : `${ready.length} of ${PLAN.length} notebooks ready · arranged by exam weightage · new notebooks are added unit by unit`}</p>`;
 })();
