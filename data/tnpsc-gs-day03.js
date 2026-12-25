@@ -21,138 +21,164 @@
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "What is the smallest 5-digit number that is exactly divisible by 156 and 124?",
+     "text": "The HCF of 408, 1190, 1734 and 2890 is",
      "options": [
-      "10208",
-      "14308",
-      "14108",
-      "14508"
-     ],
-     "answer": 3,
-     "explanation": "A number divisible by both must be a multiple of their LCM.<br>156 = 2<sup>2</sup> × 3 × 13 and 124 = 2<sup>2</sup> × 31 → LCM = 4 × 3 × 13 × 31 = 4836.<br>Multiples: 4836, 9672 (4 digits), 14508 (5 digits) → <mark class=\"key\">14508</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>LCM = product of the highest powers of all prime factors. HCF = product of the lowest powers of common factors.</li><li>For two numbers: HCF × LCM = product of the numbers.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Find the smallest number which, when divided by 254 and 508, leaves the remainder 4 in each case.",
-     "options": [
-      "512",
-      "762",
-      "1024",
-      "1524"
-     ],
-     "answer": 0,
-     "explanation": "Smallest number divisible by both = LCM(254, 508). Since 508 = 2 × 254, LCM = 508.<br>Add the remainder: 508 + 4 = <mark class=\"key\">512</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Same remainder r in each case' → answer = LCM + r.</li><li>'Remainders differ but (divisor − remainder) is the same k' → answer = LCM − k.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Kuralmathi bought a raincoat and saved ₹25 because of a discount of 20%. What was the original price of the raincoat?",
-     "options": [
-      "₹120",
-      "₹125",
-      "₹80",
-      "₹75"
+      "17",
+      "34",
+      "2",
+      "51"
      ],
      "answer": 1,
-     "explanation": "The saving is the discount. 20% of the marked price = ₹25.<br>Marked price = 25 × 100 / 20 = <mark class=\"key\">₹125</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Discount is always calculated on the marked (list) price.</li><li>Selling price = marked price × (100 − discount%)/100 → here she paid ₹100.</li></ul></div>"
+     "explanation": "All four are even → 2 is common. Halves: 204, 595, 867, 1445 — all multiples of 17 (17 × 12, 35, 51, 85).<br>HCF = 2 × 17 = <mark class=\"key\">34</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1190 = 2 × 5 × 7 × 17 has no 3, so 51 is out.</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "Find two consecutive odd numbers whose sum is 200.",
+     "text": "If 1³ + 2³ + 3³ + … + k³ = 44100, find 1 + 2 + 3 + … + k.",
      "options": [
-      "91, 109",
-      "97, 103",
-      "99, 101",
-      "95, 105"
+      "210",
+      "201",
+      "200",
+      "221"
+     ],
+     "answer": 0,
+     "explanation": "Sum of cubes = (sum of numbers)<sup>2</sup>. So 1 + 2 + … + k = √44100 = <mark class=\"key\">210</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Σn = n(n+1)/2 · Σn³ = [n(n+1)/2]<sup>2</sup> → here k = 20.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Find the number of terms in the AP 3, 6, 9, 12, …, 111.",
+     "options": [
+      "36",
+      "37",
+      "38",
+      "35"
+     ],
+     "answer": 1,
+     "explanation": "n = (last − first)/d + 1 = (111 − 3)/3 + 1 = 36 + 1 = <mark class=\"key\">37</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Or simply: multiples of 3 up to 111 → 111/3 = 37.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "If 1 + 2 + 3 + … + n = 666, find n.",
+     "options": [
+      "−37",
+      "36",
+      "37",
+      "38"
+     ],
+     "answer": 1,
+     "explanation": "n(n+1)/2 = 666 → n(n+1) = 1332 = 36 × 37 → n = <mark class=\"key\">36</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>n must be a positive count, so −37 is rejected.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Find the number of days between 12 January 2004 and 7 March 2004.",
+     "options": [
+      "52 days",
+      "53 days",
+      "54 days",
+      "51 days"
      ],
      "answer": 2,
-     "explanation": "Let the numbers be x and x + 2. x + x + 2 = 200 → 2x = 198 → x = 99.<br>The numbers are <mark class=\"key\">99 and 101</mark><br><span class=\"tip\">💡 Tip: Two consecutive odd numbers sit on either side of half the sum: 200 ÷ 2 = 100 → 99 and 101.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Consecutive numbers differ by 1; consecutive odd or even numbers differ by 2.</li></ul></div>"
+     "explanation": "Let us count it step by step. 2004 is a leap year (2004 ÷ 4 = 501), so February has 29 days.<br>January 13 to 31 = 19 days · February = 29 days · March 1 to 6 = 6 days.<br>19 + 29 + 6 = <mark class=\"key\">54 days</mark><br><span class=\"tip\">💡 Tip: 'Between' two dates means we do not count the first and the last date.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Leap year: divisible by 4. A century year must be divisible by 400 (2000 is a leap year, 1900 is not).</li><li>31-day months: Jan, Mar, May, Jul, Aug, Oct, Dec · 30-day months: Apr, Jun, Sep, Nov.</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "12 farmers can plough a field in 49 days. By how many days will the work be reduced if 21 farmers plough the same field?",
+     "text": "Find the first term of a G.P. in which S<sub>6</sub> = 4095 and r = 4.",
      "options": [
-      "28 days",
-      "21 days",
-      "20 days",
-      "27 days"
+      "2",
+      "3",
+      "4",
+      "5"
      ],
      "answer": 1,
-     "explanation": "Farmers × days is constant: 12 × 49 = 21 × D → D = 588 / 21 = 28 days.<br>Days reduced = 49 − 28 = <mark class=\"key\">21 days</mark><br><span class=\"tip\">💡 Tip: Read the question twice — it asks how many days are REDUCED, not the new number of days (28 is a trap option).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Inverse proportion: M<sub>1</sub>D<sub>1</sub> = M<sub>2</sub>D<sub>2</sub>.</li></ul></div>"
+     "explanation": "Sum of n terms of a G.P. (r &gt; 1): S<sub>n</sub> = a(r<sup>n</sup> − 1)/(r − 1).<br>S<sub>6</sub> = a(4<sup>6</sup> − 1)/(4 − 1) = a(4096 − 1)/3 = 1365a.<br>1365a = 4095 → a = <mark class=\"key\">3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>G.P.: each term = previous term × r. n-th term t<sub>n</sub> = ar<sup>n−1</sup>.</li><li>Powers of 4 to remember: 4, 16, 64, 256, 1024, 4096.</li><li>If r &lt; 1, use S<sub>n</sub> = a(1 − r<sup>n</sup>)/(1 − r).</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "A satellite is placed in its orbit in 7 hours 16 minutes 20 seconds. Express this time in seconds.",
+     "text": "If the circumference of the base of a conical wooden piece is 484 cm, find its volume when its height is 105 cm. (Take π = 22/7)",
      "options": [
-      "26180 seconds",
-      "26080 seconds",
-      "25180 seconds",
-      "25080 seconds"
-     ],
-     "answer": 0,
-     "explanation": "7 hours = 7 × 3600 = 25200 s · 16 minutes = 16 × 60 = 960 s · plus 20 s.<br>25200 + 960 + 20 = <mark class=\"key\">26180 seconds</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1 hour = 60 minutes = 3600 seconds · 1 day = 86,400 seconds.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The population of a town is increasing at the rate of 6% per annum. It was 2,38,765 in the year 2018. Find the population in the year 2016.",
-     "options": [
-      "2,12,000",
-      "2,12,500",
-      "2,13,000",
-      "2,13,500"
-     ],
-     "answer": 1,
-     "explanation": "Going back 2 years, divide by (1.06)<sup>2</sup> = 1.1236.<br>P = 238765 / 1.1236 = <mark class=\"key\">2,12,500</mark><br>Quick check: 212500 × 1.06 = 225250 → × 1.06 = 238765 ✓.<div class=\"pts\"><b>📚 Also know</b><ul><li>Growth: P<sub>n</sub> = P(1 + r/100)<sup>n</sup> · Earlier population: P = P<sub>n</sub> / (1 + r/100)<sup>n</sup>.</li><li>Depreciation (value falling): P<sub>n</sub> = P(1 − r/100)<sup>n</sup>.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Principal = ₹4,000, rate = 5% per annum, time = 1 year, interest compounded half-yearly. Find the compound interest.",
-     "options": [
-      "₹202.50",
-      "₹202.00",
-      "₹100.50",
-      "₹100.00"
-     ],
-     "answer": 0,
-     "explanation": "Half-yearly: rate becomes 5/2 = 2.5% per half-year, and 1 year = 2 half-years.<br>A = 4000 × (1.025)<sup>2</sup> = 4000 × 1.050625 = 4202.50 → CI = <mark class=\"key\">₹202.50</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Half-yearly: R/2 and 2n · Quarterly: R/4 and 4n.</li><li>Simple interest here would be ₹200; compounding adds the 'interest on interest' of ₹2.50.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Find the ratio of the volume of a cube to the volume of a sphere that exactly fits inside the cube.",
-     "options": [
-      "π : 6",
-      "6 : π",
-      "π : 12",
-      "12 : π"
-     ],
-     "answer": 1,
-     "explanation": "If the cube has side a, the sphere that fits inside has diameter a, so radius a/2.<br>Cube = a<sup>3</sup> · Sphere = 4/3 π (a/2)<sup>3</sup> = πa<sup>3</sup>/6.<br>Ratio = a<sup>3</sup> : πa<sup>3</sup>/6 = <mark class=\"key\">6 : π</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Sphere: volume 4/3 πr<sup>3</sup>, surface area 4πr<sup>2</sup> · Hemisphere: volume 2/3 πr<sup>3</sup>, total surface 3πr<sup>2</sup>.</li><li>Cube: volume a<sup>3</sup>, total surface 6a<sup>2</sup>, diagonal a√3.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "America's famous Golden Gate Bridge is 6480 ft long with a 756 ft tall tower. A model of this bridge shown at a fair is 60 ft long. How tall is the tower of the model?",
-     "options": [
-      "6 ft",
-      "5 ft",
-      "7 ft",
-      "8 ft"
+      "6,51,190 cm³",
+      "6,52,290 cm³",
+      "6,52,190 cm³",
+      "5,52,190 cm³"
      ],
      "answer": 2,
-     "explanation": "A model keeps the same ratio (direct proportion).<br>Scale = 60 / 6480 = 1/108 → tower = 756 / 108 = <mark class=\"key\">7 ft</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Direct proportion: a/b = c/d → cross-multiply.</li><li>Scale models, maps and recipes all use direct proportion.</li></ul></div>"
+     "explanation": "First find the radius: 2πr = 484 → r = 484 × 7 / 44 = 77 cm.<br>Volume of cone = ⅓πr<sup>2</sup>h = ⅓ × 22/7 × 77 × 77 × 105<br>= 22 × 11 × 77 × 35 = <mark class=\"key\">6,52,190 cm³</mark><br><span class=\"tip\">💡 Tip: Cancel 7 with 77 and 3 with 105 first — the numbers become small and easy.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Cone: volume ⅓πr<sup>2</sup>h · curved surface πrl · slant height l = √(r<sup>2</sup> + h<sup>2</sup>).</li><li>A cone holds exactly ⅓ of a cylinder with the same base and height.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The ratio of the volumes of two cones is 2 : 9. If the height of the first cone is half the height of the second cone, find the ratio of their radii.",
+     "options": [
+      "2 : 9",
+      "2 : 3",
+      "√2 : 3",
+      "4 : 9"
+     ],
+     "answer": 1,
+     "explanation": "V<sub>1</sub>/V<sub>2</sub> = (r<sub>1</sub><sup>2</sup>h<sub>1</sub>)/(r<sub>2</sub><sup>2</sup>h<sub>2</sub>) — the ⅓π cancels.<br>2/9 = (r<sub>1</sub><sup>2</sup>/r<sub>2</sub><sup>2</sup>) × (1/2) → r<sub>1</sub><sup>2</sup>/r<sub>2</sub><sup>2</sup> = 4/9 → r<sub>1</sub> : r<sub>2</sub> = <mark class=\"key\">2 : 3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Ratio questions on solids: write the formula for both, cancel the common constants, then compare.</li><li>If only radii change (same height), volume ratio = square of radius ratio.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Arun lent ₹5,000 to Balaji for 2 years and ₹3,000 to Charles for 4 years at the same rate of simple interest. He received ₹2,200 in all as interest. Find the rate of interest.",
+     "options": [
+      "5%",
+      "7.5%",
+      "10%",
+      "12.5%"
+     ],
+     "answer": 2,
+     "explanation": "Simple interest I = PNR/100.<br>From Balaji: 5000 × 2 × R/100 = 100R · From Charles: 3000 × 4 × R/100 = 120R.<br>100R + 120R = 2200 → 220R = 2200 → R = <mark class=\"key\">10%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Simple interest: I = PNR/100 · Amount A = P + I.</li><li>R = 100I/(PN) and N = 100I/(PR) — the same formula turned around.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Manohar pays an interest of ₹750 for 2 years on a sum of ₹4,500. Find the rate of simple interest.",
+     "options": [
+      "7½%",
+      "8⅓%",
+      "8½%",
+      "7⅓%"
+     ],
+     "answer": 1,
+     "explanation": "R = 100 × I / (P × N) = 100 × 750 / (4500 × 2) = 75000 / 9000 = 25/3 = <mark class=\"key\">8⅓%</mark><br><span class=\"tip\">💡 Tip: 1/3 = 33⅓%, 1/12 = 8⅓%, 1/8 = 12½%, 1/6 = 16⅔% — fractions like these appear often.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Simple interest is the same every year: here ₹375 per year.</li><li>Rate per year = interest of one year ÷ principal × 100 = 375 ÷ 4500 × 100.</li></ul></div>"
     }
    ]
   },
   {
    "name": "🧩 Reasoning",
    "questions": [
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "What is the difference between the 7th term and the 6th term of the Fibonacci sequence?",
+     "options": [
+      "3",
+      "5",
+      "8",
+      "13"
+     ],
+     "answer": 1,
+     "explanation": "Fibonacci: each term is the sum of the two terms before it: 1, 1, 2, 3, 5, 8, 13, …<br>7th term = 13, 6th term = 8 → difference = <mark class=\"key\">5</mark><br><span class=\"tip\">💡 Tip: The difference of two neighbouring Fibonacci terms is the term just before them (13 − 8 = 5, the 5th term).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Fibonacci numbers: 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "In a certain code, RED is denoted as 1, BLUE as 2 and VIOLET as 3. Then ORANGE is denoted as",
+     "options": [
+      "4",
+      "6",
+      "3",
+      "5"
+     ],
+     "answer": 2,
+     "explanation": "Count the vowels: RED → E (1) · BLUE → U, E (2) · VIOLET → I, O, E (3).<br>ORANGE → O, A, E → <mark class=\"key\">3</mark><br><span class=\"tip\">💡 Tip: When the number does not match the word length, check vowels, consonants or the position of letters.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Vowels: A, E, I, O, U — everything else is a consonant.</li></ul></div>"
+    },
     {
      "type": "mcq",
      "marks": 1.5,
@@ -191,32 +217,6 @@
      ],
      "answer": 2,
      "explanation": "H→I (+1), O→Q (+2), M→P (+3), E→I (+4).<br>A+1 = B, C+2 = E, I+3 = L, D+4 = H → <mark class=\"key\">BELH</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Coding patterns to try: same shift, increasing shift (+1, +2, +3…), opposite letters, reverse order.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "When all the digits of each number are arranged in descending order, which number becomes the highest?<br>1089, 8769, 9159, 9249",
-     "options": [
-      "1089",
-      "8769",
-      "9159",
-      "9249"
-     ],
-     "answer": 2,
-     "explanation": "Rearrange the digits from largest to smallest:<br>1089 → 9810 · 8769 → 9876 · 9159 → 9951 · 9249 → 9942.<br>The highest is 9951, which came from <mark class=\"key\">9159</mark><br><span class=\"tip\">💡 Tip: Compare digit by digit from the left — 99… beats 98….</span><div class=\"pts\"><b>📚 Also know</b><ul><li>The largest number from given digits: arrange them in descending order; the smallest: ascending order (but a 0 cannot come first).</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Seeing a boy, Kannan said, 'He is the son of my father's only son.' Who is Kannan to the boy?",
-     "options": [
-      "Son",
-      "Grandson",
-      "Grandfather",
-      "Father"
-     ],
-     "answer": 3,
-     "explanation": "'My father's only son' is Kannan himself. So the boy is Kannan's son → Kannan is his <mark class=\"key\">father</mark>.<br><span class=\"tip\">💡 Tip: Start from the end of the sentence and replace each phrase by a person.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>'My father's only son' = me (if I am male) · 'my mother's only daughter' = me (if I am female).</li></ul></div>"
     }
    ]
   },
@@ -408,15 +408,15 @@
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "Choose the correct answer relating to 'citizenship' under the Indian Constitution.",
+     "text": "Which statements about the Speaker of the Lok Sabha are true?<br>(i) The office is modelled on the Speaker of the House of Commons of the United Kingdom.<br>(ii) The Speaker presides over a joint sitting of the two Houses of Parliament.<br>(iii) The first woman Speaker of the Lok Sabha was Mrs. Ramadevi.",
      "options": [
-      "Articles 1 to 5 under Part I",
-      "Articles 5 to 8 under Part III",
-      "Articles 5 to 11 under Part II",
-      "Articles 8 to 11 under Part IV"
+      "(i) only",
+      "(i) and (iii) only",
+      "(i) and (ii) only",
+      "(ii) and (iii) only"
      ],
      "answer": 2,
-     "explanation": "Citizenship is dealt with in <mark class=\"key\">Part II, Articles 5 to 11</mark> of the Constitution.<br>Articles 5–8 say who became a citizen at the start (26 January 1950), and Article 11 lets Parliament make laws on citizenship.<div class=\"pts\"><b>📚 Also know</b><ul><li>Citizenship Act, 1955 gives 5 ways of getting citizenship: birth, descent, registration, naturalisation and incorporation of territory.</li><li>India has single citizenship (taken from Britain).</li><li>Part I (Art. 1–4): Union and its territory · Part III (Art. 12–35): Fundamental Rights · Part IV (Art. 36–51): Directive Principles.</li></ul></div>"
+     "explanation": "The first woman Speaker was Meira Kumar (2009). <mark class=\"key\">(i) and (ii)</mark> are true.<div class=\"pts\"><b>📚 Also know</b><ul><li>Joint sitting — Article 108 · first Speaker: G.V. Mavalankar.</li><li>V.S. Ramadevi was the first woman Secretary-General of the Rajya Sabha and a Governor.</li></ul></div>"
     }
    ]
   }

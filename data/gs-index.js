@@ -131,8 +131,8 @@ window.GS_INDEX = {
    "focus": "Reserve Bank of India, banking and monetary policy",
    "ready": true,
    "mix": [
-    15,
-    0
+    11,
+    4
    ]
   },
   {
@@ -165,7 +165,11 @@ window.GS_INDEX = {
    "unit": "P",
    "topic": "Indian Polity",
    "focus": "Citizenship and Fundamental Rights",
-   "ready": false
+   "ready": true,
+   "mix": [
+    15,
+    0
+   ]
   },
   {
    "day": 9,
@@ -173,7 +177,11 @@ window.GS_INDEX = {
    "unit": "S",
    "topic": "General Science",
    "focus": "Physics in everyday life — motion, light, sound, heat and electricity",
-   "ready": false
+   "ready": true,
+   "mix": [
+    15,
+    0
+   ]
   },
   {
    "day": 10,
@@ -181,7 +189,11 @@ window.GS_INDEX = {
    "unit": "E",
    "topic": "Indian Economy & Development Administration in Tamil Nadu",
    "focus": "Fiscal policy, budget, sources of revenue, Finance Commission and GST",
-   "ready": false
+   "ready": true,
+   "mix": [
+    15,
+    0
+   ]
   },
   {
    "day": 11,

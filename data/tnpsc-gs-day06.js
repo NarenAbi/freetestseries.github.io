@@ -21,203 +21,359 @@
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "A sum amounts to ₹8,880 in 6 years and ₹7,920 in 4 years at simple interest. Find the principal and the rate.",
+     "text": "In how many years will a sum of money double itself at 20% per annum simple interest?",
      "options": [
-      "₹8,500, 12%",
-      "₹7,000, 6%",
-      "₹7,500, 8%",
-      "₹6,000, 8%"
+      "5 years 3 months",
+      "5 years",
+      "5 years 6 months",
+      "5 years 9 months"
+     ],
+     "answer": 1,
+     "explanation": "To double, the interest must equal the principal (100%).<br>Time = 100 ÷ 20 = <mark class=\"key\">5 years</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Simple interest: time to become n times = (n − 1) × 100 / R.</li><li>At compound interest, money doubles in about 72 ÷ R years (rule of 72).</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "In an examination, 80% of the students passed in Science, 85% in Mathematics, and 75% passed in both. If 40 students failed in both subjects, find the total number of students.",
+     "options": [
+      "100",
+      "200",
+      "300",
+      "400"
      ],
      "answer": 3,
-     "explanation": "Interest for 2 years = 8880 − 7920 = 960 → ₹480 per year.<br>P = 7920 − 4 × 480 = ₹6,000. Rate = 480/6000 × 100 = 8% → <mark class=\"key\">₹6,000, 8%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>In SI the yearly interest is the same, so differences between amounts give interest directly.</li></ul></div>"
+     "explanation": "Passed in at least one subject = 80 + 85 − 75 = 90%.<br>Failed in both = 100 − 90 = 10%. 10% of total = 40 → total = <mark class=\"key\">400</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>n(A ∪ B) = n(A) + n(B) − n(A ∩ B) — draw two overlapping circles (Venn diagram) to see it.</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "In what time will ₹13,000 amount to ₹15,080 at 8% simple interest per annum?",
+     "text": "Arcs of the same length in two circles subtend angles of 60° and 75° at their centres. Find the ratio of their radii.",
      "options": [
-      "2 years",
-      "3 years",
-      "4 years",
-      "5 years"
+      "4 : 5",
+      "1 : 2",
+      "2 : 1",
+      "5 : 4"
+     ],
+     "answer": 3,
+     "explanation": "Arc length l = (θ/360) × 2πr, so r is inversely proportional to θ when l is the same.<br>r<sub>1</sub> : r<sub>2</sub> = 75 : 60 = <mark class=\"key\">5 : 4</mark><br><span class=\"tip\">💡 Tip: Bigger angle for the same arc means a smaller circle.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Area of a sector = (θ/360) × πr<sup>2</sup> = ½ × l × r.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The HCF of two consecutive even numbers is",
+     "options": [
+      "1",
+      "4",
+      "3",
+      "2"
+     ],
+     "answer": 3,
+     "explanation": "Two consecutive even numbers, like 2k and 2k + 2, differ by 2. Both are divisible by 2, and no larger number can divide both. So HCF = <mark class=\"key\">2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF of two consecutive numbers = 1 · HCF of two consecutive odd numbers = 1.</li><li>LCM of two consecutive numbers = their product.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "x and y are the largest and smallest three-digit numbers that are divisible by 3 but not by 2 or 9. Find x − y.",
+     "options": [
+      "888",
+      "897",
+      "899",
+      "898"
      ],
      "answer": 0,
-     "explanation": "SI = 2080. One year's interest = 8% of 13,000 = 1040.<br>Time = 2080 / 1040 = <mark class=\"key\">2 years</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>T = 100 × SI / (P × R).</li></ul></div>"
+     "explanation": "Need an odd multiple of 3 whose digit sum is not a multiple of 9.<br>Largest: 999 (sum 27 ✗), 996 (even ✗), 993 (sum 21 ✓) → x = 993.<br>Smallest: 102 (even ✗), 105 (sum 6 ✓) → y = 105.<br>x − y = 993 − 105 = <mark class=\"key\">888</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Divisible by 3 → digit sum divisible by 3 · by 9 → digit sum divisible by 9 · by 2 → last digit even.</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "The area of a rhombus whose diagonals are 10 cm and 12 cm is",
+     "text": "A and B together can do a piece of work in 24 days, and A alone can do it in 72 days. How long will B alone take?",
      "options": [
-      "30 cm²",
-      "60 cm²",
-      "120 cm²",
-      "240 cm²"
-     ],
-     "answer": 1,
-     "explanation": "Area = ½ × d₁ × d₂ = ½ × 10 × 12 = <mark class=\"key\">60 cm²</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>The diagonals of a rhombus bisect each other at right angles; side = √[(d₁/2)² + (d₂/2)²].</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Two identical cubes of side 7 cm are joined end to end. Find the total surface area of the cuboid formed.",
-     "options": [
-      "294 cm²",
-      "360 cm²",
-      "490 cm²",
-      "560 cm²"
+      "48 days",
+      "24 days",
+      "36 days",
+      "60 days"
      ],
      "answer": 2,
-     "explanation": "Two cubes have 12 faces; 2 faces get hidden at the joint → 10 faces of 49 cm².<br>TSA = 10 × 49 = <mark class=\"key\">490 cm²</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check by formula: cuboid 14 × 7 × 7 → 2(98 + 49 + 98) = 490 ✓</li></ul></div>"
+     "explanation": "B = 1/24 − 1/72 = (3 − 1)/72 = 2/72 = 1/36 → <mark class=\"key\">36 days</mark><br><span class=\"tip\">💡 Tip: Units method — work = 72 units; together 3/day, A 1/day → B 2/day → 72/2 = 36.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Together time = ab/(a + b) for two people taking a and b days.</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "The value of 15² + 16² + 17² + … + 28² is",
+     "text": "A principal becomes ₹20,100 at 10% simple interest in 5 years. Find the principal.",
      "options": [
-      "6600",
-      "6699",
-      "7700",
-      "7714"
+      "₹13,400",
+      "₹10,050",
+      "₹40,200",
+      "₹15,100"
+     ],
+     "answer": 0,
+     "explanation": "In 5 years at 10% SI, interest = 50% of P, so amount = 1.5P.<br>1.5P = 20,100 → P = 20,100 × 2/3 = <mark class=\"key\">₹13,400</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Amount = P(1 + NR/100).</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "A high school has 450 students, 15 teachers and 3 administrators. If it grows to 1050 students with the same ratios, find the number of teachers and administrators.",
+     "options": [
+      "35, 7",
+      "15, 3",
+      "30, 6",
+      "7, 35"
+     ],
+     "answer": 0,
+     "explanation": "Growth factor = 1050/450 = 7/3.<br>Teachers = 15 × 7/3 = 35; administrators = 3 × 7/3 = 7 → <mark class=\"key\">35, 7</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Ratio 450 : 15 : 3 = 150 : 5 : 1 → 1050 : 35 : 7 ✓</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "What is the unit digit of the sum 2! + 3! + 4! + … + 22!?",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
      ],
      "answer": 1,
-     "explanation": "Sum of squares 1² to n² = n(n + 1)(2n + 1)/6.<br>1² to 28² = 28 × 29 × 57/6 = 7714; 1² to 14² = 14 × 15 × 29/6 = 1015.<br>Required = 7714 − 1015 = <mark class=\"key\">6699</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Sum of first n numbers n(n + 1)/2 · sum of cubes [n(n + 1)/2]².</li></ul></div>"
+     "explanation": "From 5! onwards every factorial ends in 0 (it has 2 × 5).<br>So only 2! + 3! + 4! = 2 + 6 + 24 = 32 matters → unit digit <mark class=\"key\">2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1! + 2! + 3! + 4! = 33, so a sum starting from 1! ends in 3.</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "A person saved money every year, half as much as in the previous year. If he saved ₹7,875 in 6 years in all, how much did he save in the first year?",
+     "text": "The ratio of boys to girls in a college is 8 : 7. If boys increase by 10% and girls by 20%, what is the new ratio?",
      "options": [
-      "₹3,000",
-      "₹4,000",
-      "₹5,000",
-      "₹6,000"
+      "10 : 20",
+      "11 : 12",
+      "22 : 21",
+      "12 : 11"
      ],
-     "answer": 1,
-     "explanation": "Savings form a GP: x, x/2, x/4 … (6 terms). Sum = x(1 − 1/64)/(1 − 1/2) = 63x/32.<br>63x/32 = 7875 → x = <mark class=\"key\">₹4,000</mark><br>Check: 4000 + 2000 + 1000 + 500 + 250 + 125 = 7875 ✓<div class=\"pts\"><b>📚 Also know</b><ul><li>GP sum: a(1 − rⁿ)/(1 − r) for r &lt; 1.</li></ul></div>"
+     "answer": 2,
+     "explanation": "Boys 8 → 8 × 1.1 = 8.8; girls 7 → 7 × 1.2 = 8.4.<br>8.8 : 8.4 = 88 : 84 = <mark class=\"key\">22 : 21</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Take the ratio terms as actual numbers (e.g. 80 and 70) to make percentage work easy.</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "Find x if 3 : 27 :: 4 : x.",
+     "text": "Three numbers are in the ratio 2 : 3 : 5 and their LCM is 1200. Find their HCF.",
      "options": [
-      "36",
-      "64",
+      "80",
+      "50",
+      "60",
+      "40"
+     ],
+     "answer": 3,
+     "explanation": "Numbers 2k, 3k, 5k → LCM = 30k = 1200 → k = <mark class=\"key\">40</mark> = HCF.<div class=\"pts\"><b>📚 Also know</b><ul><li>The numbers are 80, 120, 200.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The LCM of two numbers is 24 and the numbers are in the ratio 2 : 3. Find their sum.",
+     "options": [
+      "20",
+      "24",
       "16",
-      "8"
+      "12"
      ],
      "answer": 0,
-     "explanation": "3x = 27 × 4 → x = 108/3 = <mark class=\"key\">36</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of extremes = product of means.</li></ul></div>"
+     "explanation": "Numbers 2k and 3k → LCM = 6k = 24 → k = 4 → numbers 8 and 12 → sum = <mark class=\"key\">20</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For a ratio a : b with a, b co-prime, LCM = abk.</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "The LCM of two numbers is 432 and their HCF is 36. If one number is 108, find the other.",
+     "text": "Find the ratio of 1 kg to 10 g.",
      "options": [
-      "124",
-      "144",
-      "120",
-      "146"
+      "100 : 1",
+      "1 : 100",
+      "50 : 2",
+      "1000 : 1"
+     ],
+     "answer": 0,
+     "explanation": "1 kg = 1000 g → 1000 : 10 = <mark class=\"key\">100 : 1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Always change both quantities to the same unit before writing a ratio.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Find the simple interest on ₹25,000 at 8% per annum for 3 years.",
+     "options": [
+      "₹12,000",
+      "₹6,000",
+      "₹8,000",
+      "₹4,000"
      ],
      "answer": 1,
-     "explanation": "Product of two numbers = LCM × HCF → 108 × x = 432 × 36.<br>x = 432 × 36 / 108 = 4 × 36 = <mark class=\"key\">144</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>This rule works only for TWO numbers.</li></ul></div>"
+     "explanation": "SI = 25000 × 8 × 3 / 100 = 250 × 24 = <mark class=\"key\">₹6,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>8% × 3 years = 24% of the principal.</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "Divide 180 in the ratio 10 : 8.",
+     "text": "A sum at simple interest amounts to ₹815 at the end of the 3rd year and ₹854 at the end of the 4th year. Find the sum.",
      "options": [
-      "100 : 80",
-      "50 : 26",
-      "18 : 2",
-      "1 : 8"
-     ],
-     "answer": 0,
-     "explanation": "Total parts = 18. One part = 180/18 = 10.<br>Shares: 10 × 10 = 100 and 8 × 10 = 80 → <mark class=\"key\">100 : 80</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Share = total × (its ratio term / sum of terms).</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Find the simple interest on ₹2,000 at 5% per annum for 2 years.",
-     "options": [
-      "₹200",
-      "₹400",
-      "₹500",
-      "₹600"
-     ],
-     "answer": 0,
-     "explanation": "SI = 2000 × 5 × 2 / 100 = <mark class=\"key\">₹200</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>5% of 2000 = 100 per year → 2 years = 200.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "In how many years will ₹1,600 become ₹1,852.20 at 5% per annum compound interest?",
-     "options": [
-      "2 years",
-      "2½ years",
-      "3 years",
-      "4 years"
+      "₹650",
+      "₹690",
+      "₹698",
+      "₹700"
      ],
      "answer": 2,
-     "explanation": "1600 × 1.05 = 1680 → × 1.05 = 1764 → × 1.05 = 1852.20.<br>So it takes <mark class=\"key\">3 years</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1.05³ = 1.157625 — worth remembering.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "A can do a work in 24 days. A and B together can finish it in 6 days. In how many days can B alone finish it?",
-     "options": [
-      "10 days",
-      "8 days",
-      "6 days",
-      "4 days"
-     ],
-     "answer": 1,
-     "explanation": "B's one-day work = 1/6 − 1/24 = (4 − 1)/24 = 3/24 = 1/8.<br>B alone takes <mark class=\"key\">8 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Units method: work = 24 units; A does 1/day, together 4/day → B does 3/day → 24/3 = 8.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The difference between simple interest and compound interest on ₹8,000 at 10% per annum for 2 years is",
-     "options": [
-      "₹60",
-      "₹70",
-      "₹80",
-      "₹90"
-     ],
-     "answer": 2,
-     "explanation": "For 2 years: CI − SI = P(r/100)<sup>2</sup> = 8000 × (1/10)<sup>2</sup> = <mark class=\"key\">₹80</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>SI = 1600, CI = 8000 × 1.21 − 8000 = 1680 → difference 80.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "A sum at 4% compound interest per annum becomes ₹2,028 in 2 years. Find the principal.",
-     "options": [
-      "₹1,578",
-      "₹1,785",
-      "₹1,875",
-      "₹1,800"
-     ],
-     "answer": 2,
-     "explanation": "P × (1.04)<sup>2</sup> = 2028 → P × 1.0816 = 2028 → P = <mark class=\"key\">₹1,875</mark><br><span class=\"tip\">💡 Tip: 1.04 = 26/25, so P = 2028 × 625/676 = 3 × 625 = 1875 (676 × 3 = 2028).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Writing rates as fractions (4% = 1/25, 5% = 1/20, 10% = 1/10) makes CI sums easy without a calculator.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Two numbers are in the ratio 3 : 5. If their sum is 144, what is the larger number?",
-     "options": [
-      "48",
-      "54",
-      "72",
-      "90"
-     ],
-     "answer": 3,
-     "explanation": "Parts = 3 + 5 = 8; one part = 144/8 = 18. Larger number = 5 × 18 = <mark class=\"key\">90</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Smaller = 3 × 18 = 54; check 54 + 90 = 144 ✓</li></ul></div>"
+     "explanation": "One year's interest = 854 − 815 = ₹39. Interest for 3 years = 117.<br>Principal = 815 − 117 = <mark class=\"key\">₹698</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Under SI the interest is the same every year.</li></ul></div>"
     }
    ]
   },
   {
    "name": "🛕 Tamil Nadu History",
    "questions": [
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Which woman freedom fighter accompanied Rajaji on the Vedaranyam salt satyagraha and became the first woman political prisoner in Vellore women's jail?",
+     "options": [
+      "Rukmini Lakshmipathi",
+      "S. Ambujammal",
+      "Muthulakshmi Reddy",
+      "Ammu Swaminathan"
+     ],
+     "answer": 0,
+     "explanation": "<mark class=\"key\">Rukmini Lakshmipathi</mark> joined the Vedaranyam march (April 1930) and was jailed. She later became the first woman minister of Madras Presidency (1946).<div class=\"pts\"><b>📚 Also know</b><ul><li>Vedaranyam march: from Tiruchirappalli to Vedaranyam, led by Rajaji.</li><li>Dandi march (Gandhi): 12 March – 6 April 1930.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Name the mother of the Marudhu brothers (Marudhu Pandiyars).",
+     "options": [
+      "Velachi",
+      "Shanmuga Kaniyammal",
+      "Muthammal",
+      "Ponnathal"
+     ],
+     "answer": 3,
+     "explanation": "The Marudhu brothers' parents were Mookiah Palaniappan (Udaiyar Servai) and <mark class=\"key\">Ponnathal</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Periya Marudhu and Chinna Marudhu served Velu Nachiyar of Sivaganga.</li><li>They issued the Tiruchirappalli Proclamation (1801) and were hanged at Tiruppattur (24 October 1801).</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Which scholar praised the Thirukkural, saying that there hardly exists in the literature of the world a collection of maxims with so much lofty wisdom?",
+     "options": [
+      "Caldwell",
+      "G.U. Pope",
+      "Albert Schweitzer",
+      "Veeramamunivar"
+     ],
+     "answer": 2,
+     "explanation": "<mark class=\"key\">Albert Schweitzer</mark> wrote this in 'Indian Thought and Its Development'.<div class=\"pts\"><b>📚 Also know</b><ul><li>G.U. Pope translated the Kural into English (1886) · Veeramamunivar (Beschi) into Latin.</li><li>Caldwell — 'A Comparative Grammar of the Dravidian Languages' (1856).</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "According to Valluvar, which one weapon destroys the arrogance of enemies?",
+     "options": [
+      "Wealth",
+      "Epidemics",
+      "Destructive foes",
+      "Poverty"
+     ],
+     "answer": 0,
+     "explanation": "Kural 759: 'Seyga porulai serunar serukkarukkum ehkadhanir kooriyadhu il' — earn <mark class=\"key\">wealth</mark>; there is no sharper weapon to cut down the pride of foes.<div class=\"pts\"><b>📚 Also know</b><ul><li>This kural is in Porutpal (adhikaram 'Porul seyalvagai').</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "According to Thiruvalluvar, what gives more pain than poverty?",
+     "options": [
+      "Poverty",
+      "Disease",
+      "Jealousy",
+      "Enmity"
+     ],
+     "answer": 0,
+     "explanation": "Kural 1041: 'Inmaiyin innadhadhu yaadhenin inmaiyin inmaiye innadhadhu' — the only thing more painful than poverty is <mark class=\"key\">poverty itself</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Adhikaram: 'Nalkuravu' (poverty) in Porutpal.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Name the Nayanmar who treated God as his friend.",
+     "options": [
+      "Sambandar",
+      "Sundarar",
+      "Appar",
+      "Manickavasagar"
+     ],
+     "answer": 1,
+     "explanation": "<mark class=\"key\">Sundarar</mark> was called 'Thambiran Thozhar' (friend of God) — Siva even went as his messenger to Paravai Nachiyar.<div class=\"pts\"><b>📚 Also know</b><ul><li>Sambandar — child (son) path (satputra marga) · Appar — servant path (dasa marga) · Manickavasagar — Thiruvasagam (not one of the 63 Nayanmars).</li><li>Sundarar's Thiruthondar Thogai lists the 63 Nayanmars.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Who first made the world aware that Tamil Nadu has Old Stone Age (Palaeolithic) sites, by finding a hand-axe at Pallavaram?",
+     "options": [
+      "Kasal",
+      "Robert Bruce Foote",
+      "Brix",
+      "Sir Mortimer Wheeler"
+     ],
+     "answer": 1,
+     "explanation": "Geologist <mark class=\"key\">Robert Bruce Foote</mark> found a hand-axe at Pallavaram (near Chennai) in 1863 — the first Palaeolithic tool found in India. He is called the father of Indian prehistory.<div class=\"pts\"><b>📚 Also know</b><ul><li>Attirampakkam (Tiruvallur) is a famous Old Stone Age site.</li><li>Mortimer Wheeler excavated Arikamedu (1945).</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Assertion [A]: George L. Hart supported classical status for Tamil with a report to the Central Government.<br>Reason [R]: He did so at the request of former Chief Minister J. Jayalalithaa.",
+     "options": [
+      "Both [A] and [R] are false",
+      "[A] is false, [R] is true",
+      "[A] is true, [R] is false",
+      "Both [A] and [R] are true"
+     ],
+     "answer": 2,
+     "explanation": "Prof. George Hart (University of California, Berkeley) wrote in support of Tamil's classical status (2000); it was not at Jayalalithaa's request. <mark class=\"key\">[A] true, [R] false</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil was declared India's first classical language in 2004.</li><li>Central Institute of Classical Tamil — Chennai.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "John Rathinam and ______ started an organisation called Dravida Kazhagam and a magazine called 'Dravida Pandian' in 1885.",
+     "options": [
+      "Ramalinga Swamigal",
+      "Baba Dayal Das",
+      "Pandithar Iyothee Thassar",
+      "Baba Ram Singh"
+     ],
+     "answer": 2,
+     "explanation": "<mark class=\"key\">Iyothee Thassar</mark> worked with Rev. John Rathinam; he later started the weekly 'Oru Paisa Tamizhan' (1907) and the Sakya Buddhist Society.<div class=\"pts\"><b>📚 Also know</b><ul><li>He called the oppressed people 'Adi Tamilar' / casteless Dravidians.</li><li>Iyothee Thassar was a Siddha physician.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Which of the following are INCORRECTLY paired?<br>(I) Kudi Arasu — Justice Party<br>(II) Dravidan — Self-Respect Movement<br>(III) Arivukkadal — Pure Tamil Movement<br>(IV) Commonweal — Home Rule Movement",
+     "options": [
+      "(I) and (IV) only",
+      "(II) and (IV) only",
+      "(I) and (II) only",
+      "(III) and (IV) only"
+     ],
+     "answer": 2,
+     "explanation": "Kudi Arasu (1925) was Periyar's Self-Respect paper and Dravidan was the Justice Party's Tamil paper — swapped. <mark class=\"key\">(I) and (II)</mark> are wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>Justice Party papers: Justice (English), Dravidan (Tamil), Andhra Prakasika (Telugu).</li><li>Commonweal and New India — Annie Besant.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Match the products with their Geographical Indication (GI) places:<br>(a) Turmeric  (b) Veena  (c) Hill garlic  (d) Kandangi saree<br>1. Thanjavur  2. Erode  3. Karaikudi  4. Kodaikanal",
+     "options": [
+      "(a)1 (b)2 (c)3 (d)4",
+      "(a)4 (b)3 (c)2 (d)1",
+      "(a)2 (b)1 (c)4 (d)3",
+      "(a)2 (b)4 (c)3 (d)1"
+     ],
+     "answer": 2,
+     "explanation": "Erode Manjal (turmeric) · Thanjavur Veena · Kodaikanal Malai Poondu (hill garlic) · Karaikudi Kandangi saree.<br>Answer: <mark class=\"key\">(a)2 (b)1 (c)4 (d)3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Nadu has the highest number of GI tags among Indian States.</li><li>Other TN GI products: Kancheepuram silk, Madurai malli, Palani panchamirtham, Srivilliputhur palkova, Thanjavur painting, Kovilpatti kadalai mittai.</li><li>The GI Registry is in Chennai (GI Act 1999, in force from 2003); the first GI tag in India was Darjeeling tea.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The first Tamil newspaper to publish political cartoons was",
+     "options": [
+      "Young India",
+      "India",
+      "Navasakthi",
+      "Swadesamitran"
+     ],
+     "answer": 1,
+     "explanation": "Mahakavi Subramania Bharathi's weekly <mark class=\"key\">India</mark> (started 1906) was the first Tamil paper to carry political cartoons.<div class=\"pts\"><b>📚 Also know</b><ul><li>Bharathi also worked with Swadesamitran (started by G. Subramania Iyer, 1882) and edited 'Chakravartini' for women.</li><li>Navasakthi was edited by Thiru. Vi. Kalyanasundaranar · Young India was Gandhi's English weekly.</li></ul></div>"
+    },
     {
      "type": "mcq",
      "marks": 1.5,
@@ -256,162 +412,6 @@
      ],
      "answer": 2,
      "explanation": "These famous lines — 'those who give food give life' — are from <mark class=\"key\">Manimekalai</mark> by Seethalai Sathanar. Manimekalai fed the hungry with the magic bowl Amudha Surabhi.<div class=\"pts\"><b>📚 Also know</b><ul><li>Five great epics (Aimperumkappiyangal): Silappathikaram, Manimekalai, Seevaga Chinthamani, Valayapathi, Kundalakesi.</li><li>Silappathikaram (Ilango Adigal) and Manimekalai are called the 'twin epics'.</li><li>Manimekalai is a Buddhist epic; Seevaga Chinthamani (Thiruthakka Thevar) is a Jain epic.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "'Karpooram naarumo kamalappoo naarumo<br>Thiruppavalach chevvaaidhaan thiththirukkumo'<br>Who sang these lines?",
-     "options": [
-      "Nammazhwar",
-      "Madhurakavi Azhwar",
-      "Thiruppan Azhwar",
-      "Andal"
-     ],
-     "answer": 3,
-     "explanation": "These lines are from Nachiyar Thirumozhi by <mark class=\"key\">Andal</mark>, the only woman among the twelve Azhwars. She asks the conch (Panchajanya) whether the lips of Lord Krishna smell of camphor or lotus.<div class=\"pts\"><b>📚 Also know</b><ul><li>Andal also sang the Thiruppavai (30 verses), sung in the month of Margazhi.</li><li>The 4000 hymns of the Azhwars were compiled by Nathamuni as the Nalayira Divya Prabandham.</li><li>Nammazhwar wrote Thiruvaimozhi; Madhurakavi Azhwar sang only about Nammazhwar.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Which resolution was passed at an emergency meeting of the Tamil Nadu Legislative Assembly on 23 January 1968?",
-     "options": [
-      "Prohibition (alcohol) policy",
-      "Policy of State autonomy",
-      "Two-language (bilingual) policy",
-      "Collective economic policy"
-     ],
-     "answer": 2,
-     "explanation": "Under Chief Minister C.N. Annadurai, the Assembly passed the resolution adopting the <mark class=\"key\">two-language policy</mark> — Tamil and English — and rejecting compulsory Hindi.<div class=\"pts\"><b>📚 Also know</b><ul><li>The anti-Hindi agitation of 1965 was a turning point in Tamil Nadu politics.</li><li>Anna also renamed Madras State as 'Tamil Nadu' (resolution 1967, effective 14 January 1969) and gave legal validity to self-respect marriages (1967).</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Which of the following are achievements of the Justice Party?<br>(i) Women were allowed to contest elections.<br>(ii) The Madras Hindu Religious Endowments Act was passed (1925–26).<br>(iii) Farmers' Loan Relief Act.",
-     "options": [
-      "(i) only",
-      "(i) and (ii) only",
-      "(i) and (iii) only",
-      "(ii) and (iii) only"
-     ],
-     "answer": 1,
-     "explanation": "The Justice Party government gave women the right to vote and contest (1921) and passed the Hindu Religious Endowments Act to control temple administration: <mark class=\"key\">(i) and (ii)</mark>. The Agriculturists' Debt Relief Act came later (1938, under Rajaji).<div class=\"pts\"><b>📚 Also know</b><ul><li>Justice Party (South Indian Liberal Federation) was founded in 1916 by Dr. T.M. Nair, P. Theagaraya Chetty and C. Natesa Mudaliar.</li><li>First Communal G.O. for reservation: 1921 (implemented 1922) · Staff Selection Board 1924 (later Madras Public Service Commission, 1929).</li><li>Dr. Muthulakshmi Reddy became the first woman legislator in India (1926).</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Arrange the route of the Salt March led by Rajaji in Tamil Nadu:<br>(a) Trichy  (b) Thiruthuraipoondi  (c) Kumbakonam  (d) Thanjavur",
-     "options": [
-      "(a), (c), (d), (b)",
-      "(a), (c), (b), (d)",
-      "(a), (d), (c), (b)",
-      "(a), (b), (c), (d)"
-     ],
-     "answer": 2,
-     "explanation": "Rajaji began the march from Tiruchirappalli on 13 April 1930, passed through Thanjavur and Kumbakonam, then Thiruthuraipoondi, and broke the salt law at Vedaranyam on 30 April 1930: <mark class=\"key\">(a), (d), (c), (b)</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>The marchers sang 'Kathiyindri ratthamindri yuddhamondru varuguthu' written by Namakkal Kavignar Ramalingam.</li><li>Gandhi's Dandi March: 12 March – 6 April 1930.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "'Udaimaiyul inmai virundhombal ombaa<br>Madamai madavaarkan undu'<br>Choose the correct meaning of this Kural.",
-     "options": [
-      "Poverty amidst wealth is the nature of hospitality among women",
-      "Poverty amidst wealth is the folly of the senseless who refuse hospitality",
-      "Women who are inhospitable live in poverty even with wealth",
-      "Women have faults but entertain guests even in poverty"
-     ],
-     "answer": 1,
-     "explanation": "Kural 89 (adhikaram Virundhombal): to be poor in the midst of wealth is the folly of fools who do not welcome guests. So the meaning is <mark class=\"key\">poverty amidst wealth belongs to the senseless who are inhospitable</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>'Madavar' here means foolish people, not women — a common trap.</li><li>Virundhombal (hospitality) is the 9th adhikaram of Arathuppal.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "In which work do these lines on the uncertainty of life appear?<br>'Thirai idu manalinum palare urai sela<br>Malarthalai ulagam aandu kazhindhore'",
-     "options": [
-      "Maduraikanchi",
-      "Nedunalvaadai",
-      "Kurinjipattu",
-      "Mullaipattu"
-     ],
-     "answer": 0,
-     "explanation": "These lines are from <mark class=\"key\">Maduraikanchi</mark> by Mangudi Maruthanar. It advises the Pandya king Nedunchezhiyan that kings more numerous than the sand grains washed by waves have ruled and passed away.<div class=\"pts\"><b>📚 Also know</b><ul><li>Maduraikanchi is the longest of the Pathuppattu (782 lines) and describes Madurai city and its two markets (Allangadi and Nalangadi).</li><li>Nedunalvaadai — Nakkirar · Kurinjipattu — Kapilar · Mullaipattu — Napputhanar.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Which of the following copper plates is NOT associated with the Pallavas of Simhavishnu's line?",
-     "options": [
-      "Velurpalayam plates",
-      "Kasakudi plates",
-      "Kanchanur plates",
-      "Chinnamanur plates"
-     ],
-     "answer": 3,
-     "explanation": "The <mark class=\"key\">Chinnamanur plates</mark> belong to the Pandyas; they give the genealogy of the later Pandya kings.<div class=\"pts\"><b>📚 Also know</b><ul><li>Kasakudi plates (Nandivarman II) and Velurpalayam plates (Nandivarman III) are Pallava records giving their genealogy.</li><li>Simhavishnu (c. 575 CE) founded the later Pallava line; his son Mahendravarman I started rock-cut temples.</li><li>Velvikudi plates are also a Pandya record.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Match the events with their years:<br>(a) Neill Statue Satyagraha  (b) Purna Swaraj Day  (c) Boycott of the Duke of Connaught  (d) Setback of the Justice Party in elections<br>1. 1921  2. 1926  3. 1927  4. 1930",
-     "options": [
-      "(a)2 (b)1 (c)4 (d)3",
-      "(a)3 (b)4 (c)2 (d)1",
-      "(a)3 (b)4 (c)1 (d)2",
-      "(a)4 (b)1 (c)2 (d)3"
-     ],
-     "answer": 2,
-     "explanation": "Neill Statue Satyagraha, Madras — 1927 · Purna Swaraj Day celebrated — 26 January 1930 · Duke of Connaught's visit boycotted — 1921 · Justice Party lost to the Swarajists — 1926.<br>Answer: <mark class=\"key\">(a)3 (b)4 (c)1 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>The Neill statue was finally moved to the Madras Museum in 1937 under Rajaji's ministry.</li><li>In 1926 the Swarajists won, but P. Subbarayan formed an independent ministry.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Which was the first political organisation established in the Madras Presidency?",
-     "options": [
-      "Madras Native Association",
-      "Madras Mahajana Sabha",
-      "Home Rule League",
-      "South Indian People's Association"
-     ],
-     "answer": 0,
-     "explanation": "The <mark class=\"key\">Madras Native Association</mark> was founded in 1852 by Gajula Lakshminarasu Chetty and others — the first political body in the Presidency.<div class=\"pts\"><b>📚 Also know</b><ul><li>Madras Mahajana Sabha: 1884 (M. Viraraghavachari, G. Subramania Iyer, P. Ananda Charlu).</li><li>The Hindu newspaper was started in 1878 · INC's 3rd session was held in Madras (1887).</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "According to Valluvar, which is the ornament of a country?",
-     "options": [
-      "Wealth",
-      "Epidemics",
-      "Starvation",
-      "Destructive foes"
-     ],
-     "answer": 0,
-     "explanation": "Kural 738 says the five ornaments of a country are freedom from disease, <mark class=\"key\">wealth</mark>, rich harvest, happiness and security. The other options are things a good country must be free from.<div class=\"pts\"><b>📚 Also know</b><ul><li>This Kural is in the adhikaram 'Naadu' (Porutpal).</li><li>Porutpal deals with the State, the king, ministers, the army and friendship.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "According to Valluvar, the coming of great wealth is compared to",
-     "options": [
-      "A crowd gathering at a drama stage",
-      "Students in a class",
-      "Teachers in a hall",
-      "Scholars in an assembly"
-     ],
-     "answer": 0,
-     "explanation": "Kural 332: 'Koothaattu avaikkuzhaam atre perunjelvam' — great wealth comes like a crowd gathering at a <mark class=\"key\">drama (koothu) stage</mark> and goes away like the crowd leaving when the play ends.<div class=\"pts\"><b>📚 Also know</b><ul><li>This is in the adhikaram 'Nilaiyaamai' (impermanence).</li><li>Valluvar repeatedly teaches that wealth, youth and life are not permanent.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Identify the Tamil poet who wrote 'Bharatha Sakthi Kaaviyam'.",
-     "options": [
-      "Mahakavi Bharathiyar",
-      "Somasundara Bharathiyar",
-      "Suddhananda Bharathiyar",
-      "Bharathidasan"
-     ],
-     "answer": 2,
-     "explanation": "<mark class=\"key\">Kavi Yogi Suddhananda Bharathiyar</mark> wrote the great epic 'Bharatha Sakthi Maha Kaaviyam' (about 50,000 lines). He was the first to receive the Tamil Nadu Government's Raja Rajan award for it.<div class=\"pts\"><b>📚 Also know</b><ul><li>Somasundara Bharathiyar — Tamil scholar from Ettayapuram, fought against Hindi imposition.</li><li>Bharathidasan (Kanaka Subburathinam) — 'Puratchi Kavignar' · Sahitya Akademi for 'Pisirandhaiyar'.</li></ul></div>"
     }
    ]
   }

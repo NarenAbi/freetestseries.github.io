@@ -21,138 +21,190 @@
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "Find the single discount equivalent to two successive discounts of 25% and 20% on an article.",
+     "text": "60 workers can spin a bale of cotton in 7 days. In how many days will 42 workers spin it?",
      "options": [
-      "30%",
-      "50%",
-      "40%",
-      "20%"
-     ],
-     "answer": 2,
-     "explanation": "Take the price as ₹100. After 25% off → ₹75. After 20% off on ₹75 → ₹60.<br>Total discount = 100 − 60 = <mark class=\"key\">40%</mark><br>Shortcut: single discount = a + b − ab/100 = 25 + 20 − 500/100 = 40%.<div class=\"pts\"><b>📚 Also know</b><ul><li>Successive discounts are never simply added (25 + 20 = 45 is the trap).</li><li>The same formula a + b + ab/100 works for successive increases.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Two dice, each with face values 2, 2, 3, 4, 5, 6, are rolled. In how many cases are the two face values relatively prime (co-prime) to each other?",
-     "options": [
+      "10",
       "12",
-      "16",
       "20",
-      "24"
-     ],
-     "answer": 1,
-     "explanation": "There are 6 × 6 = 36 cases. Two numbers are co-prime when their HCF is 1.<br>Count for each face of the first die: 2 → (3, 5) = 2 · 2 → 2 · 3 → (2, 2, 4, 5) = 4 · 4 → (3, 5) = 2 · 5 → (2, 2, 3, 4, 6) = 5 · 6 → (5) = 1.<br>Total = 2 + 2 + 4 + 2 + 5 + 1 = <mark class=\"key\">16</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Co-prime numbers have no common factor other than 1 (e.g. 8 and 15). They need not be prime themselves.</li><li>Any two consecutive numbers are always co-prime.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The total surface area of a cone of slant height 25 cm is 704 cm². Find its radius. (π = 22/7)",
-     "options": [
-      "7 cm",
-      "25 cm",
-      "32 cm",
-      "−32 cm"
+      "8"
      ],
      "answer": 0,
-     "explanation": "Total surface area of a cone = πr(l + r).<br>22/7 × r × (25 + r) = 704 → r(25 + r) = 224 → r<sup>2</sup> + 25r − 224 = 0 → (r + 32)(r − 7) = 0.<br>Radius cannot be negative, so r = <mark class=\"key\">7 cm</mark><br><span class=\"tip\">💡 Tip: Try the options — 7 × (25 + 7) = 7 × 32 = 224 ✓.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Cone: CSA = πrl · TSA = πr(l + r) · l = √(r<sup>2</sup> + h<sup>2</sup>).</li></ul></div>"
+     "explanation": "More workers → fewer days. This is inverse proportion, so men × days stays the same.<br>60 × 7 = 42 × D → D = 420 / 42 = <mark class=\"key\">10 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Work rule: M<sub>1</sub>D<sub>1</sub> = M<sub>2</sub>D<sub>2</sub> (add hours H and work W if given: M<sub>1</sub>D<sub>1</sub>H<sub>1</sub>/W<sub>1</sub> = M<sub>2</sub>D<sub>2</sub>H<sub>2</sub>/W<sub>2</sub>).</li><li>Direct proportion: both increase together (more work, more days). Inverse: one up, other down.</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "Two identical cubes of side 5 cm are joined end to end. Find the total surface area of the resulting cuboid.",
+     "text": "What is the smallest 5-digit number that is exactly divisible by 156 and 124?",
      "options": [
-      "225 cm²",
-      "150 cm²",
-      "250 cm²",
-      "200 cm²"
+      "10208",
+      "14308",
+      "14108",
+      "14508"
      ],
-     "answer": 2,
-     "explanation": "The new cuboid is 10 cm × 5 cm × 5 cm.<br>TSA = 2(lb + bh + hl) = 2(50 + 25 + 50) = <mark class=\"key\">250 cm²</mark><br>Check: two cubes have 2 × 6 × 25 = 300 cm²; joining hides 2 faces (50 cm²) → 250 cm² ✓.<div class=\"pts\"><b>📚 Also know</b><ul><li>Cuboid: volume lbh, TSA 2(lb + bh + hl), diagonal √(l<sup>2</sup> + b<sup>2</sup> + h<sup>2</sup>).</li></ul></div>"
+     "answer": 3,
+     "explanation": "A number divisible by both must be a multiple of their LCM.<br>156 = 2<sup>2</sup> × 3 × 13 and 124 = 2<sup>2</sup> × 31 → LCM = 4 × 3 × 13 × 31 = 4836.<br>Multiples: 4836, 9672 (4 digits), 14508 (5 digits) → <mark class=\"key\">14508</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>LCM = product of the highest powers of all prime factors. HCF = product of the lowest powers of common factors.</li><li>For two numbers: HCF × LCM = product of the numbers.</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "For which pair of numbers is the product of the pair equal to their LCM?",
+     "text": "Find the smallest number which, when divided by 254 and 508, leaves the remainder 4 in each case.",
      "options": [
-      "32, 162",
-      "32, 81",
-      "40, 405",
-      "111, 39"
-     ],
-     "answer": 1,
-     "explanation": "Product = HCF × LCM. So product = LCM only when HCF = 1 (co-prime numbers).<br>32 = 2<sup>5</sup> and 81 = 3<sup>4</sup> have no common factor → <mark class=\"key\">32, 81</mark><br>The others share factors: 32 &amp; 162 (2), 40 &amp; 405 (5), 111 &amp; 39 (3).<div class=\"pts\"><b>📚 Also know</b><ul><li>For any two numbers: a × b = HCF × LCM.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Find the ratio of the areas of the incircle and the circumcircle of a square.",
-     "options": [
-      "2 : 1",
-      "4 : 1",
-      "1 : 2",
-      "1 : 4"
-     ],
-     "answer": 2,
-     "explanation": "For a square of side a: incircle radius = a/2 · circumcircle radius = half the diagonal = a/√2.<br>Areas: π(a/2)<sup>2</sup> : π(a/√2)<sup>2</sup> = a<sup>2</sup>/4 : a<sup>2</sup>/2 = <mark class=\"key\">1 : 2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Diagonal of a square = a√2 · area = a<sup>2</sup> = (diagonal)<sup>2</sup>/2.</li><li>Area ratio = square of the radius ratio.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "If x<sup>2</sup> + 4y<sup>2</sup> = 4xy, then x : y is",
-     "options": [
-      "1 : 2",
-      "2 : 1",
-      "1 : 4",
-      "4 : 1"
-     ],
-     "answer": 1,
-     "explanation": "Bring everything to one side: x<sup>2</sup> − 4xy + 4y<sup>2</sup> = 0 → (x − 2y)<sup>2</sup> = 0 → x = 2y.<br>So x : y = <mark class=\"key\">2 : 1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>(a − b)<sup>2</sup> = a<sup>2</sup> − 2ab + b<sup>2</sup> · (a + b)<sup>2</sup> = a<sup>2</sup> + 2ab + b<sup>2</sup> · a<sup>2</sup> − b<sup>2</sup> = (a + b)(a − b).</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "In an A.P., the 4th and 7th terms are 3a + 2d and 4a + 4d respectively. What is the 19th term?",
-     "options": [
-      "8a + 12d",
-      "7a + 12d",
-      "8a + 13d",
-      "7a + 13d"
+      "512",
+      "762",
+      "1024",
+      "1524"
      ],
      "answer": 0,
-     "explanation": "Let the common difference be D. From the 4th to the 7th term we add 3D:<br>3D = (4a + 4d) − (3a + 2d) = a + 2d.<br>19th term = 7th term + 12D = (4a + 4d) + 4(a + 2d) = <mark class=\"key\">8a + 12d</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A.P.: t<sub>n</sub> = first term + (n − 1) × common difference · t<sub>m</sub> − t<sub>n</sub> = (m − n) × common difference.</li><li>Sum of n terms S<sub>n</sub> = n/2 [2a + (n − 1)d].</li></ul></div>"
+     "explanation": "Smallest number divisible by both = LCM(254, 508). Since 508 = 2 × 254, LCM = 508.<br>Add the remainder: 508 + 4 = <mark class=\"key\">512</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Same remainder r in each case' → answer = LCM + r.</li><li>'Remainders differ but (divisor − remainder) is the same k' → answer = LCM − k.</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "A is twice as fast as B, and A is thrice as fast as C. If A and B together can do a work in 10 days, how many days will C alone take?",
+     "text": "Kuralmathi bought a raincoat and saved ₹25 because of a discount of 20%. What was the original price of the raincoat?",
      "options": [
-      "20",
-      "30",
-      "60",
-      "45"
+      "₹120",
+      "₹125",
+      "₹80",
+      "₹75"
      ],
-     "answer": 3,
-     "explanation": "Give speeds that fit both conditions: A = 6 units/day, B = 3, C = 2.<br>A + B = 9 units/day × 10 days → total work = 90 units.<br>C alone = 90 ÷ 2 = <mark class=\"key\">45 days</mark><br><span class=\"tip\">💡 Tip: Choosing the total work as an LCM ('units' method) avoids fractions.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>If A is n times as fast as B, A takes 1/n of B's time for the same work.</li><li>Together: 1/T = 1/a + 1/b, so T = ab/(a + b).</li></ul></div>"
+     "answer": 1,
+     "explanation": "The saving is the discount. 20% of the marked price = ₹25.<br>Marked price = 25 × 100 / 20 = <mark class=\"key\">₹125</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Discount is always calculated on the marked (list) price.</li><li>Selling price = marked price × (100 − discount%)/100 → here she paid ₹100.</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "Find the compound interest on ₹12,000 at 8% per annum for 2¼ years, interest compounded yearly.",
+     "text": "Find two consecutive odd numbers whose sum is 200.",
      "options": [
-      "₹2,261.74",
-      "₹2,266.74",
-      "₹2,271.74",
-      "₹2,276.74"
+      "91, 109",
+      "97, 103",
+      "99, 101",
+      "95, 105"
      ],
-     "answer": 3,
-     "explanation": "For 2 full years: 12000 × 1.08 × 1.08 = ₹13,996.80.<br>For the extra ¼ year, use simple interest at 8/4 = 2%: 13996.80 × 1.02 = ₹14,276.74.<br>CI = 14276.74 − 12000 = <mark class=\"key\">₹2,276.74</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For fractional years: A = P(1 + R/100)<sup>n</sup> × (1 + (f × R)/100), where f is the fraction of the year.</li></ul></div>"
+     "answer": 2,
+     "explanation": "Let the numbers be x and x + 2. x + x + 2 = 200 → 2x = 198 → x = 99.<br>The numbers are <mark class=\"key\">99 and 101</mark><br><span class=\"tip\">💡 Tip: Two consecutive odd numbers sit on either side of half the sum: 200 ÷ 2 = 100 → 99 and 101.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Consecutive numbers differ by 1; consecutive odd or even numbers differ by 2.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "12 farmers can plough a field in 49 days. By how many days will the work be reduced if 21 farmers plough the same field?",
+     "options": [
+      "28 days",
+      "21 days",
+      "20 days",
+      "27 days"
+     ],
+     "answer": 1,
+     "explanation": "Farmers × days is constant: 12 × 49 = 21 × D → D = 588 / 21 = 28 days.<br>Days reduced = 49 − 28 = <mark class=\"key\">21 days</mark><br><span class=\"tip\">💡 Tip: Read the question twice — it asks how many days are REDUCED, not the new number of days (28 is a trap option).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Inverse proportion: M<sub>1</sub>D<sub>1</sub> = M<sub>2</sub>D<sub>2</sub>.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "A satellite is placed in its orbit in 7 hours 16 minutes 20 seconds. Express this time in seconds.",
+     "options": [
+      "26180 seconds",
+      "26080 seconds",
+      "25180 seconds",
+      "25080 seconds"
+     ],
+     "answer": 0,
+     "explanation": "7 hours = 7 × 3600 = 25200 s · 16 minutes = 16 × 60 = 960 s · plus 20 s.<br>25200 + 960 + 20 = <mark class=\"key\">26180 seconds</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1 hour = 60 minutes = 3600 seconds · 1 day = 86,400 seconds.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The population of a town is increasing at the rate of 6% per annum. It was 2,38,765 in the year 2018. Find the population in the year 2016.",
+     "options": [
+      "2,12,000",
+      "2,12,500",
+      "2,13,000",
+      "2,13,500"
+     ],
+     "answer": 1,
+     "explanation": "Going back 2 years, divide by (1.06)<sup>2</sup> = 1.1236.<br>P = 238765 / 1.1236 = <mark class=\"key\">2,12,500</mark><br>Quick check: 212500 × 1.06 = 225250 → × 1.06 = 238765 ✓.<div class=\"pts\"><b>📚 Also know</b><ul><li>Growth: P<sub>n</sub> = P(1 + r/100)<sup>n</sup> · Earlier population: P = P<sub>n</sub> / (1 + r/100)<sup>n</sup>.</li><li>Depreciation (value falling): P<sub>n</sub> = P(1 − r/100)<sup>n</sup>.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Principal = ₹4,000, rate = 5% per annum, time = 1 year, interest compounded half-yearly. Find the compound interest.",
+     "options": [
+      "₹202.50",
+      "₹202.00",
+      "₹100.50",
+      "₹100.00"
+     ],
+     "answer": 0,
+     "explanation": "Half-yearly: rate becomes 5/2 = 2.5% per half-year, and 1 year = 2 half-years.<br>A = 4000 × (1.025)<sup>2</sup> = 4000 × 1.050625 = 4202.50 → CI = <mark class=\"key\">₹202.50</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Half-yearly: R/2 and 2n · Quarterly: R/4 and 4n.</li><li>Simple interest here would be ₹200; compounding adds the 'interest on interest' of ₹2.50.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Find the ratio of the volume of a cube to the volume of a sphere that exactly fits inside the cube.",
+     "options": [
+      "π : 6",
+      "6 : π",
+      "π : 12",
+      "12 : π"
+     ],
+     "answer": 1,
+     "explanation": "If the cube has side a, the sphere that fits inside has diameter a, so radius a/2.<br>Cube = a<sup>3</sup> · Sphere = 4/3 π (a/2)<sup>3</sup> = πa<sup>3</sup>/6.<br>Ratio = a<sup>3</sup> : πa<sup>3</sup>/6 = <mark class=\"key\">6 : π</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Sphere: volume 4/3 πr<sup>3</sup>, surface area 4πr<sup>2</sup> · Hemisphere: volume 2/3 πr<sup>3</sup>, total surface 3πr<sup>2</sup>.</li><li>Cube: volume a<sup>3</sup>, total surface 6a<sup>2</sup>, diagonal a√3.</li></ul></div>"
     }
    ]
   },
   {
    "name": "🧩 Reasoning",
    "questions": [
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "When all the digits of each number are arranged in descending order, which number becomes the highest?<br>1089, 8769, 9159, 9249",
+     "options": [
+      "1089",
+      "8769",
+      "9159",
+      "9249"
+     ],
+     "answer": 2,
+     "explanation": "Rearrange the digits from largest to smallest:<br>1089 → 9810 · 8769 → 9876 · 9159 → 9951 · 9249 → 9942.<br>The highest is 9951, which came from <mark class=\"key\">9159</mark><br><span class=\"tip\">💡 Tip: Compare digit by digit from the left — 99… beats 98….</span><div class=\"pts\"><b>📚 Also know</b><ul><li>The largest number from given digits: arrange them in descending order; the smallest: ascending order (but a 0 cannot come first).</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Find the missing number: 3 + 7 = 17, 5 + 8 = 37, 6 + 7 = ?",
+     "options": [
+      "41",
+      "39",
+      "40",
+      "38"
+     ],
+     "answer": 0,
+     "explanation": "Rule: (product) − (difference): 3 × 7 − 4 = 17 · 5 × 8 − 3 = 37 · 6 × 7 − 1 = <mark class=\"key\">41</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>In such puzzles '+' is only a symbol — test product, sum of squares and difference.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Fill the blank in the series: A17, D10, G14, ___, M11",
+     "options": [
+      "J7",
+      "K4",
+      "J4",
+      "K7"
+     ],
+     "answer": 0,
+     "explanation": "Letters jump by 3: A, D, G, J, M. Numbers go −7, +4, −7, +4: 17, 10, 14, 7, 11.<br>Answer: <mark class=\"key\">J7</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Solve letters and numbers as two separate series.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Seeing a boy, Kannan said, 'He is the son of my father's only son.' Who is Kannan to the boy?",
+     "options": [
+      "Son",
+      "Grandson",
+      "Grandfather",
+      "Father"
+     ],
+     "answer": 3,
+     "explanation": "'My father's only son' is Kannan himself. So the boy is Kannan's son → Kannan is his <mark class=\"key\">father</mark>.<br><span class=\"tip\">💡 Tip: Start from the end of the sentence and replace each phrase by a person.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>'My father's only son' = me (if I am male) · 'my mother's only daughter' = me (if I am female).</li></ul></div>"
+    },
     {
      "type": "mcq",
      "marks": 1.5,
@@ -165,58 +217,6 @@
      ],
      "answer": 2,
      "explanation": "100 hours = 4 days (96 hours) + 4 hours. After 4 full days it is again 7 a.m.; 4 more hours → <mark class=\"key\">11:00 a.m.</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For clock-time questions, remove complete days (multiples of 24 hours) first.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Fill in the blank: 4, 5, 9, 18, 34, ?",
-     "options": [
-      "59",
-      "50",
-      "49",
-      "43"
-     ],
-     "answer": 0,
-     "explanation": "Differences: 1, 4, 9, 16 — perfect squares 1², 2², 3², 4².<br>Next difference = 5² = 25 → 34 + 25 = <mark class=\"key\">59</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>If differences don't look simple, check if they are squares, cubes, primes or a second-level series.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Pick out the odd one: CFD, GJH, VYM, JMK",
-     "options": [
-      "CFD",
-      "GJH",
-      "VYM",
-      "JMK"
-     ],
-     "answer": 2,
-     "explanation": "Pattern: +3 then −2 → C→F→D, G→J→H, J→M→K. For VYM: V→Y fits, but Y − 2 = W, not M.<br>Odd one: <mark class=\"key\">VYM</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Write letter positions (A1 … Z26) when the pattern is not obvious.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "If BANGALORE is written as 123426789, how is RANGE written?",
-     "options": [
-      "82934",
-      "82439",
-      "82349",
-      "82943"
-     ],
-     "answer": 2,
-     "explanation": "B=1, A=2, N=3, G=4, L=6, O=7, R=8, E=9.<br>R A N G E → 8 2 3 4 9 = <mark class=\"key\">82349</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>In letter-to-digit coding, write each letter with its digit once and read the new word.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "If BOOK = 43 and PEN = 35, then COPY = ?",
-     "options": [
-      "48",
-      "60",
-      "59",
-      "79"
-     ],
-     "answer": 2,
-     "explanation": "The code is the sum of letter positions: BOOK = 2 + 15 + 15 + 11 = 43 ✓, PEN = 16 + 5 + 14 = 35 ✓.<br>COPY = 3 + 15 + 16 + 25 = <mark class=\"key\">59</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Learn the positions: E-5, J-10, O-15, T-20, Y-25.</li></ul></div>"
     }
    ]
   },
@@ -287,6 +287,58 @@
      ],
      "answer": 1,
      "explanation": "Daimabad — Maharashtra (southernmost-type site; bronze chariot) · Bhagatrav — Gujarat · Ropar — Punjab (first site excavated after Independence) · Kalibangan — Rajasthan (ploughed field, fire altars).<br>Answer: <mark class=\"key\">(a)3 (b)1 (c)4 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gujarat sites: Lothal (dockyard), Dholavira (water reservoirs), Surkotada (horse bones).</li><li>Haryana: Rakhigarhi (largest Harappan site in India), Banawali.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The Theosophical Society was founded in New York by Madame H.P. Blavatsky and H.S. Olcott. Its headquarters was later shifted to",
+     "options": [
+      "Washington, America",
+      "Pune, Bombay",
+      "Adyar, Madras",
+      "Calcutta, Bengal"
+     ],
+     "answer": 2,
+     "explanation": "The headquarters moved to <mark class=\"key\">Adyar, Madras</mark> in 1882. Annie Besant later led the society (president from 1907).<div class=\"pts\"><b>📚 Also know</b><ul><li>The society was founded in 1875 and promoted universal brotherhood and study of Hindu and Buddhist texts.</li><li>Besant started the Central Hindu College at Benares (1898).</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Which statements about Krishnadevaraya are correct?<br>I. He wrote Amuktamalyada.<br>II. The Portuguese traveller Domingo Paes visited his court.<br>III. Appaji (Saluva Timmarasu) was his son.<br>IV. Krishnadevaraya was a Vaishnavite.",
+     "options": [
+      "I alone is correct",
+      "I, II and III are correct",
+      "I, II and IV are correct",
+      "All are correct"
+     ],
+     "answer": 2,
+     "explanation": "Saluva Timmarasu (Appaji) was his chief minister, not his son. <mark class=\"key\">I, II and IV</mark> are correct.<div class=\"pts\"><b>📚 Also know</b><ul><li>Krishnadevaraya (Tuluva dynasty) ruled 1509–1529 · his court had the Ashtadiggajas.</li><li>Vijayanagara was founded by Harihara and Bukka (1336).</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Name the woman who influenced the Mughal prince (later emperor) Jahandar Shah.",
+     "options": [
+      "Jahanara Begum",
+      "Lal Kunwar",
+      "Mumtaz Mahal",
+      "Zeenat Mahal"
+     ],
+     "answer": 1,
+     "explanation": "<mark class=\"key\">Lal Kunwar</mark>, a dancer, had great influence over Jahandar Shah (1712–13); his rule was called the 'rule of the lampoon (Lal Kunwar)'.<div class=\"pts\"><b>📚 Also know</b><ul><li>Jahandar Shah was killed by Farrukhsiyar with the help of the Sayyid brothers ('king makers').</li><li>Zeenat Mahal — wife of Bahadur Shah Zafar.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Which of the following are INCORRECTLY paired?<br>(1) Vivekananda — Ramakrishna Mission<br>(2) Swami Dayanand Saraswati — Theosophical Society<br>(3) H.P. Blavatsky — Arya Samaj<br>(4) Sayyid Ahmad Khan — Muhammadan Anglo-Oriental College",
+     "options": [
+      "(1) and (2)",
+      "(2) and (4)",
+      "(2) and (3)",
+      "(3) and (4)"
+     ],
+     "answer": 2,
+     "explanation": "Dayanand founded the Arya Samaj (1875) and Blavatsky the Theosophical Society — swapped. <mark class=\"key\">(2) and (3)</mark> are wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>Ramakrishna Mission: 1897 (Belur) · MAO College, Aligarh: 1875 → Aligarh Muslim University (1920).</li><li>Dayanand: 'Go back to the Vedas', 'Satyarth Prakash'.</li></ul></div>"
     },
     {
      "type": "mcq",
@@ -365,58 +417,6 @@
      ],
      "answer": 0,
      "explanation": "'The Searchlight' was an English nationalist newspaper published from <mark class=\"key\">Patna</mark> (Bihar), started in 1918.<div class=\"pts\"><b>📚 Also know</b><ul><li>Other papers: Kesari &amp; Mahratta (Tilak) · Young India &amp; Harijan (Gandhi) · Amrita Bazar Patrika (Calcutta) · The Hindu &amp; Swadesamitran (Madras) · Leader (Allahabad).</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Read the passage and answer: 'In South India, Bhimavaram in West Godavari district was the storm centre of the movement. In Kollengode, students heading a procession bared their chests to the loaded revolvers of the police. In Tamil Nadu almost all the mills, including the famous Buckingham and Carnatic Mills at Madras, struck work. The military aerodrome at Coimbatore was completely burnt down.' Which movement does this describe?",
-     "options": [
-      "Civil Disobedience Movement",
-      "Quit India Movement",
-      "Non-Cooperation Movement",
-      "Swadeshi Movement"
-     ],
-     "answer": 1,
-     "explanation": "The strikes, burning of the Sulur aerodrome near Coimbatore and open clashes with police all happened in 1942 during the <mark class=\"key\">Quit India Movement</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Quit India Resolution: 8 August 1942, Gowalia Tank, Bombay · Gandhi's call: 'Do or Die'.</li><li>It followed the failure of the Cripps Mission (March 1942).</li><li>Leaders like Aruna Asaf Ali, Jayaprakash Narayan and Usha Mehta (secret Congress Radio) became famous during this movement.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Which of the statements about Khan Abdul Ghaffar Khan are true?<br>1. He was a Pashtun leader.<br>2. He was known as Badshah Khan.<br>3. He was popularly known as the Frontier Gandhi.<br>4. He founded the Khudai Khidmatgars.",
-     "options": [
-      "1 and 2 are correct",
-      "4 and 1 are correct",
-      "3 and 2 are correct",
-      "1, 2, 3 and 4 are correct"
-     ],
-     "answer": 3,
-     "explanation": "All four statements are true: <mark class=\"key\">1, 2, 3 and 4</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Khudai Khidmatgars ('Servants of God') — also called the Red Shirts — was a non-violent movement founded in 1929 in the North-West Frontier Province.</li><li>He received the Bharat Ratna in 1987 — the first non-Indian citizen to get it.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Which statement about Lothal, the Indus city, is INCORRECT?<br>1. It is found at the Gulf of Cambay.<br>2. It has a dockyard 216 metres wide and 37 metres long.<br>3. The dockyard was connected with the Bhogava river.<br>4. It was a port city where foreign trade was carried on.",
-     "options": [
-      "1 only",
-      "2 only",
-      "3 only",
-      "4 only"
-     ],
-     "answer": 1,
-     "explanation": "The Lothal dock is about 214–219 m LONG and about 37 m WIDE — statement 2 swaps length and width. So the incorrect one is <mark class=\"key\">2 only</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Lothal is in Gujarat and was excavated by S.R. Rao; it is the oldest known dockyard in the world.</li><li>Other finds at Lothal: bead-making factory, ivory scale, Persian Gulf seal.</li><li>Dholavira (Gujarat) is a UNESCO World Heritage Site (2021) — famous for water reservoirs.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Match the festivals with their religions:<br>(a) Khordad Sal  (b) Gurpurab  (c) Vesak Day  (d) Naw Ruz<br>1. Sikh  2. Parsi  3. Baha'i  4. Tibetan (Buddhist)",
-     "options": [
-      "(a)3 (b)4 (c)1 (d)2",
-      "(a)2 (b)1 (c)4 (d)3",
-      "(a)2 (b)4 (c)1 (d)3",
-      "(a)1 (b)4 (c)3 (d)2"
-     ],
-     "answer": 1,
-     "explanation": "Khordad Sal — birthday of Zoroaster (Parsi) · Gurpurab — birth anniversaries of the Sikh Gurus · Vesak — Buddha's birth, enlightenment and death (Buddhist/Tibetan) · Naw Ruz — Baha'i new year.<br>So: <mark class=\"key\">(a)2 (b)1 (c)4 (d)3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Losar is the Tibetan New Year · Navroz is also the Parsi New Year.</li><li>The Baha'i Lotus Temple is in New Delhi.</li></ul></div>"
     }
    ]
   }

@@ -60,99 +60,125 @@
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "Find the number of days between 12 January 2004 and 7 March 2004.",
+     "text": "X, Y and Z can do a job in 5, 6 and 10 days respectively. Working together they are paid ₹28,000. Find their separate shares.",
      "options": [
-      "52 days",
-      "53 days",
-      "54 days",
-      "51 days"
+      "₹10,000; ₹12,000; ₹6,000",
+      "₹6,000; ₹12,000; ₹10,000",
+      "₹12,000; ₹10,000; ₹6,000",
+      "₹10,000; ₹14,000; ₹4,000"
      ],
      "answer": 2,
-     "explanation": "Let us count it step by step. 2004 is a leap year (2004 ÷ 4 = 501), so February has 29 days.<br>January 13 to 31 = 19 days · February = 29 days · March 1 to 6 = 6 days.<br>19 + 29 + 6 = <mark class=\"key\">54 days</mark><br><span class=\"tip\">💡 Tip: 'Between' two dates means we do not count the first and the last date.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Leap year: divisible by 4. A century year must be divisible by 400 (2000 is a leap year, 1900 is not).</li><li>31-day months: Jan, Mar, May, Jul, Aug, Oct, Dec · 30-day months: Apr, Jun, Sep, Nov.</li></ul></div>"
+     "explanation": "Pay is shared in the ratio of work done per day: 1/5 : 1/6 : 1/10 = 6 : 5 : 3 (multiply by 30).<br>One part = 28,000/14 = 2,000 → <mark class=\"key\">₹12,000; ₹10,000; ₹6,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Working together for the same time, wages ∝ efficiency ∝ 1/(days taken).</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "Find the first term of a G.P. in which S<sub>6</sub> = 4095 and r = 4.",
+     "text": "A man, a woman and a boy can do a piece of work in 5, 10 and 20 days respectively. How many boys must help one man and one woman to finish the work in 1 day?",
      "options": [
-      "2",
-      "3",
-      "4",
-      "5"
-     ],
-     "answer": 1,
-     "explanation": "Sum of n terms of a G.P. (r &gt; 1): S<sub>n</sub> = a(r<sup>n</sup> − 1)/(r − 1).<br>S<sub>6</sub> = a(4<sup>6</sup> − 1)/(4 − 1) = a(4096 − 1)/3 = 1365a.<br>1365a = 4095 → a = <mark class=\"key\">3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>G.P.: each term = previous term × r. n-th term t<sub>n</sub> = ar<sup>n−1</sup>.</li><li>Powers of 4 to remember: 4, 16, 64, 256, 1024, 4096.</li><li>If r &lt; 1, use S<sub>n</sub> = a(1 − r<sup>n</sup>)/(1 − r).</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "If the circumference of the base of a conical wooden piece is 484 cm, find its volume when its height is 105 cm. (Take π = 22/7)",
-     "options": [
-      "6,51,190 cm³",
-      "6,52,290 cm³",
-      "6,52,190 cm³",
-      "5,52,190 cm³"
-     ],
-     "answer": 2,
-     "explanation": "First find the radius: 2πr = 484 → r = 484 × 7 / 44 = 77 cm.<br>Volume of cone = ⅓πr<sup>2</sup>h = ⅓ × 22/7 × 77 × 77 × 105<br>= 22 × 11 × 77 × 35 = <mark class=\"key\">6,52,190 cm³</mark><br><span class=\"tip\">💡 Tip: Cancel 7 with 77 and 3 with 105 first — the numbers become small and easy.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Cone: volume ⅓πr<sup>2</sup>h · curved surface πrl · slant height l = √(r<sup>2</sup> + h<sup>2</sup>).</li><li>A cone holds exactly ⅓ of a cylinder with the same base and height.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The ratio of the volumes of two cones is 2 : 9. If the height of the first cone is half the height of the second cone, find the ratio of their radii.",
-     "options": [
-      "2 : 9",
-      "2 : 3",
-      "√2 : 3",
-      "4 : 9"
-     ],
-     "answer": 1,
-     "explanation": "V<sub>1</sub>/V<sub>2</sub> = (r<sub>1</sub><sup>2</sup>h<sub>1</sub>)/(r<sub>2</sub><sup>2</sup>h<sub>2</sub>) — the ⅓π cancels.<br>2/9 = (r<sub>1</sub><sup>2</sup>/r<sub>2</sub><sup>2</sup>) × (1/2) → r<sub>1</sub><sup>2</sup>/r<sub>2</sub><sup>2</sup> = 4/9 → r<sub>1</sub> : r<sub>2</sub> = <mark class=\"key\">2 : 3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Ratio questions on solids: write the formula for both, cancel the common constants, then compare.</li><li>If only radii change (same height), volume ratio = square of radius ratio.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Arun lent ₹5,000 to Balaji for 2 years and ₹3,000 to Charles for 4 years at the same rate of simple interest. He received ₹2,200 in all as interest. Find the rate of interest.",
-     "options": [
-      "5%",
-      "7.5%",
-      "10%",
-      "12.5%"
-     ],
-     "answer": 2,
-     "explanation": "Simple interest I = PNR/100.<br>From Balaji: 5000 × 2 × R/100 = 100R · From Charles: 3000 × 4 × R/100 = 120R.<br>100R + 120R = 2200 → 220R = 2200 → R = <mark class=\"key\">10%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Simple interest: I = PNR/100 · Amount A = P + I.</li><li>R = 100I/(PN) and N = 100I/(PR) — the same formula turned around.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Manohar pays an interest of ₹750 for 2 years on a sum of ₹4,500. Find the rate of simple interest.",
-     "options": [
-      "7½%",
-      "8⅓%",
-      "8½%",
-      "7⅓%"
-     ],
-     "answer": 1,
-     "explanation": "R = 100 × I / (P × N) = 100 × 750 / (4500 × 2) = 75000 / 9000 = 25/3 = <mark class=\"key\">8⅓%</mark><br><span class=\"tip\">💡 Tip: 1/3 = 33⅓%, 1/12 = 8⅓%, 1/8 = 12½%, 1/6 = 16⅔% — fractions like these appear often.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Simple interest is the same every year: here ₹375 per year.</li><li>Rate per year = interest of one year ÷ principal × 100 = 375 ÷ 4500 × 100.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "60 workers can spin a bale of cotton in 7 days. In how many days will 42 workers spin it?",
-     "options": [
-      "10",
       "12",
-      "20",
-      "8"
+      "13",
+      "14",
+      "15"
+     ],
+     "answer": 2,
+     "explanation": "In 1 day: man 1/5 + woman 1/10 = 3/10 of the work. Remaining 7/10 must come from boys.<br>Each boy does 1/20 per day → boys = (7/10) ÷ (1/20) = <mark class=\"key\">14</mark><br><span class=\"tip\">💡 Tip: Take work = 20 units: man 4, woman 2, boy 1 per day → 20 − 6 = 14 boys.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Units method: total work = LCM of the days; each person's units per day = LCM ÷ their days.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "A and B complete a work in 40 days, B and C in 48 days, and C and A in 60 days. In how many days can all three together complete it?",
+     "options": [
+      "27",
+      "30",
+      "32",
+      "25"
+     ],
+     "answer": 2,
+     "explanation": "Take work = LCM(40, 48, 60) = 240 units → A+B = 6, B+C = 5, C+A = 4 units/day.<br>2(A+B+C) = 15 → A+B+C = 7.5 units/day → 240/7.5 = <mark class=\"key\">32 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Adding the three pair-rates counts each person twice — so halve it.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Three identical cubes of side 3 cm are joined end to end. Find the total surface area of the cuboid formed.",
+     "options": [
+      "576 cm²",
+      "126 cm²",
+      "224 cm²",
+      "228 cm²"
+     ],
+     "answer": 1,
+     "explanation": "New cuboid = 9 × 3 × 3 cm.<br>TSA = 2(lb + bh + hl) = 2(27 + 9 + 27) = 2 × 63 = <mark class=\"key\">126 cm²</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: 3 cubes have 18 faces of 9 cm² = 162; 4 faces get hidden → 14 × 9 = 126 ✓</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Deepika paid ₹3,600 as simple interest on a sum for 12 years at 5% per annum. Find the sum.",
+     "options": [
+      "₹6,000",
+      "₹3,000",
+      "₹5,000",
+      "₹4,000"
      ],
      "answer": 0,
-     "explanation": "More workers → fewer days. This is inverse proportion, so men × days stays the same.<br>60 × 7 = 42 × D → D = 420 / 42 = <mark class=\"key\">10 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Work rule: M<sub>1</sub>D<sub>1</sub> = M<sub>2</sub>D<sub>2</sub> (add hours H and work W if given: M<sub>1</sub>D<sub>1</sub>H<sub>1</sub>/W<sub>1</sub> = M<sub>2</sub>D<sub>2</sub>H<sub>2</sub>/W<sub>2</sub>).</li><li>Direct proportion: both increase together (more work, more days). Inverse: one up, other down.</li></ul></div>"
+     "explanation": "SI for 12 years at 5% = 60% of P → 0.6P = 3,600 → P = <mark class=\"key\">₹6,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>P = 100 × SI / (N × R) = 100 × 3600 / 60 = 6000.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The product of two co-prime numbers is 119. Find their LCM.",
+     "options": [
+      "1",
+      "119",
+      "19",
+      "Equal to their HCF"
+     ],
+     "answer": 1,
+     "explanation": "For co-prime numbers HCF = 1, so LCM = product = <mark class=\"key\">119</mark> (119 = 7 × 17).<div class=\"pts\"><b>📚 Also know</b><ul><li>HCF × LCM = product of the two numbers.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The greatest number that exactly divides 425, 4131 and 255 is",
+     "options": [
+      "18",
+      "7",
+      "17",
+      "21"
+     ],
+     "answer": 2,
+     "explanation": "425 = 5² × 17 · 255 = 3 × 5 × 17 · 4131 = 3⁵ × 17. Common factor = <mark class=\"key\">17</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Greatest number that divides exactly' = HCF.</li></ul></div>"
     }
    ]
   },
   {
    "name": "🧩 Reasoning",
    "questions": [
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "If A means +, B means −, C means × and D means ÷, find the value of 4 B 3 C 5 A 30 D 2.",
+     "options": [
+      "4",
+      "8",
+      "12",
+      "16"
+     ],
+     "answer": 0,
+     "explanation": "Replace: 4 − 3 × 5 + 30 ÷ 2.<br>BODMAS: 3 × 5 = 15, 30 ÷ 2 = 15 → 4 − 15 + 15 = <mark class=\"key\">4</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Always do ÷ and × before + and − after replacing the symbols.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Find the 13th number of the Fibonacci series 1, 1, 2, 3, 5, …",
+     "options": [
+      "377",
+      "233",
+      "89",
+      "144"
+     ],
+     "answer": 1,
+     "explanation": "Each term is the sum of the two before: 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, <mark class=\"key\">233</mark> (13th).<div class=\"pts\"><b>📚 Also know</b><ul><li>Consecutive Fibonacci ratios approach the golden ratio 1.618.</li></ul></div>"
+    },
     {
      "type": "mcq",
      "marks": 1.5,
@@ -191,32 +217,6 @@
      ],
      "answer": 0,
      "explanation": "Find the rule in the first pair: R(18)→N(14) is −4, J(10)→N(14) is +4, P(16)→L(12) is −4, L(12)→P(16) is +4.<br>So the pattern is −4, +4, −4, +4.<br>Y(25)−4 = U, A(1)+4 = E, W(23)−4 = S, C(3)+4 = G → <mark class=\"key\">UESG</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>In letter analogies, write the position number under each letter — the rule becomes easy to see.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "What is the difference between the 7th term and the 6th term of the Fibonacci sequence?",
-     "options": [
-      "3",
-      "5",
-      "8",
-      "13"
-     ],
-     "answer": 1,
-     "explanation": "Fibonacci: each term is the sum of the two terms before it: 1, 1, 2, 3, 5, 8, 13, …<br>7th term = 13, 6th term = 8 → difference = <mark class=\"key\">5</mark><br><span class=\"tip\">💡 Tip: The difference of two neighbouring Fibonacci terms is the term just before them (13 − 8 = 5, the 5th term).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Fibonacci numbers: 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "In a certain code, RED is denoted as 1, BLUE as 2 and VIOLET as 3. Then ORANGE is denoted as",
-     "options": [
-      "4",
-      "6",
-      "3",
-      "5"
-     ],
-     "answer": 2,
-     "explanation": "Count the vowels: RED → E (1) · BLUE → U, E (2) · VIOLET → I, O, E (3).<br>ORANGE → O, A, E → <mark class=\"key\">3</mark><br><span class=\"tip\">💡 Tip: When the number does not match the word length, check vowels, consonants or the position of letters.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Vowels: A, E, I, O, U — everything else is a consonant.</li></ul></div>"
     }
    ]
   },
@@ -395,28 +395,28 @@
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "Match the products with their Geographical Indication (GI) places:<br>(a) Turmeric  (b) Veena  (c) Hill garlic  (d) Kandangi saree<br>1. Thanjavur  2. Erode  3. Karaikudi  4. Kodaikanal",
+     "text": "Match the deities with their tinai (landscape):<br>(a) Mayon  (b) Seyon  (c) Vendhan  (d) Varunan<br>1. Neythal  2. Kurinji  3. Mullai  4. Marudham",
      "options": [
-      "(a)1 (b)2 (c)3 (d)4",
-      "(a)4 (b)3 (c)2 (d)1",
-      "(a)2 (b)1 (c)4 (d)3",
-      "(a)2 (b)4 (c)3 (d)1"
+      "(a)2 (b)3 (c)1 (d)4",
+      "(a)3 (b)2 (c)4 (d)1",
+      "(a)4 (b)1 (c)2 (d)3",
+      "(a)1 (b)3 (c)2 (d)4"
      ],
-     "answer": 2,
-     "explanation": "Erode Manjal (turmeric) · Thanjavur Veena · Kodaikanal Malai Poondu (hill garlic) · Karaikudi Kandangi saree.<br>Answer: <mark class=\"key\">(a)2 (b)1 (c)4 (d)3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Nadu has the highest number of GI tags among Indian States.</li><li>Other TN GI products: Kancheepuram silk, Madurai malli, Palani panchamirtham, Srivilliputhur palkova, Thanjavur painting, Kovilpatti kadalai mittai.</li><li>The GI Registry is in Chennai (GI Act 1999, in force from 2003); the first GI tag in India was Darjeeling tea.</li></ul></div>"
+     "answer": 1,
+     "explanation": "Mayon (Thirumal) — Mullai · Seyon (Murugan) — Kurinji · Vendhan (Indra) — Marudham · Varunan — Neythal.<br>Answer: <mark class=\"key\">(a)3 (b)2 (c)4 (d)1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Palai's deity is Kotravai.</li><li>Kurinji — hills · Mullai — forest · Marudham — farmland · Neythal — seashore.</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "The first Tamil newspaper to publish political cartoons was",
+     "text": "The Vellore Mutiny took place in the year",
      "options": [
-      "Young India",
-      "India",
-      "Navasakthi",
-      "Swadesamitran"
+      "1803",
+      "1804",
+      "1805",
+      "1806"
      ],
-     "answer": 1,
-     "explanation": "Mahakavi Subramania Bharathi's weekly <mark class=\"key\">India</mark> (started 1906) was the first Tamil paper to carry political cartoons.<div class=\"pts\"><b>📚 Also know</b><ul><li>Bharathi also worked with Swadesamitran (started by G. Subramania Iyer, 1882) and edited 'Chakravartini' for women.</li><li>Navasakthi was edited by Thiru. Vi. Kalyanasundaranar · Young India was Gandhi's English weekly.</li></ul></div>"
+     "answer": 3,
+     "explanation": "The Vellore sepoy mutiny broke out on 10 July <mark class=\"key\">1806</mark> against new dress rules (turban, no caste marks, trimmed beards).<div class=\"pts\"><b>📚 Also know</b><ul><li>It is called the first major sepoy revolt against the British — 51 years before 1857.</li><li>Tipu Sultan's family was kept in Vellore fort.</li></ul></div>"
     }
    ]
   }

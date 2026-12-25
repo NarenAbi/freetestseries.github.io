@@ -21,197 +21,197 @@
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "In an AP, 9 times the 9th term equals 15 times the 15th term. Find the 24th term.",
+     "text": "The population of a town grows at 8% per annum. It was 8,01,900 in 2021. Find the population in 2019.",
      "options": [
-      "1",
-      "−1",
-      "0",
-      "Cannot be found"
-     ],
-     "answer": 2,
-     "explanation": "9(a + 8d) = 15(a + 14d) → 9a + 72d = 15a + 210d → 6a = −138d → a = −23d.<br>t₂₄ = a + 23d = −23d + 23d = <mark class=\"key\">0</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>General rule: if m·tₘ = n·tₙ (m ≠ n), then t₍ₘ₊ₙ₎ = 0.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The difference between compound interest and simple interest on ₹5,000 at 4% per annum for 2 years is",
-     "options": [
-      "₹8",
-      "₹10",
-      "₹6",
-      "₹12"
+      "6,87,500",
+      "6,87,600",
+      "6,87,700",
+      "6,87,800"
      ],
      "answer": 0,
-     "explanation": "CI − SI (2 years) = P(r/100)<sup>2</sup> = 5000 × (4/100)<sup>2</sup> = 5000 × 16/10000 = <mark class=\"key\">₹8</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>The difference is the interest earned on the first year's interest (4% of ₹200 = ₹8).</li></ul></div>"
+     "explanation": "P = 8,01,900 / (1.08)<sup>2</sup> = 8,01,900 / 1.1664 = <mark class=\"key\">6,87,500</mark><br>Check: 6,87,500 × 1.08 = 7,42,500 → × 1.08 = 8,01,900 ✓<div class=\"pts\"><b>📚 Also know</b><ul><li>Tip: Check options by multiplying forward — it is faster than dividing.</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "The simple interest on ₹1,000 for one year is ₹100. Find the rate of interest.",
+     "text": "The volumes of two cones are in the ratio 8 : 9. If the height of the second cone is four times that of the first, find the ratio of their radii.",
      "options": [
-      "5%",
-      "10%",
-      "15%",
-      "20%"
+      "3√2 : 3",
+      "4√2 : 3",
+      "5√2 : 4",
+      "5√2 : 5"
      ],
      "answer": 1,
-     "explanation": "R = 100 × SI / (P × T) = 100 × 100 / (1000 × 1) = <mark class=\"key\">10%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>SI = PNR/100, so R = 100 × SI / (P × N).</li></ul></div>"
+     "explanation": "V = ⅓πr²h → r₁²h : r₂²(4h) = 8 : 9 → r₁²/r₂² = 32/9.<br>r₁ : r₂ = √32 : 3 = <mark class=\"key\">4√2 : 3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Volume of cone = ⅓πr²h; cylinder = πr²h (3 times the cone).</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "If x : 24 :: 3 : 8, find x.",
+     "text": "The length, breadth and height of a cuboid are in the ratio 5 : 3 : 2 and its volume is 1920 cm³. Find its length.",
      "options": [
-      "1",
-      "8",
-      "9",
-      "3"
+      "18 cm",
+      "19 cm",
+      "20 cm",
+      "21 cm"
      ],
      "answer": 2,
-     "explanation": "8x = 24 × 3 → x = 72/8 = <mark class=\"key\">9</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of extremes = product of means.</li></ul></div>"
+     "explanation": "5k × 3k × 2k = 30k³ = 1920 → k³ = 64 → k = 4. Length = 5 × 4 = <mark class=\"key\">20 cm</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Volume of cuboid = l × b × h.</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "The HCF of 96 and 404 is 4. What is their LCM?",
+     "text": "P and Q can do a work in 40 and 60 days respectively. They start together; Q leaves after some days and P finishes the rest in 5 days. After how many days did Q leave?",
      "options": [
-      "384",
-      "9696",
-      "1616",
-      "38,784"
+      "21 days",
+      "20 days",
+      "22 days",
+      "23 days"
      ],
-     "answer": 1,
-     "explanation": "LCM = product / HCF = 96 × 404 / 4 = 24 × 404 = <mark class=\"key\">9696</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF × LCM = product of the two numbers.</li></ul></div>"
+     "answer": 0,
+     "explanation": "Work = 120 units; P = 3/day, Q = 2/day. P's last 5 days = 15 units.<br>Remaining 105 units done together at 5/day → <mark class=\"key\">21 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Work backwards from the part done alone.</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "Find x so that x + 6, x + 12 and x + 15 are consecutive terms of a geometric progression.",
+     "text": "X, Y and Z can do a job in 8, 12 and 16 days respectively. Working together they are paid ₹26,000. Find Y's share.",
      "options": [
-      "−78",
-      "−18",
-      "−12",
-      "−6"
-     ],
-     "answer": 1,
-     "explanation": "In a GP the middle term squared = product of its neighbours: (x + 12)<sup>2</sup> = (x + 6)(x + 15).<br>x² + 24x + 144 = x² + 21x + 90 → 3x = −54 → x = <mark class=\"key\">−18</mark><br>Check: −12, −6, −3 → ratio ½ ✓<div class=\"pts\"><b>📚 Also know</b><ul><li>In an AP: 2b = a + c · in a GP: b² = ac.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Which term of the series 16, 11, 6, 1, … is −54?",
-     "options": [
-      "16th",
-      "19th",
-      "14th",
-      "15th"
+      "₹10,000",
+      "₹12,000",
+      "₹6,000",
+      "₹8,000"
      ],
      "answer": 3,
-     "explanation": "a = 16, d = −5. tₙ = a + (n − 1)d → −54 = 16 − 5(n − 1) → n − 1 = 14 → n = <mark class=\"key\">15</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>nth term of an AP: a + (n − 1)d · sum: n/2 [2a + (n − 1)d].</li></ul></div>"
+     "explanation": "Shares ∝ 1/8 : 1/12 : 1/16 = 6 : 4 : 3 (multiply by 48). Total 13 parts.<br>Y = 26,000 × 4/13 = <mark class=\"key\">₹8,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Working the same days, pay ∝ efficiency = 1/(days).</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "Raman's age is three times the sum of the ages of his two sons. After 5 years his age will be twice the sum of their ages. What is Raman's present age?",
+     "text": "When 240 is decreased by 15%, what do you get?",
      "options": [
-      "45",
-      "55",
-      "65",
-      "70"
-     ],
-     "answer": 0,
-     "explanation": "Let the sons' total age be S, so Raman = 3S. After 5 years each son is 5 years older, so the sons' total grows by 10.<br>3S + 5 = 2(S + 10) → S = 15 → Raman = <mark class=\"key\">45</mark><br><span class=\"tip\">💡 Tip: With two children, the sum of their ages increases by 2 every year.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Check options quickly: 45 → sons 15; after 5 years 50 = 2 × 25 ✓</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The value of a machine depreciates by 5% each year. A man pays ₹30,000 for it. Find its value after three years.",
-     "options": [
-      "₹25,721",
-      "₹25,722",
-      "₹27,521",
-      "₹22,752"
-     ],
-     "answer": 0,
-     "explanation": "Value = 30,000 × (0.95)<sup>3</sup> = 30,000 × 0.857375 = 25,721.25 ≈ <mark class=\"key\">₹25,721</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Depreciation: A = P(1 − r/100)<sup>n</sup> · growth: A = P(1 + r/100)<sup>n</sup>.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "A farmer has enough food for 144 ducks for 28 days. If he sells 32 ducks, how long will the food last?",
-     "options": [
-      "84 days",
-      "36 days",
-      "72 days",
-      "68 days"
+      "276",
+      "204",
+      "200",
+      "36"
      ],
      "answer": 1,
-     "explanation": "Food = 144 × 28 duck-days. Ducks left = 144 − 32 = 112.<br>Days = 144 × 28 / 112 = <mark class=\"key\">36 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Fewer eaters → food lasts longer (inverse proportion).</li></ul></div>"
+     "explanation": "15% of 240 = 36. 240 − 36 = <mark class=\"key\">204</mark><br><span class=\"tip\">💡 Tip: Directly: 240 × 0.85 = 204.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Increase by r% → × (1 + r/100) · decrease by r% → × (1 − r/100).</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "The HCF of 513 and 1134 is",
+     "text": "A man has 532 flower pots. He arranges them in rows of 21 pots each. How many complete rows does he get?",
      "options": [
-      "9",
-      "81",
-      "27",
-      "31"
+      "32",
+      "25",
+      "21",
+      "7"
+     ],
+     "answer": 1,
+     "explanation": "532 ÷ 21 = 25 rows with 7 pots left over (21 × 25 = 525).<br>Complete rows = <mark class=\"key\">25</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Dividend = divisor × quotient + remainder → 532 = 21 × 25 + 7.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "If A : B = 7 : 13 and B : C = 65 : 25, find A : B : C.",
+     "options": [
+      "7 : 13 : 25",
+      "7 : 13 : 5",
+      "7 : 65 : 25",
+      "7 : 51 : 25"
+     ],
+     "answer": 1,
+     "explanation": "B : C = 65 : 25 = 13 : 5. B is already 13 in both ratios.<br>So A : B : C = <mark class=\"key\">7 : 13 : 5</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>To combine a : b and b : c, make the common term equal (multiply suitably).</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The ratio of 20 miles to 25 km is (1 mile = 1.6 km)",
+     "options": [
+      "4 : 5",
+      "6 : 5",
+      "32 : 25",
+      "33 : 50"
      ],
      "answer": 2,
-     "explanation": "513 = 3³ × 19 and 1134 = 2 × 3⁴ × 7. Common factor = 3³ = <mark class=\"key\">27</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Euclid's method: 1134 = 2 × 513 + 108; 513 = 4 × 108 + 81; 108 = 1 × 81 + 27; 81 = 3 × 27 → HCF 27.</li></ul></div>"
+     "explanation": "20 miles = 20 × 1.6 = 32 km. Ratio 32 km : 25 km = <mark class=\"key\">32 : 25</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Always change both quantities to the same unit before forming a ratio.</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "The smallest number which is exactly divisible by all the numbers from 1 to 9 is",
+     "text": "In what time will ₹2,000 amount to ₹2,420 at 10% per annum compound interest?",
      "options": [
-      "1260",
-      "2520",
-      "5040",
-      "9000"
-     ],
-     "answer": 1,
-     "explanation": "LCM(1 … 9) = 2³ × 3² × 5 × 7 = 8 × 9 × 5 × 7 = <mark class=\"key\">2520</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Take the highest power of each prime ≤ 9: 8 (2³), 9 (3²), 5, 7.</li><li>LCM of 1 to 10 is also 2520.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "A fish tank measures 4 m × 2 m × 3 m. How many litres of water can it hold?",
-     "options": [
-      "24,000 litres",
-      "2,400 litres",
-      "240 litres",
-      "24 litres"
-     ],
-     "answer": 0,
-     "explanation": "Volume = 4 × 2 × 3 = 24 m³; 1 m³ = 1000 litres → <mark class=\"key\">24,000 litres</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1 litre = 1000 cm³ · 1 m³ = 1000 litres · 1 kL = 1 m³.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The area of a square equals the area of a circle of radius 14 cm. What is the approximate side of the square?",
-     "options": [
-      "20 cm",
-      "25 cm",
-      "15 cm",
-      "30 cm"
-     ],
-     "answer": 1,
-     "explanation": "Circle area = 22/7 × 14 × 14 = 616 cm². Side = √616 ≈ 24.8 ≈ <mark class=\"key\">25 cm</mark><br><span class=\"tip\">💡 Tip: 24² = 576 and 25² = 625, so √616 is just below 25.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Circle: area πr², circumference 2πr.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Ram deposited ₹15,000 as a fixed deposit at 4% simple interest. How much will he get after 73 days?",
-     "options": [
-      "₹16,000",
-      "₹15,000",
-      "₹15,120",
-      "₹15,100"
+      "4 years",
+      "3 years",
+      "2 years",
+      "1 year"
      ],
      "answer": 2,
-     "explanation": "73 days = 73/365 = 1/5 year. SI = 15,000 × 4 × (1/5) / 100 = ₹120.<br>Amount = 15,000 + 120 = <mark class=\"key\">₹15,120</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>73 days = 1/5 year · 146 days = 2/5 · 219 days = 3/5 (365 = 5 × 73).</li></ul></div>"
+     "explanation": "2420/2000 = 1.21 = (1.1)<sup>2</sup> → <mark class=\"key\">2 years</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Remember: 1.1² = 1.21, 1.1³ = 1.331 · 1.05² = 1.1025 · 1.2² = 1.44.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "What is the compound interest on ₹5,000 at 12% per annum for 2 years, compounded annually?",
+     "options": [
+      "₹1,227",
+      "₹1,272",
+      "₹2,172",
+      "₹2,721"
+     ],
+     "answer": 1,
+     "explanation": "Year 1: 12% of 5000 = 600 → 5600. Year 2: 12% of 5600 = 672.<br>CI = 600 + 672 = <mark class=\"key\">₹1,272</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>2-year CI shortcut: SI for 2 years + interest on 1st year's interest = 1200 + 72.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "A mat 80 m long is made by 6 men in 15 days. How long will 16 men take to make a mat 256 m long?",
+     "options": [
+      "14 days",
+      "16 days",
+      "18 days",
+      "20 days"
+     ],
+     "answer": 2,
+     "explanation": "Work ∝ men × days: 6 × 15 / 80 = 16 × D / 256.<br>D = 6 × 15 × 256 / (80 × 16) = <mark class=\"key\">18 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Formula: M₁D₁/W₁ = M₂D₂/W₂.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "P alone can do a work in 6 days and Q alone in 8 days. They took the work for ₹4,800 and, with the help of R, finished it in 3 days. What is R's share?",
+     "options": [
+      "₹580",
+      "₹585",
+      "₹590",
+      "₹600"
+     ],
+     "answer": 3,
+     "explanation": "In 3 days P does 3/6 = 1/2 and Q does 3/8. Together 7/8, so R did 1/8 of the work.<br>R's share = 4800 × 1/8 = <mark class=\"key\">₹600</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Wages are shared in the ratio of work done.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "After a 20% increase the price of urad dal is ₹96 per kg. What was the original price per kg?",
+     "options": [
+      "₹100",
+      "₹80",
+      "₹116",
+      "₹76"
+     ],
+     "answer": 1,
+     "explanation": "Original × 1.2 = 96 → original = 96/1.2 = <mark class=\"key\">₹80</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Do NOT subtract 20% of 96 (that gives 76.80, a common mistake).</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "A room is 825 cm long, 675 cm broad and 450 cm high. Find the longest tape that can measure all three dimensions exactly.",
+     "options": [
+      "44,550 cm",
+      "14,850 cm",
+      "75 cm",
+      "13,850 cm"
+     ],
+     "answer": 2,
+     "explanation": "We need HCF(825, 675, 450).<br>825 = 3 × 5² × 11, 675 = 3³ × 5², 450 = 2 × 3² × 5² → HCF = 3 × 25 = <mark class=\"key\">75 cm</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Longest that measures exactly' → HCF.</li></ul></div>"
     }
    ]
   },
@@ -299,6 +299,45 @@
     {
      "type": "mcq",
      "marks": 1.5,
+     "text": "Match the rivers with the States of their origin:<br>(a) Ravi  (b) Ganga  (c) Chambal  (d) Mahanadi<br>1. Madhya Pradesh  2. Himachal Pradesh  3. Chhattisgarh  4. Uttarakhand",
+     "options": [
+      "(a)4 (b)1 (c)3 (d)2",
+      "(a)2 (b)4 (c)1 (d)3",
+      "(a)4 (b)3 (c)1 (d)2",
+      "(a)2 (b)1 (c)3 (d)4"
+     ],
+     "answer": 1,
+     "explanation": "Ravi — Kangra/Chamba hills (Himachal) · Ganga — Gangotri glacier (Uttarakhand) · Chambal — Janapav hills near Mhow (MP) · Mahanadi — Sihawa (Chhattisgarh).<br>Answer: <mark class=\"key\">(a)2 (b)4 (c)1 (d)3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Hirakud dam on the Mahanadi is one of the longest earthen dams in the world.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Which national parks are correctly paired with their States?<br>(1) Gir — Andaman and Nicobar Islands<br>(2) Kaziranga — Assam<br>(3) Periyar — Kerala<br>(4) Mahatma Gandhi Marine National Park — Gujarat",
+     "options": [
+      "(1) only",
+      "(2) and (3) only",
+      "(1) and (4) only",
+      "(3) only"
+     ],
+     "answer": 1,
+     "explanation": "Gir is in Gujarat and Mahatma Gandhi Marine NP (Wandoor) is in the Andaman Islands — they are swapped. <mark class=\"key\">(2) and (3)</mark> are right.<div class=\"pts\"><b>📚 Also know</b><ul><li>Gujarat's marine park is the Marine National Park, Gulf of Kutch.</li><li>Periyar — tiger reserve and elephants (Thekkady).</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Which city is called the 'Health Capital of India', 'Banking Capital' (of the south) and the 'Detroit of Asia'?",
+     "options": [
+      "Mumbai",
+      "Delhi",
+      "Kolkata",
+      "Chennai"
+     ],
+     "answer": 3,
+     "explanation": "<mark class=\"key\">Chennai</mark> — medical tourism hub, a big banking centre, and an automobile hub (Hyundai, Ford, Renault-Nissan, Royal Enfield) → 'Detroit of Asia'.<div class=\"pts\"><b>📚 Also know</b><ul><li>Coimbatore — 'Manchester of South India' · Tiruppur — 'Knitwear capital' · Sivakasi — 'Little Japan'.</li><li>Hosur and Sriperumbudur are other auto hubs.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
      "text": "Match the local winds with their locations:<br>(a) Chinook  (b) Harmattan  (c) Karaburan  (d) Loo<br>1. Rocky Mountains  2. West/Central Africa  3. Central Asia  4. India and Pakistan",
      "options": [
       "(a)1 (b)2 (c)3 (d)4",
@@ -373,45 +412,6 @@
      ],
      "answer": 3,
      "explanation": "The Green Climate Fund was set up under the UNFCCC (not UNEP) in 2010. Its headquarters is at Songdo, South Korea, and NABARD is its national implementing entity in India. So <mark class=\"key\">2 and 3</mark> are correct.<div class=\"pts\"><b>📚 Also know</b><ul><li>UNFCCC was adopted at the Rio Earth Summit (1992) · Kyoto Protocol (1997) · Paris Agreement (2015) aims to keep warming well below 2 °C.</li><li>NABARD was set up in 1982 on the recommendation of the Shivaraman Committee.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Match the environmental days with their dates:<br>(a) World Environment Day  (b) Earth Day  (c) World Water Day  (d) National Pollution Prevention Day<br>1. 22 April  2. 2 December  3. 5 June  4. 22 March",
-     "options": [
-      "(a)3 (b)1 (c)4 (d)2",
-      "(a)2 (b)3 (c)1 (d)4",
-      "(a)1 (b)4 (c)2 (d)3",
-      "(a)3 (b)4 (c)1 (d)2"
-     ],
-     "answer": 0,
-     "explanation": "World Environment Day — 5 June · Earth Day — 22 April · World Water Day — 22 March · National Pollution Prevention Day — 2 December (remembering the Bhopal gas tragedy, 1984).<br>Answer: <mark class=\"key\">(a)3 (b)1 (c)4 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Ozone Day — 16 September · Wildlife Day — 3 March · Biodiversity Day — 22 May · Forest Day — 21 March.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Which groundwater province of India is rich in underground water resources?",
-     "options": [
-      "Precambrian crystalline province",
-      "Precambrian sedimentary province",
-      "Cenozoic sedimentary province",
-      "Gondwana sedimentary province"
-     ],
-     "answer": 2,
-     "explanation": "The <mark class=\"key\">Cenozoic sedimentary province</mark> — mainly the alluvium of the Indo-Gangetic–Brahmaputra plains — has thick, porous layers that store huge amounts of groundwater.<div class=\"pts\"><b>📚 Also know</b><ul><li>Crystalline (hard rock) areas of the Deccan plateau, including much of Tamil Nadu, store little groundwater.</li><li>The Central Ground Water Board monitors groundwater in India.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Indian monsoon climate is divided into types. Less rain during the summer monsoon and more rain during winter is the condition of the",
-     "options": [
-      "Assam type",
-      "Tamil Nadu coast type",
-      "Punjab type",
-      "Rajasthan type"
-     ],
-     "answer": 1,
-     "explanation": "The <mark class=\"key\">Tamil Nadu coast type</mark> gets little rain from the South-West monsoon (rain-shadow area) and most of its rain from the North-East monsoon in October–December.<div class=\"pts\"><b>📚 Also know</b><ul><li>Chennai gets its heaviest rain in October and November.</li><li>Cyclones from the Bay of Bengal in the NE monsoon season bring heavy rain to coastal Tamil Nadu.</li></ul></div>"
     }
    ]
   }

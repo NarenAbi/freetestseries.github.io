@@ -317,6 +317,32 @@
     {
      "type": "mcq",
      "marks": 1.5,
+     "text": "According to the SDG India Index 2023–24, Tamil Nadu stands at ______ position in India.",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": 1,
+     "explanation": "Kerala and Uttarakhand shared the top spot (79); Tamil Nadu came <mark class=\"key\">2nd</mark> with 78.<div class=\"pts\"><b>📚 Also know</b><ul><li>The SDG India Index is published by NITI Aayog (first in 2018).</li><li>India's overall score rose to 71 in 2023–24.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Choose the right matches of Finance Commission chairmen:<br>(1) First — K.C. Neogy<br>(2) Fifth — P.V. Rajamannar<br>(3) Tenth — K.C. Pant<br>(4) Twelfth — A.M. Khusro",
+     "options": [
+      "(1) and (4) are correct",
+      "(2) and (3) are correct",
+      "(1) and (3) are correct",
+      "(3) and (4) are correct"
+     ],
+     "answer": 2,
+     "explanation": "P.V. Rajamannar headed the 4th FC (5th: Mahavir Tyagi); A.M. Khusro the 11th (12th: C. Rangarajan). <mark class=\"key\">(1) and (3)</mark> are right.<div class=\"pts\"><b>📚 Also know</b><ul><li>14th: Y.V. Reddy · 15th: N.K. Singh · 16th: Arvind Panagariya.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
      "text": "The main aim of deficit financing is",
      "options": [
       "Economic development",
@@ -391,32 +417,6 @@
      ],
      "answer": 2,
      "explanation": "Commercialisation means farmers grow crops mainly for <mark class=\"key\">sale in the market</mark>, not for their own family's food.<div class=\"pts\"><b>📚 Also know</b><ul><li>Under British rule farmers were pushed to grow cash crops like indigo, cotton, jute and tea.</li><li>Subsistence farming = growing food mainly for the family.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Choose the correct statement. The IPOP scheme improves the quality of life of older persons by providing<br>(i) Shelter and medical care<br>(ii) Tailoring training<br>(iii) Loan facilities<br>(iv) Literacy promotion",
-     "options": [
-      "(i) and (ii) only",
-      "(ii) and (iv) only",
-      "(i) only",
-      "(iii) only"
-     ],
-     "answer": 2,
-     "explanation": "IPOP — the Integrated Programme for Older Persons — helps elderly people with basic needs like <mark class=\"key\">shelter, food and medical care</mark>, through old-age homes, day-care centres and mobile medicare units.<div class=\"pts\"><b>📚 Also know</b><ul><li>It is now part of the Atal Vayo Abhyuday Yojana (AVYAY) of the Ministry of Social Justice.</li><li>Maintenance and Welfare of Parents and Senior Citizens Act was passed in 2007.</li><li>Tamil Nadu gives old-age pension under the Indira Gandhi National Old Age Pension Scheme and State schemes.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The number of seats reserved for SCs and STs in the Tamil Nadu Legislative Assembly is",
-     "options": [
-      "44 and 2",
-      "46 and 4",
-      "48 and 10",
-      "40 and 12"
-     ],
-     "answer": 0,
-     "explanation": "Out of 234 seats in the Tamil Nadu Legislative Assembly, <mark class=\"key\">44 are reserved for SCs and 2 for STs</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>The 2 ST seats are Senthamangalam (Namakkal) and Yercaud (Salem).</li><li>Tamil Nadu has 39 Lok Sabha seats (7 reserved for SCs) and 18 Rajya Sabha seats.</li><li>Reservation of seats for SCs/STs in legislatures: Articles 330 (Lok Sabha) and 332 (State Assemblies).</li></ul></div>"
     }
    ]
   }

@@ -9,7 +9,7 @@
  "answerNotKnown": true,
  "instructions": [
   "Day 5 of your 40-day General Studies journey. Today's topic: Indian Economy & Development Administration in Tamil Nadu — Reserve Bank of India, banking and monetary policy.",
-  "30 questions · 45 marks · 30 minutes: 15 Aptitude, 0 Reasoning and 15 Economy & TN Admin questions, all from previous TNPSC papers.",
+  "30 questions · 45 marks · 30 minutes: 11 Aptitude, 4 Reasoning and 15 Economy & TN Admin questions, all from previous TNPSC papers.",
   "Each question carries 1½ marks. There is no negative marking. Each question has options (A) to (D) and (E) Answer not known.",
   "This test is made to teach you. After submitting, read every solution — even for the questions you got right — and note the new facts you learn.",
   "Keep calm, read each question carefully, understand it, and then give your answer. All the best!"
@@ -21,203 +21,234 @@
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "In how many years will a sum of money double itself at 20% per annum simple interest?",
+     "text": "America's famous Golden Gate Bridge is 6480 ft long with a 756 ft tall tower. A model of this bridge shown at a fair is 60 ft long. How tall is the tower of the model?",
      "options": [
-      "5 years 3 months",
-      "5 years",
-      "5 years 6 months",
-      "5 years 9 months"
+      "6 ft",
+      "5 ft",
+      "7 ft",
+      "8 ft"
+     ],
+     "answer": 2,
+     "explanation": "A model keeps the same ratio (direct proportion).<br>Scale = 60 / 6480 = 1/108 → tower = 756 / 108 = <mark class=\"key\">7 ft</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Direct proportion: a/b = c/d → cross-multiply.</li><li>Scale models, maps and recipes all use direct proportion.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Find the single discount equivalent to two successive discounts of 25% and 20% on an article.",
+     "options": [
+      "30%",
+      "50%",
+      "40%",
+      "20%"
+     ],
+     "answer": 2,
+     "explanation": "Take the price as ₹100. After 25% off → ₹75. After 20% off on ₹75 → ₹60.<br>Total discount = 100 − 60 = <mark class=\"key\">40%</mark><br>Shortcut: single discount = a + b − ab/100 = 25 + 20 − 500/100 = 40%.<div class=\"pts\"><b>📚 Also know</b><ul><li>Successive discounts are never simply added (25 + 20 = 45 is the trap).</li><li>The same formula a + b + ab/100 works for successive increases.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Two dice, each with face values 2, 2, 3, 4, 5, 6, are rolled. In how many cases are the two face values relatively prime (co-prime) to each other?",
+     "options": [
+      "12",
+      "16",
+      "20",
+      "24"
      ],
      "answer": 1,
-     "explanation": "To double, the interest must equal the principal (100%).<br>Time = 100 ÷ 20 = <mark class=\"key\">5 years</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Simple interest: time to become n times = (n − 1) × 100 / R.</li><li>At compound interest, money doubles in about 72 ÷ R years (rule of 72).</li></ul></div>"
+     "explanation": "There are 6 × 6 = 36 cases. Two numbers are co-prime when their HCF is 1.<br>Count for each face of the first die: 2 → (3, 5) = 2 · 2 → 2 · 3 → (2, 2, 4, 5) = 4 · 4 → (3, 5) = 2 · 5 → (2, 2, 3, 4, 6) = 5 · 6 → (5) = 1.<br>Total = 2 + 2 + 4 + 2 + 5 + 1 = <mark class=\"key\">16</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Co-prime numbers have no common factor other than 1 (e.g. 8 and 15). They need not be prime themselves.</li><li>Any two consecutive numbers are always co-prime.</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "In an examination, 80% of the students passed in Science, 85% in Mathematics, and 75% passed in both. If 40 students failed in both subjects, find the total number of students.",
+     "text": "The total surface area of a cone of slant height 25 cm is 704 cm². Find its radius. (π = 22/7)",
      "options": [
-      "100",
-      "200",
-      "300",
-      "400"
+      "7 cm",
+      "25 cm",
+      "32 cm",
+      "−32 cm"
      ],
-     "answer": 3,
-     "explanation": "Passed in at least one subject = 80 + 85 − 75 = 90%.<br>Failed in both = 100 − 90 = 10%. 10% of total = 40 → total = <mark class=\"key\">400</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>n(A ∪ B) = n(A) + n(B) − n(A ∩ B) — draw two overlapping circles (Venn diagram) to see it.</li></ul></div>"
+     "answer": 0,
+     "explanation": "Total surface area of a cone = πr(l + r).<br>22/7 × r × (25 + r) = 704 → r(25 + r) = 224 → r<sup>2</sup> + 25r − 224 = 0 → (r + 32)(r − 7) = 0.<br>Radius cannot be negative, so r = <mark class=\"key\">7 cm</mark><br><span class=\"tip\">💡 Tip: Try the options — 7 × (25 + 7) = 7 × 32 = 224 ✓.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Cone: CSA = πrl · TSA = πr(l + r) · l = √(r<sup>2</sup> + h<sup>2</sup>).</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "Arcs of the same length in two circles subtend angles of 60° and 75° at their centres. Find the ratio of their radii.",
+     "text": "Two identical cubes of side 5 cm are joined end to end. Find the total surface area of the resulting cuboid.",
      "options": [
-      "4 : 5",
+      "225 cm²",
+      "150 cm²",
+      "250 cm²",
+      "200 cm²"
+     ],
+     "answer": 2,
+     "explanation": "The new cuboid is 10 cm × 5 cm × 5 cm.<br>TSA = 2(lb + bh + hl) = 2(50 + 25 + 50) = <mark class=\"key\">250 cm²</mark><br>Check: two cubes have 2 × 6 × 25 = 300 cm²; joining hides 2 faces (50 cm²) → 250 cm² ✓.<div class=\"pts\"><b>📚 Also know</b><ul><li>Cuboid: volume lbh, TSA 2(lb + bh + hl), diagonal √(l<sup>2</sup> + b<sup>2</sup> + h<sup>2</sup>).</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "For which pair of numbers is the product of the pair equal to their LCM?",
+     "options": [
+      "32, 162",
+      "32, 81",
+      "40, 405",
+      "111, 39"
+     ],
+     "answer": 1,
+     "explanation": "Product = HCF × LCM. So product = LCM only when HCF = 1 (co-prime numbers).<br>32 = 2<sup>5</sup> and 81 = 3<sup>4</sup> have no common factor → <mark class=\"key\">32, 81</mark><br>The others share factors: 32 &amp; 162 (2), 40 &amp; 405 (5), 111 &amp; 39 (3).<div class=\"pts\"><b>📚 Also know</b><ul><li>For any two numbers: a × b = HCF × LCM.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Find the ratio of the areas of the incircle and the circumcircle of a square.",
+     "options": [
+      "2 : 1",
+      "4 : 1",
+      "1 : 2",
+      "1 : 4"
+     ],
+     "answer": 2,
+     "explanation": "For a square of side a: incircle radius = a/2 · circumcircle radius = half the diagonal = a/√2.<br>Areas: π(a/2)<sup>2</sup> : π(a/√2)<sup>2</sup> = a<sup>2</sup>/4 : a<sup>2</sup>/2 = <mark class=\"key\">1 : 2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Diagonal of a square = a√2 · area = a<sup>2</sup> = (diagonal)<sup>2</sup>/2.</li><li>Area ratio = square of the radius ratio.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "If x<sup>2</sup> + 4y<sup>2</sup> = 4xy, then x : y is",
+     "options": [
       "1 : 2",
       "2 : 1",
-      "5 : 4"
+      "1 : 4",
+      "4 : 1"
+     ],
+     "answer": 1,
+     "explanation": "Bring everything to one side: x<sup>2</sup> − 4xy + 4y<sup>2</sup> = 0 → (x − 2y)<sup>2</sup> = 0 → x = 2y.<br>So x : y = <mark class=\"key\">2 : 1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>(a − b)<sup>2</sup> = a<sup>2</sup> − 2ab + b<sup>2</sup> · (a + b)<sup>2</sup> = a<sup>2</sup> + 2ab + b<sup>2</sup> · a<sup>2</sup> − b<sup>2</sup> = (a + b)(a − b).</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "In an A.P., the 4th and 7th terms are 3a + 2d and 4a + 4d respectively. What is the 19th term?",
+     "options": [
+      "8a + 12d",
+      "7a + 12d",
+      "8a + 13d",
+      "7a + 13d"
+     ],
+     "answer": 0,
+     "explanation": "Let the common difference be D. From the 4th to the 7th term we add 3D:<br>3D = (4a + 4d) − (3a + 2d) = a + 2d.<br>19th term = 7th term + 12D = (4a + 4d) + 4(a + 2d) = <mark class=\"key\">8a + 12d</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A.P.: t<sub>n</sub> = first term + (n − 1) × common difference · t<sub>m</sub> − t<sub>n</sub> = (m − n) × common difference.</li><li>Sum of n terms S<sub>n</sub> = n/2 [2a + (n − 1)d].</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "A is twice as fast as B, and A is thrice as fast as C. If A and B together can do a work in 10 days, how many days will C alone take?",
+     "options": [
+      "20",
+      "30",
+      "60",
+      "45"
      ],
      "answer": 3,
-     "explanation": "Arc length l = (θ/360) × 2πr, so r is inversely proportional to θ when l is the same.<br>r<sub>1</sub> : r<sub>2</sub> = 75 : 60 = <mark class=\"key\">5 : 4</mark><br><span class=\"tip\">💡 Tip: Bigger angle for the same arc means a smaller circle.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Area of a sector = (θ/360) × πr<sup>2</sup> = ½ × l × r.</li></ul></div>"
+     "explanation": "Give speeds that fit both conditions: A = 6 units/day, B = 3, C = 2.<br>A + B = 9 units/day × 10 days → total work = 90 units.<br>C alone = 90 ÷ 2 = <mark class=\"key\">45 days</mark><br><span class=\"tip\">💡 Tip: Choosing the total work as an LCM ('units' method) avoids fractions.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>If A is n times as fast as B, A takes 1/n of B's time for the same work.</li><li>Together: 1/T = 1/a + 1/b, so T = ab/(a + b).</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "The HCF of two consecutive even numbers is",
+     "text": "Find the compound interest on ₹12,000 at 8% per annum for 2¼ years, interest compounded yearly.",
      "options": [
-      "1",
-      "4",
-      "3",
-      "2"
+      "₹2,261.74",
+      "₹2,266.74",
+      "₹2,271.74",
+      "₹2,276.74"
      ],
      "answer": 3,
-     "explanation": "Two consecutive even numbers, like 2k and 2k + 2, differ by 2. Both are divisible by 2, and no larger number can divide both. So HCF = <mark class=\"key\">2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF of two consecutive numbers = 1 · HCF of two consecutive odd numbers = 1.</li><li>LCM of two consecutive numbers = their product.</li></ul></div>"
-    },
+     "explanation": "For 2 full years: 12000 × 1.08 × 1.08 = ₹13,996.80.<br>For the extra ¼ year, use simple interest at 8/4 = 2%: 13996.80 × 1.02 = ₹14,276.74.<br>CI = 14276.74 − 12000 = <mark class=\"key\">₹2,276.74</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For fractional years: A = P(1 + R/100)<sup>n</sup> × (1 + (f × R)/100), where f is the fraction of the year.</li></ul></div>"
+    }
+   ]
+  },
+  {
+   "name": "🧩 Reasoning",
+   "questions": [
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "When 240 is decreased by 15%, what do you get?",
+     "text": "Fill in the blank: 4, 5, 9, 18, 34, ?",
      "options": [
-      "276",
-      "204",
-      "200",
-      "36"
+      "59",
+      "50",
+      "49",
+      "43"
      ],
-     "answer": 1,
-     "explanation": "15% of 240 = 36. 240 − 36 = <mark class=\"key\">204</mark><br><span class=\"tip\">💡 Tip: Directly: 240 × 0.85 = 204.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Increase by r% → × (1 + r/100) · decrease by r% → × (1 − r/100).</li></ul></div>"
+     "answer": 0,
+     "explanation": "Differences: 1, 4, 9, 16 — perfect squares 1², 2², 3², 4².<br>Next difference = 5² = 25 → 34 + 25 = <mark class=\"key\">59</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>If differences don't look simple, check if they are squares, cubes, primes or a second-level series.</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "A man has 532 flower pots. He arranges them in rows of 21 pots each. How many complete rows does he get?",
+     "text": "Pick out the odd one: CFD, GJH, VYM, JMK",
      "options": [
-      "32",
-      "25",
-      "21",
-      "7"
-     ],
-     "answer": 1,
-     "explanation": "532 ÷ 21 = 25 rows with 7 pots left over (21 × 25 = 525).<br>Complete rows = <mark class=\"key\">25</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Dividend = divisor × quotient + remainder → 532 = 21 × 25 + 7.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "If A : B = 7 : 13 and B : C = 65 : 25, find A : B : C.",
-     "options": [
-      "7 : 13 : 25",
-      "7 : 13 : 5",
-      "7 : 65 : 25",
-      "7 : 51 : 25"
-     ],
-     "answer": 1,
-     "explanation": "B : C = 65 : 25 = 13 : 5. B is already 13 in both ratios.<br>So A : B : C = <mark class=\"key\">7 : 13 : 5</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>To combine a : b and b : c, make the common term equal (multiply suitably).</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The ratio of 20 miles to 25 km is (1 mile = 1.6 km)",
-     "options": [
-      "4 : 5",
-      "6 : 5",
-      "32 : 25",
-      "33 : 50"
+      "CFD",
+      "GJH",
+      "VYM",
+      "JMK"
      ],
      "answer": 2,
-     "explanation": "20 miles = 20 × 1.6 = 32 km. Ratio 32 km : 25 km = <mark class=\"key\">32 : 25</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Always change both quantities to the same unit before forming a ratio.</li></ul></div>"
+     "explanation": "Pattern: +3 then −2 → C→F→D, G→J→H, J→M→K. For VYM: V→Y fits, but Y − 2 = W, not M.<br>Odd one: <mark class=\"key\">VYM</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Write letter positions (A1 … Z26) when the pattern is not obvious.</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "In what time will ₹2,000 amount to ₹2,420 at 10% per annum compound interest?",
+     "text": "If BANGALORE is written as 123426789, how is RANGE written?",
      "options": [
-      "4 years",
-      "3 years",
-      "2 years",
-      "1 year"
+      "82934",
+      "82439",
+      "82349",
+      "82943"
      ],
      "answer": 2,
-     "explanation": "2420/2000 = 1.21 = (1.1)<sup>2</sup> → <mark class=\"key\">2 years</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Remember: 1.1² = 1.21, 1.1³ = 1.331 · 1.05² = 1.1025 · 1.2² = 1.44.</li></ul></div>"
+     "explanation": "B=1, A=2, N=3, G=4, L=6, O=7, R=8, E=9.<br>R A N G E → 8 2 3 4 9 = <mark class=\"key\">82349</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>In letter-to-digit coding, write each letter with its digit once and read the new word.</li></ul></div>"
     },
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "What is the compound interest on ₹5,000 at 12% per annum for 2 years, compounded annually?",
+     "text": "If BOOK = 43 and PEN = 35, then COPY = ?",
      "options": [
-      "₹1,227",
-      "₹1,272",
-      "₹2,172",
-      "₹2,721"
-     ],
-     "answer": 1,
-     "explanation": "Year 1: 12% of 5000 = 600 → 5600. Year 2: 12% of 5600 = 672.<br>CI = 600 + 672 = <mark class=\"key\">₹1,272</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>2-year CI shortcut: SI for 2 years + interest on 1st year's interest = 1200 + 72.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "A mat 80 m long is made by 6 men in 15 days. How long will 16 men take to make a mat 256 m long?",
-     "options": [
-      "14 days",
-      "16 days",
-      "18 days",
-      "20 days"
+      "48",
+      "60",
+      "59",
+      "79"
      ],
      "answer": 2,
-     "explanation": "Work ∝ men × days: 6 × 15 / 80 = 16 × D / 256.<br>D = 6 × 15 × 256 / (80 × 16) = <mark class=\"key\">18 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Formula: M₁D₁/W₁ = M₂D₂/W₂.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "P alone can do a work in 6 days and Q alone in 8 days. They took the work for ₹4,800 and, with the help of R, finished it in 3 days. What is R's share?",
-     "options": [
-      "₹580",
-      "₹585",
-      "₹590",
-      "₹600"
-     ],
-     "answer": 3,
-     "explanation": "In 3 days P does 3/6 = 1/2 and Q does 3/8. Together 7/8, so R did 1/8 of the work.<br>R's share = 4800 × 1/8 = <mark class=\"key\">₹600</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Wages are shared in the ratio of work done.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "After a 20% increase the price of urad dal is ₹96 per kg. What was the original price per kg?",
-     "options": [
-      "₹100",
-      "₹80",
-      "₹116",
-      "₹76"
-     ],
-     "answer": 1,
-     "explanation": "Original × 1.2 = 96 → original = 96/1.2 = <mark class=\"key\">₹80</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Do NOT subtract 20% of 96 (that gives 76.80, a common mistake).</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "A room is 825 cm long, 675 cm broad and 450 cm high. Find the longest tape that can measure all three dimensions exactly.",
-     "options": [
-      "44,550 cm",
-      "14,850 cm",
-      "75 cm",
-      "13,850 cm"
-     ],
-     "answer": 2,
-     "explanation": "We need HCF(825, 675, 450).<br>825 = 3 × 5² × 11, 675 = 3³ × 5², 450 = 2 × 3² × 5² → HCF = 3 × 25 = <mark class=\"key\">75 cm</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Longest that measures exactly' → HCF.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "What is the smallest 5-digit number exactly divisible by both 72 and 108?",
-     "options": [
-      "10000",
-      "10152",
-      "10072",
-      "10108"
-     ],
-     "answer": 1,
-     "explanation": "LCM(72, 108) = 216. 10000 ÷ 216 = 46.3, so take 216 × 47 = <mark class=\"key\">10152</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Divisible by both → divisible by their LCM.</li></ul></div>"
+     "explanation": "The code is the sum of letter positions: BOOK = 2 + 15 + 15 + 11 = 43 ✓, PEN = 16 + 5 + 14 = 35 ✓.<br>COPY = 3 + 15 + 16 + 25 = <mark class=\"key\">59</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Learn the positions: E-5, J-10, O-15, T-20, Y-25.</li></ul></div>"
     }
    ]
   },
   {
    "name": "📈 Economy & TN Admin",
    "questions": [
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Choose the correct statement. The IPOP scheme improves the quality of life of older persons by providing<br>(i) Shelter and medical care<br>(ii) Tailoring training<br>(iii) Loan facilities<br>(iv) Literacy promotion",
+     "options": [
+      "(i) and (ii) only",
+      "(ii) and (iv) only",
+      "(i) only",
+      "(iii) only"
+     ],
+     "answer": 2,
+     "explanation": "IPOP — the Integrated Programme for Older Persons — helps elderly people with basic needs like <mark class=\"key\">shelter, food and medical care</mark>, through old-age homes, day-care centres and mobile medicare units.<div class=\"pts\"><b>📚 Also know</b><ul><li>It is now part of the Atal Vayo Abhyuday Yojana (AVYAY) of the Ministry of Social Justice.</li><li>Maintenance and Welfare of Parents and Senior Citizens Act was passed in 2007.</li><li>Tamil Nadu gives old-age pension under the Indira Gandhi National Old Age Pension Scheme and State schemes.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The number of seats reserved for SCs and STs in the Tamil Nadu Legislative Assembly is",
+     "options": [
+      "44 and 2",
+      "46 and 4",
+      "48 and 10",
+      "40 and 12"
+     ],
+     "answer": 0,
+     "explanation": "Out of 234 seats in the Tamil Nadu Legislative Assembly, <mark class=\"key\">44 are reserved for SCs and 2 for STs</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>The 2 ST seats are Senthamangalam (Namakkal) and Yercaud (Salem).</li><li>Tamil Nadu has 39 Lok Sabha seats (7 reserved for SCs) and 18 Rajya Sabha seats.</li><li>Reservation of seats for SCs/STs in legislatures: Articles 330 (Lok Sabha) and 332 (State Assemblies).</li></ul></div>"
+    },
     {
      "type": "mcq",
      "marks": 1.5,
@@ -386,32 +417,6 @@
      ],
      "answer": 2,
      "explanation": "First Plan — Harrod–Domar · Second — Mahalanobis · Third — Sukhamoy Chakravarty &amp; J. Sandee · Fourth — Ashok Rudra &amp; Alan Manne. So <mark class=\"key\">2 and 3</mark> are correct.<div class=\"pts\"><b>📚 Also know</b><ul><li>Fifth Plan (1974–79): 'Garibi Hatao' — removal of poverty.</li><li>Twelfth Plan (2012–17) was the last Five-Year Plan.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Which country became the first European country to accept India's Unified Payments Interface (UPI)?",
-     "options": [
-      "Germany",
-      "Italy",
-      "France",
-      "Spain"
-     ],
-     "answer": 2,
-     "explanation": "<mark class=\"key\">France</mark> became the first European country to accept UPI (agreement in 2023; first used at the Eiffel Tower in 2024).<div class=\"pts\"><b>📚 Also know</b><ul><li>UPI was launched in 2016 by the National Payments Corporation of India (NPCI).</li><li>UPI is also used in Singapore, UAE, Bhutan, Nepal, Sri Lanka and Mauritius.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The Global Partnership on Artificial Intelligence (GPAI) summit held in December 2023 took place in",
-     "options": [
-      "Hyderabad",
-      "Bengaluru",
-      "Chennai",
-      "New Delhi"
-     ],
-     "answer": 3,
-     "explanation": "India hosted the GPAI summit in <mark class=\"key\">New Delhi</mark> in December 2023, as lead chair of GPAI.<div class=\"pts\"><b>📚 Also know</b><ul><li>India launched the IndiaAI Mission in 2024.</li><li>Tamil Nadu released a State AI policy and set up AI-based e-governance services through TNeGA.</li></ul></div>"
     }
    ]
   }
