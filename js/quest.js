@@ -231,8 +231,31 @@ window.Quest = (function () {
       <p class="qpop-score"><b>${pct}%</b> today</p>
       <div class="qpop-next">
         <p class="qpop-label">${good ? "➜ Your next step" : "📘 Recommended for you"}</p>
-        <h3>${good ? (last ? "You have finished all 40 days!" : `Tomorrow: Day ${day + 1}`) : `Revise Day ${day}`}</h3><p>${esc(tips)}</p>
-        <div class="qpop-actions">${good && !last ? `<a class="btn primary" href="test.html?id=${next}">Start Day ${day + 1} now</a>` : `<a class="btn primary" href="test.html?id=${encodeURIComponent(testId)}">Retake Day ${day}</a>`}<a class="btn glass" href="gs.html#gs-journey">View my 40-day plan</a></div>
+        <h3>${good ? (last ? "All 40 days done — now the 4 Full Mock Tests!" : `Tomorrow: Day ${day + 1}`) : `Revise Day ${day}`}</h3><p>${esc(tips)}</p>
+        <div class="qpop-actions">${good && !last ? `<a class="btn primary" href="test.html?id=${next}">Start Day ${day + 1} now</a>` : good && last ? `<a class="btn primary" href="test.html?id=tnpsc-gs-mock01">Start Full Mock Test 1</a>` : `<a class="btn primary" href="test.html?id=${encodeURIComponent(testId)}">Retake Day ${day}</a>`}<a class="btn glass" href="gs.html#gs-journey">View my 40-day plan</a></div>
+      </div>
+      <button class="link qpop-later" type="button">Review my solutions first</button>`, { cls: good ? "win" : "retry" });
+    document.querySelector(".qpop-later").onclick = close;
+  }
+
+  // General Studies full mock tests (100 questions): point to the next mock, or to revision.
+  function afterGSMock(testId, pct) {
+    const no = parseInt(testId.replace(/^tnpsc-gs-mock/, ""), 10) || 1;
+    const next = "tnpsc-gs-mock" + String(no + 1).padStart(2, "0");
+    const good = pct >= PASS, last = no >= 4;
+    const tips = good
+      ? (last ? "You have climbed all four mocks. Keep revising the 'Also know' points and retake the mock with your lowest score." : "Read the solutions of the questions you missed, note the new facts, then take the next mock on another day.")
+      : "Good effort! Check the section-wise table to find your weak units, read their solutions and the matching days of the 40-day plan, then retake this mock.";
+    popup(`
+      <div class="qpop-orb tone-y"><span>🏁</span></div>
+      <p class="qpop-kicker">General Studies · Full Mock Test ${no} of 4</p>
+      <h2>${good ? "Excellent full mock performance!" : "Good effort — let's strengthen the weak units"}</h2>
+      ${starRow(stars(pct))}
+      <p class="qpop-score"><b>${pct}%</b> in Full Mock Test ${no}</p>
+      <div class="qpop-next">
+        <p class="qpop-label">${good ? "➜ Your next step" : "📘 Recommended for you"}</p>
+        <h3>${good ? (last ? "All 4 mock tests done — you are exam ready!" : `Next: Full Mock Test ${no + 1}`) : `Revise and retake Mock ${no}`}</h3><p>${esc(tips)}</p>
+        <div class="qpop-actions">${good && !last ? `<a class="btn primary" href="test.html?id=${next}">Start Mock ${no + 1}</a>` : `<a class="btn primary" href="test.html?id=${encodeURIComponent(testId)}">Retake Mock ${no}</a>`}<a class="btn glass" href="gs.html#gs-mocks">View all mock tests</a></div>
       </div>
       <button class="link qpop-later" type="button">Review my solutions first</button>`, { cls: good ? "win" : "retry" });
     document.querySelector(".qpop-later").onclick = close;
@@ -240,6 +263,7 @@ window.Quest = (function () {
 
   async function afterTest(testId, pct) {
     if (/^tnpsc-gs-day/.test(testId)) return afterGS(testId, pct);
+    if (/^tnpsc-gs-mock/.test(testId)) return afterGSMock(testId, pct);
     if (!window.TEST_INDEX || !window.Store) return;
     let attempts = [];
     try { attempts = await Store.attempts(); } catch (e) {}

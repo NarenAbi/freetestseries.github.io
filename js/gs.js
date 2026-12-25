@@ -53,33 +53,38 @@
     const st = document.getElementById("gs-mstage");
     if (!st || !M.mocks.length) return;
     const nextMock = M.mocks.find((m) => best[m.id] == null);
-    const allDone = M.mocks.every((m) => best[m.id] != null);
-    const steps = M.mocks.map((m, i) => {
+    const doneN = M.mocks.filter((m) => best[m.id] != null).length;
+    const chips = M.mocks.map((m, i) => {
       const b = best[m.id], [c1, c2] = MCOL[i % MCOL.length], isNext = nextMock && nextMock.id === m.id;
       const tag = b != null ? (b >= 60 ? "Well done · beat your best" : "Revise, then retake")
-        : isNext ? (daysDone >= 40 ? "👉 Your next step" : "Best after Day 40") : "Exam-pattern revision";
+        : isNext ? (daysDone >= 40 ? "Your next step" : "Best after Day 40") : "Exam-pattern revision";
       return `
-      <a class="gs-step ${b != null ? "done" : ""} ${isNext ? "next" : ""}" href="${href(m)}" style="--c1:${c1};--c2:${c2};--k:${i}" aria-label="${esc(m.title)}">
-        <span class="gs-coin" aria-hidden="true"><span class="gs-coin-in"><b>${b == null ? m.no : b + "%"}</b><small>${b == null ? "MOCK" : "BEST"}</small></span></span>
-        <span class="gs-cube">
-          <span class="gs-face top" aria-hidden="true"></span>
-          <span class="gs-face side" aria-hidden="true"></span>
-          <span class="gs-face front">
-            <span class="gs-step-no">Step ${m.no}</span>
-            <b class="gs-step-title">Full Mock ${m.no}</b>
-            <span class="gs-step-meta">${m.questions} Qs · ${m.marks} marks · ${m.duration} min</span>
-            <span class="gs-step-tag">${tag}</span>
-            <span class="gs-step-go">${b == null ? "Start" : "Retake"} →</span>
-          </span>
+      <a class="gs-holo ${b != null ? "done" : ""} ${isNext ? "next" : ""}" href="${href(m)}" style="--c1:${c1};--c2:${c2};--k:${i}" aria-label="${esc(m.title)}">
+        <span class="gs-holo-panel">
+          <span class="gs-hc tl"></span><span class="gs-hc tr"></span><span class="gs-hc bl"></span><span class="gs-hc br"></span>
+          <span class="gs-holo-id">MOCK · 0${m.no}</span>
+          <b class="gs-holo-no">${b == null ? m.no : b + "<small>%</small>"}</b>
+          <span class="gs-holo-sub">${b == null ? "Full Mock Test" : "Your best score"}</span>
+          <span class="gs-holo-meta"><i>${m.questions} Qs</i><i>${m.marks} marks</i><i>${m.duration} min</i></span>
+          <span class="gs-holo-tag">${isNext ? "▶ " : b != null ? "✔ " : ""}${tag}</span>
+          <span class="gs-holo-go">${b == null ? "Start" : "Retake"} Mock ${m.no} →</span>
         </span>
+        <span class="gs-holo-beam" aria-hidden="true"></span>
+        <span class="gs-chip" aria-hidden="true"><span class="gs-chip-core"><i></i></span></span>
       </a>`;
     }).join("");
-    st.innerHTML = `<div class="gs-stairs">${steps}
-      <div class="gs-summit ${allDone ? "won" : ""}" aria-hidden="true">
-        <span class="gs-trophy">🏆</span><span class="gs-rays"></span>
-        <b>Exam ready</b><small>${allDone ? "All 4 mocks done!" : "Climb all 4 steps"}</small>
+    st.innerHTML = `<div class="gs-board">
+      <div class="gs-pcb" aria-hidden="true"><i class="gs-trace"></i><i class="gs-trace t2"></i></div>
+      ${chips}
+      <div class="gs-holo gs-final ${doneN === M.mocks.length ? "won" : ""}" aria-hidden="true" style="--c1:#ffd24d;--c2:#ff9f1c;--k:4">
+        <span class="gs-holo-panel"><span class="gs-hc tl"></span><span class="gs-hc tr"></span><span class="gs-hc bl"></span><span class="gs-hc br"></span>
+          <span class="gs-holo-id">YOUR GOAL</span><b class="gs-holo-no">🏆</b><span class="gs-holo-sub">Exam ready</span>
+          <span class="gs-core-bar"><i style="width:${doneN * 25}%"></i></span><span class="gs-holo-tag">${doneN} of 4 mocks completed</span></span>
+        <span class="gs-holo-beam"></span>
+        <span class="gs-chip"><span class="gs-chip-core"><i></i></span></span>
       </div></div>`;
   }
+
 
 
   function render(attempts) {
