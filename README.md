@@ -2,7 +2,7 @@
 
 > GATE EE is hidden for now: `data/gate-ee-mock-01.js` is kept but not listed in `data/index.js`. Add its entry back to show it again. The TNPSC Mixed Practice test (`data/tnpsc-ae-mixed-practice-01.js`) is hidden the same way.
 
-Live site: https://freetestseries.github.io/
+Live site: https://narenabi.github.io/
 
 A free, static mock-test website. No server, no database, no cost.
 The home page has a 3D animated three-phase motor (three.js, bundled in `vendor/`), 3D-tilt cards and scroll animations.
