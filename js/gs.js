@@ -53,23 +53,34 @@
     const st = document.getElementById("gs-mstage");
     if (!st || !M.mocks.length) return;
     const nextMock = M.mocks.find((m) => best[m.id] == null);
-    st.innerHTML = M.mocks.map((m, i) => {
-      const b = best[m.id], [c1, c2] = MCOL[i % MCOL.length];
-      const ring = b == null ? 0 : b;
-      const tag = b != null ? (b >= 60 ? "Well done · try to beat it" : "Revise and retake") : nextMock && nextMock.id === m.id ? (daysDone >= 40 ? "Your next step" : "Best after Day 40") : "Exam-pattern revision";
+    const allDone = M.mocks.every((m) => best[m.id] != null);
+    const steps = M.mocks.map((m, i) => {
+      const b = best[m.id], [c1, c2] = MCOL[i % MCOL.length], isNext = nextMock && nextMock.id === m.id;
+      const tag = b != null ? (b >= 60 ? "Well done · beat your best" : "Revise, then retake")
+        : isNext ? (daysDone >= 40 ? "👉 Your next step" : "Best after Day 40") : "Exam-pattern revision";
       return `
-      <a class="gs-mock ${b != null ? "done" : ""} ${nextMock && nextMock.id === m.id ? "next" : ""}" href="${href(m)}" style="--c1:${c1};--c2:${c2};--k:${i}" aria-label="${esc(m.title)}">
-        <span class="gs-mock-depth" aria-hidden="true"></span>
-        <span class="gs-mock-face">
-          <span class="gs-mock-top"><small>Full Mock</small><b>${m.no}</b></span>
-          <span class="gs-mock-ring" style="--p:${ring}"><b>${b == null ? "100" : b + "%"}</b><small>${b == null ? "questions" : "best score"}</small></span>
-          <span class="gs-mock-meta"><i>📝 ${m.marks} marks</i><i>⏱️ ${m.duration} min</i></span>
-          <span class="gs-mock-tag">${tag}</span>
-          <span class="gs-mock-go">${b == null ? "Start Mock " + m.no : "Retake Mock " + m.no} →</span>
+      <a class="gs-step ${b != null ? "done" : ""} ${isNext ? "next" : ""}" href="${href(m)}" style="--c1:${c1};--c2:${c2};--k:${i}" aria-label="${esc(m.title)}">
+        <span class="gs-coin" aria-hidden="true"><span class="gs-coin-in"><b>${b == null ? m.no : b + "%"}</b><small>${b == null ? "MOCK" : "BEST"}</small></span></span>
+        <span class="gs-cube">
+          <span class="gs-face top" aria-hidden="true"></span>
+          <span class="gs-face side" aria-hidden="true"></span>
+          <span class="gs-face front">
+            <span class="gs-step-no">Step ${m.no}</span>
+            <b class="gs-step-title">Full Mock ${m.no}</b>
+            <span class="gs-step-meta">${m.questions} Qs · ${m.marks} marks · ${m.duration} min</span>
+            <span class="gs-step-tag">${tag}</span>
+            <span class="gs-step-go">${b == null ? "Start" : "Retake"} →</span>
+          </span>
         </span>
       </a>`;
     }).join("");
+    st.innerHTML = `<div class="gs-stairs">${steps}
+      <div class="gs-summit ${allDone ? "won" : ""}" aria-hidden="true">
+        <span class="gs-trophy">🏆</span><span class="gs-rays"></span>
+        <b>Exam ready</b><small>${allDone ? "All 4 mocks done!" : "Climb all 4 steps"}</small>
+      </div></div>`;
   }
+
 
   function render(attempts) {
     const best = {}, days = new Set();
