@@ -38,11 +38,20 @@ def ratio(*xs):
 OUT = {"A": [], "R": []}
 SEEN = set()
 norm = lambda t: re.sub(r"[^a-z0-9]+", " ", t.lower()).strip()
+SKEL = []
+NAMES = None
+def skel(q):
+    ws = re.findall(r"[a-z0-9]+", q.lower())
+    return set(w for w in ws if w not in (NAMES or ()))
 def existing():
-    def Q(q, o, a, e, y=0): SEEN.add(norm(q))
-    for p in glob.glob(os.path.join(HERE, "gs", "[AR]_*.py")):
-        if re.search(r"_5\d\.py$", p): continue
+    def Q(q, o, a, e, y=0): SEEN.add(norm(q)); SKEL.append(q)
+    for p in glob.glob(os.path.join(HERE, "gs", "[AR]_*.py")) + (glob.glob(os.path.join(HERE, "gs", "mock", "[AR]_*.py")) if MOCK_MODE else []):
+        if MOCK_MODE:
+            if os.path.basename(p).startswith(("A_M", "R_M")): continue   # rebuilt now
+        elif re.search(r"_5\d\.py$", p): continue
         exec(open(p, encoding="utf-8").read(), {"Q": Q})
+import sys as _sys
+MOCK_MODE = len(_sys.argv) > 1 and _sys.argv[1] == "mock"
 existing()
 
 POS = {"A": 0, "R": 0}
@@ -50,6 +59,11 @@ CUR = [""]
 def add(unit, q, correct, wrong, expl):
     k = norm(q)
     if k in SEEN: return False
+    if MOCK_MODE:   # mock tests: also refuse questions that differ from an earlier one only by a name or one word
+        a = skel(q)
+        for old in SKEL:
+            b = old if isinstance(old, set) else skel(old)
+            if a and b and len(a & b) / len(a | b) >= 0.8: return False
     opts = [correct] + [w for w in dict.fromkeys(wrong) if w != correct][:3]
     if len(opts) < 4: return False
     # balanced answer letters
@@ -57,7 +71,7 @@ def add(unit, q, correct, wrong, expl):
     rest = opts[1:]; rng.shuffle(rest)
     opts = rest[:p] + [correct] + rest[p:]
     assert "==" in expl and "\n• " in expl, q
-    SEEN.add(k); POS[unit] += 1
+    SEEN.add(k); SKEL.append(q); POS[unit] += 1
     OUT[unit].append((q, opts, "ABCD"[p], expl, CUR[0]))
     return True
 
@@ -992,6 +1006,7 @@ def R_puzzle():
 
 MALE = ["Ravi", "Kumar", "Arun", "Senthil", "Murugan", "Karthik", "Bala", "Vijay", "Siva", "Gopal"]
 FEMALE = ["Meena", "Priya", "Lakshmi", "Kavitha", "Divya", "Anitha", "Revathi", "Malathi", "Sudha", "Geetha"]
+NAMES = set(w.lower() for w in MALE + FEMALE)
 REL = [
  ("Pointing to a man, {m} said, 'He is the son of my father's only son.' How is the man related to {m}?", "Son", ["Brother", "Nephew", "Father"], "'My father's only son' is {m} himself, so the man is {m}'s son."),
  ("Pointing to a woman, {m} said, 'She is the daughter of my grandfather's only son.' How is the woman related to {m}?", "Sister", ["Cousin", "Daughter", "Mother"], "Grandfather's only son = {m}'s father, so she is his father's daughter — his sister."),
@@ -1006,8 +1021,14 @@ REL = [
  ("If P is the mother of Q and Q is the father of R, how is P related to R?", "Grandmother", ["Mother", "Aunt", "Sister"], "P is the mother of R's father, so P is R's (paternal) grandmother."),
  ("{m}'s mother's brother is {m2}. How is {m2} related to {m}?", "Maternal uncle", ["Paternal uncle", "Cousin", "Grandfather"], "A mother's brother is the maternal uncle."),
 ]
+REL_MOCK = [
+ ("Pointing to a girl, {m} said, 'She is the only daughter of my father's wife.' How is the girl related to {m}?", "Sister", ["Daughter", "Cousin", "Niece"], "{m}'s father's wife is {m}'s mother; her only daughter is {m}'s sister."),
+ ("{f}'s husband's father is {m}. How is {m} related to {f}?", "Father-in-law", ["Father", "Uncle", "Brother-in-law"], "The father of one's husband is one's father-in-law."),
+ ("{m} is the son of {m2}. {f} is the wife of {m2}. {f2} is the daughter of {f}. How is {f2} related to {m}?", "Sister", ["Mother", "Cousin", "Aunt"], "{m} and {f2} are both children of {m2} and {f}, so {f2} is {m}'s sister."),
+ ("Pointing to an old man, {f} said, 'His son is my son's uncle.' How is the old man related to {f}, if she has no brother?", "Father-in-law", ["Father", "Grandfather", "Uncle"], "{f} has no brother, so her son's uncle is her husband's brother; his father is her husband's father — her father-in-law."),
+]
 def R_rel(i):
-    t, ans, wr, ex = REL[i]
+    t, ans, wr, ex = (REL_MOCK if MOCK_MODE else REL)[i]
     m, m2 = rng.sample(MALE, 2); f, f2 = rng.sample(FEMALE, 2)
     fm = dict(m=m, m2=m2, f=f, f2=f2)
     e = "%s → ==%s==\n%s" % (ex.format(**fm), ans, rf("rel"))
@@ -1103,7 +1124,59 @@ def write(unit, items, start):
             for q, o, a, e, _ in items[c:c + 20]:
                 fh.write("Q(%r,\n  %r, %r,\n  %r, y=0)\n\n" % (q, o, a, e))
 
-if __name__ == "__main__":
+
+# ---------- mock-test mode: 4 full GS mock tests, every syllabus area once per mock ----------
+# python3 tools/gen-gs-practice.py mock  →  tools/gs/mock/A_M1..4.py (15 each) and R_M1..4.py (9 each; the 10th is a dice question in R_D.py)
+MOCK_A = [  # one row per slot; column m is used in mock m
+  [T_simp, T_simp, T_simp, T_simp],
+  [T_pct_succ, T_pct_consume, T_pct_votes, T_pct_updown],
+  [T_pl_disc, T_pl_basic, T_pl_markup, T_pl_articles],
+  [T_hcf_prod, T_hcf_greatest4, T_hcf_same_rem, T_hcf_frac],
+  [T_hcf_bells, T_hcf_lcm_rem, T_hcf_tiles, T_hcf_rems],
+  [T_ratio_share, T_ratio_abc, T_ratio_mean, T_ratio_expr],
+  [T_ratio_ages, T_avg, T_ratio_ages, T_ap],
+  [T_si_basic, T_si_two, T_si_times, T_si_basic],
+  [T_si_times, T_si_basic, T_si_two, T_si_two],
+  [T_ci_diff, T_ci_half, T_ci_basic, T_ci_diff],
+  [T_ci_basic, T_ci_diff, T_ci_power, T_ci_half],
+  [T_area_circle, T_area_path, T_area_rhombus, T_area_sqdiag],
+  [T_vol_cyl, T_vol_cone, T_vol_sphere, T_vol_cube],
+  [T_work_two, T_work_men, T_work_eff, T_work_back],
+  [T_work_pipes, T_work_leave, T_work_pipes, T_work_wage],
+]
+MOCK_R = [
+  [R_series] * 4, [R_series] * 4, [R_letters] * 4, [R_code] * 4, [R_analogy] * 4, [R_odd] * 4,
+  [R_symbol, R_puzzle, R_symbol, R_puzzle], ["rel"] * 4, [R_cal, R_dir, R_rank, R_cal],
+]
+def mock_main():
+    rng.seed(5150)
+    os.makedirs(os.path.join(HERE, "gs", "mock"), exist_ok=True)
+    ri = 0
+    for m in range(4):
+        for unit, rows in (("A", MOCK_A), ("R", MOCK_R)):
+            OUT[unit] = []
+            for row in rows:
+                done = False
+                for f in [row[m]] + [x for x in row if x != row[m]]:   # same syllabus area: another template if one runs dry
+                    for _ in range(300):
+                        before = len(OUT[unit])
+                        try:
+                            if f == "rel": CUR[0] = "rel"; R_rel(ri % len(REL_MOCK)); ri += 1
+                            else: CUR[0] = f.__name__; f()
+                        except (ZeroDivisionError, ValueError, IndexError): pass
+                        if len(OUT[unit]) > before: done = True; break
+                    if done: break
+                if not done: raise SystemExit("could not make %s" % row[m])
+            fn = os.path.join(HERE, "gs", "mock", "%s_M%d.py" % (unit, m + 1))
+            with open(fn, "w", encoding="utf-8") as fh:
+                fh.write("# Mock test %d · %s · NEW questions in TNPSC style, one per syllabus area (made by tools/gen-gs-practice.py mock)\n" % (m + 1, "Aptitude" if unit == "A" else "Reasoning"))
+                for q, o, a, e, _ in OUT[unit]:
+                    fh.write("Q(%r,\n  %r, %r,\n  %r, y=0)\n\n" % (q, o, a, e))
+            print(fn, len(OUT[unit]), dict(__import__("collections").Counter(x[2] for x in OUT[unit])))
+
+if __name__ == "__main__" and MOCK_MODE:
+    mock_main()
+elif __name__ == "__main__":
     import sys
     nA, nR = int(sys.argv[1]), int(sys.argv[2])
     for p in glob.glob(os.path.join(HERE, "gs", "[AR]_[5-9]?.py")): os.remove(p)

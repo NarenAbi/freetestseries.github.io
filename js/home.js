@@ -88,7 +88,7 @@
     ["🏆", "y", "Full mock tests", `${fullTests.length} full papers`, "200 questions · 300 marks · 3 hours. Feel the real exam, beat the clock and check your overall preparation.", "#full-mocks", "Take a full mock"],
     ["📚", "b", "Revision notebooks", `${notesList.length} notebooks`, "Handwritten-style short notes with every formula, graph and exam tip, for every subject. Read on any device.", "notes.html", "Open the notes"],
     ["💡", "r", "Solutions & analysis", "Every question", "Instant score, accuracy and subject-wise analysis, with a clear step-by-step solution for every question.", "#how", "See how it works"],
-    ["🌅", "t", "General Studies daily tests", "40 days", "30 questions a day in the TNPSC exam pattern — aptitude, reasoning and one GS topic — with friendly solutions that teach.", "gs.html", "Start today's GS test"]
+    ["🌅", "t", "General Studies daily tests", "40 days", "30 questions a day in the TNPSC exam pattern — aptitude, reasoning and one GS topic — then 4 full mock tests of 100 questions, all with friendly solutions that teach.", "gs.html", "Start today's GS test"]
   ];
   document.getElementById("kit-grid").innerHTML = kit.map(([ic, tone, t, n, d, href, cta], i) => `
     <a class="kit-card tilt reveal tone-${tone}${href === "gs.html" ? " kit-wide" : ""}" href="${href}" style="--d:${i * 90}ms">

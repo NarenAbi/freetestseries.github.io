@@ -22,7 +22,7 @@
   const ready = G.days.filter((d) => d.ready);
   document.getElementById("gs-chips").innerHTML = [
     ["🗓️", `${G.days.length} daily tests`], ["❓", `${(ready.length * 30).toLocaleString()} exam-pattern questions`],
-    ["⏱️", "30 questions · 30 minutes"], ["💡", "Solutions that teach"]
+    ["🏁", `${(window.GS_MOCKS && GS_MOCKS.mocks.length) || 4} full mock tests`], ["💡", "Solutions that teach"]
   ].map(([i, t]) => `<li><span>${i}</span>${t}</li>`).join("");
 
   const orbits = document.getElementById("gs-orbits");
@@ -38,12 +38,45 @@
       <span class="gs-bar-n"><b>${u.total || 0}</b><small>questions</small></span>
     </div>`).join("");
 
+  // ---------- full mock tests (exam pattern) ----------
+  const M = window.GS_MOCKS || { pattern: [], mocks: [] };
+  const MCOL = [["#3ee6c8", "#0b7d6c"], ["#ffd24d", "#b8860b"], ["#6aa8ff", "#2f54eb"], ["#ff8fa3", "#b8233a"]];
+  const PCOL = ["#a3e635", "#34d399", "#f87171", "#60a5fa", "#2dd4bf", "#fb923c", "#facc15", "#c084fc"];
+  const mp = document.getElementById("gs-mpattern");
+  if (mp && M.pattern.length) {
+    const tot = M.pattern.reduce((a, x) => a + x[1], 0);
+    mp.innerHTML = `<div class="gs-mbar">${M.pattern.map((x, i) => `<i style="flex:${x[1]};--c:${PCOL[i % PCOL.length]}" title="${esc(x[0])}: ${x[1]}"></i>`).join("")}</div>
+      <ul class="gs-mkey">${M.pattern.map((x, i) => `<li style="--c:${PCOL[i % PCOL.length]}"><i></i>${esc(x[0])} <b>${x[1]}</b></li>`).join("")}</ul>
+      <p class="gs-mtot">${tot} questions in every mock</p>`;
+  }
+  function renderMocks(best, daysDone) {
+    const st = document.getElementById("gs-mstage");
+    if (!st || !M.mocks.length) return;
+    const nextMock = M.mocks.find((m) => best[m.id] == null);
+    st.innerHTML = M.mocks.map((m, i) => {
+      const b = best[m.id], [c1, c2] = MCOL[i % MCOL.length];
+      const ring = b == null ? 0 : b;
+      const tag = b != null ? (b >= 60 ? "Well done · try to beat it" : "Revise and retake") : nextMock && nextMock.id === m.id ? (daysDone >= 40 ? "Your next step" : "Best after Day 40") : "Exam-pattern revision";
+      return `
+      <a class="gs-mock ${b != null ? "done" : ""} ${nextMock && nextMock.id === m.id ? "next" : ""}" href="${href(m)}" style="--c1:${c1};--c2:${c2};--k:${i}" aria-label="${esc(m.title)}">
+        <span class="gs-mock-depth" aria-hidden="true"></span>
+        <span class="gs-mock-face">
+          <span class="gs-mock-top"><small>Full Mock</small><b>${m.no}</b></span>
+          <span class="gs-mock-ring" style="--p:${ring}"><b>${b == null ? "100" : b + "%"}</b><small>${b == null ? "questions" : "best score"}</small></span>
+          <span class="gs-mock-meta"><i>📝 ${m.marks} marks</i><i>⏱️ ${m.duration} min</i></span>
+          <span class="gs-mock-tag">${tag}</span>
+          <span class="gs-mock-go">${b == null ? "Start Mock " + m.no : "Retake Mock " + m.no} →</span>
+        </span>
+      </a>`;
+    }).join("");
+  }
+
   function render(attempts) {
     const best = {}, days = new Set();
     (attempts || []).forEach((a) => {
-      if (!a || !/^tnpsc-gs-day/.test(a.testId || "")) return;
+      if (!a || !/^tnpsc-gs-(day|mock)/.test(a.testId || "")) return;
       const p = a.maxScore ? Math.max(0, Math.round((a.score / a.maxScore) * 100)) : 0;
-      if (!best[a.testId] || p > best[a.testId]) best[a.testId] = p;
+      if (best[a.testId] == null || p > best[a.testId]) best[a.testId] = p;
       days.add(dayKey(new Date(a.at)));
     });
     // streak of consecutive days with at least one GS test
@@ -87,7 +120,7 @@
           <span class="btn primary">Start Day ${next.day} →</span>
         </a>`;
     } else if (G.days.length) {
-      nx.innerHTML = `<div class="mission-card arena"><div class="mission-body"><p class="mission-kicker">🏆 Wonderful!</p><h3>You have completed all ${G.days.length} days</h3><p>Go back to the days with fewer stars, read their solutions once more and retake them. Revision turns knowledge into marks.</p></div></div>`;
+      nx.innerHTML = `<div class="mission-card arena"><div class="mission-body"><p class="mission-kicker">🏆 Wonderful!</p><h3>You have completed all ${G.days.length} days</h3><p>Now take the 4 Full Mock Tests in the real exam pattern. Then go back to the days with fewer stars, read their solutions once more and retake them. Revision turns knowledge into marks.</p></div><a class="btn primary" href="#gs-mocks">Go to the Full Mock Tests →</a></div>`;
     }
 
     // Weeks of day stones
@@ -111,6 +144,7 @@
         </div>
       </div>`;
     }).join("");
+    renderMocks(best, done.length);
     if (window.FX && FX.bindTilt) FX.bindTilt(document.getElementById("gs-next"));
   }
 
