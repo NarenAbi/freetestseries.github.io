@@ -201,7 +201,11 @@ window.GS_INDEX = {
    "unit": "T",
    "topic": "History, Culture, Heritage & Socio-Political Movements in Tamil Nadu",
    "focus": "Pallavas, Cholas, Pandyas and the heritage of Tamil Nadu",
-   "ready": false
+   "ready": true,
+   "mix": [
+    15,
+    0
+   ]
   },
   {
    "day": 12,
