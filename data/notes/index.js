@@ -49,5 +49,8 @@ window.NOTES_INDEX = [
     topics: 12, updated: "2026-12-25", book: { dir: "notes/gs-reasoning/", pages: 38, w: 1167, h: 1653, edition: "Dec 2026" } },
   { slug: "gs-economy", group: "gs", subject: "Indian Economy & TN Development", glyph: "₹", tone: "g", status: "ready", quick: false,
     summary: "Nature of the economy, Five-Year Plans & NITI Aayog, budget & fiscal policy, RBI & banking, Finance Commission & GST, agriculture, industry & jobs, social problems, human development, reservation, Tamil Nadu welfare schemes and e-governance.",
-    topics: 12, updated: "2026-12-25", book: { dir: "notes/gs-economy/", pages: 58, w: 1167, h: 1653, edition: "Dec 2026" } }
+    topics: 12, updated: "2026-12-25", book: { dir: "notes/gs-economy/", pages: 58, w: 1167, h: 1653, edition: "Dec 2026" } },
+  { slug: "gs-tn-history", group: "gs", subject: "Tamil Nadu History & Culture", glyph: "த", tone: "r", status: "ready", quick: false,
+    summary: "Archaeology (Keezhadi, Adichanallur), Sangam age and literature, Thirukkural, Pallavas and Cholas, Bhakti and modern literature, early revolts, freedom struggle, women leaders, Justice Party, Periyar, Anna and Tamil heritage.",
+    topics: 14, updated: "2026-12-25", book: { dir: "notes/gs-tn-history/", pages: 56, w: 1167, h: 1653, edition: "Dec 2026" } }
 ];

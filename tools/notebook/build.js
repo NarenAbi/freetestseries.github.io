@@ -17,7 +17,8 @@ const SUBJECTS = {
   "renewable-energy": { title: "Renewable Energy & Storage", content: "content-re.html", figs: ["figs-re.js"] },
   "gs-aptitude": { title: "GS · Aptitude", content: "content-apt.html", figs: ["figs-apt.js"] },
   "gs-reasoning": { title: "GS · Reasoning", content: "content-rsn.html", figs: ["figs-rsn.js"] },
-  "gs-economy": { title: "GS · Indian Economy & TN Development", content: "content-eco.html", figs: ["figs-eco.js"] }
+  "gs-economy": { title: "GS · Indian Economy & TN Development", content: "content-eco.html", figs: ["figs-eco.js"] },
+  "gs-tn-history": { title: "GS · Tamil Nadu History & Culture", content: "content-tnh.html", figs: ["figs-tnh.js"] }
 };
 (async () => {
   const out = path.resolve(process.argv[2] || "out"); fs.mkdirSync(out, { recursive: true });
