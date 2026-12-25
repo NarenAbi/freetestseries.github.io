@@ -21,19 +21,6 @@
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "Two numbers are in the ratio 2 : 5. If 4 is added to each, the ratio becomes 4 : 9. The numbers are",
-     "options": [
-      "16 and 40",
-      "18 and 45",
-      "20 and 50",
-      "22 and 55"
-     ],
-     "answer": 2,
-     "explanation": "(2k + 4)/(5k + 4) = 4/9 → 18k + 36 = 20k + 16 → k = 10 → <mark class=\"key\">20 and 50</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: 24 : 54 = 4 : 9 ✓</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
      "text": "The greatest 4-digit number exactly divisible by 8, 9 and 12 is",
      "options": [
       "9999",
@@ -212,6 +199,19 @@
      ],
      "answer": 3,
      "explanation": "Total cost = 4,26,000 + 9,000 + 15,000 = 4,50,000. Loss = 9,000 → 9,000/4,50,000 × 100 = <mark class=\"key\">2% loss</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Overhead expenses are added to the cost price.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The solution of (2x − 1)² = 9 is",
+     "options": [
+      "−1",
+      "2",
+      "−1, 2",
+      "1, 2"
+     ],
+     "answer": 2,
+     "explanation": "2x − 1 = ±3 → x = 2 or x = −1 → <mark class=\"key\">−1, 2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A square equation usually has two roots — check both signs.</li></ul></div>"
     }
    ]
   },

@@ -190,19 +190,6 @@
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "A principal becomes ₹2,028 in 2 years at 4% per annum compound interest. Find the principal.",
-     "options": [
-      "₹1,775",
-      "₹1,785",
-      "₹1,875",
-      "₹1,885"
-     ],
-     "answer": 2,
-     "explanation": "P × (26/25)² = 2028 → P = 2028 × 625/676 = 3 × 625 = <mark class=\"key\">₹1,875</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>2028 = 3 × 676 = 3 × 26² — look for squares.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
      "text": "A mat 180 m long is made by 15 women in 12 days. How long will 32 women take to make a mat 512 m long?",
      "options": [
       "16 days",
@@ -212,6 +199,19 @@
      ],
      "answer": 0,
      "explanation": "Days = 12 × (512/180) × (15/32) = (12 × 512 × 15)/(180 × 32) = 92,160/5,760 = <mark class=\"key\">16 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>More work → more days; more workers → fewer days.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Two numbers are in the ratio 2 : 5. If 4 is added to each, the ratio becomes 4 : 9. The numbers are",
+     "options": [
+      "16 and 40",
+      "18 and 45",
+      "20 and 50",
+      "22 and 55"
+     ],
+     "answer": 2,
+     "explanation": "(2k + 4)/(5k + 4) = 4/9 → 18k + 36 = 20k + 16 → k = 10 → <mark class=\"key\">20 and 50</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: 24 : 54 = 4 : 9 ✓</li></ul></div>"
     }
    ]
   },

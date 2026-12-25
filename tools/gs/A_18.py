@@ -29,11 +29,6 @@ Q("In how much time will ₹4,400 become ₹4,851 at 10% per annum compounded ha
   "Half-yearly rate = 5%. 4851/4400 = 1.1025 = (1.05)² → 2 half-years = ==1 year==\n"
   "• Half-yearly: halve the rate, double the periods.", y=2022)
 
-Q("A principal becomes ₹2,028 in 2 years at 4% per annum compound interest. Find the principal.",
-  ["₹1,775", "₹1,785", "₹1,875", "₹1,885"], "C",
-  "P × (26/25)² = 2028 → P = 2028 × 625/676 = 3 × 625 = ==₹1,875==\n"
-  "• 2028 = 3 × 676 = 3 × 26² — look for squares.", y=2022)
-
 Q("A mat 180 m long is made by 15 women in 12 days. How long will 32 women take to make a mat 512 m long?",
   ["16 days", "18 days", "14 days", "12 days"], "A",
   "Days = 12 × (512/180) × (15/32) = (12 × 512 × 15)/(180 × 32) = 92,160/5,760 = ==16 days==\n"

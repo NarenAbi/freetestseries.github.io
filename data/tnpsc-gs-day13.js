@@ -21,19 +21,6 @@
     {
      "type": "mcq",
      "marks": 1.5,
-     "text": "The solution of (2x − 1)² = 9 is",
-     "options": [
-      "−1",
-      "2",
-      "−1, 2",
-      "1, 2"
-     ],
-     "answer": 2,
-     "explanation": "2x − 1 = ±3 → x = 2 or x = −1 → <mark class=\"key\">−1, 2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A square equation usually has two roots — check both signs.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
      "text": "A can do a piece of work in 20 days and B in 30 days. How long will they take together?",
      "options": [
       "15 days",
@@ -212,6 +199,19 @@
      ],
      "answer": 2,
      "explanation": "Five values in order — the middle one is 4a = 8 → a = <mark class=\"key\">2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Median of n (odd) values = the ((n + 1)/2)th value.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The median of 24, 29, 34, 38, 35 and 30 is",
+     "options": [
+      "29",
+      "30",
+      "34",
+      "32"
+     ],
+     "answer": 3,
+     "explanation": "Arrange: 24, 29, 30, 34, 35, 38. Even count → average of 3rd and 4th = (30 + 34)/2 = <mark class=\"key\">32</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Always sort the data before finding the median.</li></ul></div>"
     }
    ]
   },

@@ -34,11 +34,6 @@ Q("Find the value of (1³ + 2³ + 3³ + … + 15³) − (1 + 2 + 3 + … + 15)."
   "Σn = 15 × 16/2 = 120; Σn³ = (Σn)² = 14400. Difference = 14400 − 120 = ==14280==\n"
   "• Sum of cubes = (sum of numbers)².", y=2021)
 
-Q("If 1 + 2 + 3 + … + n = 666, find n.",
-  ["37", "36", "38", "35"], "B",
-  "n(n + 1)/2 = 666 → n(n + 1) = 1332 = 36 × 37 → n = ==36==\n"
-  "• Look for two consecutive numbers near √1332 ≈ 36.5.", y=2021)
-
 Q("The product of two two-digit numbers is 300 and their HCF is 5. The numbers are",
   ["15, 20", "10, 20", "15, 25", "10, 15"], "A",
   "Numbers = 5a, 5b with a, b co-prime: 25ab = 300 → ab = 12 → (3, 4) → ==15 and 20== (both two-digit).\n"
