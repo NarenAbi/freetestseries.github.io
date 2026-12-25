@@ -9,7 +9,7 @@
  "answerNotKnown": true,
  "instructions": [
   "Day 5 of your 40-day General Studies journey. Today's topic: Indian Economy & Development Administration in Tamil Nadu — Reserve Bank of India, banking and monetary policy.",
-  "30 questions · 45 marks · 30 minutes: 11 Aptitude, 4 Reasoning and 15 Economy & TN Admin questions, all from previous TNPSC papers.",
+  "30 questions · 45 marks · 30 minutes: 10 Aptitude, 5 Reasoning and 15 Economy & TN Admin questions, all from previous TNPSC papers.",
   "Each question carries 1½ marks. There is no negative marking. Each question has options (A) to (D) and (E) Answer not known.",
   "This test is made to teach you. After submitting, read every solution — even for the questions you got right — and note the new facts you learn.",
   "Keep calm, read each question carefully, understand it, and then give your answer. All the best!"
@@ -147,19 +147,6 @@
      ],
      "answer": 3,
      "explanation": "Give speeds that fit both conditions: A = 6 units/day, B = 3, C = 2.<br>A + B = 9 units/day × 10 days → total work = 90 units.<br>C alone = 90 ÷ 2 = <mark class=\"key\">45 days</mark><br><span class=\"tip\">💡 Tip: Choosing the total work as an LCM ('units' method) avoids fractions.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>If A is n times as fast as B, A takes 1/n of B's time for the same work.</li><li>Together: 1/T = 1/a + 1/b, so T = ab/(a + b).</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Find the compound interest on ₹12,000 at 8% per annum for 2¼ years, interest compounded yearly.",
-     "options": [
-      "₹2,261.74",
-      "₹2,266.74",
-      "₹2,271.74",
-      "₹2,276.74"
-     ],
-     "answer": 3,
-     "explanation": "For 2 full years: 12000 × 1.08 × 1.08 = ₹13,996.80.<br>For the extra ¼ year, use simple interest at 8/4 = 2%: 13996.80 × 1.02 = ₹14,276.74.<br>CI = 14276.74 − 12000 = <mark class=\"key\">₹2,276.74</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For fractional years: A = P(1 + R/100)<sup>n</sup> × (1 + (f × R)/100), where f is the fraction of the year.</li></ul></div>"
     }
    ]
   },
@@ -217,6 +204,19 @@
      ],
      "answer": 2,
      "explanation": "The code is the sum of letter positions: BOOK = 2 + 15 + 15 + 11 = 43 ✓, PEN = 16 + 5 + 14 = 35 ✓.<br>COPY = 3 + 15 + 16 + 25 = <mark class=\"key\">59</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Learn the positions: E-5, J-10, O-15, T-20, Y-25.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Find the next term: 7, 26, 63, 124, 215, 342, ?",
+     "options": [
+      "391",
+      "421",
+      "471",
+      "511"
+     ],
+     "answer": 3,
+     "explanation": "Each term = n³ − 1: 2³−1 = 7, 3³−1 = 26, … 7³−1 = 342 → 8³ − 1 = <mark class=\"key\">511</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>When terms are near 8, 27, 64, 125 … think of cubes.</li></ul></div>"
     }
    ]
   },

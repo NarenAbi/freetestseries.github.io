@@ -21,6 +21,19 @@
     {
      "type": "mcq",
      "marks": 1.5,
+     "text": "If x% of 600 is 450, find x.",
+     "options": [
+      "60",
+      "48",
+      "75",
+      "89"
+     ],
+     "answer": 2,
+     "explanation": "x/100 × 600 = 450 → 6x = 450 → x = <mark class=\"key\">75</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Quick check: 75% = ¾, and ¾ of 600 = 450.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
      "text": "If 7 : 5 is in proportion to x : 25, then x is",
      "options": [
       "3.5",
@@ -47,6 +60,136 @@
     {
      "type": "mcq",
      "marks": 1.5,
+     "text": "Find the compound interest on ₹15,625 at 8% per annum for 3 years.",
+     "options": [
+      "₹4,068",
+      "₹4,508",
+      "₹4,058",
+      "₹4,085"
+     ],
+     "answer": 2,
+     "explanation": "15,625 × (27/25)³ = 15,625 × 19,683/15,625 = 19,683. CI = 19,683 − 15,625 = <mark class=\"key\">₹4,058</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>8% = 2/25 → rate factor 27/25; 15,625 = 25³ makes it neat.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The ratio of ₹1 to 20 paise is",
+     "options": [
+      "1 : 5",
+      "1 : 2",
+      "2 : 1",
+      "5 : 1"
+     ],
+     "answer": 3,
+     "explanation": "₹1 = 100 paise → 100 : 20 = <mark class=\"key\">5 : 1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Always convert to the same unit before writing a ratio.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The GCD of any two (different) prime numbers is",
+     "options": [
+      "−1",
+      "0",
+      "1",
+      "2"
+     ],
+     "answer": 2,
+     "explanation": "Two different primes have no common factor except 1 → GCD = <mark class=\"key\">1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Numbers with HCF 1 are called co-primes.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "If 48 men working 7 hours a day can do a work in 24 days, in how many days will 28 men working 8 hours a day complete it?",
+     "options": [
+      "36 days",
+      "46 days",
+      "38 days",
+      "40 days"
+     ],
+     "answer": 0,
+     "explanation": "M₁H₁D₁ = M₂H₂D₂ → 48 × 7 × 24 = 28 × 8 × D → D = 8064/224 = <mark class=\"key\">36 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Men × hours × days = total work (man-hours).</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "A and B together can do a work in 16 days, and A alone in 48 days. How long will B alone take?",
+     "options": [
+      "3 days",
+      "12 days",
+      "24 days",
+      "32 days"
+     ],
+     "answer": 2,
+     "explanation": "B = 1/16 − 1/48 = 3/48 − 1/48 = 2/48 = 1/24 → <mark class=\"key\">24 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Units: work = 48; A+B 3/day, A 1/day → B 2/day → 24 days.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "In how much time will ₹4,400 become ₹4,851 at 10% per annum compounded half-yearly?",
+     "options": [
+      "6 months",
+      "1 year",
+      "1½ years",
+      "2 years"
+     ],
+     "answer": 1,
+     "explanation": "Half-yearly rate = 5%. 4851/4400 = 1.1025 = (1.05)² → 2 half-years = <mark class=\"key\">1 year</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Half-yearly: halve the rate, double the periods.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "A principal becomes ₹2,028 in 2 years at 4% per annum compound interest. Find the principal.",
+     "options": [
+      "₹1,775",
+      "₹1,785",
+      "₹1,875",
+      "₹1,885"
+     ],
+     "answer": 2,
+     "explanation": "P × (26/25)² = 2028 → P = 2028 × 625/676 = 3 × 625 = <mark class=\"key\">₹1,875</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>2028 = 3 × 676 = 3 × 26² — look for squares.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "A mat 180 m long is made by 15 women in 12 days. How long will 32 women take to make a mat 512 m long?",
+     "options": [
+      "16 days",
+      "18 days",
+      "14 days",
+      "12 days"
+     ],
+     "answer": 0,
+     "explanation": "Days = 12 × (512/180) × (15/32) = (12 × 512 × 15)/(180 × 32) = 92,160/5,760 = <mark class=\"key\">16 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>More work → more days; more workers → fewer days.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Two numbers are in the ratio 2 : 5. If 4 is added to each, the ratio becomes 4 : 9. The numbers are",
+     "options": [
+      "16 and 40",
+      "18 and 45",
+      "20 and 50",
+      "22 and 55"
+     ],
+     "answer": 2,
+     "explanation": "(2k + 4)/(5k + 4) = 4/9 → 18k + 36 = 20k + 16 → k = 10 → <mark class=\"key\">20 and 50</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: 24 : 54 = 4 : 9 ✓</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The greatest 4-digit number exactly divisible by 8, 9 and 12 is",
+     "options": [
+      "9999",
+      "9996",
+      "9696",
+      "9936"
+     ],
+     "answer": 3,
+     "explanation": "LCM(8, 9, 12) = 72. 9999 ÷ 72 leaves 63 → 9999 − 63 = <mark class=\"key\">9936</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Greatest n-digit multiple = largest n-digit number − remainder.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
      "text": "Find the smallest five-digit number exactly divisible by 16, 24, 36 and 54.",
      "options": [
       "10432",
@@ -69,149 +212,6 @@
      ],
      "answer": 0,
      "explanation": "Adding: 2(a + b + c) = 21k → 28 = 21k → k = 4/3. Then a + b = 6k = 8.<br>c = (a + b + c) − (a + b) = 14 − 8 = <mark class=\"key\">6</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Adding all three pair-sums gives twice the total.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "In an examination of 480 students, 85% of the girls and 70% of the boys passed. If the overall pass percentage was 75%, how many boys appeared?",
-     "options": [
-      "370",
-      "360",
-      "340",
-      "320"
-     ],
-     "answer": 3,
-     "explanation": "Alligation: girls : boys = (75 − 70) : (85 − 75) = 5 : 10 = 1 : 2.<br>Boys = 480 × 2/3 = <mark class=\"key\">320</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: girls 160 × 0.85 = 136, boys 320 × 0.7 = 224 → 360/480 = 75% ✓</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "If ₹1,600 is divided between A and B in the ratio 3 : 5, B's share is",
-     "options": [
-      "₹200",
-      "₹480",
-      "₹800",
-      "₹1,000"
-     ],
-     "answer": 3,
-     "explanation": "B = 1600 × 5/8 = <mark class=\"key\">₹1,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A gets 600; check 600 + 1000 = 1600 ✓</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Sathish borrowed ₹52,000 at simple interest. After 4 years he repaid ₹79,040 in all. Find the rate of interest.",
-     "options": [
-      "11%",
-      "12%",
-      "13%",
-      "14%"
-     ],
-     "answer": 2,
-     "explanation": "Interest = 79,040 − 52,000 = 27,040. R = 27,040 × 100 / (52,000 × 4) = 27,04,000 / 2,08,000 = <mark class=\"key\">13%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: 13% of 52,000 = 6,760 per year × 4 = 27,040 ✓</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Simplify: (4356 × 4356 − 2171 × 2171) ÷ (4356 + 2171)",
-     "options": [
-      "2185",
-      "6527",
-      "4356",
-      "2171"
-     ],
-     "answer": 0,
-     "explanation": "a² − b² = (a + b)(a − b). Dividing by (a + b) leaves a − b = 4356 − 2171 = <mark class=\"key\">2185</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Look for algebraic identities before multiplying big numbers.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "A motorcycle was worth ₹70,000 two years ago. It depreciates at 4% per annum. Find its present value.",
-     "options": [
-      "₹67,000",
-      "₹50,000",
-      "₹64,512",
-      "₹66,000"
-     ],
-     "answer": 2,
-     "explanation": "70,000 × 0.96 = 67,200 → × 0.96 = <mark class=\"key\">₹64,512</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Depreciation: value = P(1 − r/100)<sup>n</sup>.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The LCM of two consecutive prime numbers is equal to their",
-     "options": [
-      "Sum",
-      "Product",
-      "Difference",
-      "HCF"
-     ],
-     "answer": 1,
-     "explanation": "Two different primes are co-prime (HCF 1), so LCM = <mark class=\"key\">product</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Example: 5 and 7 → LCM 35.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The ratio of the area of a circle to the area of its semicircle is",
-     "options": [
-      "1 : 2",
-      "2 : 1",
-      "4 : 1",
-      "1 : 4"
-     ],
-     "answer": 1,
-     "explanation": "Semicircle = half the circle → πr² : πr²/2 = <mark class=\"key\">2 : 1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Perimeter of a semicircle = πr + 2r.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Senthil bought a car for ₹4,26,000, paid ₹9,000 for transport and ₹15,000 for insurance, and sold it for ₹4,41,000. What is his gain or loss percent?",
-     "options": [
-      "Gain 5%",
-      "Loss 5%",
-      "Gain 2%",
-      "Loss 2%"
-     ],
-     "answer": 3,
-     "explanation": "Total cost = 4,26,000 + 9,000 + 15,000 = 4,50,000. Loss = 9,000 → 9,000/4,50,000 × 100 = <mark class=\"key\">2% loss</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Overhead expenses are added to the cost price.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The solution of (2x − 1)² = 9 is",
-     "options": [
-      "−1",
-      "2",
-      "−1, 2",
-      "1, 2"
-     ],
-     "answer": 2,
-     "explanation": "2x − 1 = ±3 → x = 2 or x = −1 → <mark class=\"key\">−1, 2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A square equation usually has two roots — check both signs.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "A can do a piece of work in 20 days and B in 30 days. How long will they take together?",
-     "options": [
-      "15 days",
-      "12 days",
-      "20 days",
-      "25 days"
-     ],
-     "answer": 1,
-     "explanation": "Together = ab/(a + b) = 20 × 30 / 50 = <mark class=\"key\">12 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Units: work = 60; A 3/day, B 2/day → 5/day → 12 days.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "₹46,000 was lent at simple interest. At the end of 1 year 9 months the amount was ₹52,440. Find the rate of interest per year.",
-     "options": [
-      "5%",
-      "6%",
-      "7%",
-      "8%"
-     ],
-     "answer": 3,
-     "explanation": "SI = 6,440. Time = 1¾ = 7/4 years. R = 6,440 × 100 / (46,000 × 7/4) = 6,44,000 / 80,500 = <mark class=\"key\">8%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Convert months to years: 9 months = 3/4 year.</li></ul></div>"
     }
    ]
   },

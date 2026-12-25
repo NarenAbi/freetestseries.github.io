@@ -21,6 +21,19 @@
     {
      "type": "mcq",
      "marks": 1.5,
+     "text": "A room is 825 cm long, 675 cm broad and 450 cm high. Find the longest tape that can measure all three dimensions exactly.",
+     "options": [
+      "44,550 cm",
+      "14,850 cm",
+      "75 cm",
+      "13,850 cm"
+     ],
+     "answer": 2,
+     "explanation": "We need HCF(825, 675, 450).<br>825 = 3 × 5² × 11, 675 = 3³ × 5², 450 = 2 × 3² × 5² → HCF = 3 × 25 = <mark class=\"key\">75 cm</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Longest that measures exactly' → HCF.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
      "text": "What is the smallest 5-digit number exactly divisible by both 72 and 108?",
      "options": [
       "10000",
@@ -199,19 +212,6 @@
      ],
      "answer": 2,
      "explanation": "For 2 years: CI − SI = P(r/100)<sup>2</sup> = 8000 × (1/10)<sup>2</sup> = <mark class=\"key\">₹80</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>SI = 1600, CI = 8000 × 1.21 − 8000 = 1680 → difference 80.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "A sum at 4% compound interest per annum becomes ₹2,028 in 2 years. Find the principal.",
-     "options": [
-      "₹1,578",
-      "₹1,785",
-      "₹1,875",
-      "₹1,800"
-     ],
-     "answer": 2,
-     "explanation": "P × (1.04)<sup>2</sup> = 2028 → P × 1.0816 = 2028 → P = <mark class=\"key\">₹1,875</mark><br><span class=\"tip\">💡 Tip: 1.04 = 26/25, so P = 2028 × 625/676 = 3 × 625 = 1875 (676 × 3 = 2028).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Writing rates as fractions (4% = 1/25, 5% = 1/20, 10% = 1/10) makes CI sums easy without a calculator.</li></ul></div>"
     }
    ]
   },

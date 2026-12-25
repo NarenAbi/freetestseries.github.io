@@ -21,6 +21,19 @@
     {
      "type": "mcq",
      "marks": 1.5,
+     "text": "A sum at simple interest amounts to ₹815 at the end of the 3rd year and ₹854 at the end of the 4th year. Find the sum.",
+     "options": [
+      "₹650",
+      "₹690",
+      "₹698",
+      "₹700"
+     ],
+     "answer": 2,
+     "explanation": "One year's interest = 854 − 815 = ₹39. Interest for 3 years = 117.<br>Principal = 815 − 117 = <mark class=\"key\">₹698</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Under SI the interest is the same every year.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
      "text": "The population of a town grows at 8% per annum. It was 8,01,900 in 2021. Find the population in 2019.",
      "options": [
       "6,87,500",
@@ -199,19 +212,6 @@
      ],
      "answer": 1,
      "explanation": "Original × 1.2 = 96 → original = 96/1.2 = <mark class=\"key\">₹80</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Do NOT subtract 20% of 96 (that gives 76.80, a common mistake).</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "A room is 825 cm long, 675 cm broad and 450 cm high. Find the longest tape that can measure all three dimensions exactly.",
-     "options": [
-      "44,550 cm",
-      "14,850 cm",
-      "75 cm",
-      "13,850 cm"
-     ],
-     "answer": 2,
-     "explanation": "We need HCF(825, 675, 450).<br>825 = 3 × 5² × 11, 675 = 3³ × 5², 450 = 2 × 3² × 5² → HCF = 3 × 25 = <mark class=\"key\">75 cm</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Longest that measures exactly' → HCF.</li></ul></div>"
     }
    ]
   },

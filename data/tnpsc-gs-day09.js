@@ -21,6 +21,19 @@
     {
      "type": "mcq",
      "marks": 1.5,
+     "text": "A sum at 4% compound interest per annum becomes ₹2,028 in 2 years. Find the principal.",
+     "options": [
+      "₹1,578",
+      "₹1,785",
+      "₹1,875",
+      "₹1,800"
+     ],
+     "answer": 2,
+     "explanation": "P × (1.04)<sup>2</sup> = 2028 → P × 1.0816 = 2028 → P = <mark class=\"key\">₹1,875</mark><br><span class=\"tip\">💡 Tip: 1.04 = 26/25, so P = 2028 × 625/676 = 3 × 625 = 1875 (676 × 3 = 2028).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Writing rates as fractions (4% = 1/25, 5% = 1/20, 10% = 1/10) makes CI sums easy without a calculator.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
      "text": "Two numbers are in the ratio 3 : 5. If their sum is 144, what is the larger number?",
      "options": [
       "48",
@@ -199,19 +212,6 @@
      ],
      "answer": 3,
      "explanation": "Put x = 2, y = 3: (6 + 6) : (4 + 15) = <mark class=\"key\">12 : 19</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Substituting the ratio terms directly is the fastest way.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Three numbers are in the ratio 2 : 3 : 5 and their LCM is 900. Their HCF is",
-     "options": [
-      "30",
-      "60",
-      "90",
-      "150"
-     ],
-     "answer": 0,
-     "explanation": "Numbers = 2k, 3k, 5k → LCM = 30k = 900 → k = 30. HCF = k = <mark class=\"key\">30</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>When ratio terms are co-prime, the HCF of the numbers is the common multiplier k.</li></ul></div>"
     }
    ]
   },

@@ -131,8 +131,8 @@ window.GS_INDEX = {
    "focus": "Reserve Bank of India, banking and monetary policy",
    "ready": true,
    "mix": [
-    11,
-    4
+    10,
+    5
    ]
   },
   {
@@ -225,7 +225,11 @@ window.GS_INDEX = {
    "unit": "P",
    "topic": "Indian Polity",
    "focus": "Directive Principles, Fundamental Duties and amendments",
-   "ready": false
+   "ready": true,
+   "mix": [
+    15,
+    0
+   ]
   },
   {
    "day": 14,

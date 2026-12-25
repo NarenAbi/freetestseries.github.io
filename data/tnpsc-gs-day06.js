@@ -21,6 +21,19 @@
     {
      "type": "mcq",
      "marks": 1.5,
+     "text": "Find the compound interest on ₹12,000 at 8% per annum for 2¼ years, interest compounded yearly.",
+     "options": [
+      "₹2,261.74",
+      "₹2,266.74",
+      "₹2,271.74",
+      "₹2,276.74"
+     ],
+     "answer": 3,
+     "explanation": "For 2 full years: 12000 × 1.08 × 1.08 = ₹13,996.80.<br>For the extra ¼ year, use simple interest at 8/4 = 2%: 13996.80 × 1.02 = ₹14,276.74.<br>CI = 14276.74 − 12000 = <mark class=\"key\">₹2,276.74</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For fractional years: A = P(1 + R/100)<sup>n</sup> × (1 + (f × R)/100), where f is the fraction of the year.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
      "text": "In how many years will a sum of money double itself at 20% per annum simple interest?",
      "options": [
       "5 years 3 months",
@@ -199,19 +212,6 @@
      ],
      "answer": 1,
      "explanation": "SI = 25000 × 8 × 3 / 100 = 250 × 24 = <mark class=\"key\">₹6,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>8% × 3 years = 24% of the principal.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "A sum at simple interest amounts to ₹815 at the end of the 3rd year and ₹854 at the end of the 4th year. Find the sum.",
-     "options": [
-      "₹650",
-      "₹690",
-      "₹698",
-      "₹700"
-     ],
-     "answer": 2,
-     "explanation": "One year's interest = 854 − 815 = ₹39. Interest for 3 years = 117.<br>Principal = 815 − 117 = <mark class=\"key\">₹698</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Under SI the interest is the same every year.</li></ul></div>"
     }
    ]
   },

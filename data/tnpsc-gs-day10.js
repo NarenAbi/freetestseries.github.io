@@ -21,6 +21,19 @@
     {
      "type": "mcq",
      "marks": 1.5,
+     "text": "Three numbers are in the ratio 2 : 3 : 5 and their LCM is 900. Their HCF is",
+     "options": [
+      "30",
+      "60",
+      "90",
+      "150"
+     ],
+     "answer": 0,
+     "explanation": "Numbers = 2k, 3k, 5k → LCM = 30k = 900 → k = 30. HCF = k = <mark class=\"key\">30</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>When ratio terms are co-prime, the HCF of the numbers is the common multiplier k.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
      "text": "During the Aadi sale the price of a shirt drops from ₹90 to ₹50. What is the percentage decrease?",
      "options": [
       "40%",
@@ -199,19 +212,6 @@
      ],
      "answer": 1,
      "explanation": "30% of 400 = 120; 25% of 120 = <mark class=\"key\">30</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Order does not matter: 25% of 400 = 100, then 30% of 100 = 30.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "If x% of 600 is 450, find x.",
-     "options": [
-      "60",
-      "48",
-      "75",
-      "89"
-     ],
-     "answer": 2,
-     "explanation": "x/100 × 600 = 450 → 6x = 450 → x = <mark class=\"key\">75</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Quick check: 75% = ¾, and ¾ of 600 = 450.</li></ul></div>"
     }
    ]
   },

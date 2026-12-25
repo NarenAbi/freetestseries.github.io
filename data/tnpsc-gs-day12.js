@@ -21,6 +21,149 @@
     {
      "type": "mcq",
      "marks": 1.5,
+     "text": "In an examination of 480 students, 85% of the girls and 70% of the boys passed. If the overall pass percentage was 75%, how many boys appeared?",
+     "options": [
+      "370",
+      "360",
+      "340",
+      "320"
+     ],
+     "answer": 3,
+     "explanation": "Alligation: girls : boys = (75 − 70) : (85 − 75) = 5 : 10 = 1 : 2.<br>Boys = 480 × 2/3 = <mark class=\"key\">320</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: girls 160 × 0.85 = 136, boys 320 × 0.7 = 224 → 360/480 = 75% ✓</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "If ₹1,600 is divided between A and B in the ratio 3 : 5, B's share is",
+     "options": [
+      "₹200",
+      "₹480",
+      "₹800",
+      "₹1,000"
+     ],
+     "answer": 3,
+     "explanation": "B = 1600 × 5/8 = <mark class=\"key\">₹1,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A gets 600; check 600 + 1000 = 1600 ✓</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Sathish borrowed ₹52,000 at simple interest. After 4 years he repaid ₹79,040 in all. Find the rate of interest.",
+     "options": [
+      "11%",
+      "12%",
+      "13%",
+      "14%"
+     ],
+     "answer": 2,
+     "explanation": "Interest = 79,040 − 52,000 = 27,040. R = 27,040 × 100 / (52,000 × 4) = 27,04,000 / 2,08,000 = <mark class=\"key\">13%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: 13% of 52,000 = 6,760 per year × 4 = 27,040 ✓</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Simplify: (4356 × 4356 − 2171 × 2171) ÷ (4356 + 2171)",
+     "options": [
+      "2185",
+      "6527",
+      "4356",
+      "2171"
+     ],
+     "answer": 0,
+     "explanation": "a² − b² = (a + b)(a − b). Dividing by (a + b) leaves a − b = 4356 − 2171 = <mark class=\"key\">2185</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Look for algebraic identities before multiplying big numbers.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "A motorcycle was worth ₹70,000 two years ago. It depreciates at 4% per annum. Find its present value.",
+     "options": [
+      "₹67,000",
+      "₹50,000",
+      "₹64,512",
+      "₹66,000"
+     ],
+     "answer": 2,
+     "explanation": "70,000 × 0.96 = 67,200 → × 0.96 = <mark class=\"key\">₹64,512</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Depreciation: value = P(1 − r/100)<sup>n</sup>.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The LCM of two consecutive prime numbers is equal to their",
+     "options": [
+      "Sum",
+      "Product",
+      "Difference",
+      "HCF"
+     ],
+     "answer": 1,
+     "explanation": "Two different primes are co-prime (HCF 1), so LCM = <mark class=\"key\">product</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Example: 5 and 7 → LCM 35.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The ratio of the area of a circle to the area of its semicircle is",
+     "options": [
+      "1 : 2",
+      "2 : 1",
+      "4 : 1",
+      "1 : 4"
+     ],
+     "answer": 1,
+     "explanation": "Semicircle = half the circle → πr² : πr²/2 = <mark class=\"key\">2 : 1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Perimeter of a semicircle = πr + 2r.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "Senthil bought a car for ₹4,26,000, paid ₹9,000 for transport and ₹15,000 for insurance, and sold it for ₹4,41,000. What is his gain or loss percent?",
+     "options": [
+      "Gain 5%",
+      "Loss 5%",
+      "Gain 2%",
+      "Loss 2%"
+     ],
+     "answer": 3,
+     "explanation": "Total cost = 4,26,000 + 9,000 + 15,000 = 4,50,000. Loss = 9,000 → 9,000/4,50,000 × 100 = <mark class=\"key\">2% loss</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Overhead expenses are added to the cost price.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "The solution of (2x − 1)² = 9 is",
+     "options": [
+      "−1",
+      "2",
+      "−1, 2",
+      "1, 2"
+     ],
+     "answer": 2,
+     "explanation": "2x − 1 = ±3 → x = 2 or x = −1 → <mark class=\"key\">−1, 2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A square equation usually has two roots — check both signs.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "A can do a piece of work in 20 days and B in 30 days. How long will they take together?",
+     "options": [
+      "15 days",
+      "12 days",
+      "20 days",
+      "25 days"
+     ],
+     "answer": 1,
+     "explanation": "Together = ab/(a + b) = 20 × 30 / 50 = <mark class=\"key\">12 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Units: work = 60; A 3/day, B 2/day → 5/day → 12 days.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
+     "text": "₹46,000 was lent at simple interest. At the end of 1 year 9 months the amount was ₹52,440. Find the rate of interest per year.",
+     "options": [
+      "5%",
+      "6%",
+      "7%",
+      "8%"
+     ],
+     "answer": 3,
+     "explanation": "SI = 6,440. Time = 1¾ = 7/4 years. R = 6,440 × 100 / (46,000 × 7/4) = 6,44,000 / 80,500 = <mark class=\"key\">8%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Convert months to years: 9 months = 3/4 year.</li></ul></div>"
+    },
+    {
+     "type": "mcq",
+     "marks": 1.5,
      "text": "When two dice are rolled, the number of outcomes in which the sum of the faces is 8 is",
      "options": [
       "4",
@@ -69,149 +212,6 @@
      ],
      "answer": 2,
      "explanation": "Sₙ = n/2 [2 + 4(n − 1)] = n(2n − 1) = 190 → n = 10 (10 × 19 = 190) → <mark class=\"key\">10 terms</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Sₙ = n/2 [2a + (n − 1)d].</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The ages of Rahul and Haroon are in the ratio 5 : 7. Four years later the sum of their ages will be 56. Find their present ages.",
-     "options": [
-      "15, 21",
-      "20, 28",
-      "25, 35",
-      "24, 32"
-     ],
-     "answer": 1,
-     "explanation": "5k + 7k + 8 = 56 → 12k = 48 → k = 4 → <mark class=\"key\">20 and 28</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Each person adds 4 years, so the sum grows by 8.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The price of an item is increased by 20% and then decreased by 20%. The final price is",
-     "options": [
-      "20% less",
-      "20% more",
-      "4% less",
-      "Unchanged"
-     ],
-     "answer": 2,
-     "explanation": "100 → 120 → 120 × 0.8 = 96 → <mark class=\"key\">4% less</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Shortcut: +x% then −x% always gives a loss of x²/100 %.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "There are 560 students in a school, of whom 320 are boys. Find the percentage of girls.",
-     "options": [
-      "42.86%",
-      "40.26%",
-      "42.68%",
-      "40.32%"
-     ],
-     "answer": 0,
-     "explanation": "Girls = 240 → 240/560 × 100 = 3/7 × 100 = <mark class=\"key\">42.86%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1/7 = 14.29%, so 3/7 = 42.86%.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The mean of p, q, r, s and t is 28. The mean of p, r and t is 24. Find the mean of q and s.",
-     "options": [
-      "34",
-      "26",
-      "22",
-      "20"
-     ],
-     "answer": 0,
-     "explanation": "Total = 5 × 28 = 140; p + r + t = 72 → q + s = 68 → mean = <mark class=\"key\">34</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Mean × count = total — always convert means to totals.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The value of a motorcycle 2 years ago was ₹60,000. It depreciates at 5% per annum. Find its present value.",
-     "options": [
-      "₹54,000",
-      "₹54,050",
-      "₹54,500",
-      "₹54,150"
-     ],
-     "answer": 3,
-     "explanation": "60,000 × 0.95 = 57,000 → × 0.95 = <mark class=\"key\">₹54,150</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Two years of r% depreciation: multiply by (1 − r/100) twice.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "A and B invest in a business in the ratio 3 : 2. If 5% of the total profit goes to charity and A's share is ₹855, the total profit is",
-     "options": [
-      "₹1,425",
-      "₹1,576",
-      "₹1,500",
-      "₹1,537.50"
-     ],
-     "answer": 2,
-     "explanation": "A gets 3/5 of 95% = 57% of the profit. 57% = 855 → 1% = 15 → total = <mark class=\"key\">₹1,500</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Take the charity out first, then split the remainder in the ratio.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "A number decreased by 20% gives 80. Find the number.",
-     "options": [
-      "40",
-      "60",
-      "100",
-      "120"
-     ],
-     "answer": 2,
-     "explanation": "80% of x = 80 → x = <mark class=\"key\">100</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>After a decrease of r%, the value is (100 − r)% of the original.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "If the median of a, 2a, 4a, 6a, 9a (a &gt; 0) is 8, find a.",
-     "options": [
-      "8",
-      "6",
-      "2",
-      "10"
-     ],
-     "answer": 2,
-     "explanation": "Five values in order — the middle one is 4a = 8 → a = <mark class=\"key\">2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Median of n (odd) values = the ((n + 1)/2)th value.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "The median of 24, 29, 34, 38, 35 and 30 is",
-     "options": [
-      "29",
-      "30",
-      "34",
-      "32"
-     ],
-     "answer": 3,
-     "explanation": "Arrange: 24, 29, 30, 34, 35, 38. Even count → average of 3rd and 4th = (30 + 34)/2 = <mark class=\"key\">32</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Always sort the data before finding the median.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "For which set of numbers are the mean, median and mode all equal?",
-     "options": [
-      "2, 2, 2, 4",
-      "1, 3, 3, 3, 5",
-      "1, 1, 2, 5, 6",
-      "1, 1, 1, 2, 5"
-     ],
-     "answer": 1,
-     "explanation": "1, 3, 3, 3, 5 → mean 15/5 = 3, median 3, mode 3 → <mark class=\"key\">1, 3, 3, 3, 5</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A symmetric distribution has mean = median = mode.</li></ul></div>"
-    },
-    {
-     "type": "mcq",
-     "marks": 1.5,
-     "text": "Find the value of (1³ + 2³ + 3³ + … + 15³) − (1 + 2 + 3 + … + 15).",
-     "options": [
-      "14400",
-      "14200",
-      "14280",
-      "14520"
-     ],
-     "answer": 2,
-     "explanation": "Σn = 15 × 16/2 = 120; Σn³ = (Σn)² = 14400. Difference = 14400 − 120 = <mark class=\"key\">14280</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Sum of cubes = (sum of numbers)².</li></ul></div>"
     }
    ]
   },
