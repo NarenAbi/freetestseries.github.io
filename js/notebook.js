@@ -25,11 +25,15 @@
 
   const src = (i) => `${book.dir}pages/${String(i + 1).padStart(3, "0")}.webp`;
 
+  // Keep only the pages near the open page in memory. Each page is a large
+  // picture; on iPhones Safari closes the tab when too many stay loaded.
+  const BLANK = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
   function loadAround(i) {
-    const pages = wrap.querySelectorAll(".bk-page img[data-src]");
-    pages.forEach((img) => {
+    wrap.querySelectorAll(".bk-page img[data-n]").forEach((img) => {
       const n = +img.dataset.n;
-      if (n >= i - 2 && n <= i + 5) { img.src = img.dataset.src; img.removeAttribute("data-src"); }
+      const near = n >= i - 3 && n <= i + 6;
+      if (near && img.dataset.src) { img.src = img.dataset.src; img.removeAttribute("data-src"); }
+      else if (!near && !img.dataset.src) { img.dataset.src = src(n); img.src = BLANK; }
     });
   }
 
@@ -83,7 +87,7 @@
       const d = document.createElement("div");
       d.className = "bk-page";
       if (i === 0 || i === total - 1) d.dataset.density = "hard";
-      d.innerHTML = `<img data-n="${i}" data-src="${src(i)}" alt="Page ${i + 1}" draggable="false"><span class="bk-num">${i + 1}</span>`;
+      d.innerHTML = `<img data-n="${i}" data-src="${src(i)}" src="${BLANK}" decoding="async" alt="Page ${i + 1}" draggable="false"><span class="bk-num">${i + 1}</span>`;
       el.appendChild(d);
     }
     const { w, h } = size();
