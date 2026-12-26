@@ -29,7 +29,17 @@
       "108"
      ],
      "answer": 0,
-     "explanation": "Other = HCF × LCM ÷ given number = 18 × 630 ÷ 90 = <mark class=\"key\">126</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Greatest number that divides…' → HCF · 'least number divisible by…' → LCM.</li><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li></ul></div>"
+     "explanation": "Other = HCF × LCM ÷ given number = 18 × 630 ÷ 90 = <mark class=\"key\">126</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Greatest number that divides…' → HCF · 'least number divisible by…' → LCM.</li><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li></ul></div>",
+     "ta": {
+      "text": "இரு எண்களின் மீ.பொ.கா. 18, மீ.சி.ம. 630. ஓர் எண் 90 எனில், மற்றொன்றைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மற்றொன்று = மீ.பொ.கா. × மீ.சி.ம. ÷ கொடுக்கப்பட்ட எண் = 18 × 630 ÷ 90 = <mark class=\"key\">126</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>'வகுக்கும் மிகப்பெரிய எண்…' → மீ.பொ.கா. · 'வகுபடும் மிகச்சிறிய எண்…' → மீ.சி.ம.</li><li>இரு எண்களின் பெருக்கற்பலன் = மீ.பொ.கா. × மீ.சி.ம. (இரண்டு எண்களுக்கு மட்டும்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "5,700"
      ],
      "answer": 1,
-     "explanation": "Sum of first n odd numbers = n² = 75² = <mark class=\"key\">5,625</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1 + 2 + … + n = n(n + 1)/2 · sum of first n odd numbers = n².</li><li>Number of terms = (last − first)/d + 1.</li></ul></div>"
+     "explanation": "Sum of first n odd numbers = n² = 75² = <mark class=\"key\">5,625</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1 + 2 + … + n = n(n + 1)/2 · sum of first n odd numbers = n².</li><li>Number of terms = (last − first)/d + 1.</li></ul></div>",
+     "ta": {
+      "text": "முதல் 75 ஒற்றை இயல் எண்களின் கூடுதலைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "முதல் n ஒற்றை எண்களின் கூடுதல் = n² = 75² = <mark class=\"key\">5,625</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1 + 2 + … + n = n(n + 1)/2 · முதல் n ஒற்றை எண்களின் கூடுதல் = n².</li><li>உறுப்புகளின் எண்ணிக்கை = (கடைசி − முதல்)/d + 1.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "456 m²"
      ],
      "answer": 3,
-     "explanation": "Outer = 46 × 36 = 1656 m², lawn = 1200 m² → path = <mark class=\"key\">456 m²</mark><br><span class=\"tip\">💡 Tip: Outside path area = 2w(l + b) + 4w².</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Circle: area πr², circumference 2πr · semicircle perimeter = πr + 2r.</li><li>Side up by x% → area up by (2x + x²/100)%.</li></ul></div>"
+     "explanation": "Outer = 46 × 36 = 1656 m², lawn = 1200 m² → path = <mark class=\"key\">456 m²</mark><br><span class=\"tip\">💡 Tip: Outside path area = 2w(l + b) + 4w².</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Circle: area πr², circumference 2πr · semicircle perimeter = πr + 2r.</li><li>Side up by x% → area up by (2x + x²/100)%.</li></ul></div>",
+     "ta": {
+      "text": "40 மீ. × 30 மீ. அளவுள்ள செவ்வக வடிவப் புல்வெளியைச் சுற்றி வெளிப்புறமாக 3 மீ. அகலமுள்ள பாதை உள்ளது. பாதையின் பரப்பளவைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "வெளிப்பரப்பு = 46 × 36 = 1656 மீ.², புல்வெளி = 1200 மீ.² → பாதை = <mark class=\"key\">456 மீ.²</mark><br><span class=\"tip\">💡 குறிப்பு: வெளிப்புறப் பாதையின் பரப்பு = 2w(l + b) + 4w².</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வட்டம்: பரப்பளவு πr², சுற்றளவு 2πr · அரைவட்டச் சுற்றளவு = πr + 2r.</li><li>பக்கம் x% கூடினால் → பரப்பளவு (2x + x²/100)% கூடும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "84 m"
      ],
      "answer": 1,
-     "explanation": "Diagonal = √(48² + 36²) = √3600 = <mark class=\"key\">60 m</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Circle: area πr², circumference 2πr · semicircle perimeter = πr + 2r.</li><li>Rhombus area = ½ d₁d₂ · square area = ½ (diagonal)².</li></ul></div>"
+     "explanation": "Diagonal = √(48² + 36²) = √3600 = <mark class=\"key\">60 m</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Circle: area πr², circumference 2πr · semicircle perimeter = πr + 2r.</li><li>Rhombus area = ½ d₁d₂ · square area = ½ (diagonal)².</li></ul></div>",
+     "ta": {
+      "text": "ஒரு செவ்வகத்தின் நீளம் 48 மீ., அகலம் 36 மீ. அதன் மூலைவிட்டத்தைக் காண்க.",
+      "options": [
+       "59 மீ.",
+       "60 மீ.",
+       "61 மீ.",
+       "84 மீ."
+      ],
+      "explanation": "மூலைவிட்டம் = √(48² + 36²) = √3600 = <mark class=\"key\">60 மீ.</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வட்டம்: பரப்பளவு πr², சுற்றளவு 2πr · அரைவட்டச் சுற்றளவு = πr + 2r.</li><li>சாய்சதுரப் பரப்பு = ½ d₁d₂ · சதுரப் பரப்பு = ½ (மூலைவிட்டம்)².</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "₹2,800"
      ],
      "answer": 1,
-     "explanation": "Total parts = 2 + 5 + 7 = 14 → one part = ₹5,600 ÷ 14 = ₹400.<br>B's share = 5 × ₹400 = <mark class=\"key\">₹2,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li><li>If a : b = c : d, then ad = bc (product of extremes = product of means).</li></ul></div>"
+     "explanation": "Total parts = 2 + 5 + 7 = 14 → one part = ₹5,600 ÷ 14 = ₹400.<br>B's share = 5 × ₹400 = <mark class=\"key\">₹2,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li><li>If a : b = c : d, then ad = bc (product of extremes = product of means).</li></ul></div>",
+     "ta": {
+      "text": "₹5,600-ஐ A, B, C இடையே 2 : 5 : 7 என்ற விகிதத்தில் பிரிக்கவும். B-இன் பங்கு என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மொத்தப் பங்குகள் = 2 + 5 + 7 = 14 → ஒரு பங்கு = ₹5,600 ÷ 14 = ₹400.<br>B-இன் பங்கு = 5 × ₹400 = <mark class=\"key\">₹2,000</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>a, b-இன் இடை விகிதசமம் = √(ab) · a, b, c-க்கு நான்காம் விகிதசமம் = bc/a.</li><li>a : b = c : d எனில், ad = bc (கடைசி உறுப்புகளின் பெருக்கற்பலன் = நடு உறுப்புகளின் பெருக்கற்பலன்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "7%"
      ],
      "answer": 2,
-     "explanation": "R = 100 × SI/(P × T) = 100 × 1,500/(5,000 × 5) = <mark class=\"key\">6%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For SI the interest is the same every year; for CI it grows every year.</li><li>SI = PRT/100 · Amount = P + SI.</li></ul></div>"
+     "explanation": "R = 100 × SI/(P × T) = 100 × 1,500/(5,000 × 5) = <mark class=\"key\">6%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For SI the interest is the same every year; for CI it grows every year.</li><li>SI = PRT/100 · Amount = P + SI.</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு எந்த வீதத்தில் ₹5,000 5 ஆண்டுகளில் ₹1,500 தனிவட்டி தரும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "R = 100 × தனிவட்டி/(P × T) = 100 × 1,500/(5,000 × 5) = <mark class=\"key\">6%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனிவட்டியில் ஒவ்வோர் ஆண்டும் வட்டி ஒன்றே; கூட்டுவட்டியில் அது ஒவ்வோர் ஆண்டும் கூடும்.</li><li>தனிவட்டி = PRT/100 · தொகை = P + தனிவட்டி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "27"
      ],
      "answer": 3,
-     "explanation": "Number = (6/2)³ = 3³ = <mark class=\"key\">27</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1 m³ = 1000 litres · 1 litre = 1000 cm³.</li><li>Sphere: V = ⁴⁄₃πr³, SA = 4πr² · hemisphere TSA = 3πr².</li></ul></div>"
+     "explanation": "Number = (6/2)³ = 3³ = <mark class=\"key\">27</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1 m³ = 1000 litres · 1 litre = 1000 cm³.</li><li>Sphere: V = ⁴⁄₃πr³, SA = 4πr² · hemisphere TSA = 3πr².</li></ul></div>",
+     "ta": {
+      "text": "6 செ.மீ. ஆரமுள்ள ஓர் உலோகக் கோளம் உருக்கப்பட்டு 2 செ.மீ. ஆரமுள்ள சிறு கோளங்களாக வார்க்கப்படுகிறது. எத்தனை சிறு கோளங்கள் கிடைக்கும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "எண்ணிக்கை = (6/2)³ = 3³ = <mark class=\"key\">27</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1 மீ.³ = 1000 லிட்டர் · 1 லிட்டர் = 1000 செ.மீ.³.</li><li>கோளம்: V = ⁴⁄₃πr³, புறப்பரப்பு = 4πr² · அரைக்கோள மொ.பு.ப. = 3πr².</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "30 years"
      ],
      "answer": 2,
-     "explanation": "Let the ages be 5k and 6k: (5k + 5)/(6k + 5) = 6/7 → 7(5k + 5) = 6(6k + 5) → k = 5.<br>Arun = 5 × 5 = <mark class=\"key\">25 years</mark><br><span class=\"tip\">💡 Tip: Check — 25 and 30 now; after 5 years 30 and 35, which is 6 : 7 ✓</span><div class=\"pts\"><b>📚 Also know</b><ul><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li></ul></div>"
+     "explanation": "Let the ages be 5k and 6k: (5k + 5)/(6k + 5) = 6/7 → 7(5k + 5) = 6(6k + 5) → k = 5.<br>Arun = 5 × 5 = <mark class=\"key\">25 years</mark><br><span class=\"tip\">💡 Tip: Check — 25 and 30 now; after 5 years 30 and 35, which is 6 : 7 ✓</span><div class=\"pts\"><b>📚 Also know</b><ul><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li></ul></div>",
+     "ta": {
+      "text": "அருண், பாலா ஆகியோரின் தற்போதைய வயதுகள் 5 : 6 என்ற விகிதத்தில் உள்ளன. 5 ஆண்டுகளுக்குப் பின் இவ்விகிதம் 6 : 7 ஆக இருக்கும். அருணின் தற்போதைய வயது என்ன?",
+      "options": [
+       "29 ஆண்டுகள்",
+       "23 ஆண்டுகள்",
+       "25 ஆண்டுகள்",
+       "30 ஆண்டுகள்"
+      ],
+      "explanation": "வயதுகள் 5k, 6k என்க: (5k + 5)/(6k + 5) = 6/7 → 7(5k + 5) = 6(6k + 5) → k = 5.<br>அருண் = 5 × 5 = <mark class=\"key\">25 ஆண்டுகள்</mark><br><span class=\"tip\">💡 குறிப்பு: சரிபார்ப்பு — இப்போது 25, 30; 5 ஆண்டுகளுக்குப் பின் 30, 35 — இது 6 : 7 ✓</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>N-ஐ p : q : r என்ற விகிதத்தில் பிரிக்க, ஒவ்வொரு பங்கும் = N × பங்கு ÷ (p + q + r).</li><li>a, b-இன் இடை விகிதசமம் = √(ab) · a, b, c-க்கு நான்காம் விகிதசமம் = bc/a.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "4 days"
      ],
      "answer": 1,
-     "explanation": "B's one day = 1/8 − 1/12 = 1/24 → B alone = <mark class=\"key\">24 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Wages are shared in the ratio of work done (efficiency × days).</li><li>A and B together: ab/(a + b) days.</li></ul></div>"
+     "explanation": "B's one day = 1/8 − 1/12 = 1/24 → B alone = <mark class=\"key\">24 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Wages are shared in the ratio of work done (efficiency × days).</li><li>A and B together: ab/(a + b) days.</li></ul></div>",
+     "ta": {
+      "text": "A, B இருவரும் சேர்ந்து ஒரு வேலையை 8 நாட்களில் செய்வர். A தனியாக அதை 12 நாட்களில் செய்வார். B தனியாக அதை எத்தனை நாட்களில் செய்வார்?",
+      "options": [
+       "20 நாட்கள்",
+       "24 நாட்கள்",
+       "36 நாட்கள்",
+       "4 நாட்கள்"
+      ],
+      "explanation": "B-இன் ஒரு நாள் வேலை = 1/8 − 1/12 = 1/24 → B தனியாக = <mark class=\"key\">24 நாட்கள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கூலி செய்த வேலையின் விகிதத்தில் (திறன் × நாட்கள்) பகிரப்படும்.</li><li>A, B இருவரும் சேர்ந்து: ab/(a + b) நாட்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "17 : 18"
      ],
      "answer": 3,
-     "explanation": "Put x = 3 and y = 5: (12 + 5) : (3 + 15) = 17 : 18 = <mark class=\"key\">17 : 18</mark><br><span class=\"tip\">💡 Tip: For a ratio question, any pair in the given ratio works — take the simplest.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li><li>If a : b = c : d, then ad = bc (product of extremes = product of means).</li></ul></div>"
+     "explanation": "Put x = 3 and y = 5: (12 + 5) : (3 + 15) = 17 : 18 = <mark class=\"key\">17 : 18</mark><br><span class=\"tip\">💡 Tip: For a ratio question, any pair in the given ratio works — take the simplest.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li><li>If a : b = c : d, then ad = bc (product of extremes = product of means).</li></ul></div>",
+     "ta": {
+      "text": "x : y = 3 : 5 எனில், (4x + y) : (x + 3y)-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "x = 3, y = 5 எனப் பிரதியிட: (12 + 5) : (3 + 15) = 17 : 18 = <mark class=\"key\">17 : 18</mark><br><span class=\"tip\">💡 குறிப்பு: விகித வினாவில், கொடுக்கப்பட்ட விகிதத்திலுள்ள எந்த இணையும் பொருந்தும் — மிக எளியதை எடுக்க.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>a, b-இன் இடை விகிதசமம் = √(ab) · a, b, c-க்கு நான்காம் விகிதசமம் = bc/a.</li><li>a : b = c : d எனில், ad = bc (கடைசி உறுப்புகளின் பெருக்கற்பலன் = நடு உறுப்புகளின் பெருக்கற்பலன்).</li></ul></div>"
+     }
     }
    ]
   },
@@ -164,7 +264,17 @@
       "QNZC"
      ],
      "answer": 1,
-     "explanation": "Each letter moves +1 (R → S) → ROAD becomes <mark class=\"key\">SPBE</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Common codes: shift +k / −k, opposite letter (27 − n), reverse order, position sum.</li><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li></ul></div>"
+     "explanation": "Each letter moves +1 (R → S) → ROAD becomes <mark class=\"key\">SPBE</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Common codes: shift +k / −k, opposite letter (27 − n), reverse order, position sum.</li><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு குறியீட்டில் RIVER என்பது SJWFS என எழுதப்படுகிறது. அதே குறியீட்டில் ROAD எவ்வாறு எழுதப்படும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஒவ்வோர் எழுத்தும் +1 நகர்கிறது (R → S) → ROAD என்பது <mark class=\"key\">SPBE</mark> ஆகும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பொதுவான குறியீடுகள்: +k / −k நகர்வு, எதிர் எழுத்து (27 − n), தலைகீழ் வரிசை, இட எண் கூடுதல்.</li><li>எதிர் எழுத்துகளின் கூடுதல் 27: A–Z, B–Y, C–X, M–N.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -177,7 +287,17 @@
       "22"
      ],
      "answer": 2,
-     "explanation": "Pattern: add 3 each time → <mark class=\"key\">23</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li><li>Check differences first; if they grow, check the differences of the differences.</li></ul></div>"
+     "explanation": "Pattern: add 3 each time → <mark class=\"key\">23</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li><li>Check differences first; if they grow, check the differences of the differences.</li></ul></div>",
+     "ta": {
+      "text": "விடுபட்ட உறுப்பைக் காண்க: 11, 14, 17, 20, ?, 26",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: ஒவ்வொரு முறையும் 3 கூட்டுக → <mark class=\"key\">23</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1–20 வரையிலான வர்க்கங்களும் 1–12 வரையிலான கனங்களும் தொடர் வினாக்களில் நேரத்தை மிச்சப்படுத்தும்.</li><li>முதலில் வித்தியாசங்களைப் பாருங்கள்; அவை கூடினால், வித்தியாசங்களின் வித்தியாசங்களைப் பாருங்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -190,7 +310,17 @@
       "NS"
      ],
      "answer": 1,
-     "explanation": "Each letter moves +2 → KP becomes <mark class=\"key\">MR</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li><li>Letter positions: A1 E5 J10 O15 T20 Z26 — remember 'EJOTY' (5, 10, 15, 20, 25).</li></ul></div>"
+     "explanation": "Each letter moves +2 → KP becomes <mark class=\"key\">MR</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li><li>Letter positions: A1 E5 J10 O15 T20 Z26 — remember 'EJOTY' (5, 10, 15, 20, 25).</li></ul></div>",
+     "ta": {
+      "text": "DH : FJ :: KP : ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஒவ்வோர் எழுத்தும் +2 நகர்கிறது → KP என்பது <mark class=\"key\">MR</mark> ஆகும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எதிர் எழுத்துகளின் கூடுதல் 27: A–Z, B–Y, C–X, M–N.</li><li>எழுத்து இடங்கள்: A1 E5 J10 O15 T20 Z26 — 'EJOTY' (5, 10, 15, 20, 25) என நினைவில் கொள்க.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -203,7 +333,17 @@
       "60"
      ],
      "answer": 2,
-     "explanation": "Pattern: add 11 each time → <mark class=\"key\">58</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li></ul></div>"
+     "explanation": "Pattern: add 11 each time → <mark class=\"key\">58</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li></ul></div>",
+     "ta": {
+      "text": "அடுத்த உறுப்பைக் காண்க: 3, 14, 25, 36, 47, ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: ஒவ்வொரு முறையும் 11 கூட்டுக → <mark class=\"key\">58</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>×, வர்க்கங்கள் (n²), கனங்கள் (n³), n² ± 1, அல்லது மாறி மாறி வரும் இரு தொடர்களைத் தேடுக.</li><li>1–20 வரையிலான வர்க்கங்களும் 1–12 வரையிலான கனங்களும் தொடர் வினாக்களில் நேரத்தை மிச்சப்படுத்தும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -216,7 +356,17 @@
       "Sister"
      ],
      "answer": 2,
-     "explanation": "The only daughter of Geetha's mother is Geetha herself, so Geetha is Kumar's mother. → <mark class=\"key\">Mother</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Only son of my father' = me (if I am male) · 'my mother's only daughter' = me (if I am female) or my sister.</li><li>Draw a small family tree: + for male, − for female, = for couple.</li></ul></div>"
+     "explanation": "The only daughter of Geetha's mother is Geetha herself, so Geetha is Kumar's mother. → <mark class=\"key\">Mother</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Only son of my father' = me (if I am male) · 'my mother's only daughter' = me (if I am female) or my sister.</li><li>Draw a small family tree: + for male, − for female, = for couple.</li></ul></div>",
+     "ta": {
+      "text": "கீதா குமாரிடம், 'உன் தாய் என் தாயின் ஒரே மகள்' என்றார். கீதாவுக்கும் குமாருக்கும் உள்ள உறவு என்ன?",
+      "options": [
+       "பாட்டி",
+       "அத்தை",
+       "தாய்",
+       "சகோதரி"
+      ],
+      "explanation": "கீதாவின் தாயின் ஒரே மகள் கீதாவே; எனவே கீதா குமாரின் தாய். → <mark class=\"key\">தாய்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>'என் தந்தையின் ஒரே மகன்' = நான் (நான் ஆணாக இருந்தால்) · 'என் தாயின் ஒரே மகள்' = நான் (நான் பெண்ணாக இருந்தால்) அல்லது என் சகோதரி.</li><li>சிறிய குடும்ப மரம் வரைக: ஆணுக்கு +, பெண்ணுக்கு −, தம்பதிக்கு =.</li></ul></div>"
+     }
     }
    ]
   },
@@ -234,7 +384,17 @@
       "C.N. Annadurai"
      ],
      "answer": 3,
-     "explanation": "Chief Minister <mark class=\"key\">C.N. Annadurai</mark> introduced it; it gave legal validity to self-respect (suyamariyathai) marriages performed without priests.<div class=\"pts\"><b>📚 Also know</b><ul><li>Anna's other achievements: renaming the State 'Tamil Nadu', two-language policy.</li><li>Anna founded the DMK on 17 September 1949.</li></ul></div>"
+     "explanation": "Chief Minister <mark class=\"key\">C.N. Annadurai</mark> introduced it; it gave legal validity to self-respect (suyamariyathai) marriages performed without priests.<div class=\"pts\"><b>📚 Also know</b><ul><li>Anna's other achievements: renaming the State 'Tamil Nadu', two-language policy.</li><li>Anna founded the DMK on 17 September 1949.</li></ul></div>",
+     "ta": {
+      "text": "சுயமரியாதைத் திருமணங்களைச் சட்டப்பூர்வமாக்கிய 'இந்துத் திருமண (தமிழ்நாடு திருத்த) மசோதா' 1967-இல் யாரால் அறிமுகப்படுத்தப்பட்டது?",
+      "options": [
+       "ராஜாஜி",
+       "குமாரசாமி ராஜா",
+       "காமராசர்",
+       "சி.என். அண்ணாதுரை"
+      ],
+      "explanation": "முதலமைச்சர் <mark class=\"key\">சி.என். அண்ணாதுரை</mark> இதை அறிமுகப்படுத்தினார்; புரோகிதர் இல்லாமல் நடைபெறும் சுயமரியாதைத் திருமணங்களுக்கு இது சட்ட அங்கீகாரம் வழங்கியது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அண்ணாவின் பிற சாதனைகள்: மாநிலத்திற்கு 'தமிழ்நாடு' எனப் பெயர் மாற்றம், இருமொழிக் கொள்கை.</li><li>அண்ணா 17 செப்டம்பர் 1949 அன்று தி.மு.க.-வைத் தோற்றுவித்தார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -247,7 +407,17 @@
       "Nagercoil"
      ],
      "answer": 1,
-     "explanation": "Anna lost from his home town <mark class=\"key\">Kanchipuram</mark> in the 1962 Assembly election; he then went to the Rajya Sabha.<div class=\"pts\"><b>📚 Also know</b><ul><li>In 1967 the DMK won and Anna became Chief Minister.</li><li>Anna was called 'Arignar Anna'.</li></ul></div>"
+     "explanation": "Anna lost from his home town <mark class=\"key\">Kanchipuram</mark> in the 1962 Assembly election; he then went to the Rajya Sabha.<div class=\"pts\"><b>📚 Also know</b><ul><li>In 1967 the DMK won and Anna became Chief Minister.</li><li>Anna was called 'Arignar Anna'.</li></ul></div>",
+     "ta": {
+      "text": "1962 தேர்தலில் அண்ணா எந்தத் தொகுதியில் தோல்வியடைந்தார்?",
+      "options": [
+       "சென்னை",
+       "காஞ்சிபுரம்",
+       "சேலம்",
+       "நாகர்கோவில்"
+      ],
+      "explanation": "1962 சட்டமன்றத் தேர்தலில் அண்ணா தன் சொந்த ஊரான <mark class=\"key\">காஞ்சிபுரத்தில்</mark> தோற்றார்; பின்னர் மாநிலங்களவைக்குச் சென்றார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1967-இல் தி.மு.க. வென்று அண்ணா முதலமைச்சரானார்.</li><li>அண்ணா 'அறிஞர் அண்ணா' என அழைக்கப்பட்டார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -260,7 +430,17 @@
       "1973"
      ],
      "answer": 2,
-     "explanation": "Periyar held the superstition eradication conference at Salem in <mark class=\"key\">1971</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Periyar died on 24 December 1973 at Vellore.</li><li>His birthday (17 September) is observed as Social Justice Day in Tamil Nadu.</li></ul></div>"
+     "explanation": "Periyar held the superstition eradication conference at Salem in <mark class=\"key\">1971</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Periyar died on 24 December 1973 at Vellore.</li><li>His birthday (17 September) is observed as Social Justice Day in Tamil Nadu.</li></ul></div>",
+     "ta": {
+      "text": "பெரியார் சேலத்தில் மூடநம்பிக்கை ஒழிப்பு மாநாட்டை நடத்திய ஆண்டு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "பெரியார் <mark class=\"key\">1971</mark>-இல் சேலத்தில் மூடநம்பிக்கை ஒழிப்பு மாநாட்டை நடத்தினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பெரியார் 24 டிசம்பர் 1973 அன்று வேலூரில் மறைந்தார்.</li><li>அவரது பிறந்தநாள் (செப்டம்பர் 17) தமிழ்நாட்டில் சமூகநீதி நாளாகக் கடைப்பிடிக்கப்படுகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -273,7 +453,17 @@
       "The King of Pudukkottai at age 13"
      ],
      "answer": 1,
-     "explanation": "His poetic gift impressed the court of <mark class=\"key\">Ettayapuram</mark>, which gave him the title 'Bharathi' at the age of 11.<div class=\"pts\"><b>📚 Also know</b><ul><li>Born 11 December 1882 at Ettayapuram (Thoothukudi) · died 1921.</li><li>Famous works: Kuyil Pattu, Panchali Sabatham, Kannan Pattu; he edited 'Swadesamitran' and 'India'.</li></ul></div>"
+     "explanation": "His poetic gift impressed the court of <mark class=\"key\">Ettayapuram</mark>, which gave him the title 'Bharathi' at the age of 11.<div class=\"pts\"><b>📚 Also know</b><ul><li>Born 11 December 1882 at Ettayapuram (Thoothukudi) · died 1921.</li><li>Famous works: Kuyil Pattu, Panchali Sabatham, Kannan Pattu; he edited 'Swadesamitran' and 'India'.</li></ul></div>",
+     "ta": {
+      "text": "சுப்பிரமணிய பாரதி 'பாரதி' என்ற பட்டத்தை யாரிடமிருந்து பெற்றார்?",
+      "options": [
+       "10 வயதில் இராமநாதபுர மன்னர்",
+       "11 வயதில் எட்டயபுர மன்னர்",
+       "12 வயதில் சிவகங்கை மன்னர்",
+       "13 வயதில் புதுக்கோட்டை மன்னர்"
+      ],
+      "explanation": "அவரது கவித்திறனால் கவரப்பட்ட <mark class=\"key\">எட்டயபுர</mark> அரசவை, 11 வயதில் அவருக்கு 'பாரதி' பட்டம் வழங்கியது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பிறப்பு 11 டிசம்பர் 1882, எட்டயபுரம் (தூத்துக்குடி) · மறைவு 1921.</li><li>புகழ்பெற்ற படைப்புகள்: குயில் பாட்டு, பாஞ்சாலி சபதம், கண்ணன் பாட்டு; 'சுதேசமித்திரன்', 'இந்தியா' இதழ்களில் பணியாற்றினார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -286,7 +476,17 @@
       "Mudhumozhikanchi"
      ],
      "answer": 2,
-     "explanation": "The word 'kudumbam' first appears in the <mark class=\"key\">Thirukkural</mark> (for example, Kural 1029, adhikaram 'Kudiseyalvagai').<div class=\"pts\"><b>📚 Also know</b><ul><li>Naaladiyar was written by Jain monks — called 'Velaan Vedham'.</li><li>Iniyavai Narpathu — Boodhanchendhanar.</li></ul></div>"
+     "explanation": "The word 'kudumbam' first appears in the <mark class=\"key\">Thirukkural</mark> (for example, Kural 1029, adhikaram 'Kudiseyalvagai').<div class=\"pts\"><b>📚 Also know</b><ul><li>Naaladiyar was written by Jain monks — called 'Velaan Vedham'.</li><li>Iniyavai Narpathu — Boodhanchendhanar.</li></ul></div>",
+     "ta": {
+      "text": "'குடும்பம்' என்ற சொல் தமிழில் முதன்முதலில் இடம்பெறும் நூல் எது?",
+      "options": [
+       "நாலடியார்",
+       "இனியவை நாற்பது",
+       "திருக்குறள்",
+       "முதுமொழிக்காஞ்சி"
+      ],
+      "explanation": "'குடும்பம்' என்ற சொல் முதன்முதலில் <mark class=\"key\">திருக்குறளில்</mark> இடம்பெறுகிறது (எ.கா. குறள் 1029, 'குடிசெயல்வகை' அதிகாரம்).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நாலடியார் சமண முனிவர்களால் எழுதப்பட்டது — 'வேளாண் வேதம்' எனப்படுகிறது.</li><li>இனியவை நாற்பது — பூதஞ்சேந்தனார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -299,7 +499,17 @@
       "3 chapters and 18 sections"
      ],
      "answer": 1,
-     "explanation": "Tolkappiyam has <mark class=\"key\">3 adhikarams</mark> — Ezhuthu, Sol and Porul — with 9 iyals each, so 27 iyals in all (about 1610 noorpas).<div class=\"pts\"><b>📚 Also know</b><ul><li>It is the oldest available Tamil grammar, by Tholkappiyar.</li><li>Porul adhikaram describes Tamil life — akam and puram.</li></ul></div>"
+     "explanation": "Tolkappiyam has <mark class=\"key\">3 adhikarams</mark> — Ezhuthu, Sol and Porul — with 9 iyals each, so 27 iyals in all (about 1610 noorpas).<div class=\"pts\"><b>📚 Also know</b><ul><li>It is the oldest available Tamil grammar, by Tholkappiyar.</li><li>Porul adhikaram describes Tamil life — akam and puram.</li></ul></div>",
+     "ta": {
+      "text": "தொல்காப்பியத்தில் எத்தனை அதிகாரங்களும் இயல்களும் உள்ளன?",
+      "options": [
+       "2 அதிகாரங்கள், 18 இயல்கள்",
+       "3 அதிகாரங்கள், 27 இயல்கள்",
+       "4 அதிகாரங்கள், 27 இயல்கள்",
+       "3 அதிகாரங்கள், 18 இயல்கள்"
+      ],
+      "explanation": "தொல்காப்பியம் <mark class=\"key\">3 அதிகாரங்களைக்</mark> கொண்டது — எழுத்து, சொல், பொருள்; ஒவ்வொன்றிலும் 9 இயல்கள்; ஆக மொத்தம் 27 இயல்கள் (ஏறக்குறைய 1610 நூற்பாக்கள்).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இது தொல்காப்பியர் எழுதிய, கிடைக்கப்பெற்றுள்ள மிகப் பழமையான தமிழ் இலக்கண நூல்.</li><li>பொருளதிகாரம் தமிழர் வாழ்வை — அகம், புறம் — விளக்குகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -312,7 +522,17 @@
       "December 1801"
      ],
      "answer": 0,
-     "explanation": "Kattabomman was hanged at Kayathar on 16 <mark class=\"key\">October 1799</mark> after Major Bannerman's trial.<div class=\"pts\"><b>📚 Also know</b><ul><li>He was betrayed and captured with help of the Raja of Pudukkottai (Vijaya Raghunatha Thondaiman).</li><li>His fort was at Panchalankurichi; his brother Oomaithurai fought on.</li></ul></div>"
+     "explanation": "Kattabomman was hanged at Kayathar on 16 <mark class=\"key\">October 1799</mark> after Major Bannerman's trial.<div class=\"pts\"><b>📚 Also know</b><ul><li>He was betrayed and captured with help of the Raja of Pudukkottai (Vijaya Raghunatha Thondaiman).</li><li>His fort was at Panchalankurichi; his brother Oomaithurai fought on.</li></ul></div>",
+     "ta": {
+      "text": "வீரபாண்டிய கட்டபொம்மன் ஆங்கிலேயரால் தூக்கிலிடப்பட்டது எப்போது?",
+      "options": [
+       "அக்டோபர் 1799",
+       "டிசம்பர் 1799",
+       "அக்டோபர் 1801",
+       "டிசம்பர் 1801"
+      ],
+      "explanation": "மேஜர் பானர்மேனின் விசாரணைக்குப் பின் கட்டபொம்மன் 16 <mark class=\"key\">அக்டோபர் 1799</mark> அன்று கயத்தாற்றில் தூக்கிலிடப்பட்டார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>புதுக்கோட்டை மன்னரின் (விஜய ரகுநாத தொண்டைமான்) உதவியுடன் காட்டிக்கொடுக்கப்பட்டுப் பிடிக்கப்பட்டார்.</li><li>அவரது கோட்டை பாஞ்சாலங்குறிச்சியில் இருந்தது; அவரது சகோதரர் ஊமைத்துரை தொடர்ந்து போரிட்டார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -325,7 +545,17 @@
       "(a)2 (b)3 (c)4 (d)1"
      ],
      "answer": 1,
-     "explanation": "Brahmo Samaj — Ram Mohan Roy (1828) · SNDP Yogam — Sri Narayana Guru (1903) · Justice Party — Dr. C. Natesan (with T.M. Nair and P. Theagaraya Chetty) · Self-Respect — Periyar (1925).<br>Answer: <mark class=\"key\">(a)4 (b)3 (c)1 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Natesan started the Dravidian Home hostel for non-Brahmin students (1914).</li></ul></div>"
+     "explanation": "Brahmo Samaj — Ram Mohan Roy (1828) · SNDP Yogam — Sri Narayana Guru (1903) · Justice Party — Dr. C. Natesan (with T.M. Nair and P. Theagaraya Chetty) · Self-Respect — Periyar (1925).<br>Answer: <mark class=\"key\">(a)4 (b)3 (c)1 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Natesan started the Dravidian Home hostel for non-Brahmin students (1914).</li></ul></div>",
+     "ta": {
+      "text": "இயக்கங்களை அவற்றின் சீர்திருத்தவாதிகளுடன் பொருத்துக:<br>(a) பிரம்ம சமாஜம் (b) SNDP (c) நீதிக்கட்சி (d) சுயமரியாதை இயக்கம்<br>1. நடேசன் 2. ஈ.வெ. ராமசாமி 3. ஸ்ரீ நாராயண குரு 4. ராஜா ராம்மோகன் ராய்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "பிரம்ம சமாஜம் — ராம்மோகன் ராய் (1828) · SNDP யோகம் — ஸ்ரீ நாராயண குரு (1903) · நீதிக்கட்சி — டாக்டர் சி. நடேசன் (டி.எம். நாயர், பிட்டி தியாகராய செட்டியுடன்) · சுயமரியாதை — பெரியார் (1925).<br>விடை: <mark class=\"key\">(a)4 (b)3 (c)1 (d)2</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நடேசன் பிராமணரல்லாத மாணவர்களுக்காகத் 'திராவிடர் இல்லம்' விடுதியைத் தொடங்கினார் (1914).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -338,7 +568,17 @@
       "(i) and (ii)"
      ],
      "answer": 3,
-     "explanation": "Kattabomman met Collector Jackson at Ramalinga Vilasam (1798) and was hanged at Kayathar (1799). The Kalakkadu battle was fought by Puli Thevar's side (1755–56), and he was not related to Velu Nachiyar. <mark class=\"key\">(i) and (ii)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Ramalinga Vilasam palace — Ramanathapuram (Sethupathis).</li></ul></div>"
+     "explanation": "Kattabomman met Collector Jackson at Ramalinga Vilasam (1798) and was hanged at Kayathar (1799). The Kalakkadu battle was fought by Puli Thevar's side (1755–56), and he was not related to Velu Nachiyar. <mark class=\"key\">(i) and (ii)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Ramalinga Vilasam palace — Ramanathapuram (Sethupathis).</li></ul></div>",
+     "ta": {
+      "text": "கட்டபொம்மன் பற்றிய கூற்றுகளில் சரியானவை எவை?<br>(i) இராமநாதபுரத்திலுள்ள இராமலிங்க விலாசத்தில் கட்டபொம்மனைச் சந்திக்க ஜாக்சன் ஒப்புக்கொண்டார்.<br>(ii) கட்டபொம்மன் ஆங்கிலேயரால் தூக்கிலிடப்பட்டார்.<br>(iii) அவர் களக்காடு போரில் தோற்கடிக்கப்பட்டார்.<br>(iv) அவர் வேலுநாச்சியாரின் சகோதரர்.",
+      "options": [
+       "(iv) மட்டும்",
+       "(ii), (iii)",
+       "(iii), (iv)",
+       "(i), (ii)"
+      ],
+      "explanation": "கட்டபொம்மன் ஆட்சியர் ஜாக்சனை இராமலிங்க விலாசத்தில் சந்தித்தார் (1798); கயத்தாற்றில் தூக்கிலிடப்பட்டார் (1799). களக்காடு போர் பூலித்தேவர் தரப்பால் நடத்தப்பட்டது (1755–56); அவர் வேலுநாச்சியாருக்கு உறவினர் அல்லர். <mark class=\"key\">(i), (ii)</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இராமலிங்க விலாச அரண்மனை — இராமநாதபுரம் (சேதுபதிகள்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -351,7 +591,17 @@
       "(i) and (iii) only"
      ],
      "answer": 1,
-     "explanation": "Kaveripoompattinam was also called Puhar (Anuradhapuram is in Sri Lanka). Nalangadi = day market, Allangadi = night market. <mark class=\"key\">(ii) and (iii)</mark> are true.<div class=\"pts\"><b>📚 Also know</b><ul><li>Pattinappalai and Silappathikaram describe Puhar.</li><li>Yavanas (Greeks/Romans) brought gold and wine for pepper, pearls and muslin.</li></ul></div>"
+     "explanation": "Kaveripoompattinam was also called Puhar (Anuradhapuram is in Sri Lanka). Nalangadi = day market, Allangadi = night market. <mark class=\"key\">(ii) and (iii)</mark> are true.<div class=\"pts\"><b>📚 Also know</b><ul><li>Pattinappalai and Silappathikaram describe Puhar.</li><li>Yavanas (Greeks/Romans) brought gold and wine for pepper, pearls and muslin.</li></ul></div>",
+     "ta": {
+      "text": "பண்டைய தமிழகத்தின் வணிகம் பற்றிய கூற்றுகளில் சரியானவை எவை?<br>(i) காவிரிப்பூம்பட்டினம் அனுராதபுரம் எனவும் அழைக்கப்பட்டது.<br>(ii) அல்லங்காடி, நாளங்காடி என இருவகைச் சந்தைகள் இருந்தன.<br>(iii) யவனர்கள் பண்டைய தமிழர்களுடன் வணிகத் தொடர்பு கொண்டிருந்தனர்.",
+      "options": [
+       "(i) மட்டும்",
+       "(ii), (iii) மட்டும்",
+       "(i), (ii) மட்டும்",
+       "(i), (iii) மட்டும்"
+      ],
+      "explanation": "காவிரிப்பூம்பட்டினம் புகார் எனவும் அழைக்கப்பட்டது (அனுராதபுரம் இலங்கையில் உள்ளது). நாளங்காடி = பகல் சந்தை, அல்லங்காடி = இரவுச் சந்தை. <mark class=\"key\">(ii), (iii)</mark> சரி.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பட்டினப்பாலையும் சிலப்பதிகாரமும் புகாரை விவரிக்கின்றன.</li><li>யவனர்கள் (கிரேக்கர்/ரோமானியர்) மிளகு, முத்து, மெல்லிய துணிக்காகத் தங்கமும் மதுவும் கொண்டுவந்தனர்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -364,7 +614,17 @@
       "Paripadal"
      ],
      "answer": 0,
-     "explanation": "Pasumpoon Pandiyan is described in <mark class=\"key\">Agananuru</mark> (for example, poems by Paranar).<div class=\"pts\"><b>📚 Also know</b><ul><li>Agananuru — 400 akam poems, compiled by Uruthirasanmar, patron Ukkira Peruvazhuthi.</li><li>Purananuru — 400 puram poems about kings and war.</li></ul></div>"
+     "explanation": "Pasumpoon Pandiyan is described in <mark class=\"key\">Agananuru</mark> (for example, poems by Paranar).<div class=\"pts\"><b>📚 Also know</b><ul><li>Agananuru — 400 akam poems, compiled by Uruthirasanmar, patron Ukkira Peruvazhuthi.</li><li>Purananuru — 400 puram poems about kings and war.</li></ul></div>",
+     "ta": {
+      "text": "பாண்டிய மன்னன் பசும்பூண் பாண்டியனை விவரிக்கும் சங்க நூல் எது?",
+      "options": [
+       "அகநானூறு",
+       "புறநானூறு",
+       "கலித்தொகை",
+       "பரிபாடல்"
+      ],
+      "explanation": "பசும்பூண் பாண்டியன் <mark class=\"key\">அகநானூற்றில்</mark> (எ.கா. பரணரின் பாடல்கள்) விவரிக்கப்படுகிறான்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அகநானூறு — 400 அகப்பாடல்கள்; தொகுத்தவர் உருத்திரசன்மர், தொகுப்பித்தவர் உக்கிரப் பெருவழுதி.</li><li>புறநானூறு — மன்னர்கள், போர் பற்றிய 400 புறப்பாடல்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -377,7 +637,17 @@
       "Adaikala Malai"
      ],
      "answer": 1,
-     "explanation": "Sathyaveda Keerthanai is by <mark class=\"key\">Vedanayagam Sastri</mark> of Thanjavur. The others are by Veeramamunivar (Constantine Joseph Beschi).<div class=\"pts\"><b>📚 Also know</b><ul><li>Veeramamunivar wrote the epic 'Thembavani', the first Tamil dictionary 'Sathurakarathi', and the humorous 'Paramartha Guru Kathai'.</li><li>He reformed Tamil letters (e/ee, o/oo symbols).</li></ul></div>"
+     "explanation": "Sathyaveda Keerthanai is by <mark class=\"key\">Vedanayagam Sastri</mark> of Thanjavur. The others are by Veeramamunivar (Constantine Joseph Beschi).<div class=\"pts\"><b>📚 Also know</b><ul><li>Veeramamunivar wrote the epic 'Thembavani', the first Tamil dictionary 'Sathurakarathi', and the humorous 'Paramartha Guru Kathai'.</li><li>He reformed Tamil letters (e/ee, o/oo symbols).</li></ul></div>",
+     "ta": {
+      "text": "பின்வருவனவற்றுள் வீரமாமுனிவர் எழுதாதது எது?",
+      "options": [
+       "திருக்காவலூர் கலம்பகம்",
+       "சத்தியவேத கீர்த்தனை",
+       "அன்னை அழுங்கல் அந்தாதி",
+       "அடைக்கல மாலை"
+      ],
+      "explanation": "சத்தியவேத கீர்த்தனை தஞ்சாவூர் <mark class=\"key\">வேதநாயக சாஸ்திரியின்</mark> படைப்பு. மற்றவை வீரமாமுனிவருடையவை (கான்ஸ்டன்டைன் ஜோசப் பெஸ்கி).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வீரமாமுனிவர் 'தேம்பாவணி' காப்பியத்தையும், முதல் தமிழ் அகராதியான 'சதுரகராதி'யையும், நகைச்சுவை நூலான 'பரமார்த்த குரு கதை'யையும் எழுதினார்.</li><li>அவர் தமிழ் எழுத்துகளைச் சீர்திருத்தினார் (எ/ஏ, ஒ/ஓ குறியீடுகள்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -390,7 +660,17 @@
       "Thiruvalluvar"
      ],
      "answer": 3,
-     "explanation": "<mark class=\"key\">Thiruvalluvar</mark> has many names: Madhanubangi, Poyyamozhi Pulavar, Deivappulavar, Nayanar, Mudharpavalar, Senna Pothar, Perunavalar.<div class=\"pts\"><b>📚 Also know</b><ul><li>Thiruvalluvar Day: Thai 2 (January) · his statue at Kanyakumari is 133 feet tall (unveiled 2000).</li></ul></div>"
+     "explanation": "<mark class=\"key\">Thiruvalluvar</mark> has many names: Madhanubangi, Poyyamozhi Pulavar, Deivappulavar, Nayanar, Mudharpavalar, Senna Pothar, Perunavalar.<div class=\"pts\"><b>📚 Also know</b><ul><li>Thiruvalluvar Day: Thai 2 (January) · his statue at Kanyakumari is 133 feet tall (unveiled 2000).</li></ul></div>",
+     "ta": {
+      "text": "'மாதானுபங்கி' என அழைக்கப்படுபவர் யார்?",
+      "options": [
+       "திருமூலர்",
+       "திருநாவுக்கரசர்",
+       "திருஞானசம்பந்தர்",
+       "திருவள்ளுவர்"
+      ],
+      "explanation": "<mark class=\"key\">திருவள்ளுவருக்குப்</mark> பல பெயர்கள் உண்டு: மாதானுபங்கி, பொய்யாமொழிப் புலவர், தெய்வப்புலவர், நாயனார், முதற்பாவலர், செந்நாப்போதார், பெருநாவலர்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>திருவள்ளுவர் தினம்: தை 2 (ஜனவரி) · கன்னியாகுமரியிலுள்ள அவரது சிலை 133 அடி உயரம் (2000-இல் திறக்கப்பட்டது).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -403,7 +683,17 @@
       "Bharathiyar"
      ],
      "answer": 0,
-     "explanation": "It is the first line of <mark class=\"key\">Avvaiyar</mark>'s 'Kondrai Vendhan'.<div class=\"pts\"><b>📚 Also know</b><ul><li>Avvaiyar's other works: Athichoodi, Moodurai (Vaakundam), Nalvazhi.</li><li>Athiveerarama Pandiyan wrote 'Vetri Verkai' (Narunthogai) · Ulaganathar wrote 'Ulaganeethi'.</li></ul></div>"
+     "explanation": "It is the first line of <mark class=\"key\">Avvaiyar</mark>'s 'Kondrai Vendhan'.<div class=\"pts\"><b>📚 Also know</b><ul><li>Avvaiyar's other works: Athichoodi, Moodurai (Vaakundam), Nalvazhi.</li><li>Athiveerarama Pandiyan wrote 'Vetri Verkai' (Narunthogai) · Ulaganathar wrote 'Ulaganeethi'.</li></ul></div>",
+     "ta": {
+      "text": "'அன்னையும் பிதாவும் முன்னறி தெய்வம்' எனக் கூறியவர் யார்?",
+      "options": [
+       "ஔவையார்",
+       "அதிவீரராம பாண்டியன்",
+       "உலகநாதர்",
+       "பாரதியார்"
+      ],
+      "explanation": "இது <mark class=\"key\">ஔவையாரின்</mark> 'கொன்றை வேந்தன்' நூலின் முதல் வரி.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஔவையாரின் பிற படைப்புகள்: ஆத்திசூடி, மூதுரை (வாக்குண்டாம்), நல்வழி.</li><li>அதிவீரராம பாண்டியன் 'வெற்றிவேற்கை' (நறுந்தொகை) எழுதினார் · உலகநாதர் 'உலகநீதி' எழுதினார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -416,7 +706,17 @@
       "A. Subbarayalu Reddiar"
      ],
      "answer": 3,
-     "explanation": "<mark class=\"key\">A. Subbarayalu Reddiar</mark> became the first Chief Minister in 1920; the Raja of Panagal succeeded him in 1921.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Raja of Panagal introduced the communal G.O. and the Hindu Religious Endowments Act.</li><li>The Raja of Bobbili was Chief Minister 1932–37.</li></ul></div>"
+     "explanation": "<mark class=\"key\">A. Subbarayalu Reddiar</mark> became the first Chief Minister in 1920; the Raja of Panagal succeeded him in 1921.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Raja of Panagal introduced the communal G.O. and the Hindu Religious Endowments Act.</li><li>The Raja of Bobbili was Chief Minister 1932–37.</li></ul></div>",
+     "ta": {
+      "text": "நீதிக்கட்சியைச் சேர்ந்த சென்னை மாகாணத்தின் முதல் முதலமைச்சர் (பிரீமியர்)",
+      "options": [
+       "பொப்பிலி ராஜா",
+       "பனகல் ராஜா",
+       "ராஜன்",
+       "ஏ. சுப்பராயலு ரெட்டியார்"
+      ],
+      "explanation": "<mark class=\"key\">ஏ. சுப்பராயலு ரெட்டியார்</mark> 1920-இல் முதல் முதலமைச்சரானார்; 1921-இல் பனகல் ராஜா அவருக்குப் பின் பொறுப்பேற்றார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பனகல் ராஜா வகுப்புவாரி அரசாணையையும் இந்து சமய அறநிலையச் சட்டத்தையும் கொண்டுவந்தார்.</li><li>பொப்பிலி ராஜா 1932–37 வரை முதலமைச்சராக இருந்தார்.</li></ul></div>"
+     }
     }
    ]
   }

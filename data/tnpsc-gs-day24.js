@@ -29,7 +29,17 @@
       "20%"
      ],
      "answer": 3,
-     "explanation": "Gain = (12 − 10)/10 × 100 = <mark class=\"key\">20%</mark><br><span class=\"tip\">💡 Tip: Divide by the number SOLD (10), not the number bought.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li></ul></div>"
+     "explanation": "Gain = (12 − 10)/10 × 100 = <mark class=\"key\">20%</mark><br><span class=\"tip\">💡 Tip: Divide by the number SOLD (10), not the number bought.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li></ul></div>",
+     "ta": {
+      "text": "12 பேனாக்களின் அடக்கவிலை 10 பேனாக்களின் விற்பனைவிலைக்குச் சமம். இலாப சதவீதம்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இலாபம் = (12 − 10)/10 × 100 = <mark class=\"key\">20%</mark><br><span class=\"tip\">💡 குறிப்பு: விற்ற எண்ணிக்கையால் (10) வகுக்கவும், வாங்கிய எண்ணிக்கையால் அல்ல.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இலாப%, நட்ட% எப்போதும் அடக்கவிலையின் மீது; தள்ளுபடி எப்போதும் குறித்த விலையின் மீது.</li><li>அடுத்தடுத்த a%, b% மாற்றங்கள் → நிகர மாற்றம் = a + b + ab/100 (குறைவுக்கு − பயன்படுத்துக).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "15½"
      ],
      "answer": 3,
-     "explanation": "Average of 1 to n = (n + 1)/2 = <mark class=\"key\">15½</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>If every item increases by k, the average increases by k.</li><li>Average = sum ÷ number of items.</li></ul></div>"
+     "explanation": "Average of 1 to n = (n + 1)/2 = <mark class=\"key\">15½</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>If every item increases by k, the average increases by k.</li><li>Average = sum ÷ number of items.</li></ul></div>",
+     "ta": {
+      "text": "முதல் 30 இயல் எண்களின் சராசரியைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "1 முதல் n வரையிலான சராசரி = (n + 1)/2 = <mark class=\"key\">15½</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஒவ்வோர் உறுப்பும் k கூடினால், சராசரியும் k கூடும்.</li><li>சராசரி = கூடுதல் ÷ உறுப்புகளின் எண்ணிக்கை.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "40"
      ],
      "answer": 0,
-     "explanation": "(a + b)² − (a − b)² = 4ab = 4 × 7 × 3 = <mark class=\"key\">84</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>a³ − b³ = (a − b)(a² + ab + b²) · a³ + b³ = (a + b)(a² − ab + b²).</li><li>BODMAS: Brackets, Orders, Division, Multiplication, Addition, Subtraction.</li></ul></div>"
+     "explanation": "(a + b)² − (a − b)² = 4ab = 4 × 7 × 3 = <mark class=\"key\">84</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>a³ − b³ = (a − b)(a² + ab + b²) · a³ + b³ = (a + b)(a² − ab + b²).</li><li>BODMAS: Brackets, Orders, Division, Multiplication, Addition, Subtraction.</li></ul></div>",
+     "ta": {
+      "text": "சுருக்குக: (7 + 3)² − (7 − 3)²",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "(a + b)² − (a − b)² = 4ab = 4 × 7 × 3 = <mark class=\"key\">84</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>a³ − b³ = (a − b)(a² + ab + b²) · a³ + b³ = (a + b)(a² − ab + b²).</li><li>BODMAS: அடைப்புக்குறி, அடுக்கு, வகுத்தல், பெருக்கல், கூட்டல், கழித்தல்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "20%"
      ],
      "answer": 2,
-     "explanation": "One year's interest = (₹12,000 − ₹9,600)/3 = ₹800; sum = ₹9,600 − 2 × 800 = ₹8,000 → R = 800/8,000 × 100 = <mark class=\"key\">10%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>SI = PRT/100 · Amount = P + SI.</li><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li></ul></div>"
+     "explanation": "One year's interest = (₹12,000 − ₹9,600)/3 = ₹800; sum = ₹9,600 − 2 × 800 = ₹8,000 → R = 800/8,000 × 100 = <mark class=\"key\">10%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>SI = PRT/100 · Amount = P + SI.</li><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li></ul></div>",
+     "ta": {
+      "text": "தனிவட்டியில் ஒரு தொகை 2 ஆண்டுகளில் ₹9,600 ஆகவும், 5 ஆண்டுகளில் ₹12,000 ஆகவும் ஆகிறது. வட்டி வீதத்தைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஓராண்டு வட்டி = (₹12,000 − ₹9,600)/3 = ₹800; அசல் = ₹9,600 − 2 × 800 = ₹8,000 → R = 800/8,000 × 100 = <mark class=\"key\">10%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனிவட்டி = PRT/100 · தொகை = P + தனிவட்டி.</li><li>தனிவட்டியில் T ஆண்டுகளில் ஒரு தொகை n மடங்கானால் → R = 100(n − 1)/T.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "14 years"
      ],
      "answer": 1,
-     "explanation": "8 = 2<sup>3</sup>, so it takes 3 × 5 = <mark class=\"key\">15 years</mark><br><span class=\"tip\">💡 Tip: Under CI the multiplying factor goes up as a power, not by addition.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>10% for 2 years → 21% total · 10% for 3 years → 33.1% total.</li><li>Amount = P(1 + R/100)ⁿ · CI = Amount − P.</li></ul></div>"
+     "explanation": "8 = 2<sup>3</sup>, so it takes 3 × 5 = <mark class=\"key\">15 years</mark><br><span class=\"tip\">💡 Tip: Under CI the multiplying factor goes up as a power, not by addition.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>10% for 2 years → 21% total · 10% for 3 years → 33.1% total.</li><li>Amount = P(1 + R/100)ⁿ · CI = Amount − P.</li></ul></div>",
+     "ta": {
+      "text": "கூட்டுவட்டியில் ஒரு தொகை 5 ஆண்டுகளில் 2 மடங்காகிறது. அது எத்தனை ஆண்டுகளில் 8 மடங்காகும்?",
+      "options": [
+       "20 ஆண்டுகள்",
+       "15 ஆண்டுகள்",
+       "35 ஆண்டுகள்",
+       "14 ஆண்டுகள்"
+      ],
+      "explanation": "8 = 2<sup>3</sup>; எனவே 3 × 5 = <mark class=\"key\">15 ஆண்டுகள்</mark><br><span class=\"tip\">💡 குறிப்பு: கூட்டுவட்டியில் பெருக்கல் காரணி அடுக்காகக் கூடும், கூட்டலாக அல்ல.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>10% 2 ஆண்டுகளுக்கு → மொத்தம் 21% · 10% 3 ஆண்டுகளுக்கு → மொத்தம் 33.1%.</li><li>தொகை = P(1 + R/100)ⁿ · கூட்டுவட்டி = தொகை − P.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "2 : 3"
      ],
      "answer": 2,
-     "explanation": "⅓πr²h : πr²h = <mark class=\"key\">1 : 3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1 m³ = 1000 litres · 1 litre = 1000 cm³.</li><li>Sphere: V = ⁴⁄₃πr³, SA = 4πr² · hemisphere TSA = 3πr².</li></ul></div>"
+     "explanation": "⅓πr²h : πr²h = <mark class=\"key\">1 : 3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1 m³ = 1000 litres · 1 litre = 1000 cm³.</li><li>Sphere: V = ⁴⁄₃πr³, SA = 4πr² · hemisphere TSA = 3πr².</li></ul></div>",
+     "ta": {
+      "text": "ஒரு கூம்பும் ஓர் உருளையும் ஒரே ஆரமும் ஒரே உயரமும் கொண்டவை. அவற்றின் கனஅளவுகளின் விகிதம்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "⅓πr²h : πr²h = <mark class=\"key\">1 : 3</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1 மீ.³ = 1000 லிட்டர் · 1 லிட்டர் = 1000 செ.மீ.³.</li><li>கோளம்: V = ⁴⁄₃πr³, புறப்பரப்பு = 4πr² · அரைக்கோள மொ.பு.ப. = 3πr².</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "3,080 cm³"
      ],
      "answer": 3,
-     "explanation": "V = πr²h = 22/7 × 14² × 5 = <mark class=\"key\">3,080 cm³</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Cube: V = a³, TSA = 6a² · cuboid: V = lbh, TSA = 2(lb + bh + hl).</li><li>Sphere: V = ⁴⁄₃πr³, SA = 4πr² · hemisphere TSA = 3πr².</li></ul></div>"
+     "explanation": "V = πr²h = 22/7 × 14² × 5 = <mark class=\"key\">3,080 cm³</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Cube: V = a³, TSA = 6a² · cuboid: V = lbh, TSA = 2(lb + bh + hl).</li><li>Sphere: V = ⁴⁄₃πr³, SA = 4πr² · hemisphere TSA = 3πr².</li></ul></div>",
+     "ta": {
+      "text": "14 செ.மீ. ஆரமும் 5 செ.மீ. உயரமும் உள்ள உருளையின் கனஅளவைக் காண்க. (π = 22/7)",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "V = πr²h = 22/7 × 14² × 5 = <mark class=\"key\">3,080 செ.மீ.³</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கனசதுரம்: V = a³, மொ.பு.ப. = 6a² · கனச்செவ்வகம்: V = lbh, மொ.பு.ப. = 2(lb + bh + hl).</li><li>கோளம்: V = ⁴⁄₃πr³, புறப்பரப்பு = 4πr² · அரைக்கோள மொ.பு.ப. = 3πr².</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "₹1,000"
      ],
      "answer": 2,
-     "explanation": "Work done is in the ratio of efficiency 1/20 : 1/30 = 30 : 20 → A's share = ₹2,000 × 30/50 = <mark class=\"key\">₹1,200</mark><br><span class=\"tip\">💡 Tip: The faster worker (fewer days) gets more.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>A and B together: ab/(a + b) days.</li><li>If A takes a days, A does 1/a of the work in one day.</li></ul></div>"
+     "explanation": "Work done is in the ratio of efficiency 1/20 : 1/30 = 30 : 20 → A's share = ₹2,000 × 30/50 = <mark class=\"key\">₹1,200</mark><br><span class=\"tip\">💡 Tip: The faster worker (fewer days) gets more.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>A and B together: ab/(a + b) days.</li><li>If A takes a days, A does 1/a of the work in one day.</li></ul></div>",
+     "ta": {
+      "text": "A ஒரு வேலையை 20 நாட்களிலும் B 30 நாட்களிலும் செய்வர். இருவரும் சேர்ந்து அதை முடித்து ₹2,000 பெறுகின்றனர். A-இன் பங்கு என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "செய்த வேலை திறன் விகிதத்தில் 1/20 : 1/30 = 30 : 20 → A-இன் பங்கு = ₹2,000 × 30/50 = <mark class=\"key\">₹1,200</mark><br><span class=\"tip\">💡 குறிப்பு: விரைவாகச் செய்பவர் (குறைந்த நாட்கள்) அதிகம் பெறுவார்.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>A, B இருவரும் சேர்ந்து: ab/(a + b) நாட்கள்.</li><li>A ஒரு வேலையை a நாட்களில் முடித்தால், ஒரு நாளில் வேலையின் 1/a பங்கைச் செய்வார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "8 days"
      ],
      "answer": 3,
-     "explanation": "Together = ab/(a + b) = 10 × 40/50 = <mark class=\"key\">8 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A and B together: ab/(a + b) days.</li><li>If A takes a days, A does 1/a of the work in one day.</li></ul></div>"
+     "explanation": "Together = ab/(a + b) = 10 × 40/50 = <mark class=\"key\">8 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A and B together: ab/(a + b) days.</li><li>If A takes a days, A does 1/a of the work in one day.</li></ul></div>",
+     "ta": {
+      "text": "பிரியா ஒரு வேலையை 10 நாட்களிலும் மீனா 40 நாட்களிலும் முடிப்பர். இருவரும் சேர்ந்து வேலை செய்தால் எவ்வளவு காலம் ஆகும்?",
+      "options": [
+       "30 நாட்கள்",
+       "25 நாட்கள்",
+       "10 நாட்கள்",
+       "8 நாட்கள்"
+      ],
+      "explanation": "சேர்ந்து = ab/(a + b) = 10 × 40/50 = <mark class=\"key\">8 நாட்கள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>A, B இருவரும் சேர்ந்து: ab/(a + b) நாட்கள்.</li><li>A ஒரு வேலையை a நாட்களில் முடித்தால், ஒரு நாளில் வேலையின் 1/a பங்கைச் செய்வார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "3 hours"
      ],
      "answer": 3,
-     "explanation": "Net per hour = 1/4 + 1/6 − 1/12 = 1/3 → time = <mark class=\"key\">3 hours</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Wages are shared in the ratio of work done (efficiency × days).</li><li>A and B together: ab/(a + b) days.</li></ul></div>"
+     "explanation": "Net per hour = 1/4 + 1/6 − 1/12 = 1/3 → time = <mark class=\"key\">3 hours</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Wages are shared in the ratio of work done (efficiency × days).</li><li>A and B together: ab/(a + b) days.</li></ul></div>",
+     "ta": {
+      "text": "A, B குழாய்கள் ஒரு தொட்டியை முறையே 4, 6 மணி நேரத்தில் நிரப்பும்; C குழாய் அதை 12 மணி நேரத்தில் காலி செய்யும். மூன்றும் ஒரே நேரத்தில் திறக்கப்பட்டால், தொட்டி எத்தனை மணி நேரத்தில் நிரம்பும்?",
+      "options": [
+       "6 மணி நேரம்",
+       "5 மணி நேரம்",
+       "2 2/5 மணி நேரம்",
+       "3 மணி நேரம்"
+      ],
+      "explanation": "ஒரு மணி நேர நிகர நிரப்பல் = 1/4 + 1/6 − 1/12 = 1/3 → நேரம் = <mark class=\"key\">3 மணி நேரம்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கூலி செய்த வேலையின் விகிதத்தில் (திறன் × நாட்கள்) பகிரப்படும்.</li><li>A, B இருவரும் சேர்ந்து: ab/(a + b) நாட்கள்.</li></ul></div>"
+     }
     }
    ]
   },
@@ -164,7 +264,17 @@
       "20-21-16-15-6"
      ],
      "answer": 0,
-     "explanation": "Each letter is written as its position number → <mark class=\"key\">19-20-15-14-5</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Write the position numbers of both words and compare letter by letter.</li><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li></ul></div>"
+     "explanation": "Each letter is written as its position number → <mark class=\"key\">19-20-15-14-5</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Write the position numbers of both words and compare letter by letter.</li><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li></ul></div>",
+     "ta": {
+      "text": "TEMPLE என்பது 20-5-13-16-12-5 என எழுதப்பட்டால், STONE எவ்வாறு எழுதப்படும்? (A = 1, B = 2, …)",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஒவ்வோர் எழுத்தும் அதன் இட எண்ணாக எழுதப்படுகிறது → <mark class=\"key\">19-20-15-14-5</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இரு சொற்களின் இட எண்களையும் எழுதி, எழுத்து எழுத்தாக ஒப்பிடுக.</li><li>எதிர் எழுத்துகளின் கூடுதல் 27: A–Z, B–Y, C–X, M–N.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -177,7 +287,17 @@
       "216"
      ],
      "answer": 0,
-     "explanation": "All the others are perfect cubes; <mark class=\"key\">100</mark> is not.<div class=\"pts\"><b>📚 Also know</b><ul><li>For letter groups, find the gap pattern inside each group.</li><li>Test simple properties first: even/odd, prime, square, cube, multiple of a number.</li></ul></div>"
+     "explanation": "All the others are perfect cubes; <mark class=\"key\">100</mark> is not.<div class=\"pts\"><b>📚 Also know</b><ul><li>For letter groups, find the gap pattern inside each group.</li><li>Test simple properties first: even/odd, prime, square, cube, multiple of a number.</li></ul></div>",
+     "ta": {
+      "text": "பொருந்தாததைக் கண்டறிக: 100, 729, 27, 343, 216",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மற்றவை அனைத்தும் முழுக் கனங்கள்; <mark class=\"key\">100</mark> கனம் அல்ல.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எழுத்துக் குழுக்களுக்கு, ஒவ்வொரு குழுவுக்குள்ளும் இடைவெளி அமைப்பைக் கண்டறிக.</li><li>முதலில் எளிய பண்புகளைச் சோதிக்க: இரட்டை/ஒற்றை, பகா எண், வர்க்கம், கனம், ஓர் எண்ணின் மடங்கு.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -190,7 +310,17 @@
       "G"
      ],
      "answer": 0,
-     "explanation": "12th letter from the left = L. Moving 4 to the left → position 8 = <mark class=\"key\">H</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Total = position from top + position from bottom − 1.</li><li>Letter positions from the right = 27 − position from the left.</li></ul></div>"
+     "explanation": "12th letter from the left = L. Moving 4 to the left → position 8 = <mark class=\"key\">H</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Total = position from top + position from bottom − 1.</li><li>Letter positions from the right = 27 − position from the left.</li></ul></div>",
+     "ta": {
+      "text": "ஆங்கில அகரவரிசையில் இடமிருந்து 12-ஆவது எழுத்துக்கு இடப்புறம் 4-ஆவதாக உள்ள எழுத்து எது?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இடமிருந்து 12-ஆவது எழுத்து = L. இடப்புறம் 4 நகர → இடம் 8 = <mark class=\"key\">H</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மொத்தம் = மேலிருந்து இடம் + கீழிருந்து இடம் − 1.</li><li>வலமிருந்து எழுத்தின் இடம் = 27 − இடமிருந்து இடம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -203,7 +333,17 @@
       "125°"
      ],
      "answer": 0,
-     "explanation": "Angle = |30H − 5.5M| = |330 − 220| = <mark class=\"key\">110°</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Clock angle = |30H − 5.5M| · the hands coincide 11 times in 12 hours.</li><li>Leap year: divisible by 4; century years must be divisible by 400.</li></ul></div>"
+     "explanation": "Angle = |30H − 5.5M| = |330 − 220| = <mark class=\"key\">110°</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Clock angle = |30H − 5.5M| · the hands coincide 11 times in 12 hours.</li><li>Leap year: divisible by 4; century years must be divisible by 400.</li></ul></div>",
+     "ta": {
+      "text": "11:40 மணிக்குக் கடிகாரத்தின் மணி முள்ளுக்கும் நிமிட முள்ளுக்கும் இடையேயான சிறிய கோணத்தைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "கோணம் = |30H − 5.5M| = |330 − 220| = <mark class=\"key\">110°</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கடிகாரக் கோணம் = |30H − 5.5M| · 12 மணி நேரத்தில் முட்கள் 11 முறை ஒன்றிணையும்.</li><li>லீப் ஆண்டு: 4-ஆல் வகுபடும்; நூற்றாண்டு ஆண்டுகள் 400-ஆல் வகுபட வேண்டும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -216,7 +356,17 @@
       "42"
      ],
      "answer": 3,
-     "explanation": "Rule: a + b means a × b + b. Check: 15, 48 ✓ → 5 + 7 = <mark class=\"key\">42</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Try common rules: a × b ± a, a² + b², a × b + (a + b), (a + b) × (a − b).</li><li>The rule must work for EVERY given example before you use it.</li></ul></div>"
+     "explanation": "Rule: a + b means a × b + b. Check: 15, 48 ✓ → 5 + 7 = <mark class=\"key\">42</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Try common rules: a × b ± a, a² + b², a × b + (a + b), (a + b) × (a − b).</li><li>The rule must work for EVERY given example before you use it.</li></ul></div>",
+     "ta": {
+      "text": "4 + 3 = 15, 7 + 6 = 48 எனில், 5 + 7 = ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "விதி: a + b என்பது a × b + b. சரிபார்ப்பு: 15, 48 ✓ → 5 + 7 = <mark class=\"key\">42</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பொதுவான விதிகளை முயல்க: a × b ± a, a² + b², a × b + (a + b), (a + b) × (a − b).</li><li>விதியைப் பயன்படுத்தும் முன் அது கொடுக்கப்பட்ட ஒவ்வோர் எடுத்துக்காட்டுக்கும் பொருந்த வேண்டும்.</li></ul></div>"
+     }
     }
    ]
   },
@@ -234,7 +384,17 @@
       "L.M. Singhvi"
      ],
      "answer": 2,
-     "explanation": "The <mark class=\"key\">G.V.K. Rao Committee</mark> (1985) studied administrative arrangements for rural development and asked for stronger Panchayati Raj.<div class=\"pts\"><b>📚 Also know</b><ul><li>Balwant Rai Mehta (1957) — three-tier PRI (first at Nagaur, Rajasthan, 2 October 1959) · Ashok Mehta (1977) — two-tier · L.M. Singhvi (1986) — constitutional status.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">G.V.K. Rao Committee</mark> (1985) studied administrative arrangements for rural development and asked for stronger Panchayati Raj.<div class=\"pts\"><b>📚 Also know</b><ul><li>Balwant Rai Mehta (1957) — three-tier PRI (first at Nagaur, Rajasthan, 2 October 1959) · Ashok Mehta (1977) — two-tier · L.M. Singhvi (1986) — constitutional status.</li></ul></div>",
+     "ta": {
+      "text": "ஊரக வளர்ச்சி மற்றும் பஞ்சாயத்து ராஜ் குறித்து 1985-இல் திட்டக் குழுவால் அமைக்கப்பட்ட குழு எது?",
+      "options": [
+       "பல்வந்த்ராய் மேத்தா",
+       "அசோக் மேத்தா",
+       "ஜி.வி.கே. ராவ்",
+       "எல்.எம். சிங்வி"
+      ],
+      "explanation": "<mark class=\"key\">ஜி.வி.கே. ராவ் குழு</mark> (1985) ஊரக வளர்ச்சிக்கான நிர்வாக ஏற்பாடுகளை ஆய்வு செய்து, பஞ்சாயத்து ராஜை வலுப்படுத்தப் பரிந்துரைத்தது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பல்வந்த்ராய் மேத்தா (1957) — மூன்றடுக்குப் பஞ்சாயத்து (முதலில் நாகூர், ராஜஸ்தான், 2 அக்டோபர் 1959) · அசோக் மேத்தா (1977) — இரண்டடுக்கு · எல்.எம். சிங்வி (1986) — அரசமைப்பு அந்தஸ்து.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -247,7 +407,17 @@
       "Canada"
      ],
      "answer": 2,
-     "explanation": "India's 'first past the post' system is from the <mark class=\"key\">United Kingdom</mark>, along with the parliamentary system and the office of Speaker.<div class=\"pts\"><b>📚 Also know</b><ul><li>The President and Rajya Sabha are elected by proportional representation with a single transferable vote.</li><li>Universal adult franchise: 21 years at first; lowered to 18 by the 61st Amendment (1988).</li></ul></div>"
+     "explanation": "India's 'first past the post' system is from the <mark class=\"key\">United Kingdom</mark>, along with the parliamentary system and the office of Speaker.<div class=\"pts\"><b>📚 Also know</b><ul><li>The President and Rajya Sabha are elected by proportional representation with a single transferable vote.</li><li>Universal adult franchise: 21 years at first; lowered to 18 by the 61st Amendment (1988).</li></ul></div>",
+     "ta": {
+      "text": "இந்தியா தனது தேர்தல் முறையை (அதிக வாக்கு பெற்றவர் வெற்றி) எந்த நாட்டிலிருந்து பெற்றது?",
+      "options": [
+       "ரஷ்யா",
+       "அமெரிக்கா",
+       "ஐக்கிய இராச்சியம்",
+       "கனடா"
+      ],
+      "explanation": "இந்தியாவின் 'அதிக வாக்கு பெற்றவர் வெற்றி' (first past the post) முறை, நாடாளுமன்ற முறை, சபாநாயகர் பதவி ஆகியவை <mark class=\"key\">ஐக்கிய இராச்சியத்திலிருந்து</mark> பெறப்பட்டவை.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>குடியரசுத் தலைவரும் மாநிலங்களவையும் ஒற்றை மாற்று வாக்குடன் கூடிய விகிதாசாரப் பிரதிநிதித்துவ முறையில் தேர்ந்தெடுக்கப்படுகின்றனர்.</li><li>வயதுவந்தோர் வாக்குரிமை: முதலில் 21 வயது; 61-ஆவது திருத்தத்தால் (1988) 18 ஆகக் குறைக்கப்பட்டது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -260,7 +430,17 @@
       "I only true"
      ],
      "answer": 1,
-     "explanation": "An SHRC can only look into matters within its State, so IV is false. <mark class=\"key\">I, II and III</mark> are true.<div class=\"pts\"><b>📚 Also know</b><ul><li>SHRC chairperson: a retired Chief Justice or judge of a High Court; appointed by the Governor.</li><li>It cannot enquire into a matter more than one year old.</li></ul></div>"
+     "explanation": "An SHRC can only look into matters within its State, so IV is false. <mark class=\"key\">I, II and III</mark> are true.<div class=\"pts\"><b>📚 Also know</b><ul><li>SHRC chairperson: a retired Chief Justice or judge of a High Court; appointed by the Governor.</li><li>It cannot enquire into a matter more than one year old.</li></ul></div>",
+     "ta": {
+      "text": "மாநில மனித உரிமைகள் ஆணையம் பற்றிய கூற்றுகளில் சரியானவை எவை?<br>I. இது மனித உரிமைகள் பாதுகாப்புச் சட்டம், 1993-இன் கீழ் அமைக்கப்பட்டது.<br>II. இது இழப்பீடு வழங்கப் பரிந்துரைக்கலாம்.<br>III. இது உரிமையியல் நீதிமன்றத்தின் அதிகாரங்களைக் கொண்டது.<br>IV. இதன் அதிகாரங்கள் மாநிலத்திற்கு வெளியேயும் நீள்கின்றன.",
+      "options": [
+       "I, IV சரி",
+       "I, II, III சரி",
+       "II, III, IV சரி",
+       "I மட்டும் சரி"
+      ],
+      "explanation": "மாநில மனித உரிமைகள் ஆணையம் தன் மாநிலத்துக்குள் உள்ள விவகாரங்களை மட்டுமே விசாரிக்க முடியும்; எனவே IV தவறு. <mark class=\"key\">I, II, III</mark> சரி.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தலைவர்: ஓய்வுபெற்ற உயர் நீதிமன்றத் தலைமை நீதிபதி அல்லது நீதிபதி; ஆளுநரால் நியமிக்கப்படுகிறார்.</li><li>ஓராண்டுக்கு மேற்பட்ட பழைய விவகாரத்தை அது விசாரிக்க இயலாது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -273,7 +453,17 @@
       "None of the above"
      ],
      "answer": 1,
-     "explanation": "The Finance Commission (Article 280) is a <mark class=\"key\">quasi-judicial body</mark> — it has some court-like powers (summoning witnesses, calling records).<div class=\"pts\"><b>📚 Also know</b><ul><li>It recommends how central taxes are shared with the States and grants-in-aid (Article 275).</li><li>Chairman + 4 members, appointed by the President every 5 years.</li></ul></div>"
+     "explanation": "The Finance Commission (Article 280) is a <mark class=\"key\">quasi-judicial body</mark> — it has some court-like powers (summoning witnesses, calling records).<div class=\"pts\"><b>📚 Also know</b><ul><li>It recommends how central taxes are shared with the States and grants-in-aid (Article 275).</li><li>Chairman + 4 members, appointed by the President every 5 years.</li></ul></div>",
+     "ta": {
+      "text": "நிதி ஆணையம் என்பது",
+      "options": [
+       "நீதித்துறை சாராத அமைப்பு",
+       "அரை-நீதித்துறை அமைப்பு",
+       "முழு நீதித்துறை அமைப்பு",
+       "மேற்கூறிய எதுவுமில்லை"
+      ],
+      "explanation": "நிதி ஆணையம் (சட்டப்பிரிவு 280) ஓர் <mark class=\"key\">அரை-நீதித்துறை அமைப்பு</mark> — நீதிமன்றம் போன்ற சில அதிகாரங்கள் (சாட்சிகளை அழைத்தல், ஆவணங்களைக் கோருதல்) அதற்கு உண்டு.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மத்திய வரிகளை மாநிலங்களுடன் பகிர்வது, மானியங்கள் (சட்டப்பிரிவு 275) குறித்து அது பரிந்துரைக்கிறது.</li><li>தலைவர் + 4 உறுப்பினர்கள்; 5 ஆண்டுகளுக்கு ஒருமுறை குடியரசுத் தலைவரால் நியமிக்கப்படுகின்றனர்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -286,7 +476,17 @@
       "2017"
      ],
      "answer": 2,
-     "explanation": "The Act was passed in <mark class=\"key\">2007</mark>; children and relatives must maintain parents and senior citizens, and tribunals decide claims quickly.<div class=\"pts\"><b>📚 Also know</b><ul><li>Senior citizen: 60 years and above.</li><li>International Day of Older Persons: 1 October.</li></ul></div>"
+     "explanation": "The Act was passed in <mark class=\"key\">2007</mark>; children and relatives must maintain parents and senior citizens, and tribunals decide claims quickly.<div class=\"pts\"><b>📚 Also know</b><ul><li>Senior citizen: 60 years and above.</li><li>International Day of Older Persons: 1 October.</li></ul></div>",
+     "ta": {
+      "text": "பெற்றோர் மற்றும் மூத்த குடிமக்கள் பராமரிப்பு மற்றும் நலச் சட்டம் இயற்றப்பட்ட ஆண்டு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இச்சட்டம் <mark class=\"key\">2007</mark>-இல் இயற்றப்பட்டது; பிள்ளைகளும் உறவினர்களும் பெற்றோரையும் மூத்த குடிமக்களையும் பராமரிக்க வேண்டும்; தீர்ப்பாயங்கள் கோரிக்கைகளை விரைவாக முடிவு செய்கின்றன.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மூத்த குடிமக்கள்: 60 வயதும் அதற்கு மேலும்.</li><li>சர்வதேச முதியோர் தினம்: அக்டோபர் 1.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -299,7 +499,17 @@
       "They aim at a welfare State"
      ],
      "answer": 0,
-     "explanation": "Directive Principles are NOT enforceable by courts (Article 37). So <mark class=\"key\">'enforceable through law courts'</mark> is wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>Art 40 — village panchayats · Art 43 — cottage industries · Art 45 — early childhood care and education.</li><li>B.N. Rau suggested dividing rights into justiciable (FR) and non-justiciable (DPSP).</li></ul></div>"
+     "explanation": "Directive Principles are NOT enforceable by courts (Article 37). So <mark class=\"key\">'enforceable through law courts'</mark> is wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>Art 40 — village panchayats · Art 43 — cottage industries · Art 45 — early childhood care and education.</li><li>B.N. Rau suggested dividing rights into justiciable (FR) and non-justiciable (DPSP).</li></ul></div>",
+     "ta": {
+      "text": "அரசு நெறிமுறைக் கோட்பாடுகள் பற்றிச் சரியல்லாதது எது?",
+      "options": [
+       "அவை நீதிமன்றங்கள் மூலம் செயல்படுத்தத்தக்கவை",
+       "அவை குடிசைத் தொழில்களையும் கிராமப் பஞ்சாயத்துகளையும் ஊக்குவிக்கின்றன",
+       "குழந்தைகளுக்கு இலவச, கட்டாயக் கல்வி",
+       "அவை நல அரசை நோக்கமாகக் கொண்டவை"
+      ],
+      "explanation": "நெறிமுறைக் கோட்பாடுகள் நீதிமன்றங்களால் செயல்படுத்தத்தக்கவை அல்ல (சட்டப்பிரிவு 37). எனவே <mark class=\"key\">'நீதிமன்றங்கள் மூலம் செயல்படுத்தத்தக்கவை'</mark> என்பது தவறு.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சட்டப்பிரிவு 40 — கிராமப் பஞ்சாயத்துகள் · சட்டப்பிரிவு 43 — குடிசைத் தொழில்கள் · சட்டப்பிரிவு 45 — குழந்தைப் பருவப் பராமரிப்பு மற்றும் கல்வி.</li><li>உரிமைகளை நீதிமன்றத்தால் செயல்படுத்தத்தக்கவை (அடிப்படை உரிமைகள்), செயல்படுத்த இயலாதவை (நெறிமுறைக் கோட்பாடுகள்) எனப் பிரிக்க பி.என். ராவ் பரிந்துரைத்தார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -312,7 +522,17 @@
       "Corporation"
      ],
      "answer": 0,
-     "explanation": "The Lokayukta submits its annual report to the <mark class=\"key\">Governor</mark>, who places it before the State legislature.<div class=\"pts\"><b>📚 Also know</b><ul><li>Maharashtra set up the first Lokayukta (1971) · Tamil Nadu Lokayukta Act: 2018.</li><li>Lokpal and Lokayuktas Act: 2013 (central Lokpal).</li></ul></div>"
+     "explanation": "The Lokayukta submits its annual report to the <mark class=\"key\">Governor</mark>, who places it before the State legislature.<div class=\"pts\"><b>📚 Also know</b><ul><li>Maharashtra set up the first Lokayukta (1971) · Tamil Nadu Lokayukta Act: 2018.</li><li>Lokpal and Lokayuktas Act: 2013 (central Lokpal).</li></ul></div>",
+     "ta": {
+      "text": "லோக் ஆயுக்தா தனது ஆண்டறிக்கையை யாரிடம் அளிக்கிறது?",
+      "options": [
+       "ஆளுநர்",
+       "முதலமைச்சர்",
+       "நாடாளுமன்றம்",
+       "மாநகராட்சி"
+      ],
+      "explanation": "லோக் ஆயுக்தா தனது ஆண்டறிக்கையை <mark class=\"key\">ஆளுநரிடம்</mark> அளிக்கிறது; அவர் அதை மாநிலச் சட்டமன்றத்தின் முன் வைக்கிறார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதல் லோக் ஆயுக்தாவை அமைத்தது மகாராஷ்டிரா (1971) · தமிழ்நாடு லோக் ஆயுக்தா சட்டம்: 2018.</li><li>லோக்பால் மற்றும் லோக் ஆயுக்தா சட்டம்: 2013 (மத்திய லோக்பால்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -325,7 +545,17 @@
       "(3) and (4) only"
      ],
      "answer": 1,
-     "explanation": "Article 40 (village panchayats) is a Directive Principle and Article 51A lists Fundamental Duties. So <mark class=\"key\">(1) and (2)</mark> are right.<div class=\"pts\"><b>📚 Also know</b><ul><li>Writs: Supreme Court — Art 32 (only for FRs) · High Courts — Art 226 (for FRs and other legal rights).</li></ul></div>"
+     "explanation": "Article 40 (village panchayats) is a Directive Principle and Article 51A lists Fundamental Duties. So <mark class=\"key\">(1) and (2)</mark> are right.<div class=\"pts\"><b>📚 Also know</b><ul><li>Writs: Supreme Court — Art 32 (only for FRs) · High Courts — Art 226 (for FRs and other legal rights).</li></ul></div>",
+     "ta": {
+      "text": "சரியான பொருத்தங்களைத் தேர்ந்தெடுக்க:<br>(1) சட்டப்பிரிவு 226 — உயர் நீதிமன்றம்<br>(2) சட்டப்பிரிவு 32 — உச்ச நீதிமன்றம்<br>(3) சட்டப்பிரிவு 40 — அடிப்படை உரிமை<br>(4) சட்டப்பிரிவு 51A — நெறிமுறைக் கோட்பாடுகள்",
+      "options": [
+       "(1), (3) மட்டும்",
+       "(1), (2) மட்டும்",
+       "(2), (3) மட்டும்",
+       "(3), (4) மட்டும்"
+      ],
+      "explanation": "சட்டப்பிரிவு 40 (கிராமப் பஞ்சாயத்துகள்) ஒரு நெறிமுறைக் கோட்பாடு; சட்டப்பிரிவு 51A அடிப்படைக் கடமைகளைப் பட்டியலிடுகிறது. எனவே <mark class=\"key\">(1), (2)</mark> சரி.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நீதிப்பேராணைகள்: உச்ச நீதிமன்றம் — சட்டப்பிரிவு 32 (அடிப்படை உரிமைகளுக்கு மட்டும்) · உயர் நீதிமன்றங்கள் — சட்டப்பிரிவு 226 (அடிப்படை உரிமைகளுக்கும் பிற சட்ட உரிமைகளுக்கும்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -338,7 +568,17 @@
       "(1), (2) and (3)"
      ],
      "answer": 2,
-     "explanation": "The Tamil Nadu Government set it up in 1969 (not 1968), and it reported in 1971 on Centre–State relations. So <mark class=\"key\">(2) and (3)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Members: Dr. P.V. Rajamannar, Dr. A. Lakshmanaswami Mudaliar, P. Chandra Reddy.</li><li>It asked for more State autonomy and an Inter-State Council (Article 263).</li></ul></div>"
+     "explanation": "The Tamil Nadu Government set it up in 1969 (not 1968), and it reported in 1971 on Centre–State relations. So <mark class=\"key\">(2) and (3)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Members: Dr. P.V. Rajamannar, Dr. A. Lakshmanaswami Mudaliar, P. Chandra Reddy.</li><li>It asked for more State autonomy and an Inter-State Council (Article 263).</li></ul></div>",
+     "ta": {
+      "text": "இராஜமன்னார் குழு பற்றிச் சரியானது எது?<br>(1) இது 1968-இல் அமைக்கப்பட்டது.<br>(2) இது 1971-இல் அறிக்கை சமர்ப்பித்தது.<br>(3) இது மத்திய–மாநில உறவுகளை ஆய்வு செய்ய அமைக்கப்பட்டது.",
+      "options": [
+       "(1) மட்டும்",
+       "(2) மட்டும்",
+       "(2), (3) மட்டும்",
+       "(1), (2), (3)"
+      ],
+      "explanation": "தமிழ்நாடு அரசு இதை 1969-இல் (1968-இல் அல்ல) அமைத்தது; இது 1971-இல் மத்திய–மாநில உறவுகள் குறித்து அறிக்கை அளித்தது. எனவே <mark class=\"key\">(2), (3)</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>உறுப்பினர்கள்: டாக்டர் பி.வி. இராஜமன்னார், டாக்டர் ஏ. லட்சுமணசாமி முதலியார், பி. சந்திர ரெட்டி.</li><li>அது அதிக மாநில சுயாட்சியையும் மாநிலங்களுக்கிடையேயான மன்றத்தையும் (சட்டப்பிரிவு 263) கோரியது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -351,7 +591,17 @@
       "1, 4, 2, 3"
      ],
      "answer": 1,
-     "explanation": "From the bottom: Gram Sabha (all voters of the village) → Village Panchayat → Panchayat Samiti (block) → Zilla Parishad (district).<br>Order: <mark class=\"key\">3, 2, 4, 1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gram Sabha meets at least on 26 Jan, 1 May, 15 Aug and 2 Oct in Tamil Nadu (plus 22 March, 1 November).</li></ul></div>"
+     "explanation": "From the bottom: Gram Sabha (all voters of the village) → Village Panchayat → Panchayat Samiti (block) → Zilla Parishad (district).<br>Order: <mark class=\"key\">3, 2, 4, 1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gram Sabha meets at least on 26 Jan, 1 May, 15 Aug and 2 Oct in Tamil Nadu (plus 22 March, 1 November).</li></ul></div>",
+     "ta": {
+      "text": "பஞ்சாயத்து ராஜ் அமைப்புகளை ஏறுவரிசையில் அமைக்க:<br>(1) மாவட்ட ஊராட்சி (2) கிராம ஊராட்சி (3) கிராம சபை (4) ஊராட்சி ஒன்றியம்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "கீழிருந்து: கிராம சபை (கிராமத்தின் அனைத்து வாக்காளர்கள்) → கிராம ஊராட்சி → ஊராட்சி ஒன்றியம் (வட்டாரம்) → மாவட்ட ஊராட்சி (மாவட்டம்).<br>வரிசை: <mark class=\"key\">3, 2, 4, 1</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தமிழ்நாட்டில் கிராம சபை குறைந்தபட்சம் ஜனவரி 26, மே 1, ஆகஸ்ட் 15, அக்டோபர் 2 ஆகிய நாட்களில் கூடுகிறது (மேலும் மார்ச் 22, நவம்பர் 1).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -364,7 +614,17 @@
       "Prabha Dutt v. Union of India (1982)"
      ],
      "answer": 0,
-     "explanation": "In <mark class=\"key\">Champakam Dorairajan (1951)</mark> the Court struck down Madras's communal G.O.; this led to the First Amendment (1951), which added Article 15(4).<div class=\"pts\"><b>📚 Also know</b><ul><li>Romesh Thappar (1950) — freedom of the press.</li><li>Minerva Mills (1980) — balance between FRs and DPSP is part of the basic structure.</li></ul></div>"
+     "explanation": "In <mark class=\"key\">Champakam Dorairajan (1951)</mark> the Court struck down Madras's communal G.O.; this led to the First Amendment (1951), which added Article 15(4).<div class=\"pts\"><b>📚 Also know</b><ul><li>Romesh Thappar (1950) — freedom of the press.</li><li>Minerva Mills (1980) — balance between FRs and DPSP is part of the basic structure.</li></ul></div>",
+     "ta": {
+      "text": "நெறிமுறைக் கோட்பாடுகள் அடிப்படை உரிமைகளை மீற முடியாது என உச்ச நீதிமன்றம் எந்த வழக்கில் தீர்ப்பளித்தது?",
+      "options": [
+       "சென்னை மாநிலம் எதிர் செண்பகம் துரைராஜன் (1951)",
+       "பென்னட் கோல்மன் எதிர் இந்திய ஒன்றியம் (1973)",
+       "ரொமேஷ் தாப்பர் எதிர் சென்னை மாநிலம் (1950)",
+       "பிரபா தத் எதிர் இந்திய ஒன்றியம் (1982)"
+      ],
+      "explanation": "<mark class=\"key\">செண்பகம் துரைராஜன் (1951)</mark> வழக்கில் நீதிமன்றம் சென்னையின் வகுப்புவாரி அரசாணையை ரத்து செய்தது; இது சட்டப்பிரிவு 15(4)-ஐச் சேர்த்த முதல் திருத்தத்திற்கு (1951) வழிவகுத்தது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ரொமேஷ் தாப்பர் (1950) — பத்திரிகைச் சுதந்திரம்.</li><li>மினர்வா மில்ஸ் (1980) — அடிப்படை உரிமைகளுக்கும் நெறிமுறைக் கோட்பாடுகளுக்கும் இடையேயான சமநிலை அடிப்படைக் கட்டமைப்பின் ஒரு பகுதி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -377,7 +637,17 @@
       "(3) only"
      ],
      "answer": 2,
-     "explanation": "All three are true: <mark class=\"key\">(1), (2) and (3)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Mandal Commission (B.P. Mandal) was set up in 1979 and reported in 1980; V.P. Singh accepted it in 1990.</li><li>Indra Sawhney (1992): upheld 27% OBC quota, 50% ceiling, creamy layer excluded.</li></ul></div>"
+     "explanation": "All three are true: <mark class=\"key\">(1), (2) and (3)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Mandal Commission (B.P. Mandal) was set up in 1979 and reported in 1980; V.P. Singh accepted it in 1990.</li><li>Indra Sawhney (1992): upheld 27% OBC quota, 50% ceiling, creamy layer excluded.</li></ul></div>",
+     "ta": {
+      "text": "கூற்றுகளைக் கருதுக:<br>(1) மண்டல் ஆணையம் மொரார்ஜி தேசாய் அரசால் அமைக்கப்பட்டது.<br>(2) அரசுப் பணிகளில் பிற்படுத்தப்பட்டோர் இட ஒதுக்கீடு 1993-இல் நடைமுறைக்கு வந்தது.<br>(3) இந்திரா சாஹ்னி எதிர் இந்திய ஒன்றியம் இட ஒதுக்கீடு தொடர்பான வழக்கு.<br>இவற்றுள் சரியானவை எவை?",
+      "options": [
+       "(1) மட்டும்",
+       "(1), (2) மட்டும்",
+       "(1), (2), (3)",
+       "(3) மட்டும்"
+      ],
+      "explanation": "மூன்றும் சரி: <mark class=\"key\">(1), (2), (3)</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மண்டல் ஆணையம் (பி.பி. மண்டல்) 1979-இல் அமைக்கப்பட்டு 1980-இல் அறிக்கை அளித்தது; 1990-இல் வி.பி. சிங் அதை ஏற்றார்.</li><li>இந்திரா சாஹ்னி (1992): 27% பிற்படுத்தப்பட்டோர் ஒதுக்கீட்டை உறுதி செய்தது; 50% உச்சவரம்பு; கிரீமி லேயர் விலக்கு.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -390,7 +660,17 @@
       "(1), (2) and (3)"
      ],
      "answer": 2,
-     "explanation": "(1) is not fully right: the Council of Ministers is responsible only to the Lok Sabha (no-confidence motion), and joint sittings favour the larger Lok Sabha. <mark class=\"key\">(2) and (3)</mark> are true.<div class=\"pts\"><b>📚 Also know</b><ul><li>Money Bill — Article 110; the Rajya Sabha can hold it only 14 days.</li><li>Demands for grants are voted only by the Lok Sabha (Article 113).</li></ul></div>"
+     "explanation": "(1) is not fully right: the Council of Ministers is responsible only to the Lok Sabha (no-confidence motion), and joint sittings favour the larger Lok Sabha. <mark class=\"key\">(2) and (3)</mark> are true.<div class=\"pts\"><b>📚 Also know</b><ul><li>Money Bill — Article 110; the Rajya Sabha can hold it only 14 days.</li><li>Demands for grants are voted only by the Lok Sabha (Article 113).</li></ul></div>",
+     "ta": {
+      "text": "நாடாளுமன்றத்தின் இரு அவைகள் பற்றிய கூற்றுகளில் சரியானவை எவை?<br>(1) நிதி விவகாரங்கள் தவிர இரு அவைகளும் சம உரிமைகளைப் பெற்றுள்ளன.<br>(2) பண மசோதாவை மாநிலங்களவையில் அறிமுகப்படுத்த முடியாது.<br>(3) மாநிலங்களவை ஆண்டு நிதிநிலை அறிக்கையை விவாதிக்கலாம்; ஆனால் மானியக் கோரிக்கைகள் மீது வாக்களிக்க முடியாது.",
+      "options": [
+       "(1) மட்டும்",
+       "(1), (2) மட்டும்",
+       "(2), (3) மட்டும்",
+       "(1), (2), (3)"
+      ],
+      "explanation": "(1) முழுமையாகச் சரியல்ல: அமைச்சரவை மக்களவைக்கு மட்டுமே பொறுப்பானது (நம்பிக்கையில்லாத் தீர்மானம்); கூட்டு அமர்வுகளில் பெரிய அவையான மக்களவைக்கே சாதகம். <mark class=\"key\">(2), (3)</mark> சரி.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பண மசோதா — சட்டப்பிரிவு 110; மாநிலங்களவை அதை 14 நாட்கள் மட்டுமே நிறுத்தி வைக்க முடியும்.</li><li>மானியக் கோரிக்கைகள் மக்களவையால் மட்டுமே வாக்களிக்கப்படுகின்றன (சட்டப்பிரிவு 113).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -403,7 +683,17 @@
       "Both [A] and [R] are true but [R] is not the correct explanation of [A]"
      ],
      "answer": 1,
-     "explanation": "RTI brings transparency and accountability, which reduces corruption and empowers citizens. <mark class=\"key\">Both true, [R] explains [A]</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>RTI Act: 2005 · reply within 30 days (48 hours if life or liberty is involved).</li><li>Movement led by MKSS (Aruna Roy), Rajasthan.</li></ul></div>"
+     "explanation": "RTI brings transparency and accountability, which reduces corruption and empowers citizens. <mark class=\"key\">Both true, [R] explains [A]</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>RTI Act: 2005 · reply within 30 days (48 hours if life or liberty is involved).</li><li>Movement led by MKSS (Aruna Roy), Rajasthan.</li></ul></div>",
+     "ta": {
+      "text": "கூற்று [A]: இந்திய மக்களுக்கு அதிகாரமளிக்கத் தகவல் அறியும் உரிமை அவசியம்.<br>காரணம் [R]: அது பொது நிர்வாகத்தில் ஊழலுக்கான வாய்ப்பைக் குறைக்கிறது.",
+      "options": [
+       "[A] சரி, ஆனால் [R] தவறு",
+       "[A], [R] இரண்டும் சரி; [R] என்பது [A]-க்குச் சரியான விளக்கம்",
+       "[A] தவறு, [R] சரி",
+       "[A], [R] இரண்டும் சரி; ஆனால் [R] என்பது [A]-க்குச் சரியான விளக்கம் அல்ல"
+      ],
+      "explanation": "தகவல் அறியும் உரிமை வெளிப்படைத்தன்மையையும் பொறுப்புணர்வையும் கொண்டுவருகிறது; இது ஊழலைக் குறைத்துக் குடிமக்களுக்கு அதிகாரமளிக்கிறது. <mark class=\"key\">இரண்டும் சரி; [R], [A]-ஐ விளக்குகிறது</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தகவல் அறியும் உரிமைச் சட்டம்: 2005 · 30 நாட்களுக்குள் பதில் (உயிர் அல்லது சுதந்திரம் தொடர்பானால் 48 மணி நேரம்).</li><li>இயக்கத்தை முன்னெடுத்தது MKSS (அருணா ராய்), ராஜஸ்தான்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -416,7 +706,17 @@
       "Article 164"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">Article 163</mark> — Council of Ministers headed by the Chief Minister to aid and advise the Governor.<div class=\"pts\"><b>📚 Also know</b><ul><li>Art 164 — appointment of CM and ministers · Art 162 — executive power of the State.</li><li>Centre: Article 74 (aid and advice to the President).</li></ul></div>"
+     "explanation": "<mark class=\"key\">Article 163</mark> — Council of Ministers headed by the Chief Minister to aid and advise the Governor.<div class=\"pts\"><b>📚 Also know</b><ul><li>Art 164 — appointment of CM and ministers · Art 162 — executive power of the State.</li><li>Centre: Article 74 (aid and advice to the President).</li></ul></div>",
+     "ta": {
+      "text": "மாநில ஆளுநருக்கு உதவவும் ஆலோசனை வழங்கவும் அமைச்சரவையை வழங்கும் சட்டப்பிரிவு எது?",
+      "options": [
+       "சட்டப்பிரிவு 160",
+       "சட்டப்பிரிவு 162",
+       "சட்டப்பிரிவு 163",
+       "சட்டப்பிரிவு 164"
+      ],
+      "explanation": "<mark class=\"key\">சட்டப்பிரிவு 163</mark> — ஆளுநருக்கு உதவவும் ஆலோசனை வழங்கவும் முதலமைச்சர் தலைமையிலான அமைச்சரவை.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சட்டப்பிரிவு 164 — முதலமைச்சர், அமைச்சர்கள் நியமனம் · சட்டப்பிரிவு 162 — மாநிலத்தின் நிர்வாக அதிகாரம்.</li><li>மத்தியில்: சட்டப்பிரிவு 74 (குடியரசுத் தலைவருக்கு உதவியும் ஆலோசனையும்).</li></ul></div>"
+     }
     }
    ]
   }
