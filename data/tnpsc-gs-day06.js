@@ -29,7 +29,17 @@
       "₹2,276.74"
      ],
      "answer": 3,
-     "explanation": "For 2 full years: 12000 × 1.08 × 1.08 = ₹13,996.80.<br>For the extra ¼ year, use simple interest at 8/4 = 2%: 13996.80 × 1.02 = ₹14,276.74.<br>CI = 14276.74 − 12000 = <mark class=\"key\">₹2,276.74</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For fractional years: A = P(1 + R/100)<sup>n</sup> × (1 + (f × R)/100), where f is the fraction of the year.</li></ul></div>"
+     "explanation": "For 2 full years: 12000 × 1.08 × 1.08 = ₹13,996.80.<br>For the extra ¼ year, use simple interest at 8/4 = 2%: 13996.80 × 1.02 = ₹14,276.74.<br>CI = 14276.74 − 12000 = <mark class=\"key\">₹2,276.74</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For fractional years: A = P(1 + R/100)<sup>n</sup> × (1 + (f × R)/100), where f is the fraction of the year.</li></ul></div>",
+     "ta": {
+      "text": "₹12,000-க்கு ஆண்டுக்கு 8% வட்டி வீதத்தில், ஆண்டுக்கு ஒருமுறை வட்டி கணக்கிடப்படும் முறையில், 2¼ ஆண்டுகளுக்கான கூட்டுவட்டியைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "2 முழு ஆண்டுகளுக்கு: 12000 × 1.08 × 1.08 = ₹13,996.80.<br>கூடுதல் ¼ ஆண்டுக்கு, 8/4 = 2% தனிவட்டி: 13996.80 × 1.02 = ₹14,276.74.<br>கூட்டுவட்டி = 14276.74 − 12000 = <mark class=\"key\">₹2,276.74</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பின்ன ஆண்டுகளுக்கு: A = P(1 + R/100)<sup>n</sup> × (1 + (f × R)/100); இங்கு f என்பது ஆண்டின் பின்னம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "5 years 9 months"
      ],
      "answer": 1,
-     "explanation": "To double, the interest must equal the principal (100%).<br>Time = 100 ÷ 20 = <mark class=\"key\">5 years</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Simple interest: time to become n times = (n − 1) × 100 / R.</li><li>At compound interest, money doubles in about 72 ÷ R years (rule of 72).</li></ul></div>"
+     "explanation": "To double, the interest must equal the principal (100%).<br>Time = 100 ÷ 20 = <mark class=\"key\">5 years</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Simple interest: time to become n times = (n − 1) × 100 / R.</li><li>At compound interest, money doubles in about 72 ÷ R years (rule of 72).</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு 20% தனிவட்டி வீதத்தில் ஒரு தொகை எத்தனை ஆண்டுகளில் இருமடங்காகும்?",
+      "options": [
+       "5 ஆண்டுகள் 3 மாதங்கள்",
+       "5 ஆண்டுகள்",
+       "5 ஆண்டுகள் 6 மாதங்கள்",
+       "5 ஆண்டுகள் 9 மாதங்கள்"
+      ],
+      "explanation": "இருமடங்காக, வட்டி அசலுக்குச் சமமாக (100%) வேண்டும்.<br>காலம் = 100 ÷ 20 = <mark class=\"key\">5 ஆண்டுகள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனிவட்டி: n மடங்காகும் காலம் = (n − 1) × 100 / R.</li><li>கூட்டுவட்டியில் பணம் ஏறக்குறைய 72 ÷ R ஆண்டுகளில் இருமடங்காகும் (72 விதி).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "400"
      ],
      "answer": 3,
-     "explanation": "Passed in at least one subject = 80 + 85 − 75 = 90%.<br>Failed in both = 100 − 90 = 10%. 10% of total = 40 → total = <mark class=\"key\">400</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>n(A ∪ B) = n(A) + n(B) − n(A ∩ B) — draw two overlapping circles (Venn diagram) to see it.</li></ul></div>"
+     "explanation": "Passed in at least one subject = 80 + 85 − 75 = 90%.<br>Failed in both = 100 − 90 = 10%. 10% of total = 40 → total = <mark class=\"key\">400</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>n(A ∪ B) = n(A) + n(B) − n(A ∩ B) — draw two overlapping circles (Venn diagram) to see it.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு தேர்வில் 80% மாணவர்கள் அறிவியலிலும், 85% கணிதத்திலும், 75% இரண்டிலும் தேர்ச்சி பெற்றனர். இரண்டு பாடங்களிலும் 40 மாணவர்கள் தோல்வியடைந்தால், மொத்த மாணவர்களின் எண்ணிக்கையைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "குறைந்தது ஒரு பாடத்தில் தேர்ச்சி = 80 + 85 − 75 = 90%.<br>இரண்டிலும் தோல்வி = 100 − 90 = 10%. மொத்தத்தின் 10% = 40 → மொத்தம் = <mark class=\"key\">400</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>n(A ∪ B) = n(A) + n(B) − n(A ∩ B) — இரண்டு வெட்டும் வட்டங்கள் (வென் படம்) வரைந்து பார்க்கவும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "5 : 4"
      ],
      "answer": 3,
-     "explanation": "Arc length l = (θ/360) × 2πr, so r is inversely proportional to θ when l is the same.<br>r<sub>1</sub> : r<sub>2</sub> = 75 : 60 = <mark class=\"key\">5 : 4</mark><br><span class=\"tip\">💡 Tip: Bigger angle for the same arc means a smaller circle.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Area of a sector = (θ/360) × πr<sup>2</sup> = ½ × l × r.</li></ul></div>"
+     "explanation": "Arc length l = (θ/360) × 2πr, so r is inversely proportional to θ when l is the same.<br>r<sub>1</sub> : r<sub>2</sub> = 75 : 60 = <mark class=\"key\">5 : 4</mark><br><span class=\"tip\">💡 Tip: Bigger angle for the same arc means a smaller circle.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Area of a sector = (θ/360) × πr<sup>2</sup> = ½ × l × r.</li></ul></div>",
+     "ta": {
+      "text": "இரண்டு வட்டங்களில் சம நீளமுள்ள வில்கள் அவற்றின் மையங்களில் 60°, 75° கோணங்களைத் தாங்குகின்றன. அவற்றின் ஆரங்களின் விகிதத்தைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "வில்லின் நீளம் l = (θ/360) × 2πr; எனவே l ஒன்றாக இருக்கும்போது r, θ-க்கு எதிர் விகிதத்தில் இருக்கும்.<br>r<sub>1</sub> : r<sub>2</sub> = 75 : 60 = <mark class=\"key\">5 : 4</mark><br><span class=\"tip\">💡 குறிப்பு: அதே வில்லுக்குப் பெரிய கோணம் என்றால் சிறிய வட்டம்.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வட்டக்கோணப்பகுதியின் பரப்பளவு = (θ/360) × πr<sup>2</sup> = ½ × l × r.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "2"
      ],
      "answer": 3,
-     "explanation": "Two consecutive even numbers, like 2k and 2k + 2, differ by 2. Both are divisible by 2, and no larger number can divide both. So HCF = <mark class=\"key\">2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF of two consecutive numbers = 1 · HCF of two consecutive odd numbers = 1.</li><li>LCM of two consecutive numbers = their product.</li></ul></div>"
+     "explanation": "Two consecutive even numbers, like 2k and 2k + 2, differ by 2. Both are divisible by 2, and no larger number can divide both. So HCF = <mark class=\"key\">2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF of two consecutive numbers = 1 · HCF of two consecutive odd numbers = 1.</li><li>LCM of two consecutive numbers = their product.</li></ul></div>",
+     "ta": {
+      "text": "அடுத்தடுத்த இரண்டு இரட்டை எண்களின் மீ.பொ.கா.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "2k, 2k + 2 போன்ற அடுத்தடுத்த இரண்டு இரட்டை எண்களின் வேறுபாடு 2. இரண்டும் 2-ஆல் வகுபடும்; அதை விடப் பெரிய எண் இரண்டையும் வகுக்க முடியாது. எனவே மீ.பொ.கா. = <mark class=\"key\">2</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அடுத்தடுத்த இரண்டு எண்களின் மீ.பொ.கா. = 1 · அடுத்தடுத்த இரண்டு ஒற்றை எண்களின் மீ.பொ.கா. = 1.</li><li>அடுத்தடுத்த இரண்டு எண்களின் மீ.சி.ம. = அவற்றின் பெருக்கற்பலன்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "898"
      ],
      "answer": 0,
-     "explanation": "Need an odd multiple of 3 whose digit sum is not a multiple of 9.<br>Largest: 999 (sum 27 ✗), 996 (even ✗), 993 (sum 21 ✓) → x = 993.<br>Smallest: 102 (even ✗), 105 (sum 6 ✓) → y = 105.<br>x − y = 993 − 105 = <mark class=\"key\">888</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Divisible by 3 → digit sum divisible by 3 · by 9 → digit sum divisible by 9 · by 2 → last digit even.</li></ul></div>"
+     "explanation": "Need an odd multiple of 3 whose digit sum is not a multiple of 9.<br>Largest: 999 (sum 27 ✗), 996 (even ✗), 993 (sum 21 ✓) → x = 993.<br>Smallest: 102 (even ✗), 105 (sum 6 ✓) → y = 105.<br>x − y = 993 − 105 = <mark class=\"key\">888</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Divisible by 3 → digit sum divisible by 3 · by 9 → digit sum divisible by 9 · by 2 → last digit even.</li></ul></div>",
+     "ta": {
+      "text": "3-ஆல் வகுபடும், ஆனால் 2 அல்லது 9-ஆல் வகுபடாத மிகப்பெரிய மற்றும் மிகச்சிறிய மூன்றிலக்க எண்கள் முறையே x, y. x − y-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இலக்கக் கூடுதல் 9-இன் மடங்காக இல்லாத, 3-இன் ஒற்றை மடங்கு தேவை.<br>மிகப்பெரியது: 999 (கூடுதல் 27 ✗), 996 (இரட்டை ✗), 993 (கூடுதல் 21 ✓) → x = 993.<br>மிகச்சிறியது: 102 (இரட்டை ✗), 105 (கூடுதல் 6 ✓) → y = 105.<br>x − y = 993 − 105 = <mark class=\"key\">888</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>3-ஆல் வகுபட → இலக்கக் கூடுதல் 3-ஆல் வகுபட வேண்டும் · 9-ஆல் → இலக்கக் கூடுதல் 9-ஆல் · 2-ஆல் → கடைசி இலக்கம் இரட்டை.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "60 days"
      ],
      "answer": 2,
-     "explanation": "B = 1/24 − 1/72 = (3 − 1)/72 = 2/72 = 1/36 → <mark class=\"key\">36 days</mark><br><span class=\"tip\">💡 Tip: Units method — work = 72 units; together 3/day, A 1/day → B 2/day → 72/2 = 36.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Together time = ab/(a + b) for two people taking a and b days.</li></ul></div>"
+     "explanation": "B = 1/24 − 1/72 = (3 − 1)/72 = 2/72 = 1/36 → <mark class=\"key\">36 days</mark><br><span class=\"tip\">💡 Tip: Units method — work = 72 units; together 3/day, A 1/day → B 2/day → 72/2 = 36.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Together time = ab/(a + b) for two people taking a and b days.</li></ul></div>",
+     "ta": {
+      "text": "A, B இருவரும் சேர்ந்து ஒரு வேலையை 24 நாட்களிலும், A தனியாக 72 நாட்களிலும் செய்வர். B தனியாக எத்தனை நாட்கள் எடுப்பார்?",
+      "options": [
+       "48 நாட்கள்",
+       "24 நாட்கள்",
+       "36 நாட்கள்",
+       "60 நாட்கள்"
+      ],
+      "explanation": "B = 1/24 − 1/72 = (3 − 1)/72 = 2/72 = 1/36 → <mark class=\"key\">36 நாட்கள்</mark><br><span class=\"tip\">💡 குறிப்பு: அலகு முறை — வேலை = 72 அலகுகள்; சேர்ந்து நாளுக்கு 3, A நாளுக்கு 1 → B நாளுக்கு 2 → 72/2 = 36.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>a, b நாட்கள் எடுக்கும் இருவர் சேர்ந்து எடுக்கும் நேரம் = ab/(a + b).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "₹15,100"
      ],
      "answer": 0,
-     "explanation": "In 5 years at 10% SI, interest = 50% of P, so amount = 1.5P.<br>1.5P = 20,100 → P = 20,100 × 2/3 = <mark class=\"key\">₹13,400</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Amount = P(1 + NR/100).</li></ul></div>"
+     "explanation": "In 5 years at 10% SI, interest = 50% of P, so amount = 1.5P.<br>1.5P = 20,100 → P = 20,100 × 2/3 = <mark class=\"key\">₹13,400</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Amount = P(1 + NR/100).</li></ul></div>",
+     "ta": {
+      "text": "ஓர் அசல் 10% தனிவட்டி வீதத்தில் 5 ஆண்டுகளில் ₹20,100 ஆகிறது. அசலைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "10% தனிவட்டியில் 5 ஆண்டுகளுக்கு வட்டி = P-இன் 50%; எனவே தொகை = 1.5P.<br>1.5P = 20,100 → P = 20,100 × 2/3 = <mark class=\"key\">₹13,400</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தொகை = P(1 + NR/100).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "7, 35"
      ],
      "answer": 0,
-     "explanation": "Growth factor = 1050/450 = 7/3.<br>Teachers = 15 × 7/3 = 35; administrators = 3 × 7/3 = 7 → <mark class=\"key\">35, 7</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Ratio 450 : 15 : 3 = 150 : 5 : 1 → 1050 : 35 : 7 ✓</li></ul></div>"
+     "explanation": "Growth factor = 1050/450 = 7/3.<br>Teachers = 15 × 7/3 = 35; administrators = 3 × 7/3 = 7 → <mark class=\"key\">35, 7</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Ratio 450 : 15 : 3 = 150 : 5 : 1 → 1050 : 35 : 7 ✓</li></ul></div>",
+     "ta": {
+      "text": "ஓர் உயர்நிலைப் பள்ளியில் 450 மாணவர்கள், 15 ஆசிரியர்கள், 3 நிர்வாகிகள் உள்ளனர். அதே விகிதங்களுடன் மாணவர் எண்ணிக்கை 1050 ஆக உயர்ந்தால், ஆசிரியர்கள் மற்றும் நிர்வாகிகளின் எண்ணிக்கையைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "வளர்ச்சிக் காரணி = 1050/450 = 7/3.<br>ஆசிரியர்கள் = 15 × 7/3 = 35; நிர்வாகிகள் = 3 × 7/3 = 7 → <mark class=\"key\">35, 7</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>விகிதம் 450 : 15 : 3 = 150 : 5 : 1 → 1050 : 35 : 7 ✓</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "4"
      ],
      "answer": 1,
-     "explanation": "From 5! onwards every factorial ends in 0 (it has 2 × 5).<br>So only 2! + 3! + 4! = 2 + 6 + 24 = 32 matters → unit digit <mark class=\"key\">2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1! + 2! + 3! + 4! = 33, so a sum starting from 1! ends in 3.</li></ul></div>"
+     "explanation": "From 5! onwards every factorial ends in 0 (it has 2 × 5).<br>So only 2! + 3! + 4! = 2 + 6 + 24 = 32 matters → unit digit <mark class=\"key\">2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1! + 2! + 3! + 4! = 33, so a sum starting from 1! ends in 3.</li></ul></div>",
+     "ta": {
+      "text": "2! + 3! + 4! + … + 22! என்ற கூடுதலின் ஒன்றாம் இட இலக்கம் என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "5!-இலிருந்து ஒவ்வொரு தொடர்பெருக்கமும் 0-இல் முடியும் (அதில் 2 × 5 உள்ளது).<br>எனவே 2! + 3! + 4! = 2 + 6 + 24 = 32 மட்டுமே கணக்கில் வரும் → ஒன்றாம் இட இலக்கம் <mark class=\"key\">2</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1! + 2! + 3! + 4! = 33; எனவே 1!-இலிருந்து தொடங்கும் கூடுதல் 3-இல் முடியும்.</li></ul></div>"
+     }
     }
    ]
   },
@@ -164,7 +264,17 @@
       "2021"
      ],
      "answer": 1,
-     "explanation": "2009 is non-leap. Odd days: 2009 (1) + 2010 (1) + 2011 (1) + 2012 (2) + 2013 (1) + 2014 (1) = 7 → <mark class=\"key\">2015</mark> starts on the same day.<div class=\"pts\"><b>📚 Also know</b><ul><li>A non-leap year repeats after 6 or 11 years, depending on where the leap years fall.</li></ul></div>"
+     "explanation": "2009 is non-leap. Odd days: 2009 (1) + 2010 (1) + 2011 (1) + 2012 (2) + 2013 (1) + 2014 (1) = 7 → <mark class=\"key\">2015</mark> starts on the same day.<div class=\"pts\"><b>📚 Also know</b><ul><li>A non-leap year repeats after 6 or 11 years, depending on where the leap years fall.</li></ul></div>",
+     "ta": {
+      "text": "2009-ஆம் ஆண்டின் நாள்காட்டி எந்த ஆண்டின் நாள்காட்டியைப் போன்றது?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "2009 லீப் ஆண்டு அல்ல. ஒற்றை நாட்கள்: 2009 (1) + 2010 (1) + 2011 (1) + 2012 (2) + 2013 (1) + 2014 (1) = 7 → <mark class=\"key\">2015</mark> அதே நாளில் தொடங்கும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>லீப் ஆண்டுகள் வரும் இடத்தைப் பொறுத்து, லீப் அல்லாத ஆண்டு 6 அல்லது 11 ஆண்டுகளுக்குப் பின் மீண்டும் வரும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -177,7 +287,17 @@
       "VIDEO"
      ],
      "answer": 2,
-     "explanation": "AUDIO, ARISE and VIDEO each have five different letters; <mark class=\"key\">AWAKE</mark> repeats the letter A.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tip: Check letters, vowels and repetitions when words look unrelated.</li></ul></div>"
+     "explanation": "AUDIO, ARISE and VIDEO each have five different letters; <mark class=\"key\">AWAKE</mark> repeats the letter A.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tip: Check letters, vowels and repetitions when words look unrelated.</li></ul></div>",
+     "ta": {
+      "text": "பொருந்தாததைக் காண்க: AUDIO, ARISE, AWAKE, VIDEO",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "AUDIO, ARISE, VIDEO ஒவ்வொன்றிலும் ஐந்து வெவ்வேறு எழுத்துக்கள்; <mark class=\"key\">AWAKE</mark>-இல் A என்ற எழுத்து மீண்டும் வருகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சொற்கள் தொடர்பற்றவையாகத் தோன்றினால் எழுத்துக்கள், உயிரெழுத்துக்கள், மீண்டும் வரும் எழுத்துக்களைச் சோதிக்கவும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -190,7 +310,17 @@
       "68"
      ],
      "answer": 0,
-     "explanation": "Pattern ×2, +3, ×2, +3, ×2 → 29 × 2 = <mark class=\"key\">58</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Alternating operations are common — check two steps at a time.</li></ul></div>"
+     "explanation": "Pattern ×2, +3, ×2, +3, ×2 → 29 × 2 = <mark class=\"key\">58</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Alternating operations are common — check two steps at a time.</li></ul></div>",
+     "ta": {
+      "text": "அடுத்த எண்ணைக் காண்க: 5, 10, 13, 26, 29, ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு ×2, +3, ×2, +3, ×2 → 29 × 2 = <mark class=\"key\">58</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மாறி மாறி வரும் செயல்கள் பொதுவானவை — இரண்டு படிகளாகச் சோதிக்கவும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -203,7 +333,17 @@
       "65"
      ],
      "answer": 3,
-     "explanation": "All are perfect squares except <mark class=\"key\">65</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Learn squares up to 30² — they appear often.</li></ul></div>"
+     "explanation": "All are perfect squares except <mark class=\"key\">65</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Learn squares up to 30² — they appear often.</li></ul></div>",
+     "ta": {
+      "text": "பொருந்தாத எண்ணைக் காண்க: 1, 144, 16, 25, 49, 81, 121, 36, 65",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "<mark class=\"key\">65</mark>-ஐத் தவிர அனைத்தும் முழு வர்க்கங்கள்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>30² வரையிலான வர்க்கங்களைக் கற்றுக்கொள்க — அவை அடிக்கடி வரும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -216,7 +356,17 @@
       "8"
      ],
      "answer": 2,
-     "explanation": "All are perfect cubes (1³, 5³, 2³, 6³, 10³, 7³, 9³) except <mark class=\"key\">100</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>100 is a square (10²), not a cube.</li></ul></div>"
+     "explanation": "All are perfect cubes (1³, 5³, 2³, 6³, 10³, 7³, 9³) except <mark class=\"key\">100</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>100 is a square (10²), not a cube.</li></ul></div>",
+     "ta": {
+      "text": "பொருந்தாத எண்ணைக் காண்க: 1, 125, 8, 216, 1000, 343, 729, 100",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "<mark class=\"key\">100</mark>-ஐத் தவிர அனைத்தும் முழு கனங்கள் (1³, 5³, 2³, 6³, 10³, 7³, 9³).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>100 ஒரு வர்க்கம் (10²), கனம் அல்ல.</li></ul></div>"
+     }
     }
    ]
   },
@@ -234,7 +384,17 @@
       "Ammu Swaminathan"
      ],
      "answer": 0,
-     "explanation": "<mark class=\"key\">Rukmini Lakshmipathi</mark> joined the Vedaranyam march (April 1930) and was jailed. She later became the first woman minister of Madras Presidency (1946).<div class=\"pts\"><b>📚 Also know</b><ul><li>Vedaranyam march: from Tiruchirappalli to Vedaranyam, led by Rajaji.</li><li>Dandi march (Gandhi): 12 March – 6 April 1930.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Rukmini Lakshmipathi</mark> joined the Vedaranyam march (April 1930) and was jailed. She later became the first woman minister of Madras Presidency (1946).<div class=\"pts\"><b>📚 Also know</b><ul><li>Vedaranyam march: from Tiruchirappalli to Vedaranyam, led by Rajaji.</li><li>Dandi march (Gandhi): 12 March – 6 April 1930.</li></ul></div>",
+     "ta": {
+      "text": "வேதாரண்யம் உப்புச் சத்தியாகிரகத்தில் ராஜாஜியுடன் சென்று, வேலூர் மகளிர் சிறையில் முதல் பெண் அரசியல் கைதியான பெண் விடுதலைப் போராட்ட வீரர் யார்?",
+      "options": [
+       "ருக்மணி லட்சுமிபதி",
+       "எஸ். அம்புஜம்மாள்",
+       "முத்துலட்சுமி ரெட்டி",
+       "அம்மு சுவாமிநாதன்"
+      ],
+      "explanation": "<mark class=\"key\">ருக்மணி லட்சுமிபதி</mark> வேதாரண்யம் அணிவகுப்பில் (ஏப்ரல் 1930) கலந்துகொண்டு சிறை சென்றார். பின்னர் சென்னை மாகாணத்தின் முதல் பெண் அமைச்சர் ஆனார் (1946).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வேதாரண்யம் அணிவகுப்பு: திருச்சிராப்பள்ளியிலிருந்து வேதாரண்யம் வரை, ராஜாஜி தலைமையில்.</li><li>தண்டி அணிவகுப்பு (காந்தி): 12 மார்ச் – 6 ஏப்ரல் 1930.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -247,7 +407,17 @@
       "Ponnathal"
      ],
      "answer": 3,
-     "explanation": "The Marudhu brothers' parents were Mookiah Palaniappan (Udaiyar Servai) and <mark class=\"key\">Ponnathal</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Periya Marudhu and Chinna Marudhu served Velu Nachiyar of Sivaganga.</li><li>They issued the Tiruchirappalli Proclamation (1801) and were hanged at Tiruppattur (24 October 1801).</li></ul></div>"
+     "explanation": "The Marudhu brothers' parents were Mookiah Palaniappan (Udaiyar Servai) and <mark class=\"key\">Ponnathal</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Periya Marudhu and Chinna Marudhu served Velu Nachiyar of Sivaganga.</li><li>They issued the Tiruchirappalli Proclamation (1801) and were hanged at Tiruppattur (24 October 1801).</li></ul></div>",
+     "ta": {
+      "text": "மருது சகோதரர்களின் (மருது பாண்டியர்) தாயின் பெயர் என்ன?",
+      "options": [
+       "வேலாச்சி",
+       "சண்முக கனியம்மாள்",
+       "முத்தம்மாள்",
+       "பொன்னாத்தாள்"
+      ],
+      "explanation": "மருது சகோதரர்களின் பெற்றோர் மூக்கையா பழனியப்பன் (உடையார் சேர்வை) மற்றும் <mark class=\"key\">பொன்னாத்தாள்</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பெரிய மருதுவும் சின்ன மருதுவும் சிவகங்கை வேலு நாச்சியாரிடம் பணியாற்றினர்.</li><li>அவர்கள் திருச்சிராப்பள்ளிப் பிரகடனத்தை (1801) வெளியிட்டனர்; திருப்பத்தூரில் தூக்கிலிடப்பட்டனர் (24 அக்டோபர் 1801).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -260,7 +430,17 @@
       "Veeramamunivar"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">Albert Schweitzer</mark> wrote this in 'Indian Thought and Its Development'.<div class=\"pts\"><b>📚 Also know</b><ul><li>G.U. Pope translated the Kural into English (1886) · Veeramamunivar (Beschi) into Latin.</li><li>Caldwell — 'A Comparative Grammar of the Dravidian Languages' (1856).</li></ul></div>"
+     "explanation": "<mark class=\"key\">Albert Schweitzer</mark> wrote this in 'Indian Thought and Its Development'.<div class=\"pts\"><b>📚 Also know</b><ul><li>G.U. Pope translated the Kural into English (1886) · Veeramamunivar (Beschi) into Latin.</li><li>Caldwell — 'A Comparative Grammar of the Dravidian Languages' (1856).</li></ul></div>",
+     "ta": {
+      "text": "'இத்தனை உயர்ந்த ஞானம் கொண்ட நீதிமொழித் தொகுப்பு உலக இலக்கியத்திலேயே அரிது' எனத் திருக்குறளைப் புகழ்ந்த அறிஞர் யார்?",
+      "options": [
+       "கால்டுவெல்",
+       "ஜி.யு. போப்",
+       "ஆல்பர்ட் சுவைட்சர்",
+       "வீரமாமுனிவர்"
+      ],
+      "explanation": "<mark class=\"key\">ஆல்பர்ட் சுவைட்சர்</mark> 'Indian Thought and Its Development' என்ற நூலில் இவ்வாறு எழுதினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஜி.யு. போப் குறளை ஆங்கிலத்தில் மொழிபெயர்த்தார் (1886) · வீரமாமுனிவர் (பெஸ்கி) இலத்தீனில் மொழிபெயர்த்தார்.</li><li>கால்டுவெல் — 'திராவிட மொழிகளின் ஒப்பிலக்கணம்' (1856).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -273,7 +453,17 @@
       "Poverty"
      ],
      "answer": 0,
-     "explanation": "Kural 759: 'Seyga porulai serunar serukkarukkum ehkadhanir kooriyadhu il' — earn <mark class=\"key\">wealth</mark>; there is no sharper weapon to cut down the pride of foes.<div class=\"pts\"><b>📚 Also know</b><ul><li>This kural is in Porutpal (adhikaram 'Porul seyalvagai').</li></ul></div>"
+     "explanation": "Kural 759: 'Seyga porulai serunar serukkarukkum ehkadhanir kooriyadhu il' — earn <mark class=\"key\">wealth</mark>; there is no sharper weapon to cut down the pride of foes.<div class=\"pts\"><b>📚 Also know</b><ul><li>This kural is in Porutpal (adhikaram 'Porul seyalvagai').</li></ul></div>",
+     "ta": {
+      "text": "வள்ளுவரின் கருத்துப்படி, பகைவரின் செருக்கை அழிக்கும் ஒரே ஆயுதம் எது?",
+      "options": [
+       "செல்வம் (பொருள்)",
+       "கொள்ளை நோய்கள்",
+       "அழிக்கும் பகைவர்",
+       "வறுமை"
+      ],
+      "explanation": "குறள் 759: 'செய்க பொருளைச் செறுநர் செருக்கறுக்கும் எஃகதனிற் கூரிய தில்' — <mark class=\"key\">பொருளை</mark> ஈட்டுக; பகைவரின் செருக்கை அறுக்க அதைவிடக் கூரிய ஆயுதம் இல்லை.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இக்குறள் பொருட்பாலில் 'பொருள் செயல்வகை' அதிகாரத்தில் உள்ளது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -286,7 +476,17 @@
       "Enmity"
      ],
      "answer": 0,
-     "explanation": "Kural 1041: 'Inmaiyin innadhadhu yaadhenin inmaiyin inmaiye innadhadhu' — the only thing more painful than poverty is <mark class=\"key\">poverty itself</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Adhikaram: 'Nalkuravu' (poverty) in Porutpal.</li></ul></div>"
+     "explanation": "Kural 1041: 'Inmaiyin innadhadhu yaadhenin inmaiyin inmaiye innadhadhu' — the only thing more painful than poverty is <mark class=\"key\">poverty itself</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Adhikaram: 'Nalkuravu' (poverty) in Porutpal.</li></ul></div>",
+     "ta": {
+      "text": "திருவள்ளுவரின் கருத்துப்படி, வறுமையை விடத் துன்பம் தருவது எது?",
+      "options": [
+       "வறுமை",
+       "நோய்",
+       "பொறாமை",
+       "பகைமை"
+      ],
+      "explanation": "குறள் 1041: 'இன்மையின் இன்னாதது யாதெனின் இன்மையின் இன்மையே இன்னா தது' — வறுமையை விடத் துன்பம் தருவது <mark class=\"key\">வறுமையே</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அதிகாரம்: பொருட்பாலில் 'நல்குரவு' (வறுமை).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -299,7 +499,17 @@
       "Manickavasagar"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">Sundarar</mark> was called 'Thambiran Thozhar' (friend of God) — Siva even went as his messenger to Paravai Nachiyar.<div class=\"pts\"><b>📚 Also know</b><ul><li>Sambandar — child (son) path (satputra marga) · Appar — servant path (dasa marga) · Manickavasagar — Thiruvasagam (not one of the 63 Nayanmars).</li><li>Sundarar's Thiruthondar Thogai lists the 63 Nayanmars.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Sundarar</mark> was called 'Thambiran Thozhar' (friend of God) — Siva even went as his messenger to Paravai Nachiyar.<div class=\"pts\"><b>📚 Also know</b><ul><li>Sambandar — child (son) path (satputra marga) · Appar — servant path (dasa marga) · Manickavasagar — Thiruvasagam (not one of the 63 Nayanmars).</li><li>Sundarar's Thiruthondar Thogai lists the 63 Nayanmars.</li></ul></div>",
+     "ta": {
+      "text": "இறைவனைத் தன் தோழனாகக் கருதிய நாயன்மார் யார்?",
+      "options": [
+       "சம்பந்தர்",
+       "சுந்தரர்",
+       "அப்பர்",
+       "மாணிக்கவாசகர்"
+      ],
+      "explanation": "<mark class=\"key\">சுந்தரர்</mark> 'தம்பிரான் தோழர்' (இறைவனின் தோழர்) என அழைக்கப்பட்டார் — சிவபெருமானே அவருக்காகப் பரவை நாச்சியாரிடம் தூது சென்றார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சம்பந்தர் — மகன் நெறி (சத்புத்திர மார்க்கம்) · அப்பர் — தொண்டர் நெறி (தாச மார்க்கம்) · மாணிக்கவாசகர் — திருவாசகம் (63 நாயன்மார்களில் ஒருவர் அல்ல).</li><li>சுந்தரரின் திருத்தொண்டத் தொகை 63 நாயன்மார்களைப் பட்டியலிடுகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -312,7 +522,17 @@
       "Sir Mortimer Wheeler"
      ],
      "answer": 1,
-     "explanation": "Geologist <mark class=\"key\">Robert Bruce Foote</mark> found a hand-axe at Pallavaram (near Chennai) in 1863 — the first Palaeolithic tool found in India. He is called the father of Indian prehistory.<div class=\"pts\"><b>📚 Also know</b><ul><li>Attirampakkam (Tiruvallur) is a famous Old Stone Age site.</li><li>Mortimer Wheeler excavated Arikamedu (1945).</li></ul></div>"
+     "explanation": "Geologist <mark class=\"key\">Robert Bruce Foote</mark> found a hand-axe at Pallavaram (near Chennai) in 1863 — the first Palaeolithic tool found in India. He is called the father of Indian prehistory.<div class=\"pts\"><b>📚 Also know</b><ul><li>Attirampakkam (Tiruvallur) is a famous Old Stone Age site.</li><li>Mortimer Wheeler excavated Arikamedu (1945).</li></ul></div>",
+     "ta": {
+      "text": "பல்லாவரத்தில் கைக்கோடரியைக் கண்டெடுத்து, தமிழ்நாட்டில் பழைய கற்காலத் தலங்கள் உள்ளன என்பதை முதன்முதலில் உலகுக்குத் தெரிவித்தவர் யார்?",
+      "options": [
+       "காசல்",
+       "ராபர்ட் புரூஸ் ஃபூட்",
+       "பிரிக்ஸ்",
+       "சர் மார்டிமர் வீலர்"
+      ],
+      "explanation": "நிலவியலாளர் <mark class=\"key\">ராபர்ட் புரூஸ் ஃபூட்</mark> 1863-இல் பல்லாவரத்தில் (சென்னை அருகே) ஒரு கைக்கோடரியைக் கண்டெடுத்தார் — இந்தியாவில் கிடைத்த முதல் பழைய கற்காலக் கருவி. அவர் இந்திய வரலாற்றுக்கு முந்தைய காலத்தின் தந்தை என அழைக்கப்படுகிறார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அத்திரம்பாக்கம் (திருவள்ளூர்) புகழ்பெற்ற பழைய கற்காலத் தலம்.</li><li>மார்டிமர் வீலர் அரிக்கமேட்டை அகழாய்வு செய்தார் (1945).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -325,7 +545,17 @@
       "Both [A] and [R] are true"
      ],
      "answer": 2,
-     "explanation": "Prof. George Hart (University of California, Berkeley) wrote in support of Tamil's classical status (2000); it was not at Jayalalithaa's request. <mark class=\"key\">[A] true, [R] false</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil was declared India's first classical language in 2004.</li><li>Central Institute of Classical Tamil — Chennai.</li></ul></div>"
+     "explanation": "Prof. George Hart (University of California, Berkeley) wrote in support of Tamil's classical status (2000); it was not at Jayalalithaa's request. <mark class=\"key\">[A] true, [R] false</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil was declared India's first classical language in 2004.</li><li>Central Institute of Classical Tamil — Chennai.</li></ul></div>",
+     "ta": {
+      "text": "கூற்று [A]: ஜார்ஜ் எல். ஹார்ட் மத்திய அரசுக்கு அளித்த அறிக்கையின் மூலம் தமிழுக்குச் செம்மொழித் தகுதியை ஆதரித்தார்.<br>காரணம் [R]: முன்னாள் முதலமைச்சர் ஜெ. ஜெயலலிதாவின் வேண்டுகோளின்படி அவர் அவ்வாறு செய்தார்.",
+      "options": [
+       "[A], [R] இரண்டும் தவறு",
+       "[A] தவறு, [R] சரி",
+       "[A] சரி, [R] தவறு",
+       "[A], [R] இரண்டும் சரி"
+      ],
+      "explanation": "பேராசிரியர் ஜார்ஜ் ஹார்ட் (கலிபோர்னியா பல்கலைக்கழகம், பெர்க்லி) தமிழின் செம்மொழித் தகுதிக்கு ஆதரவாக எழுதினார் (2000); அது ஜெயலலிதாவின் வேண்டுகோளின்படி அல்ல. <mark class=\"key\">[A] சரி, [R] தவறு</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>2004-இல் தமிழ் இந்தியாவின் முதல் செம்மொழியாக அறிவிக்கப்பட்டது.</li><li>செம்மொழித் தமிழாய்வு மத்திய நிறுவனம் — சென்னை.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -338,7 +568,17 @@
       "Baba Ram Singh"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">Iyothee Thassar</mark> worked with Rev. John Rathinam; he later started the weekly 'Oru Paisa Tamizhan' (1907) and the Sakya Buddhist Society.<div class=\"pts\"><b>📚 Also know</b><ul><li>He called the oppressed people 'Adi Tamilar' / casteless Dravidians.</li><li>Iyothee Thassar was a Siddha physician.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Iyothee Thassar</mark> worked with Rev. John Rathinam; he later started the weekly 'Oru Paisa Tamizhan' (1907) and the Sakya Buddhist Society.<div class=\"pts\"><b>📚 Also know</b><ul><li>He called the oppressed people 'Adi Tamilar' / casteless Dravidians.</li><li>Iyothee Thassar was a Siddha physician.</li></ul></div>",
+     "ta": {
+      "text": "ஜான் ரத்தினமும் ______-உம் 1885-இல் திராவிடக் கழகம் என்ற அமைப்பையும் 'திராவிட பாண்டியன்' என்ற இதழையும் தொடங்கினர்.",
+      "options": [
+       "இராமலிங்க சுவாமிகள்",
+       "பாபா தயாள் தாஸ்",
+       "பண்டிதர் அயோத்திதாசர்",
+       "பாபா ராம் சிங்"
+      ],
+      "explanation": "<mark class=\"key\">அயோத்திதாசர்</mark> ரெவ. ஜான் ரத்தினத்துடன் இணைந்து பணியாற்றினார்; பின்னர் 'ஒரு பைசா தமிழன்' (1907) வார இதழையும் சாக்கிய பௌத்த சங்கத்தையும் தொடங்கினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவர் ஒடுக்கப்பட்ட மக்களை 'ஆதி தமிழர்' / சாதியற்ற திராவிடர் என அழைத்தார்.</li><li>அயோத்திதாசர் ஒரு சித்த மருத்துவர்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -351,7 +591,17 @@
       "(III) and (IV) only"
      ],
      "answer": 2,
-     "explanation": "Kudi Arasu (1925) was Periyar's Self-Respect paper and Dravidan was the Justice Party's Tamil paper — swapped. <mark class=\"key\">(I) and (II)</mark> are wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>Justice Party papers: Justice (English), Dravidan (Tamil), Andhra Prakasika (Telugu).</li><li>Commonweal and New India — Annie Besant.</li></ul></div>"
+     "explanation": "Kudi Arasu (1925) was Periyar's Self-Respect paper and Dravidan was the Justice Party's Tamil paper — swapped. <mark class=\"key\">(I) and (II)</mark> are wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>Justice Party papers: Justice (English), Dravidan (Tamil), Andhra Prakasika (Telugu).</li><li>Commonweal and New India — Annie Besant.</li></ul></div>",
+     "ta": {
+      "text": "பின்வருவனவற்றுள் தவறாகப் பொருத்தப்பட்டவை எவை?<br>(I) குடி அரசு — நீதிக்கட்சி<br>(II) திராவிடன் — சுயமரியாதை இயக்கம்<br>(III) அறிவுக்கடல் — தனித்தமிழ் இயக்கம்<br>(IV) காமன்வீல் — தன்னாட்சி இயக்கம்",
+      "options": [
+       "(I) மற்றும் (IV) மட்டும்",
+       "(II) மற்றும் (IV) மட்டும்",
+       "(I) மற்றும் (II) மட்டும்",
+       "(III) மற்றும் (IV) மட்டும்"
+      ],
+      "explanation": "குடி அரசு (1925) பெரியாரின் சுயமரியாதை இதழ்; திராவிடன் நீதிக்கட்சியின் தமிழ் இதழ் — இடம் மாறியுள்ளன. <mark class=\"key\">(I) மற்றும் (II)</mark> தவறு.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நீதிக்கட்சி இதழ்கள்: Justice (ஆங்கிலம்), திராவிடன் (தமிழ்), ஆந்திர பிரகாசிகா (தெலுங்கு).</li><li>காமன்வீல், நியூ இந்தியா — அன்னி பெசன்ட்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -364,7 +614,17 @@
       "(a)2 (b)4 (c)3 (d)1"
      ],
      "answer": 2,
-     "explanation": "Erode Manjal (turmeric) · Thanjavur Veena · Kodaikanal Malai Poondu (hill garlic) · Karaikudi Kandangi saree.<br>Answer: <mark class=\"key\">(a)2 (b)1 (c)4 (d)3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Nadu has the highest number of GI tags among Indian States.</li><li>Other TN GI products: Kancheepuram silk, Madurai malli, Palani panchamirtham, Srivilliputhur palkova, Thanjavur painting, Kovilpatti kadalai mittai.</li><li>The GI Registry is in Chennai (GI Act 1999, in force from 2003); the first GI tag in India was Darjeeling tea.</li></ul></div>"
+     "explanation": "Erode Manjal (turmeric) · Thanjavur Veena · Kodaikanal Malai Poondu (hill garlic) · Karaikudi Kandangi saree.<br>Answer: <mark class=\"key\">(a)2 (b)1 (c)4 (d)3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Nadu has the highest number of GI tags among Indian States.</li><li>Other TN GI products: Kancheepuram silk, Madurai malli, Palani panchamirtham, Srivilliputhur palkova, Thanjavur painting, Kovilpatti kadalai mittai.</li><li>The GI Registry is in Chennai (GI Act 1999, in force from 2003); the first GI tag in India was Darjeeling tea.</li></ul></div>",
+     "ta": {
+      "text": "பொருட்களை அவற்றின் புவிசார் குறியீடு (GI) பெற்ற இடங்களுடன் பொருத்துக:<br>(a) மஞ்சள் (b) வீணை (c) மலைப் பூண்டு (d) கண்டாங்கி சேலை<br>1. தஞ்சாவூர் 2. ஈரோடு 3. காரைக்குடி 4. கொடைக்கானல்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஈரோடு மஞ்சள் · தஞ்சாவூர் வீணை · கொடைக்கானல் மலைப் பூண்டு · காரைக்குடி கண்டாங்கி சேலை.<br>விடை: <mark class=\"key\">(a)2 (b)1 (c)4 (d)3</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இந்திய மாநிலங்களில் அதிக புவிசார் குறியீடுகள் பெற்றது தமிழ்நாடு.</li><li>பிற தமிழ்நாட்டு GI பொருட்கள்: காஞ்சிபுரம் பட்டு, மதுரை மல்லி, பழனி பஞ்சாமிர்தம், ஸ்ரீவில்லிபுத்தூர் பால்கோவா, தஞ்சாவூர் ஓவியம், கோவில்பட்டி கடலை மிட்டாய்.</li><li>GI பதிவகம் சென்னையில் உள்ளது (GI சட்டம் 1999, 2003 முதல் நடைமுறை); இந்தியாவின் முதல் GI குறியீடு டார்ஜிலிங் தேயிலை.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -377,7 +637,17 @@
       "Swadesamitran"
      ],
      "answer": 1,
-     "explanation": "Mahakavi Subramania Bharathi's weekly <mark class=\"key\">India</mark> (started 1906) was the first Tamil paper to carry political cartoons.<div class=\"pts\"><b>📚 Also know</b><ul><li>Bharathi also worked with Swadesamitran (started by G. Subramania Iyer, 1882) and edited 'Chakravartini' for women.</li><li>Navasakthi was edited by Thiru. Vi. Kalyanasundaranar · Young India was Gandhi's English weekly.</li></ul></div>"
+     "explanation": "Mahakavi Subramania Bharathi's weekly <mark class=\"key\">India</mark> (started 1906) was the first Tamil paper to carry political cartoons.<div class=\"pts\"><b>📚 Also know</b><ul><li>Bharathi also worked with Swadesamitran (started by G. Subramania Iyer, 1882) and edited 'Chakravartini' for women.</li><li>Navasakthi was edited by Thiru. Vi. Kalyanasundaranar · Young India was Gandhi's English weekly.</li></ul></div>",
+     "ta": {
+      "text": "அரசியல் கேலிச்சித்திரங்களை வெளியிட்ட முதல் தமிழ் இதழ்",
+      "options": [
+       "யங் இந்தியா",
+       "இந்தியா",
+       "நவசக்தி",
+       "சுதேசமித்திரன்"
+      ],
+      "explanation": "மகாகவி சுப்பிரமணிய பாரதியின் வார இதழ் <mark class=\"key\">இந்தியா</mark> (1906-இல் தொடங்கப்பட்டது) அரசியல் கேலிச்சித்திரங்களை வெளியிட்ட முதல் தமிழ் இதழ்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பாரதி சுதேசமித்திரனிலும் (ஜி. சுப்பிரமணிய ஐயர் தொடங்கியது, 1882) பணியாற்றினார்; பெண்களுக்கான 'சக்கரவர்த்தினி' இதழையும் நடத்தினார்.</li><li>நவசக்தி — திரு.வி. கல்யாணசுந்தரனார் · யங் இந்தியா — காந்தியின் ஆங்கில வார இதழ்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -390,7 +660,17 @@
       "Nirai Azhithal"
      ],
      "answer": 0,
-     "explanation": "This is Kural 373 in the adhikaram <mark class=\"key\">Oozh</mark> (Fate). It says: even after learning many fine books, a man's own natural wisdom (shaped by fate) prevails.<div class=\"pts\"><b>📚 Also know</b><ul><li>Thirukkural has 133 adhikarams × 10 = 1330 kurals in three parts: Aram (38), Porul (70), Inbam (25).</li><li>Oozh is the last adhikaram of Arathuppal (number 38).</li><li>Thiruvalluvar is called Poyyamozhi Pulavar, Nayanar, Deyva Pulavar; the Kural is called Ulaga Podhumarai.</li></ul></div>"
+     "explanation": "This is Kural 373 in the adhikaram <mark class=\"key\">Oozh</mark> (Fate). It says: even after learning many fine books, a man's own natural wisdom (shaped by fate) prevails.<div class=\"pts\"><b>📚 Also know</b><ul><li>Thirukkural has 133 adhikarams × 10 = 1330 kurals in three parts: Aram (38), Porul (70), Inbam (25).</li><li>Oozh is the last adhikaram of Arathuppal (number 38).</li><li>Thiruvalluvar is called Poyyamozhi Pulavar, Nayanar, Deyva Pulavar; the Kural is called Ulaga Podhumarai.</li></ul></div>",
+     "ta": {
+      "text": "பின்வரும் குறள் எந்த அதிகாரத்தைச் சேர்ந்தது?<br>'நுண்ணிய நூல்பல கற்பினும் மற்றுந்தன்<br>உண்மை யறிவே மிகும்'",
+      "options": [
+       "ஊழ்",
+       "கல்வி",
+       "பெருமை",
+       "நிறையழிதல்"
+      ],
+      "explanation": "இது <mark class=\"key\">ஊழ்</mark> அதிகாரத்தில் உள்ள குறள் 373. பல நுண்ணிய நூல்களைக் கற்றாலும், ஒருவனுக்கு ஊழால் அமைந்த இயல்பான அறிவே மேலோங்கும் என்கிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>திருக்குறளில் 133 அதிகாரங்கள் × 10 = 1330 குறள்கள், மூன்று பால்கள்: அறம் (38), பொருள் (70), இன்பம் (25).</li><li>ஊழ் அறத்துப்பாலின் கடைசி அதிகாரம் (எண் 38).</li><li>திருவள்ளுவர் பொய்யாமொழிப் புலவர், நாயனார், தெய்வப் புலவர் என அழைக்கப்படுகிறார்; குறள் 'உலகப் பொதுமறை' எனப்படுகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -403,7 +683,17 @@
       "2 alone correct; 1, 3 and 4 incorrect"
      ],
      "answer": 2,
-     "explanation": "All four are correct: the lines are by Manonmaniam <mark class=\"key\">Pe. Sundaram Pillai (Sundaranar)</mark> in his verse drama Manonmaneeyam, and they praise the Kural as a code for all humanity, unlike Manu's caste-based law.<div class=\"pts\"><b>📚 Also know</b><ul><li>'Pirappokkum ellaa uyirkkum' (Kural 972) — all are equal by birth.</li><li>Tamil Thai Vazhthu 'Neeraarum kadaludutha' is also from Manonmaneeyam; it became the State song in 1970.</li><li>Manonmaneeyam was based on Lord Lytton's 'The Secret Way'.</li></ul></div>"
+     "explanation": "All four are correct: the lines are by Manonmaniam <mark class=\"key\">Pe. Sundaram Pillai (Sundaranar)</mark> in his verse drama Manonmaneeyam, and they praise the Kural as a code for all humanity, unlike Manu's caste-based law.<div class=\"pts\"><b>📚 Also know</b><ul><li>'Pirappokkum ellaa uyirkkum' (Kural 972) — all are equal by birth.</li><li>Tamil Thai Vazhthu 'Neeraarum kadaludutha' is also from Manonmaneeyam; it became the State song in 1970.</li><li>Manonmaneeyam was based on Lord Lytton's 'The Secret Way'.</li></ul></div>",
+     "ta": {
+      "text": "பாடலைப் படித்துச் சரியான விடையைத் தேர்ந்தெடுக்க:<br>'வள்ளுவர்செய் திருக்குறளை மறுவறநன் குணர்ந்தோர்கள்<br>உள்ளுவரோ மனுவாதி ஒருகுலத்துக் கொருநீதி'<br>1. இப்பாடலை எழுதியவர் பெ. சுந்தரனார்.<br>2. திருக்குறள் அனைவருக்கும் பொதுவானது; மனுநீதி அவ்வாறல்ல என்கிறது.<br>3. 'பிறப்பொக்கும் எல்லா உயிர்க்கும்' என்ற குறளை இதனுடன் தொடர்புபடுத்தலாம்.<br>4. இப்பாடல் 'மனோன்மணீயம்' நாடகத்தில் உள்ளது.",
+      "options": [
+       "4 தவறு; 1, 2, 3 சரி",
+       "1, 4 தவறு; 2, 3 சரி",
+       "1, 2, 3, 4 அனைத்தும் சரி",
+       "2 மட்டும் சரி; 1, 3, 4 தவறு"
+      ],
+      "explanation": "நான்கும் சரி: இவ்வரிகள் மனோன்மணீயம் <mark class=\"key\">பெ. சுந்தரம் பிள்ளை (சுந்தரனார்)</mark> எழுதிய மனோன்மணீயம் என்ற செய்யுள் நாடகத்தில் உள்ளன; சாதி அடிப்படையிலான மனுநீதி போலன்றி, குறளை மனிதகுலம் முழுமைக்குமான நெறியாகப் போற்றுகின்றன.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>'பிறப்பொக்கும் எல்லா உயிர்க்கும் சிறப்பொவ்வா செய்தொழில் வேற்றுமை யான்' (குறள் 972) — பிறப்பால் அனைவரும் சமம்.</li><li>'நீராருங் கடலுடுத்த' என்ற தமிழ்த்தாய் வாழ்த்தும் மனோன்மணீயத்தில் உள்ளதே; இது 1970-இல் மாநிலப் பாடலானது.</li><li>மனோன்மணீயம் லார்ட் லிட்டனின் 'The Secret Way' என்ற நூலைத் தழுவியது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -416,7 +706,17 @@
       "Kundalakesi"
      ],
      "answer": 2,
-     "explanation": "These famous lines — 'those who give food give life' — are from <mark class=\"key\">Manimekalai</mark> by Seethalai Sathanar. Manimekalai fed the hungry with the magic bowl Amudha Surabhi.<div class=\"pts\"><b>📚 Also know</b><ul><li>Five great epics (Aimperumkappiyangal): Silappathikaram, Manimekalai, Seevaga Chinthamani, Valayapathi, Kundalakesi.</li><li>Silappathikaram (Ilango Adigal) and Manimekalai are called the 'twin epics'.</li><li>Manimekalai is a Buddhist epic; Seevaga Chinthamani (Thiruthakka Thevar) is a Jain epic.</li></ul></div>"
+     "explanation": "These famous lines — 'those who give food give life' — are from <mark class=\"key\">Manimekalai</mark> by Seethalai Sathanar. Manimekalai fed the hungry with the magic bowl Amudha Surabhi.<div class=\"pts\"><b>📚 Also know</b><ul><li>Five great epics (Aimperumkappiyangal): Silappathikaram, Manimekalai, Seevaga Chinthamani, Valayapathi, Kundalakesi.</li><li>Silappathikaram (Ilango Adigal) and Manimekalai are called the 'twin epics'.</li><li>Manimekalai is a Buddhist epic; Seevaga Chinthamani (Thiruthakka Thevar) is a Jain epic.</li></ul></div>",
+     "ta": {
+      "text": "'மண்டிணி ஞாலத்து வாழ்வோர்க் கெல்லாம்<br>உண்டி கொடுத்தோர் உயிர்கொடுத் தோரே'<br>இவ்வரிகள் இடம்பெறும் காப்பியம் எது?",
+      "options": [
+       "சீவக சிந்தாமணி",
+       "சிலப்பதிகாரம்",
+       "மணிமேகலை",
+       "குண்டலகேசி"
+      ],
+      "explanation": "'உணவு கொடுத்தோர் உயிர் கொடுத்தோர்' என்ற இப்புகழ்பெற்ற வரிகள் சீத்தலைச் சாத்தனாரின் <mark class=\"key\">மணிமேகலையில்</mark> உள்ளன. மணிமேகலை அமுதசுரபி என்ற அட்சயப் பாத்திரத்தால் பசித்தோருக்கு உணவளித்தாள்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஐம்பெருங்காப்பியங்கள்: சிலப்பதிகாரம், மணிமேகலை, சீவக சிந்தாமணி, வளையாபதி, குண்டலகேசி.</li><li>சிலப்பதிகாரமும் (இளங்கோவடிகள்) மணிமேகலையும் 'இரட்டைக் காப்பியங்கள்' எனப்படுகின்றன.</li><li>மணிமேகலை ஒரு பௌத்தக் காப்பியம்; சீவக சிந்தாமணி (திருத்தக்கத் தேவர்) ஒரு சமணக் காப்பியம்.</li></ul></div>"
+     }
     }
    ]
   }

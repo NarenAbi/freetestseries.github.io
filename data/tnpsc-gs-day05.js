@@ -29,7 +29,17 @@
       "8 ft"
      ],
      "answer": 2,
-     "explanation": "A model keeps the same ratio (direct proportion).<br>Scale = 60 / 6480 = 1/108 → tower = 756 / 108 = <mark class=\"key\">7 ft</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Direct proportion: a/b = c/d → cross-multiply.</li><li>Scale models, maps and recipes all use direct proportion.</li></ul></div>"
+     "explanation": "A model keeps the same ratio (direct proportion).<br>Scale = 60 / 6480 = 1/108 → tower = 756 / 108 = <mark class=\"key\">7 ft</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Direct proportion: a/b = c/d → cross-multiply.</li><li>Scale models, maps and recipes all use direct proportion.</li></ul></div>",
+     "ta": {
+      "text": "அமெரிக்காவின் புகழ்பெற்ற கோல்டன் கேட் பாலம் 6480 அடி நீளமும் 756 அடி உயரக் கோபுரமும் கொண்டது. ஒரு கண்காட்சியில் காட்டப்பட்ட இப்பாலத்தின் மாதிரி 60 அடி நீளம் உடையது. மாதிரியின் கோபுர உயரம் என்ன?",
+      "options": [
+       "6 அடி",
+       "5 அடி",
+       "7 அடி",
+       "8 அடி"
+      ],
+      "explanation": "மாதிரி அதே விகிதத்தைப் பின்பற்றும் (நேர் விகிதம்).<br>அளவுகோல் = 60 / 6480 = 1/108 → கோபுரம் = 756 / 108 = <mark class=\"key\">7 அடி</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நேர் விகிதம்: a/b = c/d → குறுக்காகப் பெருக்குக.</li><li>அளவு மாதிரிகள், வரைபடங்கள், சமையல் அளவுகள் அனைத்தும் நேர் விகிதத்தைப் பயன்படுத்துகின்றன.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "20%"
      ],
      "answer": 2,
-     "explanation": "Take the price as ₹100. After 25% off → ₹75. After 20% off on ₹75 → ₹60.<br>Total discount = 100 − 60 = <mark class=\"key\">40%</mark><br>Shortcut: single discount = a + b − ab/100 = 25 + 20 − 500/100 = 40%.<div class=\"pts\"><b>📚 Also know</b><ul><li>Successive discounts are never simply added (25 + 20 = 45 is the trap).</li><li>The same formula a + b + ab/100 works for successive increases.</li></ul></div>"
+     "explanation": "Take the price as ₹100. After 25% off → ₹75. After 20% off on ₹75 → ₹60.<br>Total discount = 100 − 60 = <mark class=\"key\">40%</mark><br>Shortcut: single discount = a + b − ab/100 = 25 + 20 − 500/100 = 40%.<div class=\"pts\"><b>📚 Also know</b><ul><li>Successive discounts are never simply added (25 + 20 = 45 is the trap).</li><li>The same formula a + b + ab/100 works for successive increases.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு பொருளின் மீது 25% மற்றும் 20% என்ற அடுத்தடுத்த இரண்டு தள்ளுபடிகளுக்குச் சமமான ஒற்றைத் தள்ளுபடியைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "விலையை ₹100 என எடுக்க. 25% தள்ளுபடிக்குப் பின் → ₹75. ₹75-இல் 20% தள்ளுபடிக்குப் பின் → ₹60.<br>மொத்தத் தள்ளுபடி = 100 − 60 = <mark class=\"key\">40%</mark><br>சுருக்கு வழி: ஒற்றைத் தள்ளுபடி = a + b − ab/100 = 25 + 20 − 500/100 = 40%.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அடுத்தடுத்த தள்ளுபடிகளை வெறுமனே கூட்டக் கூடாது (25 + 20 = 45 என்பது பொறி).</li><li>அடுத்தடுத்த அதிகரிப்புகளுக்கு a + b + ab/100 என்ற அதே சூத்திரம் பொருந்தும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "24"
      ],
      "answer": 1,
-     "explanation": "There are 6 × 6 = 36 cases. Two numbers are co-prime when their HCF is 1.<br>Count for each face of the first die: 2 → (3, 5) = 2 · 2 → 2 · 3 → (2, 2, 4, 5) = 4 · 4 → (3, 5) = 2 · 5 → (2, 2, 3, 4, 6) = 5 · 6 → (5) = 1.<br>Total = 2 + 2 + 4 + 2 + 5 + 1 = <mark class=\"key\">16</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Co-prime numbers have no common factor other than 1 (e.g. 8 and 15). They need not be prime themselves.</li><li>Any two consecutive numbers are always co-prime.</li></ul></div>"
+     "explanation": "There are 6 × 6 = 36 cases. Two numbers are co-prime when their HCF is 1.<br>Count for each face of the first die: 2 → (3, 5) = 2 · 2 → 2 · 3 → (2, 2, 4, 5) = 4 · 4 → (3, 5) = 2 · 5 → (2, 2, 3, 4, 6) = 5 · 6 → (5) = 1.<br>Total = 2 + 2 + 4 + 2 + 5 + 1 = <mark class=\"key\">16</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Co-prime numbers have no common factor other than 1 (e.g. 8 and 15). They need not be prime themselves.</li><li>Any two consecutive numbers are always co-prime.</li></ul></div>",
+     "ta": {
+      "text": "ஒவ்வொன்றிலும் 2, 2, 3, 4, 5, 6 என்ற முக மதிப்புகள் கொண்ட இரண்டு பகடைகள் உருட்டப்படுகின்றன. எத்தனை நிகழ்வுகளில் இரண்டு முக மதிப்புகளும் ஒன்றுக்கொன்று சார்பகா எண்களாக இருக்கும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மொத்தம் 6 × 6 = 36 நிகழ்வுகள். இரண்டு எண்களின் மீ.பொ.கா. 1 எனில் அவை சார்பகா எண்கள்.<br>முதல் பகடையின் ஒவ்வொரு முகத்திற்கும் எண்ணுக: 2 → (3, 5) = 2 · 2 → 2 · 3 → (2, 2, 4, 5) = 4 · 4 → (3, 5) = 2 · 5 → (2, 2, 3, 4, 6) = 5 · 6 → (5) = 1.<br>மொத்தம் = 2 + 2 + 4 + 2 + 5 + 1 = <mark class=\"key\">16</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சார்பகா எண்களுக்கு 1-ஐத் தவிர வேறு பொதுக் காரணி இல்லை (எ.கா. 8, 15). அவை பகா எண்களாக இருக்க வேண்டியதில்லை.</li><li>அடுத்தடுத்த எந்த இரண்டு எண்களும் எப்போதும் சார்பகா எண்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "−32 cm"
      ],
      "answer": 0,
-     "explanation": "Total surface area of a cone = πr(l + r).<br>22/7 × r × (25 + r) = 704 → r(25 + r) = 224 → r<sup>2</sup> + 25r − 224 = 0 → (r + 32)(r − 7) = 0.<br>Radius cannot be negative, so r = <mark class=\"key\">7 cm</mark><br><span class=\"tip\">💡 Tip: Try the options — 7 × (25 + 7) = 7 × 32 = 224 ✓.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Cone: CSA = πrl · TSA = πr(l + r) · l = √(r<sup>2</sup> + h<sup>2</sup>).</li></ul></div>"
+     "explanation": "Total surface area of a cone = πr(l + r).<br>22/7 × r × (25 + r) = 704 → r(25 + r) = 224 → r<sup>2</sup> + 25r − 224 = 0 → (r + 32)(r − 7) = 0.<br>Radius cannot be negative, so r = <mark class=\"key\">7 cm</mark><br><span class=\"tip\">💡 Tip: Try the options — 7 × (25 + 7) = 7 × 32 = 224 ✓.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Cone: CSA = πrl · TSA = πr(l + r) · l = √(r<sup>2</sup> + h<sup>2</sup>).</li></ul></div>",
+     "ta": {
+      "text": "25 செ.மீ. சாய்வுயரம் கொண்ட ஒரு கூம்பின் மொத்தப் புறப்பரப்பு 704 செ.மீ². அதன் ஆரத்தைக் காண்க. (π = 22/7)",
+      "options": [
+       "7 செ.மீ.",
+       "25 செ.மீ.",
+       "32 செ.மீ.",
+       "−32 செ.மீ."
+      ],
+      "explanation": "கூம்பின் மொத்தப் புறப்பரப்பு = πr(l + r).<br>22/7 × r × (25 + r) = 704 → r(25 + r) = 224 → r<sup>2</sup> + 25r − 224 = 0 → (r + 32)(r − 7) = 0.<br>ஆரம் குறை எண்ணாக இருக்க முடியாது; எனவே r = <mark class=\"key\">7 செ.மீ.</mark><br><span class=\"tip\">💡 குறிப்பு: விடைகளைப் பொருத்திப் பார்க்க — 7 × (25 + 7) = 7 × 32 = 224 ✓.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கூம்பு: வளைபரப்பு = πrl · மொத்தப் புறப்பரப்பு = πr(l + r) · l = √(r<sup>2</sup> + h<sup>2</sup>).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "200 cm²"
      ],
      "answer": 2,
-     "explanation": "The new cuboid is 10 cm × 5 cm × 5 cm.<br>TSA = 2(lb + bh + hl) = 2(50 + 25 + 50) = <mark class=\"key\">250 cm²</mark><br>Check: two cubes have 2 × 6 × 25 = 300 cm²; joining hides 2 faces (50 cm²) → 250 cm² ✓.<div class=\"pts\"><b>📚 Also know</b><ul><li>Cuboid: volume lbh, TSA 2(lb + bh + hl), diagonal √(l<sup>2</sup> + b<sup>2</sup> + h<sup>2</sup>).</li></ul></div>"
+     "explanation": "The new cuboid is 10 cm × 5 cm × 5 cm.<br>TSA = 2(lb + bh + hl) = 2(50 + 25 + 50) = <mark class=\"key\">250 cm²</mark><br>Check: two cubes have 2 × 6 × 25 = 300 cm²; joining hides 2 faces (50 cm²) → 250 cm² ✓.<div class=\"pts\"><b>📚 Also know</b><ul><li>Cuboid: volume lbh, TSA 2(lb + bh + hl), diagonal √(l<sup>2</sup> + b<sup>2</sup> + h<sup>2</sup>).</li></ul></div>",
+     "ta": {
+      "text": "5 செ.மீ. பக்கமுடைய இரண்டு சம கனசதுரங்கள் ஒன்றன்பின் ஒன்றாக இணைக்கப்படுகின்றன. உருவாகும் கனச்செவ்வகத்தின் மொத்தப் புறப்பரப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "புதிய கனச்செவ்வகம் 10 செ.மீ. × 5 செ.மீ. × 5 செ.மீ.<br>மொத்தப் புறப்பரப்பு = 2(lb + bh + hl) = 2(50 + 25 + 50) = <mark class=\"key\">250 cm²</mark><br>சரிபார்ப்பு: இரண்டு கனசதுரங்களுக்கு 2 × 6 × 25 = 300 cm²; இணைக்கும்போது 2 முகங்கள் (50 cm²) மறைகின்றன → 250 cm² ✓.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கனச்செவ்வகம்: கன அளவு lbh, மொத்தப் புறப்பரப்பு 2(lb + bh + hl), மூலைவிட்டம் √(l<sup>2</sup> + b<sup>2</sup> + h<sup>2</sup>).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "111, 39"
      ],
      "answer": 1,
-     "explanation": "Product = HCF × LCM. So product = LCM only when HCF = 1 (co-prime numbers).<br>32 = 2<sup>5</sup> and 81 = 3<sup>4</sup> have no common factor → <mark class=\"key\">32, 81</mark><br>The others share factors: 32 &amp; 162 (2), 40 &amp; 405 (5), 111 &amp; 39 (3).<div class=\"pts\"><b>📚 Also know</b><ul><li>For any two numbers: a × b = HCF × LCM.</li></ul></div>"
+     "explanation": "Product = HCF × LCM. So product = LCM only when HCF = 1 (co-prime numbers).<br>32 = 2<sup>5</sup> and 81 = 3<sup>4</sup> have no common factor → <mark class=\"key\">32, 81</mark><br>The others share factors: 32 &amp; 162 (2), 40 &amp; 405 (5), 111 &amp; 39 (3).<div class=\"pts\"><b>📚 Also know</b><ul><li>For any two numbers: a × b = HCF × LCM.</li></ul></div>",
+     "ta": {
+      "text": "எந்த எண் இணையின் பெருக்கற்பலன் அவற்றின் மீ.சி.ம.-க்குச் சமம்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "பெருக்கற்பலன் = மீ.பொ.கா. × மீ.சி.ம. எனவே மீ.பொ.கா. = 1 (சார்பகா எண்கள்) ஆக இருந்தால் மட்டுமே பெருக்கற்பலன் = மீ.சி.ம.<br>32 = 2<sup>5</sup>, 81 = 3<sup>4</sup> — பொதுக் காரணி இல்லை → <mark class=\"key\">32, 81</mark><br>மற்றவற்றுக்குப் பொதுக் காரணிகள் உண்டு: 32 &amp; 162 (2), 40 &amp; 405 (5), 111 &amp; 39 (3).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எந்த இரு எண்களுக்கும்: a × b = மீ.பொ.கா. × மீ.சி.ம.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "1 : 4"
      ],
      "answer": 2,
-     "explanation": "For a square of side a: incircle radius = a/2 · circumcircle radius = half the diagonal = a/√2.<br>Areas: π(a/2)<sup>2</sup> : π(a/√2)<sup>2</sup> = a<sup>2</sup>/4 : a<sup>2</sup>/2 = <mark class=\"key\">1 : 2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Diagonal of a square = a√2 · area = a<sup>2</sup> = (diagonal)<sup>2</sup>/2.</li><li>Area ratio = square of the radius ratio.</li></ul></div>"
+     "explanation": "For a square of side a: incircle radius = a/2 · circumcircle radius = half the diagonal = a/√2.<br>Areas: π(a/2)<sup>2</sup> : π(a/√2)<sup>2</sup> = a<sup>2</sup>/4 : a<sup>2</sup>/2 = <mark class=\"key\">1 : 2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Diagonal of a square = a√2 · area = a<sup>2</sup> = (diagonal)<sup>2</sup>/2.</li><li>Area ratio = square of the radius ratio.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு சதுரத்தின் உள்வட்டம் மற்றும் சுற்றுவட்டம் ஆகியவற்றின் பரப்பளவுகளின் விகிதத்தைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "பக்கம் a கொண்ட சதுரத்திற்கு: உள்வட்ட ஆரம் = a/2 · சுற்றுவட்ட ஆரம் = மூலைவிட்டத்தின் பாதி = a/√2.<br>பரப்புகள்: π(a/2)<sup>2</sup> : π(a/√2)<sup>2</sup> = a<sup>2</sup>/4 : a<sup>2</sup>/2 = <mark class=\"key\">1 : 2</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சதுரத்தின் மூலைவிட்டம் = a√2 · பரப்பளவு = a<sup>2</sup> = (மூலைவிட்டம்)<sup>2</sup>/2.</li><li>பரப்பளவு விகிதம் = ஆர விகிதத்தின் வர்க்கம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "4 : 1"
      ],
      "answer": 1,
-     "explanation": "Bring everything to one side: x<sup>2</sup> − 4xy + 4y<sup>2</sup> = 0 → (x − 2y)<sup>2</sup> = 0 → x = 2y.<br>So x : y = <mark class=\"key\">2 : 1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>(a − b)<sup>2</sup> = a<sup>2</sup> − 2ab + b<sup>2</sup> · (a + b)<sup>2</sup> = a<sup>2</sup> + 2ab + b<sup>2</sup> · a<sup>2</sup> − b<sup>2</sup> = (a + b)(a − b).</li></ul></div>"
+     "explanation": "Bring everything to one side: x<sup>2</sup> − 4xy + 4y<sup>2</sup> = 0 → (x − 2y)<sup>2</sup> = 0 → x = 2y.<br>So x : y = <mark class=\"key\">2 : 1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>(a − b)<sup>2</sup> = a<sup>2</sup> − 2ab + b<sup>2</sup> · (a + b)<sup>2</sup> = a<sup>2</sup> + 2ab + b<sup>2</sup> · a<sup>2</sup> − b<sup>2</sup> = (a + b)(a − b).</li></ul></div>",
+     "ta": {
+      "text": "x<sup>2</sup> + 4y<sup>2</sup> = 4xy எனில், x : y என்பது",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அனைத்தையும் ஒருபுறம் கொண்டு வருக: x<sup>2</sup> − 4xy + 4y<sup>2</sup> = 0 → (x − 2y)<sup>2</sup> = 0 → x = 2y.<br>எனவே x : y = <mark class=\"key\">2 : 1</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>(a − b)<sup>2</sup> = a<sup>2</sup> − 2ab + b<sup>2</sup> · (a + b)<sup>2</sup> = a<sup>2</sup> + 2ab + b<sup>2</sup> · a<sup>2</sup> − b<sup>2</sup> = (a + b)(a − b).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "7a + 13d"
      ],
      "answer": 0,
-     "explanation": "Let the common difference be D. From the 4th to the 7th term we add 3D:<br>3D = (4a + 4d) − (3a + 2d) = a + 2d.<br>19th term = 7th term + 12D = (4a + 4d) + 4(a + 2d) = <mark class=\"key\">8a + 12d</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A.P.: t<sub>n</sub> = first term + (n − 1) × common difference · t<sub>m</sub> − t<sub>n</sub> = (m − n) × common difference.</li><li>Sum of n terms S<sub>n</sub> = n/2 [2a + (n − 1)d].</li></ul></div>"
+     "explanation": "Let the common difference be D. From the 4th to the 7th term we add 3D:<br>3D = (4a + 4d) − (3a + 2d) = a + 2d.<br>19th term = 7th term + 12D = (4a + 4d) + 4(a + 2d) = <mark class=\"key\">8a + 12d</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A.P.: t<sub>n</sub> = first term + (n − 1) × common difference · t<sub>m</sub> − t<sub>n</sub> = (m − n) × common difference.</li><li>Sum of n terms S<sub>n</sub> = n/2 [2a + (n − 1)d].</li></ul></div>",
+     "ta": {
+      "text": "ஒரு கூட்டுத் தொடர்வரிசையின் 4-ஆவது மற்றும் 7-ஆவது உறுப்புகள் முறையே 3a + 2d மற்றும் 4a + 4d. அதன் 19-ஆவது உறுப்பு என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "பொது வித்தியாசம் D என்க. 4-ஆவது உறுப்பிலிருந்து 7-ஆவது உறுப்புக்கு 3D கூட்டுகிறோம்:<br>3D = (4a + 4d) − (3a + 2d) = a + 2d.<br>19-ஆவது உறுப்பு = 7-ஆவது உறுப்பு + 12D = (4a + 4d) + 4(a + 2d) = <mark class=\"key\">8a + 12d</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கூட்டுத் தொடர்: t<sub>n</sub> = முதல் உறுப்பு + (n − 1) × பொது வித்தியாசம் · t<sub>m</sub> − t<sub>n</sub> = (m − n) × பொது வித்தியாசம்.</li><li>n உறுப்புகளின் கூடுதல் S<sub>n</sub> = n/2 [2a + (n − 1)d].</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "45"
      ],
      "answer": 3,
-     "explanation": "Give speeds that fit both conditions: A = 6 units/day, B = 3, C = 2.<br>A + B = 9 units/day × 10 days → total work = 90 units.<br>C alone = 90 ÷ 2 = <mark class=\"key\">45 days</mark><br><span class=\"tip\">💡 Tip: Choosing the total work as an LCM ('units' method) avoids fractions.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>If A is n times as fast as B, A takes 1/n of B's time for the same work.</li><li>Together: 1/T = 1/a + 1/b, so T = ab/(a + b).</li></ul></div>"
+     "explanation": "Give speeds that fit both conditions: A = 6 units/day, B = 3, C = 2.<br>A + B = 9 units/day × 10 days → total work = 90 units.<br>C alone = 90 ÷ 2 = <mark class=\"key\">45 days</mark><br><span class=\"tip\">💡 Tip: Choosing the total work as an LCM ('units' method) avoids fractions.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>If A is n times as fast as B, A takes 1/n of B's time for the same work.</li><li>Together: 1/T = 1/a + 1/b, so T = ab/(a + b).</li></ul></div>",
+     "ta": {
+      "text": "A, B-ஐ விட இருமடங்கு வேகமானவர்; A, C-ஐ விட மும்மடங்கு வேகமானவர். A, B இருவரும் சேர்ந்து ஒரு வேலையை 10 நாட்களில் செய்தால், C தனியாக எத்தனை நாட்கள் எடுத்துக்கொள்வார்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இரண்டு நிபந்தனைகளுக்கும் பொருந்தும் வேகங்கள்: A = நாளுக்கு 6 அலகுகள், B = 3, C = 2.<br>A + B = நாளுக்கு 9 அலகுகள் × 10 நாட்கள் → மொத்த வேலை = 90 அலகுகள்.<br>C தனியாக = 90 ÷ 2 = <mark class=\"key\">45 நாட்கள்</mark><br><span class=\"tip\">💡 குறிப்பு: மொத்த வேலையை மீ.சி.ம.-ஆக ('அலகு' முறை) எடுத்தால் பின்னங்கள் தவிர்க்கப்படும்.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>A, B-ஐ விட n மடங்கு வேகமானவர் எனில், அதே வேலைக்கு B-இன் நேரத்தில் 1/n பங்கு A எடுப்பார்.</li><li>சேர்ந்து: 1/T = 1/a + 1/b, எனவே T = ab/(a + b).</li></ul></div>"
+     }
     }
    ]
   },
@@ -164,7 +264,17 @@
       "43"
      ],
      "answer": 0,
-     "explanation": "Differences: 1, 4, 9, 16 — perfect squares 1², 2², 3², 4².<br>Next difference = 5² = 25 → 34 + 25 = <mark class=\"key\">59</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>If differences don't look simple, check if they are squares, cubes, primes or a second-level series.</li></ul></div>"
+     "explanation": "Differences: 1, 4, 9, 16 — perfect squares 1², 2², 3², 4².<br>Next difference = 5² = 25 → 34 + 25 = <mark class=\"key\">59</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>If differences don't look simple, check if they are squares, cubes, primes or a second-level series.</li></ul></div>",
+     "ta": {
+      "text": "விடுபட்டதை நிரப்புக: 4, 5, 9, 18, 34, ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "வித்தியாசங்கள்: 1, 4, 9, 16 — முழு வர்க்கங்கள் 1², 2², 3², 4².<br>அடுத்த வித்தியாசம் = 5² = 25 → 34 + 25 = <mark class=\"key\">59</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வித்தியாசங்கள் எளிதாகத் தெரியவில்லை எனில், அவை வர்க்கங்களா, கனங்களா, பகா எண்களா அல்லது இரண்டாம் நிலைத் தொடரா எனப் பார்க்கவும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -177,7 +287,17 @@
       "JMK"
      ],
      "answer": 2,
-     "explanation": "Pattern: +3 then −2 → C→F→D, G→J→H, J→M→K. For VYM: V→Y fits, but Y − 2 = W, not M.<br>Odd one: <mark class=\"key\">VYM</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Write letter positions (A1 … Z26) when the pattern is not obvious.</li></ul></div>"
+     "explanation": "Pattern: +3 then −2 → C→F→D, G→J→H, J→M→K. For VYM: V→Y fits, but Y − 2 = W, not M.<br>Odd one: <mark class=\"key\">VYM</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Write letter positions (A1 … Z26) when the pattern is not obvious.</li></ul></div>",
+     "ta": {
+      "text": "பொருந்தாததைத் தேர்ந்தெடுக்க: CFD, GJH, VYM, JMK",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: +3 பின்னர் −2 → C→F→D, G→J→H, J→M→K. VYM-இல்: V→Y பொருந்தும், ஆனால் Y − 2 = W, M அல்ல.<br>பொருந்தாதது: <mark class=\"key\">VYM</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அமைப்பு தெளிவாக இல்லையெனில் எழுத்து இடங்களை (A1 … Z26) எழுதுக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -190,7 +310,17 @@
       "82943"
      ],
      "answer": 2,
-     "explanation": "B=1, A=2, N=3, G=4, L=6, O=7, R=8, E=9.<br>R A N G E → 8 2 3 4 9 = <mark class=\"key\">82349</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>In letter-to-digit coding, write each letter with its digit once and read the new word.</li></ul></div>"
+     "explanation": "B=1, A=2, N=3, G=4, L=6, O=7, R=8, E=9.<br>R A N G E → 8 2 3 4 9 = <mark class=\"key\">82349</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>In letter-to-digit coding, write each letter with its digit once and read the new word.</li></ul></div>",
+     "ta": {
+      "text": "BANGALORE என்பது 123426789 என எழுதப்பட்டால், RANGE எவ்வாறு எழுதப்படும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "B=1, A=2, N=3, G=4, L=6, O=7, R=8, E=9.<br>R A N G E → 8 2 3 4 9 = <mark class=\"key\">82349</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எழுத்து-இலக்கக் குறியீட்டில் ஒவ்வொரு எழுத்தையும் அதன் இலக்கத்துடன் ஒருமுறை எழுதி, புதிய சொல்லைப் படிக்கவும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -203,7 +333,17 @@
       "79"
      ],
      "answer": 2,
-     "explanation": "The code is the sum of letter positions: BOOK = 2 + 15 + 15 + 11 = 43 ✓, PEN = 16 + 5 + 14 = 35 ✓.<br>COPY = 3 + 15 + 16 + 25 = <mark class=\"key\">59</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Learn the positions: E-5, J-10, O-15, T-20, Y-25.</li></ul></div>"
+     "explanation": "The code is the sum of letter positions: BOOK = 2 + 15 + 15 + 11 = 43 ✓, PEN = 16 + 5 + 14 = 35 ✓.<br>COPY = 3 + 15 + 16 + 25 = <mark class=\"key\">59</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Learn the positions: E-5, J-10, O-15, T-20, Y-25.</li></ul></div>",
+     "ta": {
+      "text": "BOOK = 43, PEN = 35 எனில், COPY = ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "குறியீடு என்பது எழுத்து இடங்களின் கூடுதல்: BOOK = 2 + 15 + 15 + 11 = 43 ✓, PEN = 16 + 5 + 14 = 35 ✓.<br>COPY = 3 + 15 + 16 + 25 = <mark class=\"key\">59</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இடங்களைக் கற்றுக்கொள்க: E-5, J-10, O-15, T-20, Y-25.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -216,7 +356,17 @@
       "511"
      ],
      "answer": 3,
-     "explanation": "Each term = n³ − 1: 2³−1 = 7, 3³−1 = 26, … 7³−1 = 342 → 8³ − 1 = <mark class=\"key\">511</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>When terms are near 8, 27, 64, 125 … think of cubes.</li></ul></div>"
+     "explanation": "Each term = n³ − 1: 2³−1 = 7, 3³−1 = 26, … 7³−1 = 342 → 8³ − 1 = <mark class=\"key\">511</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>When terms are near 8, 27, 64, 125 … think of cubes.</li></ul></div>",
+     "ta": {
+      "text": "அடுத்த உறுப்பைக் காண்க: 7, 26, 63, 124, 215, 342, ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஒவ்வொரு உறுப்பும் = n³ − 1: 2³−1 = 7, 3³−1 = 26, … 7³−1 = 342 → 8³ − 1 = <mark class=\"key\">511</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>உறுப்புகள் 8, 27, 64, 125 … அருகில் இருந்தால் கனங்களை நினைக்கவும்.</li></ul></div>"
+     }
     }
    ]
   },
@@ -234,7 +384,17 @@
       "(iii) only"
      ],
      "answer": 2,
-     "explanation": "IPOP — the Integrated Programme for Older Persons — helps elderly people with basic needs like <mark class=\"key\">shelter, food and medical care</mark>, through old-age homes, day-care centres and mobile medicare units.<div class=\"pts\"><b>📚 Also know</b><ul><li>It is now part of the Atal Vayo Abhyuday Yojana (AVYAY) of the Ministry of Social Justice.</li><li>Maintenance and Welfare of Parents and Senior Citizens Act was passed in 2007.</li><li>Tamil Nadu gives old-age pension under the Indira Gandhi National Old Age Pension Scheme and State schemes.</li></ul></div>"
+     "explanation": "IPOP — the Integrated Programme for Older Persons — helps elderly people with basic needs like <mark class=\"key\">shelter, food and medical care</mark>, through old-age homes, day-care centres and mobile medicare units.<div class=\"pts\"><b>📚 Also know</b><ul><li>It is now part of the Atal Vayo Abhyuday Yojana (AVYAY) of the Ministry of Social Justice.</li><li>Maintenance and Welfare of Parents and Senior Citizens Act was passed in 2007.</li><li>Tamil Nadu gives old-age pension under the Indira Gandhi National Old Age Pension Scheme and State schemes.</li></ul></div>",
+     "ta": {
+      "text": "சரியான கூற்றைத் தேர்ந்தெடுக்க. IPOP திட்டம் முதியோரின் வாழ்க்கைத் தரத்தைப் பின்வருவனவற்றை வழங்குவதன் மூலம் மேம்படுத்துகிறது:<br>(i) உறைவிடமும் மருத்துவ வசதியும்<br>(ii) தையல் பயிற்சி<br>(iii) கடன் வசதிகள்<br>(iv) எழுத்தறிவு வளர்ச்சி",
+      "options": [
+       "(i) மற்றும் (ii) மட்டும்",
+       "(ii) மற்றும் (iv) மட்டும்",
+       "(i) மட்டும்",
+       "(iii) மட்டும்"
+      ],
+      "explanation": "IPOP — முதியோருக்கான ஒருங்கிணைந்த திட்டம் — முதியோர் இல்லங்கள், பகல் பராமரிப்பு மையங்கள், நடமாடும் மருத்துவ அலகுகள் மூலம் <mark class=\"key\">உறைவிடம், உணவு, மருத்துவ வசதி</mark> போன்ற அடிப்படைத் தேவைகளுக்கு உதவுகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இது தற்போது சமூக நீதி அமைச்சகத்தின் அடல் வயோ அப்யுதய் யோஜனாவின் (AVYAY) ஒரு பகுதி.</li><li>பெற்றோர் மற்றும் மூத்த குடிமக்கள் பராமரிப்பு மற்றும் நலச் சட்டம் 2007-இல் நிறைவேற்றப்பட்டது.</li><li>தமிழ்நாடு இந்திரா காந்தி தேசிய முதியோர் ஓய்வூதியத் திட்டம் மற்றும் மாநிலத் திட்டங்களின் கீழ் முதியோர் ஓய்வூதியம் வழங்குகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -247,7 +407,17 @@
       "40 and 12"
      ],
      "answer": 0,
-     "explanation": "Out of 234 seats in the Tamil Nadu Legislative Assembly, <mark class=\"key\">44 are reserved for SCs and 2 for STs</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>The 2 ST seats are Senthamangalam (Namakkal) and Yercaud (Salem).</li><li>Tamil Nadu has 39 Lok Sabha seats (7 reserved for SCs) and 18 Rajya Sabha seats.</li><li>Reservation of seats for SCs/STs in legislatures: Articles 330 (Lok Sabha) and 332 (State Assemblies).</li></ul></div>"
+     "explanation": "Out of 234 seats in the Tamil Nadu Legislative Assembly, <mark class=\"key\">44 are reserved for SCs and 2 for STs</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>The 2 ST seats are Senthamangalam (Namakkal) and Yercaud (Salem).</li><li>Tamil Nadu has 39 Lok Sabha seats (7 reserved for SCs) and 18 Rajya Sabha seats.</li><li>Reservation of seats for SCs/STs in legislatures: Articles 330 (Lok Sabha) and 332 (State Assemblies).</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாடு சட்டமன்றத்தில் ஆதி திராவிடர் (SC) மற்றும் பழங்குடியினருக்கு (ST) ஒதுக்கப்பட்டுள்ள இடங்களின் எண்ணிக்கை",
+      "options": [
+       "44 மற்றும் 2",
+       "46 மற்றும் 4",
+       "48 மற்றும் 10",
+       "40 மற்றும் 12"
+      ],
+      "explanation": "தமிழ்நாடு சட்டமன்றத்தின் 234 இடங்களில் <mark class=\"key\">44 இடங்கள் ஆதி திராவிடருக்கும் 2 இடங்கள் பழங்குடியினருக்கும்</mark> ஒதுக்கப்பட்டுள்ளன.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>2 பழங்குடியினர் தொகுதிகள்: சேந்தமங்கலம் (நாமக்கல்), ஏற்காடு (சேலம்).</li><li>தமிழ்நாட்டுக்கு 39 மக்களவை இடங்கள் (7 ஆதி திராவிடருக்கு ஒதுக்கீடு), 18 மாநிலங்களவை இடங்கள்.</li><li>சட்டமன்றங்களில் SC/ST இட ஒதுக்கீடு: பிரிவு 330 (மக்களவை), பிரிவு 332 (மாநிலச் சட்டமன்றங்கள்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -260,7 +430,17 @@
       "2010"
      ],
      "answer": 0,
-     "explanation": "TNeGA was set up in <mark class=\"key\">2007</mark> as a society to plan and carry out e-governance projects for the Tamil Nadu Government.<div class=\"pts\"><b>📚 Also know</b><ul><li>TNeGA runs e-Sevai centres, the TN e-District project and the State Data Centre.</li><li>The National e-Governance Plan (NeGP) was approved in 2006; Digital India was launched in 2015.</li><li>ELCOT (Electronics Corporation of Tamil Nadu) was set up in 1977.</li></ul></div>"
+     "explanation": "TNeGA was set up in <mark class=\"key\">2007</mark> as a society to plan and carry out e-governance projects for the Tamil Nadu Government.<div class=\"pts\"><b>📚 Also know</b><ul><li>TNeGA runs e-Sevai centres, the TN e-District project and the State Data Centre.</li><li>The National e-Governance Plan (NeGP) was approved in 2006; Digital India was launched in 2015.</li><li>ELCOT (Electronics Corporation of Tamil Nadu) was set up in 1977.</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாடு மின்னாளுமை முகமை (TNeGA) உருவாக்கப்பட்ட ஆண்டு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "தமிழ்நாடு அரசின் மின்னாளுமைத் திட்டங்களைத் திட்டமிட்டுச் செயல்படுத்த <mark class=\"key\">2007</mark>-இல் TNeGA ஒரு சங்கமாக அமைக்கப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>TNeGA இ-சேவை மையங்கள், TN இ-மாவட்டத் திட்டம், மாநிலத் தரவு மையம் ஆகியவற்றை நடத்துகிறது.</li><li>தேசிய மின்னாளுமைத் திட்டம் (NeGP) 2006-இல் ஒப்புதல் பெற்றது; டிஜிட்டல் இந்தியா 2015-இல் தொடங்கப்பட்டது.</li><li>எல்காட் (தமிழ்நாடு மின்னணுக் கழகம்) 1977-இல் அமைக்கப்பட்டது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -273,7 +453,17 @@
       "(a)4 (b)3 (c)2 (d)1"
      ],
      "answer": 0,
-     "explanation": "UNICEF — immunisation · SIDA (Sweden) — leprosy multi-drug therapy · ODA (Britain) — family welfare · DANIDA (Denmark) — blindness control.<br>Answer: <mark class=\"key\">(a)2 (b)1 (c)4 (d)3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Universal Immunisation Programme started in 1985; Mission Indradhanush in 2014.</li><li>India was declared polio-free by the WHO in 2014.</li></ul></div>"
+     "explanation": "UNICEF — immunisation · SIDA (Sweden) — leprosy multi-drug therapy · ODA (Britain) — family welfare · DANIDA (Denmark) — blindness control.<br>Answer: <mark class=\"key\">(a)2 (b)1 (c)4 (d)3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Universal Immunisation Programme started in 1985; Mission Indradhanush in 2014.</li><li>India was declared polio-free by the WHO in 2014.</li></ul></div>",
+     "ta": {
+      "text": "பன்னாட்டு அமைப்புகளை அவை இந்தியாவில் உதவிய சுகாதாரத் திட்டங்களுடன் பொருத்துக:<br>(a) UNICEF (b) SIDA (c) ODA (d) DANIDA<br>1. தொழுநோய்க்கான பல மருந்து சிகிச்சை 2. உலகளாவிய நோய்த்தடுப்புத் திட்டம் 3. தேசியப் பார்வையிழப்புக் கட்டுப்பாட்டுத் திட்டம் 4. குடும்பநலத் திட்டம்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "UNICEF — நோய்த்தடுப்பு · SIDA (சுவீடன்) — தொழுநோய் பல மருந்து சிகிச்சை · ODA (பிரிட்டன்) — குடும்பநலம் · DANIDA (டென்மார்க்) — பார்வையிழப்புக் கட்டுப்பாடு.<br>விடை: <mark class=\"key\">(a)2 (b)1 (c)4 (d)3</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>உலகளாவிய நோய்த்தடுப்புத் திட்டம் 1985-இல் தொடங்கியது; இந்திரதனுஷ் இயக்கம் 2014-இல்.</li><li>உலக சுகாதார நிறுவனம் 2014-இல் இந்தியாவைப் போலியோ இல்லாத நாடாக அறிவித்தது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -286,7 +476,17 @@
       "Both A and R are true, but R is not the correct explanation of A"
      ],
      "answer": 1,
-     "explanation": "Both are true, and the reason for the Public Distribution System is to fight poverty and hunger — <mark class=\"key\">R explains A</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Nadu follows a Universal PDS — every rice card holder gets rice free of cost.</li><li>Tamil Nadu Civil Supplies Corporation (TNCSC) was formed in 1972.</li><li>National Food Security Act, 2013: 5 kg grain per person per month for priority households; 35 kg for Antyodaya families.</li></ul></div>"
+     "explanation": "Both are true, and the reason for the Public Distribution System is to fight poverty and hunger — <mark class=\"key\">R explains A</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Nadu follows a Universal PDS — every rice card holder gets rice free of cost.</li><li>Tamil Nadu Civil Supplies Corporation (TNCSC) was formed in 1972.</li><li>National Food Security Act, 2013: 5 kg grain per person per month for priority households; 35 kg for Antyodaya families.</li></ul></div>",
+     "ta": {
+      "text": "கூற்று (A): நலன்புரி அரசு என்ற வகையில் தமிழ்நாடு அரசு பொது விநியோகத் திட்டம் (PDS) மூலம் மக்களுக்கு உணவு தானியங்களையும் அத்தியாவசியப் பொருட்களையும் மலிவு விலையில் வழங்குகிறது.<br>காரணம் (R): வறுமையைக் குறைக்க, இந்திய உணவுப் பொருளாதாரத்தில் அத்தியாவசியப் பொருட்கள் வழங்கப்படுகின்றன.",
+      "options": [
+       "(A) சரி, ஆனால் (R) தவறு",
+       "(A), (R) இரண்டும் சரி; (R) என்பது (A)-க்குச் சரியான விளக்கம்",
+       "(A) தவறு, (R) சரி",
+       "(A), (R) இரண்டும் சரி; ஆனால் (R) என்பது (A)-க்குச் சரியான விளக்கம் அல்ல"
+      ],
+      "explanation": "இரண்டும் சரி; பொது விநியோகத் திட்டத்தின் நோக்கமே வறுமையையும் பசியையும் எதிர்கொள்வது — <mark class=\"key\">(R), (A)-ஐ விளக்குகிறது</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தமிழ்நாடு உலகளாவிய பொது விநியோக முறையைப் பின்பற்றுகிறது — அரிசி அட்டைதாரர் அனைவருக்கும் அரிசி இலவசம்.</li><li>தமிழ்நாடு நுகர்பொருள் வாணிபக் கழகம் (TNCSC) 1972-இல் உருவாக்கப்பட்டது.</li><li>தேசிய உணவுப் பாதுகாப்புச் சட்டம், 2013: முன்னுரிமைக் குடும்பங்களுக்கு ஒருவருக்கு மாதம் 5 கிலோ தானியம்; அந்தியோதயா குடும்பங்களுக்கு 35 கிலோ.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -299,7 +499,17 @@
       "Social science"
      ],
      "answer": 2,
-     "explanation": "Changing old customs and laws to suit new values (for example, abolition of sati, widow remarriage, ending untouchability) is <mark class=\"key\">social reform</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Social work: helping individuals and groups solve problems · Social action: organised group effort to bring change.</li><li>Famous social reform laws: Widow Remarriage Act 1856, Sarda Act (Child Marriage Restraint) 1929, Protection of Civil Rights Act 1955.</li></ul></div>"
+     "explanation": "Changing old customs and laws to suit new values (for example, abolition of sati, widow remarriage, ending untouchability) is <mark class=\"key\">social reform</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Social work: helping individuals and groups solve problems · Social action: organised group effort to bring change.</li><li>Famous social reform laws: Widow Remarriage Act 1856, Sarda Act (Child Marriage Restraint) 1929, Protection of Civil Rights Act 1955.</li></ul></div>",
+     "ta": {
+      "text": "காலப்போக்கில் தோன்றும் புதிய பண்பாட்டுக் கருத்துகளின் அடிப்படையில், பண்பாட்டு ரீதியாக ஏற்கப்பட்ட சட்டங்களையும் நெறிகளையும் மாற்றியமைப்பது அல்லது சீர்திருத்துவது ________ ஆகும்.",
+      "options": [
+       "சமூகப் பணி",
+       "சமூகச் செயல்பாடு",
+       "சமூகச் சீர்திருத்தம்",
+       "சமூக அறிவியல்"
+      ],
+      "explanation": "புதிய விழுமியங்களுக்கு ஏற்பப் பழைய வழக்கங்களையும் சட்டங்களையும் மாற்றுவது (எ.கா. உடன்கட்டை ஒழிப்பு, விதவை மறுமணம், தீண்டாமை ஒழிப்பு) <mark class=\"key\">சமூகச் சீர்திருத்தம்</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சமூகப் பணி: தனிநபர்களும் குழுக்களும் சிக்கல்களைத் தீர்க்க உதவுதல் · சமூகச் செயல்பாடு: மாற்றம் கொண்டுவர ஒருங்கிணைந்த குழு முயற்சி.</li><li>புகழ்பெற்ற சமூகச் சீர்திருத்தச் சட்டங்கள்: விதவை மறுமணச் சட்டம் 1856, சாரதா சட்டம் (குழந்தைத் திருமணத் தடை) 1929, குடியுரிமைப் பாதுகாப்புச் சட்டம் 1955.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -312,7 +522,17 @@
       "3, 1, 4, 2"
      ],
      "answer": 2,
-     "explanation": "Dandekar &amp; Rath (1971) → Lakdawala (1993) → Tendulkar (2009) → Rangarajan (2014): <mark class=\"key\">2, 3, 1, 4</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Dandekar–Rath used 2250 calories per day as the poverty line.</li><li>Tendulkar: 21.9% below poverty line (2011–12) · Rangarajan: 29.5%.</li><li>The first poverty estimate in India was made by Dadabhai Naoroji (Poverty and Un-British Rule in India).</li></ul></div>"
+     "explanation": "Dandekar &amp; Rath (1971) → Lakdawala (1993) → Tendulkar (2009) → Rangarajan (2014): <mark class=\"key\">2, 3, 1, 4</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Dandekar–Rath used 2250 calories per day as the poverty line.</li><li>Tendulkar: 21.9% below poverty line (2011–12) · Rangarajan: 29.5%.</li><li>The first poverty estimate in India was made by Dadabhai Naoroji (Poverty and Un-British Rule in India).</li></ul></div>",
+     "ta": {
+      "text": "வறுமை மதிப்பீட்டுக் குழுக்களைக் காலவரிசைப்படி வரிசைப்படுத்துக:<br>(1) டெண்டுல்கர் குழு (2) வி.எம். தண்டேகர் மற்றும் என். ரத் (3) லக்டாவாலா குழு (4) சி. ரங்கராஜன் குழு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "தண்டேகர் &amp; ரத் (1971) → லக்டாவாலா (1993) → டெண்டுல்கர் (2009) → ரங்கராஜன் (2014): <mark class=\"key\">2, 3, 1, 4</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தண்டேகர்–ரத் நாளொன்றுக்கு 2250 கலோரியை வறுமைக் கோடாகப் பயன்படுத்தினர்.</li><li>டெண்டுல்கர்: வறுமைக் கோட்டுக்குக் கீழ் 21.9% (2011–12) · ரங்கராஜன்: 29.5%.</li><li>இந்தியாவில் முதல் வறுமை மதிப்பீட்டைச் செய்தவர் தாதாபாய் நௌரோஜி (Poverty and Un-British Rule in India).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -325,7 +545,17 @@
       "1, 2 and 3 are true"
      ],
      "answer": 2,
-     "explanation": "The long-term goal of NPP 2000 is a stable population by <mark class=\"key\">2045</mark>, not 2050. So only 1 and 2 are true.<div class=\"pts\"><b>📚 Also know</b><ul><li>Replacement level fertility = TFR of 2.1.</li><li>Tamil Nadu reached replacement fertility in the early 1990s — one of the first States.</li><li>India's first population policy was announced in 1976; India was the first country with a family planning programme (1952).</li></ul></div>"
+     "explanation": "The long-term goal of NPP 2000 is a stable population by <mark class=\"key\">2045</mark>, not 2050. So only 1 and 2 are true.<div class=\"pts\"><b>📚 Also know</b><ul><li>Replacement level fertility = TFR of 2.1.</li><li>Tamil Nadu reached replacement fertility in the early 1990s — one of the first States.</li><li>India's first population policy was announced in 1976; India was the first country with a family planning programme (1952).</li></ul></div>",
+     "ta": {
+      "text": "தேசிய மக்கள்தொகைக் கொள்கை 2000 பற்றிய எந்தக் கூற்றுகள் சரியானவை?<br>1. கருத்தடை, சுகாதார உள்கட்டமைப்பு, சுகாதாரப் பணியாளர்கள் ஆகியவற்றின் நிறைவேறாத தேவைகளைப் பூர்த்தி செய்வது அதன் உடனடி நோக்கம்.<br>2. 2010-க்குள் மொத்தக் கருவுறுதல் விகிதத்தை மாற்றீட்டு நிலைக்குக் கொண்டுவருவது அதன் இடைக்கால நோக்கம்.<br>3. 2050-க்குள் நிலையான மக்கள்தொகையை அடைவது அதன் நீண்டகால நோக்கம்.",
+      "options": [
+       "1 மற்றும் 3 சரி",
+       "2 மற்றும் 3 சரி",
+       "1 மற்றும் 2 சரி",
+       "1, 2 மற்றும் 3 சரி"
+      ],
+      "explanation": "NPP 2000-இன் நீண்டகால இலக்கு <mark class=\"key\">2045</mark>-க்குள் நிலையான மக்கள்தொகை, 2050 அல்ல. எனவே 1, 2 மட்டுமே சரி.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மாற்றீட்டு நிலைக் கருவுறுதல் = மொத்தக் கருவுறுதல் விகிதம் 2.1.</li><li>தமிழ்நாடு 1990-களின் தொடக்கத்திலேயே மாற்றீட்டு நிலையை அடைந்தது — முதல் மாநிலங்களில் ஒன்று.</li><li>இந்தியாவின் முதல் மக்கள்தொகைக் கொள்கை 1976-இல் அறிவிக்கப்பட்டது; குடும்பநலத் திட்டத்தைத் தொடங்கிய முதல் நாடு இந்தியா (1952).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -338,7 +568,17 @@
       "(2) and (3)"
      ],
      "answer": 0,
-     "explanation": "The Governing Council has the Prime Minister (chairperson), Chief Ministers of all States and of UTs with legislatures, and Lt. Governors of other UTs. Governors are not members — <mark class=\"key\">(2) only</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>NITI Aayog (National Institution for Transforming India) replaced the Planning Commission on 1 January 2015.</li><li>It is not a constitutional or statutory body — formed by a Cabinet resolution.</li><li>The Vice-Chairperson is appointed by the Prime Minister; the CEO is also appointed by the Government.</li></ul></div>"
+     "explanation": "The Governing Council has the Prime Minister (chairperson), Chief Ministers of all States and of UTs with legislatures, and Lt. Governors of other UTs. Governors are not members — <mark class=\"key\">(2) only</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>NITI Aayog (National Institution for Transforming India) replaced the Planning Commission on 1 January 2015.</li><li>It is not a constitutional or statutory body — formed by a Cabinet resolution.</li><li>The Vice-Chairperson is appointed by the Prime Minister; the CEO is also appointed by the Government.</li></ul></div>",
+     "ta": {
+      "text": "பின்வருபவர்களில் நிதி ஆயோக்கின் ஆட்சிமன்றக் குழுவில் (Governing Council) இடம்பெறாதவர் யார்?<br>(1) அனைத்து மாநில முதலமைச்சர்கள்<br>(2) அனைத்து மாநில ஆளுநர்கள்<br>(3) யூனியன் பிரதேசங்களின் துணைநிலை ஆளுநர்கள் (டெல்லி, புதுச்சேரி தவிர)",
+      "options": [
+       "(2) மட்டும்",
+       "(3) மட்டும்",
+       "(1) மற்றும் (2)",
+       "(2) மற்றும் (3)"
+      ],
+      "explanation": "ஆட்சிமன்றக் குழுவில் பிரதமர் (தலைவர்), அனைத்து மாநிலங்களின் மற்றும் சட்டமன்றம் உள்ள யூனியன் பிரதேசங்களின் முதலமைச்சர்கள், பிற யூனியன் பிரதேசங்களின் துணைநிலை ஆளுநர்கள் இடம்பெறுகின்றனர். ஆளுநர்கள் உறுப்பினர்கள் அல்ல — <mark class=\"key\">(2) மட்டும்</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நிதி ஆயோக் (இந்தியாவை மாற்றியமைப்பதற்கான தேசிய நிறுவனம்) 1 ஜனவரி 2015-இல் திட்டக்குழுவுக்குப் பதிலாக அமைந்தது.</li><li>இது அரசியலமைப்பு அல்லது சட்டப்பூர்வ அமைப்பு அல்ல — அமைச்சரவைத் தீர்மானத்தால் அமைக்கப்பட்டது.</li><li>துணைத் தலைவரைப் பிரதமர் நியமிக்கிறார்; தலைமைச் செயல் அலுவலரையும் அரசே நியமிக்கிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -351,7 +591,17 @@
       "(a)3 (b)4 (c)2 (d)1"
      ],
      "answer": 0,
-     "explanation": "14th — Y.V. Reddy · 13th — Vijay Kelkar · 12th — C. Rangarajan · 10th — K.C. Pant.<br>Answer: <mark class=\"key\">(a)4 (b)2 (c)3 (d)1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Finance Commission: Article 280, set up every 5 years by the President.</li><li>1st FC — K.C. Neogy (1951) · 15th FC — N.K. Singh · 16th FC — Arvind Panagariya.</li><li>The 14th FC raised the States' share of central taxes to 42%; the 15th fixed it at 41%.</li></ul></div>"
+     "explanation": "14th — Y.V. Reddy · 13th — Vijay Kelkar · 12th — C. Rangarajan · 10th — K.C. Pant.<br>Answer: <mark class=\"key\">(a)4 (b)2 (c)3 (d)1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Finance Commission: Article 280, set up every 5 years by the President.</li><li>1st FC — K.C. Neogy (1951) · 15th FC — N.K. Singh · 16th FC — Arvind Panagariya.</li><li>The 14th FC raised the States' share of central taxes to 42%; the 15th fixed it at 41%.</li></ul></div>",
+     "ta": {
+      "text": "நிதி ஆணையங்களை அவற்றின் தலைவர்களுடன் பொருத்துக:<br>(a) 14-வது (b) 13-வது (c) 12-வது (d) 10-வது<br>1. கே.சி. பந்த் 2. விஜய் கேல்கர் 3. சி. ரங்கராஜன் 4. ஒய்.வி. ரெட்டி",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "14-வது — ஒய்.வி. ரெட்டி · 13-வது — விஜய் கேல்கர் · 12-வது — சி. ரங்கராஜன் · 10-வது — கே.சி. பந்த்.<br>விடை: <mark class=\"key\">(a)4 (b)2 (c)3 (d)1</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நிதி ஆணையம்: பிரிவு 280, ஐந்தாண்டுகளுக்கு ஒருமுறை குடியரசுத் தலைவரால் அமைக்கப்படுகிறது.</li><li>1-வது — கே.சி. நியோகி (1951) · 15-வது — என்.கே. சிங் · 16-வது — அரவிந்த் பனகாரியா.</li><li>14-வது நிதி ஆணையம் மத்திய வரிகளில் மாநிலங்களின் பங்கை 42% ஆக உயர்த்தியது; 15-வது ஆணையம் 41% ஆக நிர்ணயித்தது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -364,7 +614,17 @@
       "Rapid industrialisation"
      ],
      "answer": 3,
-     "explanation": "The Second Plan (1956–61), based on the Mahalanobis model, aimed at <mark class=\"key\">rapid industrialisation</mark>, especially heavy and basic industries.<div class=\"pts\"><b>📚 Also know</b><ul><li>Steel plants at Bhilai, Durgapur and Rourkela came up in this plan.</li><li>First Plan (1951–56): agriculture · Third Plan: self-reliance (failed due to wars and drought) · then three Annual Plans (1966–69, 'plan holiday').</li></ul></div>"
+     "explanation": "The Second Plan (1956–61), based on the Mahalanobis model, aimed at <mark class=\"key\">rapid industrialisation</mark>, especially heavy and basic industries.<div class=\"pts\"><b>📚 Also know</b><ul><li>Steel plants at Bhilai, Durgapur and Rourkela came up in this plan.</li><li>First Plan (1951–56): agriculture · Third Plan: self-reliance (failed due to wars and drought) · then three Annual Plans (1966–69, 'plan holiday').</li></ul></div>",
+     "ta": {
+      "text": "இரண்டாம் ஐந்தாண்டுத் திட்டத்தின் முக்கிய நோக்கம்",
+      "options": [
+       "வேளாண் வளர்ச்சி",
+       "செல்வமும் பொருளாதார வலிமையும்",
+       "ஊரக வளர்ச்சி",
+       "விரைவான தொழில்மயமாக்கல்"
+      ],
+      "explanation": "மஹலநோபிஸ் மாதிரியை அடிப்படையாகக் கொண்ட இரண்டாம் திட்டம் (1956–61) <mark class=\"key\">விரைவான தொழில்மயமாக்கலை</mark>, குறிப்பாகக் கனரக மற்றும் அடிப்படைத் தொழில்களை, நோக்கமாகக் கொண்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பிலாய், துர்காபூர், ரூர்கேலா எஃகு ஆலைகள் இத்திட்டத்தில் உருவாயின.</li><li>முதல் திட்டம் (1951–56): வேளாண்மை · மூன்றாம் திட்டம்: தற்சார்பு (போர்கள், வறட்சியால் தோல்வி) · பின்னர் மூன்று ஆண்டுத் திட்டங்கள் (1966–69, 'திட்ட விடுமுறை').</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -377,7 +637,17 @@
       "Better parenting"
      ],
      "answer": 0,
-     "explanation": "Sustainable development starts with a steady income. Once people have <mark class=\"key\">livelihood options</mark>, they can afford education, housing and health.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Nadu has 36 Scheduled Tribe communities (Todas, Kotas, Irulas, Kurumbas and others); STs are about 1.1% of TN's population (2011).</li><li>PM-JANMAN (2023) focuses on Particularly Vulnerable Tribal Groups.</li></ul></div>"
+     "explanation": "Sustainable development starts with a steady income. Once people have <mark class=\"key\">livelihood options</mark>, they can afford education, housing and health.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Nadu has 36 Scheduled Tribe communities (Todas, Kotas, Irulas, Kurumbas and others); STs are about 1.1% of TN's population (2011).</li><li>PM-JANMAN (2023) focuses on Particularly Vulnerable Tribal Groups.</li></ul></div>",
+     "ta": {
+      "text": "பழங்குடியினர் பகுதியில் பணியாற்றும் சமூக நல அலுவலராக, பழங்குடிச் சமூகம் நிலையான வளர்ச்சியை அடைய உதவ நீங்கள் முதலில் எந்தப் பிரச்சினையைக் கவனிப்பீர்கள்?",
+      "options": [
+       "வாழ்வாதார வாய்ப்புகள்",
+       "சிறந்த கல்வி",
+       "பாதுகாப்பான வீடு",
+       "சிறந்த பெற்றோர் வளர்ப்பு"
+      ],
+      "explanation": "நிலையான வளர்ச்சி நிலையான வருமானத்திலிருந்து தொடங்குகிறது. மக்களுக்கு <mark class=\"key\">வாழ்வாதார வாய்ப்புகள்</mark> கிடைத்தவுடன் கல்வி, வீடு, சுகாதாரம் ஆகியவற்றைப் பெற முடியும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தமிழ்நாட்டில் 36 பழங்குடிச் சமூகங்கள் உள்ளன (தோடர், கோத்தர், இருளர், குறும்பர் மற்றும் பிறர்); பழங்குடியினர் தமிழ்நாட்டு மக்கள்தொகையில் ஏறக்குறைய 1.1% (2011).</li><li>PM-JANMAN (2023) குறிப்பாகப் பாதிக்கப்படக்கூடிய பழங்குடிக் குழுக்களில் கவனம் செலுத்துகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -390,7 +660,17 @@
       "Philanthropic Societies Registration Act"
      ],
      "answer": 1,
-     "explanation": "The Central Social Welfare Board was set up in 1953 (Durgabai Deshmukh was its first chairperson) and was registered in 1969 as a charitable company under the <mark class=\"key\">Indian Companies Act</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>It works with voluntary organisations for the welfare of women and children.</li><li>Tamil Nadu has a State Social Welfare Board under it.</li></ul></div>"
+     "explanation": "The Central Social Welfare Board was set up in 1953 (Durgabai Deshmukh was its first chairperson) and was registered in 1969 as a charitable company under the <mark class=\"key\">Indian Companies Act</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>It works with voluntary organisations for the welfare of women and children.</li><li>Tamil Nadu has a State Social Welfare Board under it.</li></ul></div>",
+     "ta": {
+      "text": "மத்திய சமூக நல வாரியம் எந்தச் சட்டத்தின் கீழ் பதிவு செய்யப்பட்டது?",
+      "options": [
+       "இந்திய அறக்கட்டளைச் சட்டம்",
+       "இந்திய நிறுமங்கள் சட்டம்",
+       "சங்கங்கள் பதிவுச் சட்டம்",
+       "தொண்டு சங்கங்கள் பதிவுச் சட்டம்"
+      ],
+      "explanation": "மத்திய சமூக நல வாரியம் 1953-இல் அமைக்கப்பட்டது (முதல் தலைவர் துர்காபாய் தேஷ்முக்); 1969-இல் <mark class=\"key\">இந்திய நிறுமங்கள் சட்டத்தின்</mark> கீழ் ஒரு தொண்டு நிறுமமாகப் பதிவு செய்யப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இது பெண்கள், குழந்தைகள் நலனுக்காகத் தன்னார்வ அமைப்புகளுடன் இணைந்து செயல்படுகிறது.</li><li>இதன் கீழ் தமிழ்நாட்டில் மாநில சமூக நல வாரியம் உள்ளது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -403,7 +683,17 @@
       "₹1,60,962 crore"
      ],
      "answer": 0,
-     "explanation": "GST collection in January 2022 was <mark class=\"key\">₹1,40,986 crore</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>GST came into force on 1 July 2017 through the 101st Constitutional Amendment (2016).</li><li>Article 279A: GST Council, chaired by the Union Finance Minister.</li><li>GST rate slabs (until 2025): 0, 5, 12, 18 and 28%; from September 2025 mainly 5% and 18% with a 40% special rate.</li></ul></div>"
+     "explanation": "GST collection in January 2022 was <mark class=\"key\">₹1,40,986 crore</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>GST came into force on 1 July 2017 through the 101st Constitutional Amendment (2016).</li><li>Article 279A: GST Council, chaired by the Union Finance Minister.</li><li>GST rate slabs (until 2025): 0, 5, 12, 18 and 28%; from September 2025 mainly 5% and 18% with a 40% special rate.</li></ul></div>",
+     "ta": {
+      "text": "நாடு முழுவதும் கோவிட்-19 பாதிப்புகள் அதிகரித்த போதிலும், ஜனவரி 2022-க்கான மொத்த GST வசூல் எவ்வளவாகப் பதிவானது?",
+      "options": [
+       "₹1,40,986 கோடி",
+       "₹1,42,986 கோடி",
+       "₹1,50,972 கோடி",
+       "₹1,60,962 கோடி"
+      ],
+      "explanation": "ஜனவரி 2022-இல் GST வசூல் <mark class=\"key\">₹1,40,986 கோடி</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>GST 1 ஜூலை 2017 முதல் 101-ஆவது அரசியலமைப்புத் திருத்தத்தின் (2016) மூலம் நடைமுறைக்கு வந்தது.</li><li>பிரிவு 279A: GST கவுன்சில், மத்திய நிதியமைச்சர் தலைமையில்.</li><li>GST வரி விகிதங்கள் (2025 வரை): 0, 5, 12, 18, 28%; செப்டம்பர் 2025 முதல் முக்கியமாக 5%, 18% மற்றும் 40% சிறப்பு விகிதம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -416,7 +706,17 @@
       "3 and 4 are correct"
      ],
      "answer": 2,
-     "explanation": "First Plan — Harrod–Domar · Second — Mahalanobis · Third — Sukhamoy Chakravarty &amp; J. Sandee · Fourth — Ashok Rudra &amp; Alan Manne. So <mark class=\"key\">2 and 3</mark> are correct.<div class=\"pts\"><b>📚 Also know</b><ul><li>Fifth Plan (1974–79): 'Garibi Hatao' — removal of poverty.</li><li>Twelfth Plan (2012–17) was the last Five-Year Plan.</li></ul></div>"
+     "explanation": "First Plan — Harrod–Domar · Second — Mahalanobis · Third — Sukhamoy Chakravarty &amp; J. Sandee · Fourth — Ashok Rudra &amp; Alan Manne. So <mark class=\"key\">2 and 3</mark> are correct.<div class=\"pts\"><b>📚 Also know</b><ul><li>Fifth Plan (1974–79): 'Garibi Hatao' — removal of poverty.</li><li>Twelfth Plan (2012–17) was the last Five-Year Plan.</li></ul></div>",
+     "ta": {
+      "text": "ஐந்தாண்டுத் திட்டங்கள் மற்றும் அவற்றின் அடிப்படை மாதிரிகளின் சரியான பொருத்தங்களைத் தேர்ந்தெடுக்க:<br>1. முதல் திட்டம் — சக்கரவர்த்தி மற்றும் சாண்டி<br>2. இரண்டாம் திட்டம் — மஹலநோபிஸ்<br>3. நான்காம் திட்டம் — அசோக் ருத்ரா மற்றும் ஆலன் மான்<br>4. மூன்றாம் திட்டம் — ஹாரட்–டோமர்",
+      "options": [
+       "2 மற்றும் 4 சரியானவை",
+       "1 மற்றும் 2 சரியானவை",
+       "2 மற்றும் 3 சரியானவை",
+       "3 மற்றும் 4 சரியானவை"
+      ],
+      "explanation": "முதல் திட்டம் — ஹாரட்–டோமர் · இரண்டாம் — மஹலநோபிஸ் · மூன்றாம் — சுகமோய் சக்கரவர்த்தி &amp; ஜே. சாண்டி · நான்காம் — அசோக் ருத்ரா &amp; ஆலன் மான். எனவே <mark class=\"key\">2 மற்றும் 3</mark> சரியானவை.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஐந்தாம் திட்டம் (1974–79): 'கரீபி ஹடாவோ' — வறுமை ஒழிப்பு.</li><li>பன்னிரண்டாம் திட்டம் (2012–17) கடைசி ஐந்தாண்டுத் திட்டம்.</li></ul></div>"
+     }
     }
    ]
   }
