@@ -29,7 +29,17 @@
       "2 : 1"
      ],
      "answer": 0,
-     "explanation": "Sphere 4πr² : hemisphere (2πr² + πr²) = 3πr² → <mark class=\"key\">4 : 3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Hemisphere TSA includes the flat circular face.</li></ul></div>"
+     "explanation": "Sphere 4πr² : hemisphere (2πr² + πr²) = 3πr² → <mark class=\"key\">4 : 3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Hemisphere TSA includes the flat circular face.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு கோளத்தின் புறப்பரப்புக்கும், அதே ஆரமுள்ள அரைக்கோளத்தின் மொத்தப் புறப்பரப்புக்கும் உள்ள விகிதம்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "கோளம் 4πr² : அரைக்கோளம் (2πr² + πr²) = 3πr² → <mark class=\"key\">4 : 3</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அரைக்கோளத்தின் மொத்தப் புறப்பரப்பில் தட்டையான வட்ட முகமும் அடங்கும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "204"
      ],
      "answer": 3,
-     "explanation": "15% of 240 = 36 → 240 − 36 = <mark class=\"key\">204</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Quick way: 85% of 240 = 0.85 × 240 = 204.</li></ul></div>"
+     "explanation": "15% of 240 = 36 → 240 − 36 = <mark class=\"key\">204</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Quick way: 85% of 240 = 0.85 × 240 = 204.</li></ul></div>",
+     "ta": {
+      "text": "240-ஐவிட 15% குறைவான எண்ணைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "240-இன் 15% = 36 → 240 − 36 = <mark class=\"key\">204</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>விரைவு வழி: 240-இன் 85% = 0.85 × 240 = 204.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "21 : 10 : 15"
      ],
      "answer": 2,
-     "explanation": "Make b equal: a : b = 10 : 15 and b : c = 15 : 21 → a : b : c = <mark class=\"key\">10 : 15 : 21</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Multiply each ratio so that the common term (b) becomes the LCM (15).</li></ul></div>"
+     "explanation": "Make b equal: a : b = 10 : 15 and b : c = 15 : 21 → a : b : c = <mark class=\"key\">10 : 15 : 21</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Multiply each ratio so that the common term (b) becomes the LCM (15).</li></ul></div>",
+     "ta": {
+      "text": "a : b = 2 : 3, b : c = 5 : 7 எனில், a : b : c-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "b-ஐச் சமமாக்குக: a : b = 10 : 15, b : c = 15 : 21 → a : b : c = <mark class=\"key\">10 : 15 : 21</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பொது உறுப்பு (b) மீ.சி.ம. (15) ஆகுமாறு ஒவ்வொரு விகிதத்தையும் பெருக்குக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "25%"
      ],
      "answer": 3,
-     "explanation": "Increase = 20 on a base of 80 → 20/80 × 100 = <mark class=\"key\">25%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Percentage change is always on the ORIGINAL value. (From 100 to 80 would be a 20% fall.)</li></ul></div>"
+     "explanation": "Increase = 20 on a base of 80 → 20/80 × 100 = <mark class=\"key\">25%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Percentage change is always on the ORIGINAL value. (From 100 to 80 would be a 20% fall.)</li></ul></div>",
+     "ta": {
+      "text": "ஒரு பொருளின் விலை ₹80-இலிருந்து ₹100-ஆக உயர்ந்தால், அதிகரிப்புச் சதவீதம்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அதிகரிப்பு = 80 அடிப்படையில் 20 → 20/80 × 100 = <mark class=\"key\">25%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சதவீத மாற்றம் எப்போதும் தொடக்க மதிப்பின் மீதே. (100-இலிருந்து 80 என்பது 20% குறைவு.)</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "₹750"
      ],
      "answer": 2,
-     "explanation": "Second case: P = 90 × 100 / (6 × 3) = 9000/18 = <mark class=\"key\">₹500</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>(First case gives P = 120 × 100 / 12 = ₹1,000 — a different sum.)</li><li>P = SI × 100 / (R × T).</li></ul></div>"
+     "explanation": "Second case: P = 90 × 100 / (6 × 3) = 9000/18 = <mark class=\"key\">₹500</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>(First case gives P = 120 × 100 / 12 = ₹1,000 — a different sum.)</li><li>P = SI × 100 / (R × T).</li></ul></div>",
+     "ta": {
+      "text": "ஒரு தொகைக்கு ஆண்டுக்கு 6% வீதத்தில் 2 ஆண்டுகளுக்கான தனிவட்டி ₹120. அதே வீதத்தில் 3 ஆண்டுகளுக்கான தனிவட்டி ₹90 எனில், அத்தொகை என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இரண்டாவது நிலை: P = 90 × 100 / (6 × 3) = 9000/18 = <mark class=\"key\">₹500</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>(முதல் நிலை தருவது P = 120 × 100 / 12 = ₹1,000 — வேறொரு தொகை.)</li><li>P = தனிவட்டி × 100 / (R × T).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "14681439"
      ],
      "answer": 3,
-     "explanation": "Digit sums: 37, 33, 34 and 1+4+6+8+1+4+3+9 = 36. Only 36 is a multiple of 9 → <mark class=\"key\">14681439</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Divisible by 9 ⇔ digit sum divisible by 9 (same idea for 3).</li></ul></div>"
+     "explanation": "Digit sums: 37, 33, 34 and 1+4+6+8+1+4+3+9 = 36. Only 36 is a multiple of 9 → <mark class=\"key\">14681439</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Divisible by 9 ⇔ digit sum divisible by 9 (same idea for 3).</li></ul></div>",
+     "ta": {
+      "text": "9-ஆல் வகுபடும் எண் எது?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இலக்கக் கூடுதல்கள்: 37, 33, 34, 1+4+6+8+1+4+3+9 = 36. 36 மட்டுமே 9-இன் மடங்கு → <mark class=\"key\">14681439</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>9-ஆல் வகுபடும் ⇔ இலக்கக் கூடுதல் 9-ஆல் வகுபடும் (3-க்கும் இதே கருத்து).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "28,400"
      ],
      "answer": 0,
-     "explanation": "72 = 2³·3², 108 = 2²·3³, 2100 = 2²·3·5²·7 → LCM = 2³·3³·5²·7 = 8 × 27 × 25 × 7 = <mark class=\"key\">37,800</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Take the highest power of every prime that appears.</li></ul></div>"
+     "explanation": "72 = 2³·3², 108 = 2²·3³, 2100 = 2²·3·5²·7 → LCM = 2³·3³·5²·7 = 8 × 27 × 25 × 7 = <mark class=\"key\">37,800</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Take the highest power of every prime that appears.</li></ul></div>",
+     "ta": {
+      "text": "72, 108, 2100 ஆகியவற்றின் மீ.சி.ம.-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "72 = 2³·3², 108 = 2²·3³, 2100 = 2²·3·5²·7 → மீ.சி.ம. = 2³·3³·5²·7 = 8 × 27 × 25 × 7 = <mark class=\"key\">37,800</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வரும் ஒவ்வொரு பகா எண்ணின் உயர்ந்த அடுக்கையும் எடுக்க.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "8540"
      ],
      "answer": 0,
-     "explanation": "LCM(20, 25, 40, 75) = 2³ × 3 × 5² = 600. 9999 ÷ 600 → 16 × 600 = <mark class=\"key\">9600</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>The answer must be a multiple of the LCM.</li></ul></div>"
+     "explanation": "LCM(20, 25, 40, 75) = 2³ × 3 × 5² = 600. 9999 ÷ 600 → 16 × 600 = <mark class=\"key\">9600</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>The answer must be a multiple of the LCM.</li></ul></div>",
+     "ta": {
+      "text": "20, 25, 40, 75 ஆகியவற்றால் வகுபடும் மிகப்பெரிய 4 இலக்க எண்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மீ.சி.ம.(20, 25, 40, 75) = 2³ × 3 × 5² = 600. 9999 ÷ 600 → 16 × 600 = <mark class=\"key\">9600</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>விடை மீ.சி.ம.-இன் மடங்காக இருக்க வேண்டும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "44,000"
      ],
      "answer": 1,
-     "explanation": "Men = 1,21,000 × 6/11 = 11,000 × 6 = <mark class=\"key\">66,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Women = 55,000; check 66,000 + 55,000 = 1,21,000 ✓</li></ul></div>"
+     "explanation": "Men = 1,21,000 × 6/11 = 11,000 × 6 = <mark class=\"key\">66,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Women = 55,000; check 66,000 + 55,000 = 1,21,000 ✓</li></ul></div>",
+     "ta": {
+      "text": "1,21,000 பேர் உள்ள ஒரு கிராமத்தில் ஆண்களுக்கும் பெண்களுக்கும் உள்ள விகிதம் 6 : 5. ஆண்களின் எண்ணிக்கை",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஆண்கள் = 1,21,000 × 6/11 = 11,000 × 6 = <mark class=\"key\">66,000</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பெண்கள் = 55,000; சரிபார்ப்பு 66,000 + 55,000 = 1,21,000 ✓</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "400"
      ],
      "answer": 0,
-     "explanation": "k × 2k × 3k = 6k³ = 750 → k³ = 125 → k = 5. Numbers 5, 10, 15 → 25 + 100 + 225 = <mark class=\"key\">350</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Remember cubes up to 10³ for such questions.</li></ul></div>"
+     "explanation": "k × 2k × 3k = 6k³ = 750 → k³ = 125 → k = 5. Numbers 5, 10, 15 → 25 + 100 + 225 = <mark class=\"key\">350</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Remember cubes up to 10³ for such questions.</li></ul></div>",
+     "ta": {
+      "text": "மூன்று எண்கள் 1 : 2 : 3 என்ற விகிதத்தில் உள்ளன; அவற்றின் பெருக்கற்பலன் 750. அவற்றின் வர்க்கங்களின் கூடுதல்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "k × 2k × 3k = 6k³ = 750 → k³ = 125 → k = 5. எண்கள் 5, 10, 15 → 25 + 100 + 225 = <mark class=\"key\">350</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இத்தகைய வினாக்களுக்கு 10³ வரையிலான கனங்களை நினைவில் கொள்க.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -159,7 +259,17 @@
       "100 cm³"
      ],
      "answer": 1,
-     "explanation": "Cone = ⅓ πr²h = ⅓ of the cylinder = 120/3 = <mark class=\"key\">40 cm³</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Hemisphere : cone : cylinder (same r, h = r) = 2 : 1 : 3.</li></ul></div>"
+     "explanation": "Cone = ⅓ πr²h = ⅓ of the cylinder = 120/3 = <mark class=\"key\">40 cm³</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Hemisphere : cone : cylinder (same r, h = r) = 2 : 1 : 3.</li></ul></div>",
+     "ta": {
+      "text": "ஓர் உருளையும் ஒரு கூம்பும் சம ஆரமும் சம உயரமும் கொண்டவை. உருளையின் கனஅளவு 120 cm³ எனில், கூம்பின் கனஅளவு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "கூம்பு = ⅓ πr²h = உருளையின் ⅓ = 120/3 = <mark class=\"key\">40 cm³</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அரைக்கோளம் : கூம்பு : உருளை (அதே r, h = r) = 2 : 1 : 3.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -172,7 +282,17 @@
       "205"
      ],
      "answer": 0,
-     "explanation": "240 × 0.85 = <mark class=\"key\">204</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>15% of 240 = 36 → 240 − 36 = 204.</li></ul></div>"
+     "explanation": "240 × 0.85 = <mark class=\"key\">204</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>15% of 240 = 36 → 240 − 36 = 204.</li></ul></div>",
+     "ta": {
+      "text": "240-ஐவிட 15% குறைவான எண்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "240 × 0.85 = <mark class=\"key\">204</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>240-இன் 15% = 36 → 240 − 36 = 204.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -185,7 +305,17 @@
       "4 : 1"
      ],
      "answer": 1,
-     "explanation": "Equal volume → r₁²h₁ = r₂²h₂ → h₁/h₂ = (r₂/r₁)² = 1/4 → <mark class=\"key\">1 : 4</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Height varies inversely as the square of the radius.</li></ul></div>"
+     "explanation": "Equal volume → r₁²h₁ = r₂²h₂ → h₁/h₂ = (r₂/r₁)² = 1/4 → <mark class=\"key\">1 : 4</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Height varies inversely as the square of the radius.</li></ul></div>",
+     "ta": {
+      "text": "இரு கூம்புகள் சம கனஅளவு கொண்டவை; அவற்றின் ஆரங்கள் 2 : 1 என்ற விகிதத்தில் உள்ளன. அவற்றின் உயரங்களின் விகிதத்தைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "சம கனஅளவு → r₁²h₁ = r₂²h₂ → h₁/h₂ = (r₂/r₁)² = 1/4 → <mark class=\"key\">1 : 4</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>உயரம் ஆரத்தின் வர்க்கத்திற்கு எதிர்விகிதத்தில் மாறும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -198,7 +328,17 @@
       "9999"
      ],
      "answer": 2,
-     "explanation": "P³ + 3P² + 3P = (P + 1)³ − 1 = 10³ − 1 = <mark class=\"key\">999</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Spotting (a + 1)³ = a³ + 3a² + 3a + 1 saves the working.</li></ul></div>"
+     "explanation": "P³ + 3P² + 3P = (P + 1)³ − 1 = 10³ − 1 = <mark class=\"key\">999</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Spotting (a + 1)³ = a³ + 3a² + 3a + 1 saves the working.</li></ul></div>",
+     "ta": {
+      "text": "P = 9 எனில், P(P² + 3P + 3)-இன் மதிப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "P³ + 3P² + 3P = (P + 1)³ − 1 = 10³ − 1 = <mark class=\"key\">999</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>(a + 1)³ = a³ + 3a² + 3a + 1 என்பதைக் கண்டறிந்தால் கணக்கீடு மிச்சமாகும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -211,7 +351,17 @@
       "43"
      ],
      "answer": 2,
-     "explanation": "Total 100; below 30 = 65 → more than 30 = 100 − 65 = <mark class=\"key\">35</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Less than' tables are cumulative frequencies — subtract to find a group.</li></ul></div>"
+     "explanation": "Total 100; below 30 = 65 → more than 30 = 100 − 65 = <mark class=\"key\">35</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Less than' tables are cumulative frequencies — subtract to find a group.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு மாணவர் குழுவின் மதிப்பெண்கள் — 10-க்குக் குறைவு: 16, 20-க்குக் குறைவு: 38, 30-க்குக் குறைவு: 65, 40-க்குக் குறைவு: 84, 50-க்குக் குறைவு: 100. 30-க்கு மேல் மதிப்பெண் பெற்றவர்கள் எத்தனை பேர்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மொத்தம் 100; 30-க்குக் கீழ் = 65 → 30-க்கு மேல் = 100 − 65 = <mark class=\"key\">35</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>'குறைவு' அட்டவணைகள் குவிவு நிகழ்வெண்கள் — ஒரு பிரிவைக் காணக் கழிக்கவும்.</li></ul></div>"
+     }
     }
    ]
   },
@@ -229,7 +379,17 @@
       "Negative obligations of the State not to encroach on individual liberty"
      ],
      "answer": 3,
-     "explanation": "Most FRs restrain the State — they are <mark class=\"key\">negative obligations</mark> (the State shall not…). A few are positive (e.g., Art 21A).<div class=\"pts\"><b>📚 Also know</b><ul><li>FRs: Part III, Articles 12–35 · 'Magna Carta of India'.</li><li>DPSPs are positive directions to the State.</li></ul></div>"
+     "explanation": "Most FRs restrain the State — they are <mark class=\"key\">negative obligations</mark> (the State shall not…). A few are positive (e.g., Art 21A).<div class=\"pts\"><b>📚 Also know</b><ul><li>FRs: Part III, Articles 12–35 · 'Magna Carta of India'.</li><li>DPSPs are positive directions to the State.</li></ul></div>",
+     "ta": {
+      "text": "இந்திய அரசியலமைப்பின் அடிப்படை உரிமைகள் பொதுவாக",
+      "options": [
+       "நலன் வழங்க அரசின் நேர்மறைக் கடமைகள்",
+       "குடிமக்களிடையேயான பரஸ்பரக் கடப்பாடுகள்",
+       "விருப்பக் கொள்கை அறிவிப்புகளின் பட்டியல்",
+       "தனிமனித சுதந்திரத்தில் தலையிடாமல் இருக்க அரசுக்குள்ள எதிர்மறைக் கடப்பாடுகள்"
+      ],
+      "explanation": "பெரும்பாலான அடிப்படை உரிமைகள் அரசைக் கட்டுப்படுத்துகின்றன — அவை <mark class=\"key\">எதிர்மறைக் கடப்பாடுகள்</mark> (அரசு … செய்யக் கூடாது). சில நேர்மறையானவை (எ.கா., பிரிவு 21A).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அடிப்படை உரிமைகள்: பகுதி III, பிரிவுகள் 12–35 · 'இந்தியாவின் மகாசாசனம்'.</li><li>நெறிமுறையுறுத்தும் கொள்கைகள் அரசுக்கான நேர்மறை வழிகாட்டுதல்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -242,7 +402,17 @@
       "It indicates the source of the Constitution"
      ],
      "answer": 1,
-     "explanation": "The Preamble is <mark class=\"key\">not enforceable (non-justiciable)</mark> in a court, though it helps to interpret the Constitution.<div class=\"pts\"><b>📚 Also know</b><ul><li>The source of authority is 'We, the people of India'.</li><li>Amended once by the 42nd Amendment (1976).</li></ul></div>"
+     "explanation": "The Preamble is <mark class=\"key\">not enforceable (non-justiciable)</mark> in a court, though it helps to interpret the Constitution.<div class=\"pts\"><b>📚 Also know</b><ul><li>The source of authority is 'We, the people of India'.</li><li>Amended once by the 42nd Amendment (1976).</li></ul></div>",
+     "ta": {
+      "text": "முகவுரை பற்றிய கூற்றுகளில் சரியற்றது எது?",
+      "options": [
+       "முகவுரை 1976-இல் திருத்தப்பட்டது",
+       "இது நீதிமன்றத்தில் செயல்படுத்தக்கூடியது",
+       "இது அரசியலமைப்பின் நோக்கங்களைக் கொண்டுள்ளது",
+       "இது அரசியலமைப்பின் மூலத்தைக் குறிக்கிறது"
+      ],
+      "explanation": "முகவுரை அரசியலமைப்பை விளக்க உதவினாலும், <mark class=\"key\">நீதிமன்றத்தில் செயல்படுத்த இயலாதது</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அதிகாரத்தின் மூலம் 'இந்திய மக்களாகிய நாம்'.</li><li>42-ஆவது திருத்தத்தால் (1976) ஒருமுறை திருத்தப்பட்டது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -255,7 +425,17 @@
       "18 years"
      ],
      "answer": 3,
-     "explanation": "The UN Convention on the Rights of the Child (1989) defines a child as anyone below <mark class=\"key\">18 years</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>India ratified it in 1992 · Juvenile Justice Act, 2015 also uses 18 years.</li><li>Children's Day in India: 14 November · Universal Children's Day: 20 November.</li></ul></div>"
+     "explanation": "The UN Convention on the Rights of the Child (1989) defines a child as anyone below <mark class=\"key\">18 years</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>India ratified it in 1992 · Juvenile Justice Act, 2015 also uses 18 years.</li><li>Children's Day in India: 14 November · Universal Children's Day: 20 November.</li></ul></div>",
+     "ta": {
+      "text": "குழந்தை உரிமைகள் குறித்த ஐ.நா. உடன்படிக்கையின்படி, எந்த வயதுக்குட்பட்டவர் குழந்தை?",
+      "options": [
+       "12 ஆண்டுகள்",
+       "14 ஆண்டுகள்",
+       "15 ஆண்டுகள்",
+       "18 ஆண்டுகள்"
+      ],
+      "explanation": "குழந்தை உரிமைகள் குறித்த ஐ.நா. உடன்படிக்கை (1989) <mark class=\"key\">18 வயதுக்குட்பட்ட</mark> எவரையும் குழந்தை என வரையறுக்கிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இந்தியா 1992-இல் அதை ஏற்றது · இளஞ்சிறார் நீதிச் சட்டம், 2015-உம் 18 வயதையே பயன்படுத்துகிறது.</li><li>இந்தியாவில் குழந்தைகள் தினம்: நவம்பர் 14 · உலகக் குழந்தைகள் தினம்: நவம்பர் 20.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -268,7 +448,17 @@
       "8%"
      ],
      "answer": 2,
-     "explanation": "One condition is <mark class=\"key\">6%</mark> of valid votes in four or more States plus 4 Lok Sabha seats.<div class=\"pts\"><b>📚 Also know</b><ul><li>Other ways: 2% of Lok Sabha seats (11) from at least 3 States, or recognition as a State party in 4 States.</li><li>The Election Commission recognises parties under the Election Symbols Order, 1968.</li></ul></div>"
+     "explanation": "One condition is <mark class=\"key\">6%</mark> of valid votes in four or more States plus 4 Lok Sabha seats.<div class=\"pts\"><b>📚 Also know</b><ul><li>Other ways: 2% of Lok Sabha seats (11) from at least 3 States, or recognition as a State party in 4 States.</li><li>The Election Commission recognises parties under the Election Symbols Order, 1968.</li></ul></div>",
+     "ta": {
+      "text": "தேசியக் கட்சியாக அங்கீகரிக்கப்பட, ஒரு கட்சி கடந்த மக்களவை அல்லது சட்டமன்றத் தேர்தலில் நான்கு அல்லது அதற்கு மேற்பட்ட மாநிலங்களில் செல்லுபடியான வாக்குகளில் குறைந்தது எத்தனை சதவீதம் பெற வேண்டும் (குறைந்தது 4 மக்களவை இடங்களையும் வெல்ல வேண்டும்)?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஒரு நிபந்தனை: நான்கு அல்லது அதற்கு மேற்பட்ட மாநிலங்களில் செல்லுபடியான வாக்குகளில் <mark class=\"key\">6%</mark> மற்றும் 4 மக்களவை இடங்கள்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பிற வழிகள்: குறைந்தது 3 மாநிலங்களிலிருந்து மக்களவை இடங்களில் 2% (11), அல்லது 4 மாநிலங்களில் மாநிலக் கட்சி அங்கீகாரம்.</li><li>தேர்தல் சின்னங்கள் ஆணை, 1968-இன் கீழ் தேர்தல் ஆணையம் கட்சிகளை அங்கீகரிக்கிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -281,7 +471,17 @@
       "Right to property"
      ],
      "answer": 3,
-     "explanation": "The <mark class=\"key\">Right to property</mark> is no longer a Fundamental Right; the 44th Amendment (1978) made it a legal right under Article 300A.<div class=\"pts\"><b>📚 Also know</b><ul><li>Six Fundamental Rights now: equality, freedom, against exploitation, religion, cultural &amp; educational, constitutional remedies.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">Right to property</mark> is no longer a Fundamental Right; the 44th Amendment (1978) made it a legal right under Article 300A.<div class=\"pts\"><b>📚 Also know</b><ul><li>Six Fundamental Rights now: equality, freedom, against exploitation, religion, cultural &amp; educational, constitutional remedies.</li></ul></div>",
+     "ta": {
+      "text": "பொருந்தாததைக் கண்டறிக:",
+      "options": [
+       "சுதந்திர உரிமை",
+       "சமய உரிமை",
+       "அரசியலமைப்புத் தீர்வுகளுக்கான உரிமை",
+       "சொத்துரிமை"
+      ],
+      "explanation": "<mark class=\"key\">சொத்துரிமை</mark> இப்போது அடிப்படை உரிமை அல்ல; 44-ஆவது திருத்தம் (1978) அதைப் பிரிவு 300A-இன் கீழ் சட்ட உரிமையாக்கியது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தற்போதைய ஆறு அடிப்படை உரிமைகள்: சமத்துவம், சுதந்திரம், சுரண்டலுக்கு எதிரான உரிமை, சமயம், பண்பாடு &amp; கல்வி, அரசியலமைப்புத் தீர்வுகள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -294,7 +494,17 @@
       "All of the above"
      ],
      "answer": 2,
-     "explanation": "During a National Emergency (Article 352) the <mark class=\"key\">President</mark> can suspend the right to move courts for Fundamental Rights (Article 359). Article 19 is suspended automatically in war/external aggression (Article 358).<div class=\"pts\"><b>📚 Also know</b><ul><li>Articles 20 and 21 can never be suspended (44th Amendment).</li><li>National Emergency has been declared three times: 1962, 1971, 1975.</li></ul></div>"
+     "explanation": "During a National Emergency (Article 352) the <mark class=\"key\">President</mark> can suspend the right to move courts for Fundamental Rights (Article 359). Article 19 is suspended automatically in war/external aggression (Article 358).<div class=\"pts\"><b>📚 Also know</b><ul><li>Articles 20 and 21 can never be suspended (44th Amendment).</li><li>National Emergency has been declared three times: 1962, 1971, 1975.</li></ul></div>",
+     "ta": {
+      "text": "அடிப்படை உரிமைகளை எவ்வாறு நிறுத்தி வைக்கலாம்?",
+      "options": [
+       "உச்ச நீதிமன்றம் விரும்பினால்",
+       "பிரதமர் ஆணையிட்டால்",
+       "தேசிய அவசரநிலையின்போது குடியரசுத் தலைவர் ஆணையிட்டால்",
+       "மேற்கூறிய அனைத்தும்"
+      ],
+      "explanation": "தேசிய அவசரநிலையின்போது (பிரிவு 352) அடிப்படை உரிமைகளுக்காக நீதிமன்றத்தை அணுகும் உரிமையைக் <mark class=\"key\">குடியரசுத் தலைவர்</mark> நிறுத்தி வைக்கலாம் (பிரிவு 359). போர்/வெளிநாட்டு ஆக்கிரமிப்பின்போது பிரிவு 19 தானாகவே நிறுத்தி வைக்கப்படும் (பிரிவு 358).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பிரிவுகள் 20, 21-ஐ ஒருபோதும் நிறுத்தி வைக்க முடியாது (44-ஆவது திருத்தம்).</li><li>தேசிய அவசரநிலை மூன்று முறை அறிவிக்கப்பட்டுள்ளது: 1962, 1971, 1975.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -307,7 +517,17 @@
       "(I), (IV) and (III)"
      ],
      "answer": 2,
-     "explanation": "The Rajamannar Committee was set up in 1969 (by C.N. Annadurai's government), not 1983. So <mark class=\"key\">(II), (III) and (IV)</mark> are correct.<div class=\"pts\"><b>📚 Also know</b><ul><li>1983 was the Sarkaria Commission (set up by the Centre).</li><li>Punchhi Commission (2007) also studied Centre–State relations.</li><li>Lists: Union (now 98 entries), State (59), Concurrent (52).</li></ul></div>"
+     "explanation": "The Rajamannar Committee was set up in 1969 (by C.N. Annadurai's government), not 1983. So <mark class=\"key\">(II), (III) and (IV)</mark> are correct.<div class=\"pts\"><b>📚 Also know</b><ul><li>1983 was the Sarkaria Commission (set up by the Centre).</li><li>Punchhi Commission (2007) also studied Centre–State relations.</li><li>Lists: Union (now 98 entries), State (59), Concurrent (52).</li></ul></div>",
+     "ta": {
+      "text": "சரியான கூற்றுகளைத் தேர்ந்தெடுக்க:<br>(I) மத்திய–மாநில உறவுகள் குறித்த ராஜமன்னார் குழு 1983-இல் தமிழ்நாடு அரசால் அமைக்கப்பட்டது.<br>(II) மத்திய–மாநில அதிகாரப் பகிர்வுக்காக 7-ஆவது அட்டவணையில் மூன்று பட்டியல்கள் உள்ளன.<br>(III) மத்திய–மாநில உறவுகள் அதிகாரப் பகிர்வைச் சுற்றியே அமைகின்றன.<br>(IV) ஒன்றியத்திற்கும் மாநிலங்களுக்கும் இடையே அதிகாரங்கள் நிலப்பரப்பு அடிப்படையிலும் துறை அடிப்படையிலும் பகிரப்பட்டுள்ளன.",
+      "options": [
+       "(I), (II) மற்றும் (III)",
+       "(I), (III) மற்றும் (IV)",
+       "(II), (III) மற்றும் (IV)",
+       "(I), (IV) மற்றும் (III)"
+      ],
+      "explanation": "ராஜமன்னார் குழு 1969-இல் (சி.என். அண்ணாதுரை அரசால்) அமைக்கப்பட்டது; 1983-இல் அல்ல. எனவே <mark class=\"key\">(II), (III) மற்றும் (IV)</mark> சரி.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1983-இல் அமைந்தது சர்க்காரியா ஆணையம் (மத்திய அரசால்).</li><li>பூஞ்சி ஆணையமும் (2007) மத்திய–மாநில உறவுகளை ஆய்வு செய்தது.</li><li>பட்டியல்கள்: ஒன்றியம் (தற்போது 98 இனங்கள்), மாநிலம் (59), பொது (52).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -320,7 +540,17 @@
       "UNDP"
      ],
      "answer": 1,
-     "explanation": "This definition is from the <mark class=\"key\">United Nations</mark>. The Universal Declaration of Human Rights was adopted on 10 December 1948 (Human Rights Day).<div class=\"pts\"><b>📚 Also know</b><ul><li>In India: Protection of Human Rights Act, 1993 → National Human Rights Commission (first chairman: Justice Ranganath Misra).</li><li>Tamil Nadu State Human Rights Commission was set up in 1997.</li></ul></div>"
+     "explanation": "This definition is from the <mark class=\"key\">United Nations</mark>. The Universal Declaration of Human Rights was adopted on 10 December 1948 (Human Rights Day).<div class=\"pts\"><b>📚 Also know</b><ul><li>In India: Protection of Human Rights Act, 1993 → National Human Rights Commission (first chairman: Justice Ranganath Misra).</li><li>Tamil Nadu State Human Rights Commission was set up in 1997.</li></ul></div>",
+     "ta": {
+      "text": "'இனம், பாலினம், தேசியம், இனக்குழு, மொழி, சமயம் அல்லது வேறு எந்த நிலையையும் பொருட்படுத்தாமல் அனைத்து மனிதர்களுக்கும் இயல்பாக உள்ள உரிமைகள்' என மனித உரிமைகளை வரையறுப்பது எது?",
+      "options": [
+       "உலக சுகாதார நிறுவனம்",
+       "ஐக்கிய நாடுகள் சபை",
+       "யுனெஸ்கோ",
+       "UNDP"
+      ],
+      "explanation": "இந்த வரையறை <mark class=\"key\">ஐக்கிய நாடுகள் சபையுடையது</mark>. உலகளாவிய மனித உரிமைகள் பிரகடனம் 10 டிசம்பர் 1948 அன்று ஏற்கப்பட்டது (மனித உரிமைகள் தினம்).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இந்தியாவில்: மனித உரிமைகள் பாதுகாப்புச் சட்டம், 1993 → தேசிய மனித உரிமைகள் ஆணையம் (முதல் தலைவர்: நீதிபதி ரங்கநாத் மிஸ்ரா).</li><li>தமிழ்நாடு மாநில மனித உரிமைகள் ஆணையம் 1997-இல் அமைக்கப்பட்டது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -333,7 +563,17 @@
       "Both [A] and [R] are true but [R] is not the correct explanation of [A]"
      ],
      "answer": 0,
-     "explanation": "The Assembly controls the Council of Ministers and makes laws, so it is the centre of power, but appointments are made by the executive (Governor / government), not the Assembly. <mark class=\"key\">[A] true, [R] false</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Council of Ministers is collectively responsible to the Assembly (Article 164).</li><li>Tamil Nadu Assembly: 234 elected members.</li></ul></div>"
+     "explanation": "The Assembly controls the Council of Ministers and makes laws, so it is the centre of power, but appointments are made by the executive (Governor / government), not the Assembly. <mark class=\"key\">[A] true, [R] false</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Council of Ministers is collectively responsible to the Assembly (Article 164).</li><li>Tamil Nadu Assembly: 234 elected members.</li></ul></div>",
+     "ta": {
+      "text": "கூற்று [A]: மாநிலத்தின் உண்மையான அதிகார மையம் சட்டமன்றமே.<br>காரணம் [R]: துறைத் தலைவர்களின் முக்கிய நியமனங்களை அது செய்கிறது.",
+      "options": [
+       "[A] சரி, [R] தவறு",
+       "[A], [R] இரண்டும் சரி; [R] என்பது [A]-க்குச் சரியான விளக்கம்",
+       "[A] தவறு, [R] சரி",
+       "[A], [R] இரண்டும் சரி; [R] என்பது [A]-க்குச் சரியான விளக்கம் அல்ல"
+      ],
+      "explanation": "சட்டமன்றம் அமைச்சரவையைக் கட்டுப்படுத்திச் சட்டங்களை இயற்றுவதால் அதிகார மையமாக உள்ளது; ஆனால் நியமனங்களைச் செய்வது நிர்வாகத் துறை (ஆளுநர் / அரசு), சட்டமன்றம் அல்ல. <mark class=\"key\">[A] சரி, [R] தவறு</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அமைச்சரவை சட்டமன்றத்திற்குக் கூட்டுப் பொறுப்புடையது (பிரிவு 164).</li><li>தமிழ்நாடு சட்டமன்றம்: 234 தேர்ந்தெடுக்கப்பட்ட உறுப்பினர்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -346,7 +586,17 @@
       "Appellate jurisdiction"
      ],
      "answer": 1,
-     "explanation": "Disputes between the Centre and States or between States go directly to the Supreme Court under its <mark class=\"key\">original jurisdiction</mark> (Article 131).<div class=\"pts\"><b>📚 Also know</b><ul><li>Advisory jurisdiction: Article 143 (President seeks advice) · appellate: Articles 132–136.</li><li>Inter-State river water disputes are excluded (Article 262) — tribunals decide them.</li></ul></div>"
+     "explanation": "Disputes between the Centre and States or between States go directly to the Supreme Court under its <mark class=\"key\">original jurisdiction</mark> (Article 131).<div class=\"pts\"><b>📚 Also know</b><ul><li>Advisory jurisdiction: Article 143 (President seeks advice) · appellate: Articles 132–136.</li><li>Inter-State river water disputes are excluded (Article 262) — tribunals decide them.</li></ul></div>",
+     "ta": {
+      "text": "இந்தியாவின் இரு மாநிலங்களுக்கு இடையேயான பிரச்சினை உச்ச நீதிமன்றத்தின் எந்த அதிகார வரம்பின் கீழ் வருகிறது?",
+      "options": [
+       "நீதிப் புனராய்வு",
+       "முதன்மை அதிகார வரம்பு",
+       "ஆலோசனை அதிகார வரம்பு",
+       "மேல்முறையீட்டு அதிகார வரம்பு"
+      ],
+      "explanation": "மத்திய அரசுக்கும் மாநிலங்களுக்கும் இடையே அல்லது மாநிலங்களுக்கு இடையேயான பிரச்சினைகள் உச்ச நீதிமன்றத்தின் <mark class=\"key\">முதன்மை அதிகார வரம்பின்</mark> கீழ் நேரடியாக வருகின்றன (பிரிவு 131).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஆலோசனை அதிகார வரம்பு: பிரிவு 143 (குடியரசுத் தலைவர் ஆலோசனை கேட்பது) · மேல்முறையீடு: பிரிவுகள் 132–136.</li><li>மாநிலங்களுக்கு இடையேயான நதிநீர்ப் பிரச்சினைகள் விலக்கப்பட்டுள்ளன (பிரிவு 262) — தீர்ப்பாயங்கள் தீர்மானிக்கின்றன.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -359,7 +609,17 @@
       "Saka calendar"
      ],
      "answer": 3,
-     "explanation": "The <mark class=\"key\">Saka calendar</mark> was adopted on 22 March 1957 along with the Gregorian calendar; its first month is Chaitra.<div class=\"pts\"><b>📚 Also know</b><ul><li>Other national symbols: anthem Jana Gana Mana (24 Jan 1950), song Vande Mataram, emblem from Sarnath lion capital.</li><li>Saka era began in 78 CE (linked with Kanishka).</li></ul></div>"
+     "explanation": "The <mark class=\"key\">Saka calendar</mark> was adopted on 22 March 1957 along with the Gregorian calendar; its first month is Chaitra.<div class=\"pts\"><b>📚 Also know</b><ul><li>Other national symbols: anthem Jana Gana Mana (24 Jan 1950), song Vande Mataram, emblem from Sarnath lion capital.</li><li>Saka era began in 78 CE (linked with Kanishka).</li></ul></div>",
+     "ta": {
+      "text": "இந்தியாவின் தேசிய நாட்காட்டி",
+      "options": [
+       "கிரிகோரியன் நாட்காட்டி",
+       "விக்ரம சம்வத் நாட்காட்டி",
+       "இந்து நாட்காட்டி",
+       "சக நாட்காட்டி"
+      ],
+      "explanation": "<mark class=\"key\">சக நாட்காட்டி</mark> 22 மார்ச் 1957 அன்று கிரிகோரியன் நாட்காட்டியுடன் சேர்த்து ஏற்கப்பட்டது; அதன் முதல் மாதம் சைத்ரம்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பிற தேசியச் சின்னங்கள்: நாட்டுப்பண் ஜன கண மன (24 ஜனவரி 1950), நாட்டுப்பாடல் வந்தே மாதரம், சாரநாத் சிங்கத் தூணிலிருந்து தேசியச் சின்னம்.</li><li>சக சகாப்தம் கி.பி. 78-இல் தொடங்கியது (கனிஷ்கருடன் தொடர்புடையது).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -372,7 +632,17 @@
       "(2), (3) and (4)"
      ],
      "answer": 2,
-     "explanation": "CPI(M)'s symbol is hammer, sickle and star; CPI's is ears of corn and sickle (swapped here). JD(U)'s symbol is an arrow. Only the Samajwadi Party (bicycle) is right. So <mark class=\"key\">(1), (2) and (4)</mark> are wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>DMK — rising sun · AIADMK — two leaves · BJP — lotus · INC — hand.</li><li>The Election Commission allots symbols under the Election Symbols Order, 1968.</li></ul></div>"
+     "explanation": "CPI(M)'s symbol is hammer, sickle and star; CPI's is ears of corn and sickle (swapped here). JD(U)'s symbol is an arrow. Only the Samajwadi Party (bicycle) is right. So <mark class=\"key\">(1), (2) and (4)</mark> are wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>DMK — rising sun · AIADMK — two leaves · BJP — lotus · INC — hand.</li><li>The Election Commission allots symbols under the Election Symbols Order, 1968.</li></ul></div>",
+     "ta": {
+      "text": "தவறாகப் பொருத்தப்பட்ட கட்சிச் சின்னங்களைக் கண்டறிக:<br>(1) மார்க்சிஸ்ட் கம்யூனிஸ்ட் கட்சி — நெற்கதிரும் அரிவாளும்<br>(2) இந்தியக் கம்யூனிஸ்ட் கட்சி — சுத்தி, அரிவாள், நட்சத்திரம்<br>(3) சமாஜ்வாதி கட்சி — மிதிவண்டி<br>(4) ஐக்கிய ஜனதா தளம் — அடிகுழாய்",
+      "options": [
+       "(1) மற்றும் (2)",
+       "(2) மற்றும் (3)",
+       "(1), (2) மற்றும் (4)",
+       "(2), (3) மற்றும் (4)"
+      ],
+      "explanation": "மார்க்சிஸ்ட் கம்யூனிஸ்ட் கட்சியின் சின்னம் சுத்தி, அரிவாள், நட்சத்திரம்; இந்தியக் கம்யூனிஸ்ட் கட்சியின் சின்னம் நெற்கதிரும் அரிவாளும் (இங்கு இடம் மாறியுள்ளன). ஐக்கிய ஜனதா தளத்தின் சின்னம் அம்பு. சமாஜ்வாதி கட்சி (மிதிவண்டி) மட்டுமே சரி. எனவே <mark class=\"key\">(1), (2) மற்றும் (4)</mark> தவறு.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>திமுக — உதயசூரியன் · அதிமுக — இரட்டை இலை · பாஜக — தாமரை · காங்கிரஸ் — கை.</li><li>தேர்தல் சின்னங்கள் ஆணை, 1968-இன் கீழ் தேர்தல் ஆணையம் சின்னங்களை ஒதுக்குகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -385,7 +655,17 @@
       "Greek"
      ],
      "answer": 1,
-     "explanation": "'Saeculum' is a <mark class=\"key\">Latin</mark> word meaning 'this age / worldly'. Secularism means the State keeps religion separate and treats all religions equally.<div class=\"pts\"><b>📚 Also know</b><ul><li>'Secular' was added to the Preamble by the 42nd Amendment (1976).</li><li>Articles 25–28 give freedom of religion.</li></ul></div>"
+     "explanation": "'Saeculum' is a <mark class=\"key\">Latin</mark> word meaning 'this age / worldly'. Secularism means the State keeps religion separate and treats all religions equally.<div class=\"pts\"><b>📚 Also know</b><ul><li>'Secular' was added to the Preamble by the 42nd Amendment (1976).</li><li>Articles 25–28 give freedom of religion.</li></ul></div>",
+     "ta": {
+      "text": "'சமயச்சார்பின்மை' (secularism) என்ற சொல் 'saeculum' என்ற ______ சொல்லிலிருந்து பெறப்பட்டது.",
+      "options": [
+       "தமிழ்",
+       "இலத்தீன்",
+       "ஆங்கிலம்",
+       "கிரேக்கம்"
+      ],
+      "explanation": "'Saeculum' என்பது 'இந்தக் காலம் / உலகியல்' எனப் பொருள்படும் <mark class=\"key\">இலத்தீன்</mark> சொல். சமயச்சார்பின்மை என்றால் அரசு சமயத்தைத் தனியே வைத்து எல்லாச் சமயங்களையும் சமமாக நடத்துவது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>'மதச்சார்பற்ற' என்ற சொல் 42-ஆவது திருத்தத்தால் (1976) முகவுரையில் சேர்க்கப்பட்டது.</li><li>பிரிவுகள் 25–28 சமய சுதந்திரத்தை வழங்குகின்றன.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -398,7 +678,17 @@
       "Both [A] and [R] are true but [R] is not the correct explanation of [A]"
      ],
      "answer": 1,
-     "explanation": "The Preamble introduces the Constitution and declares the nature of the Indian State, so <mark class=\"key\">both are true and [R] explains [A]</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Objectives in the Preamble: Justice, Liberty, Equality, Fraternity.</li><li>'We, the people of India' — the source of authority is the people.</li></ul></div>"
+     "explanation": "The Preamble introduces the Constitution and declares the nature of the Indian State, so <mark class=\"key\">both are true and [R] explains [A]</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Objectives in the Preamble: Justice, Liberty, Equality, Fraternity.</li><li>'We, the people of India' — the source of authority is the people.</li></ul></div>",
+     "ta": {
+      "text": "கூற்று [A]: முகவுரை அரசியலமைப்பின் முன்னுரை (அறிமுகம்).<br>காரணம் [R]: அதன்படி இந்தியா ஓர் இறையாண்மை கொண்ட, சமதர்ம, மதச்சார்பற்ற, மக்களாட்சிக் குடியரசு.",
+      "options": [
+       "[A] சரி, [R] தவறு",
+       "[A], [R] இரண்டும் சரி; [R] என்பது [A]-க்குச் சரியான விளக்கம்",
+       "[A] தவறு, [R] சரி",
+       "[A], [R] இரண்டும் சரி; [R] என்பது [A]-க்குச் சரியான விளக்கம் அல்ல"
+      ],
+      "explanation": "முகவுரை அரசியலமைப்பை அறிமுகப்படுத்தி இந்திய அரசின் தன்மையை அறிவிக்கிறது; எனவே <mark class=\"key\">இரண்டும் சரி; [R], [A]-ஐ விளக்குகிறது</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முகவுரையின் நோக்கங்கள்: நீதி, சுதந்திரம், சமத்துவம், சகோதரத்துவம்.</li><li>'இந்திய மக்களாகிய நாம்' — அதிகாரத்தின் மூலம் மக்களே.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -411,7 +701,17 @@
       "Part IV-A"
      ],
      "answer": 3,
-     "explanation": "Fundamental Duties are in <mark class=\"key\">Part IV-A</mark> (Article 51A), added by the 42nd Amendment (1976) on the Swaran Singh Committee's advice.<div class=\"pts\"><b>📚 Also know</b><ul><li>There were 10 duties; the 11th (education of children 6–14, by parents) came with the 86th Amendment (2002).</li><li>The idea was borrowed from the USSR.</li></ul></div>"
+     "explanation": "Fundamental Duties are in <mark class=\"key\">Part IV-A</mark> (Article 51A), added by the 42nd Amendment (1976) on the Swaran Singh Committee's advice.<div class=\"pts\"><b>📚 Also know</b><ul><li>There were 10 duties; the 11th (education of children 6–14, by parents) came with the 86th Amendment (2002).</li><li>The idea was borrowed from the USSR.</li></ul></div>",
+     "ta": {
+      "text": "அடிப்படைக் கடமைகள் அரசியலமைப்பின் எந்தப் பகுதியில் தரப்பட்டுள்ளன?",
+      "options": [
+       "பகுதி II",
+       "பகுதி III",
+       "பகுதி IV",
+       "பகுதி IV-A"
+      ],
+      "explanation": "அடிப்படைக் கடமைகள் <mark class=\"key\">பகுதி IV-A</mark>-இல் (பிரிவு 51A) உள்ளன; ஸ்வரண் சிங் குழுவின் ஆலோசனைப்படி 42-ஆவது திருத்தத்தால் (1976) சேர்க்கப்பட்டன.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தொடக்கத்தில் 10 கடமைகள்; 11-ஆவது (6–14 வயதுக் குழந்தைகளுக்குப் பெற்றோர் கல்வி வழங்குதல்) 86-ஆவது திருத்தத்துடன் (2002) வந்தது.</li><li>இக்கருத்து சோவியத் ஒன்றியத்திலிருந்து பெறப்பட்டது.</li></ul></div>"
+     }
     }
    ]
   }

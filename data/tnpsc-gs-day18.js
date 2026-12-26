@@ -29,7 +29,17 @@
       "2ⁿ − 2"
      ],
      "answer": 3,
-     "explanation": "Total subsets = 2ⁿ. Remove the empty set and S itself → <mark class=\"key\">2ⁿ − 2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Proper subsets (including ∅) = 2ⁿ − 1.</li></ul></div>"
+     "explanation": "Total subsets = 2ⁿ. Remove the empty set and S itself → <mark class=\"key\">2ⁿ − 2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Proper subsets (including ∅) = 2ⁿ − 1.</li></ul></div>",
+     "ta": {
+      "text": "S என்ற கணத்தில் n உறுப்புகள் இருந்தால், S-இன் வெற்றற்ற தகு உட்கணங்களின் எண்ணிக்கை",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மொத்த உட்கணங்கள் = 2ⁿ. வெற்றுக் கணத்தையும் S-ஐயும் நீக்க → <mark class=\"key\">2ⁿ − 2</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தகு உட்கணங்கள் (∅ உட்பட) = 2ⁿ − 1.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "6⅔%"
      ],
      "answer": 2,
-     "explanation": "In the 4th year ₹800 earns ₹40 → 40/800 × 100 = <mark class=\"key\">5%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Under CI, each year's interest is earned on the previous year's amount.</li></ul></div>"
+     "explanation": "In the 4th year ₹800 earns ₹40 → 40/800 × 100 = <mark class=\"key\">5%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Under CI, each year's interest is earned on the previous year's amount.</li></ul></div>",
+     "ta": {
+      "text": "கூட்டுவட்டியில் ஒரு தொகை 3 ஆண்டுகளில் ₹800 ஆகவும், 4 ஆண்டுகளில் ₹840 ஆகவும் ஆகிறது. ஆண்டு வட்டி வீதம்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "4-ஆவது ஆண்டில் ₹800-க்கு ₹40 வட்டி → 40/800 × 100 = <mark class=\"key\">5%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கூட்டுவட்டியில் ஒவ்வோர் ஆண்டு வட்டியும் முந்தைய ஆண்டுத் தொகையின் மீது கணக்கிடப்படும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "180 days"
      ],
      "answer": 2,
-     "explanation": "A = 1/30 − 1/40 = (4 − 3)/120 = 1/120 → <mark class=\"key\">120 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Units: work = 120; A+B 4/day, B 3/day → A 1/day.</li></ul></div>"
+     "explanation": "A = 1/30 − 1/40 = (4 − 3)/120 = 1/120 → <mark class=\"key\">120 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Units: work = 120; A+B 4/day, B 3/day → A 1/day.</li></ul></div>",
+     "ta": {
+      "text": "A, B இருவரும் சேர்ந்து ஒரு வேலையை 30 நாட்களில் செய்வர். B தனியாக அதை 40 நாட்களில் செய்வார். A தனியாக அதைச் செய்ய எடுக்கும் நாட்கள்",
+      "options": [
+       "100 நாட்கள்",
+       "140 நாட்கள்",
+       "120 நாட்கள்",
+       "180 நாட்கள்"
+      ],
+      "explanation": "A = 1/30 − 1/40 = (4 − 3)/120 = 1/120 → <mark class=\"key\">120 நாட்கள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அலகுகள்: வேலை = 120; A+B நாளுக்கு 4, B நாளுக்கு 3 → A நாளுக்கு 1.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "None of these"
      ],
      "answer": 2,
-     "explanation": "The mode is located from the tallest bar of a <mark class=\"key\">histogram</mark> (by drawing crossing lines).<div class=\"pts\"><b>📚 Also know</b><ul><li>Median is found graphically from ogives (where the two ogives cross).</li></ul></div>"
+     "explanation": "The mode is located from the tallest bar of a <mark class=\"key\">histogram</mark> (by drawing crossing lines).<div class=\"pts\"><b>📚 Also know</b><ul><li>Median is found graphically from ogives (where the two ogives cross).</li></ul></div>",
+     "ta": {
+      "text": "முகட்டை வரைபட முறையில் எதிலிருந்து காணலாம்?",
+      "options": [
+       "ஓஜைவ் (குவிவு வளைவரை)",
+       "நிகழ்வெண் பலகோணம்",
+       "செவ்வகப் படம் (Histogram)",
+       "இவற்றில் எதுவுமில்லை"
+      ],
+      "explanation": "<mark class=\"key\">செவ்வகப் படத்தின்</mark> மிக உயரமான செவ்வகத்திலிருந்து (குறுக்குக் கோடுகள் வரைந்து) முகடு கண்டறியப்படுகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இடைநிலை ஓஜைவ்களிலிருந்து (இரு ஓஜைவ்கள் வெட்டும் புள்ளி) வரைபட முறையில் காணப்படுகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "30 years"
      ],
      "answer": 0,
-     "explanation": "Let the ages be 3k and 4k: (3k + 12)/(4k + 12) = 5/6 → 6(3k + 12) = 5(4k + 12) → k = 6.<br>Arun = 3 × 6 = <mark class=\"key\">18 years</mark><br><span class=\"tip\">💡 Tip: Check — 18 and 24 now; after 12 years 30 and 36, which is 5 : 6 ✓</span><div class=\"pts\"><b>📚 Also know</b><ul><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li><li>If a : b = c : d, then ad = bc (product of extremes = product of means).</li></ul></div>"
+     "explanation": "Let the ages be 3k and 4k: (3k + 12)/(4k + 12) = 5/6 → 6(3k + 12) = 5(4k + 12) → k = 6.<br>Arun = 3 × 6 = <mark class=\"key\">18 years</mark><br><span class=\"tip\">💡 Tip: Check — 18 and 24 now; after 12 years 30 and 36, which is 5 : 6 ✓</span><div class=\"pts\"><b>📚 Also know</b><ul><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li><li>If a : b = c : d, then ad = bc (product of extremes = product of means).</li></ul></div>",
+     "ta": {
+      "text": "அருண், பாலா ஆகியோரின் தற்போதைய வயதுகள் 3 : 4 என்ற விகிதத்தில் உள்ளன. 12 ஆண்டுகளுக்குப் பின் இவ்விகிதம் 5 : 6 ஆக இருக்கும். அருணின் தற்போதைய வயது என்ன?",
+      "options": [
+       "18 ஆண்டுகள்",
+       "16 ஆண்டுகள்",
+       "24 ஆண்டுகள்",
+       "30 ஆண்டுகள்"
+      ],
+      "explanation": "வயதுகள் 3k, 4k என்க: (3k + 12)/(4k + 12) = 5/6 → 6(3k + 12) = 5(4k + 12) → k = 6.<br>அருண் = 3 × 6 = <mark class=\"key\">18 ஆண்டுகள்</mark><br><span class=\"tip\">💡 குறிப்பு: சரிபார்ப்பு — இப்போது 18, 24; 12 ஆண்டுகளுக்குப் பின் 30, 36 — இது 5 : 6 ✓</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>N-ஐ p : q : r என்ற விகிதத்தில் பிரிக்க, ஒவ்வொரு பங்கும் = N × பங்கு ÷ (p + q + r).</li><li>a : b = c : d எனில், ad = bc (கடைசி உறுப்புகளின் பெருக்கற்பலன் = நடு உறுப்புகளின் பெருக்கற்பலன்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "49%"
      ],
      "answer": 0,
-     "explanation": "Net = 25 + 20 + (25 × 20)/100 = <mark class=\"key\">50%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li></ul></div>"
+     "explanation": "Net = 25 + 20 + (25 × 20)/100 = <mark class=\"key\">50%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li></ul></div>",
+     "ta": {
+      "text": "ஓர் அலுவலரின் சம்பளம் முதல் ஆண்டில் 25%-உம் இரண்டாம் ஆண்டில் 20%-உம் உயர்கிறது. இரண்டு ஆண்டுகளில் மொத்த உயர்வு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "நிகர மாற்றம் = 25 + 20 + (25 × 20)/100 = <mark class=\"key\">50%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இலாப%, நட்ட% எப்போதும் அடக்கவிலையின் மீது; தள்ளுபடி எப்போதும் குறித்த விலையின் மீது.</li><li>விலை r% உயர்ந்தால் → செலவு மாறாமல் இருக்கப் பயன்பாட்டை r/(100 + r) × 100% குறைக்கவும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "33⅓%"
      ],
      "answer": 3,
-     "explanation": "Reduction = r/(100 + r) × 100 = 50/150 × 100 = <mark class=\"key\">33⅓%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li></ul></div>"
+     "explanation": "Reduction = r/(100 + r) × 100 = 50/150 × 100 = <mark class=\"key\">33⅓%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li></ul></div>",
+     "ta": {
+      "text": "சமையல் எண்ணெயின் விலை 50% உயர்கிறது. செலவு மாறாமல் இருக்க ஒரு குடும்பம் அதன் பயன்பாட்டை எத்தனை சதவீதம் குறைக்க வேண்டும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "குறைப்பு = r/(100 + r) × 100 = 50/150 × 100 = <mark class=\"key\">33⅓%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>y-இன் x% = x-இன் y% (எ.கா. 50-இன் 8% = 8-இன் 50% = 4).</li><li>அடுத்தடுத்த a%, b% மாற்றங்கள் → நிகர மாற்றம் = a + b + ab/100 (குறைவுக்கு − பயன்படுத்துக).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "7,20,000"
      ],
      "answer": 2,
-     "explanation": "Wall = 144 m³ = 14,40,00,000 cm³; one brick = 2000 cm³ → <mark class=\"key\">72,000 bricks</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Cube: V = a³, TSA = 6a² · cuboid: V = lbh, TSA = 2(lb + bh + hl).</li><li>Cylinder: V = πr²h, CSA = 2πrh · cone: V = ⅓πr²h, CSA = πrl.</li></ul></div>"
+     "explanation": "Wall = 144 m³ = 14,40,00,000 cm³; one brick = 2000 cm³ → <mark class=\"key\">72,000 bricks</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Cube: V = a³, TSA = 6a² · cuboid: V = lbh, TSA = 2(lb + bh + hl).</li><li>Cylinder: V = πr²h, CSA = 2πrh · cone: V = ⅓πr²h, CSA = πrl.</li></ul></div>",
+     "ta": {
+      "text": "8 மீ. × 6 மீ. × 3 மீ. அளவுள்ள சுவர் கட்ட 20 செ.மீ. × 10 செ.மீ. × 10 செ.மீ. அளவுள்ள எத்தனை செங்கற்கள் தேவை (சாந்தைப் புறக்கணிக்க)?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "சுவர் = 144 m³ = 14,40,00,000 cm³; ஒரு செங்கல் = 2000 cm³ → <mark class=\"key\">72,000 செங்கற்கள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கனசதுரம்: V = a³, மொ.பு.ப. = 6a² · கனச்செவ்வகம்: V = lbh, மொ.பு.ப. = 2(lb + bh + hl).</li><li>உருளை: V = πr²h, வளைபரப்பு = 2πrh · கூம்பு: V = ⅓πr²h, வளைபரப்பு = πrl.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "108"
      ],
      "answer": 3,
-     "explanation": "Every item × 6 → average × 6 = <mark class=\"key\">108</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>If every item increases by k, the average increases by k.</li><li>Average of first n natural numbers = (n + 1)/2.</li></ul></div>"
+     "explanation": "Every item × 6 → average × 6 = <mark class=\"key\">108</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>If every item increases by k, the average increases by k.</li><li>Average of first n natural numbers = (n + 1)/2.</li></ul></div>",
+     "ta": {
+      "text": "7 எண்களின் சராசரி 18. ஒவ்வொரு எண்ணையும் 6-ஆல் பெருக்கினால், புதிய சராசரி என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஒவ்வொரு உறுப்பும் × 6 → சராசரி × 6 = <mark class=\"key\">108</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஒவ்வொரு உறுப்பும் k கூடினால், சராசரியும் k கூடும்.</li><li>முதல் n இயல் எண்களின் சராசரி = (n + 1)/2.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "8 years"
      ],
      "answer": 1,
-     "explanation": "SI = ₹4,800 → T = 100 × SI/(PR) = 100 × 4,800/(12,000 × 10) = <mark class=\"key\">4 years</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For SI the interest is the same every year; for CI it grows every year.</li><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li></ul></div>"
+     "explanation": "SI = ₹4,800 → T = 100 × SI/(PR) = 100 × 4,800/(12,000 × 10) = <mark class=\"key\">4 years</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For SI the interest is the same every year; for CI it grows every year.</li><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு 10% தனிவட்டியில் ₹12,000 எத்தனை ஆண்டுகளில் ₹16,800 ஆகும்?",
+      "options": [
+       "6 ஆண்டுகள்",
+       "4 ஆண்டுகள்",
+       "5 ஆண்டுகள்",
+       "8 ஆண்டுகள்"
+      ],
+      "explanation": "தனிவட்டி = ₹4,800 → T = 100 × தனிவட்டி/(PR) = 100 × 4,800/(12,000 × 10) = <mark class=\"key\">4 ஆண்டுகள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனிவட்டியில் ஒவ்வோர் ஆண்டும் வட்டி ஒன்றே; கூட்டுவட்டியில் அது ஒவ்வோர் ஆண்டும் கூடும்.</li><li>தனிவட்டியில் T ஆண்டுகளில் ஒரு தொகை n மடங்கானால் → R = 100(n − 1)/T.</li></ul></div>"
+     }
     }
    ]
   },
@@ -164,7 +264,17 @@
       "Saturday"
      ],
      "answer": 2,
-     "explanation": "75 ÷ 7 leaves 5 (odd days) → Saturday + 5 = <mark class=\"key\">Thursday</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Leap year: divisible by 4; century years must be divisible by 400.</li><li>Clock angle = |30H − 5.5M| · the hands coincide 11 times in 12 hours.</li></ul></div>"
+     "explanation": "75 ÷ 7 leaves 5 (odd days) → Saturday + 5 = <mark class=\"key\">Thursday</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Leap year: divisible by 4; century years must be divisible by 400.</li><li>Clock angle = |30H − 5.5M| · the hands coincide 11 times in 12 hours.</li></ul></div>",
+     "ta": {
+      "text": "இன்று சனிக்கிழமை எனில், 75 நாட்களுக்குப் பின் என்ன கிழமை?",
+      "options": [
+       "புதன்கிழமை",
+       "வெள்ளிக்கிழமை",
+       "வியாழக்கிழமை",
+       "சனிக்கிழமை"
+      ],
+      "explanation": "75 ÷ 7 மீதி 5 (மிகை நாட்கள்) → சனி + 5 = <mark class=\"key\">வியாழக்கிழமை</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>லீப் ஆண்டு: 4-ஆல் வகுபடும்; நூற்றாண்டு ஆண்டுகள் 400-ஆல் வகுபட வேண்டும்.</li><li>கடிகாரக் கோணம் = |30H − 5.5M| · 12 மணி நேரத்தில் முட்கள் 11 முறை ஒன்றிணையும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -177,7 +287,17 @@
       "8"
      ],
      "answer": 1,
-     "explanation": "Rule: a + b means a × b + b. Check: 48, 18 ✓ → 6 + 2 = <mark class=\"key\">14</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Try common rules: a × b ± a, a² + b², a × b + (a + b), (a + b) × (a − b).</li><li>The rule must work for EVERY given example before you use it.</li></ul></div>"
+     "explanation": "Rule: a + b means a × b + b. Check: 48, 18 ✓ → 6 + 2 = <mark class=\"key\">14</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Try common rules: a × b ± a, a² + b², a × b + (a + b), (a + b) × (a − b).</li><li>The rule must work for EVERY given example before you use it.</li></ul></div>",
+     "ta": {
+      "text": "7 + 6 = 48, 5 + 3 = 18 எனில், 6 + 2 = ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "விதி: a + b என்பது a × b + b. சரிபார்ப்பு: 48, 18 ✓ → 6 + 2 = <mark class=\"key\">14</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பொதுவான விதிகளை முயல்க: a × b ± a, a² + b², a × b + (a + b), (a + b) × (a − b).</li><li>விதியைப் பயன்படுத்தும் முன் அது கொடுக்கப்பட்ட ஒவ்வோர் எடுத்துக்காட்டுக்கும் பொருந்த வேண்டும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -190,7 +310,17 @@
       "13"
      ],
      "answer": 0,
-     "explanation": "Pattern: ×1, ×2, ×3, ×4, ×5 → <mark class=\"key\">12</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check differences first; if they grow, check the differences of the differences.</li><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li></ul></div>"
+     "explanation": "Pattern: ×1, ×2, ×3, ×4, ×5 → <mark class=\"key\">12</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check differences first; if they grow, check the differences of the differences.</li><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li></ul></div>",
+     "ta": {
+      "text": "விடுபட்ட உறுப்பைக் காண்க: 2, 2, 4, ?, 48, 240",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: ×1, ×2, ×3, ×4, ×5 → <mark class=\"key\">12</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதலில் வித்தியாசங்களைப் பாருங்கள்; அவை கூடினால், வித்தியாசங்களின் வித்தியாசங்களைப் பாருங்கள்.</li><li>×, வர்க்கங்கள் (n²), கனங்கள் (n³), n² ± 1, அல்லது மாறி மாறி வரும் இரு தொடர்களைத் தேடுக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -203,7 +333,17 @@
       "4-12-15-7"
      ],
      "answer": 0,
-     "explanation": "Each letter is written as its position number → <mark class=\"key\">7-15-12-4</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li><li>Write the position numbers of both words and compare letter by letter.</li></ul></div>"
+     "explanation": "Each letter is written as its position number → <mark class=\"key\">7-15-12-4</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li><li>Write the position numbers of both words and compare letter by letter.</li></ul></div>",
+     "ta": {
+      "text": "CLOUD என்பது 3-12-15-21-4 என எழுதப்பட்டால், GOLD எவ்வாறு எழுதப்படும்? (A = 1, B = 2, …)",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஒவ்வோர் எழுத்தும் அதன் இட எண்ணாக எழுதப்படுகிறது → <mark class=\"key\">7-15-12-4</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எதிர் எழுத்துகளின் கூடுதல் 27: A–Z, B–Y, C–X, M–N.</li><li>இரு சொற்களின் இட எண்களையும் எழுதி, எழுத்து எழுத்தாக ஒப்பிடுக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -216,7 +356,17 @@
       "63"
      ],
      "answer": 3,
-     "explanation": "All the others are prime numbers; <mark class=\"key\">63</mark> is not.<div class=\"pts\"><b>📚 Also know</b><ul><li>For letter groups, find the gap pattern inside each group.</li><li>Test simple properties first: even/odd, prime, square, cube, multiple of a number.</li></ul></div>"
+     "explanation": "All the others are prime numbers; <mark class=\"key\">63</mark> is not.<div class=\"pts\"><b>📚 Also know</b><ul><li>For letter groups, find the gap pattern inside each group.</li><li>Test simple properties first: even/odd, prime, square, cube, multiple of a number.</li></ul></div>",
+     "ta": {
+      "text": "பொருந்தாததைக் கண்டறிக: 31, 63, 19, 17, 23",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மற்றவை அனைத்தும் பகா எண்கள்; <mark class=\"key\">63</mark> பகா எண் அல்ல.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எழுத்துக் குழுக்களுக்கு, ஒவ்வொரு குழுவுக்குள்ளும் இடைவெளி அமைப்பைக் கண்டறிக.</li><li>முதலில் எளிய பண்புகளைச் சோதிக்க: இரட்டை/ஒற்றை, பகா எண், வர்க்கம், கனம், ஓர் எண்ணின் மடங்கு.</li></ul></div>"
+     }
     }
    ]
   },
@@ -234,7 +384,17 @@
       "1875"
      ],
      "answer": 1,
-     "explanation": "It was founded in <mark class=\"key\">1852</mark> by Gajula Lakshminarasu Chetty, Srinivasa Pillai and others.<div class=\"pts\"><b>📚 Also know</b><ul><li>Lakshminarasu Chetty also started the newspaper 'The Crescent' (1844).</li><li>It petitioned the British Parliament for reforms before the 1853 Charter Act.</li></ul></div>"
+     "explanation": "It was founded in <mark class=\"key\">1852</mark> by Gajula Lakshminarasu Chetty, Srinivasa Pillai and others.<div class=\"pts\"><b>📚 Also know</b><ul><li>Lakshminarasu Chetty also started the newspaper 'The Crescent' (1844).</li><li>It petitioned the British Parliament for reforms before the 1853 Charter Act.</li></ul></div>",
+     "ta": {
+      "text": "சென்னை சுதேசி சங்கம் (Madras Native Association) தோற்றுவிக்கப்பட்ட ஆண்டு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இது <mark class=\"key\">1852</mark>-இல் கஜுலு லட்சுமிநரசு செட்டி, சீனிவாச பிள்ளை மற்றும் பிறரால் தொடங்கப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>லட்சுமிநரசு செட்டி 'தி கிரசன்ட்' (1844) என்ற இதழையும் தொடங்கினார்.</li><li>1853 பட்டயச் சட்டத்திற்கு முன் சீர்திருத்தங்கள் கோரி இது பிரிட்டிஷ் நாடாளுமன்றத்திற்கு மனு அனுப்பியது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -247,7 +407,17 @@
       "Revolt"
      ],
      "answer": 2,
-     "explanation": "'Desabakthan' was edited by Thiru. Vi. Kalyanasundaranar (Thiru. Vi. Ka). <mark class=\"key\">Desabakthan</mark> is the odd one.<div class=\"pts\"><b>📚 Also know</b><ul><li>Periyar's papers: Kudi Arasu (1925), Revolt (English, 1928), Puratchi (1933), Pagutharivu (1934), Viduthalai.</li><li>Thiru. Vi. Ka also edited 'Navasakthi' and founded the first trade union in Madras (1918).</li></ul></div>"
+     "explanation": "'Desabakthan' was edited by Thiru. Vi. Kalyanasundaranar (Thiru. Vi. Ka). <mark class=\"key\">Desabakthan</mark> is the odd one.<div class=\"pts\"><b>📚 Also know</b><ul><li>Periyar's papers: Kudi Arasu (1925), Revolt (English, 1928), Puratchi (1933), Pagutharivu (1934), Viduthalai.</li><li>Thiru. Vi. Ka also edited 'Navasakthi' and founded the first trade union in Madras (1918).</li></ul></div>",
+     "ta": {
+      "text": "பின்வரும் இதழ்களில் பெரியார் ஈ.வெ.ரா.-வுடன் தொடர்பில்லாதது எது?",
+      "options": [
+       "குடி அரசு",
+       "புரட்சி",
+       "தேசபக்தன்",
+       "ரிவோல்ட்"
+      ],
+      "explanation": "'தேசபக்தன்' இதழின் ஆசிரியர் திரு.வி. கல்யாணசுந்தரனார் (திரு.வி.க.). <mark class=\"key\">தேசபக்தன்</mark> பொருந்தாதது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பெரியாரின் இதழ்கள்: குடி அரசு (1925), ரிவோல்ட் (ஆங்கிலம், 1928), புரட்சி (1933), பகுத்தறிவு (1934), விடுதலை.</li><li>திரு.வி.க. 'நவசக்தி' இதழையும் நடத்தினார்; சென்னையில் முதல் தொழிற்சங்கத்தைத் தொடங்கினார் (1918).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -260,7 +430,17 @@
       "Lotus"
      ],
      "answer": 1,
-     "explanation": "Kural 90: 'Moppak kuzhaiyum anicham mugandhirindhu nokkak kuzhaiyum virundhu' — the anicham flower fades when smelt, but a guest fades at a mere sour look.<br>Answer: <mark class=\"key\">Anicham</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Anicham is a very delicate flower in Tamil literature; Valluvar also mentions it in Kural 1111 and 1115.</li></ul></div>"
+     "explanation": "Kural 90: 'Moppak kuzhaiyum anicham mugandhirindhu nokkak kuzhaiyum virundhu' — the anicham flower fades when smelt, but a guest fades at a mere sour look.<br>Answer: <mark class=\"key\">Anicham</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Anicham is a very delicate flower in Tamil literature; Valluvar also mentions it in Kural 1111 and 1115.</li></ul></div>",
+     "ta": {
+      "text": "சற்று முகம் மாறி நோக்கினாலே வாடிவிடும் விருந்தினரின் உள்ளத்தை வள்ளுவர் எந்த மலருடன் ஒப்பிடுகிறார்?",
+      "options": [
+       "குவளை",
+       "அனிச்சம்",
+       "அல்லி",
+       "தாமரை"
+      ],
+      "explanation": "'மோப்பக் குழையும் அனிச்சம் முகந்திரிந்து நோக்கக் குழையும் விருந்து' — குறள் 90: அனிச்ச மலர் முகர்ந்தாலே வாடும்; விருந்தினரோ முகம் மாறி நோக்கினாலே வாடுவர்.<br>விடை: <mark class=\"key\">அனிச்சம்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தமிழ் இலக்கியத்தில் அனிச்சம் மிக மென்மையான மலர்; வள்ளுவர் குறள் 1111, 1115-இலும் இதைக் குறிப்பிடுகிறார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -273,7 +453,17 @@
       "(2) and (4) are correct"
      ],
      "answer": 0,
-     "explanation": "Umaru Pulavar wrote Seerapuranam (life of Prophet Muhammad) and Veeramamunivar (Fr. Constantine Beschi) wrote Thembavani. So <mark class=\"key\">(2) and (3)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Mahabharata — Vyasa (Tamil Villi Bharatham by Villiputhurar) · Ramayana — Valmiki.</li><li>Manimekalai — Seethalai Sathanar · Silappathikaram — Ilango Adigal.</li></ul></div>"
+     "explanation": "Umaru Pulavar wrote Seerapuranam (life of Prophet Muhammad) and Veeramamunivar (Fr. Constantine Beschi) wrote Thembavani. So <mark class=\"key\">(2) and (3)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Mahabharata — Vyasa (Tamil Villi Bharatham by Villiputhurar) · Ramayana — Valmiki.</li><li>Manimekalai — Seethalai Sathanar · Silappathikaram — Ilango Adigal.</li></ul></div>",
+     "ta": {
+      "text": "சரியான பொருத்தங்களைத் தேர்ந்தெடுக்க:<br>1. மகாபாரதம் — வால்மீகி<br>2. உமறுப்புலவர் — சீறாப்புராணம்<br>3. வீரமாமுனிவர் — தேம்பாவணி<br>4. மணிமேகலை — இளங்கோவடிகள்",
+      "options": [
+       "(2) மற்றும் (3) சரி",
+       "(1) மற்றும் (3) சரி",
+       "(3) மற்றும் (4) சரி",
+       "(2) மற்றும் (4) சரி"
+      ],
+      "explanation": "உமறுப்புலவர் சீறாப்புராணத்தையும் (நபிகள் நாயகத்தின் வாழ்க்கை), வீரமாமுனிவர் (அருட்தந்தை கான்ஸ்டன்டைன் பெஸ்கி) தேம்பாவணியையும் இயற்றினர். எனவே <mark class=\"key\">(2) மற்றும் (3)</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மகாபாரதம் — வியாசர் (தமிழில் வில்லிபுத்தூராரின் வில்லிபாரதம்) · இராமாயணம் — வால்மீகி.</li><li>மணிமேகலை — சீத்தலைச் சாத்தனார் · சிலப்பதிகாரம் — இளங்கோவடிகள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -286,7 +476,17 @@
       "Advocate"
      ],
      "answer": 0,
-     "explanation": "Dr. Muthulakshmi Reddy was a <mark class=\"key\">doctor</mark> — the first woman to study medicine at Madras Medical College (1912) and the first woman legislator in India (1926).<div class=\"pts\"><b>📚 Also know</b><ul><li>She founded the Adyar Cancer Institute (1954) and Avvai Home (1930).</li><li>Her birthday (30 July) is observed as Hospital Day in Tamil Nadu.</li></ul></div>"
+     "explanation": "Dr. Muthulakshmi Reddy was a <mark class=\"key\">doctor</mark> — the first woman to study medicine at Madras Medical College (1912) and the first woman legislator in India (1926).<div class=\"pts\"><b>📚 Also know</b><ul><li>She founded the Adyar Cancer Institute (1954) and Avvai Home (1930).</li><li>Her birthday (30 July) is observed as Hospital Day in Tamil Nadu.</li></ul></div>",
+     "ta": {
+      "text": "டாக்டர் முத்துலட்சுமி ரெட்டியின் தொழில்",
+      "options": [
+       "மருத்துவர்",
+       "பொறியாளர்",
+       "ஆசிரியர்",
+       "வழக்கறிஞர்"
+      ],
+      "explanation": "டாக்டர் முத்துலட்சுமி ரெட்டி ஒரு <mark class=\"key\">மருத்துவர்</mark> — சென்னை மருத்துவக் கல்லூரியில் மருத்துவம் பயின்ற முதல் பெண் (1912); இந்தியாவின் முதல் பெண் சட்டமன்ற உறுப்பினர் (1926).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவர் அடையாறு புற்றுநோய் நிறுவனத்தையும் (1954) அவ்வை இல்லத்தையும் (1930) தோற்றுவித்தார்.</li><li>அவரது பிறந்தநாள் (ஜூலை 30) தமிழ்நாட்டில் மருத்துவமனை தினமாகக் கடைப்பிடிக்கப்படுகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -299,7 +499,17 @@
       "2, 3 and 4 are correct"
      ],
      "answer": 0,
-     "explanation": "Periyar was in the Congress until 1925 and joined Non-Cooperation (he cut down his coconut trees for prohibition). The title 'Periyar' was given at the Tamil Nadu Women's Conference (1938); UNESCO gave him a citation in 1970. So <mark class=\"key\">1 only</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>He led the Vaikom Satyagraha (1924) — 'Vaikom Veerar'.</li><li>Self-Respect marriages were started by the Self-Respect Movement, not the Justice Party.</li></ul></div>"
+     "explanation": "Periyar was in the Congress until 1925 and joined Non-Cooperation (he cut down his coconut trees for prohibition). The title 'Periyar' was given at the Tamil Nadu Women's Conference (1938); UNESCO gave him a citation in 1970. So <mark class=\"key\">1 only</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>He led the Vaikom Satyagraha (1924) — 'Vaikom Veerar'.</li><li>Self-Respect marriages were started by the Self-Respect Movement, not the Justice Party.</li></ul></div>",
+     "ta": {
+      "text": "சரியான கூற்று(களை)த் தேர்ந்தெடுக்க:<br>1. பெரியார் காங்கிரஸ்காரராக ஒத்துழையாமை இயக்கத்தில் பங்கேற்றார்.<br>2. நீதிக்கட்சி சுயமரியாதைத் திருமணங்களை நடத்தியது.<br>3. 'பெரியார்' பட்டம் யுனெஸ்கோவால் வழங்கப்பட்டது.<br>4. அவர் ஆங்கிலத்தில் 'லிபரேஷன்' அச்சகத்தை நடத்தினார்.",
+      "options": [
+       "1 சரி",
+       "2 மற்றும் 4 சரி",
+       "1 மற்றும் 2 சரி",
+       "2, 3 மற்றும் 4 சரி"
+      ],
+      "explanation": "பெரியார் 1925 வரை காங்கிரஸில் இருந்து ஒத்துழையாமை இயக்கத்தில் பங்கேற்றார் (மதுவிலக்குக்காகத் தன் தென்னை மரங்களை வெட்டினார்). 'பெரியார்' பட்டம் தமிழ்நாடு பெண்கள் மாநாட்டில் (1938) வழங்கப்பட்டது; யுனெஸ்கோ 1970-இல் அவருக்குப் பாராட்டுப் பத்திரம் வழங்கியது. எனவே <mark class=\"key\">1 மட்டும்</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவர் வைக்கம் சத்தியாகிரகத்தை (1924) நடத்தினார் — 'வைக்கம் வீரர்'.</li><li>சுயமரியாதைத் திருமணங்களைத் தொடங்கியது சுயமரியாதை இயக்கம்; நீதிக்கட்சி அல்ல.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -312,7 +522,17 @@
       "Men of riches"
      ],
      "answer": 2,
-     "explanation": "Kural 260: 'Kollaan pulaalai maruththaanaik kaikooppi ellaa uyirum thozhum' — all life bows to <mark class=\"key\">the one who neither kills nor eats meat</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>This is the last Kural of the adhikaram 'Pulaal Maruththal' (avoiding meat).</li></ul></div>"
+     "explanation": "Kural 260: 'Kollaan pulaalai maruththaanaik kaikooppi ellaa uyirum thozhum' — all life bows to <mark class=\"key\">the one who neither kills nor eats meat</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>This is the last Kural of the adhikaram 'Pulaal Maruththal' (avoiding meat).</li></ul></div>",
+     "ta": {
+      "text": "வள்ளுவரின் கூற்றுப்படி, எல்லா உயிர்களாலும் வணங்கப்படுபவர் யார்?",
+      "options": [
+       "அறிவுடையோர்",
+       "அறவோர்",
+       "கொல்லாமலும் புலால் உண்ணாமலும் இருப்பவர்",
+       "செல்வந்தர்"
+      ],
+      "explanation": "'கொல்லான் புலாலை மறுத்தானைக் கைகூப்பி எல்லா உயிருந் தொழும்' — குறள் 260: <mark class=\"key\">கொல்லாமலும் புலால் உண்ணாமலும் இருப்பவனை</mark> எல்லா உயிர்களும் கைகூப்பி வணங்கும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இது 'புலால் மறுத்தல்' அதிகாரத்தின் கடைசிக் குறள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -325,7 +545,17 @@
       "Those who share their food with others"
      ],
      "answer": 3,
-     "explanation": "Kural 227: 'Paathoon marii yavanaip pasiyennum theeppini theendal aridhu' — the evil of hunger never touches <mark class=\"key\">those who share their food</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>This is in the adhikaram 'Eegai' (giving).</li><li>Valluvar: 'Pagutthundu pal uyir ombudhal' (Kural 322) — share food and protect all life.</li></ul></div>"
+     "explanation": "Kural 227: 'Paathoon marii yavanaip pasiyennum theeppini theendal aridhu' — the evil of hunger never touches <mark class=\"key\">those who share their food</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>This is in the adhikaram 'Eegai' (giving).</li><li>Valluvar: 'Pagutthundu pal uyir ombudhal' (Kural 322) — share food and protect all life.</li></ul></div>",
+     "ta": {
+      "text": "வள்ளுவரின் கூற்றுப்படி, பசி என்னும் நோய் யாரை அணுகாது?",
+      "options": [
+       "தவம் செய்வோர்",
+       "அருளுடையோர்",
+       "புகழ் பெற்றோர்",
+       "தம் உணவைப் பிறருடன் பகிர்ந்து உண்போர்"
+      ],
+      "explanation": "'பாத்தூண் மரீஇ யவனைப் பசியென்னும் தீப்பிணி தீண்டல் அரிது' — குறள் 227: <mark class=\"key\">பகிர்ந்து உண்பவனைப்</mark> பசி என்னும் தீய நோய் தீண்டாது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இது 'ஈகை' அதிகாரத்தில் உள்ளது.</li><li>வள்ளுவர்: 'பகுத்துண்டு பல்லுயிர் ஓம்புதல்' (குறள் 322) — உணவைப் பகிர்ந்து எல்லா உயிர்களையும் காத்தல்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -338,7 +568,17 @@
       "Dantivarman"
      ],
      "answer": 0,
-     "explanation": "The Kasakudi plates were issued by <mark class=\"key\">Nandivarman II (Pallavamalla)</mark> and give the Pallava genealogy.<div class=\"pts\"><b>📚 Also know</b><ul><li>Nandivarman II built the Vaikuntha Perumal temple at Kanchipuram.</li><li>Velurpalayam plates — Nandivarman III.</li></ul></div>"
+     "explanation": "The Kasakudi plates were issued by <mark class=\"key\">Nandivarman II (Pallavamalla)</mark> and give the Pallava genealogy.<div class=\"pts\"><b>📚 Also know</b><ul><li>Nandivarman II built the Vaikuntha Perumal temple at Kanchipuram.</li><li>Velurpalayam plates — Nandivarman III.</li></ul></div>",
+     "ta": {
+      "text": "அபராதங்களைக் குறிப்பிடும் காசாக்குடி செப்பேடுகள் எந்தப் பல்லவ மன்னருக்கு உரியவை?",
+      "options": [
+       "இரண்டாம் நந்திவர்மன்",
+       "நரசிம்மவர்மன்",
+       "பரமேஸ்வரவர்மன்",
+       "தந்திவர்மன்"
+      ],
+      "explanation": "காசாக்குடி செப்பேடுகள் <mark class=\"key\">இரண்டாம் நந்திவர்மனால் (பல்லவமல்லன்)</mark> வழங்கப்பட்டு, பல்லவர் வழிமுறையைத் தருகின்றன.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இரண்டாம் நந்திவர்மன் காஞ்சிபுரத்தில் வைகுண்டப் பெருமாள் கோயிலைக் கட்டினார்.</li><li>வேலூர்பாளையம் செப்பேடுகள் — மூன்றாம் நந்திவர்மன்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -351,7 +591,17 @@
       "Both are false"
      ],
      "answer": 3,
-     "explanation": "It is the other way round: the Pallavas were famous for rock-cut caves and sculptures (Mamallapuram), the Cholas for tall vimanas and bronzes. So <mark class=\"key\">both are false</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Thanjavur Brihadeeswarar vimana is about 66 m (216 ft) high.</li><li>Chola bronzes: Nataraja is the most famous.</li></ul></div>"
+     "explanation": "It is the other way round: the Pallavas were famous for rock-cut caves and sculptures (Mamallapuram), the Cholas for tall vimanas and bronzes. So <mark class=\"key\">both are false</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Thanjavur Brihadeeswarar vimana is about 66 m (216 ft) high.</li><li>Chola bronzes: Nataraja is the most famous.</li></ul></div>",
+     "ta": {
+      "text": "(i) சோழர் காலம் குடைவரைச் சிற்பங்களுக்குப் புகழ்பெற்றது.<br>(ii) பல்லவர் காலம் விமானங்களுக்குப் புகழ்பெற்றது.<br>எது சரி?",
+      "options": [
+       "(i) சரி",
+       "(ii) சரி",
+       "(i) சரி, (ii) தவறு",
+       "இரண்டும் தவறு"
+      ],
+      "explanation": "இது நேர்மாறானது: பல்லவர்கள் குடைவரைகளுக்கும் சிற்பங்களுக்கும் (மாமல்லபுரம்), சோழர்கள் உயரமான விமானங்களுக்கும் வெண்கலச் சிலைகளுக்கும் புகழ்பெற்றவர்கள். எனவே <mark class=\"key\">இரண்டும் தவறு</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தஞ்சாவூர் பிரகதீஸ்வரர் கோயில் விமானம் ஏறக்குறைய 66 மீ. (216 அடி) உயரம்.</li><li>சோழர் வெண்கலச் சிலைகள்: நடராஜர் மிகப் புகழ்பெற்றது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -364,7 +614,17 @@
       "Abraham Eraly"
      ],
      "answer": 2,
-     "explanation": "It is by the art historian <mark class=\"key\">Crispin Branfoot</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>K.A. Nilakanta Sastri — 'A History of South India', 'The Cholas' · Burton Stein — 'Peasant State and Society in Medieval South India' (segmentary state idea).</li><li>Abraham Eraly — 'The First Spring', 'The Mughal Throne'.</li></ul></div>"
+     "explanation": "It is by the art historian <mark class=\"key\">Crispin Branfoot</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>K.A. Nilakanta Sastri — 'A History of South India', 'The Cholas' · Burton Stein — 'Peasant State and Society in Medieval South India' (segmentary state idea).</li><li>Abraham Eraly — 'The First Spring', 'The Mughal Throne'.</li></ul></div>",
+     "ta": {
+      "text": "'The Architectural Sculpture of the South Indian Temple' என்ற நூலை எழுதியவர்",
+      "options": [
+       "கே.ஏ. நீலகண்ட சாஸ்திரி",
+       "பர்டன் ஸ்டெய்ன்",
+       "கிரிஸ்பின் பிரான்ஃபுட்",
+       "ஆபிரகாம் எராலி"
+      ],
+      "explanation": "இது கலை வரலாற்றாசிரியர் <mark class=\"key\">கிரிஸ்பின் பிரான்ஃபுட்</mark> எழுதியது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கே.ஏ. நீலகண்ட சாஸ்திரி — 'A History of South India', 'The Cholas' · பர்டன் ஸ்டெய்ன் — 'Peasant State and Society in Medieval South India' (பிரிவுநிலை அரசுக் கருத்து).</li><li>ஆபிரகாம் எராலி — 'The First Spring', 'The Mughal Throne'.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -377,7 +637,17 @@
       "V.V. Subramaniam"
      ],
      "answer": 0,
-     "explanation": "<mark class=\"key\">Pandithurai Thevar</mark> (Zamindar of Palavanatham, president of the company) and <mark class=\"key\">Haji Fakir Mohammed</mark> were major shareholders.<div class=\"pts\"><b>📚 Also know</b><ul><li>The company started in 1906 at Thoothukudi to challenge the British India Steam Navigation Company.</li><li>VOC got two life sentences in 1908 — called 'Kappalottiya Thamizhan'.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Pandithurai Thevar</mark> (Zamindar of Palavanatham, president of the company) and <mark class=\"key\">Haji Fakir Mohammed</mark> were major shareholders.<div class=\"pts\"><b>📚 Also know</b><ul><li>The company started in 1906 at Thoothukudi to challenge the British India Steam Navigation Company.</li><li>VOC got two life sentences in 1908 — called 'Kappalottiya Thamizhan'.</li></ul></div>",
+     "ta": {
+      "text": "வ.உ. சிதம்பரனாரின் சுதேசி நீராவிக் கப்பல் நிறுவனத்தின் முக்கியப் பங்குதாரர்களில் அடங்குவோர்",
+      "options": [
+       "பாண்டித்துரை, ஹாஜி ஃபக்கீர் முகமது",
+       "பிபின் சந்திர பால்",
+       "திலகர்",
+       "வ.வே.சு. ஐயர்"
+      ],
+      "explanation": "<mark class=\"key\">பாண்டித்துரைத் தேவரும்</mark> (பாலவநத்தம் ஜமீன்தார், நிறுவனத் தலைவர்) <mark class=\"key\">ஹாஜி ஃபக்கீர் முகமதுவும்</mark> முக்கியப் பங்குதாரர்கள்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பிரிட்டிஷ் இந்தியா நீராவிக் கப்பல் நிறுவனத்துடன் போட்டியிட 1906-இல் தூத்துக்குடியில் இந்நிறுவனம் தொடங்கப்பட்டது.</li><li>1908-இல் வ.உ.சி.-க்கு இரட்டை ஆயுள் தண்டனை விதிக்கப்பட்டது — 'கப்பலோட்டிய தமிழன்'.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -390,7 +660,17 @@
       "1, 2, 3 and 4 are correct"
      ],
      "answer": 3,
-     "explanation": "All four are right: <mark class=\"key\">1, 2, 3 and 4</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Bannerman captured Kattabomman (1799) · Agnew fought the Marudhu brothers (1801) · Heron's campaign against Puli Thevar (1755) · Cradock's dress code triggered the Vellore revolt.</li><li>Puli Thevar of Nerkattumseval was one of the first to resist the British in the south.</li></ul></div>"
+     "explanation": "All four are right: <mark class=\"key\">1, 2, 3 and 4</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Bannerman captured Kattabomman (1799) · Agnew fought the Marudhu brothers (1801) · Heron's campaign against Puli Thevar (1755) · Cradock's dress code triggered the Vellore revolt.</li><li>Puli Thevar of Nerkattumseval was one of the first to resist the British in the south.</li></ul></div>",
+     "ta": {
+      "text": "பின்வருவனவற்றுள் சரியாகப் பொருத்தப்பட்டவை எவை?<br>1. மேஜர் பானர்மேன் — பாஞ்சாலங்குறிச்சி முற்றுகை<br>2. கர்னல் அக்னியூ, இன்னஸ் — மருது சகோதரர்கள்<br>3. கர்னல் ஹெரான் — பூலித்தேவர்<br>4. சர் ஜான் கிரடாக் — வேலூர்க் கலகம், 1806",
+      "options": [
+       "1 மற்றும் 2 சரி",
+       "1, 3 மற்றும் 4 சரி",
+       "1, 2 மற்றும் 3 சரி",
+       "1, 2, 3 மற்றும் 4 சரி"
+      ],
+      "explanation": "நான்கும் சரி: <mark class=\"key\">1, 2, 3 மற்றும் 4</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பானர்மேன் கட்டபொம்மனைக் கைப்பற்றினார் (1799) · அக்னியூ மருது சகோதரர்களுடன் போரிட்டார் (1801) · பூலித்தேவருக்கு எதிரான ஹெரானின் படையெடுப்பு (1755) · கிரடாக்கின் உடைக் கட்டுப்பாடு வேலூர்க் கலகத்தைத் தூண்டியது.</li><li>நெற்கட்டும்செவல் பூலித்தேவர் தெற்கில் ஆங்கிலேயரை முதலில் எதிர்த்தவர்களில் ஒருவர்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -403,7 +683,17 @@
       "Pacific Coast Hindustan Association"
      ],
      "answer": 1,
-     "explanation": "Vanchinathan belonged to the <mark class=\"key\">Bharata Matha Association</mark>, founded by Neelakanta Brahmachari, which planned the killing of Collector Ashe (1911).<div class=\"pts\"><b>📚 Also know</b><ul><li>Vanchinathan shot Ashe at Maniyachi and then shot himself.</li><li>Maniyachi station is now named Vanchi Maniyachi.</li></ul></div>"
+     "explanation": "Vanchinathan belonged to the <mark class=\"key\">Bharata Matha Association</mark>, founded by Neelakanta Brahmachari, which planned the killing of Collector Ashe (1911).<div class=\"pts\"><b>📚 Also know</b><ul><li>Vanchinathan shot Ashe at Maniyachi and then shot himself.</li><li>Maniyachi station is now named Vanchi Maniyachi.</li></ul></div>",
+     "ta": {
+      "text": "வாஞ்சிநாதன் எந்தப் புரட்சிக் குழுவின் உறுப்பினர்?",
+      "options": [
+       "ஆனந்தமடம்",
+       "பாரத மாதா சங்கம்",
+       "அபிநவ் பாரத்",
+       "பசிபிக் கடற்கரை இந்துஸ்தான் சங்கம்"
+      ],
+      "explanation": "வாஞ்சிநாதன் நீலகண்ட பிரம்மச்சாரி தோற்றுவித்த <mark class=\"key\">பாரத மாதா சங்கத்தைச்</mark> சேர்ந்தவர்; அச்சங்கம் ஆட்சியர் ஆஷைக் கொல்லத் திட்டமிட்டது (1911).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வாஞ்சிநாதன் மணியாச்சியில் ஆஷைச் சுட்டுவிட்டுத் தன்னையும் சுட்டுக்கொண்டார்.</li><li>மணியாச்சி நிலையம் தற்போது வாஞ்சி மணியாச்சி எனப் பெயரிடப்பட்டுள்ளது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -416,7 +706,17 @@
       "Arumuga Navalar"
      ],
      "answer": 0,
-     "explanation": "<mark class=\"key\">Ramalinga Adigal (Vallalar)</mark> set up the Sathya Dharma Salai (free feeding house, 1867); its fire is said to be burning ever since.<div class=\"pts\"><b>📚 Also know</b><ul><li>He founded the Samarasa Suddha Sanmarga Sangam (1865) and the Sathya Gnana Sabai (1872).</li><li>His songs are collected as 'Thiruvarutpa'.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Ramalinga Adigal (Vallalar)</mark> set up the Sathya Dharma Salai (free feeding house, 1867); its fire is said to be burning ever since.<div class=\"pts\"><b>📚 Also know</b><ul><li>He founded the Samarasa Suddha Sanmarga Sangam (1865) and the Sathya Gnana Sabai (1872).</li><li>His songs are collected as 'Thiruvarutpa'.</li></ul></div>",
+     "ta": {
+      "text": "வடலூரில் சத்திய தருமச்சாலையை நிறுவியவர் யார்?",
+      "options": [
+       "இராமலிங்க அடிகள்",
+       "அயோத்திதாச பண்டிதர்",
+       "மறைமலை அடிகள்",
+       "ஆறுமுக நாவலர்"
+      ],
+      "explanation": "<mark class=\"key\">இராமலிங்க அடிகள் (வள்ளலார்)</mark> சத்திய தருமச்சாலையை (இலவச அன்னதானச் சாலை, 1867) நிறுவினார்; அதன் அடுப்பு அன்று முதல் அணையாமல் எரிவதாகக் கூறப்படுகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவர் சமரச சுத்த சன்மார்க்க சங்கத்தையும் (1865), சத்திய ஞான சபையையும் (1872) நிறுவினார்.</li><li>அவரது பாடல்கள் 'திருவருட்பா' எனத் தொகுக்கப்பட்டுள்ளன.</li></ul></div>"
+     }
     }
    ]
   }
