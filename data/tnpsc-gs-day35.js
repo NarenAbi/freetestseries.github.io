@@ -29,7 +29,17 @@
       "59 m"
      ],
      "answer": 2,
-     "explanation": "Diagonal = √(42² + 40²) = √3364 = <mark class=\"key\">58 m</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Circle: area πr², circumference 2πr · semicircle perimeter = πr + 2r.</li><li>Side up by x% → area up by (2x + x²/100)%.</li></ul></div>"
+     "explanation": "Diagonal = √(42² + 40²) = √3364 = <mark class=\"key\">58 m</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Circle: area πr², circumference 2πr · semicircle perimeter = πr + 2r.</li><li>Side up by x% → area up by (2x + x²/100)%.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு செவ்வகத்தின் நீளம் 42 மீ., அகலம் 40 மீ. அதன் மூலைவிட்டத்தைக் காண்க.",
+      "options": [
+       "57 மீ.",
+       "82 மீ.",
+       "58 மீ.",
+       "59 மீ."
+      ],
+      "explanation": "மூலைவிட்டம் = √(42² + 40²) = √3364 = <mark class=\"key\">58 மீ.</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வட்டம்: பரப்பளவு πr², சுற்றளவு 2πr · அரைவட்டச் சுற்றளவு = πr + 2r.</li><li>பக்கம் x% கூடினால் → பரப்பளவு (2x + x²/100)% கூடும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "₹5,400"
      ],
      "answer": 3,
-     "explanation": "Total parts = 5 + 6 + 9 = 20 → one part = ₹12,000 ÷ 20 = ₹600.<br>C's share = 9 × ₹600 = <mark class=\"key\">₹5,400</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li><li>a : b and b : c → make the common term equal: multiply to get a·c : b·c : b·d.</li></ul></div>"
+     "explanation": "Total parts = 5 + 6 + 9 = 20 → one part = ₹12,000 ÷ 20 = ₹600.<br>C's share = 9 × ₹600 = <mark class=\"key\">₹5,400</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li><li>a : b and b : c → make the common term equal: multiply to get a·c : b·c : b·d.</li></ul></div>",
+     "ta": {
+      "text": "₹12,000-ஐ A, B, C இடையே 5 : 6 : 9 என்ற விகிதத்தில் பிரிக்கவும். C-இன் பங்கு என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மொத்தப் பங்குகள் = 5 + 6 + 9 = 20 → ஒரு பங்கு = ₹12,000 ÷ 20 = ₹600.<br>C-இன் பங்கு = 9 × ₹600 = <mark class=\"key\">₹5,400</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>N-ஐ p : q : r என்ற விகிதத்தில் பிரிக்க, ஒவ்வொரு பங்கும் = N × பங்கு ÷ (p + q + r).</li><li>a : b, b : c → பொது உறுப்பைச் சமமாக்குக: பெருக்கி a·c : b·c : b·d பெறுக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "146"
      ],
      "answer": 0,
-     "explanation": "LCM(8, 12, 18) = 72 → required = 72 + 2 = <mark class=\"key\">74</mark><br><span class=\"tip\">💡 Tip: Same remainder in each case → LCM + remainder.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li><li>HCF always divides the LCM; two consecutive numbers always have HCF 1.</li></ul></div>"
+     "explanation": "LCM(8, 12, 18) = 72 → required = 72 + 2 = <mark class=\"key\">74</mark><br><span class=\"tip\">💡 Tip: Same remainder in each case → LCM + remainder.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li><li>HCF always divides the LCM; two consecutive numbers always have HCF 1.</li></ul></div>",
+     "ta": {
+      "text": "8, 12, 18 ஆகியவற்றால் வகுக்கும்போது ஒவ்வொரு முறையும் மீதி 2 தரும் மிகச்சிறிய எண்ணைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மீ.சி.ம.(8, 12, 18) = 72 → தேவையான எண் = 72 + 2 = <mark class=\"key\">74</mark><br><span class=\"tip\">💡 குறிப்பு: ஒவ்வொரு முறையும் ஒரே மீதி → மீ.சி.ம. + மீதி.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இரு எண்களின் பெருக்கற்பலன் = மீ.பொ.கா. × மீ.சி.ம. (இரண்டு எண்களுக்கு மட்டும்).</li><li>மீ.பொ.கா. எப்போதும் மீ.சி.ம.-ஐ வகுக்கும்; அடுத்தடுத்த இரு எண்களின் மீ.பொ.கா. எப்போதும் 1.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "15 seconds"
      ],
      "answer": 2,
-     "explanation": "LCM(5, 10, 15) = <mark class=\"key\">30 seconds</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li><li>'Greatest number that divides…' → HCF · 'least number divisible by…' → LCM.</li></ul></div>"
+     "explanation": "LCM(5, 10, 15) = <mark class=\"key\">30 seconds</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li><li>'Greatest number that divides…' → HCF · 'least number divisible by…' → LCM.</li></ul></div>",
+     "ta": {
+      "text": "மூன்று மணிகள் முறையே 5, 10, 15 வினாடி இடைவெளிகளில் ஒலிக்கின்றன. இப்போது அவை ஒன்றாக ஒலித்தால், மீண்டும் எத்தனை வினாடிகளுக்குப் பின் ஒன்றாக ஒலிக்கும்?",
+      "options": [
+       "5 வினாடிகள்",
+       "60 வினாடிகள்",
+       "30 வினாடிகள்",
+       "15 வினாடிகள்"
+      ],
+      "explanation": "மீ.சி.ம.(5, 10, 15) = <mark class=\"key\">30 வினாடிகள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இரு எண்களின் பெருக்கற்பலன் = மீ.பொ.கா. × மீ.சி.ம. (இரண்டு எண்களுக்கு மட்டும்).</li><li>'வகுக்கும் மிகப்பெரிய எண்…' → மீ.பொ.கா. · 'வகுபடும் மிகச்சிறிய எண்…' → மீ.சி.ம.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "₹24,000"
      ],
      "answer": 2,
-     "explanation": "P = 100 × SI/(RT) = 100 × 4,500/(12½ × 3) = <mark class=\"key\">₹12,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For SI the interest is the same every year; for CI it grows every year.</li><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li></ul></div>"
+     "explanation": "P = 100 × SI/(RT) = 100 × 4,500/(12½ × 3) = <mark class=\"key\">₹12,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For SI the interest is the same every year; for CI it grows every year.</li><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு 12½% வீதத்தில் 3 ஆண்டுகளில் ₹4,500 தனிவட்டி தரும் அசல் எது?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "P = 100 × தனிவட்டி/(RT) = 100 × 4,500/(12½ × 3) = <mark class=\"key\">₹12,000</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனிவட்டியில் ஒவ்வோர் ஆண்டும் வட்டி ஒன்றே; கூட்டுவட்டியில் அது ஒவ்வோர் ஆண்டும் கூடும்.</li><li>தனிவட்டியில் T ஆண்டுகளில் ஒரு தொகை n மடங்கானால் → R = 100(n − 1)/T.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "4 years"
      ],
      "answer": 0,
-     "explanation": "Let the ages be 2k and 3k: (2k + 6)/(3k + 6) = 4/5 → 5(2k + 6) = 4(3k + 6) → k = 3.<br>Arun = 2 × 3 = <mark class=\"key\">6 years</mark><br><span class=\"tip\">💡 Tip: Check — 6 and 9 now; after 6 years 12 and 15, which is 4 : 5 ✓</span><div class=\"pts\"><b>📚 Also know</b><ul><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li></ul></div>"
+     "explanation": "Let the ages be 2k and 3k: (2k + 6)/(3k + 6) = 4/5 → 5(2k + 6) = 4(3k + 6) → k = 3.<br>Arun = 2 × 3 = <mark class=\"key\">6 years</mark><br><span class=\"tip\">💡 Tip: Check — 6 and 9 now; after 6 years 12 and 15, which is 4 : 5 ✓</span><div class=\"pts\"><b>📚 Also know</b><ul><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li></ul></div>",
+     "ta": {
+      "text": "அருண், பாலா ஆகியோரின் தற்போதைய வயதுகள் 2 : 3 என்ற விகிதத்தில் உள்ளன. 6 ஆண்டுகளுக்குப் பின் விகிதம் 4 : 5 ஆக இருக்கும். அருணின் தற்போதைய வயது என்ன?",
+      "options": [
+       "6 ஆண்டுகள்",
+       "12 ஆண்டுகள்",
+       "9 ஆண்டுகள்",
+       "4 ஆண்டுகள்"
+      ],
+      "explanation": "வயதுகள் 2k, 3k என்க: (2k + 6)/(3k + 6) = 4/5 → 5(2k + 6) = 4(3k + 6) → k = 3.<br>அருண் = 2 × 3 = <mark class=\"key\">6 ஆண்டுகள்</mark><br><span class=\"tip\">💡 குறிப்பு: சரிபார்ப்பு — இப்போது 6, 9; 6 ஆண்டுகளுக்குப் பின் 12, 15; இது 4 : 5 ✓</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>N-ஐ p : q : r என்ற விகிதத்தில் பிரிக்க, ஒவ்வொரு பங்கும் = N × பங்கு ÷ (p + q + r).</li><li>a, b-இன் இடை விகிதசமம் = √(ab) · a, b, c-க்கு நான்காம் விகிதசமம் = bc/a.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "₹576"
      ],
      "answer": 3,
-     "explanation": "₹800 × 80/100 = ₹640, then × 90/100 = <mark class=\"key\">₹576</mark><br><span class=\"tip\">💡 Tip: Successive discounts are NOT added — 20% + 10% gives less than 30%.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li></ul></div>"
+     "explanation": "₹800 × 80/100 = ₹640, then × 90/100 = <mark class=\"key\">₹576</mark><br><span class=\"tip\">💡 Tip: Successive discounts are NOT added — 20% + 10% gives less than 30%.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு மிக்ஸியின் குறித்த விலை ₹800. அடுத்தடுத்து 20%, 10% தள்ளுபடிகள் தரப்படுகின்றன. விற்பனைவிலையைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "₹800 × 80/100 = ₹640, பின் × 90/100 = <mark class=\"key\">₹576</mark><br><span class=\"tip\">💡 குறிப்பு: அடுத்தடுத்த தள்ளுபடிகளைக் கூட்டக்கூடாது — 20% + 10% என்பது 30%-ஐவிடக் குறைவு.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>y-இன் x% = x-இன் y% (எ.கா. 50-இன் 8% = 8-இன் 50% = 4).</li><li>விலை r% உயர்ந்தால் → செலவு மாறாமல் இருக்கப் பயன்பாட்டை r/(100 + r) × 100% குறைக்கவும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "79 cm"
      ],
      "answer": 0,
-     "explanation": "Perimeter = πr + 2r = 44 + 28 = <mark class=\"key\">72 cm</mark><br><span class=\"tip\">💡 Tip: Don't forget the straight edge (the diameter).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Rhombus area = ½ d₁d₂ · square area = ½ (diagonal)².</li><li>Side up by x% → area up by (2x + x²/100)%.</li></ul></div>"
+     "explanation": "Perimeter = πr + 2r = 44 + 28 = <mark class=\"key\">72 cm</mark><br><span class=\"tip\">💡 Tip: Don't forget the straight edge (the diameter).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Rhombus area = ½ d₁d₂ · square area = ½ (diagonal)².</li><li>Side up by x% → area up by (2x + x²/100)%.</li></ul></div>",
+     "ta": {
+      "text": "14 செ.மீ. ஆரமுள்ள அரைவட்டத் தட்டின் சுற்றளவைக் காண்க. (π = 22/7)",
+      "options": [
+       "72 செ.மீ.",
+       "88 செ.மீ.",
+       "44 செ.மீ.",
+       "79 செ.மீ."
+      ],
+      "explanation": "சுற்றளவு = πr + 2r = 44 + 28 = <mark class=\"key\">72 செ.மீ.</mark><br><span class=\"tip\">💡 குறிப்பு: நேர் விளிம்பை (விட்டம்) மறக்க வேண்டாம்.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சாய்சதுரப் பரப்பு = ½ d₁d₂ · சதுரப் பரப்பு = ½ (மூலைவிட்டம்)².</li><li>பக்கம் x% கூடினால் → பரப்பளவு (2x + x²/100)% கூடும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "20% profit"
      ],
      "answer": 2,
-     "explanation": "Take CP = 100 → MP = 130 → SP = 130 × 90/100 = 117 → <mark class=\"key\">17% profit</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li></ul></div>"
+     "explanation": "Take CP = 100 → MP = 130 → SP = 130 × 90/100 = 117 → <mark class=\"key\">17% profit</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு வணிகர் தன் பொருட்களுக்கு அடக்கவிலையைவிட 30% அதிகமாக விலை குறித்து 10% தள்ளுபடி தருகிறார். அவரது இலாப சதவீதம்",
+      "options": [
+       "இலாபமும் இல்லை, நட்டமும் இல்லை",
+       "19% இலாபம்",
+       "17% இலாபம்",
+       "20% இலாபம்"
+      ],
+      "explanation": "அ.வி. = 100 என்க → குறித்த விலை = 130 → வி.வி. = 130 × 90/100 = 117 → <mark class=\"key\">17% இலாபம்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இலாப%, நட்ட% எப்போதும் அடக்கவிலையின் மீது; தள்ளுபடி எப்போதும் குறித்த விலையின் மீது.</li><li>விலை r% உயர்ந்தால் → செலவு மாறாமல் இருக்கப் பயன்பாட்டை r/(100 + r) × 100% குறைக்கவும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "32 : 19"
      ],
      "answer": 1,
-     "explanation": "Put x = 5 and y = 7: (10 + 21) : (5 + 14) = 31 : 19 = <mark class=\"key\">31 : 19</mark><br><span class=\"tip\">💡 Tip: For a ratio question, any pair in the given ratio works — take the simplest.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li><li>If a : b = c : d, then ad = bc (product of extremes = product of means).</li></ul></div>"
+     "explanation": "Put x = 5 and y = 7: (10 + 21) : (5 + 14) = 31 : 19 = <mark class=\"key\">31 : 19</mark><br><span class=\"tip\">💡 Tip: For a ratio question, any pair in the given ratio works — take the simplest.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li><li>If a : b = c : d, then ad = bc (product of extremes = product of means).</li></ul></div>",
+     "ta": {
+      "text": "x : y = 5 : 7 எனில், (2x + 3y) : (x + 2y)-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "x = 5, y = 7 எனப் பிரதியிட: (10 + 21) : (5 + 14) = 31 : 19 = <mark class=\"key\">31 : 19</mark><br><span class=\"tip\">💡 குறிப்பு: விகித வினாவில், கொடுக்கப்பட்ட விகிதத்திலுள்ள எந்த இணையும் பொருந்தும் — மிக எளியதை எடுக்க.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>N-ஐ p : q : r என்ற விகிதத்தில் பிரிக்க, ஒவ்வொரு பங்கும் = N × பங்கு ÷ (p + q + r).</li><li>a : b = c : d எனில், ad = bc (கடைசி உறுப்புகளின் பெருக்கற்பலன் = நடு உறுப்புகளின் பெருக்கற்பலன்).</li></ul></div>"
+     }
     }
    ]
   },
@@ -164,7 +264,17 @@
       "Saturday"
      ],
      "answer": 3,
-     "explanation": "123 ÷ 7 leaves 4 (odd days) → Tuesday + 4 = <mark class=\"key\">Saturday</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Clock angle = |30H − 5.5M| · the hands coincide 11 times in 12 hours.</li><li>Leap year: divisible by 4; century years must be divisible by 400.</li></ul></div>"
+     "explanation": "123 ÷ 7 leaves 4 (odd days) → Tuesday + 4 = <mark class=\"key\">Saturday</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Clock angle = |30H − 5.5M| · the hands coincide 11 times in 12 hours.</li><li>Leap year: divisible by 4; century years must be divisible by 400.</li></ul></div>",
+     "ta": {
+      "text": "இன்று செவ்வாய்க்கிழமை எனில், 123 நாட்களுக்குப் பின் என்ன கிழமை?",
+      "options": [
+       "வெள்ளிக்கிழமை",
+       "திங்கட்கிழமை",
+       "ஞாயிற்றுக்கிழமை",
+       "சனிக்கிழமை"
+      ],
+      "explanation": "123 ÷ 7 மீதி 4 (மிகை நாட்கள்) → செவ்வாய் + 4 = <mark class=\"key\">சனிக்கிழமை</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கடிகாரக் கோணம் = |30H − 5.5M| · 12 மணி நேரத்தில் முட்கள் 11 முறை ஒன்றிணையும்.</li><li>லீப் ஆண்டு: 4-ஆல் வகுபடும்; நூற்றாண்டு ஆண்டுகள் 400-ஆல் வகுபட வேண்டும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -177,7 +287,17 @@
       "14"
      ],
      "answer": 3,
-     "explanation": "Rule: a + b means a × b + b. Check: 56, 70 ✓ → 6 + 2 = <mark class=\"key\">14</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>The rule must work for EVERY given example before you use it.</li><li>Try common rules: a × b ± a, a² + b², a × b + (a + b), (a + b) × (a − b).</li></ul></div>"
+     "explanation": "Rule: a + b means a × b + b. Check: 56, 70 ✓ → 6 + 2 = <mark class=\"key\">14</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>The rule must work for EVERY given example before you use it.</li><li>Try common rules: a × b ± a, a² + b², a × b + (a + b), (a + b) × (a − b).</li></ul></div>",
+     "ta": {
+      "text": "6 + 8 = 56, 9 + 7 = 70 எனில், 6 + 2 = ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "விதி: a + b என்பது a × b + b. சரிபார்ப்பு: 56, 70 ✓ → 6 + 2 = <mark class=\"key\">14</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>விதியைப் பயன்படுத்தும் முன் அது கொடுக்கப்பட்ட ஒவ்வோர் எடுத்துக்காட்டுக்கும் பொருந்த வேண்டும்.</li><li>பொதுவான விதிகளை முயல்க: a × b ± a, a² + b², a × b + (a + b), (a + b) × (a − b).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -190,7 +310,17 @@
       "74"
      ],
      "answer": 1,
-     "explanation": "Add the letter positions: PLANET = 16 + 12 + 1 + 14 + 5 + 20 → <mark class=\"key\">68</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Common codes: shift +k / −k, opposite letter (27 − n), reverse order, position sum.</li><li>Write the position numbers of both words and compare letter by letter.</li></ul></div>"
+     "explanation": "Add the letter positions: PLANET = 16 + 12 + 1 + 14 + 5 + 20 → <mark class=\"key\">68</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Common codes: shift +k / −k, opposite letter (27 − n), reverse order, position sum.</li><li>Write the position numbers of both words and compare letter by letter.</li></ul></div>",
+     "ta": {
+      "text": "PLANT = 63 எனில், PLANET = ? (A = 1, B = 2, …, Z = 26)",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "எழுத்து இட எண்களைக் கூட்டுக: PLANET = 16 + 12 + 1 + 14 + 5 + 20 → <mark class=\"key\">68</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பொதுவான குறியீடுகள்: +k / −k நகர்வு, எதிர் எழுத்து (27 − n), தலைகீழ் வரிசை, இட எண் கூடுதல்.</li><li>இரு சொற்களின் இட எண்களையும் எழுதி, எழுத்துக்கு எழுத்து ஒப்பிடுக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -203,7 +333,17 @@
       "51"
      ],
      "answer": 1,
-     "explanation": "All the others are multiples of 17; <mark class=\"key\">138</mark> is not.<div class=\"pts\"><b>📚 Also know</b><ul><li>Test simple properties first: even/odd, prime, square, cube, multiple of a number.</li><li>For letter groups, find the gap pattern inside each group.</li></ul></div>"
+     "explanation": "All the others are multiples of 17; <mark class=\"key\">138</mark> is not.<div class=\"pts\"><b>📚 Also know</b><ul><li>Test simple properties first: even/odd, prime, square, cube, multiple of a number.</li><li>For letter groups, find the gap pattern inside each group.</li></ul></div>",
+     "ta": {
+      "text": "பொருந்தாததைக் கண்டறிக: 119, 51, 138, 153, 170",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மற்றவை அனைத்தும் 17-இன் மடங்குகள்; <mark class=\"key\">138</mark> அல்ல.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதலில் எளிய பண்புகளைச் சோதிக்க: இரட்டை/ஒற்றை, பகா எண், வர்க்கம், கனம், ஓர் எண்ணின் மடங்கு.</li><li>எழுத்துக் குழுக்களுக்கு, ஒவ்வொரு குழுவுக்குள்ளும் இடைவெளி அமைப்பைக் கண்டறிக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -216,7 +356,17 @@
       "62"
      ],
      "answer": 0,
-     "explanation": "Pattern: n² − 1 (n = 5, 6, …) → <mark class=\"key\">63</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li></ul></div>"
+     "explanation": "Pattern: n² − 1 (n = 5, 6, …) → <mark class=\"key\">63</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li></ul></div>",
+     "ta": {
+      "text": "விடுபட்ட உறுப்பைக் காண்க: 24, 35, 48, ?, 80, 99",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: n² − 1 (n = 5, 6, …) → <mark class=\"key\">63</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1–20 வரையிலான வர்க்கங்களும் 1–12 வரையிலான கனங்களும் தொடர் வினாக்களில் நேரத்தை மிச்சப்படுத்தும்.</li><li>×, வர்க்கங்கள் (n²), கனங்கள் (n³), n² ± 1, அல்லது மாறி மாறி வரும் இரு தொடர்களைத் தேடுக.</li></ul></div>"
+     }
     }
    ]
   },
@@ -234,7 +384,17 @@
       "Swadesamitran"
      ],
      "answer": 2,
-     "explanation": "Bharathiyar's weekly <mark class=\"key\">India</mark> (1906) was the first Tamil paper with political cartoons.<div class=\"pts\"><b>📚 Also know</b><ul><li>Swadesamitran was started by G. Subramania Iyer (1882).</li><li>'India' was later published from Pondicherry to escape British censorship.</li></ul></div>"
+     "explanation": "Bharathiyar's weekly <mark class=\"key\">India</mark> (1906) was the first Tamil paper with political cartoons.<div class=\"pts\"><b>📚 Also know</b><ul><li>Swadesamitran was started by G. Subramania Iyer (1882).</li><li>'India' was later published from Pondicherry to escape British censorship.</li></ul></div>",
+     "ta": {
+      "text": "காலனி ஆட்சியின்போது அரசியல் கேலிச்சித்திரங்களை வெளியிட்ட முதல் தமிழ் இதழ் எது?",
+      "options": [
+       "தி மிரர்",
+       "சுதந்திரச் சங்கு",
+       "இந்தியா",
+       "சுதேசமித்திரன்"
+      ],
+      "explanation": "பாரதியாரின் <mark class=\"key\">இந்தியா</mark> வார இதழ் (1906) அரசியல் கேலிச்சித்திரங்களை வெளியிட்ட முதல் தமிழ் இதழ்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சுதேசமித்திரன் ஜி. சுப்பிரமணிய ஐயரால் (1882) தொடங்கப்பட்டது.</li><li>பிரிட்டிஷ் தணிக்கையிலிருந்து தப்ப 'இந்தியா' பின்னர் புதுச்சேரியிலிருந்து வெளியிடப்பட்டது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -247,7 +407,17 @@
       "Thirumangai Azhwar"
      ],
      "answer": 3,
-     "explanation": "<mark class=\"key\">Thirumangai Azhwar</mark> praised Tamil as 'Sanga muzhi Tamizh'.<div class=\"pts\"><b>📚 Also know</b><ul><li>He was the last of the 12 Azhwars and composed Periya Thirumozhi.</li><li>Andal — Thiruppavai, Nachiyar Thirumozhi.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Thirumangai Azhwar</mark> praised Tamil as 'Sanga muzhi Tamizh'.<div class=\"pts\"><b>📚 Also know</b><ul><li>He was the last of the 12 Azhwars and composed Periya Thirumozhi.</li><li>Andal — Thiruppavai, Nachiyar Thirumozhi.</li></ul></div>",
+     "ta": {
+      "text": "'சங்கமுகித் தமிழ்' என்ற சொற்களைப் பயன்படுத்தியவர் யார்?",
+      "options": [
+       "திருப்பாணாழ்வார்",
+       "குலசேகர ஆழ்வார்",
+       "ஆண்டாள்",
+       "திருமங்கை ஆழ்வார்"
+      ],
+      "explanation": "<mark class=\"key\">திருமங்கை ஆழ்வார்</mark> தமிழை 'சங்கமுகித் தமிழ்' எனப் போற்றினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவர் 12 ஆழ்வார்களுள் கடைசியானவர்; பெரிய திருமொழியைப் பாடினார்.</li><li>ஆண்டாள் — திருப்பாவை, நாச்சியார் திருமொழி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -260,7 +430,17 @@
       "Kanji"
      ],
      "answer": 3,
-     "explanation": "<mark class=\"key\">Kanji</mark> — defending one's land against invaders.<div class=\"pts\"><b>📚 Also know</b><ul><li>Vetchi — capturing the enemy's cattle · Karanthai — recovering the cattle · Vanji — invading · Uzhignai — besieging a fort · Nochi — defending the fort · Thumbai — battle · Vagai — victory.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Kanji</mark> — defending one's land against invaders.<div class=\"pts\"><b>📚 Also know</b><ul><li>Vetchi — capturing the enemy's cattle · Karanthai — recovering the cattle · Vanji — invading · Uzhignai — besieging a fort · Nochi — defending the fort · Thumbai — battle · Vagai — victory.</li></ul></div>",
+     "ta": {
+      "text": "போரின்போது தன் நாட்டைக் காப்பது பற்றிய புறத்திணை எது?",
+      "options": [
+       "வெட்சி",
+       "கரந்தை",
+       "வஞ்சி",
+       "காஞ்சி"
+      ],
+      "explanation": "<mark class=\"key\">காஞ்சி</mark> — படையெடுப்பாளர்களிடமிருந்து தன் நாட்டைக் காத்தல்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வெட்சி — பகைவரின் ஆநிரை கவர்தல் · கரந்தை — ஆநிரை மீட்டல் · வஞ்சி — படையெடுத்தல் · உழிஞை — மதில் முற்றுகை · நொச்சி — மதில் காத்தல் · தும்பை — போர் · வாகை — வெற்றி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -273,7 +453,17 @@
       "M. Karunanidhi"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">K. Kamaraj</mark> introduced it (1956) so that poor children would come to school.<div class=\"pts\"><b>📚 Also know</b><ul><li>MGR expanded it into the Nutritious Noon Meal Scheme (1982).</li><li>Karunanidhi added eggs (1989).</li></ul></div>"
+     "explanation": "<mark class=\"key\">K. Kamaraj</mark> introduced it (1956) so that poor children would come to school.<div class=\"pts\"><b>📚 Also know</b><ul><li>MGR expanded it into the Nutritious Noon Meal Scheme (1982).</li><li>Karunanidhi added eggs (1989).</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாட்டுப் பள்ளிகளில் மதிய உணவுத் திட்டத்தை அறிமுகப்படுத்தியவர் யார்?",
+      "options": [
+       "ஈ.வெ. இராமசாமி",
+       "கே. காமராசர்",
+       "எம்.ஜி. இராமச்சந்திரன்",
+       "மு. கருணாநிதி"
+      ],
+      "explanation": "ஏழைக் குழந்தைகள் பள்ளிக்கு வரும் வகையில் <mark class=\"key\">கே. காமராசர்</mark> இதை அறிமுகப்படுத்தினார் (1956).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எம்.ஜி.ஆர். இதைச் சத்துணவுத் திட்டமாக விரிவுபடுத்தினார் (1982).</li><li>கருணாநிதி முட்டையைச் சேர்த்தார் (1989).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -286,7 +476,17 @@
       "(IV) only"
      ],
      "answer": 2,
-     "explanation": "Hyder Ali HELPED Velu Nachiyar with troops; she recaptured Sivaganga in 1780. So <mark class=\"key\">(III)</mark> is wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>She is called 'Veeramangai' · her commander Kuyili is remembered as a suicide-attack heroine.</li><li>Her husband was killed at Kalaiyarkoil (1772).</li></ul></div>"
+     "explanation": "Hyder Ali HELPED Velu Nachiyar with troops; she recaptured Sivaganga in 1780. So <mark class=\"key\">(III)</mark> is wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>She is called 'Veeramangai' · her commander Kuyili is remembered as a suicide-attack heroine.</li><li>Her husband was killed at Kalaiyarkoil (1772).</li></ul></div>",
+     "ta": {
+      "text": "வேலு நாச்சியார் பற்றிய தவறான கூற்று எது?<br>(I) அவர் இராமநாதபுர இளவரசியாகப் பிறந்தார்.<br>(II) அவரது கணவர் முத்து வடுகநாதத் தேவர்.<br>(III) ஹைதர் அலி 1780-இல் சிவகங்கை மீது படையெடுத்து வேலு நாச்சியாரைத் தோற்கடித்தார்.<br>(IV) இரண்டாம் மைசூர்ப் போரைப் பயன்படுத்தி அவர் சிவகங்கையில் மீண்டும் நுழைந்தார்.",
+      "options": [
+       "(I) மட்டும்",
+       "(II) மட்டும்",
+       "(III) மட்டும்",
+       "(IV) மட்டும்"
+      ],
+      "explanation": "ஹைதர் அலி வேலு நாச்சியாருக்குப் படை கொடுத்து உதவினார்; அவர் 1780-இல் சிவகங்கையை மீட்டார். எனவே <mark class=\"key\">(III)</mark> தவறு.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவர் 'வீரமங்கை' என அழைக்கப்படுகிறார் · அவரது படைத்தலைவி குயிலி தற்கொலைப் படை வீராங்கனையாக நினைவுகூரப்படுகிறார்.</li><li>அவரது கணவர் காளையார்கோயிலில் (1772) கொல்லப்பட்டார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -299,7 +499,17 @@
       "None of these"
      ],
      "answer": 0,
-     "explanation": "Paanar were <mark class=\"key\">bards who sang songs</mark> with the yazh; Paanatruppadai poems guide them to patrons.<div class=\"pts\"><b>📚 Also know</b><ul><li>Perumpanatruppadai and Sirupanatruppadai are in Pathuppattu.</li><li>Viraliyar were women dancers.</li></ul></div>"
+     "explanation": "Paanar were <mark class=\"key\">bards who sang songs</mark> with the yazh; Paanatruppadai poems guide them to patrons.<div class=\"pts\"><b>📚 Also know</b><ul><li>Perumpanatruppadai and Sirupanatruppadai are in Pathuppattu.</li><li>Viraliyar were women dancers.</li></ul></div>",
+     "ta": {
+      "text": "தமிழ் இலக்கியத்தில் 'பாணன்' என அழைக்கப்படுபவர் யார்?",
+      "options": [
+       "பாடல் பாடுபவர்",
+       "பறை அடிப்பவர்",
+       "மீன்வலை பின்னுபவர்",
+       "இவற்றில் எதுவுமில்லை"
+      ],
+      "explanation": "பாணர்கள் யாழுடன் <mark class=\"key\">பாடல் பாடும்</mark> கலைஞர்கள்; ஆற்றுப்படைப் பாடல்கள் அவர்களைப் புரவலர்களிடம் ஆற்றுப்படுத்துகின்றன.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பெரும்பாணாற்றுப்படை, சிறுபாணாற்றுப்படை ஆகியவை பத்துப்பாட்டில் உள்ளன.</li><li>விறலியர் பெண் ஆடல் கலைஞர்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -312,7 +522,17 @@
       "Puthumaipithan, S. Ramakrishnan"
      ],
      "answer": 0,
-     "explanation": "<mark class=\"key\">Akilan</mark> (1975, 'Chitirappavai') and <mark class=\"key\">Jayakanthan</mark> (2002) are the Tamil Jnanpith winners.<div class=\"pts\"><b>📚 Also know</b><ul><li>Jnanpith is India's highest literary award (first given in 1965 to G. Sankara Kurup, Malayalam).</li></ul></div>"
+     "explanation": "<mark class=\"key\">Akilan</mark> (1975, 'Chitirappavai') and <mark class=\"key\">Jayakanthan</mark> (2002) are the Tamil Jnanpith winners.<div class=\"pts\"><b>📚 Also know</b><ul><li>Jnanpith is India's highest literary award (first given in 1965 to G. Sankara Kurup, Malayalam).</li></ul></div>",
+     "ta": {
+      "text": "ஞானபீட விருது பெற்ற தமிழ் எழுத்தாளர்களைக் கண்டறிக.",
+      "options": [
+       "அகிலன், ஜெயகாந்தன்",
+       "அகிலன், சுஜாதா",
+       "ஜெயகாந்தன், ஜெயமோகன்",
+       "புதுமைப்பித்தன், எஸ். ராமகிருஷ்ணன்"
+      ],
+      "explanation": "<mark class=\"key\">அகிலன்</mark> (1975, 'சித்திரப்பாவை'), <mark class=\"key\">ஜெயகாந்தன்</mark> (2002) ஆகியோர் ஞானபீட விருது பெற்ற தமிழ் எழுத்தாளர்கள்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஞானபீடம் இந்தியாவின் மிக உயர்ந்த இலக்கிய விருது (முதலில் 1965-இல் ஜி. சங்கர குருப்புக்கு (மலையாளம்) வழங்கப்பட்டது).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -325,7 +545,17 @@
       "Both (A) and (R) are true but (R) is not the correct explanation of (A)"
      ],
      "answer": 2,
-     "explanation": "The Chola age was a golden age of Tamil literature. <mark class=\"key\">Both true, (R) explains (A)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Seevaka Sindhamani — Thiruthakka Thevar (Jain) · Kambaramayanam — Kambar · Kalingathuparani — Jayamkondar · Moovar Ula — Ottakoothar.</li></ul></div>"
+     "explanation": "The Chola age was a golden age of Tamil literature. <mark class=\"key\">Both true, (R) explains (A)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Seevaka Sindhamani — Thiruthakka Thevar (Jain) · Kambaramayanam — Kambar · Kalingathuparani — Jayamkondar · Moovar Ula — Ottakoothar.</li></ul></div>",
+     "ta": {
+      "text": "கூற்று (A): சோழர் ஆட்சியில் சேக்கிழார் பெரியபுராணத்தை எழுதினார்; சீவக சிந்தாமணியும் கம்பராமாயணமும் சோழர் காலத்திலேயே எழுதப்பட்டன.<br>காரணம் (R): சோழர் காலத்தில் தமிழ் இலக்கியம் செழித்தோங்கியது.",
+      "options": [
+       "(A) சரி, (R) தவறு",
+       "(A) தவறு, (R) சரி",
+       "(A), (R) இரண்டும் சரி; (R) என்பது (A)-க்குச் சரியான விளக்கம்",
+       "(A), (R) இரண்டும் சரி; ஆனால் (R) என்பது (A)-க்குச் சரியான விளக்கம் அல்ல"
+      ],
+      "explanation": "சோழர் காலம் தமிழ் இலக்கியத்தின் பொற்காலம். <mark class=\"key\">இரண்டும் சரி; (R), (A)-ஐ விளக்குகிறது</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சீவக சிந்தாமணி — திருத்தக்கத் தேவர் (சமணர்) · கம்பராமாயணம் — கம்பர் · கலிங்கத்துப்பரணி — ஜெயங்கொண்டார் · மூவருலா — ஒட்டக்கூத்தர்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -338,7 +568,17 @@
       "Valanadu"
      ],
      "answer": 2,
-     "explanation": "The Pandya secretariat was the <mark class=\"key\">Eluttu-Mandapam</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Mangalam — Brahmin settlements · Valanadu — Pandya administrative division.</li><li>Madurai was the Pandya capital (Korkai the early port).</li></ul></div>"
+     "explanation": "The Pandya secretariat was the <mark class=\"key\">Eluttu-Mandapam</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Mangalam — Brahmin settlements · Valanadu — Pandya administrative division.</li><li>Madurai was the Pandya capital (Korkai the early port).</li></ul></div>",
+     "ta": {
+      "text": "பாண்டிய அரசின் அரச செயலகம் எவ்வாறு அழைக்கப்பட்டது?",
+      "options": [
+       "மங்கலம்",
+       "குடி",
+       "எழுத்து மண்டபம்",
+       "வளநாடு"
+      ],
+      "explanation": "பாண்டியர் செயலகம் <mark class=\"key\">எழுத்து மண்டபம்</mark> ஆகும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மங்கலம் — பிராமணர் குடியிருப்புகள் · வளநாடு — பாண்டியர் நிர்வாகப் பிரிவு.</li><li>மதுரை பாண்டியர் தலைநகர் (கொற்கை தொடக்ககாலத் துறைமுகம்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -351,7 +591,17 @@
       "IV only"
      ],
      "answer": 3,
-     "explanation": "J. Krishnamurti, the philosopher, never received the Bharat Ratna. <mark class=\"key\">IV only</mark> is wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>M.S. Subbulakshmi — first musician to get the Bharat Ratna (1998) and Magsaysay (1974).</li><li>Kalakshetra (1936) is in Adyar, Chennai.</li></ul></div>"
+     "explanation": "J. Krishnamurti, the philosopher, never received the Bharat Ratna. <mark class=\"key\">IV only</mark> is wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>M.S. Subbulakshmi — first musician to get the Bharat Ratna (1998) and Magsaysay (1974).</li><li>Kalakshetra (1936) is in Adyar, Chennai.</li></ul></div>",
+     "ta": {
+      "text": "தவறான இணை எது?<br>I. ருக்மிணி தேவி அருண்டேல் — கலாக்ஷேத்ரா<br>II. ரவிசங்கர் — சங்கீத நாடக அகாதெமி<br>III. எம்.எஸ். சுப்புலட்சுமி — ரமோன் மகசேசே விருது<br>IV. ஜே. கிருஷ்ணமூர்த்தி — பாரத ரத்னா",
+      "options": [
+       "I, IV மட்டும்",
+       "II மட்டும்",
+       "II, III மட்டும்",
+       "IV மட்டும்"
+      ],
+      "explanation": "தத்துவஞானி ஜே. கிருஷ்ணமூர்த்தி பாரத ரத்னா பெறவில்லை. <mark class=\"key\">IV மட்டும்</mark> தவறு.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எம்.எஸ். சுப்புலட்சுமி — பாரத ரத்னா (1998), மகசேசே (1974) பெற்ற முதல் இசைக் கலைஞர்.</li><li>கலாக்ஷேத்ரா (1936) சென்னை அடையாறில் உள்ளது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -364,7 +614,17 @@
       "(A) is wrong and (R) is correct"
      ],
      "answer": 0,
-     "explanation": "VOC started the company in 1906 with ships Gaelia and Lavo to break the British India Steam Navigation monopoly. <mark class=\"key\">(R) explains (A)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>He is called 'Kappalottiya Tamizhan'.</li><li>He was imprisoned in Coimbatore jail and made to pull the oil press.</li></ul></div>"
+     "explanation": "VOC started the company in 1906 with ships Gaelia and Lavo to break the British India Steam Navigation monopoly. <mark class=\"key\">(R) explains (A)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>He is called 'Kappalottiya Tamizhan'.</li><li>He was imprisoned in Coimbatore jail and made to pull the oil press.</li></ul></div>",
+     "ta": {
+      "text": "கூற்று (A): வ.உ. சிதம்பரனார் சுதேசி நீராவிக் கப்பல் நிறுவனத்தை நிறுவினார்.<br>காரணம் (R): தூத்துக்குடி–கொழும்பு இடையேயான கப்பல் போக்குவரத்தில் பிரிட்டிஷாரின் ஏகபோகத்தை எதிர்க்க அவர் விரும்பினார்.",
+      "options": [
+       "(A), (R) இரண்டும் சரி; (R) என்பது (A)-க்குச் சரியான விளக்கம்",
+       "(A), (R) இரண்டும் சரி; (R) என்பது (A)-க்குச் சரியான விளக்கம் அல்ல",
+       "(A) சரி, (R) தவறு",
+       "(A) தவறு, (R) சரி"
+      ],
+      "explanation": "பிரிட்டிஷ் இந்திய நீராவிக் கப்பல் நிறுவனத்தின் ஏகபோகத்தை உடைக்க வ.உ.சி. 1906-இல் காலியா, லாவோ கப்பல்களுடன் நிறுவனத்தைத் தொடங்கினார். <mark class=\"key\">(R), (A)-ஐ விளக்குகிறது</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவர் 'கப்பலோட்டிய தமிழன்' என அழைக்கப்படுகிறார்.</li><li>கோயம்புத்தூர் சிறையில் அடைக்கப்பட்டுச் செக்கிழுக்க வைக்கப்பட்டார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -377,7 +637,17 @@
       "Karnataka"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">Oyilattam</mark> — a Tamil Nadu folk dance of men in a row waving cloths, popular in the south.<div class=\"pts\"><b>📚 Also know</b><ul><li>Other TN folk dances: Karagattam, Kavadiattam, Mayilattam, Poikkal Kuthirai, Kummi, Kolattam, Devarattam, Paraiattam.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Oyilattam</mark> — a Tamil Nadu folk dance of men in a row waving cloths, popular in the south.<div class=\"pts\"><b>📚 Also know</b><ul><li>Other TN folk dances: Karagattam, Kavadiattam, Mayilattam, Poikkal Kuthirai, Kummi, Kolattam, Devarattam, Paraiattam.</li></ul></div>",
+     "ta": {
+      "text": "'ஒயிலாட்டம்' எந்த மாநிலத்தின் பாரம்பரிய நாட்டுப்புற நடனம்?",
+      "options": [
+       "கேரளா",
+       "ஆந்திரப் பிரதேசம்",
+       "தமிழ்நாடு",
+       "கர்நாடகா"
+      ],
+      "explanation": "<mark class=\"key\">ஒயிலாட்டம்</mark> — ஆண்கள் வரிசையாக நின்று துணிகளை அசைத்து ஆடும் தமிழ்நாட்டு நாட்டுப்புற நடனம்; தென் மாவட்டங்களில் பிரபலம்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பிற தமிழ்நாட்டு நாட்டுப்புற நடனங்கள்: கரகாட்டம், காவடியாட்டம், மயிலாட்டம், பொய்க்கால் குதிரை, கும்மி, கோலாட்டம், தேவராட்டம், பறையாட்டம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -390,7 +660,17 @@
       "an American university"
      ],
      "answer": 0,
-     "explanation": "Madras, Bombay and Calcutta universities (1857) followed the <mark class=\"key\">University of London</mark> pattern (affiliating and examining).<div class=\"pts\"><b>📚 Also know</b><ul><li>They followed Wood's Despatch (1854), the 'Magna Carta of English education in India'.</li></ul></div>"
+     "explanation": "Madras, Bombay and Calcutta universities (1857) followed the <mark class=\"key\">University of London</mark> pattern (affiliating and examining).<div class=\"pts\"><b>📚 Also know</b><ul><li>They followed Wood's Despatch (1854), the 'Magna Carta of English education in India'.</li></ul></div>",
+     "ta": {
+      "text": "சென்னைப் பல்கலைக்கழகம் (1857) எதன் மாதிரியில் அமைக்கப்பட்டது?",
+      "options": [
+       "லண்டன் பல்கலைக்கழகம்",
+       "பஞ்சாப் பல்கலைக்கழகம்",
+       "டெல்லி பல்கலைக்கழகம்",
+       "ஓர் அமெரிக்கப் பல்கலைக்கழகம்"
+      ],
+      "explanation": "சென்னை, பம்பாய், கல்கத்தா பல்கலைக்கழகங்கள் (1857) <mark class=\"key\">லண்டன் பல்கலைக்கழக</mark> முறையைப் (இணைப்பு, தேர்வு நடத்துதல்) பின்பற்றின.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவை 'இந்தியாவில் ஆங்கிலக் கல்வியின் மகாசாசனம்' எனப்படும் வுட்டின் அறிக்கையைப் (1854) பின்பற்றின.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -403,7 +683,17 @@
       "74"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">73 rebels</mark> were shipped from Tuticorin to Penang (Prince of Wales Island) in 1802.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Marudu brothers were hanged at Tiruppathur (24 October 1801).</li></ul></div>"
+     "explanation": "<mark class=\"key\">73 rebels</mark> were shipped from Tuticorin to Penang (Prince of Wales Island) in 1802.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Marudu brothers were hanged at Tiruppathur (24 October 1801).</li></ul></div>",
+     "ta": {
+      "text": "1801 தென்னிந்தியப் புரட்சி தோல்வியடைந்த பின், ஆயுள் முழுதும் நாடு கடத்துவதற்காக எத்தனை புரட்சியாளர்கள் தூத்துக்குடிக்குக் கொண்டுசெல்லப்பட்டனர்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "<mark class=\"key\">73 புரட்சியாளர்கள்</mark> 1802-இல் தூத்துக்குடியிலிருந்து பினாங்குக்கு (வேல்ஸ் இளவரசர் தீவு) கப்பலில் அனுப்பப்பட்டனர்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மருது சகோதரர்கள் திருப்பத்தூரில் (24 அக்டோபர் 1801) தூக்கிலிடப்பட்டனர்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -416,7 +706,17 @@
       "Sparrow"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">Emerald dove</mark> (Maragatha Pura).<div class=\"pts\"><b>📚 Also know</b><ul><li>TN symbols: animal — Nilgiri tahr · tree — palmyra · flower — gloriosa lily (senganthal) · fruit — jackfruit · butterfly — Tamil yeoman.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Emerald dove</mark> (Maragatha Pura).<div class=\"pts\"><b>📚 Also know</b><ul><li>TN symbols: animal — Nilgiri tahr · tree — palmyra · flower — gloriosa lily (senganthal) · fruit — jackfruit · butterfly — Tamil yeoman.</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாட்டின் மாநிலப் பறவை எது?",
+      "options": [
+       "காகம்",
+       "மயில்",
+       "மரகதப் புறா",
+       "சிட்டுக்குருவி"
+      ],
+      "explanation": "<mark class=\"key\">மரகதப் புறா</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தமிழ்நாட்டின் சின்னங்கள்: விலங்கு — நீலகிரி வரையாடு · மரம் — பனை · மலர் — செங்காந்தள் · கனி — பலா · பட்டாம்பூச்சி — தமிழ் மறவன்.</li></ul></div>"
+     }
     }
    ]
   }

@@ -29,7 +29,17 @@
       "360"
      ],
      "answer": 2,
-     "explanation": "Every item × 3 → average × 3 = <mark class=\"key\">45</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>If every item increases by k, the average increases by k.</li><li>Average of first n natural numbers = (n + 1)/2.</li></ul></div>"
+     "explanation": "Every item × 3 → average × 3 = <mark class=\"key\">45</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>If every item increases by k, the average increases by k.</li><li>Average of first n natural numbers = (n + 1)/2.</li></ul></div>",
+     "ta": {
+      "text": "8 எண்களின் சராசரி 15. ஒவ்வோர் எண்ணையும் 3-ஆல் பெருக்கினால், புதிய சராசரி என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஒவ்வோர் உறுப்பும் × 3 → சராசரியும் × 3 = <mark class=\"key\">45</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஒவ்வோர் உறுப்பும் k கூடினால், சராசரியும் k கூடும்.</li><li>முதல் n இயல் எண்களின் சராசரி = (n + 1)/2.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "40"
      ],
      "answer": 2,
-     "explanation": "(a + b)² − (a − b)² = 4ab = 4 × 11 × 9 = <mark class=\"key\">396</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Take out the common factor first: a×b + a×c = a(b + c).</li><li>a³ − b³ = (a − b)(a² + ab + b²) · a³ + b³ = (a + b)(a² − ab + b²).</li></ul></div>"
+     "explanation": "(a + b)² − (a − b)² = 4ab = 4 × 11 × 9 = <mark class=\"key\">396</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Take out the common factor first: a×b + a×c = a(b + c).</li><li>a³ − b³ = (a − b)(a² + ab + b²) · a³ + b³ = (a + b)(a² − ab + b²).</li></ul></div>",
+     "ta": {
+      "text": "சுருக்குக: (11 + 9)² − (11 − 9)²",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "(a + b)² − (a − b)² = 4ab = 4 × 11 × 9 = <mark class=\"key\">396</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதலில் பொதுக் காரணியை வெளியே எடுக்க: a×b + a×c = a(b + c).</li><li>a³ − b³ = (a − b)(a² + ab + b²) · a³ + b³ = (a + b)(a² − ab + b²).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "11 1/9%"
      ],
      "answer": 1,
-     "explanation": "Take B = 100 → A = 110. B is less by 10 on 110 → 10/110 × 100 = <mark class=\"key\">9 1/11%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li></ul></div>"
+     "explanation": "Take B = 100 → A = 110. B is less by 10 on 110 → 10/110 × 100 = <mark class=\"key\">9 1/11%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li></ul></div>",
+     "ta": {
+      "text": "A-இன் சம்பளம் B-இன் சம்பளத்தைவிட 10% அதிகம். B-இன் சம்பளம் A-இன் சம்பளத்தைவிட எத்தனை சதவீதம் குறைவு?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "B = 100 என்க → A = 110. B 110-இல் 10 குறைவு → 10/110 × 100 = <mark class=\"key\">9 1/11%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>விலை r% உயர்ந்தால் → செலவு மாறாமல் இருக்கப் பயன்பாட்டை r/(100 + r) × 100% குறைக்கவும்.</li><li>இலாப%, நட்ட% எப்போதும் அடக்கவிலையின் மீது; தள்ளுபடி எப்போதும் குறித்த விலையின் மீது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "₹5,800"
      ],
      "answer": 0,
-     "explanation": "Interest for 3 years = ₹7,400 − ₹6,200 = ₹1,200 → one year = ₹400 → 3 years = ₹1,200 → sum = ₹6,200 − ₹1,200 = <mark class=\"key\">₹5,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For SI the interest is the same every year; for CI it grows every year.</li><li>SI = PRT/100 · Amount = P + SI.</li></ul></div>"
+     "explanation": "Interest for 3 years = ₹7,400 − ₹6,200 = ₹1,200 → one year = ₹400 → 3 years = ₹1,200 → sum = ₹6,200 − ₹1,200 = <mark class=\"key\">₹5,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For SI the interest is the same every year; for CI it grows every year.</li><li>SI = PRT/100 · Amount = P + SI.</li></ul></div>",
+     "ta": {
+      "text": "தனிவட்டியில் ஒரு தொகை 3 ஆண்டுகளில் ₹6,200 ஆகவும், 6 ஆண்டுகளில் ₹7,400 ஆகவும் ஆகிறது. அசலைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "3 ஆண்டு வட்டி = ₹7,400 − ₹6,200 = ₹1,200 → ஓராண்டு = ₹400 → 3 ஆண்டுகள் = ₹1,200 → அசல் = ₹6,200 − ₹1,200 = <mark class=\"key\">₹5,000</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனிவட்டியில் ஒவ்வோர் ஆண்டும் வட்டி ஒன்றே; கூட்டுவட்டியில் அது ஒவ்வோர் ஆண்டும் கூடும்.</li><li>தனிவட்டி = PRT/100 · தொகை = P + தனிவட்டி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "18 days"
      ],
      "answer": 3,
-     "explanation": "M₁D₁ = M₂D₂ → 18 × 15 = 15 × D → D = <mark class=\"key\">18 days</mark><br><span class=\"tip\">💡 Tip: More men → fewer days (inverse proportion).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>A and B together: ab/(a + b) days.</li><li>Wages are shared in the ratio of work done (efficiency × days).</li></ul></div>"
+     "explanation": "M₁D₁ = M₂D₂ → 18 × 15 = 15 × D → D = <mark class=\"key\">18 days</mark><br><span class=\"tip\">💡 Tip: More men → fewer days (inverse proportion).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>A and B together: ab/(a + b) days.</li><li>Wages are shared in the ratio of work done (efficiency × days).</li></ul></div>",
+     "ta": {
+      "text": "18 ஆண்கள் ஒரு சுவரை 15 நாட்களில் கட்டுவர். அதே சுவரைக் கட்ட 15 ஆண்களுக்கு எத்தனை நாட்கள் ஆகும்?",
+      "options": [
+       "16 நாட்கள்",
+       "20 நாட்கள்",
+       "21 நாட்கள்",
+       "18 நாட்கள்"
+      ],
+      "explanation": "M₁D₁ = M₂D₂ → 18 × 15 = 15 × D → D = <mark class=\"key\">18 நாட்கள்</mark><br><span class=\"tip\">💡 குறிப்பு: அதிக ஆட்கள் → குறைந்த நாட்கள் (எதிர் விகிதம்).</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>A, B இருவரும் சேர்ந்து: ab/(a + b) நாட்கள்.</li><li>கூலி செய்த வேலையின் விகிதத்தில் (திறன் × நாட்கள்) பகிரப்படும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "18 years"
      ],
      "answer": 3,
-     "explanation": "8 = 2<sup>3</sup>, so it takes 3 × 6 = <mark class=\"key\">18 years</mark><br><span class=\"tip\">💡 Tip: Under CI the multiplying factor goes up as a power, not by addition.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>For 2 years: CI − SI = P(R/100)² · for 3 years: P(R/100)²(3 + R/100).</li><li>Amount = P(1 + R/100)ⁿ · CI = Amount − P.</li></ul></div>"
+     "explanation": "8 = 2<sup>3</sup>, so it takes 3 × 6 = <mark class=\"key\">18 years</mark><br><span class=\"tip\">💡 Tip: Under CI the multiplying factor goes up as a power, not by addition.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>For 2 years: CI − SI = P(R/100)² · for 3 years: P(R/100)²(3 + R/100).</li><li>Amount = P(1 + R/100)ⁿ · CI = Amount − P.</li></ul></div>",
+     "ta": {
+      "text": "கூட்டுவட்டியில் ஒரு தொகை 6 ஆண்டுகளில் இருமடங்காகிறது. எத்தனை ஆண்டுகளில் அது 8 மடங்காகும்?",
+      "options": [
+       "17 ஆண்டுகள்",
+       "24 ஆண்டுகள்",
+       "42 ஆண்டுகள்",
+       "18 ஆண்டுகள்"
+      ],
+      "explanation": "8 = 2<sup>3</sup>; எனவே 3 × 6 = <mark class=\"key\">18 ஆண்டுகள்</mark> ஆகும்.<br><span class=\"tip\">💡 குறிப்பு: கூட்டுவட்டியில் பெருக்கல் காரணி கூட்டலாக அல்ல, அடுக்காக உயர்கிறது.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>2 ஆண்டுகளுக்கு: கூட்டுவட்டி − தனிவட்டி = P(R/100)² · 3 ஆண்டுகளுக்கு: P(R/100)²(3 + R/100).</li><li>தொகை = P(1 + R/100)ⁿ · கூட்டுவட்டி = தொகை − P.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "4/9"
      ],
      "answer": 1,
-     "explanation": "HCF = HCF(2, 4) ÷ LCM(3, 9) = 2/9 = <mark class=\"key\">2/9</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li></ul></div>"
+     "explanation": "HCF = HCF(2, 4) ÷ LCM(3, 9) = 2/9 = <mark class=\"key\">2/9</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li></ul></div>",
+     "ta": {
+      "text": "2/3, 4/9 ஆகியவற்றின் மீ.பொ.கா.-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மீ.பொ.கா. = மீ.பொ.கா.(2, 4) ÷ மீ.சி.ம.(3, 9) = 2/9 = <mark class=\"key\">2/9</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இரு எண்களின் பெருக்கற்பலன் = மீ.பொ.கா. × மீ.சி.ம. (இரண்டு எண்களுக்கு மட்டும்).</li><li>பின்னங்களின் மீ.பொ.கா. = தொகுதிகளின் மீ.பொ.கா. ÷ பகுதிகளின் மீ.சி.ம.; பின்னங்களின் மீ.சி.ம. = தொகுதிகளின் மீ.சி.ம. ÷ பகுதிகளின் மீ.பொ.கா.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "₹19,360"
      ],
      "answer": 0,
-     "explanation": "Half-yearly: rate 10% for 2 periods → 16,000 × (110/100)² = ₹19,360 → CI = <mark class=\"key\">₹3,360</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>10% for 2 years → 21% total · 10% for 3 years → 33.1% total.</li><li>For 2 years: CI − SI = P(R/100)² · for 3 years: P(R/100)²(3 + R/100).</li></ul></div>"
+     "explanation": "Half-yearly: rate 10% for 2 periods → 16,000 × (110/100)² = ₹19,360 → CI = <mark class=\"key\">₹3,360</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>10% for 2 years → 21% total · 10% for 3 years → 33.1% total.</li><li>For 2 years: CI − SI = P(R/100)² · for 3 years: P(R/100)²(3 + R/100).</li></ul></div>",
+     "ta": {
+      "text": "அரையாண்டுக்கு ஒருமுறை கூட்டப்படும் ஆண்டுக்கு 20% வீதத்தில் ₹16,000-க்கு 1 ஆண்டுக்கான கூட்டுவட்டியைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அரையாண்டு: 2 காலங்களுக்கு 10% → 16,000 × (110/100)² = ₹19,360 → கூட்டுவட்டி = <mark class=\"key\">₹3,360</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>10% 2 ஆண்டுகளுக்கு → மொத்தம் 21% · 10% 3 ஆண்டுகளுக்கு → மொத்தம் 33.1%.</li><li>2 ஆண்டுகளுக்கு: கூட்டுவட்டி − தனிவட்டி = P(R/100)² · 3 ஆண்டுகளுக்கு: P(R/100)²(3 + R/100).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "₹1,000"
      ],
      "answer": 1,
-     "explanation": "Work done is in the ratio of efficiency 1/12 : 1/18 = 18 : 12 → A's share = ₹2,000 × 18/30 = <mark class=\"key\">₹1,200</mark><br><span class=\"tip\">💡 Tip: The faster worker (fewer days) gets more.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Wages are shared in the ratio of work done (efficiency × days).</li><li>If A takes a days, A does 1/a of the work in one day.</li></ul></div>"
+     "explanation": "Work done is in the ratio of efficiency 1/12 : 1/18 = 18 : 12 → A's share = ₹2,000 × 18/30 = <mark class=\"key\">₹1,200</mark><br><span class=\"tip\">💡 Tip: The faster worker (fewer days) gets more.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Wages are shared in the ratio of work done (efficiency × days).</li><li>If A takes a days, A does 1/a of the work in one day.</li></ul></div>",
+     "ta": {
+      "text": "A ஒரு வேலையை 12 நாட்களிலும் B 18 நாட்களிலும் செய்வர். இருவரும் சேர்ந்து அதை முடித்து ₹2,000 பெறுகின்றனர். A-இன் பங்கு என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "செய்த வேலை திறன் விகிதத்தில் 1/12 : 1/18 = 18 : 12 → A-இன் பங்கு = ₹2,000 × 18/30 = <mark class=\"key\">₹1,200</mark><br><span class=\"tip\">💡 குறிப்பு: வேகமான பணியாளர் (குறைந்த நாட்கள்) அதிகம் பெறுவார்.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கூலி செய்த வேலையின் விகிதத்தில் (திறன் × நாட்கள்) பகிரப்படும்.</li><li>A ஒரு வேலையை a நாட்களில் முடித்தால், ஒரு நாளில் வேலையின் 1/a பங்கைச் செய்வார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "550"
      ],
      "answer": 0,
-     "explanation": "= [n(n + 1)/2]² = 55² = <mark class=\"key\">3,025</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1 + 2 + … + n = n(n + 1)/2 · sum of first n odd numbers = n².</li><li>Number of terms = (last − first)/d + 1.</li></ul></div>"
+     "explanation": "= [n(n + 1)/2]² = 55² = <mark class=\"key\">3,025</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1 + 2 + … + n = n(n + 1)/2 · sum of first n odd numbers = n².</li><li>Number of terms = (last − first)/d + 1.</li></ul></div>",
+     "ta": {
+      "text": "1³ + 2³ + 3³ + … + 10³-இன் மதிப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "= [n(n + 1)/2]² = 55² = <mark class=\"key\">3,025</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1 + 2 + … + n = n(n + 1)/2 · முதல் n ஒற்றை எண்களின் கூடுதல் = n².</li><li>உறுப்புகளின் எண்ணிக்கை = (கடைசி − முதல்)/d + 1.</li></ul></div>"
+     }
     }
    ]
   },
@@ -164,7 +264,17 @@
       "Brother"
      ],
      "answer": 1,
-     "explanation": "The only daughter of Geetha's father is Geetha herself, so the man is her husband. → <mark class=\"key\">Husband</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Draw a small family tree: + for male, − for female, = for couple.</li><li>'Only son of my father' = me (if I am male) · 'my mother's only daughter' = me (if I am female) or my sister.</li></ul></div>"
+     "explanation": "The only daughter of Geetha's father is Geetha herself, so the man is her husband. → <mark class=\"key\">Husband</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Draw a small family tree: + for male, − for female, = for couple.</li><li>'Only son of my father' = me (if I am male) · 'my mother's only daughter' = me (if I am female) or my sister.</li></ul></div>",
+     "ta": {
+      "text": "ஓர் ஆணை அறிமுகப்படுத்திய கீதா, 'இவரது மனைவி என் தந்தையின் ஒரே மகள்' என்றார். அந்த ஆணுக்கும் கீதாவுக்கும் உள்ள உறவு என்ன?",
+      "options": [
+       "மாமனார்",
+       "கணவர்",
+       "மகன்",
+       "சகோதரர்"
+      ],
+      "explanation": "கீதாவின் தந்தையின் ஒரே மகள் கீதாவே; எனவே அந்த ஆண் அவரது கணவர். → <mark class=\"key\">கணவர்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சிறிய குடும்ப மரம் வரைக: ஆணுக்கு +, பெண்ணுக்கு −, தம்பதிக்கு =.</li><li>'என் தந்தையின் ஒரே மகன்' = நான் (நான் ஆணாக இருந்தால்) · 'என் தாயின் ஒரே மகள்' = நான் (நான் பெண்ணாக இருந்தால்) அல்லது என் சகோதரி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -177,7 +287,17 @@
       "31"
      ],
      "answer": 3,
-     "explanation": "Pattern: consecutive prime numbers → <mark class=\"key\">31</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li></ul></div>"
+     "explanation": "Pattern: consecutive prime numbers → <mark class=\"key\">31</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li></ul></div>",
+     "ta": {
+      "text": "அடுத்த உறுப்பைக் காண்க: 13, 17, 19, 23, 29, ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: அடுத்தடுத்த பகா எண்கள் → <mark class=\"key\">31</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1–20 வரையிலான வர்க்கங்களும் 1–12 வரையிலான கனங்களும் தொடர் வினாக்களில் நேரத்தை மிச்சப்படுத்தும்.</li><li>×, வர்க்கங்கள் (n²), கனங்கள் (n³), n² ± 1, அல்லது மாறி மாறி வரும் இரு தொடர்களைத் தேடுக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -190,7 +310,17 @@
       "STV"
      ],
      "answer": 1,
-     "explanation": "Inside a group letters go +2; each group starts 4 letters after the previous one → <mark class=\"key\">RTV</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>In letter series, find the gap between letters inside a group and between groups.</li><li>Letter positions: A1 E5 J10 O15 T20 Z26 — remember 'EJOTY' (5, 10, 15, 20, 25).</li></ul></div>"
+     "explanation": "Inside a group letters go +2; each group starts 4 letters after the previous one → <mark class=\"key\">RTV</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>In letter series, find the gap between letters inside a group and between groups.</li><li>Letter positions: A1 E5 J10 O15 T20 Z26 — remember 'EJOTY' (5, 10, 15, 20, 25).</li></ul></div>",
+     "ta": {
+      "text": "விடுபட்ட குழுவைக் காண்க: FHJ, JLN, NPR, ?, VXZ",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "குழுவுக்குள் எழுத்துகள் +2 ஆகச் செல்கின்றன; ஒவ்வொரு குழுவும் முந்தையதிலிருந்து 4 எழுத்துகள் தள்ளித் தொடங்குகிறது → <mark class=\"key\">RTV</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எழுத்துத் தொடரில், குழுவுக்குள்ளும் குழுக்களுக்கு இடையேயும் உள்ள இடைவெளியைக் கண்டறிக.</li><li>எழுத்து இடங்கள்: A1 E5 J10 O15 T20 Z26 — 'EJOTY' (5, 10, 15, 20, 25) என நினைவில் கொள்க.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -203,7 +333,17 @@
       "146"
      ],
      "answer": 2,
-     "explanation": "Rule: n → n² + 1. So 12 → <mark class=\"key\">145</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li><li>Check differences first; if they grow, check the differences of the differences.</li></ul></div>"
+     "explanation": "Rule: n → n² + 1. So 12 → <mark class=\"key\">145</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li><li>Check differences first; if they grow, check the differences of the differences.</li></ul></div>",
+     "ta": {
+      "text": "7 : 50 :: 12 : ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "விதி: n → n² + 1. எனவே 12 → <mark class=\"key\">145</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1–20 வரையிலான வர்க்கங்களும் 1–12 வரையிலான கனங்களும் தொடர் வினாக்களில் நேரத்தை மிச்சப்படுத்தும்.</li><li>முதலில் வித்தியாசங்களைப் பாருங்கள்; அவை கூடினால், வித்தியாசங்களின் வித்தியாசங்களைப் பாருங்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -216,7 +356,17 @@
       "PDQJR"
      ],
      "answer": 3,
-     "explanation": "Each letter moves +3 (P → S) → MANGO becomes <mark class=\"key\">PDQJR</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Write the position numbers of both words and compare letter by letter.</li><li>Common codes: shift +k / −k, opposite letter (27 − n), reverse order, position sum.</li></ul></div>"
+     "explanation": "Each letter moves +3 (P → S) → MANGO becomes <mark class=\"key\">PDQJR</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Write the position numbers of both words and compare letter by letter.</li><li>Common codes: shift +k / −k, opposite letter (27 − n), reverse order, position sum.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு குறியீட்டில் PLANT என்பது SODQW என எழுதப்படுகிறது. அதே குறியீட்டில் MANGO எவ்வாறு எழுதப்படும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஒவ்வோர் எழுத்தும் +3 நகர்கிறது (P → S) → MANGO என்பது <mark class=\"key\">PDQJR</mark> ஆகும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இரு சொற்களின் இட எண்களையும் எழுதி, எழுத்துக்கு எழுத்து ஒப்பிடுக.</li><li>பொதுவான குறியீடுகள்: +k / −k நகர்வு, எதிர் எழுத்து (27 − n), தலைகீழ் வரிசை, இட எண் கூடுதல்.</li></ul></div>"
+     }
     }
    ]
   },
@@ -234,7 +384,17 @@
       "Erode"
      ],
      "answer": 2,
-     "explanation": "The first Samathuvapuram was opened at <mark class=\"key\">Melakottai near Madurai</mark> in 1998.<div class=\"pts\"><b>📚 Also know</b><ul><li>In a Samathuvapuram, families of all castes live side by side with one common burial ground — a model of social equality.</li><li>Named after Thanthai Periyar.</li></ul></div>"
+     "explanation": "The first Samathuvapuram was opened at <mark class=\"key\">Melakottai near Madurai</mark> in 1998.<div class=\"pts\"><b>📚 Also know</b><ul><li>In a Samathuvapuram, families of all castes live side by side with one common burial ground — a model of social equality.</li><li>Named after Thanthai Periyar.</li></ul></div>",
+     "ta": {
+      "text": "முதல் 'பெரியார் நினைவு சமத்துவபுரம்' 1998-இல் திறக்கப்பட்ட இடம்",
+      "options": [
+       "வேலூர்",
+       "காஞ்சிபுரம்",
+       "மேலக்கோட்டை (மதுரை)",
+       "ஈரோடு"
+      ],
+      "explanation": "முதல் சமத்துவபுரம் 1998-இல் <mark class=\"key\">மதுரை அருகே மேலக்கோட்டையில்</mark> திறக்கப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சமத்துவபுரத்தில் அனைத்துச் சாதிக் குடும்பங்களும் அருகருகே வாழ்கின்றன; ஒரே பொது மயானம் — சமூக சமத்துவத்தின் மாதிரி.</li><li>தந்தை பெரியாரின் பெயரால் அழைக்கப்படுகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -247,7 +407,17 @@
       "Tamil Nadu Tea Plantation Corporation"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">Aavin</mark> is the brand of the Tamil Nadu Co-operative Milk Producers' Federation (1981).<div class=\"pts\"><b>📚 Also know</b><ul><li>It follows the Anand (Amul) pattern of three-tier milk co-operatives.</li><li>Co-optex — handloom · TANTEA — tea · TNCSC — civil supplies (ration).</li></ul></div>"
+     "explanation": "<mark class=\"key\">Aavin</mark> is the brand of the Tamil Nadu Co-operative Milk Producers' Federation (1981).<div class=\"pts\"><b>📚 Also know</b><ul><li>It follows the Anand (Amul) pattern of three-tier milk co-operatives.</li><li>Co-optex — handloom · TANTEA — tea · TNCSC — civil supplies (ration).</li></ul></div>",
+     "ta": {
+      "text": "'ஆவின்' என்பது எதன் வணிகப் பெயர்?",
+      "options": [
+       "தமிழ்நாடு நுகர்பொருள் வாணிபக் கழகம்",
+       "தமிழ்நாடு கூட்டுறவுப் பால் உற்பத்தியாளர்கள் இணையம்",
+       "தமிழ்நாடு கைத்தறி நெசவாளர் சங்கம்",
+       "தமிழ்நாடு தேயிலைத் தோட்டக் கழகம்"
+      ],
+      "explanation": "<mark class=\"key\">ஆவின்</mark> என்பது தமிழ்நாடு கூட்டுறவுப் பால் உற்பத்தியாளர்கள் இணையத்தின் (1981) வணிகப் பெயர்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இது ஆனந்த் (அமுல்) மாதிரியிலான மூன்றடுக்குப் பால் கூட்டுறவு முறையைப் பின்பற்றுகிறது.</li><li>கோ-ஆப்டெக்ஸ் — கைத்தறி · TANTEA — தேயிலை · TNCSC — நுகர்பொருள் (நியாயவிலைக் கடை).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -260,7 +430,17 @@
       "TIDCO and SIPCOT"
      ],
      "answer": 0,
-     "explanation": "TNEB was split into <mark class=\"key\">TANGEDCO</mark> (generation and distribution) and <mark class=\"key\">TANTRANSCO</mark> (transmission), under the Electricity Act 2003.<div class=\"pts\"><b>📚 Also know</b><ul><li>TEDA — Tamil Nadu Energy Development Agency (renewable energy).</li><li>TNPL — Tamil Nadu Newsprint and Papers Ltd (uses bagasse).</li></ul></div>"
+     "explanation": "TNEB was split into <mark class=\"key\">TANGEDCO</mark> (generation and distribution) and <mark class=\"key\">TANTRANSCO</mark> (transmission), under the Electricity Act 2003.<div class=\"pts\"><b>📚 Also know</b><ul><li>TEDA — Tamil Nadu Energy Development Agency (renewable energy).</li><li>TNPL — Tamil Nadu Newsprint and Papers Ltd (uses bagasse).</li></ul></div>",
+     "ta": {
+      "text": "2010-இல் தமிழ்நாடு மின்சார வாரியம் TNEB லிமிடெட் மற்றும் இரண்டு நிறுவனங்களாக மறுசீரமைக்கப்பட்டது. அவை",
+      "options": [
+       "TANGEDCO, TANTRANSCO",
+       "ELCOT, TACID",
+       "TEDA, TNPL",
+       "TIDCO, SIPCOT"
+      ],
+      "explanation": "மின்சாரச் சட்டம் 2003-இன் கீழ், TNEB <mark class=\"key\">TANGEDCO</mark> (உற்பத்தி, விநியோகம்), <mark class=\"key\">TANTRANSCO</mark> (பகிர்மானம்) எனப் பிரிக்கப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>TEDA — தமிழ்நாடு எரிசக்தி மேம்பாட்டு முகமை (புதுப்பிக்கத்தக்க ஆற்றல்).</li><li>TNPL — தமிழ்நாடு செய்தித்தாள் மற்றும் காகித நிறுவனம் (கரும்புச் சக்கையைப் பயன்படுத்துகிறது).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -273,7 +453,17 @@
       "Hilton Young Commission"
      ],
      "answer": 3,
-     "explanation": "The <mark class=\"key\">Hilton Young Commission</mark> (Royal Commission on Indian Currency and Finance, 1926) suggested a central bank; RBI began on 1 April 1935.<div class=\"pts\"><b>📚 Also know</b><ul><li>RBI was nationalised on 1 January 1949; headquarters Mumbai.</li><li>Narasimham Committee — banking reforms (1991, 1998) · Chelliah — tax reforms.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">Hilton Young Commission</mark> (Royal Commission on Indian Currency and Finance, 1926) suggested a central bank; RBI began on 1 April 1935.<div class=\"pts\"><b>📚 Also know</b><ul><li>RBI was nationalised on 1 January 1949; headquarters Mumbai.</li><li>Narasimham Committee — banking reforms (1991, 1998) · Chelliah — tax reforms.</li></ul></div>",
+     "ta": {
+      "text": "இந்திய ரிசர்வ் வங்கி யாருடைய பரிந்துரையின் பேரில் அமைக்கப்பட்டது?",
+      "options": [
+       "சைமன் குழு",
+       "நரசிம்மம் குழு",
+       "செல்லையா குழு",
+       "ஹில்டன் யங் குழு"
+      ],
+      "explanation": "<mark class=\"key\">ஹில்டன் யங் குழு</mark> (இந்திய நாணயம் மற்றும் நிதி குறித்த அரச ஆணையம், 1926) ஒரு மைய வங்கியைப் பரிந்துரைத்தது; ரிசர்வ் வங்கி 1 ஏப்ரல் 1935-இல் செயல்படத் தொடங்கியது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ரிசர்வ் வங்கி 1 ஜனவரி 1949-இல் நாட்டுடைமையாக்கப்பட்டது; தலைமையகம் மும்பை.</li><li>நரசிம்மம் குழு — வங்கிச் சீர்திருத்தங்கள் (1991, 1998) · செல்லையா — வரிச் சீர்திருத்தங்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -286,7 +476,17 @@
       "Mumbai"
      ],
      "answer": 2,
-     "explanation": "SIDBI's head office is in <mark class=\"key\">Lucknow</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>NABARD (1982) — agriculture and rural credit · EXIM Bank (1982) — exports and imports.</li><li>MSMEs are the second-largest employers after agriculture.</li></ul></div>"
+     "explanation": "SIDBI's head office is in <mark class=\"key\">Lucknow</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>NABARD (1982) — agriculture and rural credit · EXIM Bank (1982) — exports and imports.</li><li>MSMEs are the second-largest employers after agriculture.</li></ul></div>",
+     "ta": {
+      "text": "1990-இல் அமைக்கப்பட்ட இந்தியச் சிறுதொழில் வளர்ச்சி வங்கியின் (SIDBI) தலைமையகம்",
+      "options": [
+       "புது டெல்லி",
+       "சென்னை",
+       "லக்னோ",
+       "மும்பை"
+      ],
+      "explanation": "SIDBI-இன் தலைமை அலுவலகம் <mark class=\"key\">லக்னோவில்</mark> உள்ளது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>NABARD (1982) — வேளாண், ஊரகக் கடன் · EXIM வங்கி (1982) — ஏற்றுமதி, இறக்குமதி.</li><li>வேளாண்மைக்கு அடுத்து அதிக வேலைவாய்ப்பு அளிப்பவை குறு, சிறு, நடுத்தரத் தொழில்கள் (MSME).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -299,7 +499,17 @@
       "₹1 lakh"
      ],
      "answer": 1,
-     "explanation": "Shishu — up to <mark class=\"key\">₹50,000</mark> · Kishore — ₹50,000 to ₹5 lakh · Tarun — ₹5 lakh to ₹10 lakh (raised to ₹20 lakh in 2024 as Tarun Plus).<div class=\"pts\"><b>📚 Also know</b><ul><li>MUDRA = Micro Units Development and Refinance Agency.</li><li>It gives loans without collateral to small, non-farm businesses.</li></ul></div>"
+     "explanation": "Shishu — up to <mark class=\"key\">₹50,000</mark> · Kishore — ₹50,000 to ₹5 lakh · Tarun — ₹5 lakh to ₹10 lakh (raised to ₹20 lakh in 2024 as Tarun Plus).<div class=\"pts\"><b>📚 Also know</b><ul><li>MUDRA = Micro Units Development and Refinance Agency.</li><li>It gives loans without collateral to small, non-farm businesses.</li></ul></div>",
+     "ta": {
+      "text": "பிரதம மந்திரி முத்ரா திட்டத்தின் (2015) கீழ் 'சிசு' கடன்கள் எதுவரை வழங்கப்படுகின்றன?",
+      "options": [
+       "₹5 லட்சம்",
+       "₹50,000",
+       "₹10 லட்சம்",
+       "₹1 லட்சம்"
+      ],
+      "explanation": "சிசு — <mark class=\"key\">₹50,000</mark> வரை · கிஷோர் — ₹50,000 முதல் ₹5 லட்சம் · தருண் — ₹5 லட்சம் முதல் ₹10 லட்சம் (2024-இல் 'தருண் பிளஸ்' ஆக ₹20 லட்சமாக உயர்த்தப்பட்டது).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>MUDRA = குறு அலகுகள் மேம்பாட்டு மற்றும் மறுநிதி முகமை.</li><li>இது சிறு, வேளாண் அல்லாத தொழில்களுக்குப் பிணையின்றிக் கடன் வழங்குகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -312,7 +522,17 @@
       "15 August 2014"
      ],
      "answer": 0,
-     "explanation": "PMJDY began on <mark class=\"key\">28 August 2014</mark> — a zero-balance bank account for every household, with a RuPay card and accident insurance.<div class=\"pts\"><b>📚 Also know</b><ul><li>Financial inclusion: banking services for everyone at low cost.</li><li>JAM trinity = Jan Dhan + Aadhaar + Mobile (used for Direct Benefit Transfer).</li></ul></div>"
+     "explanation": "PMJDY began on <mark class=\"key\">28 August 2014</mark> — a zero-balance bank account for every household, with a RuPay card and accident insurance.<div class=\"pts\"><b>📚 Also know</b><ul><li>Financial inclusion: banking services for everyone at low cost.</li><li>JAM trinity = Jan Dhan + Aadhaar + Mobile (used for Direct Benefit Transfer).</li></ul></div>",
+     "ta": {
+      "text": "நிதி உள்ளடக்கத்துக்கான பிரதம மந்திரி ஜன் தன் யோஜனா தொடங்கப்பட்ட நாள்",
+      "options": [
+       "28 ஆகஸ்ட் 2014",
+       "2 அக்டோபர் 2014",
+       "1 ஏப்ரல் 2015",
+       "15 ஆகஸ்ட் 2014"
+      ],
+      "explanation": "PMJDY <mark class=\"key\">28 ஆகஸ்ட் 2014</mark> அன்று தொடங்கியது — ஒவ்வொரு குடும்பத்துக்கும் RuPay அட்டை, விபத்துக் காப்பீட்டுடன் கூடிய பூஜ்ய இருப்பு வங்கிக் கணக்கு.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நிதி உள்ளடக்கம்: அனைவருக்கும் குறைந்த செலவில் வங்கிச் சேவைகள்.</li><li>JAM மும்மை = ஜன் தன் + ஆதார் + மொபைல் (நேரடிப் பயன் பரிமாற்றத்துக்குப் பயன்படுகிறது).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -325,7 +545,17 @@
       "(a)2 (b)4 (c)1 (d)3"
      ],
      "answer": 3,
-     "explanation": "Blue — fish · Yellow — oilseeds · Silver — eggs · Golden fibre — jute → <mark class=\"key\">(a)2 (b)4 (c)1 (d)3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Green — food grains · White — milk (Operation Flood) · Pink — onion/prawns · Golden — horticulture and honey.</li><li>Tip: Link the colour with the product — yellow mustard flowers, silver eggshell, golden jute fibre.</li></ul></div>"
+     "explanation": "Blue — fish · Yellow — oilseeds · Silver — eggs · Golden fibre — jute → <mark class=\"key\">(a)2 (b)4 (c)1 (d)3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Green — food grains · White — milk (Operation Flood) · Pink — onion/prawns · Golden — horticulture and honey.</li><li>Tip: Link the colour with the product — yellow mustard flowers, silver eggshell, golden jute fibre.</li></ul></div>",
+     "ta": {
+      "text": "புரட்சிகளை அவற்றின் உற்பத்திப் பொருட்களுடன் பொருத்துக:<br>(a) நீலம் (b) மஞ்சள் (c) வெள்ளி (d) பொன் இழை<br>1. முட்டை 2. மீன் 3. சணல் 4. எண்ணெய் வித்துகள்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "நீலம் — மீன் · மஞ்சள் — எண்ணெய் வித்துகள் · வெள்ளி — முட்டை · பொன் இழை — சணல் → <mark class=\"key\">(a)2 (b)4 (c)1 (d)3</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பசுமை — உணவு தானியங்கள் · வெண்மை — பால் (ஆபரேஷன் ஃப்ளட்) · இளஞ்சிவப்பு — வெங்காயம்/இறால் · பொன் — தோட்டக்கலை, தேன்.</li><li>குறிப்பு: நிறத்தைப் பொருளுடன் இணைத்து நினைவில் கொள்க — மஞ்சள் கடுகுப் பூ, வெள்ளி முட்டை ஓடு, பொன்னிறச் சணல் இழை.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -338,7 +568,17 @@
       "1991"
      ],
      "answer": 2,
-     "explanation": "The FRBM Act (<mark class=\"key\">2003</mark>) set targets to reduce the fiscal deficit and keep government borrowing under control.<div class=\"pts\"><b>📚 Also know</b><ul><li>Fiscal deficit = total expenditure − total receipts other than borrowings.</li><li>Revenue deficit = revenue expenditure − revenue receipts.</li></ul></div>"
+     "explanation": "The FRBM Act (<mark class=\"key\">2003</mark>) set targets to reduce the fiscal deficit and keep government borrowing under control.<div class=\"pts\"><b>📚 Also know</b><ul><li>Fiscal deficit = total expenditure − total receipts other than borrowings.</li><li>Revenue deficit = revenue expenditure − revenue receipts.</li></ul></div>",
+     "ta": {
+      "text": "நிதிப் பொறுப்பு மற்றும் வரவுசெலவுத் திட்ட மேலாண்மை (FRBM) சட்டம் இயற்றப்பட்ட ஆண்டு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "FRBM சட்டம் (<mark class=\"key\">2003</mark>) நிதிப் பற்றாக்குறையைக் குறைக்கவும், அரசின் கடன் வாங்குதலைக் கட்டுக்குள் வைக்கவும் இலக்குகளை நிர்ணயித்தது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நிதிப் பற்றாக்குறை = மொத்தச் செலவு − கடன்கள் தவிர்த்த மொத்த வரவுகள்.</li><li>வருவாய்ப் பற்றாக்குறை = வருவாய்ச் செலவு − வருவாய் வரவுகள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -351,7 +591,17 @@
       "Prices and demand"
      ],
      "answer": 1,
-     "explanation": "The Laffer curve: beyond a point, raising <mark class=\"key\">tax rates</mark> reduces <mark class=\"key\">tax revenue</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Phillips curve — inflation and unemployment · Lorenz curve / Gini — inequality · Demand curve — price and quantity demanded.</li></ul></div>"
+     "explanation": "The Laffer curve: beyond a point, raising <mark class=\"key\">tax rates</mark> reduces <mark class=\"key\">tax revenue</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Phillips curve — inflation and unemployment · Lorenz curve / Gini — inequality · Demand curve — price and quantity demanded.</li></ul></div>",
+     "ta": {
+      "text": "லாஃபர் வளைவு எவற்றுக்கு இடையேயான தொடர்பைக் காட்டுகிறது?",
+      "options": [
+       "பணவீக்கம், வேலையின்மை",
+       "வரி விகிதங்கள், வரி வருவாய்",
+       "வருமானம், ஏற்றத்தாழ்வு",
+       "விலைகள், தேவை"
+      ],
+      "explanation": "லாஃபர் வளைவு: ஒரு கட்டத்துக்கு மேல் <mark class=\"key\">வரி விகிதங்களை</mark> உயர்த்தினால் <mark class=\"key\">வரி வருவாய்</mark> குறையும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பிலிப்ஸ் வளைவு — பணவீக்கம், வேலையின்மை · லாரன்ஸ் வளைவு / கினி — ஏற்றத்தாழ்வு · தேவை வளைவு — விலை, தேவைப்படும் அளவு.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -364,7 +614,17 @@
       "6% WPI inflation"
      ],
      "answer": 0,
-     "explanation": "The target is <mark class=\"key\">4% CPI inflation (band 2%–6%)</mark>, decided by the six-member Monetary Policy Committee.<div class=\"pts\"><b>📚 Also know</b><ul><li>The RBI Governor chairs the MPC and has a casting vote.</li><li>Main tool: the repo rate.</li></ul></div>"
+     "explanation": "The target is <mark class=\"key\">4% CPI inflation (band 2%–6%)</mark>, decided by the six-member Monetary Policy Committee.<div class=\"pts\"><b>📚 Also know</b><ul><li>The RBI Governor chairs the MPC and has a casting vote.</li><li>Main tool: the repo rate.</li></ul></div>",
+     "ta": {
+      "text": "பணக் கொள்கைக் கட்டமைப்பின் (2016) கீழ் ரிசர்வ் வங்கியின் பணவீக்க இலக்கு",
+      "options": [
+       "±2% வரம்புடன் 4% நுகர்வோர் விலைக் குறியீட்டுப் பணவீக்கம்",
+       "2% நுகர்வோர் விலைக் குறியீட்டுப் பணவீக்கம்",
+       "5% GDP சுருக்கி",
+       "6% மொத்த விலைக் குறியீட்டுப் பணவீக்கம்"
+      ],
+      "explanation": "இலக்கு <mark class=\"key\">4% நுகர்வோர் விலைக் குறியீட்டுப் பணவீக்கம் (வரம்பு 2%–6%)</mark>; ஆறு உறுப்பினர் பணக் கொள்கைக் குழுவால் முடிவு செய்யப்படுகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ரிசர்வ் வங்கி ஆளுநர் பணக் கொள்கைக் குழுவுக்குத் தலைமை தாங்குகிறார்; அவருக்கு முடிவு வாக்கு உண்டு.</li><li>முக்கியக் கருவி: ரெப்போ விகிதம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -377,7 +637,17 @@
       "Empowering the rural poor and reducing poverty"
      ],
      "answer": 3,
-     "explanation": "Pudhu Vaazhvu — Tamil Nadu Empowerment and <mark class=\"key\">Poverty Reduction</mark> Project, working through village poverty-reduction committees and SHGs.<div class=\"pts\"><b>📚 Also know</b><ul><li>Its follow-up, 'Vazhndhu Kaattuvom', supports rural enterprises.</li><li>Mahalir Thittam (1997–98) built the SHG movement for women in TN.</li></ul></div>"
+     "explanation": "Pudhu Vaazhvu — Tamil Nadu Empowerment and <mark class=\"key\">Poverty Reduction</mark> Project, working through village poverty-reduction committees and SHGs.<div class=\"pts\"><b>📚 Also know</b><ul><li>Its follow-up, 'Vazhndhu Kaattuvom', supports rural enterprises.</li><li>Mahalir Thittam (1997–98) built the SHG movement for women in TN.</li></ul></div>",
+     "ta": {
+      "text": "உலக வங்கி உதவியுடன் தமிழ்நாட்டில் செயல்படுத்தப்பட்ட 'புது வாழ்வு' (2005) திட்டத்தின் நோக்கம்",
+      "options": [
+       "நெடுஞ்சாலைகள் அமைத்தல்",
+       "சென்னை மெட்ரோ விரிவாக்கம்",
+       "கடல்நீரைக் குடிநீராக்குதல்",
+       "ஊரக ஏழைகளுக்கு அதிகாரமளித்தலும் வறுமைக் குறைப்பும்"
+      ],
+      "explanation": "புது வாழ்வு — தமிழ்நாடு அதிகாரமளித்தல் மற்றும் <mark class=\"key\">வறுமைக் குறைப்புத்</mark> திட்டம்; கிராம வறுமைக் குறைப்புக் குழுக்கள், சுயஉதவிக் குழுக்கள் மூலம் செயல்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அதன் தொடர்ச்சியான 'வாழ்ந்து காட்டுவோம்' ஊரகத் தொழில்முனைவுகளுக்கு உதவுகிறது.</li><li>மகளிர் திட்டம் (1997–98) தமிழ்நாட்டில் பெண்களுக்கான சுயஉதவிக் குழு இயக்கத்தை உருவாக்கியது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -390,7 +660,17 @@
       "2006"
      ],
      "answer": 2,
-     "explanation": "Vision Tamil Nadu 2023 was released in <mark class=\"key\">2012</mark>, aiming to make TN India's most prosperous State with world-class infrastructure.<div class=\"pts\"><b>📚 Also know</b><ul><li>Later goal: a US$ 1 trillion Tamil Nadu economy by 2030.</li><li>Tamil Nadu is India's second-largest State economy.</li></ul></div>"
+     "explanation": "Vision Tamil Nadu 2023 was released in <mark class=\"key\">2012</mark>, aiming to make TN India's most prosperous State with world-class infrastructure.<div class=\"pts\"><b>📚 Also know</b><ul><li>Later goal: a US$ 1 trillion Tamil Nadu economy by 2030.</li><li>Tamil Nadu is India's second-largest State economy.</li></ul></div>",
+     "ta": {
+      "text": "உள்கட்டமைப்பு மற்றும் வளர்ச்சிக்கான நீண்டகாலத் திட்டமான 'தமிழ்நாடு தொலைநோக்கு 2023' ஆவணம் வெளியிடப்பட்ட ஆண்டு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "தமிழ்நாடு தொலைநோக்கு 2023 <mark class=\"key\">2012</mark>-இல் வெளியிடப்பட்டது; உலகத்தரம் வாய்ந்த உள்கட்டமைப்புடன் தமிழ்நாட்டை இந்தியாவின் மிகவும் வளமான மாநிலமாக்குவது அதன் நோக்கம்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பின்னைய இலக்கு: 2030-க்குள் 1 டிரில்லியன் அமெரிக்க டாலர் தமிழ்நாட்டுப் பொருளாதாரம்.</li><li>தமிழ்நாடு இந்தியாவின் இரண்டாவது பெரிய மாநிலப் பொருளாதாரம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -403,7 +683,17 @@
       "50%"
      ],
      "answer": 1,
-     "explanation": "The target is <mark class=\"key\">33%</mark> of the land area, as suggested by the National Forest Policy 1988, by planting crores of native saplings.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Nadu also has a Climate Change Mission and a Wetlands Mission.</li><li>Tip: 33% (one-third) is the national forest-cover goal too.</li></ul></div>"
+     "explanation": "The target is <mark class=\"key\">33%</mark> of the land area, as suggested by the National Forest Policy 1988, by planting crores of native saplings.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Nadu also has a Climate Change Mission and a Wetlands Mission.</li><li>Tip: 33% (one-third) is the national forest-cover goal too.</li></ul></div>",
+     "ta": {
+      "text": "'பசுமைத் தமிழ்நாடு இயக்கம்' மாநிலத்தின் காடு மற்றும் மரப் பரப்பை எதுவரை உயர்த்த இலக்கு வைத்துள்ளது?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "தேசிய வனக் கொள்கை 1988 பரிந்துரைத்தபடி, கோடிக்கணக்கான நாட்டு மரக்கன்றுகளை நட்டு, நிலப்பரப்பில் <mark class=\"key\">33%</mark> என்பதே இலக்கு.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தமிழ்நாட்டில் காலநிலை மாற்ற இயக்கமும் சதுப்புநில இயக்கமும் உள்ளன.</li><li>குறிப்பு: 33% (மூன்றில் ஒரு பங்கு) தேசியக் காடுப் பரப்பு இலக்கும் ஆகும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -416,7 +706,17 @@
       "Free cycles to students"
      ],
      "answer": 0,
-     "explanation": "Vidiyal Payanam gives <mark class=\"key\">free travel for women</mark> (and transgender persons and persons with disabilities) in government town buses.<div class=\"pts\"><b>📚 Also know</b><ul><li>It started in 2021 and increased women's mobility to work and education.</li></ul></div>"
+     "explanation": "Vidiyal Payanam gives <mark class=\"key\">free travel for women</mark> (and transgender persons and persons with disabilities) in government town buses.<div class=\"pts\"><b>📚 Also know</b><ul><li>It started in 2021 and increased women's mobility to work and education.</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாடு அரசின் 'விடியல் பயணம்' வழங்குவது",
+      "options": [
+       "நகரப் பேருந்துகளில் பெண்களுக்கு இலவசப் பயணம்",
+       "குழந்தைகளுக்குக் காலை உணவு",
+       "வீடற்றோருக்கு இரவுத் தங்குமிடம்",
+       "மாணவர்களுக்கு இலவச மிதிவண்டி"
+      ],
+      "explanation": "விடியல் பயணம் அரசு நகரப் பேருந்துகளில் <mark class=\"key\">பெண்களுக்கு</mark> (திருநங்கையர், மாற்றுத்திறனாளிகளுக்கும்) <mark class=\"key\">இலவசப் பயணம்</mark> வழங்குகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இது 2021-இல் தொடங்கி, வேலைக்கும் கல்விக்கும் பெண்களின் பயணத்தை அதிகரித்தது.</li></ul></div>"
+     }
     }
    ]
   }
