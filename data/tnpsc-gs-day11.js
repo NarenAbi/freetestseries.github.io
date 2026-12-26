@@ -29,7 +29,17 @@
       "9000"
      ],
      "answer": 1,
-     "explanation": "LCM(1 … 9) = 2³ × 3² × 5 × 7 = 8 × 9 × 5 × 7 = <mark class=\"key\">2520</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Take the highest power of each prime ≤ 9: 8 (2³), 9 (3²), 5, 7.</li><li>LCM of 1 to 10 is also 2520.</li></ul></div>"
+     "explanation": "LCM(1 … 9) = 2³ × 3² × 5 × 7 = 8 × 9 × 5 × 7 = <mark class=\"key\">2520</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Take the highest power of each prime ≤ 9: 8 (2³), 9 (3²), 5, 7.</li><li>LCM of 1 to 10 is also 2520.</li></ul></div>",
+     "ta": {
+      "text": "1 முதல் 9 வரையிலான அனைத்து எண்களாலும் சரியாக வகுபடும் மிகச்சிறிய எண்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மீ.சி.ம.(1 … 9) = 2³ × 3² × 5 × 7 = 8 × 9 × 5 × 7 = <mark class=\"key\">2520</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>9-க்கு உட்பட்ட ஒவ்வொரு பகா எண்ணின் உயர்ந்த அடுக்கை எடுக்க: 8 (2³), 9 (3²), 5, 7.</li><li>1 முதல் 10 வரையிலான எண்களின் மீ.சி.ம.-உம் 2520 தான்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "24 litres"
      ],
      "answer": 0,
-     "explanation": "Volume = 4 × 2 × 3 = 24 m³; 1 m³ = 1000 litres → <mark class=\"key\">24,000 litres</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1 litre = 1000 cm³ · 1 m³ = 1000 litres · 1 kL = 1 m³.</li></ul></div>"
+     "explanation": "Volume = 4 × 2 × 3 = 24 m³; 1 m³ = 1000 litres → <mark class=\"key\">24,000 litres</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1 litre = 1000 cm³ · 1 m³ = 1000 litres · 1 kL = 1 m³.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு மீன் தொட்டியின் அளவுகள் 4 மீ. × 2 மீ. × 3 மீ. அது எத்தனை லிட்டர் நீரைக் கொள்ளும்?",
+      "options": [
+       "24,000 லிட்டர்",
+       "2,400 லிட்டர்",
+       "240 லிட்டர்",
+       "24 லிட்டர்"
+      ],
+      "explanation": "கனஅளவு = 4 × 2 × 3 = 24 m³; 1 m³ = 1000 லிட்டர் → <mark class=\"key\">24,000 லிட்டர்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1 லிட்டர் = 1000 cm³ · 1 m³ = 1000 லிட்டர் · 1 கி.லி. = 1 m³.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "30 cm"
      ],
      "answer": 1,
-     "explanation": "Circle area = 22/7 × 14 × 14 = 616 cm². Side = √616 ≈ 24.8 ≈ <mark class=\"key\">25 cm</mark><br><span class=\"tip\">💡 Tip: 24² = 576 and 25² = 625, so √616 is just below 25.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Circle: area πr², circumference 2πr.</li></ul></div>"
+     "explanation": "Circle area = 22/7 × 14 × 14 = 616 cm². Side = √616 ≈ 24.8 ≈ <mark class=\"key\">25 cm</mark><br><span class=\"tip\">💡 Tip: 24² = 576 and 25² = 625, so √616 is just below 25.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Circle: area πr², circumference 2πr.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு சதுரத்தின் பரப்பளவு 14 செ.மீ. ஆரமுள்ள வட்டத்தின் பரப்பளவுக்குச் சமம். சதுரத்தின் பக்கத்தின் தோராய அளவு என்ன?",
+      "options": [
+       "20 செ.மீ.",
+       "25 செ.மீ.",
+       "15 செ.மீ.",
+       "30 செ.மீ."
+      ],
+      "explanation": "வட்டத்தின் பரப்பளவு = 22/7 × 14 × 14 = 616 cm². பக்கம் = √616 ≈ 24.8 ≈ <mark class=\"key\">25 செ.மீ.</mark><br><span class=\"tip\">💡 குறிப்பு: 24² = 576, 25² = 625; எனவே √616 என்பது 25-க்குச் சற்றுக் குறைவு.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வட்டம்: பரப்பளவு πr², சுற்றளவு 2πr.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "₹15,100"
      ],
      "answer": 2,
-     "explanation": "73 days = 73/365 = 1/5 year. SI = 15,000 × 4 × (1/5) / 100 = ₹120.<br>Amount = 15,000 + 120 = <mark class=\"key\">₹15,120</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>73 days = 1/5 year · 146 days = 2/5 · 219 days = 3/5 (365 = 5 × 73).</li></ul></div>"
+     "explanation": "73 days = 73/365 = 1/5 year. SI = 15,000 × 4 × (1/5) / 100 = ₹120.<br>Amount = 15,000 + 120 = <mark class=\"key\">₹15,120</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>73 days = 1/5 year · 146 days = 2/5 · 219 days = 3/5 (365 = 5 × 73).</li></ul></div>",
+     "ta": {
+      "text": "ராம் 4% தனிவட்டியில் ₹15,000-ஐ நிலை வைப்பாகச் செலுத்தினார். 73 நாட்களுக்குப் பின் அவருக்கு எவ்வளவு கிடைக்கும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "73 நாட்கள் = 73/365 = 1/5 ஆண்டு. தனிவட்டி = 15,000 × 4 × (1/5) / 100 = ₹120.<br>தொகை = 15,000 + 120 = <mark class=\"key\">₹15,120</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>73 நாட்கள் = 1/5 ஆண்டு · 146 நாட்கள் = 2/5 · 219 நாட்கள் = 3/5 (365 = 5 × 73).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "₹573"
      ],
      "answer": 1,
-     "explanation": "CP = 528 × 100/120 = ₹440. For 25% gain: SP = 440 × 125/100 = <mark class=\"key\">₹550</mark><br><span class=\"tip\">💡 Tip: Direct method: 528 × 125/120 = 550.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>SP = CP × (100 + gain%)/100 · CP = SP × 100/(100 + gain%).</li></ul></div>"
+     "explanation": "CP = 528 × 100/120 = ₹440. For 25% gain: SP = 440 × 125/100 = <mark class=\"key\">₹550</mark><br><span class=\"tip\">💡 Tip: Direct method: 528 × 125/120 = 550.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>SP = CP × (100 + gain%)/100 · CP = SP × 100/(100 + gain%).</li></ul></div>",
+     "ta": {
+      "text": "ஒரு பூந்தொட்டியை ₹528-க்கு விற்பதால் ஒரு பெண் 20% இலாபம் பெறுகிறார். 25% இலாபம் பெற அதை என்ன விலைக்கு விற்க வேண்டும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அடக்கவிலை = 528 × 100/120 = ₹440. 25% இலாபத்திற்கு: விற்பனைவிலை = 440 × 125/100 = <mark class=\"key\">₹550</mark><br><span class=\"tip\">💡 குறிப்பு: நேரடி முறை: 528 × 125/120 = 550.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வி.வி. = அ.வி. × (100 + இலாப%)/100 · அ.வி. = வி.வி. × 100/(100 + இலாப%).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "50"
      ],
      "answer": 1,
-     "explanation": "30% of 400 = 120; 25% of 120 = <mark class=\"key\">30</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Order does not matter: 25% of 400 = 100, then 30% of 100 = 30.</li></ul></div>"
+     "explanation": "30% of 400 = 120; 25% of 120 = <mark class=\"key\">30</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Order does not matter: 25% of 400 = 100, then 30% of 100 = 30.</li></ul></div>",
+     "ta": {
+      "text": "400-இன் 30%-இல் 25% என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "400-இன் 30% = 120; 120-இன் 25% = <mark class=\"key\">30</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வரிசை முக்கியமல்ல: 400-இன் 25% = 100, பின் 100-இன் 30% = 30.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "89"
      ],
      "answer": 2,
-     "explanation": "x/100 × 600 = 450 → 6x = 450 → x = <mark class=\"key\">75</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Quick check: 75% = ¾, and ¾ of 600 = 450.</li></ul></div>"
+     "explanation": "x/100 × 600 = 450 → 6x = 450 → x = <mark class=\"key\">75</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Quick check: 75% = ¾, and ¾ of 600 = 450.</li></ul></div>",
+     "ta": {
+      "text": "600-இன் x% என்பது 450 எனில், x-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "x/100 × 600 = 450 → 6x = 450 → x = <mark class=\"key\">75</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>விரைவுச் சரிபார்ப்பு: 75% = ¾; 600-இன் ¾ = 450.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "5.3"
      ],
      "answer": 1,
-     "explanation": "7/5 = x/25 → x = 7 × 25/5 = <mark class=\"key\">35</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>In a : b :: c : d, product of extremes = product of means (ad = bc).</li></ul></div>"
+     "explanation": "7/5 = x/25 → x = 7 × 25/5 = <mark class=\"key\">35</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>In a : b :: c : d, product of extremes = product of means (ad = bc).</li></ul></div>",
+     "ta": {
+      "text": "7 : 5 என்பது x : 25-உடன் விகிதசமத்தில் உள்ளது எனில், x என்பது",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "7/5 = x/25 → x = 7 × 25/5 = <mark class=\"key\">35</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>a : b :: c : d-இல் கடைசி உறுப்புகளின் பெருக்கற்பலன் = நடு உறுப்புகளின் பெருக்கற்பலன் (ad = bc).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "111 : 1000"
      ],
      "answer": 3,
-     "explanation": "6 kg = 6000 g → 666 : 6000 = (÷6) <mark class=\"key\">111 : 1000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Convert to the same unit first, then divide by the HCF.</li></ul></div>"
+     "explanation": "6 kg = 6000 g → 666 : 6000 = (÷6) <mark class=\"key\">111 : 1000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Convert to the same unit first, then divide by the HCF.</li></ul></div>",
+     "ta": {
+      "text": "666 கி.-க்கும் 6 கி.கி.-க்கும் உள்ள விகிதத்தைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "6 கி.கி. = 6000 கி. → 666 : 6000 = (÷6) <mark class=\"key\">111 : 1000</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதலில் ஒரே அலகுக்கு மாற்றி, பின் மீ.பொ.கா.-ஆல் வகுக்கவும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "₹4,085"
      ],
      "answer": 2,
-     "explanation": "15,625 × (27/25)³ = 15,625 × 19,683/15,625 = 19,683. CI = 19,683 − 15,625 = <mark class=\"key\">₹4,058</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>8% = 2/25 → rate factor 27/25; 15,625 = 25³ makes it neat.</li></ul></div>"
+     "explanation": "15,625 × (27/25)³ = 15,625 × 19,683/15,625 = 19,683. CI = 19,683 − 15,625 = <mark class=\"key\">₹4,058</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>8% = 2/25 → rate factor 27/25; 15,625 = 25³ makes it neat.</li></ul></div>",
+     "ta": {
+      "text": "₹15,625-க்கு ஆண்டுக்கு 8% வட்டி வீதத்தில் 3 ஆண்டுகளுக்கான கூட்டுவட்டியைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "15,625 × (27/25)³ = 15,625 × 19,683/15,625 = 19,683. கூட்டுவட்டி = 19,683 − 15,625 = <mark class=\"key\">₹4,058</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>8% = 2/25 → வீதக் காரணி 27/25; 15,625 = 25³ என்பதால் கணக்கு எளிதாகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -159,7 +259,17 @@
       "5 : 1"
      ],
      "answer": 3,
-     "explanation": "₹1 = 100 paise → 100 : 20 = <mark class=\"key\">5 : 1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Always convert to the same unit before writing a ratio.</li></ul></div>"
+     "explanation": "₹1 = 100 paise → 100 : 20 = <mark class=\"key\">5 : 1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Always convert to the same unit before writing a ratio.</li></ul></div>",
+     "ta": {
+      "text": "₹1-க்கும் 20 பைசாவுக்கும் உள்ள விகிதம்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "₹1 = 100 பைசா → 100 : 20 = <mark class=\"key\">5 : 1</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>விகிதம் எழுதும் முன் எப்போதும் ஒரே அலகுக்கு மாற்றுக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -172,7 +282,17 @@
       "2"
      ],
      "answer": 2,
-     "explanation": "Two different primes have no common factor except 1 → GCD = <mark class=\"key\">1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Numbers with HCF 1 are called co-primes.</li></ul></div>"
+     "explanation": "Two different primes have no common factor except 1 → GCD = <mark class=\"key\">1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Numbers with HCF 1 are called co-primes.</li></ul></div>",
+     "ta": {
+      "text": "ஏதேனும் இரண்டு (வெவ்வேறு) பகா எண்களின் மீ.பொ.வ. (GCD)",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இரண்டு வெவ்வேறு பகா எண்களுக்கு 1-ஐத் தவிர பொதுக் காரணி இல்லை → மீ.பொ.வ. = <mark class=\"key\">1</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மீ.பொ.கா. 1 ஆக உள்ள எண்கள் சார்பகா எண்கள் எனப்படும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -185,7 +305,17 @@
       "40 days"
      ],
      "answer": 0,
-     "explanation": "M₁H₁D₁ = M₂H₂D₂ → 48 × 7 × 24 = 28 × 8 × D → D = 8064/224 = <mark class=\"key\">36 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Men × hours × days = total work (man-hours).</li></ul></div>"
+     "explanation": "M₁H₁D₁ = M₂H₂D₂ → 48 × 7 × 24 = 28 × 8 × D → D = 8064/224 = <mark class=\"key\">36 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Men × hours × days = total work (man-hours).</li></ul></div>",
+     "ta": {
+      "text": "நாளொன்றுக்கு 7 மணி நேரம் வேலை செய்யும் 48 ஆண்கள் ஒரு வேலையை 24 நாட்களில் செய்வர் எனில், நாளொன்றுக்கு 8 மணி நேரம் வேலை செய்யும் 28 ஆண்கள் அதை எத்தனை நாட்களில் முடிப்பர்?",
+      "options": [
+       "36 நாட்கள்",
+       "46 நாட்கள்",
+       "38 நாட்கள்",
+       "40 நாட்கள்"
+      ],
+      "explanation": "M₁H₁D₁ = M₂H₂D₂ → 48 × 7 × 24 = 28 × 8 × D → D = 8064/224 = <mark class=\"key\">36 நாட்கள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஆட்கள் × மணிகள் × நாட்கள் = மொத்த வேலை (ஆள்-மணிகள்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -198,7 +328,17 @@
       "32 days"
      ],
      "answer": 2,
-     "explanation": "B = 1/16 − 1/48 = 3/48 − 1/48 = 2/48 = 1/24 → <mark class=\"key\">24 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Units: work = 48; A+B 3/day, A 1/day → B 2/day → 24 days.</li></ul></div>"
+     "explanation": "B = 1/16 − 1/48 = 3/48 − 1/48 = 2/48 = 1/24 → <mark class=\"key\">24 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Units: work = 48; A+B 3/day, A 1/day → B 2/day → 24 days.</li></ul></div>",
+     "ta": {
+      "text": "A, B இருவரும் சேர்ந்து ஒரு வேலையை 16 நாட்களிலும், A தனியாக 48 நாட்களிலும் செய்வர். B தனியாக எவ்வளவு காலம் எடுப்பார்?",
+      "options": [
+       "3 நாட்கள்",
+       "12 நாட்கள்",
+       "24 நாட்கள்",
+       "32 நாட்கள்"
+      ],
+      "explanation": "B = 1/16 − 1/48 = 3/48 − 1/48 = 2/48 = 1/24 → <mark class=\"key\">24 நாட்கள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அலகுகள்: வேலை = 48; A+B நாளுக்கு 3, A நாளுக்கு 1 → B நாளுக்கு 2 → 24 நாட்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -211,7 +351,17 @@
       "2 years"
      ],
      "answer": 1,
-     "explanation": "Half-yearly rate = 5%. 4851/4400 = 1.1025 = (1.05)² → 2 half-years = <mark class=\"key\">1 year</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Half-yearly: halve the rate, double the periods.</li></ul></div>"
+     "explanation": "Half-yearly rate = 5%. 4851/4400 = 1.1025 = (1.05)² → 2 half-years = <mark class=\"key\">1 year</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Half-yearly: halve the rate, double the periods.</li></ul></div>",
+     "ta": {
+      "text": "அரையாண்டுக்கு ஒருமுறை கணக்கிடப்படும் ஆண்டுக்கு 10% கூட்டுவட்டியில் ₹4,400 எவ்வளவு காலத்தில் ₹4,851 ஆகும்?",
+      "options": [
+       "6 மாதங்கள்",
+       "1 ஆண்டு",
+       "1½ ஆண்டுகள்",
+       "2 ஆண்டுகள்"
+      ],
+      "explanation": "அரையாண்டு வீதம் = 5%. 4851/4400 = 1.1025 = (1.05)² → 2 அரையாண்டுகள் = <mark class=\"key\">1 ஆண்டு</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அரையாண்டுக் கணக்கில்: வீதத்தைப் பாதியாக்கி, காலங்களை இருமடங்காக்குக.</li></ul></div>"
+     }
     }
    ]
   },
@@ -229,7 +379,17 @@
       "Andal"
      ],
      "answer": 3,
-     "explanation": "These lines are from Nachiyar Thirumozhi by <mark class=\"key\">Andal</mark>, the only woman among the twelve Azhwars. She asks the conch (Panchajanya) whether the lips of Lord Krishna smell of camphor or lotus.<div class=\"pts\"><b>📚 Also know</b><ul><li>Andal also sang the Thiruppavai (30 verses), sung in the month of Margazhi.</li><li>The 4000 hymns of the Azhwars were compiled by Nathamuni as the Nalayira Divya Prabandham.</li><li>Nammazhwar wrote Thiruvaimozhi; Madhurakavi Azhwar sang only about Nammazhwar.</li></ul></div>"
+     "explanation": "These lines are from Nachiyar Thirumozhi by <mark class=\"key\">Andal</mark>, the only woman among the twelve Azhwars. She asks the conch (Panchajanya) whether the lips of Lord Krishna smell of camphor or lotus.<div class=\"pts\"><b>📚 Also know</b><ul><li>Andal also sang the Thiruppavai (30 verses), sung in the month of Margazhi.</li><li>The 4000 hymns of the Azhwars were compiled by Nathamuni as the Nalayira Divya Prabandham.</li><li>Nammazhwar wrote Thiruvaimozhi; Madhurakavi Azhwar sang only about Nammazhwar.</li></ul></div>",
+     "ta": {
+      "text": "'கற்பூரம் நாறுமோ கமலப்பூ நாறுமோ<br>திருப்பவளச் செவ்வாய்தான் தித்தித்திருக்குமோ'<br>இவ்வரிகளைப் பாடியவர் யார்?",
+      "options": [
+       "நம்மாழ்வார்",
+       "மதுரகவி ஆழ்வார்",
+       "திருப்பாணாழ்வார்",
+       "ஆண்டாள்"
+      ],
+      "explanation": "இவ்வரிகள் பன்னிரு ஆழ்வார்களில் ஒரே பெண்ணான <mark class=\"key\">ஆண்டாள்</mark> பாடிய நாச்சியார் திருமொழியில் உள்ளன. கண்ணனின் இதழ்கள் கற்பூர மணமா, தாமரை மணமா எனச் சங்கிடம் (பாஞ்சசன்னியம்) கேட்கிறார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஆண்டாள் மார்கழி மாதத்தில் பாடப்படும் திருப்பாவையையும் (30 பாசுரங்கள்) பாடினார்.</li><li>ஆழ்வார்களின் 4000 பாசுரங்களை நாலாயிரத் திவ்வியப் பிரபந்தமாகத் தொகுத்தவர் நாதமுனி.</li><li>நம்மாழ்வார் திருவாய்மொழியைப் பாடினார்; மதுரகவி ஆழ்வார் நம்மாழ்வாரைப் பற்றி மட்டுமே பாடினார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -242,7 +402,17 @@
       "Collective economic policy"
      ],
      "answer": 2,
-     "explanation": "Under Chief Minister C.N. Annadurai, the Assembly passed the resolution adopting the <mark class=\"key\">two-language policy</mark> — Tamil and English — and rejecting compulsory Hindi.<div class=\"pts\"><b>📚 Also know</b><ul><li>The anti-Hindi agitation of 1965 was a turning point in Tamil Nadu politics.</li><li>Anna also renamed Madras State as 'Tamil Nadu' (resolution 1967, effective 14 January 1969) and gave legal validity to self-respect marriages (1967).</li></ul></div>"
+     "explanation": "Under Chief Minister C.N. Annadurai, the Assembly passed the resolution adopting the <mark class=\"key\">two-language policy</mark> — Tamil and English — and rejecting compulsory Hindi.<div class=\"pts\"><b>📚 Also know</b><ul><li>The anti-Hindi agitation of 1965 was a turning point in Tamil Nadu politics.</li><li>Anna also renamed Madras State as 'Tamil Nadu' (resolution 1967, effective 14 January 1969) and gave legal validity to self-respect marriages (1967).</li></ul></div>",
+     "ta": {
+      "text": "23 ஜனவரி 1968 அன்று தமிழ்நாடு சட்டமன்றத்தின் அவசரக் கூட்டத்தில் நிறைவேற்றப்பட்ட தீர்மானம் எது?",
+      "options": [
+       "மதுவிலக்குக் கொள்கை",
+       "மாநில சுயாட்சிக் கொள்கை",
+       "இருமொழிக் கொள்கை",
+       "கூட்டுப் பொருளாதாரக் கொள்கை"
+      ],
+      "explanation": "முதலமைச்சர் சி.என். அண்ணாதுரை தலைமையில், சட்டமன்றம் கட்டாய இந்தியை மறுத்து, தமிழ், ஆங்கிலம் ஆகிய <mark class=\"key\">இருமொழிக் கொள்கையை</mark> ஏற்கும் தீர்மானத்தை நிறைவேற்றியது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1965 இந்தி எதிர்ப்புப் போராட்டம் தமிழ்நாட்டு அரசியலில் திருப்புமுனை.</li><li>அண்ணா சென்னை மாநிலத்தை 'தமிழ்நாடு' எனப் பெயர் மாற்றினார் (தீர்மானம் 1967, நடைமுறை 14 ஜனவரி 1969); சுயமரியாதைத் திருமணங்களுக்குச் சட்ட அங்கீகாரம் அளித்தார் (1967).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -255,7 +425,17 @@
       "(ii) and (iii) only"
      ],
      "answer": 1,
-     "explanation": "The Justice Party government gave women the right to vote and contest (1921) and passed the Hindu Religious Endowments Act to control temple administration: <mark class=\"key\">(i) and (ii)</mark>. The Agriculturists' Debt Relief Act came later (1938, under Rajaji).<div class=\"pts\"><b>📚 Also know</b><ul><li>Justice Party (South Indian Liberal Federation) was founded in 1916 by Dr. T.M. Nair, P. Theagaraya Chetty and C. Natesa Mudaliar.</li><li>First Communal G.O. for reservation: 1921 (implemented 1922) · Staff Selection Board 1924 (later Madras Public Service Commission, 1929).</li><li>Dr. Muthulakshmi Reddy became the first woman legislator in India (1926).</li></ul></div>"
+     "explanation": "The Justice Party government gave women the right to vote and contest (1921) and passed the Hindu Religious Endowments Act to control temple administration: <mark class=\"key\">(i) and (ii)</mark>. The Agriculturists' Debt Relief Act came later (1938, under Rajaji).<div class=\"pts\"><b>📚 Also know</b><ul><li>Justice Party (South Indian Liberal Federation) was founded in 1916 by Dr. T.M. Nair, P. Theagaraya Chetty and C. Natesa Mudaliar.</li><li>First Communal G.O. for reservation: 1921 (implemented 1922) · Staff Selection Board 1924 (later Madras Public Service Commission, 1929).</li><li>Dr. Muthulakshmi Reddy became the first woman legislator in India (1926).</li></ul></div>",
+     "ta": {
+      "text": "பின்வருவனவற்றுள் நீதிக்கட்சியின் சாதனைகள் எவை?<br>(i) பெண்கள் தேர்தலில் போட்டியிட அனுமதிக்கப்பட்டனர்.<br>(ii) சென்னை இந்து சமய அறநிலையச் சட்டம் நிறைவேற்றப்பட்டது (1925–26).<br>(iii) விவசாயிகள் கடன் நிவாரணச் சட்டம்.",
+      "options": [
+       "(i) மட்டும்",
+       "(i) மற்றும் (ii) மட்டும்",
+       "(i) மற்றும் (iii) மட்டும்",
+       "(ii) மற்றும் (iii) மட்டும்"
+      ],
+      "explanation": "நீதிக்கட்சி அரசு பெண்களுக்கு வாக்களிக்கவும் போட்டியிடவும் உரிமை அளித்தது (1921); கோயில் நிர்வாகத்தைக் கட்டுப்படுத்த இந்து சமய அறநிலையச் சட்டத்தை நிறைவேற்றியது: <mark class=\"key\">(i) மற்றும் (ii)</mark>. விவசாயிகள் கடன் நிவாரணச் சட்டம் பின்னர் வந்தது (1938, ராஜாஜி காலத்தில்).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நீதிக்கட்சி (தென்னிந்திய நலஉரிமைச் சங்கம்) 1916-இல் டாக்டர் டி.எம். நாயர், பி. தியாகராய செட்டி, சி. நடேச முதலியார் ஆகியோரால் தொடங்கப்பட்டது.</li><li>இட ஒதுக்கீட்டுக்கான முதல் வகுப்புவாரி அரசாணை: 1921 (நடைமுறை 1922) · பணியாளர் தேர்வு வாரியம் 1924 (பின்னர் சென்னை பொதுப் பணியாளர் தேர்வாணையம், 1929).</li><li>டாக்டர் முத்துலட்சுமி ரெட்டி இந்தியாவின் முதல் பெண் சட்டமன்ற உறுப்பினர் ஆனார் (1926).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -268,7 +448,17 @@
       "(a), (b), (c), (d)"
      ],
      "answer": 2,
-     "explanation": "Rajaji began the march from Tiruchirappalli on 13 April 1930, passed through Thanjavur and Kumbakonam, then Thiruthuraipoondi, and broke the salt law at Vedaranyam on 30 April 1930: <mark class=\"key\">(a), (d), (c), (b)</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>The marchers sang 'Kathiyindri ratthamindri yuddhamondru varuguthu' written by Namakkal Kavignar Ramalingam.</li><li>Gandhi's Dandi March: 12 March – 6 April 1930.</li></ul></div>"
+     "explanation": "Rajaji began the march from Tiruchirappalli on 13 April 1930, passed through Thanjavur and Kumbakonam, then Thiruthuraipoondi, and broke the salt law at Vedaranyam on 30 April 1930: <mark class=\"key\">(a), (d), (c), (b)</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>The marchers sang 'Kathiyindri ratthamindri yuddhamondru varuguthu' written by Namakkal Kavignar Ramalingam.</li><li>Gandhi's Dandi March: 12 March – 6 April 1930.</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாட்டில் ராஜாஜி தலைமையில் நடந்த உப்புச் சத்தியாகிரகப் பயணப் பாதையை வரிசைப்படுத்துக:<br>(a) திருச்சி (b) திருத்துறைப்பூண்டி (c) கும்பகோணம் (d) தஞ்சாவூர்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ராஜாஜி 13 ஏப்ரல் 1930 அன்று திருச்சிராப்பள்ளியிலிருந்து பயணத்தைத் தொடங்கி, தஞ்சாவூர், கும்பகோணம், பின் திருத்துறைப்பூண்டி வழியாகச் சென்று, 30 ஏப்ரல் 1930 அன்று வேதாரண்யத்தில் உப்புச் சட்டத்தை மீறினார்: <mark class=\"key\">(a), (d), (c), (b)</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பயணிகள் நாமக்கல் கவிஞர் இராமலிங்கம் எழுதிய 'கத்தியின்றி ரத்தமின்றி யுத்தமொன்று வருகுது' பாடலைப் பாடினர்.</li><li>காந்தியின் தண்டி யாத்திரை: 12 மார்ச் – 6 ஏப்ரல் 1930.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -281,7 +471,17 @@
       "Women have faults but entertain guests even in poverty"
      ],
      "answer": 1,
-     "explanation": "Kural 89 (adhikaram Virundhombal): to be poor in the midst of wealth is the folly of fools who do not welcome guests. So the meaning is <mark class=\"key\">poverty amidst wealth belongs to the senseless who are inhospitable</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>'Madavar' here means foolish people, not women — a common trap.</li><li>Virundhombal (hospitality) is the 9th adhikaram of Arathuppal.</li></ul></div>"
+     "explanation": "Kural 89 (adhikaram Virundhombal): to be poor in the midst of wealth is the folly of fools who do not welcome guests. So the meaning is <mark class=\"key\">poverty amidst wealth belongs to the senseless who are inhospitable</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>'Madavar' here means foolish people, not women — a common trap.</li><li>Virundhombal (hospitality) is the 9th adhikaram of Arathuppal.</li></ul></div>",
+     "ta": {
+      "text": "'உடைமையுள் இன்மை விருந்தோம்பல் ஓம்பா<br>மடமை மடவார்கண் உண்டு'<br>இக்குறளின் சரியான பொருளைத் தேர்ந்தெடுக்க.",
+      "options": [
+       "செல்வத்தின் நடுவே வறுமை என்பது பெண்களிடையே விருந்தோம்பலின் இயல்பு",
+       "செல்வத்தின் நடுவே வறுமை என்பது விருந்தோம்பலை மறுக்கும் அறிவிலிகளின் மடமை",
+       "விருந்தோம்பாத பெண்கள் செல்வம் இருந்தும் வறுமையில் வாழ்வர்",
+       "பெண்களிடம் குறைகள் இருந்தாலும் வறுமையிலும் விருந்தினரை உபசரிப்பர்"
+      ],
+      "explanation": "குறள் 89 (விருந்தோம்பல் அதிகாரம்): செல்வம் இருந்தும் வறியராய் இருப்பது விருந்தினரை உபசரிக்காத அறிவிலிகளின் மடமையாகும். எனவே பொருள் <mark class=\"key\">செல்வத்தின் நடுவே வறுமை, விருந்தோம்பாத அறிவிலிகளுக்கே உரியது</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இங்கு 'மடவார்' என்பது அறிவிலிகளைக் குறிக்கும், பெண்களை அல்ல — இது ஒரு பொதுவான பொறி.</li><li>விருந்தோம்பல் அறத்துப்பாலின் 9-ஆவது அதிகாரம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -294,7 +494,17 @@
       "Mullaipattu"
      ],
      "answer": 0,
-     "explanation": "These lines are from <mark class=\"key\">Maduraikanchi</mark> by Mangudi Maruthanar. It advises the Pandya king Nedunchezhiyan that kings more numerous than the sand grains washed by waves have ruled and passed away.<div class=\"pts\"><b>📚 Also know</b><ul><li>Maduraikanchi is the longest of the Pathuppattu (782 lines) and describes Madurai city and its two markets (Allangadi and Nalangadi).</li><li>Nedunalvaadai — Nakkirar · Kurinjipattu — Kapilar · Mullaipattu — Napputhanar.</li></ul></div>"
+     "explanation": "These lines are from <mark class=\"key\">Maduraikanchi</mark> by Mangudi Maruthanar. It advises the Pandya king Nedunchezhiyan that kings more numerous than the sand grains washed by waves have ruled and passed away.<div class=\"pts\"><b>📚 Also know</b><ul><li>Maduraikanchi is the longest of the Pathuppattu (782 lines) and describes Madurai city and its two markets (Allangadi and Nalangadi).</li><li>Nedunalvaadai — Nakkirar · Kurinjipattu — Kapilar · Mullaipattu — Napputhanar.</li></ul></div>",
+     "ta": {
+      "text": "வாழ்வின் நிலையாமை குறித்த இவ்வரிகள் எந்த நூலில் இடம்பெற்றுள்ளன?<br>'திரையிடு மணலினும் பலரே உரைசெல<br>மலர்தலை உலகம் ஆண்டு கழிந்தோரே'",
+      "options": [
+       "மதுரைக்காஞ்சி",
+       "நெடுநல்வாடை",
+       "குறிஞ்சிப்பாட்டு",
+       "முல்லைப்பாட்டு"
+      ],
+      "explanation": "இவ்வரிகள் மாங்குடி மருதனார் இயற்றிய <mark class=\"key\">மதுரைக்காஞ்சியில்</mark> உள்ளன. அலைகள் ஒதுக்கும் மணலைவிட அதிகமான மன்னர்கள் ஆண்டு மறைந்தனர் எனப் பாண்டியன் நெடுஞ்செழியனுக்கு அறிவுறுத்துகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பத்துப்பாட்டில் மிக நீளமானது மதுரைக்காஞ்சி (782 அடிகள்); மதுரை நகரையும் அதன் இரு அங்காடிகளையும் (அல்லங்காடி, நாளங்காடி) விவரிக்கிறது.</li><li>நெடுநல்வாடை — நக்கீரர் · குறிஞ்சிப்பாட்டு — கபிலர் · முல்லைப்பாட்டு — நப்பூதனார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -307,7 +517,17 @@
       "Chinnamanur plates"
      ],
      "answer": 3,
-     "explanation": "The <mark class=\"key\">Chinnamanur plates</mark> belong to the Pandyas; they give the genealogy of the later Pandya kings.<div class=\"pts\"><b>📚 Also know</b><ul><li>Kasakudi plates (Nandivarman II) and Velurpalayam plates (Nandivarman III) are Pallava records giving their genealogy.</li><li>Simhavishnu (c. 575 CE) founded the later Pallava line; his son Mahendravarman I started rock-cut temples.</li><li>Velvikudi plates are also a Pandya record.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">Chinnamanur plates</mark> belong to the Pandyas; they give the genealogy of the later Pandya kings.<div class=\"pts\"><b>📚 Also know</b><ul><li>Kasakudi plates (Nandivarman II) and Velurpalayam plates (Nandivarman III) are Pallava records giving their genealogy.</li><li>Simhavishnu (c. 575 CE) founded the later Pallava line; his son Mahendravarman I started rock-cut temples.</li><li>Velvikudi plates are also a Pandya record.</li></ul></div>",
+     "ta": {
+      "text": "பின்வரும் செப்பேடுகளில் சிம்மவிஷ்ணு மரபுப் பல்லவர்களுடன் தொடர்பில்லாதது எது?",
+      "options": [
+       "வேலூர்பாளையம் செப்பேடுகள்",
+       "காசாக்குடி செப்பேடுகள்",
+       "காஞ்சனூர் செப்பேடுகள்",
+       "சின்னமனூர் செப்பேடுகள்"
+      ],
+      "explanation": "<mark class=\"key\">சின்னமனூர் செப்பேடுகள்</mark> பாண்டியர்களுக்கு உரியவை; பிற்காலப் பாண்டிய மன்னர்களின் வழிமுறையைத் தருகின்றன.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>காசாக்குடி செப்பேடுகள் (இரண்டாம் நந்திவர்மன்), வேலூர்பாளையம் செப்பேடுகள் (மூன்றாம் நந்திவர்மன்) பல்லவர்களின் வழிமுறையைத் தரும் பல்லவ ஆவணங்கள்.</li><li>சிம்மவிஷ்ணு (கி.பி. 575) பிற்காலப் பல்லவ மரபைத் தோற்றுவித்தார்; அவர் மகன் முதலாம் மகேந்திரவர்மன் குடைவரைக் கோயில்களைத் தொடங்கினார்.</li><li>வேள்விக்குடி செப்பேடுகளும் பாண்டிய ஆவணமே.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -320,7 +540,17 @@
       "(a)4 (b)1 (c)2 (d)3"
      ],
      "answer": 2,
-     "explanation": "Neill Statue Satyagraha, Madras — 1927 · Purna Swaraj Day celebrated — 26 January 1930 · Duke of Connaught's visit boycotted — 1921 · Justice Party lost to the Swarajists — 1926.<br>Answer: <mark class=\"key\">(a)3 (b)4 (c)1 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>The Neill statue was finally moved to the Madras Museum in 1937 under Rajaji's ministry.</li><li>In 1926 the Swarajists won, but P. Subbarayan formed an independent ministry.</li></ul></div>"
+     "explanation": "Neill Statue Satyagraha, Madras — 1927 · Purna Swaraj Day celebrated — 26 January 1930 · Duke of Connaught's visit boycotted — 1921 · Justice Party lost to the Swarajists — 1926.<br>Answer: <mark class=\"key\">(a)3 (b)4 (c)1 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>The Neill statue was finally moved to the Madras Museum in 1937 under Rajaji's ministry.</li><li>In 1926 the Swarajists won, but P. Subbarayan formed an independent ministry.</li></ul></div>",
+     "ta": {
+      "text": "நிகழ்வுகளை அவற்றின் ஆண்டுகளுடன் பொருத்துக:<br>(a) நீல் சிலை சத்தியாகிரகம் (b) பூர்ண சுயராஜ்ய தினம் (c) கன்னாட் கோமகன் வருகைப் புறக்கணிப்பு (d) தேர்தலில் நீதிக்கட்சியின் பின்னடைவு<br>1. 1921 2. 1926 3. 1927 4. 1930",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "நீல் சிலை சத்தியாகிரகம், சென்னை — 1927 · பூர்ண சுயராஜ்ய தினக் கொண்டாட்டம் — 26 ஜனவரி 1930 · கன்னாட் கோமகன் வருகை புறக்கணிப்பு — 1921 · நீதிக்கட்சி சுயராஜ்யக் கட்சியிடம் தோல்வி — 1926.<br>விடை: <mark class=\"key\">(a)3 (b)4 (c)1 (d)2</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ராஜாஜி அமைச்சரவைக் காலத்தில் 1937-இல் நீல் சிலை இறுதியாகச் சென்னை அருங்காட்சியகத்திற்கு மாற்றப்பட்டது.</li><li>1926-இல் சுயராஜ்யக் கட்சி வென்றாலும், பி. சுப்பராயன் சுயேச்சை அமைச்சரவை அமைத்தார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -333,7 +563,17 @@
       "South Indian People's Association"
      ],
      "answer": 0,
-     "explanation": "The <mark class=\"key\">Madras Native Association</mark> was founded in 1852 by Gajula Lakshminarasu Chetty and others — the first political body in the Presidency.<div class=\"pts\"><b>📚 Also know</b><ul><li>Madras Mahajana Sabha: 1884 (M. Viraraghavachari, G. Subramania Iyer, P. Ananda Charlu).</li><li>The Hindu newspaper was started in 1878 · INC's 3rd session was held in Madras (1887).</li></ul></div>"
+     "explanation": "The <mark class=\"key\">Madras Native Association</mark> was founded in 1852 by Gajula Lakshminarasu Chetty and others — the first political body in the Presidency.<div class=\"pts\"><b>📚 Also know</b><ul><li>Madras Mahajana Sabha: 1884 (M. Viraraghavachari, G. Subramania Iyer, P. Ananda Charlu).</li><li>The Hindu newspaper was started in 1878 · INC's 3rd session was held in Madras (1887).</li></ul></div>",
+     "ta": {
+      "text": "சென்னை மாகாணத்தில் தோற்றுவிக்கப்பட்ட முதல் அரசியல் அமைப்பு எது?",
+      "options": [
+       "சென்னை சுதேசி சங்கம் (Madras Native Association)",
+       "சென்னை மகாஜன சபை",
+       "தன்னாட்சி இயக்கம் (ஹோம் ரூல் லீக்)",
+       "தென்னிந்திய மக்கள் சங்கம்"
+      ],
+      "explanation": "<mark class=\"key\">சென்னை சுதேசி சங்கம்</mark> 1852-இல் கஜுலு லட்சுமிநரசு செட்டி மற்றும் பிறரால் தொடங்கப்பட்டது — மாகாணத்தின் முதல் அரசியல் அமைப்பு.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சென்னை மகாஜன சபை: 1884 (எம். வீரராகவாச்சாரி, ஜி. சுப்பிரமணிய ஐயர், பி. ஆனந்தசார்லு).</li><li>'தி இந்து' நாளிதழ் 1878-இல் தொடங்கப்பட்டது · இந்திய தேசிய காங்கிரஸின் 3-ஆவது மாநாடு சென்னையில் நடந்தது (1887).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -346,7 +586,17 @@
       "Destructive foes"
      ],
      "answer": 0,
-     "explanation": "Kural 738 says the five ornaments of a country are freedom from disease, <mark class=\"key\">wealth</mark>, rich harvest, happiness and security. The other options are things a good country must be free from.<div class=\"pts\"><b>📚 Also know</b><ul><li>This Kural is in the adhikaram 'Naadu' (Porutpal).</li><li>Porutpal deals with the State, the king, ministers, the army and friendship.</li></ul></div>"
+     "explanation": "Kural 738 says the five ornaments of a country are freedom from disease, <mark class=\"key\">wealth</mark>, rich harvest, happiness and security. The other options are things a good country must be free from.<div class=\"pts\"><b>📚 Also know</b><ul><li>This Kural is in the adhikaram 'Naadu' (Porutpal).</li><li>Porutpal deals with the State, the king, ministers, the army and friendship.</li></ul></div>",
+     "ta": {
+      "text": "வள்ளுவரின் கூற்றுப்படி நாட்டிற்கு அணிகலனாக அமைவது எது?",
+      "options": [
+       "செல்வம்",
+       "கொள்ளை நோய்கள்",
+       "பட்டினி",
+       "அழிக்கும் பகைவர்கள்"
+      ],
+      "explanation": "'பிணியின்மை செல்வம் விளைவின்பம் ஏமம் அணியென்ப நாட்டிற்கிவ் வைந்து' — குறள் 738: நோயின்மை, <mark class=\"key\">செல்வம்</mark>, விளைச்சல், இன்பம், பாதுகாப்பு ஆகிய ஐந்தும் நாட்டிற்கு அணிகள். மற்ற விடைகள் நல்ல நாடு இல்லாமல் இருக்க வேண்டியவை.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இக்குறள் பொருட்பாலின் 'நாடு' அதிகாரத்தில் உள்ளது.</li><li>பொருட்பால் அரசு, அரசன், அமைச்சர், படை, நட்பு ஆகியவற்றைப் பற்றிப் பேசுகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -359,7 +609,17 @@
       "Scholars in an assembly"
      ],
      "answer": 0,
-     "explanation": "Kural 332: 'Koothaattu avaikkuzhaam atre perunjelvam' — great wealth comes like a crowd gathering at a <mark class=\"key\">drama (koothu) stage</mark> and goes away like the crowd leaving when the play ends.<div class=\"pts\"><b>📚 Also know</b><ul><li>This is in the adhikaram 'Nilaiyaamai' (impermanence).</li><li>Valluvar repeatedly teaches that wealth, youth and life are not permanent.</li></ul></div>"
+     "explanation": "Kural 332: 'Koothaattu avaikkuzhaam atre perunjelvam' — great wealth comes like a crowd gathering at a <mark class=\"key\">drama (koothu) stage</mark> and goes away like the crowd leaving when the play ends.<div class=\"pts\"><b>📚 Also know</b><ul><li>This is in the adhikaram 'Nilaiyaamai' (impermanence).</li><li>Valluvar repeatedly teaches that wealth, youth and life are not permanent.</li></ul></div>",
+     "ta": {
+      "text": "வள்ளுவரின் கூற்றுப்படி பெருஞ்செல்வம் வந்து சேர்வது எதனுடன் ஒப்பிடப்படுகிறது?",
+      "options": [
+       "கூத்தாட்டு அவையில் கூடும் கூட்டம்",
+       "வகுப்பறையில் மாணவர்கள்",
+       "அரங்கில் ஆசிரியர்கள்",
+       "அவையில் அறிஞர்கள்"
+      ],
+      "explanation": "'கூத்தாட்டு அவைக்குழாத் தற்றே பெருஞ்செல்வம் போக்கும் அதுவிளிந் தற்று' — குறள் 332: பெருஞ்செல்வம் <mark class=\"key\">கூத்தாட்டு அவையில்</mark> கூட்டம் கூடுவது போல் வந்து, கூத்து முடிந்ததும் கூட்டம் கலைவது போல் போய்விடும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இது 'நிலையாமை' அதிகாரத்தில் உள்ளது.</li><li>செல்வம், இளமை, உயிர் நிலையானவை அல்ல என்பதை வள்ளுவர் மீண்டும் மீண்டும் உணர்த்துகிறார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -372,7 +632,17 @@
       "Bharathidasan"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">Kavi Yogi Suddhananda Bharathiyar</mark> wrote the great epic 'Bharatha Sakthi Maha Kaaviyam' (about 50,000 lines). He was the first to receive the Tamil Nadu Government's Raja Rajan award for it.<div class=\"pts\"><b>📚 Also know</b><ul><li>Somasundara Bharathiyar — Tamil scholar from Ettayapuram, fought against Hindi imposition.</li><li>Bharathidasan (Kanaka Subburathinam) — 'Puratchi Kavignar' · Sahitya Akademi for 'Pisirandhaiyar'.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Kavi Yogi Suddhananda Bharathiyar</mark> wrote the great epic 'Bharatha Sakthi Maha Kaaviyam' (about 50,000 lines). He was the first to receive the Tamil Nadu Government's Raja Rajan award for it.<div class=\"pts\"><b>📚 Also know</b><ul><li>Somasundara Bharathiyar — Tamil scholar from Ettayapuram, fought against Hindi imposition.</li><li>Bharathidasan (Kanaka Subburathinam) — 'Puratchi Kavignar' · Sahitya Akademi for 'Pisirandhaiyar'.</li></ul></div>",
+     "ta": {
+      "text": "'பாரத சக்தி காவியம்' எழுதிய தமிழ்க் கவிஞரைக் கண்டறிக.",
+      "options": [
+       "மகாகவி பாரதியார்",
+       "சோமசுந்தர பாரதியார்",
+       "சுத்தானந்த பாரதியார்",
+       "பாரதிதாசன்"
+      ],
+      "explanation": "<mark class=\"key\">கவியோகி சுத்தானந்த பாரதியார்</mark> 'பாரத சக்தி மகா காவியம்' (ஏறக்குறைய 50,000 அடிகள்) என்ற பெருங்காப்பியத்தை எழுதினார். அதற்காகத் தமிழ்நாடு அரசின் ராஜராஜன் விருதை முதலில் பெற்றவர் அவரே.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சோமசுந்தர பாரதியார் — எட்டயபுரத்தைச் சேர்ந்த தமிழறிஞர்; இந்தித் திணிப்பை எதிர்த்தவர்.</li><li>பாரதிதாசன் (கனக சுப்புரத்தினம்) — 'புரட்சிக் கவிஞர்' · 'பிசிராந்தையார்' நூலுக்குச் சாகித்திய அகாதெமி விருது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -385,7 +655,17 @@
       "Thiruvisaippa"
      ],
      "answer": 2,
-     "explanation": "Thiruvempavai (20 songs) by Manikkavasagar is part of <mark class=\"key\">Thiruvasagam</mark>, the 8th Thirumurai. Like Andal's Thiruppavai, it is sung in the month of Margazhi.<div class=\"pts\"><b>📚 Also know</b><ul><li>Manikkavasagar also wrote Thirukkovaiyar (also in the 8th Thirumurai).</li><li>The 12 Thirumurais were compiled by Nambiyandar Nambi (first 11) and Sekkizhar's Periya Puranam is the 12th.</li><li>'Thiruvasagathukku urugaar oru vasagathukkum urugaar' is a famous saying.</li></ul></div>"
+     "explanation": "Thiruvempavai (20 songs) by Manikkavasagar is part of <mark class=\"key\">Thiruvasagam</mark>, the 8th Thirumurai. Like Andal's Thiruppavai, it is sung in the month of Margazhi.<div class=\"pts\"><b>📚 Also know</b><ul><li>Manikkavasagar also wrote Thirukkovaiyar (also in the 8th Thirumurai).</li><li>The 12 Thirumurais were compiled by Nambiyandar Nambi (first 11) and Sekkizhar's Periya Puranam is the 12th.</li><li>'Thiruvasagathukku urugaar oru vasagathukkum urugaar' is a famous saying.</li></ul></div>",
+     "ta": {
+      "text": "'திருவெம்பாவை' எந்த நூலின் ஒரு பகுதி?",
+      "options": [
+       "திவ்வியப் பிரபந்தம்",
+       "திருக்கோவையார்",
+       "திருவாசகம்",
+       "திருவிசைப்பா"
+      ],
+      "explanation": "மாணிக்கவாசகர் பாடிய திருவெம்பாவை (20 பாடல்கள்) எட்டாம் திருமுறையான <mark class=\"key\">திருவாசகத்தின்</mark> பகுதி. ஆண்டாளின் திருப்பாவையைப் போல் இதுவும் மார்கழி மாதத்தில் பாடப்படுகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மாணிக்கவாசகர் திருக்கோவையாரையும் இயற்றினார் (அதுவும் எட்டாம் திருமுறை).</li><li>12 திருமுறைகளைத் தொகுத்தவர் நம்பியாண்டார் நம்பி (முதல் 11); சேக்கிழாரின் பெரியபுராணம் 12-ஆவது திருமுறை.</li><li>'திருவாசகத்துக்கு உருகார் ஒரு வாசகத்துக்கும் உருகார்' என்பது புகழ்பெற்ற பழமொழி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -398,7 +678,17 @@
       "(1) and (2)"
      ],
      "answer": 0,
-     "explanation": "Meston Award was in 1920 and the Non-Cooperation Movement began in 1920. So <mark class=\"key\">(3) and (4)</mark> are wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>Vanchinathan shot Collector Ashe at Maniyachi railway station on 17 June 1911.</li><li>V.O. Chidambaram Pillai started the Swadeshi Steam Navigation Company at Thoothukudi in 1906 — ships 'Gallia' and 'Lavo'.</li><li>Meston Award decided the financial contributions of provinces to the Centre under the 1919 Act.</li></ul></div>"
+     "explanation": "Meston Award was in 1920 and the Non-Cooperation Movement began in 1920. So <mark class=\"key\">(3) and (4)</mark> are wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>Vanchinathan shot Collector Ashe at Maniyachi railway station on 17 June 1911.</li><li>V.O. Chidambaram Pillai started the Swadeshi Steam Navigation Company at Thoothukudi in 1906 — ships 'Gallia' and 'Lavo'.</li><li>Meston Award decided the financial contributions of provinces to the Centre under the 1919 Act.</li></ul></div>",
+     "ta": {
+      "text": "பின்வருவனவற்றுள் தவறாகப் பொருத்தப்பட்ட இணைகள் எவை?<br>(1) ஆஷ் கொலை — 1911<br>(2) சுதேசி நீராவிக் கப்பல் நிறுவனம் — 1906<br>(3) மெஸ்டன் தீர்வு — 1916<br>(4) ஒத்துழையாமை இயக்கம் — 1918",
+      "options": [
+       "(3) மற்றும் (4)",
+       "(1) மற்றும் (3)",
+       "(1) மற்றும் (4)",
+       "(1) மற்றும் (2)"
+      ],
+      "explanation": "மெஸ்டன் தீர்வு 1920-இல்; ஒத்துழையாமை இயக்கம் 1920-இல் தொடங்கியது. எனவே <mark class=\"key\">(3) மற்றும் (4)</mark> தவறு.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வாஞ்சிநாதன் 17 ஜூன் 1911 அன்று மணியாச்சி இரயில் நிலையத்தில் ஆட்சியர் ஆஷைச் சுட்டார்.</li><li>வ.உ. சிதம்பரனார் 1906-இல் தூத்துக்குடியில் சுதேசி நீராவிக் கப்பல் நிறுவனத்தைத் தொடங்கினார் — 'காலியா', 'லாவோ' கப்பல்கள்.</li><li>1919 சட்டத்தின் கீழ் மாகாணங்கள் மத்திய அரசுக்குச் செலுத்த வேண்டிய நிதிப் பங்கை மெஸ்டன் தீர்வு நிர்ணயித்தது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -411,7 +701,17 @@
       "Both [A] and [R] are true but [R] is not the correct explanation of [A]"
      ],
      "answer": 1,
-     "explanation": "To stop misuse of temple funds, the Justice Party passed the Hindu Religious Endowments Act (1926 under Panagal Raja). <mark class=\"key\">Both true, [R] explains [A]</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Panagal Raja was Chief Minister of Madras 1921–26.</li><li>Justice Party also gave women the vote (1921) and passed the Communal G.O. (1921).</li></ul></div>"
+     "explanation": "To stop misuse of temple funds, the Justice Party passed the Hindu Religious Endowments Act (1926 under Panagal Raja). <mark class=\"key\">Both true, [R] explains [A]</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Panagal Raja was Chief Minister of Madras 1921–26.</li><li>Justice Party also gave women the vote (1921) and passed the Communal G.O. (1921).</li></ul></div>",
+     "ta": {
+      "text": "கூற்று [A]: நீதிக்கட்சி கோயில் நிர்வாகத்தை ஒழுங்குபடுத்த முயன்றது.<br>காரணம் [R]: இந்துக் கோயில்களுக்குப் பொறுப்பான குழுக்களும் தனிநபர்களும் அதிகாரத்தைத் தவறாகப் பயன்படுத்துவதை அது எதிர்த்தது.",
+      "options": [
+       "[A] சரி, [R] தவறு",
+       "[A], [R] இரண்டும் சரி; [R] என்பது [A]-க்குச் சரியான விளக்கம்",
+       "[A] தவறு, [R] சரி",
+       "[A], [R] இரண்டும் சரி; [R] என்பது [A]-க்குச் சரியான விளக்கம் அல்ல"
+      ],
+      "explanation": "கோயில் நிதி தவறாகப் பயன்படுத்தப்படுவதைத் தடுக்க, நீதிக்கட்சி இந்து சமய அறநிலையச் சட்டத்தை நிறைவேற்றியது (1926, பனகல் அரசர் காலத்தில்). <mark class=\"key\">இரண்டும் சரி; [R], [A]-ஐ விளக்குகிறது</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பனகல் அரசர் 1921–26-இல் சென்னை மாகாண முதலமைச்சர்.</li><li>நீதிக்கட்சி பெண்களுக்கு வாக்குரிமையும் (1921) அளித்தது; வகுப்புவாரி அரசாணையையும் (1921) நிறைவேற்றியது.</li></ul></div>"
+     }
     }
    ]
   }

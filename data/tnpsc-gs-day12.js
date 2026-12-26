@@ -29,7 +29,17 @@
       "12 days"
      ],
      "answer": 0,
-     "explanation": "Days = 12 × (512/180) × (15/32) = (12 × 512 × 15)/(180 × 32) = 92,160/5,760 = <mark class=\"key\">16 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>More work → more days; more workers → fewer days.</li></ul></div>"
+     "explanation": "Days = 12 × (512/180) × (15/32) = (12 × 512 × 15)/(180 × 32) = 92,160/5,760 = <mark class=\"key\">16 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>More work → more days; more workers → fewer days.</li></ul></div>",
+     "ta": {
+      "text": "180 மீ. நீளமுள்ள ஒரு பாயை 15 பெண்கள் 12 நாட்களில் செய்கின்றனர். 512 மீ. நீளமுள்ள பாயைச் செய்ய 32 பெண்களுக்கு எத்தனை நாட்கள் ஆகும்?",
+      "options": [
+       "16 நாட்கள்",
+       "18 நாட்கள்",
+       "14 நாட்கள்",
+       "12 நாட்கள்"
+      ],
+      "explanation": "நாட்கள் = 12 × (512/180) × (15/32) = (12 × 512 × 15)/(180 × 32) = 92,160/5,760 = <mark class=\"key\">16 நாட்கள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அதிக வேலை → அதிக நாட்கள்; அதிக ஆட்கள் → குறைந்த நாட்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "22 and 55"
      ],
      "answer": 2,
-     "explanation": "(2k + 4)/(5k + 4) = 4/9 → 18k + 36 = 20k + 16 → k = 10 → <mark class=\"key\">20 and 50</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: 24 : 54 = 4 : 9 ✓</li></ul></div>"
+     "explanation": "(2k + 4)/(5k + 4) = 4/9 → 18k + 36 = 20k + 16 → k = 10 → <mark class=\"key\">20 and 50</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: 24 : 54 = 4 : 9 ✓</li></ul></div>",
+     "ta": {
+      "text": "இரு எண்கள் 2 : 5 என்ற விகிதத்தில் உள்ளன. ஒவ்வொன்றுடனும் 4-ஐக் கூட்டினால் விகிதம் 4 : 9 ஆகிறது. அவ்வெண்கள்",
+      "options": [
+       "16 மற்றும் 40",
+       "18 மற்றும் 45",
+       "20 மற்றும் 50",
+       "22 மற்றும் 55"
+      ],
+      "explanation": "(2k + 4)/(5k + 4) = 4/9 → 18k + 36 = 20k + 16 → k = 10 → <mark class=\"key\">20 மற்றும் 50</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சரிபார்ப்பு: 24 : 54 = 4 : 9 ✓</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "9936"
      ],
      "answer": 3,
-     "explanation": "LCM(8, 9, 12) = 72. 9999 ÷ 72 leaves 63 → 9999 − 63 = <mark class=\"key\">9936</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Greatest n-digit multiple = largest n-digit number − remainder.</li></ul></div>"
+     "explanation": "LCM(8, 9, 12) = 72. 9999 ÷ 72 leaves 63 → 9999 − 63 = <mark class=\"key\">9936</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Greatest n-digit multiple = largest n-digit number − remainder.</li></ul></div>",
+     "ta": {
+      "text": "8, 9, 12 ஆகியவற்றால் சரியாக வகுபடும் மிகப்பெரிய 4 இலக்க எண்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மீ.சி.ம.(8, 9, 12) = 72. 9999 ÷ 72 மீதி 63 → 9999 − 63 = <mark class=\"key\">9936</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மிகப்பெரிய n இலக்க மடங்கு = மிகப்பெரிய n இலக்க எண் − மீதி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "63"
      ],
      "answer": 1,
-     "explanation": "Reversing raises the number by 9(b − a) = 27 → b − a = 3; a + b = 9 → a = 3, b = 6 → <mark class=\"key\">36</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: 36 + 27 = 63 ✓</li><li>(10b + a) − (10a + b) = 9(b − a).</li></ul></div>"
+     "explanation": "Reversing raises the number by 9(b − a) = 27 → b − a = 3; a + b = 9 → a = 3, b = 6 → <mark class=\"key\">36</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: 36 + 27 = 63 ✓</li><li>(10b + a) − (10a + b) = 9(b − a).</li></ul></div>",
+     "ta": {
+      "text": "ஓர் ஈரிலக்க எண்ணின் இலக்கங்களின் கூடுதல் 9. அந்த எண்ணுடன் 27-ஐக் கூட்டினால் அதன் இலக்கங்கள் இடம் மாறுகின்றன. அந்த எண்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இலக்கங்கள் இடம் மாறும்போது எண் 9(b − a) கூடுகிறது = 27 → b − a = 3; a + b = 9 → a = 3, b = 6 → <mark class=\"key\">36</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சரிபார்ப்பு: 36 + 27 = 63 ✓</li><li>(10b + a) − (10a + b) = 9(b − a).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "9%"
      ],
      "answer": 1,
-     "explanation": "SI = 7,560; time = 9/4 years. R = 7,560 × 100 / (48,000 × 9/4) = 7,56,000 / 1,08,000 = <mark class=\"key\">7%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>3 months = 1/4 year.</li></ul></div>"
+     "explanation": "SI = 7,560; time = 9/4 years. R = 7,560 × 100 / (48,000 × 9/4) = 7,56,000 / 1,08,000 = <mark class=\"key\">7%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>3 months = 1/4 year.</li></ul></div>",
+     "ta": {
+      "text": "₹48,000 தனிவட்டிக்குக் கடனாகக் கொடுக்கப்பட்டது. 2 ஆண்டுகள் 3 மாதங்களின் முடிவில் தொகை ₹55,560 ஆனது. ஆண்டு வட்டி வீதத்தைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "தனிவட்டி = 7,560; காலம் = 9/4 ஆண்டுகள். R = 7,560 × 100 / (48,000 × 9/4) = 7,56,000 / 1,08,000 = <mark class=\"key\">7%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>3 மாதங்கள் = 1/4 ஆண்டு.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "38"
      ],
      "answer": 2,
-     "explanation": "Absent = 14% of 50 = 7 → present = 50 − 7 = <mark class=\"key\">43</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Or 86% of 50 = 43.</li></ul></div>"
+     "explanation": "Absent = 14% of 50 = 7 → present = 50 − 7 = <mark class=\"key\">43</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Or 86% of 50 = 43.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு வகுப்பில் 50 மாணவர்கள் உள்ளனர். ஒரு குறிப்பிட்ட நாளில் 14% பேர் வரவில்லை எனில், எத்தனை பேர் வந்துள்ளனர்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "வராதவர்கள் = 50-இன் 14% = 7 → வந்தவர்கள் = 50 − 7 = <mark class=\"key\">43</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அல்லது 50-இன் 86% = 43.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "9831"
      ],
      "answer": 3,
-     "explanation": "LCM(4, 7, 13) = 364. 9999 ÷ 364 = 27 rem 171 → 9999 − 171 = 9828 is divisible by all → 9828 + 3 = <mark class=\"key\">9831</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Find the largest multiple of the LCM, then add the remainder.</li></ul></div>"
+     "explanation": "LCM(4, 7, 13) = 364. 9999 ÷ 364 = 27 rem 171 → 9999 − 171 = 9828 is divisible by all → 9828 + 3 = <mark class=\"key\">9831</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Find the largest multiple of the LCM, then add the remainder.</li></ul></div>",
+     "ta": {
+      "text": "4, 7, 13 ஆகியவற்றால் வகுக்கும்போது மீதி 3 தரும் மிகப்பெரிய நான்கிலக்க எண்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மீ.சி.ம.(4, 7, 13) = 364. 9999 ÷ 364 = 27, மீதி 171 → 9999 − 171 = 9828 அனைத்தாலும் வகுபடும் → 9828 + 3 = <mark class=\"key\">9831</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மீ.சி.ம.-இன் மிகப்பெரிய மடங்கைக் கண்டு, அதனுடன் மீதியைக் கூட்டுக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "48,000 sq.m"
      ],
      "answer": 1,
-     "explanation": "2(l + 0.6l) = 800 → 3.2l = 800 → l = 250 m, b = 150 m → area = <mark class=\"key\">37,500 sq.m</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Perimeter of a rectangle = 2(l + b).</li></ul></div>"
+     "explanation": "2(l + 0.6l) = 800 → 3.2l = 800 → l = 250 m, b = 150 m → area = <mark class=\"key\">37,500 sq.m</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Perimeter of a rectangle = 2(l + b).</li></ul></div>",
+     "ta": {
+      "text": "ஒரு செவ்வக வயலின் அகலம் அதன் நீளத்தில் 60%. அதன் சுற்றளவு 800 மீ. எனில், அதன் பரப்பளவு என்ன?",
+      "options": [
+       "18,750 ச.மீ.",
+       "37,500 ச.மீ.",
+       "40,000 ச.மீ.",
+       "48,000 ச.மீ."
+      ],
+      "explanation": "2(l + 0.6l) = 800 → 3.2l = 800 → l = 250 மீ., b = 150 மீ. → பரப்பளவு = <mark class=\"key\">37,500 ச.மீ.</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>செவ்வகத்தின் சுற்றளவு = 2(l + b).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "₹13,500"
      ],
      "answer": 1,
-     "explanation": "16⅔% = 1/6, so each year it keeps 5/6 of its value → 18000 × 5/6 × 5/6 = <mark class=\"key\">₹12,500</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Depreciation: P(1 − r/100)ⁿ.</li></ul></div>"
+     "explanation": "16⅔% = 1/6, so each year it keeps 5/6 of its value → 18000 × 5/6 × 5/6 = <mark class=\"key\">₹12,500</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Depreciation: P(1 − r/100)ⁿ.</li></ul></div>",
+     "ta": {
+      "text": "ஓர் இயந்திரத்தின் விலை ₹18,000; அது ஒவ்வோர் ஆண்டும் 16⅔% தேய்மானம் அடைகிறது. 2 ஆண்டுகளுக்குப் பின் அதன் மதிப்பு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "16⅔% = 1/6; எனவே ஒவ்வோர் ஆண்டும் மதிப்பில் 5/6 எஞ்சும் → 18000 × 5/6 × 5/6 = <mark class=\"key\">₹12,500</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தேய்மானம்: P(1 − r/100)ⁿ.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "10362"
      ],
      "answer": 2,
-     "explanation": "LCM(16, 24, 36, 54) = 2⁴ × 3³ = 432. Smallest 5-digit multiple: 10000 ÷ 432 ≈ 23.1 → 24 × 432 = <mark class=\"key\">10368</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Take the highest power of each prime to get the LCM.</li></ul></div>"
+     "explanation": "LCM(16, 24, 36, 54) = 2⁴ × 3³ = 432. Smallest 5-digit multiple: 10000 ÷ 432 ≈ 23.1 → 24 × 432 = <mark class=\"key\">10368</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Take the highest power of each prime to get the LCM.</li></ul></div>",
+     "ta": {
+      "text": "16, 24, 36, 54 ஆகியவற்றால் சரியாக வகுபடும் மிகச்சிறிய ஐந்திலக்க எண்ணைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மீ.சி.ம.(16, 24, 36, 54) = 2⁴ × 3³ = 432. மிகச்சிறிய 5 இலக்க மடங்கு: 10000 ÷ 432 ≈ 23.1 → 24 × 432 = <mark class=\"key\">10368</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மீ.சி.ம. காண ஒவ்வொரு பகா எண்ணின் உயர்ந்த அடுக்கை எடுக்க.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -159,7 +259,17 @@
       "4"
      ],
      "answer": 0,
-     "explanation": "Adding: 2(a + b + c) = 21k → 28 = 21k → k = 4/3. Then a + b = 6k = 8.<br>c = (a + b + c) − (a + b) = 14 − 8 = <mark class=\"key\">6</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Adding all three pair-sums gives twice the total.</li></ul></div>"
+     "explanation": "Adding: 2(a + b + c) = 21k → 28 = 21k → k = 4/3. Then a + b = 6k = 8.<br>c = (a + b + c) − (a + b) = 14 − 8 = <mark class=\"key\">6</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Adding all three pair-sums gives twice the total.</li></ul></div>",
+     "ta": {
+      "text": "(a + b) : (b + c) : (c + a) = 6 : 7 : 8 மற்றும் a + b + c = 14 எனில், c-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "கூட்ட: 2(a + b + c) = 21k → 28 = 21k → k = 4/3. எனவே a + b = 6k = 8.<br>c = (a + b + c) − (a + b) = 14 − 8 = <mark class=\"key\">6</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மூன்று இணைக் கூடுதல்களையும் கூட்டினால் மொத்தத்தின் இருமடங்கு கிடைக்கும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -172,7 +282,17 @@
       "320"
      ],
      "answer": 3,
-     "explanation": "Alligation: girls : boys = (75 − 70) : (85 − 75) = 5 : 10 = 1 : 2.<br>Boys = 480 × 2/3 = <mark class=\"key\">320</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: girls 160 × 0.85 = 136, boys 320 × 0.7 = 224 → 360/480 = 75% ✓</li></ul></div>"
+     "explanation": "Alligation: girls : boys = (75 − 70) : (85 − 75) = 5 : 10 = 1 : 2.<br>Boys = 480 × 2/3 = <mark class=\"key\">320</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: girls 160 × 0.85 = 136, boys 320 × 0.7 = 224 → 360/480 = 75% ✓</li></ul></div>",
+     "ta": {
+      "text": "480 மாணவர்கள் எழுதிய ஒரு தேர்வில் மாணவிகளில் 85%-உம் மாணவர்களில் 70%-உம் தேர்ச்சி பெற்றனர். மொத்தத் தேர்ச்சி சதவீதம் 75% எனில், எத்தனை மாணவர்கள் (ஆண்கள்) தேர்வு எழுதினர்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "கலப்பு விதி: மாணவிகள் : மாணவர்கள் = (75 − 70) : (85 − 75) = 5 : 10 = 1 : 2.<br>மாணவர்கள் = 480 × 2/3 = <mark class=\"key\">320</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சரிபார்ப்பு: மாணவிகள் 160 × 0.85 = 136, மாணவர்கள் 320 × 0.7 = 224 → 360/480 = 75% ✓</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -185,7 +305,17 @@
       "₹1,000"
      ],
      "answer": 3,
-     "explanation": "B = 1600 × 5/8 = <mark class=\"key\">₹1,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A gets 600; check 600 + 1000 = 1600 ✓</li></ul></div>"
+     "explanation": "B = 1600 × 5/8 = <mark class=\"key\">₹1,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A gets 600; check 600 + 1000 = 1600 ✓</li></ul></div>",
+     "ta": {
+      "text": "₹1,600-ஐ A, B இடையே 3 : 5 என்ற விகிதத்தில் பிரித்தால், B-இன் பங்கு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "B = 1600 × 5/8 = <mark class=\"key\">₹1,000</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>A-க்கு 600; சரிபார்ப்பு 600 + 1000 = 1600 ✓</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -198,7 +328,17 @@
       "14%"
      ],
      "answer": 2,
-     "explanation": "Interest = 79,040 − 52,000 = 27,040. R = 27,040 × 100 / (52,000 × 4) = 27,04,000 / 2,08,000 = <mark class=\"key\">13%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: 13% of 52,000 = 6,760 per year × 4 = 27,040 ✓</li></ul></div>"
+     "explanation": "Interest = 79,040 − 52,000 = 27,040. R = 27,040 × 100 / (52,000 × 4) = 27,04,000 / 2,08,000 = <mark class=\"key\">13%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: 13% of 52,000 = 6,760 per year × 4 = 27,040 ✓</li></ul></div>",
+     "ta": {
+      "text": "சதீஷ் ₹52,000-ஐத் தனிவட்டிக்குக் கடன் வாங்கினார். 4 ஆண்டுகளுக்குப் பின் மொத்தம் ₹79,040 திருப்பிச் செலுத்தினார். வட்டி வீதத்தைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "வட்டி = 79,040 − 52,000 = 27,040. R = 27,040 × 100 / (52,000 × 4) = 27,04,000 / 2,08,000 = <mark class=\"key\">13%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சரிபார்ப்பு: 52,000-இன் 13% = ஆண்டுக்கு 6,760 × 4 = 27,040 ✓</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -211,7 +351,17 @@
       "2171"
      ],
      "answer": 0,
-     "explanation": "a² − b² = (a + b)(a − b). Dividing by (a + b) leaves a − b = 4356 − 2171 = <mark class=\"key\">2185</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Look for algebraic identities before multiplying big numbers.</li></ul></div>"
+     "explanation": "a² − b² = (a + b)(a − b). Dividing by (a + b) leaves a − b = 4356 − 2171 = <mark class=\"key\">2185</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Look for algebraic identities before multiplying big numbers.</li></ul></div>",
+     "ta": {
+      "text": "சுருக்குக: (4356 × 4356 − 2171 × 2171) ÷ (4356 + 2171)",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "a² − b² = (a + b)(a − b). (a + b)-ஆல் வகுத்தால் a − b = 4356 − 2171 = <mark class=\"key\">2185</mark> எஞ்சும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பெரிய எண்களைப் பெருக்கும் முன் இயற்கணித முற்றொருமைகளைத் தேடுக.</li></ul></div>"
+     }
     }
    ]
   },
@@ -229,7 +379,17 @@
       "Swadeshi Movement"
      ],
      "answer": 1,
-     "explanation": "The strikes, burning of the Sulur aerodrome near Coimbatore and open clashes with police all happened in 1942 during the <mark class=\"key\">Quit India Movement</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Quit India Resolution: 8 August 1942, Gowalia Tank, Bombay · Gandhi's call: 'Do or Die'.</li><li>It followed the failure of the Cripps Mission (March 1942).</li><li>Leaders like Aruna Asaf Ali, Jayaprakash Narayan and Usha Mehta (secret Congress Radio) became famous during this movement.</li></ul></div>"
+     "explanation": "The strikes, burning of the Sulur aerodrome near Coimbatore and open clashes with police all happened in 1942 during the <mark class=\"key\">Quit India Movement</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Quit India Resolution: 8 August 1942, Gowalia Tank, Bombay · Gandhi's call: 'Do or Die'.</li><li>It followed the failure of the Cripps Mission (March 1942).</li><li>Leaders like Aruna Asaf Ali, Jayaprakash Narayan and Usha Mehta (secret Congress Radio) became famous during this movement.</li></ul></div>",
+     "ta": {
+      "text": "பத்தியைப் படித்து விடையளிக்க: 'தென்னிந்தியாவில் மேற்கு கோதாவரி மாவட்டத்தின் பீமாவரம் இயக்கத்தின் மையமாக இருந்தது. கொல்லங்கோட்டில் ஊர்வலத்திற்குத் தலைமை தாங்கிய மாணவர்கள் காவல்துறையின் துப்பாக்கிகளுக்கு நெஞ்சைக் காட்டினர். தமிழ்நாட்டில் சென்னையின் புகழ்பெற்ற பக்கிங்ஹாம், கர்நாடிக் ஆலைகள் உட்பட ஏறக்குறைய அனைத்து ஆலைகளும் வேலைநிறுத்தம் செய்தன. கோயம்புத்தூர் இராணுவ விமானதளம் முழுமையாக எரிக்கப்பட்டது.' இது எந்த இயக்கத்தை விவரிக்கிறது?",
+      "options": [
+       "சட்டமறுப்பு இயக்கம்",
+       "வெள்ளையனே வெளியேறு இயக்கம்",
+       "ஒத்துழையாமை இயக்கம்",
+       "சுதேசி இயக்கம்"
+      ],
+      "explanation": "வேலைநிறுத்தங்கள், கோயம்புத்தூர் அருகே சூலூர் விமானதளம் எரிப்பு, காவல்துறையுடன் நேரடி மோதல்கள் அனைத்தும் 1942-இல் <mark class=\"key\">வெள்ளையனே வெளியேறு இயக்கத்தின்</mark> போது நடந்தவை.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வெள்ளையனே வெளியேறு தீர்மானம்: 8 ஆகஸ்ட் 1942, கோவாலியா டேங்க், பம்பாய் · காந்தியின் முழக்கம்: 'செய் அல்லது செத்து மடி'.</li><li>இது கிரிப்ஸ் தூதுக்குழுவின் தோல்விக்குப் பின் (மார்ச் 1942) வந்தது.</li><li>அருணா ஆசஃப் அலி, ஜெயப்பிரகாஷ் நாராயண், உஷா மேத்தா (ரகசியக் காங்கிரஸ் வானொலி) போன்ற தலைவர்கள் இவ்வியக்கத்தின்போது புகழ்பெற்றனர்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -242,7 +402,17 @@
       "1, 2, 3 and 4 are correct"
      ],
      "answer": 3,
-     "explanation": "All four statements are true: <mark class=\"key\">1, 2, 3 and 4</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Khudai Khidmatgars ('Servants of God') — also called the Red Shirts — was a non-violent movement founded in 1929 in the North-West Frontier Province.</li><li>He received the Bharat Ratna in 1987 — the first non-Indian citizen to get it.</li></ul></div>"
+     "explanation": "All four statements are true: <mark class=\"key\">1, 2, 3 and 4</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Khudai Khidmatgars ('Servants of God') — also called the Red Shirts — was a non-violent movement founded in 1929 in the North-West Frontier Province.</li><li>He received the Bharat Ratna in 1987 — the first non-Indian citizen to get it.</li></ul></div>",
+     "ta": {
+      "text": "கான் அப்துல் கஃபார் கான் பற்றிய கூற்றுகளில் சரியானவை எவை?<br>1. அவர் ஒரு பஷ்தூன் தலைவர்.<br>2. அவர் பாட்ஷா கான் என அறியப்பட்டார்.<br>3. அவர் எல்லைக் காந்தி என மக்களால் அழைக்கப்பட்டார்.<br>4. அவர் குதாய் கித்மத்கார் அமைப்பைத் தோற்றுவித்தார்.",
+      "options": [
+       "1 மற்றும் 2 சரி",
+       "4 மற்றும் 1 சரி",
+       "3 மற்றும் 2 சரி",
+       "1, 2, 3 மற்றும் 4 சரி"
+      ],
+      "explanation": "நான்கு கூற்றுகளும் சரி: <mark class=\"key\">1, 2, 3 மற்றும் 4</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>குதாய் கித்மத்கார் ('இறைவனின் சேவகர்கள்') — செஞ்சட்டையினர் எனவும் அழைக்கப்பட்டது — 1929-இல் வடமேற்கு எல்லைப்புற மாகாணத்தில் தொடங்கப்பட்ட அகிம்சை இயக்கம்.</li><li>அவர் 1987-இல் பாரத ரத்னா பெற்றார் — அதைப் பெற்ற முதல் இந்தியர் அல்லாத குடிமகன்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -255,7 +425,17 @@
       "4 only"
      ],
      "answer": 1,
-     "explanation": "The Lothal dock is about 214–219 m LONG and about 37 m WIDE — statement 2 swaps length and width. So the incorrect one is <mark class=\"key\">2 only</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Lothal is in Gujarat and was excavated by S.R. Rao; it is the oldest known dockyard in the world.</li><li>Other finds at Lothal: bead-making factory, ivory scale, Persian Gulf seal.</li><li>Dholavira (Gujarat) is a UNESCO World Heritage Site (2021) — famous for water reservoirs.</li></ul></div>"
+     "explanation": "The Lothal dock is about 214–219 m LONG and about 37 m WIDE — statement 2 swaps length and width. So the incorrect one is <mark class=\"key\">2 only</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Lothal is in Gujarat and was excavated by S.R. Rao; it is the oldest known dockyard in the world.</li><li>Other finds at Lothal: bead-making factory, ivory scale, Persian Gulf seal.</li><li>Dholavira (Gujarat) is a UNESCO World Heritage Site (2021) — famous for water reservoirs.</li></ul></div>",
+     "ta": {
+      "text": "சிந்து நகரமான லோத்தல் பற்றிய கூற்றுகளில் தவறானது எது?<br>1. அது காம்பே வளைகுடாவில் உள்ளது.<br>2. அதில் 216 மீட்டர் அகலமும் 37 மீட்டர் நீளமும் உள்ள கப்பல் துறை உள்ளது.<br>3. கப்பல் துறை போகாவா நதியுடன் இணைக்கப்பட்டிருந்தது.<br>4. அது அயல்நாட்டு வணிகம் நடந்த ஒரு துறைமுக நகரம்.",
+      "options": [
+       "1 மட்டும்",
+       "2 மட்டும்",
+       "3 மட்டும்",
+       "4 மட்டும்"
+      ],
+      "explanation": "லோத்தல் கப்பல் துறை ஏறக்குறைய 214–219 மீ. நீளமும் 37 மீ. அகலமும் கொண்டது — கூற்று 2 நீளத்தையும் அகலத்தையும் மாற்றிக் கூறுகிறது. எனவே தவறானது <mark class=\"key\">2 மட்டும்</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>லோத்தல் குஜராத்தில் உள்ளது; எஸ்.ஆர். ராவ் அகழ்வாய்வு செய்தார்; உலகின் மிகப் பழமையான கப்பல் துறை.</li><li>லோத்தலின் பிற கண்டுபிடிப்புகள்: மணி செய்யும் தொழிற்கூடம், தந்த அளவுகோல், பாரசீக வளைகுடா முத்திரை.</li><li>தோலாவிரா (குஜராத்) யுனெஸ்கோ உலகப் பாரம்பரியச் சின்னம் (2021) — நீர்த்தேக்கங்களுக்குப் புகழ்பெற்றது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -268,7 +448,17 @@
       "(a)1 (b)4 (c)3 (d)2"
      ],
      "answer": 1,
-     "explanation": "Khordad Sal — birthday of Zoroaster (Parsi) · Gurpurab — birth anniversaries of the Sikh Gurus · Vesak — Buddha's birth, enlightenment and death (Buddhist/Tibetan) · Naw Ruz — Baha'i new year.<br>So: <mark class=\"key\">(a)2 (b)1 (c)4 (d)3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Losar is the Tibetan New Year · Navroz is also the Parsi New Year.</li><li>The Baha'i Lotus Temple is in New Delhi.</li></ul></div>"
+     "explanation": "Khordad Sal — birthday of Zoroaster (Parsi) · Gurpurab — birth anniversaries of the Sikh Gurus · Vesak — Buddha's birth, enlightenment and death (Buddhist/Tibetan) · Naw Ruz — Baha'i new year.<br>So: <mark class=\"key\">(a)2 (b)1 (c)4 (d)3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Losar is the Tibetan New Year · Navroz is also the Parsi New Year.</li><li>The Baha'i Lotus Temple is in New Delhi.</li></ul></div>",
+     "ta": {
+      "text": "விழாக்களை அவற்றின் சமயங்களுடன் பொருத்துக:<br>(a) கோர்தாத் சால் (b) குருபூரப் (c) வேசாக் தினம் (d) நவ் ரூஸ்<br>1. சீக்கியம் 2. பார்சி 3. பஹாய் 4. திபெத்திய (பௌத்தம்)",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "கோர்தாத் சால் — ஜொராஸ்டரின் பிறந்தநாள் (பார்சி) · குருபூரப் — சீக்கியக் குருமார்களின் பிறந்தநாள் விழாக்கள் · வேசாக் — புத்தரின் பிறப்பு, ஞானம், மறைவு (பௌத்தம்/திபெத்தியம்) · நவ் ரூஸ் — பஹாய் புத்தாண்டு.<br>எனவே: <mark class=\"key\">(a)2 (b)1 (c)4 (d)3</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>லோசார் — திபெத்தியப் புத்தாண்டு · நவ்ரோஸ் பார்சிப் புத்தாண்டும் ஆகும்.</li><li>பஹாய் தாமரைக் கோயில் புது டெல்லியில் உள்ளது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -281,7 +471,17 @@
       "(a)4 (b)3 (c)2 (d)1"
      ],
      "answer": 2,
-     "explanation": "Mohenjodaro — bronze dancing girl · Harappa — Cemetery H · Lothal — ivory scale · Banawali — terracotta plough (toy model).<br>Answer: <mark class=\"key\">(a)2 (b)1 (c)4 (d)3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Mohenjodaro also gave the Great Bath, the Great Granary and the 'priest-king' statue.</li><li>Kalibangan (Rajasthan): ploughed field, fire altars · Harappa was the first site excavated (Daya Ram Sahni, 1921).</li></ul></div>"
+     "explanation": "Mohenjodaro — bronze dancing girl · Harappa — Cemetery H · Lothal — ivory scale · Banawali — terracotta plough (toy model).<br>Answer: <mark class=\"key\">(a)2 (b)1 (c)4 (d)3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Mohenjodaro also gave the Great Bath, the Great Granary and the 'priest-king' statue.</li><li>Kalibangan (Rajasthan): ploughed field, fire altars · Harappa was the first site excavated (Daya Ram Sahni, 1921).</li></ul></div>",
+     "ta": {
+      "text": "ஹரப்பா நகரங்களை அவற்றின் தொல்லியல் எச்சங்களுடன் பொருத்துக:<br>(a) மொகஞ்சதாரோ (b) ஹரப்பா (c) லோத்தல் (d) பனவாலி<br>1. கல்லறை H 2. நடனமாடும் பெண்ணின் வெண்கலச் சிலை 3. சுடுமண் கலப்பை 4. தந்த அளவுகோல்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மொகஞ்சதாரோ — வெண்கல நடனப் பெண் · ஹரப்பா — கல்லறை H · லோத்தல் — தந்த அளவுகோல் · பனவாலி — சுடுமண் கலப்பை (பொம்மை மாதிரி).<br>விடை: <mark class=\"key\">(a)2 (b)1 (c)4 (d)3</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மொகஞ்சதாரோவில் பெருங்குளம், பெரிய தானியக் களஞ்சியம், 'பூசாரி-அரசன்' சிலை ஆகியவையும் கிடைத்தன.</li><li>காளிபங்கன் (ராஜஸ்தான்): உழுத வயல், நெருப்புக் குண்டங்கள் · முதலில் அகழ்வாய்வு செய்யப்பட்ட இடம் ஹரப்பா (தயாராம் சஹானி, 1921).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -294,7 +494,17 @@
       "Both A and R are true, but R is not the correct explanation of A"
      ],
      "answer": 3,
-     "explanation": "India is called an ethnological museum because many races — Negrito, Proto-Australoid, Mongoloid, Mediterranean (Dravidian), Nordic and others — came and mixed here. The Dravidians are regarded as early inhabitants, but that alone does not explain the variety of races. So <mark class=\"key\">both are true, but R does not explain A</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>B.S. Guha classified the Indian people into six racial groups.</li><li>Tip for A–R questions: first check each statement alone, then ask 'Does R answer WHY A is true?'</li></ul></div>"
+     "explanation": "India is called an ethnological museum because many races — Negrito, Proto-Australoid, Mongoloid, Mediterranean (Dravidian), Nordic and others — came and mixed here. The Dravidians are regarded as early inhabitants, but that alone does not explain the variety of races. So <mark class=\"key\">both are true, but R does not explain A</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>B.S. Guha classified the Indian people into six racial groups.</li><li>Tip for A–R questions: first check each statement alone, then ask 'Does R answer WHY A is true?'</li></ul></div>",
+     "ta": {
+      "text": "கூற்று (A): பல்வேறு இனங்கள் இருப்பதால் இந்தியா 'இனங்களின் அருங்காட்சியகம்' என்ற பெயரைப் பெற்றது.<br>காரணம் (R): திராவிடர்களே இந்தியாவின் பூர்வக்குடிகள்.",
+      "options": [
+       "A சரி, ஆனால் R தவறு",
+       "A, R இரண்டும் சரி; R என்பது A-க்குச் சரியான விளக்கம்",
+       "A தவறு, ஆனால் R சரி",
+       "A, R இரண்டும் சரி; ஆனால் R என்பது A-க்குச் சரியான விளக்கம் அல்ல"
+      ],
+      "explanation": "நீக்ரிட்டோ, முன்-ஆஸ்திரலாய்டு, மங்கோலாய்டு, மத்தியதரைக்கடல் (திராவிடர்), நார்டிக் போன்ற பல இனங்கள் இங்கு வந்து கலந்ததால் இந்தியா இனங்களின் அருங்காட்சியகம் எனப்படுகிறது. திராவிடர்கள் தொடக்ககாலக் குடிகளாகக் கருதப்பட்டாலும், அது மட்டுமே இனங்களின் பன்முகத்தன்மையை விளக்காது. எனவே <mark class=\"key\">இரண்டும் சரி; ஆனால் R, A-ஐ விளக்கவில்லை</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பி.எஸ். குஹா இந்திய மக்களை ஆறு இனக் குழுக்களாக வகைப்படுத்தினார்.</li><li>கூற்று–காரணம் வினாக்களுக்கான குறிப்பு: முதலில் ஒவ்வொரு கூற்றையும் தனியாகச் சரிபார்த்து, பின் 'A ஏன் சரி என்பதற்கு R விடை தருகிறதா?' எனக் கேட்டுப் பாருங்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -307,7 +517,17 @@
       "The Portuguese"
      ],
      "answer": 3,
-     "explanation": "Tobacco was brought to India by the <mark class=\"key\">Portuguese</mark>, who also introduced potato, chilli, pineapple, cashew, papaya and groundnut.<div class=\"pts\"><b>📚 Also know</b><ul><li>Vasco da Gama reached Calicut in 1498 · Portuguese capital in India: Goa (captured by Albuquerque in 1510).</li><li>The Portuguese were the first Europeans to come to India and the last to leave (Goa, 1961).</li></ul></div>"
+     "explanation": "Tobacco was brought to India by the <mark class=\"key\">Portuguese</mark>, who also introduced potato, chilli, pineapple, cashew, papaya and groundnut.<div class=\"pts\"><b>📚 Also know</b><ul><li>Vasco da Gama reached Calicut in 1498 · Portuguese capital in India: Goa (captured by Albuquerque in 1510).</li><li>The Portuguese were the first Europeans to come to India and the last to leave (Goa, 1961).</li></ul></div>",
+     "ta": {
+      "text": "16-ஆம் நூற்றாண்டில் புகையிலையை இந்தியாவிற்குக் கொண்டு வந்தவர்கள் யார்?",
+      "options": [
+       "டச்சுக்காரர்கள்",
+       "ஆங்கிலேயர்கள்",
+       "பிரெஞ்சுக்காரர்கள்",
+       "போர்த்துகீசியர்கள்"
+      ],
+      "explanation": "புகையிலையை இந்தியாவிற்குக் கொண்டு வந்தவர்கள் <mark class=\"key\">போர்த்துகீசியர்கள்</mark>; உருளைக்கிழங்கு, மிளகாய், அன்னாசி, முந்திரி, பப்பாளி, நிலக்கடலை ஆகியவற்றையும் அவர்களே அறிமுகப்படுத்தினர்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வாஸ்கோடகாமா 1498-இல் கள்ளிக்கோட்டையை அடைந்தார் · இந்தியாவில் போர்த்துகீசியத் தலைநகர்: கோவா (1510-இல் அல்புகர்க் கைப்பற்றினார்).</li><li>இந்தியாவுக்கு முதலில் வந்து கடைசியாக வெளியேறிய ஐரோப்பியர் போர்த்துகீசியரே (கோவா, 1961).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -320,7 +540,17 @@
       "The British policy of 'Divide and Rule'"
      ],
      "answer": 3,
-     "explanation": "The British used <mark class=\"key\">divide and rule</mark> — separate electorates (1909), communal award (1932) and favouring one group against another — which fed communalism.<div class=\"pts\"><b>📚 Also know</b><ul><li>Muslim League was founded in Dhaka in 1906 · separate electorates came through the Morley–Minto Reforms (1909).</li><li>The Partition of Bengal (1905, Curzon) was itself an example of divide and rule.</li></ul></div>"
+     "explanation": "The British used <mark class=\"key\">divide and rule</mark> — separate electorates (1909), communal award (1932) and favouring one group against another — which fed communalism.<div class=\"pts\"><b>📚 Also know</b><ul><li>Muslim League was founded in Dhaka in 1906 · separate electorates came through the Morley–Minto Reforms (1909).</li><li>The Partition of Bengal (1905, Curzon) was itself an example of divide and rule.</li></ul></div>",
+     "ta": {
+      "text": "இந்தியாவில் வகுப்புவாதம் வளர முக்கியக் காரணமாக இருந்தது பின்வருவனவற்றுள் எது?",
+      "options": [
+       "வங்கப் பிரிவினை",
+       "ஒத்துழையாமை இயக்கம்",
+       "இந்திய தேசிய காங்கிரஸ்",
+       "ஆங்கிலேயரின் 'பிரித்தாளும்' கொள்கை"
+      ],
+      "explanation": "ஆங்கிலேயர் <mark class=\"key\">பிரித்தாளும் கொள்கையைப்</mark> பயன்படுத்தினர் — தனித்தொகுதிகள் (1909), வகுப்புவாரித் தீர்வு (1932), ஒரு பிரிவினருக்கு எதிராக மற்றொரு பிரிவினருக்குச் சலுகை — இவை வகுப்புவாதத்தை வளர்த்தன.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முஸ்லிம் லீக் 1906-இல் டாக்காவில் தொடங்கப்பட்டது · மிண்டோ–மார்லி சீர்திருத்தங்கள் (1909) மூலம் தனித்தொகுதிகள் வந்தன.</li><li>வங்கப் பிரிவினையே (1905, கர்சன்) பிரித்தாளும் கொள்கைக்கு ஓர் எடுத்துக்காட்டு.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -333,7 +563,17 @@
       "Sardar Vallabhbhai Patel"
      ],
      "answer": 3,
-     "explanation": "<mark class=\"key\">Sardar Vallabhbhai Patel</mark> said this while explaining why the Congress accepted the partition plan of 1947.<div class=\"pts\"><b>📚 Also know</b><ul><li>Patel integrated over 560 princely States — called the 'Iron Man of India' and 'Bismarck of India'.</li><li>His birthday, 31 October, is observed as Rashtriya Ekta Diwas (National Unity Day); the Statue of Unity is in Gujarat.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Sardar Vallabhbhai Patel</mark> said this while explaining why the Congress accepted the partition plan of 1947.<div class=\"pts\"><b>📚 Also know</b><ul><li>Patel integrated over 560 princely States — called the 'Iron Man of India' and 'Bismarck of India'.</li><li>His birthday, 31 October, is observed as Rashtriya Ekta Diwas (National Unity Day); the Statue of Unity is in Gujarat.</li></ul></div>",
+     "ta": {
+      "text": "'சீர்குலைந்த, கலவரம் நிறைந்த, வலுவற்ற பெரிய இந்தியாவைவிட அளவில் சிறியதானாலும் ஒன்றுபட்ட இந்தியா சிறந்தது.' இதைக் கூறியவர் யார்?",
+      "options": [
+       "ஜவஹர்லால் நேரு",
+       "சி. இராஜகோபாலாச்சாரி",
+       "மகாத்மா காந்தி",
+       "சர்தார் வல்லபாய் படேல்"
+      ],
+      "explanation": "1947 பிரிவினைத் திட்டத்தைக் காங்கிரஸ் ஏன் ஏற்றது என விளக்கும்போது <mark class=\"key\">சர்தார் வல்லபாய் படேல்</mark> இதைக் கூறினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>படேல் 560-க்கும் மேற்பட்ட சமஸ்தானங்களை இணைத்தார் — 'இந்தியாவின் இரும்பு மனிதர்', 'இந்தியாவின் பிஸ்மார்க்' என அழைக்கப்படுகிறார்.</li><li>அவரது பிறந்தநாளான அக்டோபர் 31 தேசிய ஒற்றுமை தினமாகக் (ராஷ்ட்ரிய ஏக்தா திவஸ்) கடைப்பிடிக்கப்படுகிறது; ஒற்றுமைச் சிலை குஜராத்தில் உள்ளது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -346,7 +586,17 @@
       "(ii) and (iii) only"
      ],
      "answer": 2,
-     "explanation": "The third session (Madras, 1887) was presided over by Badruddin Tyabji, not Gokhale. So <mark class=\"key\">(i) and (ii)</mark> are true.<div class=\"pts\"><b>📚 Also know</b><ul><li>1885 Bombay — W.C. Bonnerjee (72 delegates) · 1886 Calcutta — Dadabhai Naoroji · 1887 Madras — Badruddin Tyabji (first Muslim president).</li><li>INC was founded by A.O. Hume · Gokhale presided over the 1905 Benares session.</li></ul></div>"
+     "explanation": "The third session (Madras, 1887) was presided over by Badruddin Tyabji, not Gokhale. So <mark class=\"key\">(i) and (ii)</mark> are true.<div class=\"pts\"><b>📚 Also know</b><ul><li>1885 Bombay — W.C. Bonnerjee (72 delegates) · 1886 Calcutta — Dadabhai Naoroji · 1887 Madras — Badruddin Tyabji (first Muslim president).</li><li>INC was founded by A.O. Hume · Gokhale presided over the 1905 Benares session.</li></ul></div>",
+     "ta": {
+      "text": "இந்திய தேசிய காங்கிரஸ் பற்றிய கூற்றுகளில் சரியானவை எவை?<br>(i) டபிள்யூ.சி. பானர்ஜி பம்பாயில் முதல் தலைவர்.<br>(ii) தாதாபாய் நௌரோஜி கல்கத்தாவில் இரண்டாவது தலைவர்.<br>(iii) கோபால கிருஷ்ண கோகலே லாகூரில் மூன்றாவது தலைவர்.",
+      "options": [
+       "(i) மட்டும்",
+       "(i) மற்றும் (iii) மட்டும்",
+       "(i) மற்றும் (ii) மட்டும்",
+       "(ii) மற்றும் (iii) மட்டும்"
+      ],
+      "explanation": "மூன்றாவது மாநாட்டுக்கு (சென்னை, 1887) தலைமை தாங்கியவர் பத்ருதீன் தியாப்ஜி; கோகலே அல்ல. எனவே <mark class=\"key\">(i) மற்றும் (ii)</mark> சரி.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1885 பம்பாய் — டபிள்யூ.சி. பானர்ஜி (72 பிரதிநிதிகள்) · 1886 கல்கத்தா — தாதாபாய் நௌரோஜி · 1887 சென்னை — பத்ருதீன் தியாப்ஜி (முதல் இஸ்லாமியத் தலைவர்).</li><li>காங்கிரஸைத் தோற்றுவித்தவர் ஏ.ஓ. ஹியூம் · கோகலே 1905 பனாரஸ் மாநாட்டுக்குத் தலைமை தாங்கினார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -359,7 +609,17 @@
       "Land tax from Muslim peasants"
      ],
      "answer": 0,
-     "explanation": "Under the Delhi Sultanate, kharaj was the <mark class=\"key\">land tax collected from non-Muslim cultivators</mark> (generally one-third to one-half of the produce).<div class=\"pts\"><b>📚 Also know</b><ul><li>Jizya: religious/poll tax on non-Muslims · Khams: share of war booty (one-fifth to the State) · Zakat: religious tax on Muslims.</li><li>Ushr: land tax from Muslim peasants (about one-tenth).</li></ul></div>"
+     "explanation": "Under the Delhi Sultanate, kharaj was the <mark class=\"key\">land tax collected from non-Muslim cultivators</mark> (generally one-third to one-half of the produce).<div class=\"pts\"><b>📚 Also know</b><ul><li>Jizya: religious/poll tax on non-Muslims · Khams: share of war booty (one-fifth to the State) · Zakat: religious tax on Muslims.</li><li>Ushr: land tax from Muslim peasants (about one-tenth).</li></ul></div>",
+     "ta": {
+      "text": "'கராஜ்' என்பதன் பொருள்",
+      "options": [
+       "முஸ்லிம் அல்லாதோரிடம் வசூலிக்கப்பட்ட நிலவரி",
+       "போரில் கைப்பற்றிய கொள்ளைப்பொருள்",
+       "முஸ்லிம் அல்லாதோர் மீதான சமய வரி",
+       "முஸ்லிம் விவசாயிகளிடமிருந்து நிலவரி"
+      ],
+      "explanation": "டெல்லி சுல்தானியத்தில், கராஜ் என்பது <mark class=\"key\">முஸ்லிம் அல்லாத விவசாயிகளிடம் வசூலிக்கப்பட்ட நிலவரி</mark> (பொதுவாக விளைச்சலில் மூன்றில் ஒரு பங்கு முதல் பாதி வரை).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஜிஸியா: முஸ்லிம் அல்லாதோர் மீதான சமய/தலைவரி · கம்ஸ்: போர்க் கொள்ளையில் பங்கு (ஐந்தில் ஒன்று அரசுக்கு) · ஜகாத்: முஸ்லிம்கள் மீதான சமய வரி.</li><li>உஷ்ர்: முஸ்லிம் விவசாயிகளிடமிருந்து நிலவரி (ஏறக்குறைய பத்தில் ஒன்று).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -372,7 +632,17 @@
       "(3), (1), (2), (4)"
      ],
      "answer": 1,
-     "explanation": "Panipat I (1526) → Akbar's death (1605) → Jahangir's death and burial at Lahore (1627) → Bahadur Shah II, the last Mughal (1837–57): <mark class=\"key\">(1), (3), (2), (4)</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Panipat I: Babur defeated Ibrahim Lodi · Panipat II (1556): Akbar's army (Bairam Khan) defeated Hemu · Panipat III (1761): Ahmad Shah Abdali defeated the Marathas.</li><li>Bahadur Shah II was exiled to Rangoon after 1857.</li></ul></div>"
+     "explanation": "Panipat I (1526) → Akbar's death (1605) → Jahangir's death and burial at Lahore (1627) → Bahadur Shah II, the last Mughal (1837–57): <mark class=\"key\">(1), (3), (2), (4)</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Panipat I: Babur defeated Ibrahim Lodi · Panipat II (1556): Akbar's army (Bairam Khan) defeated Hemu · Panipat III (1761): Ahmad Shah Abdali defeated the Marathas.</li><li>Bahadur Shah II was exiled to Rangoon after 1857.</li></ul></div>",
+     "ta": {
+      "text": "பின்வரும் நிகழ்வுகளைக் காலவரிசைப்படி அமைக்க:<br>(1) முதலாம் பானிப்பட் போர் (2) ஜஹாங்கீர் லாகூரில் அடக்கம் (3) அக்பரின் மறைவு (4) இரண்டாம் பகதூர் ஷாவின் ஆட்சி",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "முதலாம் பானிப்பட் (1526) → அக்பர் மறைவு (1605) → ஜஹாங்கீர் மறைவு, லாகூரில் அடக்கம் (1627) → கடைசி முகலாயர் இரண்டாம் பகதூர் ஷா (1837–57): <mark class=\"key\">(1), (3), (2), (4)</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதலாம் பானிப்பட்: பாபர் இப்ராஹிம் லோடியை வென்றார் · இரண்டாம் பானிப்பட் (1556): அக்பரின் படை (பைரம் கான்) ஹேமுவை வென்றது · மூன்றாம் பானிப்பட் (1761): அகமது ஷா அப்தாலி மராட்டியரை வென்றார்.</li><li>1857-க்குப் பின் இரண்டாம் பகதூர் ஷா ரங்கூனுக்கு நாடு கடத்தப்பட்டார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -385,7 +655,17 @@
       "1676 CE"
      ],
      "answer": 1,
-     "explanation": "Shivaji was crowned at Raigad in <mark class=\"key\">1674</mark> and took the title Chhatrapati.<div class=\"pts\"><b>📚 Also know</b><ul><li>His council of eight ministers was called the Ashtapradhan, headed by the Peshwa.</li><li>Chauth (one-fourth) and Sardeshmukhi (one-tenth) were taxes collected from neighbouring areas.</li></ul></div>"
+     "explanation": "Shivaji was crowned at Raigad in <mark class=\"key\">1674</mark> and took the title Chhatrapati.<div class=\"pts\"><b>📚 Also know</b><ul><li>His council of eight ministers was called the Ashtapradhan, headed by the Peshwa.</li><li>Chauth (one-fourth) and Sardeshmukhi (one-tenth) were taxes collected from neighbouring areas.</li></ul></div>",
+     "ta": {
+      "text": "சிவாஜி 'சத்ரபதி' பட்டத்தை எந்த ஆண்டு சூடினார்?",
+      "options": [
+       "கி.பி. 1673",
+       "கி.பி. 1674",
+       "கி.பி. 1675",
+       "கி.பி. 1676"
+      ],
+      "explanation": "சிவாஜி <mark class=\"key\">1674</mark>-இல் ராய்கட்டில் முடிசூட்டிக்கொண்டு சத்ரபதி பட்டத்தைச் சூடினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவரது எட்டு அமைச்சர்கள் குழு 'அஷ்டப்பிரதான்' எனப்பட்டது; பேஷ்வா அதன் தலைவர்.</li><li>சௌத் (நான்கில் ஒன்று), சர்தேஷ்முகி (பத்தில் ஒன்று) ஆகியவை அண்டைப் பகுதிகளிலிருந்து வசூலிக்கப்பட்ட வரிகள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -398,7 +678,17 @@
       "Prakrit"
      ],
      "answer": 1,
-     "explanation": "Mohenjodaro is a <mark class=\"key\">Sindhi</mark> word meaning 'mound of the dead'. It is in Larkana district of Sindh (Pakistan), excavated by R.D. Banerji in 1922.<div class=\"pts\"><b>📚 Also know</b><ul><li>Harappa (on the Ravi) was excavated by Daya Ram Sahni in 1921.</li><li>Mohenjodaro is on the Indus; it gave the Great Bath and the Great Granary.</li></ul></div>"
+     "explanation": "Mohenjodaro is a <mark class=\"key\">Sindhi</mark> word meaning 'mound of the dead'. It is in Larkana district of Sindh (Pakistan), excavated by R.D. Banerji in 1922.<div class=\"pts\"><b>📚 Also know</b><ul><li>Harappa (on the Ravi) was excavated by Daya Ram Sahni in 1921.</li><li>Mohenjodaro is on the Indus; it gave the Great Bath and the Great Granary.</li></ul></div>",
+     "ta": {
+      "text": "'மொகஞ்சதாரோ' என்பது எந்த மொழியில் 'இறந்தோரின் மேடு' எனப் பொருள்படும்?",
+      "options": [
+       "பாலி",
+       "சிந்தி",
+       "சமஸ்கிருதம்",
+       "பிராகிருதம்"
+      ],
+      "explanation": "மொகஞ்சதாரோ என்பது 'இறந்தோரின் மேடு' எனப் பொருள்படும் <mark class=\"key\">சிந்தி</mark> மொழிச் சொல். இது சிந்து (பாகிஸ்தான்) மாகாணத்தின் லர்கானா மாவட்டத்தில் உள்ளது; 1922-இல் ஆர்.டி. பானர்ஜி அகழ்வாய்வு செய்தார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஹரப்பா (ராவி நதிக்கரை) 1921-இல் தயாராம் சஹானியால் அகழ்வாய்வு செய்யப்பட்டது.</li><li>மொகஞ்சதாரோ சிந்து நதிக்கரையில் உள்ளது; பெருங்குளம், பெரிய தானியக் களஞ்சியம் அங்கு கிடைத்தன.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -411,7 +701,17 @@
       "Indian National Congress"
      ],
      "answer": 3,
-     "explanation": "They were among the early women delegates of the <mark class=\"key\">Indian National Congress</mark> — at the 1889 Bombay session, ten women attended, including Pandita Ramabai.<div class=\"pts\"><b>📚 Also know</b><ul><li>Swarnakumari Devi and Kadambini Ganguly attended the 1890 Calcutta session; Kadambini Ganguly was the first woman to speak at a Congress session.</li><li>First woman President of INC: Annie Besant (1917) · first Indian woman President: Sarojini Naidu (1925).</li></ul></div>"
+     "explanation": "They were among the early women delegates of the <mark class=\"key\">Indian National Congress</mark> — at the 1889 Bombay session, ten women attended, including Pandita Ramabai.<div class=\"pts\"><b>📚 Also know</b><ul><li>Swarnakumari Devi and Kadambini Ganguly attended the 1890 Calcutta session; Kadambini Ganguly was the first woman to speak at a Congress session.</li><li>First woman President of INC: Annie Besant (1917) · first Indian woman President: Sarojini Naidu (1925).</li></ul></div>",
+     "ta": {
+      "text": "திருமதி திரிம்பக், திருமதி நிகாம்பே ஆகியோர் தீவிரமாகப் பங்கேற்றது",
+      "options": [
+       "இந்தியச் சங்கம்",
+       "தக்காணக் கல்விக் கழகம்",
+       "சென்னை மகாஜன சபை",
+       "இந்திய தேசிய காங்கிரஸ்"
+      ],
+      "explanation": "அவர்கள் <mark class=\"key\">இந்திய தேசிய காங்கிரஸின்</mark> தொடக்ககாலப் பெண் பிரதிநிதிகளில் அடங்குவர் — 1889 பம்பாய் மாநாட்டில் பண்டித ரமாபாய் உட்படப் பத்துப் பெண்கள் கலந்துகொண்டனர்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஸ்வர்ணகுமாரி தேவி, காதம்பினி கங்குலி 1890 கல்கத்தா மாநாட்டில் கலந்துகொண்டனர்; காங்கிரஸ் மாநாட்டில் உரையாற்றிய முதல் பெண் காதம்பினி கங்குலி.</li><li>காங்கிரஸின் முதல் பெண் தலைவர்: அன்னி பெசன்ட் (1917) · முதல் இந்தியப் பெண் தலைவர்: சரோஜினி நாயுடு (1925).</li></ul></div>"
+     }
     }
    ]
   }
