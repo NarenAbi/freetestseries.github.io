@@ -29,7 +29,17 @@
       "33 : 50"
      ],
      "answer": 2,
-     "explanation": "20 miles = 20 × 1.6 = 32 km. Ratio 32 km : 25 km = <mark class=\"key\">32 : 25</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Always change both quantities to the same unit before forming a ratio.</li></ul></div>"
+     "explanation": "20 miles = 20 × 1.6 = 32 km. Ratio 32 km : 25 km = <mark class=\"key\">32 : 25</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Always change both quantities to the same unit before forming a ratio.</li></ul></div>",
+     "ta": {
+      "text": "20 மைல்களுக்கும் 25 கி.மீ.-க்கும் உள்ள விகிதம் (1 மைல் = 1.6 கி.மீ.)",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "20 மைல் = 20 × 1.6 = 32 கி.மீ. விகிதம் 32 கி.மீ. : 25 கி.மீ. = <mark class=\"key\">32 : 25</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>விகிதம் அமைக்கும் முன் இரு அளவுகளையும் ஒரே அலகுக்கு மாற்றுக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "1 year"
      ],
      "answer": 2,
-     "explanation": "2420/2000 = 1.21 = (1.1)<sup>2</sup> → <mark class=\"key\">2 years</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Remember: 1.1² = 1.21, 1.1³ = 1.331 · 1.05² = 1.1025 · 1.2² = 1.44.</li></ul></div>"
+     "explanation": "2420/2000 = 1.21 = (1.1)<sup>2</sup> → <mark class=\"key\">2 years</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Remember: 1.1² = 1.21, 1.1³ = 1.331 · 1.05² = 1.1025 · 1.2² = 1.44.</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு 10% கூட்டுவட்டி வீதத்தில் ₹2,000 எவ்வளவு காலத்தில் ₹2,420 ஆகும்?",
+      "options": [
+       "4 ஆண்டுகள்",
+       "3 ஆண்டுகள்",
+       "2 ஆண்டுகள்",
+       "1 ஆண்டு"
+      ],
+      "explanation": "2420/2000 = 1.21 = (1.1)<sup>2</sup> → <mark class=\"key\">2 ஆண்டுகள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நினைவில் கொள்க: 1.1² = 1.21, 1.1³ = 1.331 · 1.05² = 1.1025 · 1.2² = 1.44.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "₹2,721"
      ],
      "answer": 1,
-     "explanation": "Year 1: 12% of 5000 = 600 → 5600. Year 2: 12% of 5600 = 672.<br>CI = 600 + 672 = <mark class=\"key\">₹1,272</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>2-year CI shortcut: SI for 2 years + interest on 1st year's interest = 1200 + 72.</li></ul></div>"
+     "explanation": "Year 1: 12% of 5000 = 600 → 5600. Year 2: 12% of 5600 = 672.<br>CI = 600 + 672 = <mark class=\"key\">₹1,272</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>2-year CI shortcut: SI for 2 years + interest on 1st year's interest = 1200 + 72.</li></ul></div>",
+     "ta": {
+      "text": "₹5,000-க்கு ஆண்டுக்கு 12% வட்டி வீதத்தில், ஆண்டுக்கு ஒருமுறை கணக்கிடப்படும் 2 ஆண்டுகளுக்கான கூட்டுவட்டி என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஆண்டு 1: 5000-இன் 12% = 600 → 5600. ஆண்டு 2: 5600-இன் 12% = 672.<br>கூட்டுவட்டி = 600 + 672 = <mark class=\"key\">₹1,272</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>2 ஆண்டுக் கூட்டுவட்டிச் சுருக்கு வழி: 2 ஆண்டுத் தனிவட்டி + முதல் ஆண்டு வட்டியின் மீதான வட்டி = 1200 + 72.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "20 days"
      ],
      "answer": 2,
-     "explanation": "Work ∝ men × days: 6 × 15 / 80 = 16 × D / 256.<br>D = 6 × 15 × 256 / (80 × 16) = <mark class=\"key\">18 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Formula: M₁D₁/W₁ = M₂D₂/W₂.</li></ul></div>"
+     "explanation": "Work ∝ men × days: 6 × 15 / 80 = 16 × D / 256.<br>D = 6 × 15 × 256 / (80 × 16) = <mark class=\"key\">18 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Formula: M₁D₁/W₁ = M₂D₂/W₂.</li></ul></div>",
+     "ta": {
+      "text": "80 மீ. நீளமுள்ள ஒரு பாயை 6 ஆண்கள் 15 நாட்களில் செய்கின்றனர். 256 மீ. நீளமுள்ள பாயைச் செய்ய 16 ஆண்களுக்கு எத்தனை நாட்கள் ஆகும்?",
+      "options": [
+       "14 நாட்கள்",
+       "16 நாட்கள்",
+       "18 நாட்கள்",
+       "20 நாட்கள்"
+      ],
+      "explanation": "வேலை ∝ ஆட்கள் × நாட்கள்: 6 × 15 / 80 = 16 × D / 256.<br>D = 6 × 15 × 256 / (80 × 16) = <mark class=\"key\">18 நாட்கள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சூத்திரம்: M₁D₁/W₁ = M₂D₂/W₂.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "₹600"
      ],
      "answer": 3,
-     "explanation": "In 3 days P does 3/6 = 1/2 and Q does 3/8. Together 7/8, so R did 1/8 of the work.<br>R's share = 4800 × 1/8 = <mark class=\"key\">₹600</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Wages are shared in the ratio of work done.</li></ul></div>"
+     "explanation": "In 3 days P does 3/6 = 1/2 and Q does 3/8. Together 7/8, so R did 1/8 of the work.<br>R's share = 4800 × 1/8 = <mark class=\"key\">₹600</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Wages are shared in the ratio of work done.</li></ul></div>",
+     "ta": {
+      "text": "P தனியாக ஒரு வேலையை 6 நாட்களிலும், Q தனியாக 8 நாட்களிலும் செய்வர். அவர்கள் அந்த வேலையை ₹4,800-க்கு ஏற்று, R-இன் உதவியுடன் 3 நாட்களில் முடித்தனர். R-இன் பங்கு என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "3 நாட்களில் P செய்தது 3/6 = 1/2, Q செய்தது 3/8. இருவரும் சேர்ந்து 7/8; எனவே R செய்தது வேலையின் 1/8.<br>R-இன் பங்கு = 4800 × 1/8 = <mark class=\"key\">₹600</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கூலி செய்த வேலையின் விகிதத்தில் பகிரப்படும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "₹76"
      ],
      "answer": 1,
-     "explanation": "Original × 1.2 = 96 → original = 96/1.2 = <mark class=\"key\">₹80</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Do NOT subtract 20% of 96 (that gives 76.80, a common mistake).</li></ul></div>"
+     "explanation": "Original × 1.2 = 96 → original = 96/1.2 = <mark class=\"key\">₹80</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Do NOT subtract 20% of 96 (that gives 76.80, a common mistake).</li></ul></div>",
+     "ta": {
+      "text": "20% விலையேற்றத்திற்குப் பின் உளுத்தம் பருப்பின் விலை கிலோவுக்கு ₹96. கிலோவுக்கான முந்தைய விலை என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "முந்தைய விலை × 1.2 = 96 → முந்தைய விலை = 96/1.2 = <mark class=\"key\">₹80</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>96-இல் 20%-ஐக் கழிக்கக் கூடாது (அது 76.80 தரும் — பொதுவான தவறு).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "13,850 cm"
      ],
      "answer": 2,
-     "explanation": "We need HCF(825, 675, 450).<br>825 = 3 × 5² × 11, 675 = 3³ × 5², 450 = 2 × 3² × 5² → HCF = 3 × 25 = <mark class=\"key\">75 cm</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Longest that measures exactly' → HCF.</li></ul></div>"
+     "explanation": "We need HCF(825, 675, 450).<br>825 = 3 × 5² × 11, 675 = 3³ × 5², 450 = 2 × 3² × 5² → HCF = 3 × 25 = <mark class=\"key\">75 cm</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Longest that measures exactly' → HCF.</li></ul></div>",
+     "ta": {
+      "text": "ஓர் அறை 825 செ.மீ. நீளம், 675 செ.மீ. அகலம், 450 செ.மீ. உயரம் கொண்டது. மூன்று அளவுகளையும் சரியாக அளக்கக்கூடிய மிக நீளமான அளவு நாடாவைக் காண்க.",
+      "options": [
+       "44,550 செ.மீ.",
+       "14,850 செ.மீ.",
+       "75 செ.மீ.",
+       "13,850 செ.மீ."
+      ],
+      "explanation": "மீ.பொ.கா.(825, 675, 450) தேவை.<br>825 = 3 × 5² × 11, 675 = 3³ × 5², 450 = 2 × 3² × 5² → மீ.பொ.கா. = 3 × 25 = <mark class=\"key\">75 செ.மீ.</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>'சரியாக அளக்கும் மிக நீளமானது' → மீ.பொ.கா.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "10108"
      ],
      "answer": 1,
-     "explanation": "LCM(72, 108) = 216. 10000 ÷ 216 = 46.3, so take 216 × 47 = <mark class=\"key\">10152</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Divisible by both → divisible by their LCM.</li></ul></div>"
+     "explanation": "LCM(72, 108) = 216. 10000 ÷ 216 = 46.3, so take 216 × 47 = <mark class=\"key\">10152</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Divisible by both → divisible by their LCM.</li></ul></div>",
+     "ta": {
+      "text": "72, 108 ஆகிய இரண்டாலும் சரியாக வகுபடும் மிகச்சிறிய 5 இலக்க எண் எது?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மீ.சி.ம.(72, 108) = 216. 10000 ÷ 216 = 46.3; எனவே 216 × 47 = <mark class=\"key\">10152</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இரண்டாலும் வகுபட → அவற்றின் மீ.சி.ம.-ஆல் வகுபட வேண்டும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "₹6,000, 8%"
      ],
      "answer": 3,
-     "explanation": "Interest for 2 years = 8880 − 7920 = 960 → ₹480 per year.<br>P = 7920 − 4 × 480 = ₹6,000. Rate = 480/6000 × 100 = 8% → <mark class=\"key\">₹6,000, 8%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>In SI the yearly interest is the same, so differences between amounts give interest directly.</li></ul></div>"
+     "explanation": "Interest for 2 years = 8880 − 7920 = 960 → ₹480 per year.<br>P = 7920 − 4 × 480 = ₹6,000. Rate = 480/6000 × 100 = 8% → <mark class=\"key\">₹6,000, 8%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>In SI the yearly interest is the same, so differences between amounts give interest directly.</li></ul></div>",
+     "ta": {
+      "text": "தனிவட்டியில் ஒரு தொகை 6 ஆண்டுகளில் ₹8,880 ஆகவும் 4 ஆண்டுகளில் ₹7,920 ஆகவும் ஆகிறது. அசலையும் வட்டி வீதத்தையும் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "2 ஆண்டுகளுக்கான வட்டி = 8880 − 7920 = 960 → ஆண்டுக்கு ₹480.<br>P = 7920 − 4 × 480 = ₹6,000. வீதம் = 480/6000 × 100 = 8% → <mark class=\"key\">₹6,000, 8%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனிவட்டியில் ஆண்டு வட்டி ஒன்றே; எனவே தொகைகளின் வேறுபாடு நேரடியாக வட்டியைத் தரும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "5 years"
      ],
      "answer": 0,
-     "explanation": "SI = 2080. One year's interest = 8% of 13,000 = 1040.<br>Time = 2080 / 1040 = <mark class=\"key\">2 years</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>T = 100 × SI / (P × R).</li></ul></div>"
+     "explanation": "SI = 2080. One year's interest = 8% of 13,000 = 1040.<br>Time = 2080 / 1040 = <mark class=\"key\">2 years</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>T = 100 × SI / (P × R).</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு 8% தனிவட்டியில் ₹13,000 எவ்வளவு காலத்தில் ₹15,080 ஆகும்?",
+      "options": [
+       "2 ஆண்டுகள்",
+       "3 ஆண்டுகள்",
+       "4 ஆண்டுகள்",
+       "5 ஆண்டுகள்"
+      ],
+      "explanation": "தனிவட்டி = 2080. ஓராண்டு வட்டி = 13,000-இன் 8% = 1040.<br>காலம் = 2080 / 1040 = <mark class=\"key\">2 ஆண்டுகள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>T = 100 × தனிவட்டி / (P × R).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -159,7 +259,17 @@
       "240 cm²"
      ],
      "answer": 1,
-     "explanation": "Area = ½ × d₁ × d₂ = ½ × 10 × 12 = <mark class=\"key\">60 cm²</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>The diagonals of a rhombus bisect each other at right angles; side = √[(d₁/2)² + (d₂/2)²].</li></ul></div>"
+     "explanation": "Area = ½ × d₁ × d₂ = ½ × 10 × 12 = <mark class=\"key\">60 cm²</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>The diagonals of a rhombus bisect each other at right angles; side = √[(d₁/2)² + (d₂/2)²].</li></ul></div>",
+     "ta": {
+      "text": "மூலைவிட்டங்கள் 10 செ.மீ. மற்றும் 12 செ.மீ. கொண்ட சாய்சதுரத்தின் பரப்பளவு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "பரப்பளவு = ½ × d₁ × d₂ = ½ × 10 × 12 = <mark class=\"key\">60 cm²</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சாய்சதுரத்தின் மூலைவிட்டங்கள் ஒன்றையொன்று செங்கோணத்தில் இருசமக்கூறிடும்; பக்கம் = √[(d₁/2)² + (d₂/2)²].</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -172,7 +282,17 @@
       "560 cm²"
      ],
      "answer": 2,
-     "explanation": "Two cubes have 12 faces; 2 faces get hidden at the joint → 10 faces of 49 cm².<br>TSA = 10 × 49 = <mark class=\"key\">490 cm²</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check by formula: cuboid 14 × 7 × 7 → 2(98 + 49 + 98) = 490 ✓</li></ul></div>"
+     "explanation": "Two cubes have 12 faces; 2 faces get hidden at the joint → 10 faces of 49 cm².<br>TSA = 10 × 49 = <mark class=\"key\">490 cm²</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check by formula: cuboid 14 × 7 × 7 → 2(98 + 49 + 98) = 490 ✓</li></ul></div>",
+     "ta": {
+      "text": "7 செ.மீ. பக்கமுடைய இரண்டு சம கனசதுரங்கள் ஒன்றன்பின் ஒன்றாக இணைக்கப்படுகின்றன. உருவாகும் கனச்செவ்வகத்தின் மொத்தப் புறப்பரப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இரண்டு கனசதுரங்களுக்கு 12 முகங்கள்; இணைப்பில் 2 முகங்கள் மறைகின்றன → 49 cm² அளவுள்ள 10 முகங்கள்.<br>மொத்தப் புறப்பரப்பு = 10 × 49 = <mark class=\"key\">490 cm²</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சூத்திரம் மூலம் சரிபார்க்க: கனச்செவ்வகம் 14 × 7 × 7 → 2(98 + 49 + 98) = 490 ✓</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -185,7 +305,17 @@
       "7714"
      ],
      "answer": 1,
-     "explanation": "Sum of squares 1² to n² = n(n + 1)(2n + 1)/6.<br>1² to 28² = 28 × 29 × 57/6 = 7714; 1² to 14² = 14 × 15 × 29/6 = 1015.<br>Required = 7714 − 1015 = <mark class=\"key\">6699</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Sum of first n numbers n(n + 1)/2 · sum of cubes [n(n + 1)/2]².</li></ul></div>"
+     "explanation": "Sum of squares 1² to n² = n(n + 1)(2n + 1)/6.<br>1² to 28² = 28 × 29 × 57/6 = 7714; 1² to 14² = 14 × 15 × 29/6 = 1015.<br>Required = 7714 − 1015 = <mark class=\"key\">6699</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Sum of first n numbers n(n + 1)/2 · sum of cubes [n(n + 1)/2]².</li></ul></div>",
+     "ta": {
+      "text": "15² + 16² + 17² + … + 28²-இன் மதிப்பு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "1² முதல் n² வரையிலான வர்க்கங்களின் கூடுதல் = n(n + 1)(2n + 1)/6.<br>1² முதல் 28² வரை = 28 × 29 × 57/6 = 7714; 1² முதல் 14² வரை = 14 × 15 × 29/6 = 1015.<br>தேவையானது = 7714 − 1015 = <mark class=\"key\">6699</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதல் n எண்களின் கூடுதல் n(n + 1)/2 · கனங்களின் கூடுதல் [n(n + 1)/2]².</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -198,7 +328,17 @@
       "₹6,000"
      ],
      "answer": 1,
-     "explanation": "Savings form a GP: x, x/2, x/4 … (6 terms). Sum = x(1 − 1/64)/(1 − 1/2) = 63x/32.<br>63x/32 = 7875 → x = <mark class=\"key\">₹4,000</mark><br>Check: 4000 + 2000 + 1000 + 500 + 250 + 125 = 7875 ✓<div class=\"pts\"><b>📚 Also know</b><ul><li>GP sum: a(1 − rⁿ)/(1 − r) for r &lt; 1.</li></ul></div>"
+     "explanation": "Savings form a GP: x, x/2, x/4 … (6 terms). Sum = x(1 − 1/64)/(1 − 1/2) = 63x/32.<br>63x/32 = 7875 → x = <mark class=\"key\">₹4,000</mark><br>Check: 4000 + 2000 + 1000 + 500 + 250 + 125 = 7875 ✓<div class=\"pts\"><b>📚 Also know</b><ul><li>GP sum: a(1 − rⁿ)/(1 − r) for r &lt; 1.</li></ul></div>",
+     "ta": {
+      "text": "ஒருவர் ஒவ்வோர் ஆண்டும் முந்தைய ஆண்டில் சேமித்ததில் பாதியைச் சேமித்தார். 6 ஆண்டுகளில் மொத்தம் ₹7,875 சேமித்தார் எனில், முதல் ஆண்டில் எவ்வளவு சேமித்தார்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "சேமிப்புகள் ஒரு பெருக்குத் தொடர்: x, x/2, x/4 … (6 உறுப்புகள்). கூடுதல் = x(1 − 1/64)/(1 − 1/2) = 63x/32.<br>63x/32 = 7875 → x = <mark class=\"key\">₹4,000</mark><br>சரிபார்ப்பு: 4000 + 2000 + 1000 + 500 + 250 + 125 = 7875 ✓<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பெருக்குத் தொடர்க் கூடுதல்: r &lt; 1 எனில் a(1 − rⁿ)/(1 − r).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -211,7 +351,17 @@
       "8"
      ],
      "answer": 0,
-     "explanation": "3x = 27 × 4 → x = 108/3 = <mark class=\"key\">36</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of extremes = product of means.</li></ul></div>"
+     "explanation": "3x = 27 × 4 → x = 108/3 = <mark class=\"key\">36</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of extremes = product of means.</li></ul></div>",
+     "ta": {
+      "text": "3 : 27 :: 4 : x எனில், x-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "3x = 27 × 4 → x = 108/3 = <mark class=\"key\">36</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கடைசி உறுப்புகளின் பெருக்கற்பலன் = நடு உறுப்புகளின் பெருக்கற்பலன்.</li></ul></div>"
+     }
     }
    ]
   },
@@ -229,7 +379,17 @@
       "Environmental rights"
      ],
      "answer": 0,
-     "explanation": "In March 2025 the Court quashed an FIR over his poem, upholding <mark class=\"key\">free speech</mark> — Article 19(1)(a); it said police must read and understand a work before registering such cases.<div class=\"pts\"><b>📚 Also know</b><ul><li>Reasonable restrictions on speech — Article 19(2).</li></ul></div>"
+     "explanation": "In March 2025 the Court quashed an FIR over his poem, upholding <mark class=\"key\">free speech</mark> — Article 19(1)(a); it said police must read and understand a work before registering such cases.<div class=\"pts\"><b>📚 Also know</b><ul><li>Reasonable restrictions on speech — Article 19(2).</li></ul></div>",
+     "ta": {
+      "text": "மாநிலங்களவை உறுப்பினர் இம்ரான் பிரதாப்கர்ஹி வழக்கில் உச்ச நீதிமன்றம் அண்மையில் வழங்கிய தீர்ப்பு எதனுடன் தொடர்புடையது?",
+      "options": [
+       "பேச்சுச் சுதந்திரம்",
+       "வெறுப்புப் பேச்சு",
+       "மத உரிமைகள்",
+       "சுற்றுச்சூழல் உரிமைகள்"
+      ],
+      "explanation": "மார்ச் 2025-இல், அவரது கவிதை தொடர்பான முதல் தகவல் அறிக்கையை (FIR) நீதிமன்றம் ரத்து செய்து, <mark class=\"key\">பேச்சுச் சுதந்திரத்தை</mark> — பிரிவு 19(1)(a) — உறுதி செய்தது; இத்தகைய வழக்குகளைப் பதிவு செய்யும் முன் காவல்துறை அப்படைப்பைப் படித்துப் புரிந்துகொள்ள வேண்டும் என்றது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பேச்சின் மீதான நியாயமான கட்டுப்பாடுகள் — பிரிவு 19(2).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -242,7 +402,17 @@
       "Article 259A"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">Article 257A</mark> was added by the 42nd Amendment; it was later repealed by the 44th Amendment (1978).<div class=\"pts\"><b>📚 Also know</b><ul><li>The 42nd Amendment is called the 'mini-Constitution' (Swaran Singh Committee).</li></ul></div>"
+     "explanation": "<mark class=\"key\">Article 257A</mark> was added by the 42nd Amendment; it was later repealed by the 44th Amendment (1978).<div class=\"pts\"><b>📚 Also know</b><ul><li>The 42nd Amendment is called the 'mini-Constitution' (Swaran Singh Committee).</li></ul></div>",
+     "ta": {
+      "text": "42-ஆவது அரசியலமைப்புத் திருத்தச் சட்டம், 1976, சட்டம்-ஒழுங்கைப் பராமரிக்க எந்த மாநிலத்திலும் மத்திய ஆயுதப் படைகளை அனுப்ப மத்திய அரசுக்கு எந்தச் சட்டப்பிரிவு மூலம் அதிகாரம் அளித்தது?",
+      "options": [
+       "சட்டப்பிரிவு 256A",
+       "சட்டப்பிரிவு 257A",
+       "சட்டப்பிரிவு 258A",
+       "சட்டப்பிரிவு 259A"
+      ],
+      "explanation": "<mark class=\"key\">சட்டப்பிரிவு 257A</mark> 42-ஆவது திருத்தத்தால் சேர்க்கப்பட்டது; பின்னர் 44-ஆவது திருத்தத்தால் (1978) நீக்கப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>42-ஆவது திருத்தம் 'சிறு அரசியலமைப்பு' எனப்படுகிறது (ஸ்வரண் சிங் குழு).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -255,7 +425,17 @@
       "1993"
      ],
      "answer": 3,
-     "explanation": "Passed in 1992, the 73rd Amendment came into force on 24 April <mark class=\"key\">1993</mark> — National Panchayati Raj Day.<div class=\"pts\"><b>📚 Also know</b><ul><li>It added Part IX and the Eleventh Schedule (29 subjects).</li><li>74th Amendment (municipalities) — 1 June 1993, Twelfth Schedule (18 subjects).</li></ul></div>"
+     "explanation": "Passed in 1992, the 73rd Amendment came into force on 24 April <mark class=\"key\">1993</mark> — National Panchayati Raj Day.<div class=\"pts\"><b>📚 Also know</b><ul><li>It added Part IX and the Eleventh Schedule (29 subjects).</li><li>74th Amendment (municipalities) — 1 June 1993, Twelfth Schedule (18 subjects).</li></ul></div>",
+     "ta": {
+      "text": "73-ஆவது அரசியலமைப்புத் திருத்தச் சட்டம் நடைமுறைக்கு வந்த ஆண்டு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "1992-இல் நிறைவேற்றப்பட்ட 73-ஆவது திருத்தம் <mark class=\"key\">1993</mark> ஏப்ரல் 24 அன்று நடைமுறைக்கு வந்தது — தேசிய பஞ்சாயத்து ராஜ் தினம்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இது பகுதி IX-ஐயும் 11-ஆவது அட்டவணையையும் (29 துறைகள்) சேர்த்தது.</li><li>74-ஆவது திருத்தம் (நகராட்சிகள்) — 1 ஜூன் 1993, 12-ஆவது அட்டவணை (18 துறைகள்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -268,7 +448,17 @@
       "Article 78"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">Article 111</mark> — the President may give assent, withhold it, or return a Bill (not a Money Bill) for reconsideration.<div class=\"pts\"><b>📚 Also know</b><ul><li>Absolute, suspensive and pocket veto — Giani Zail Singh used the pocket veto (Postal Bill, 1986).</li><li>Art 110 — Money Bill · Art 52 — the President · Art 78 — PM's duty to inform the President.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Article 111</mark> — the President may give assent, withhold it, or return a Bill (not a Money Bill) for reconsideration.<div class=\"pts\"><b>📚 Also know</b><ul><li>Absolute, suspensive and pocket veto — Giani Zail Singh used the pocket veto (Postal Bill, 1986).</li><li>Art 110 — Money Bill · Art 52 — the President · Art 78 — PM's duty to inform the President.</li></ul></div>",
+     "ta": {
+      "text": "மசோதாக்கள் மீதான குடியரசுத் தலைவரின் தடுப்பதிகாரம் (veto) எந்தச் சட்டப்பிரிவால் வழங்கப்படுகிறது?",
+      "options": [
+       "சட்டப்பிரிவு 110",
+       "சட்டப்பிரிவு 111",
+       "சட்டப்பிரிவு 52",
+       "சட்டப்பிரிவு 78"
+      ],
+      "explanation": "<mark class=\"key\">சட்டப்பிரிவு 111</mark> — குடியரசுத் தலைவர் ஒப்புதல் அளிக்கலாம், நிறுத்தி வைக்கலாம் அல்லது (பண மசோதா அல்லாத) மசோதாவை மறுபரிசீலனைக்குத் திருப்பி அனுப்பலாம்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முழுமையான, நிறுத்திவைக்கும், பாக்கெட் தடுப்பதிகாரங்கள் — கியானி ஜெயில் சிங் பாக்கெட் தடுப்பதிகாரத்தைப் பயன்படுத்தினார் (அஞ்சல் மசோதா, 1986).</li><li>பிரிவு 110 — பண மசோதா · பிரிவு 52 — குடியரசுத் தலைவர் · பிரிவு 78 — குடியரசுத் தலைவருக்குத் தகவல் தெரிவிக்கும் பிரதமரின் கடமை.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -281,7 +471,17 @@
       "40 days"
      ],
      "answer": 2,
-     "explanation": "Under the Presidential and Vice-Presidential Elections Act, 1952, an election petition must be filed within <mark class=\"key\">30 days</mark> of the result.<div class=\"pts\"><b>📚 Also know</b><ul><li>Article 71 — the Supreme Court alone decides such disputes.</li><li>At least 20 electors as petitioners (or a candidate) are required.</li></ul></div>"
+     "explanation": "Under the Presidential and Vice-Presidential Elections Act, 1952, an election petition must be filed within <mark class=\"key\">30 days</mark> of the result.<div class=\"pts\"><b>📚 Also know</b><ul><li>Article 71 — the Supreme Court alone decides such disputes.</li><li>At least 20 electors as petitioners (or a candidate) are required.</li></ul></div>",
+     "ta": {
+      "text": "இந்தியக் குடியரசுத் தலைவர் தேர்தல் தொடர்பான பிரச்சினையை எத்தனை நாட்களுக்குள் உச்ச நீதிமன்றத்தில் தாக்கல் செய்யலாம்?",
+      "options": [
+       "10 நாட்கள்",
+       "20 நாட்கள்",
+       "30 நாட்கள்",
+       "40 நாட்கள்"
+      ],
+      "explanation": "குடியரசுத் தலைவர் மற்றும் துணைக் குடியரசுத் தலைவர் தேர்தல்கள் சட்டம், 1952-இன்படி, முடிவு அறிவிக்கப்பட்ட <mark class=\"key\">30 நாட்களுக்குள்</mark> தேர்தல் மனு தாக்கல் செய்யப்பட வேண்டும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பிரிவு 71 — இத்தகைய பிரச்சினைகளை உச்ச நீதிமன்றம் மட்டுமே தீர்மானிக்கும்.</li><li>மனுதாரர்களாகக் குறைந்தது 20 வாக்காளர்கள் (அல்லது ஒரு வேட்பாளர்) தேவை.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -294,7 +494,17 @@
       "(2) and (4)"
      ],
      "answer": 3,
-     "explanation": "The National Security Act is NSA (1980), and POTA is the Prevention of Terrorism Act (2002). <mark class=\"key\">(2) and (4)</mark> are wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>MISA: 1971 · TADA: 1985 · POTA was repealed in 2004; UAPA (1967) is the main law now.</li></ul></div>"
+     "explanation": "The National Security Act is NSA (1980), and POTA is the Prevention of Terrorism Act (2002). <mark class=\"key\">(2) and (4)</mark> are wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>MISA: 1971 · TADA: 1985 · POTA was repealed in 2004; UAPA (1967) is the main law now.</li></ul></div>",
+     "ta": {
+      "text": "தவறான இணைகளைத் தேர்ந்தெடுக்க:<br>(1) MISA — உள்நாட்டுப் பாதுகாப்புப் பராமரிப்புச் சட்டம்<br>(2) NASA — தேசியப் பாதுகாப்புச் சட்டம்<br>(3) TADA — பயங்கரவாத மற்றும் சீர்குலைவு நடவடிக்கைகள் (தடுப்பு) சட்டம்<br>(4) POTA — பயங்கரவாத முன்கணிப்புச் சட்டம்",
+      "options": [
+       "(1) மற்றும் (3)",
+       "(1) மற்றும் (4)",
+       "(2) மற்றும் (3)",
+       "(2) மற்றும் (4)"
+      ],
+      "explanation": "தேசியப் பாதுகாப்புச் சட்டம் NSA (1980); POTA என்பது பயங்கரவாதத் தடுப்புச் சட்டம் (2002). <mark class=\"key\">(2) மற்றும் (4)</mark> தவறு.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>MISA: 1971 · TADA: 1985 · POTA 2004-இல் திரும்பப் பெறப்பட்டது; தற்போது UAPA (1967) முக்கியச் சட்டம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -307,7 +517,17 @@
       "25 January 2020"
      ],
      "answer": 3,
-     "explanation": "It came into force on <mark class=\"key\">25 January 2020</mark>; it extended SC/ST seat reservation in Lok Sabha and Assemblies by 10 years (to 2030) and ended Anglo-Indian nominations.<div class=\"pts\"><b>📚 Also know</b><ul><li>Article 334 deals with this time limit.</li><li>103rd Amendment (2019) — 10% EWS reservation.</li></ul></div>"
+     "explanation": "It came into force on <mark class=\"key\">25 January 2020</mark>; it extended SC/ST seat reservation in Lok Sabha and Assemblies by 10 years (to 2030) and ended Anglo-Indian nominations.<div class=\"pts\"><b>📚 Also know</b><ul><li>Article 334 deals with this time limit.</li><li>103rd Amendment (2019) — 10% EWS reservation.</li></ul></div>",
+     "ta": {
+      "text": "104-ஆவது அரசியலமைப்புத் திருத்தச் சட்டம், 2019 நடைமுறைக்கு வந்த தேதி",
+      "options": [
+       "7 டிசம்பர் 2019",
+       "12 டிசம்பர் 2019",
+       "20 ஜனவரி 2020",
+       "25 ஜனவரி 2020"
+      ],
+      "explanation": "இது <mark class=\"key\">25 ஜனவரி 2020</mark> அன்று நடைமுறைக்கு வந்தது; மக்களவை மற்றும் சட்டமன்றங்களில் SC/ST இட ஒதுக்கீட்டை 10 ஆண்டுகள் (2030 வரை) நீட்டித்து, ஆங்கிலோ-இந்தியர் நியமனத்தை முடிவுக்குக் கொண்டுவந்தது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இந்தக் கால வரம்பைப் பிரிவு 334 கூறுகிறது.</li><li>103-ஆவது திருத்தம் (2019) — பொருளாதாரத்தில் நலிந்த பிரிவினருக்கு (EWS) 10% இட ஒதுக்கீடு.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -320,7 +540,17 @@
       "[R] is correct, [A] is false"
      ],
      "answer": 0,
-     "explanation": "Justice is the broad class (genus); social, economic and political justice are its kinds (species). So <mark class=\"key\">both correct, [R] explains [A]</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Preamble promises justice — social, economic and political (idea from the Russian Revolution).</li></ul></div>"
+     "explanation": "Justice is the broad class (genus); social, economic and political justice are its kinds (species). So <mark class=\"key\">both correct, [R] explains [A]</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Preamble promises justice — social, economic and political (idea from the Russian Revolution).</li></ul></div>",
+     "ta": {
+      "text": "கூற்று [A]: பொதுவான பொருளில் நீதியின் ஒருங்கிணைந்த பகுதி சமூக நீதி.<br>காரணம் [R]: நீதி என்பது ஒரு பேரினம் (genus); சமூக நீதி அதன் இனங்களில் (species) ஒன்று.",
+      "options": [
+       "[A], [R] இரண்டும் சரி; [R] என்பது [A]-க்குச் சரியான விளக்கம்",
+       "[A], [R] இரண்டும் சரி; [R] என்பது [A]-க்குச் சரியான விளக்கம் அல்ல",
+       "[A] சரி, [R] தவறு",
+       "[R] சரி, [A] தவறு"
+      ],
+      "explanation": "நீதி என்பது பரந்த வகை (பேரினம்); சமூக, பொருளாதார, அரசியல் நீதி அதன் வகைகள் (இனங்கள்). எனவே <mark class=\"key\">இரண்டும் சரி; [R], [A]-ஐ விளக்குகிறது</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முகவுரை சமூக, பொருளாதார, அரசியல் நீதியை உறுதியளிக்கிறது (ரஷ்யப் புரட்சியிலிருந்து பெற்ற கருத்து).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -333,7 +563,17 @@
       "None of the above"
      ],
      "answer": 0,
-     "explanation": "Under Article 3, <mark class=\"key\">Parliament</mark> can form new States or change boundaries by a simple majority; the President only refers the Bill to the State for its views (not binding).<div class=\"pts\"><b>📚 Also know</b><ul><li>Andhra State (1953) was the first linguistic State · States Reorganisation Act: 1956 (Fazl Ali Commission).</li></ul></div>"
+     "explanation": "Under Article 3, <mark class=\"key\">Parliament</mark> can form new States or change boundaries by a simple majority; the President only refers the Bill to the State for its views (not binding).<div class=\"pts\"><b>📚 Also know</b><ul><li>Andhra State (1953) was the first linguistic State · States Reorganisation Act: 1956 (Fazl Ali Commission).</li></ul></div>",
+     "ta": {
+      "text": "மாநிலங்களின் எல்லைகளை மாற்றும் அதிகாரம் யாரிடம் உள்ளது?",
+      "options": [
+       "நாடாளுமன்றம்",
+       "மாநிலச் சட்டமன்றம்",
+       "நாடாளுமன்றமும் மாநிலச் சட்டமன்றமும்",
+       "மேற்கூறிய எதுவுமில்லை"
+      ],
+      "explanation": "பிரிவு 3-இன் கீழ் <mark class=\"key\">நாடாளுமன்றம்</mark> சாதாரணப் பெரும்பான்மையுடன் புதிய மாநிலங்களை உருவாக்கலாம் அல்லது எல்லைகளை மாற்றலாம்; குடியரசுத் தலைவர் அந்த மசோதாவை மாநிலத்தின் கருத்துக்கு மட்டுமே அனுப்புவார் (அது கட்டுப்படுத்தாது).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஆந்திர மாநிலம் (1953) முதல் மொழிவழி மாநிலம் · மாநில மறுசீரமைப்புச் சட்டம்: 1956 (ஃபசல் அலி ஆணையம்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -346,7 +586,17 @@
       "LIC of India case (1995)"
      ],
      "answer": 1,
-     "explanation": "Berubari (1960) said the Preamble is not part of the Constitution; Kesavananda (1973) and LIC (1995) held that it is. <mark class=\"key\">Kehar Singh (1988)</mark> was about the President's pardoning power.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Preamble has been amended only once — 42nd Amendment (socialist, secular, integrity).</li></ul></div>"
+     "explanation": "Berubari (1960) said the Preamble is not part of the Constitution; Kesavananda (1973) and LIC (1995) held that it is. <mark class=\"key\">Kehar Singh (1988)</mark> was about the President's pardoning power.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Preamble has been amended only once — 42nd Amendment (socialist, secular, integrity).</li></ul></div>",
+     "ta": {
+      "text": "முகவுரை அரசியலமைப்பின் ஒரு பகுதியா என்பதுடன் தொடர்பில்லாத வழக்கு எது?",
+      "options": [
+       "பெருபாரி ஒன்றிய வழக்கு (1960)",
+       "கேஹர் சிங் வழக்கு (1988)",
+       "கேசவானந்த பாரதி வழக்கு (1973)",
+       "இந்திய ஆயுள் காப்பீட்டுக் கழக வழக்கு (1995)"
+      ],
+      "explanation": "பெருபாரி (1960) முகவுரை அரசியலமைப்பின் பகுதி அல்ல என்றது; கேசவானந்த (1973), LIC (1995) வழக்குகள் அது பகுதியே என்றன. <mark class=\"key\">கேஹர் சிங் (1988)</mark> வழக்கு குடியரசுத் தலைவரின் மன்னிப்பு அதிகாரம் பற்றியது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முகவுரை ஒருமுறை மட்டுமே திருத்தப்பட்டுள்ளது — 42-ஆவது திருத்தம் (சமதர்மம், மதச்சார்பின்மை, ஒருமைப்பாடு).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -359,7 +609,17 @@
       "Articles 8 to 11 under Part IV"
      ],
      "answer": 2,
-     "explanation": "Citizenship is dealt with in <mark class=\"key\">Part II, Articles 5 to 11</mark> of the Constitution.<br>Articles 5–8 say who became a citizen at the start (26 January 1950), and Article 11 lets Parliament make laws on citizenship.<div class=\"pts\"><b>📚 Also know</b><ul><li>Citizenship Act, 1955 gives 5 ways of getting citizenship: birth, descent, registration, naturalisation and incorporation of territory.</li><li>India has single citizenship (taken from Britain).</li><li>Part I (Art. 1–4): Union and its territory · Part III (Art. 12–35): Fundamental Rights · Part IV (Art. 36–51): Directive Principles.</li></ul></div>"
+     "explanation": "Citizenship is dealt with in <mark class=\"key\">Part II, Articles 5 to 11</mark> of the Constitution.<br>Articles 5–8 say who became a citizen at the start (26 January 1950), and Article 11 lets Parliament make laws on citizenship.<div class=\"pts\"><b>📚 Also know</b><ul><li>Citizenship Act, 1955 gives 5 ways of getting citizenship: birth, descent, registration, naturalisation and incorporation of territory.</li><li>India has single citizenship (taken from Britain).</li><li>Part I (Art. 1–4): Union and its territory · Part III (Art. 12–35): Fundamental Rights · Part IV (Art. 36–51): Directive Principles.</li></ul></div>",
+     "ta": {
+      "text": "இந்திய அரசியலமைப்பின் கீழ் 'குடியுரிமை' தொடர்பான சரியான விடையைத் தேர்ந்தெடுக்க.",
+      "options": [
+       "பகுதி I-இன் கீழ் பிரிவுகள் 1 முதல் 5",
+       "பகுதி III-இன் கீழ் பிரிவுகள் 5 முதல் 8",
+       "பகுதி II-இன் கீழ் பிரிவுகள் 5 முதல் 11",
+       "பகுதி IV-இன் கீழ் பிரிவுகள் 8 முதல் 11"
+      ],
+      "explanation": "குடியுரிமை அரசியலமைப்பின் <mark class=\"key\">பகுதி II, பிரிவுகள் 5 முதல் 11</mark> வரை கூறப்பட்டுள்ளது.<br>பிரிவுகள் 5–8 தொடக்கத்தில் (26 ஜனவரி 1950) யார் குடிமக்கள் ஆனார்கள் என்பதைக் கூறுகின்றன; பிரிவு 11 குடியுரிமை குறித்துச் சட்டம் இயற்ற நாடாளுமன்றத்திற்கு அதிகாரம் அளிக்கிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>குடியுரிமைச் சட்டம், 1955 குடியுரிமை பெறும் 5 வழிகளைக் கூறுகிறது: பிறப்பு, வம்சாவளி, பதிவு, இயல்புரிமை (naturalisation), நிலப்பகுதி இணைப்பு.</li><li>இந்தியாவில் ஒற்றைக் குடியுரிமை (பிரிட்டனிலிருந்து பெறப்பட்டது).</li><li>பகுதி I (பிரிவு 1–4): ஒன்றியமும் அதன் நிலப்பகுதியும் · பகுதி III (பிரிவு 12–35): அடிப்படை உரிமைகள் · பகுதி IV (பிரிவு 36–51): நெறிமுறையுறுத்தும் கொள்கைகள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -372,7 +632,17 @@
       "1, 2, 3 and 4"
      ],
      "answer": 3,
-     "explanation": "Article 12 gives a wide meaning to 'State' for Part III, so that Fundamental Rights can be enforced against all of them: <mark class=\"key\">1, 2, 3 and 4</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>'Other authorities' include bodies like LIC, ONGC and public sector companies (decided by the courts).</li><li>Article 13 declares laws that violate Fundamental Rights to be void — the base of judicial review.</li></ul></div>"
+     "explanation": "Article 12 gives a wide meaning to 'State' for Part III, so that Fundamental Rights can be enforced against all of them: <mark class=\"key\">1, 2, 3 and 4</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>'Other authorities' include bodies like LIC, ONGC and public sector companies (decided by the courts).</li><li>Article 13 declares laws that violate Fundamental Rights to be void — the base of judicial review.</li></ul></div>",
+     "ta": {
+      "text": "இந்திய அரசியலமைப்பின் பிரிவு 12-இன் கீழ் 'அரசு' (State) என்ற சொல்லின் பொருள் என்ன?<br>1. இந்திய அரசும் நாடாளுமன்றமும்<br>2. மாநில அரசுகளும் சட்டமன்றங்களும்<br>3. அனைத்து உள்ளாட்சி அமைப்புகளும்<br>4. இந்திய நிலப்பகுதிக்குள் உள்ள அல்லது இந்திய அரசின் கட்டுப்பாட்டில் உள்ள பிற அனைத்து அதிகார அமைப்புகளும்",
+      "options": [
+       "1 மட்டும்",
+       "2 மற்றும் 3 மட்டும்",
+       "1 மற்றும் 4 மட்டும்",
+       "1, 2, 3 மற்றும் 4"
+      ],
+      "explanation": "அடிப்படை உரிமைகளை அனைவருக்கும் எதிராகச் செயல்படுத்த, பகுதி III-க்காகப் பிரிவு 12 'அரசு' என்பதற்குப் பரந்த பொருள் தருகிறது: <mark class=\"key\">1, 2, 3 மற்றும் 4</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>'பிற அதிகார அமைப்புகள்' என்பதில் LIC, ONGC, பொதுத்துறை நிறுவனங்கள் போன்றவை அடங்கும் (நீதிமன்றங்கள் தீர்மானித்தவை).</li><li>அடிப்படை உரிமைகளை மீறும் சட்டங்கள் செல்லாது எனப் பிரிவு 13 அறிவிக்கிறது — நீதிப் புனராய்வின் அடிப்படை.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -385,7 +655,17 @@
       "(iii) and (iv) only"
      ],
      "answer": 3,
-     "explanation": "A citizen cannot give up (waive) a Fundamental Right — the courts have held this clearly. And Fundamental Rights are the basis on which courts review laws. So <mark class=\"key\">(iii) and (iv)</mark> are correct.<br>Rights are suspended only during a National Emergency (Articles 358 and 359) by the President — never by the Supreme Court.<div class=\"pts\"><b>📚 Also know</b><ul><li>Articles 20 and 21 cannot be suspended even during an emergency (44th Amendment, 1978).</li><li>Article 32 (right to constitutional remedies) was called the 'heart and soul' of the Constitution by Dr. B.R. Ambedkar.</li></ul></div>"
+     "explanation": "A citizen cannot give up (waive) a Fundamental Right — the courts have held this clearly. And Fundamental Rights are the basis on which courts review laws. So <mark class=\"key\">(iii) and (iv)</mark> are correct.<br>Rights are suspended only during a National Emergency (Articles 358 and 359) by the President — never by the Supreme Court.<div class=\"pts\"><b>📚 Also know</b><ul><li>Articles 20 and 21 cannot be suspended even during an emergency (44th Amendment, 1978).</li><li>Article 32 (right to constitutional remedies) was called the 'heart and soul' of the Constitution by Dr. B.R. Ambedkar.</li></ul></div>",
+     "ta": {
+      "text": "இந்திய அரசியலமைப்பின் அடிப்படை உரிமைகள் பற்றிய சரியான கூற்று(களை)த் தேர்ந்தெடுக்க:<br>(i) அடிப்படை உரிமைகளை ஒரு குடிமகன் விட்டுக்கொடுக்கலாம்.<br>(ii) அடிப்படை உரிமைகளை உச்ச நீதிமன்றம் நிறுத்தி வைக்கலாம்.<br>(iii) அடிப்படை உரிமைகளை ஒரு குடிமகன் விட்டுக்கொடுக்க முடியாது.<br>(iv) அடிப்படை உரிமைகள் நீதிப் புனராய்வின் அடிப்படை.",
+      "options": [
+       "(i) மட்டும்",
+       "(i) மற்றும் (ii) மட்டும்",
+       "(ii) மற்றும் (iv) மட்டும்",
+       "(iii) மற்றும் (iv) மட்டும்"
+      ],
+      "explanation": "ஒரு குடிமகன் அடிப்படை உரிமையை விட்டுக்கொடுக்க முடியாது — நீதிமன்றங்கள் இதைத் தெளிவாகக் கூறியுள்ளன. மேலும் சட்டங்களை நீதிமன்றங்கள் மறுஆய்வு செய்வதற்கு அடிப்படை உரிமைகளே அடிப்படை. எனவே <mark class=\"key\">(iii) மற்றும் (iv)</mark> சரி.<br>தேசிய அவசரநிலையின்போது மட்டுமே (பிரிவுகள் 358, 359) குடியரசுத் தலைவரால் உரிமைகள் நிறுத்தி வைக்கப்படும் — உச்ச நீதிமன்றத்தால் ஒருபோதும் இல்லை.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவசரநிலையின்போதும் பிரிவுகள் 20, 21-ஐ நிறுத்தி வைக்க முடியாது (44-ஆவது திருத்தம், 1978).</li><li>பிரிவு 32-ஐ (அரசியலமைப்புத் தீர்வுகளுக்கான உரிமை) டாக்டர் பி.ஆர். அம்பேத்கர் அரசியலமைப்பின் 'இதயமும் ஆன்மாவும்' என்றார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -398,7 +678,17 @@
       "Article 40"
      ],
      "answer": 0,
-     "explanation": "These are the opening words of <mark class=\"key\">Article 38</mark>, the first Directive Principle on a welfare state.<div class=\"pts\"><b>📚 Also know</b><ul><li>Article 39: equal pay for equal work, no concentration of wealth · Article 39A: free legal aid.</li><li>Article 40: village panchayats · Article 44: Uniform Civil Code · Article 45: early childhood care · Article 48A: environment.</li><li>Article 15: no discrimination · Article 16: equality in public employment (these two are Fundamental Rights).</li></ul></div>"
+     "explanation": "These are the opening words of <mark class=\"key\">Article 38</mark>, the first Directive Principle on a welfare state.<div class=\"pts\"><b>📚 Also know</b><ul><li>Article 39: equal pay for equal work, no concentration of wealth · Article 39A: free legal aid.</li><li>Article 40: village panchayats · Article 44: Uniform Civil Code · Article 45: early childhood care · Article 48A: environment.</li><li>Article 15: no discrimination · Article 16: equality in public employment (these two are Fundamental Rights).</li></ul></div>",
+     "ta": {
+      "text": "'சமூக, பொருளாதார, அரசியல் நீதி தேசிய வாழ்வின் அனைத்து நிறுவனங்களிலும் நிலவும் சமூக அமைப்பை இயன்றவரை திறம்படப் பாதுகாத்து உறுதி செய்வதன் மூலம் மக்களின் நலனை மேம்படுத்த அரசு பாடுபடும்' என்று கூறும் சட்டப்பிரிவு எது?",
+      "options": [
+       "சட்டப்பிரிவு 38",
+       "சட்டப்பிரிவு 15",
+       "சட்டப்பிரிவு 16",
+       "சட்டப்பிரிவு 40"
+      ],
+      "explanation": "இவை நலன்புரி அரசு குறித்த முதல் நெறிமுறைக் கொள்கையான <mark class=\"key\">பிரிவு 38</mark>-இன் தொடக்க வரிகள்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பிரிவு 39: சம வேலைக்குச் சம ஊதியம், செல்வக் குவிப்புத் தடுப்பு · பிரிவு 39A: இலவச சட்ட உதவி.</li><li>பிரிவு 40: கிராம ஊராட்சிகள் · பிரிவு 44: பொது சிவில் சட்டம் · பிரிவு 45: குழந்தைப் பருவப் பராமரிப்பு · பிரிவு 48A: சுற்றுச்சூழல்.</li><li>பிரிவு 15: பாகுபாடின்மை · பிரிவு 16: பொது வேலைவாய்ப்பில் சமத்துவம் (இவை இரண்டும் அடிப்படை உரிமைகள்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -411,7 +701,17 @@
       "None of the above"
      ],
      "answer": 0,
-     "explanation": "Statement I is correct. Statement II is wrong — under Article 254, when the two conflict, the <mark class=\"key\">Union law prevails</mark> (unless the State law has the President's assent). So the answer is I only.<div class=\"pts\"><b>📚 Also know</b><ul><li>Seventh Schedule has three lists: Union, State and Concurrent (originally 97, 66 and 47 subjects; now about 100, 61 and 52).</li><li>Residuary powers (subjects not in any list) belong to Parliament — Article 248.</li><li>Education, forests, weights &amp; measures and wildlife moved from the State List to the Concurrent List by the 42nd Amendment, 1976.</li></ul></div>"
+     "explanation": "Statement I is correct. Statement II is wrong — under Article 254, when the two conflict, the <mark class=\"key\">Union law prevails</mark> (unless the State law has the President's assent). So the answer is I only.<div class=\"pts\"><b>📚 Also know</b><ul><li>Seventh Schedule has three lists: Union, State and Concurrent (originally 97, 66 and 47 subjects; now about 100, 61 and 52).</li><li>Residuary powers (subjects not in any list) belong to Parliament — Article 248.</li><li>Education, forests, weights &amp; measures and wildlife moved from the State List to the Concurrent List by the 42nd Amendment, 1976.</li></ul></div>",
+     "ta": {
+      "text": "கூற்றுகளைக் கவனிக்க:<br>I. பொதுப் பட்டியலில் உள்ள துறைகளில் மத்திய அரசும் மாநிலங்களும் சட்டம் இயற்றலாம்.<br>II. அத்தகைய துறையில் மத்திய சட்டத்திற்கும் மாநிலச் சட்டத்திற்கும் முரண்பாடு ஏற்பட்டால், மாநிலச் சட்டமே செல்லும்.<br>சரியான கூற்று(கள்) எது/எவை?",
+      "options": [
+       "I மட்டும்",
+       "II மட்டும்",
+       "I, II இரண்டும்",
+       "மேற்கூறிய எதுவுமில்லை"
+      ],
+      "explanation": "கூற்று I சரி. கூற்று II தவறு — பிரிவு 254-இன்படி, இரண்டும் முரண்படும்போது <mark class=\"key\">மத்திய சட்டமே செல்லும்</mark> (மாநிலச் சட்டம் குடியரசுத் தலைவரின் ஒப்புதல் பெற்றிருந்தால் தவிர). எனவே விடை I மட்டும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>7-ஆவது அட்டவணையில் மூன்று பட்டியல்கள்: மத்திய, மாநில, பொது (தொடக்கத்தில் 97, 66, 47 துறைகள்; தற்போது ஏறக்குறைய 100, 61, 52).</li><li>எஞ்சிய அதிகாரங்கள் (எந்தப் பட்டியலிலும் இல்லாதவை) நாடாளுமன்றத்திற்கே — பிரிவு 248.</li><li>கல்வி, காடுகள், எடைகள் &amp; அளவைகள், வனவிலங்குகள் ஆகியவை 42-ஆவது திருத்தத்தால் (1976) மாநிலப் பட்டியலிலிருந்து பொதுப் பட்டியலுக்கு மாற்றப்பட்டன.</li></ul></div>"
+     }
     }
    ]
   }

@@ -29,7 +29,17 @@
       "12 : 11"
      ],
      "answer": 2,
-     "explanation": "Boys 8 → 8 × 1.1 = 8.8; girls 7 → 7 × 1.2 = 8.4.<br>8.8 : 8.4 = 88 : 84 = <mark class=\"key\">22 : 21</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Take the ratio terms as actual numbers (e.g. 80 and 70) to make percentage work easy.</li></ul></div>"
+     "explanation": "Boys 8 → 8 × 1.1 = 8.8; girls 7 → 7 × 1.2 = 8.4.<br>8.8 : 8.4 = 88 : 84 = <mark class=\"key\">22 : 21</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Take the ratio terms as actual numbers (e.g. 80 and 70) to make percentage work easy.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு கல்லூரியில் மாணவர்கள் மற்றும் மாணவியரின் விகிதம் 8 : 7. மாணவர்கள் 10%-மும் மாணவியர் 20%-மும் அதிகரித்தால், புதிய விகிதம் என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மாணவர்கள் 8 → 8 × 1.1 = 8.8; மாணவியர் 7 → 7 × 1.2 = 8.4.<br>8.8 : 8.4 = 88 : 84 = <mark class=\"key\">22 : 21</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சதவீதக் கணக்கை எளிதாக்க, விகித உறுப்புகளை உண்மையான எண்களாக (எ.கா. 80, 70) எடுக்கவும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "40"
      ],
      "answer": 3,
-     "explanation": "Numbers 2k, 3k, 5k → LCM = 30k = 1200 → k = <mark class=\"key\">40</mark> = HCF.<div class=\"pts\"><b>📚 Also know</b><ul><li>The numbers are 80, 120, 200.</li></ul></div>"
+     "explanation": "Numbers 2k, 3k, 5k → LCM = 30k = 1200 → k = <mark class=\"key\">40</mark> = HCF.<div class=\"pts\"><b>📚 Also know</b><ul><li>The numbers are 80, 120, 200.</li></ul></div>",
+     "ta": {
+      "text": "மூன்று எண்கள் 2 : 3 : 5 என்ற விகிதத்தில் உள்ளன; அவற்றின் மீ.சி.ம. 1200. அவற்றின் மீ.பொ.கா.-வைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "எண்கள் 2k, 3k, 5k → மீ.சி.ம. = 30k = 1200 → k = <mark class=\"key\">40</mark> = மீ.பொ.கா.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எண்கள் 80, 120, 200.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "12"
      ],
      "answer": 0,
-     "explanation": "Numbers 2k and 3k → LCM = 6k = 24 → k = 4 → numbers 8 and 12 → sum = <mark class=\"key\">20</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For a ratio a : b with a, b co-prime, LCM = abk.</li></ul></div>"
+     "explanation": "Numbers 2k and 3k → LCM = 6k = 24 → k = 4 → numbers 8 and 12 → sum = <mark class=\"key\">20</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For a ratio a : b with a, b co-prime, LCM = abk.</li></ul></div>",
+     "ta": {
+      "text": "இரு எண்களின் மீ.சி.ம. 24; அவை 2 : 3 என்ற விகிதத்தில் உள்ளன. அவற்றின் கூடுதலைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "எண்கள் 2k, 3k → மீ.சி.ம. = 6k = 24 → k = 4 → எண்கள் 8, 12 → கூடுதல் = <mark class=\"key\">20</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>a, b சார்பகா எண்களாக உள்ள a : b விகிதத்திற்கு, மீ.சி.ம. = abk.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "1000 : 1"
      ],
      "answer": 0,
-     "explanation": "1 kg = 1000 g → 1000 : 10 = <mark class=\"key\">100 : 1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Always change both quantities to the same unit before writing a ratio.</li></ul></div>"
+     "explanation": "1 kg = 1000 g → 1000 : 10 = <mark class=\"key\">100 : 1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Always change both quantities to the same unit before writing a ratio.</li></ul></div>",
+     "ta": {
+      "text": "1 கி.கி.-க்கும் 10 கி.-க்கும் உள்ள விகிதத்தைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "1 கி.கி. = 1000 கி. → 1000 : 10 = <mark class=\"key\">100 : 1</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>விகிதம் எழுதும் முன் இரு அளவுகளையும் ஒரே அலகுக்கு மாற்றுக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "₹4,000"
      ],
      "answer": 1,
-     "explanation": "SI = 25000 × 8 × 3 / 100 = 250 × 24 = <mark class=\"key\">₹6,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>8% × 3 years = 24% of the principal.</li></ul></div>"
+     "explanation": "SI = 25000 × 8 × 3 / 100 = 250 × 24 = <mark class=\"key\">₹6,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>8% × 3 years = 24% of the principal.</li></ul></div>",
+     "ta": {
+      "text": "₹25,000-க்கு ஆண்டுக்கு 8% வட்டி வீதத்தில் 3 ஆண்டுகளுக்கான தனிவட்டியைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "தனிவட்டி = 25000 × 8 × 3 / 100 = 250 × 24 = <mark class=\"key\">₹6,000</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>8% × 3 ஆண்டுகள் = அசலின் 24%.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "₹700"
      ],
      "answer": 2,
-     "explanation": "One year's interest = 854 − 815 = ₹39. Interest for 3 years = 117.<br>Principal = 815 − 117 = <mark class=\"key\">₹698</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Under SI the interest is the same every year.</li></ul></div>"
+     "explanation": "One year's interest = 854 − 815 = ₹39. Interest for 3 years = 117.<br>Principal = 815 − 117 = <mark class=\"key\">₹698</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Under SI the interest is the same every year.</li></ul></div>",
+     "ta": {
+      "text": "தனிவட்டியில் ஒரு தொகை 3-ஆம் ஆண்டு முடிவில் ₹815 ஆகவும் 4-ஆம் ஆண்டு முடிவில் ₹854 ஆகவும் ஆகிறது. அத்தொகையைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஓராண்டு வட்டி = 854 − 815 = ₹39. 3 ஆண்டுகளுக்கான வட்டி = 117.<br>அசல் = 815 − 117 = <mark class=\"key\">₹698</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனிவட்டியில் ஒவ்வோர் ஆண்டும் வட்டி ஒன்றே.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "6,87,800"
      ],
      "answer": 0,
-     "explanation": "P = 8,01,900 / (1.08)<sup>2</sup> = 8,01,900 / 1.1664 = <mark class=\"key\">6,87,500</mark><br>Check: 6,87,500 × 1.08 = 7,42,500 → × 1.08 = 8,01,900 ✓<div class=\"pts\"><b>📚 Also know</b><ul><li>Tip: Check options by multiplying forward — it is faster than dividing.</li></ul></div>"
+     "explanation": "P = 8,01,900 / (1.08)<sup>2</sup> = 8,01,900 / 1.1664 = <mark class=\"key\">6,87,500</mark><br>Check: 6,87,500 × 1.08 = 7,42,500 → × 1.08 = 8,01,900 ✓<div class=\"pts\"><b>📚 Also know</b><ul><li>Tip: Check options by multiplying forward — it is faster than dividing.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு நகரத்தின் மக்கள்தொகை ஆண்டுக்கு 8% வீதத்தில் வளர்கிறது. 2021-இல் அது 8,01,900. 2019-இல் மக்கள்தொகையைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "P = 8,01,900 / (1.08)<sup>2</sup> = 8,01,900 / 1.1664 = <mark class=\"key\">6,87,500</mark><br>சரிபார்ப்பு: 6,87,500 × 1.08 = 7,42,500 → × 1.08 = 8,01,900 ✓<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>குறிப்பு: விடைகளை முன்னோக்கிப் பெருக்கிச் சரிபார்ப்பது வகுப்பதை விட வேகமானது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "5√2 : 5"
      ],
      "answer": 1,
-     "explanation": "V = ⅓πr²h → r₁²h : r₂²(4h) = 8 : 9 → r₁²/r₂² = 32/9.<br>r₁ : r₂ = √32 : 3 = <mark class=\"key\">4√2 : 3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Volume of cone = ⅓πr²h; cylinder = πr²h (3 times the cone).</li></ul></div>"
+     "explanation": "V = ⅓πr²h → r₁²h : r₂²(4h) = 8 : 9 → r₁²/r₂² = 32/9.<br>r₁ : r₂ = √32 : 3 = <mark class=\"key\">4√2 : 3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Volume of cone = ⅓πr²h; cylinder = πr²h (3 times the cone).</li></ul></div>",
+     "ta": {
+      "text": "இரண்டு கூம்புகளின் கன அளவுகள் 8 : 9 என்ற விகிதத்தில் உள்ளன. இரண்டாவது கூம்பின் உயரம் முதல் கூம்பின் உயரத்தைப் போல் நான்கு மடங்கு எனில், அவற்றின் ஆரங்களின் விகிதத்தைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "V = ⅓πr²h → r₁²h : r₂²(4h) = 8 : 9 → r₁²/r₂² = 32/9.<br>r₁ : r₂ = √32 : 3 = <mark class=\"key\">4√2 : 3</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கூம்பின் கன அளவு = ⅓πr²h; உருளை = πr²h (கூம்பின் 3 மடங்கு).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "21 cm"
      ],
      "answer": 2,
-     "explanation": "5k × 3k × 2k = 30k³ = 1920 → k³ = 64 → k = 4. Length = 5 × 4 = <mark class=\"key\">20 cm</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Volume of cuboid = l × b × h.</li></ul></div>"
+     "explanation": "5k × 3k × 2k = 30k³ = 1920 → k³ = 64 → k = 4. Length = 5 × 4 = <mark class=\"key\">20 cm</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Volume of cuboid = l × b × h.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு கனச்செவ்வகத்தின் நீளம், அகலம், உயரம் 5 : 3 : 2 என்ற விகிதத்தில் உள்ளன; அதன் கன அளவு 1920 செ.மீ³. அதன் நீளத்தைக் காண்க.",
+      "options": [
+       "18 செ.மீ.",
+       "19 செ.மீ.",
+       "20 செ.மீ.",
+       "21 செ.மீ."
+      ],
+      "explanation": "5k × 3k × 2k = 30k³ = 1920 → k³ = 64 → k = 4. நீளம் = 5 × 4 = <mark class=\"key\">20 செ.மீ.</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கனச்செவ்வகத்தின் கன அளவு = l × b × h.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "23 days"
      ],
      "answer": 0,
-     "explanation": "Work = 120 units; P = 3/day, Q = 2/day. P's last 5 days = 15 units.<br>Remaining 105 units done together at 5/day → <mark class=\"key\">21 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Work backwards from the part done alone.</li></ul></div>"
+     "explanation": "Work = 120 units; P = 3/day, Q = 2/day. P's last 5 days = 15 units.<br>Remaining 105 units done together at 5/day → <mark class=\"key\">21 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Work backwards from the part done alone.</li></ul></div>",
+     "ta": {
+      "text": "P, Q ஆகியோர் ஒரு வேலையை முறையே 40, 60 நாட்களில் செய்வர். இருவரும் சேர்ந்து தொடங்குகின்றனர்; சில நாட்களுக்குப் பின் Q விலகுகிறார்; மீதி வேலையை P 5 நாட்களில் முடிக்கிறார். எத்தனை நாட்களுக்குப் பின் Q விலகினார்?",
+      "options": [
+       "21 நாட்கள்",
+       "20 நாட்கள்",
+       "22 நாட்கள்",
+       "23 நாட்கள்"
+      ],
+      "explanation": "வேலை = 120 அலகுகள்; P = நாளுக்கு 3, Q = நாளுக்கு 2. P-இன் கடைசி 5 நாட்கள் = 15 அலகுகள்.<br>மீதி 105 அலகுகள் சேர்ந்து நாளுக்கு 5 வீதம் → <mark class=\"key\">21 நாட்கள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனியாகச் செய்த பகுதியிலிருந்து பின்னோக்கிக் கணக்கிடுக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -159,7 +259,17 @@
       "₹8,000"
      ],
      "answer": 3,
-     "explanation": "Shares ∝ 1/8 : 1/12 : 1/16 = 6 : 4 : 3 (multiply by 48). Total 13 parts.<br>Y = 26,000 × 4/13 = <mark class=\"key\">₹8,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Working the same days, pay ∝ efficiency = 1/(days).</li></ul></div>"
+     "explanation": "Shares ∝ 1/8 : 1/12 : 1/16 = 6 : 4 : 3 (multiply by 48). Total 13 parts.<br>Y = 26,000 × 4/13 = <mark class=\"key\">₹8,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Working the same days, pay ∝ efficiency = 1/(days).</li></ul></div>",
+     "ta": {
+      "text": "X, Y, Z ஆகியோர் ஒரு வேலையை முறையே 8, 12, 16 நாட்களில் செய்வர். அனைவரும் சேர்ந்து வேலை செய்ததற்கு ₹26,000 வழங்கப்பட்டது. Y-இன் பங்கைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "பங்குகள் ∝ 1/8 : 1/12 : 1/16 = 6 : 4 : 3 (48-ஆல் பெருக்க). மொத்தம் 13 பங்குகள்.<br>Y = 26,000 × 4/13 = <mark class=\"key\">₹8,000</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஒரே நாட்கள் வேலை செய்தால், கூலி ∝ திறன் = 1/(நாட்கள்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -172,7 +282,17 @@
       "36"
      ],
      "answer": 1,
-     "explanation": "15% of 240 = 36. 240 − 36 = <mark class=\"key\">204</mark><br><span class=\"tip\">💡 Tip: Directly: 240 × 0.85 = 204.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Increase by r% → × (1 + r/100) · decrease by r% → × (1 − r/100).</li></ul></div>"
+     "explanation": "15% of 240 = 36. 240 − 36 = <mark class=\"key\">204</mark><br><span class=\"tip\">💡 Tip: Directly: 240 × 0.85 = 204.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Increase by r% → × (1 + r/100) · decrease by r% → × (1 − r/100).</li></ul></div>",
+     "ta": {
+      "text": "240-ஐ 15% குறைத்தால் கிடைப்பது என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "240-இன் 15% = 36. 240 − 36 = <mark class=\"key\">204</mark><br><span class=\"tip\">💡 குறிப்பு: நேரடியாக: 240 × 0.85 = 204.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>r% அதிகரிப்பு → × (1 + r/100) · r% குறைப்பு → × (1 − r/100).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -185,7 +305,17 @@
       "7"
      ],
      "answer": 1,
-     "explanation": "532 ÷ 21 = 25 rows with 7 pots left over (21 × 25 = 525).<br>Complete rows = <mark class=\"key\">25</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Dividend = divisor × quotient + remainder → 532 = 21 × 25 + 7.</li></ul></div>"
+     "explanation": "532 ÷ 21 = 25 rows with 7 pots left over (21 × 25 = 525).<br>Complete rows = <mark class=\"key\">25</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Dividend = divisor × quotient + remainder → 532 = 21 × 25 + 7.</li></ul></div>",
+     "ta": {
+      "text": "ஒருவரிடம் 532 பூந்தொட்டிகள் உள்ளன. அவர் வரிசைக்கு 21 தொட்டிகளாக அடுக்குகிறார். அவருக்கு எத்தனை முழு வரிசைகள் கிடைக்கும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "532 ÷ 21 = 25 வரிசைகள், மீதி 7 தொட்டிகள் (21 × 25 = 525).<br>முழு வரிசைகள் = <mark class=\"key\">25</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வகுபடும் எண் = வகுத்தி × ஈவு + மீதி → 532 = 21 × 25 + 7.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -198,7 +328,17 @@
       "7 : 51 : 25"
      ],
      "answer": 1,
-     "explanation": "B : C = 65 : 25 = 13 : 5. B is already 13 in both ratios.<br>So A : B : C = <mark class=\"key\">7 : 13 : 5</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>To combine a : b and b : c, make the common term equal (multiply suitably).</li></ul></div>"
+     "explanation": "B : C = 65 : 25 = 13 : 5. B is already 13 in both ratios.<br>So A : B : C = <mark class=\"key\">7 : 13 : 5</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>To combine a : b and b : c, make the common term equal (multiply suitably).</li></ul></div>",
+     "ta": {
+      "text": "A : B = 7 : 13, B : C = 65 : 25 எனில், A : B : C-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "B : C = 65 : 25 = 13 : 5. இரண்டு விகிதங்களிலும் B ஏற்கெனவே 13.<br>எனவே A : B : C = <mark class=\"key\">7 : 13 : 5</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>a : b, b : c ஆகியவற்றை இணைக்க, பொது உறுப்பைச் சமமாக்குக (தகுந்தவாறு பெருக்கி).</li></ul></div>"
+     }
     }
    ]
   },
@@ -216,7 +356,17 @@
       "32"
      ],
      "answer": 0,
-     "explanation": "Differences should be 1, 2, 3, 4, 5, 6, 7: 4, 5, 7, 10, 14, 19, 25, 32. So <mark class=\"key\">18</mark> should be 19.<div class=\"pts\"><b>📚 Also know</b><ul><li>Write the differences first — the break in the pattern shows the wrong term.</li></ul></div>"
+     "explanation": "Differences should be 1, 2, 3, 4, 5, 6, 7: 4, 5, 7, 10, 14, 19, 25, 32. So <mark class=\"key\">18</mark> should be 19.<div class=\"pts\"><b>📚 Also know</b><ul><li>Write the differences first — the break in the pattern shows the wrong term.</li></ul></div>",
+     "ta": {
+      "text": "தொடரில் பொருந்தாத எண்ணைக் காண்க: 4, 5, 7, 10, 14, 18, 25, 32",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "வித்தியாசங்கள் 1, 2, 3, 4, 5, 6, 7 ஆக இருக்க வேண்டும்: 4, 5, 7, 10, 14, 19, 25, 32. எனவே <mark class=\"key\">18</mark> என்பது 19 ஆக இருக்க வேண்டும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதலில் வித்தியாசங்களை எழுதுக — அமைப்பில் உள்ள முறிவு தவறான உறுப்பைக் காட்டும்.</li></ul></div>"
+     }
     }
    ]
   },
@@ -234,7 +384,17 @@
       "(ii) and (iii) only"
      ],
      "answer": 0,
-     "explanation": "Thorn forests grow where rainfall is below about 70 cm — the semi-arid and desert areas of Rajasthan, Gujarat, Punjab, Haryana and the dry Deccan. So <mark class=\"key\">(i) only</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Coastal Tamil Nadu has tropical dry evergreen forests and mangroves (Pichavaram).</li><li>Thorn forest trees: babul (acacia), khair, kikar, cacti, khejri.</li></ul></div>"
+     "explanation": "Thorn forests grow where rainfall is below about 70 cm — the semi-arid and desert areas of Rajasthan, Gujarat, Punjab, Haryana and the dry Deccan. So <mark class=\"key\">(i) only</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Coastal Tamil Nadu has tropical dry evergreen forests and mangroves (Pichavaram).</li><li>Thorn forest trees: babul (acacia), khair, kikar, cacti, khejri.</li></ul></div>",
+     "ta": {
+      "text": "வெப்பமண்டல முட்புதர் மற்றும் வெப்பமண்டலப் பாலைவன வகைத் தாவரங்கள் பற்றிய பின்வரும் கூற்றுகளில் எவை சரியானவை?<br>(i) இவை அரைப் பாலைவனங்கள் மற்றும் பாலைவனங்களுடன் தொடர்புடையவை.<br>(ii) இவை தமிழ்நாடு மற்றும் ஆந்திரப் பிரதேசத்தின் கடற்கரைப் பகுதியுடன் தொடர்புடையவை.<br>(iii) இவை உள் இமயமலைப் பகுதியில் காணப்படுகின்றன.",
+      "options": [
+       "(i) மட்டும்",
+       "(i) மற்றும் (iii) மட்டும்",
+       "(i) மற்றும் (ii) மட்டும்",
+       "(ii) மற்றும் (iii) மட்டும்"
+      ],
+      "explanation": "முட்புதர்க் காடுகள் மழையளவு ஏறக்குறைய 70 செ.மீ.-க்குக் குறைவான இடங்களில் — ராஜஸ்தான், குஜராத், பஞ்சாப், ஹரியானா மற்றும் வறண்ட தக்காணப் பகுதிகளில் — வளர்கின்றன. எனவே <mark class=\"key\">(i) மட்டும்</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தமிழ்நாட்டுக் கடற்கரையில் வெப்பமண்டல வறண்ட பசுமைமாறாக் காடுகளும் அலையாத்திக் காடுகளும் (பிச்சாவரம்) உள்ளன.</li><li>முட்புதர்க் காட்டு மரங்கள்: கருவேலம் (அகேசியா), கருங்காலி, கிகர், கள்ளி, வன்னி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -247,7 +407,17 @@
       "(a)2 (b)4 (c)3 (d)1"
      ],
      "answer": 2,
-     "explanation": "Kolleru — Andhra Pradesh · Loktak — Manipur · Sambhar — Rajasthan · Sasthamkotta — Kerala.<br>Answer: <mark class=\"key\">(a)4 (b)3 (c)1 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Loktak has floating islands called 'phumdis' and the Keibul Lamjao National Park (floating park).</li><li>Sambhar is India's largest inland salt lake · Sasthamkotta is Kerala's largest freshwater lake.</li><li>Kolleru lies between the Krishna and Godavari deltas.</li></ul></div>"
+     "explanation": "Kolleru — Andhra Pradesh · Loktak — Manipur · Sambhar — Rajasthan · Sasthamkotta — Kerala.<br>Answer: <mark class=\"key\">(a)4 (b)3 (c)1 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Loktak has floating islands called 'phumdis' and the Keibul Lamjao National Park (floating park).</li><li>Sambhar is India's largest inland salt lake · Sasthamkotta is Kerala's largest freshwater lake.</li><li>Kolleru lies between the Krishna and Godavari deltas.</li></ul></div>",
+     "ta": {
+      "text": "ஏரிகளை அவை அமைந்துள்ள மாநிலங்களுடன் பொருத்துக:<br>(a) கொல்லேரு (b) லோக்டாக் (c) சாம்பார் (d) சாஸ்தாம்கோட்டா<br>1. ராஜஸ்தான் 2. கேரளா 3. மணிப்பூர் 4. ஆந்திரப் பிரதேசம்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "கொல்லேரு — ஆந்திரப் பிரதேசம் · லோக்டாக் — மணிப்பூர் · சாம்பார் — ராஜஸ்தான் · சாஸ்தாம்கோட்டா — கேரளா.<br>விடை: <mark class=\"key\">(a)4 (b)3 (c)1 (d)2</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>லோக்டாக் ஏரியில் 'பும்டிஸ்' எனப்படும் மிதக்கும் தீவுகளும் கெய்புல் லாம்ஜாவோ தேசியப் பூங்காவும் (மிதக்கும் பூங்கா) உள்ளன.</li><li>சாம்பார் இந்தியாவின் மிகப்பெரிய உள்நாட்டு உப்பு ஏரி · சாஸ்தாம்கோட்டா கேரளாவின் மிகப்பெரிய நன்னீர் ஏரி.</li><li>கொல்லேரு கிருஷ்ணா, கோதாவரி டெல்டாக்களுக்கு இடையே உள்ளது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -260,7 +430,17 @@
       "(a)4 (b)3 (c)2 (d)1"
      ],
      "answer": 0,
-     "explanation": "South Eastern — Kolkata (Garden Reach) · South Central — Secunderabad · East Coast — Bhubaneswar · West Central — Jabalpur.<br>Answer: <mark class=\"key\">(a)3 (b)4 (c)1 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Southern Railway — Chennai · South Western — Hubballi · Central — Mumbai CST · Western — Mumbai Churchgate.</li><li>Indian Railways began on 16 April 1853 (Bombay to Thane).</li></ul></div>"
+     "explanation": "South Eastern — Kolkata (Garden Reach) · South Central — Secunderabad · East Coast — Bhubaneswar · West Central — Jabalpur.<br>Answer: <mark class=\"key\">(a)3 (b)4 (c)1 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Southern Railway — Chennai · South Western — Hubballi · Central — Mumbai CST · Western — Mumbai Churchgate.</li><li>Indian Railways began on 16 April 1853 (Bombay to Thane).</li></ul></div>",
+     "ta": {
+      "text": "இரயில்வே மண்டலங்களை அவற்றின் தலைமையகங்களுடன் பொருத்துக:<br>(a) தென்கிழக்கு (b) தென்மத்திய (c) கிழக்குக் கடற்கரை (d) மேற்கு மத்திய<br>1. புவனேஸ்வர் 2. ஜபல்பூர் 3. கொல்கத்தா 4. செகந்திராபாத்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "தென்கிழக்கு — கொல்கத்தா (கார்டன் ரீச்) · தென்மத்திய — செகந்திராபாத் · கிழக்குக் கடற்கரை — புவனேஸ்வர் · மேற்கு மத்திய — ஜபல்பூர்.<br>விடை: <mark class=\"key\">(a)3 (b)4 (c)1 (d)2</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தெற்கு இரயில்வே — சென்னை · தென்மேற்கு — ஹுப்பள்ளி · மத்திய — மும்பை CST · மேற்கு — மும்பை சர்ச்கேட்.</li><li>இந்திய இரயில்வே 16 ஏப்ரல் 1853-இல் தொடங்கியது (பம்பாய் முதல் தானே வரை).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -273,7 +453,17 @@
       "Madhya Pradesh"
      ],
      "answer": 0,
-     "explanation": "<mark class=\"key\">Tamil Nadu</mark> produces the largest share of India's cotton yarn and has the most spinning mills — hence 'Yarn Bowl of India'.<div class=\"pts\"><b>📚 Also know</b><ul><li>Coimbatore is the 'Manchester of South India' · Tiruppur is the 'Knitwear (banian) capital'.</li><li>Karur — home textiles · Erode — handloom &amp; powerloom market.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Tamil Nadu</mark> produces the largest share of India's cotton yarn and has the most spinning mills — hence 'Yarn Bowl of India'.<div class=\"pts\"><b>📚 Also know</b><ul><li>Coimbatore is the 'Manchester of South India' · Tiruppur is the 'Knitwear (banian) capital'.</li><li>Karur — home textiles · Erode — handloom &amp; powerloom market.</li></ul></div>",
+     "ta": {
+      "text": "'இந்தியாவின் நூல் கிண்ணம்' (Yarn Bowl of India) என அழைக்கப்படும் மாநிலம் எது?",
+      "options": [
+       "தமிழ்நாடு",
+       "குஜராத்",
+       "ராஜஸ்தான்",
+       "மத்தியப் பிரதேசம்"
+      ],
+      "explanation": "இந்தியாவின் பருத்தி நூலில் பெரும் பங்கை உற்பத்தி செய்வதும், அதிக நூற்பாலைகளைக் கொண்டிருப்பதும் <mark class=\"key\">தமிழ்நாடு</mark> — எனவே 'இந்தியாவின் நூல் கிண்ணம்'.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கோயம்புத்தூர் 'தென்னிந்தியாவின் மான்செஸ்டர்' · திருப்பூர் 'பின்னலாடைத் (பனியன்) தலைநகரம்'.</li><li>கரூர் — வீட்டு ஜவுளி · ஈரோடு — கைத்தறி மற்றும் விசைத்தறிச் சந்தை.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -286,7 +476,17 @@
       "Clay loam and red sandy loam"
      ],
      "answer": 0,
-     "explanation": "The Southern Zone (Madurai, Sivaganga, Ramanathapuram, Virudhunagar, Tirunelveli, Thoothukudi, Pudukkottai, Dindigul) has <mark class=\"key\">coastal alluvial and deep red soils</mark> along with black and red sandy soils.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Nadu has 7 agro-climatic zones: North Eastern, North Western, Western, Cauvery Delta, Southern, High Rainfall, Hilly.</li><li>Red soil covers the largest area of Tamil Nadu; black soil is found in Coimbatore, Madurai, Virudhunagar, Tirunelveli, Thoothukudi.</li></ul></div>"
+     "explanation": "The Southern Zone (Madurai, Sivaganga, Ramanathapuram, Virudhunagar, Tirunelveli, Thoothukudi, Pudukkottai, Dindigul) has <mark class=\"key\">coastal alluvial and deep red soils</mark> along with black and red sandy soils.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Nadu has 7 agro-climatic zones: North Eastern, North Western, Western, Cauvery Delta, Southern, High Rainfall, Hilly.</li><li>Red soil covers the largest area of Tamil Nadu; black soil is found in Coimbatore, Madurai, Virudhunagar, Tirunelveli, Thoothukudi.</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாட்டின் தெற்கு வேளாண்-காலநிலை மண்டலத்தில் காணப்படும் மண் வகைகள் எவை?",
+      "options": [
+       "கடற்கரை வண்டல் மண் மற்றும் ஆழமான செம்மண்",
+       "சுண்ணாம்பற்ற பழுப்பு மண் மற்றும் சுண்ணாம்புக் கரிசல் மண்",
+       "ஆழமான செம்மண் மற்றும் சுண்ணாம்பற்ற செம்மண்",
+       "களிமண் கலந்த வண்டல் மற்றும் செம்மணல் வண்டல்"
+      ],
+      "explanation": "தெற்கு மண்டலத்தில் (மதுரை, சிவகங்கை, இராமநாதபுரம், விருதுநகர், திருநெல்வேலி, தூத்துக்குடி, புதுக்கோட்டை, திண்டுக்கல்) கருப்பு மற்றும் செம்மணல் மண்ணுடன் <mark class=\"key\">கடற்கரை வண்டல் மண்ணும் ஆழமான செம்மண்ணும்</mark> உள்ளன.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தமிழ்நாட்டில் 7 வேளாண்-காலநிலை மண்டலங்கள்: வடகிழக்கு, வடமேற்கு, மேற்கு, காவிரி டெல்டா, தெற்கு, அதிக மழைப்பொழிவு, மலைப்பகுதி.</li><li>தமிழ்நாட்டின் அதிகப் பரப்பில் செம்மண் உள்ளது; கரிசல் மண் கோயம்புத்தூர், மதுரை, விருதுநகர், திருநெல்வேலி, தூத்துக்குடியில் காணப்படுகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -299,7 +499,17 @@
       "(2), (1), (3)"
      ],
      "answer": 2,
-     "explanation": "Stage 1: both rates high (population almost steady) → Stage 2: death rate falls, birth rate stays high (population explosion) → Stage 3/4: both low.<br>Order: <mark class=\"key\">(2), (3), (1)</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>India passed through the 'population explosion' stage after 1951.</li><li>Census 2011: India's population about 121 crore; sex ratio 943; literacy 74.04%.</li></ul></div>"
+     "explanation": "Stage 1: both rates high (population almost steady) → Stage 2: death rate falls, birth rate stays high (population explosion) → Stage 3/4: both low.<br>Order: <mark class=\"key\">(2), (3), (1)</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>India passed through the 'population explosion' stage after 1951.</li><li>Census 2011: India's population about 121 crore; sex ratio 943; literacy 74.04%.</li></ul></div>",
+     "ta": {
+      "text": "மக்கள்தொகை மாற்றத்தின் (demographic transition) நிலைகளை வரிசைப்படுத்துக:<br>(1) குறைந்த பிறப்பு வீதம், குறைந்த இறப்பு வீதம்<br>(2) அதிக பிறப்பு வீதம், அதிக இறப்பு வீதம்<br>(3) அதிக பிறப்பு வீதம், குறைந்த இறப்பு வீதம்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "நிலை 1: இரண்டு வீதங்களும் அதிகம் (மக்கள்தொகை ஏறக்குறைய நிலையானது) → நிலை 2: இறப்பு வீதம் குறையும், பிறப்பு வீதம் அதிகமாகவே இருக்கும் (மக்கள்தொகை வெடிப்பு) → நிலை 3/4: இரண்டும் குறைவு.<br>வரிசை: <mark class=\"key\">(2), (3), (1)</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1951-க்குப் பின் இந்தியா 'மக்கள்தொகை வெடிப்பு' நிலையைக் கடந்தது.</li><li>2011 கணக்கெடுப்பு: இந்திய மக்கள்தொகை ஏறக்குறைய 121 கோடி; பாலின விகிதம் 943; எழுத்தறிவு 74.04%.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -312,7 +522,17 @@
       "(a)2 (b)1 (c)3 (d)4"
      ],
      "answer": 1,
-     "explanation": "Ravi — Kangra/Chamba hills (Himachal) · Ganga — Gangotri glacier (Uttarakhand) · Chambal — Janapav hills near Mhow (MP) · Mahanadi — Sihawa (Chhattisgarh).<br>Answer: <mark class=\"key\">(a)2 (b)4 (c)1 (d)3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Hirakud dam on the Mahanadi is one of the longest earthen dams in the world.</li></ul></div>"
+     "explanation": "Ravi — Kangra/Chamba hills (Himachal) · Ganga — Gangotri glacier (Uttarakhand) · Chambal — Janapav hills near Mhow (MP) · Mahanadi — Sihawa (Chhattisgarh).<br>Answer: <mark class=\"key\">(a)2 (b)4 (c)1 (d)3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Hirakud dam on the Mahanadi is one of the longest earthen dams in the world.</li></ul></div>",
+     "ta": {
+      "text": "ஆறுகளை அவை தோன்றும் மாநிலங்களுடன் பொருத்துக:<br>(a) ராவி (b) கங்கை (c) சம்பல் (d) மகாநதி<br>1. மத்தியப் பிரதேசம் 2. இமாச்சலப் பிரதேசம் 3. சத்தீஸ்கர் 4. உத்தராகண்ட்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ராவி — காங்க்ரா/சம்பா குன்றுகள் (இமாச்சல்) · கங்கை — கங்கோத்ரி பனியாறு (உத்தராகண்ட்) · சம்பல் — மோவ் அருகே ஜானாபாவ் குன்றுகள் (ம.பி.) · மகாநதி — சிஹாவா (சத்தீஸ்கர்).<br>விடை: <mark class=\"key\">(a)2 (b)4 (c)1 (d)3</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மகாநதியின் மீதுள்ள ஹிராகுட் அணை உலகின் மிக நீளமான மண் அணைகளில் ஒன்று.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -325,7 +545,17 @@
       "(3) only"
      ],
      "answer": 1,
-     "explanation": "Gir is in Gujarat and Mahatma Gandhi Marine NP (Wandoor) is in the Andaman Islands — they are swapped. <mark class=\"key\">(2) and (3)</mark> are right.<div class=\"pts\"><b>📚 Also know</b><ul><li>Gujarat's marine park is the Marine National Park, Gulf of Kutch.</li><li>Periyar — tiger reserve and elephants (Thekkady).</li></ul></div>"
+     "explanation": "Gir is in Gujarat and Mahatma Gandhi Marine NP (Wandoor) is in the Andaman Islands — they are swapped. <mark class=\"key\">(2) and (3)</mark> are right.<div class=\"pts\"><b>📚 Also know</b><ul><li>Gujarat's marine park is the Marine National Park, Gulf of Kutch.</li><li>Periyar — tiger reserve and elephants (Thekkady).</li></ul></div>",
+     "ta": {
+      "text": "எந்தத் தேசியப் பூங்காக்கள் அவற்றின் மாநிலங்களுடன் சரியாகப் பொருத்தப்பட்டுள்ளன?<br>(1) கிர் — அந்தமான் நிக்கோபார் தீவுகள்<br>(2) காசிரங்கா — அசாம்<br>(3) பெரியார் — கேரளா<br>(4) மகாத்மா காந்தி கடல்சார் தேசியப் பூங்கா — குஜராத்",
+      "options": [
+       "(1) மட்டும்",
+       "(2) மற்றும் (3) மட்டும்",
+       "(1) மற்றும் (4) மட்டும்",
+       "(3) மட்டும்"
+      ],
+      "explanation": "கிர் குஜராத்திலும், மகாத்மா காந்தி கடல்சார் தேசியப் பூங்கா (வாண்டூர்) அந்தமான் தீவுகளிலும் உள்ளன — இடம் மாறியுள்ளன. <mark class=\"key\">(2) மற்றும் (3)</mark> சரி.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>குஜராத்தின் கடல்சார் பூங்கா: கட்ச் வளைகுடா கடல்சார் தேசியப் பூங்கா.</li><li>பெரியார் — புலிகள் காப்பகம், யானைகள் (தேக்கடி).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -338,7 +568,17 @@
       "Chennai"
      ],
      "answer": 3,
-     "explanation": "<mark class=\"key\">Chennai</mark> — medical tourism hub, a big banking centre, and an automobile hub (Hyundai, Ford, Renault-Nissan, Royal Enfield) → 'Detroit of Asia'.<div class=\"pts\"><b>📚 Also know</b><ul><li>Coimbatore — 'Manchester of South India' · Tiruppur — 'Knitwear capital' · Sivakasi — 'Little Japan'.</li><li>Hosur and Sriperumbudur are other auto hubs.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Chennai</mark> — medical tourism hub, a big banking centre, and an automobile hub (Hyundai, Ford, Renault-Nissan, Royal Enfield) → 'Detroit of Asia'.<div class=\"pts\"><b>📚 Also know</b><ul><li>Coimbatore — 'Manchester of South India' · Tiruppur — 'Knitwear capital' · Sivakasi — 'Little Japan'.</li><li>Hosur and Sriperumbudur are other auto hubs.</li></ul></div>",
+     "ta": {
+      "text": "'இந்தியாவின் சுகாதாரத் தலைநகரம்', (தென்னிந்தியாவின்) 'வங்கித் தலைநகரம்', 'ஆசியாவின் டெட்ராய்ட்' என அழைக்கப்படும் நகரம் எது?",
+      "options": [
+       "மும்பை",
+       "டெல்லி",
+       "கொல்கத்தா",
+       "சென்னை"
+      ],
+      "explanation": "<mark class=\"key\">சென்னை</mark> — மருத்துவச் சுற்றுலா மையம், பெரிய வங்கி மையம், வாகன உற்பத்தி மையம் (ஹூண்டாய், ஃபோர்டு, ரெனால்ட்-நிசான், ராயல் என்ஃபீல்டு) → 'ஆசியாவின் டெட்ராய்ட்'.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கோயம்புத்தூர் — 'தென்னிந்தியாவின் மான்செஸ்டர்' · திருப்பூர் — 'பின்னலாடைத் தலைநகரம்' · சிவகாசி — 'குட்டி ஜப்பான்'.</li><li>ஓசூர், ஸ்ரீபெரும்புதூர் பிற வாகன உற்பத்தி மையங்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -351,7 +591,17 @@
       "(a)3 (b)4 (c)2 (d)1"
      ],
      "answer": 0,
-     "explanation": "Chinook — warm dry wind on the eastern slopes of the Rocky Mountains ('snow eater') · Harmattan — dry dusty wind from the Sahara over West Africa ('the doctor') · Karaburan — 'black storm' of Central Asia · Loo — hot dry summer wind of north India and Pakistan.<br>Answer: <mark class=\"key\">(a)1 (b)2 (c)3 (d)4</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Foehn: warm wind of the Alps · Sirocco: hot wind from Sahara to Italy · Mistral: cold wind of France.</li><li>Mango showers (Kerala, Karnataka) and Kal Baisakhi (West Bengal) are pre-monsoon showers.</li></ul></div>"
+     "explanation": "Chinook — warm dry wind on the eastern slopes of the Rocky Mountains ('snow eater') · Harmattan — dry dusty wind from the Sahara over West Africa ('the doctor') · Karaburan — 'black storm' of Central Asia · Loo — hot dry summer wind of north India and Pakistan.<br>Answer: <mark class=\"key\">(a)1 (b)2 (c)3 (d)4</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Foehn: warm wind of the Alps · Sirocco: hot wind from Sahara to Italy · Mistral: cold wind of France.</li><li>Mango showers (Kerala, Karnataka) and Kal Baisakhi (West Bengal) are pre-monsoon showers.</li></ul></div>",
+     "ta": {
+      "text": "தலக்காற்றுகளை அவை வீசும் இடங்களுடன் பொருத்துக:<br>(a) சினூக் (b) ஹர்மட்டான் (c) காரபுரான் (d) லூ<br>1. ராக்கி மலைகள் 2. மேற்கு/மத்திய ஆப்பிரிக்கா 3. மத்திய ஆசியா 4. இந்தியா மற்றும் பாகிஸ்தான்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "சினூக் — ராக்கி மலைகளின் கிழக்குச் சரிவுகளில் வீசும் வெப்பமான வறண்ட காற்று ('பனி உண்ணி') · ஹர்மட்டான் — சஹாராவிலிருந்து மேற்கு ஆப்பிரிக்கா மீது வீசும் வறண்ட புழுதிக் காற்று ('மருத்துவர்') · காரபுரான் — மத்திய ஆசியாவின் 'கருப்புப் புயல்' · லூ — வட இந்தியா, பாகிஸ்தானின் வெப்பமான வறண்ட கோடைக்காற்று.<br>விடை: <mark class=\"key\">(a)1 (b)2 (c)3 (d)4</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஃபான்: ஆல்ப்ஸின் வெப்பக்காற்று · சிரோக்கோ: சஹாராவிலிருந்து இத்தாலிக்கு வீசும் வெப்பக்காற்று · மிஸ்ட்ரல்: பிரான்ஸின் குளிர்க்காற்று.</li><li>மாம்பழ மழை (கேரளா, கர்நாடகா), கால் பைசாகி (மேற்கு வங்கம்) ஆகியவை பருவமழைக்கு முந்தைய மழைகள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -364,7 +614,17 @@
       "(a)3 (b)1 (c)4 (d)2"
      ],
      "answer": 1,
-     "explanation": "Yamuna — UP, Haryana, HP, Rajasthan, Delhi · Narmada — MP, Gujarat, Maharashtra, Rajasthan · Krishna — Maharashtra, Karnataka, Andhra Pradesh (and Telangana) · Kaveri — Karnataka, Kerala, Tamil Nadu (and Puducherry).<br>Answer: <mark class=\"key\">(a)4 (b)3 (c)1 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Inter-State River Water Disputes Act, 1956 · Article 262 bars courts from such disputes when Parliament so provides.</li><li>Cauvery Water Disputes Tribunal gave its final award in 2007; the Supreme Court modified it in 2018 and the Cauvery Water Management Authority was formed.</li></ul></div>"
+     "explanation": "Yamuna — UP, Haryana, HP, Rajasthan, Delhi · Narmada — MP, Gujarat, Maharashtra, Rajasthan · Krishna — Maharashtra, Karnataka, Andhra Pradesh (and Telangana) · Kaveri — Karnataka, Kerala, Tamil Nadu (and Puducherry).<br>Answer: <mark class=\"key\">(a)4 (b)3 (c)1 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Inter-State River Water Disputes Act, 1956 · Article 262 bars courts from such disputes when Parliament so provides.</li><li>Cauvery Water Disputes Tribunal gave its final award in 2007; the Supreme Court modified it in 2018 and the Cauvery Water Management Authority was formed.</li></ul></div>",
+     "ta": {
+      "text": "மாநிலங்களுக்கிடையேயான நதிநீர்ப் பிரச்சினைகளைச் சம்பந்தப்பட்ட மாநிலங்களுடன் சரியாகப் பொருத்துக:<br>(a) யமுனை (b) நர்மதை (c) கிருஷ்ணா (d) காவிரி<br>1. மகாராஷ்டிரா, கர்நாடகா, ஆந்திரப் பிரதேசம் 2. கர்நாடகா, கேரளா, தமிழ்நாடு 3. மத்தியப் பிரதேசம், மகாராஷ்டிரா, ராஜஸ்தான், குஜராத் 4. உத்தரப் பிரதேசம், ஹரியானா, இமாச்சலப் பிரதேசம், ராஜஸ்தான், டெல்லி",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "யமுனை — உ.பி., ஹரியானா, இமாச்சல், ராஜஸ்தான், டெல்லி · நர்மதை — ம.பி., குஜராத், மகாராஷ்டிரா, ராஜஸ்தான் · கிருஷ்ணா — மகாராஷ்டிரா, கர்நாடகா, ஆந்திரப் பிரதேசம் (தெலங்கானாவும்) · காவிரி — கர்நாடகா, கேரளா, தமிழ்நாடு (புதுச்சேரியும்).<br>விடை: <mark class=\"key\">(a)4 (b)3 (c)1 (d)2</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மாநிலங்களுக்கிடையேயான நதிநீர்ப் பிரச்சினைகள் சட்டம், 1956 · நாடாளுமன்றம் சட்டம் இயற்றினால் இத்தகைய பிரச்சினைகளில் நீதிமன்றங்கள் தலையிடுவதைப் பிரிவு 262 தடுக்கிறது.</li><li>காவிரி நடுவர் மன்றம் 2007-இல் இறுதித் தீர்ப்பு வழங்கியது; 2018-இல் உச்ச நீதிமன்றம் அதைத் திருத்தியது; காவிரி மேலாண்மை ஆணையம் அமைக்கப்பட்டது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -377,7 +637,17 @@
       "Edayarpalayam, Coimbatore"
      ],
      "answer": 0,
-     "explanation": "<mark class=\"key\">Muppandal</mark> in Kanyakumari district is one of the largest onshore wind farms in India. Strong winds blow through the Aralvaimozhi pass here.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Nadu is among the top States in installed wind power capacity.</li><li>Other wind areas: Palghat gap (Coimbatore–Tiruppur) and Shencottah gap (Tirunelveli).</li></ul></div>"
+     "explanation": "<mark class=\"key\">Muppandal</mark> in Kanyakumari district is one of the largest onshore wind farms in India. Strong winds blow through the Aralvaimozhi pass here.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Nadu is among the top States in installed wind power capacity.</li><li>Other wind areas: Palghat gap (Coimbatore–Tiruppur) and Shencottah gap (Tirunelveli).</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாட்டில் உள்ள இந்தியாவின் மிகப்பெரிய காற்றாலைப் பண்ணை எங்குள்ளது?",
+      "options": [
+       "முப்பந்தல், கன்னியாகுமரி",
+       "ஓட்டப்பிடாரம், தூத்துக்குடி",
+       "அந்தியூர், ஈரோடு",
+       "இடையர்பாளையம், கோயம்புத்தூர்"
+      ],
+      "explanation": "கன்னியாகுமரி மாவட்டத்தின் <mark class=\"key\">முப்பந்தல்</mark> இந்தியாவின் மிகப்பெரிய நிலப்பரப்புக் காற்றாலைப் பண்ணைகளில் ஒன்று. இங்கு ஆரல்வாய்மொழிக் கணவாய் வழியாக வலுவான காற்று வீசுகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நிறுவப்பட்ட காற்றாலை மின் திறனில் தமிழ்நாடு முன்னணி மாநிலங்களில் ஒன்று.</li><li>பிற காற்றுப் பகுதிகள்: பாலக்காட்டுக் கணவாய் (கோயம்புத்தூர்–திருப்பூர்), செங்கோட்டைக் கணவாய் (திருநெல்வேலி).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -390,7 +660,17 @@
       "Summer season"
      ],
      "answer": 0,
-     "explanation": "About 75% of India's yearly rainfall comes from the <mark class=\"key\">South-West Monsoon</mark> (June to September), so Indian farming depends on it.<div class=\"pts\"><b>📚 Also know</b><ul><li>The monsoon reaches Kerala around 1 June.</li><li>Tamil Nadu gets most of its rain from the North-East Monsoon (October–December), because it lies in the rain shadow of the Western Ghats during the SW monsoon.</li></ul></div>"
+     "explanation": "About 75% of India's yearly rainfall comes from the <mark class=\"key\">South-West Monsoon</mark> (June to September), so Indian farming depends on it.<div class=\"pts\"><b>📚 Also know</b><ul><li>The monsoon reaches Kerala around 1 June.</li><li>Tamil Nadu gets most of its rain from the North-East Monsoon (October–December), because it lies in the rain shadow of the Western Ghats during the SW monsoon.</li></ul></div>",
+     "ta": {
+      "text": "இந்தியாவில் வாழ்க்கை முக்கியமாக வேளாண்மையைச் சார்ந்துள்ளது; அந்த வேளாண்மை தனது இருப்புக்கே எதைச் சார்ந்துள்ளது?",
+      "options": [
+       "தென்மேற்குப் பருவக்காற்று",
+       "வடகிழக்குப் பருவக்காற்று",
+       "குளிர்காலம்",
+       "கோடைக்காலம்"
+      ],
+      "explanation": "இந்தியாவின் ஆண்டு மழையில் ஏறக்குறைய 75% <mark class=\"key\">தென்மேற்குப் பருவக்காற்றிலிருந்து</mark> (ஜூன் முதல் செப்டம்பர்) கிடைக்கிறது; எனவே இந்திய வேளாண்மை அதைச் சார்ந்துள்ளது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பருவக்காற்று ஏறக்குறைய ஜூன் 1 அன்று கேரளாவை அடைகிறது.</li><li>தென்மேற்குப் பருவக்காற்றின்போது மேற்குத் தொடர்ச்சி மலையின் மழை மறைவுப் பகுதியில் தமிழ்நாடு இருப்பதால், அதன் பெரும்பாலான மழை வடகிழக்குப் பருவக்காற்றிலிருந்து (அக்டோபர்–டிசம்பர்) கிடைக்கிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -403,7 +683,17 @@
       "Both A and R are true, but R is not the correct explanation of A"
      ],
      "answer": 1,
-     "explanation": "Before 1921 both birth rate and death rate were high (famines, epidemics), so they balanced each other and population grew very slowly. <mark class=\"key\">Both are true and R explains A</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>1921 is called the 'Year of the Great Divide' — after it, population grew steadily.</li><li>1951–81: rapid growth ('population explosion') · Census 2011: population 121 crore, sex ratio 943, literacy 74.04%.</li></ul></div>"
+     "explanation": "Before 1921 both birth rate and death rate were high (famines, epidemics), so they balanced each other and population grew very slowly. <mark class=\"key\">Both are true and R explains A</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>1921 is called the 'Year of the Great Divide' — after it, population grew steadily.</li><li>1951–81: rapid growth ('population explosion') · Census 2011: population 121 crore, sex ratio 943, literacy 74.04%.</li></ul></div>",
+     "ta": {
+      "text": "கூற்று (A): 1921 வரை இந்தியாவின் மக்கள்தொகை வளர்ச்சி கட்டுக்குள் இருந்தது.<br>காரணம் (R): இக்காலத்தில் பிறப்பு, இறப்பு வீதங்கள் இரண்டும் அதிகமாகவும் ஏறக்குறைய சமமாகவும் இருந்தன.",
+      "options": [
+       "(A) சரி, ஆனால் (R) தவறு",
+       "(A), (R) இரண்டும் சரி; (R) என்பது (A)-க்குச் சரியான விளக்கம்",
+       "(A) தவறு, ஆனால் (R) சரி",
+       "(A), (R) இரண்டும் சரி; ஆனால் (R) என்பது (A)-க்குச் சரியான விளக்கம் அல்ல"
+      ],
+      "explanation": "1921-க்கு முன் பிறப்பு வீதமும் இறப்பு வீதமும் அதிகமாக இருந்தன (பஞ்சங்கள், கொள்ளை நோய்கள்); அவை ஒன்றையொன்று சமன் செய்ததால் மக்கள்தொகை மிக மெதுவாக வளர்ந்தது. <mark class=\"key\">இரண்டும் சரி; (R), (A)-ஐ விளக்குகிறது</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1921 'பெரும் பிரிவினை ஆண்டு' எனப்படுகிறது — அதன் பின் மக்கள்தொகை சீராக வளர்ந்தது.</li><li>1951–81: விரைவான வளர்ச்சி ('மக்கள்தொகை வெடிப்பு') · 2011 கணக்கெடுப்பு: மக்கள்தொகை 121 கோடி, பாலின விகிதம் 943, எழுத்தறிவு 74.04%.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -416,7 +706,17 @@
       "2 and 3 only"
      ],
      "answer": 3,
-     "explanation": "The Green Climate Fund was set up under the UNFCCC (not UNEP) in 2010. Its headquarters is at Songdo, South Korea, and NABARD is its national implementing entity in India. So <mark class=\"key\">2 and 3</mark> are correct.<div class=\"pts\"><b>📚 Also know</b><ul><li>UNFCCC was adopted at the Rio Earth Summit (1992) · Kyoto Protocol (1997) · Paris Agreement (2015) aims to keep warming well below 2 °C.</li><li>NABARD was set up in 1982 on the recommendation of the Shivaraman Committee.</li></ul></div>"
+     "explanation": "The Green Climate Fund was set up under the UNFCCC (not UNEP) in 2010. Its headquarters is at Songdo, South Korea, and NABARD is its national implementing entity in India. So <mark class=\"key\">2 and 3</mark> are correct.<div class=\"pts\"><b>📚 Also know</b><ul><li>UNFCCC was adopted at the Rio Earth Summit (1992) · Kyoto Protocol (1997) · Paris Agreement (2015) aims to keep warming well below 2 °C.</li><li>NABARD was set up in 1982 on the recommendation of the Shivaraman Committee.</li></ul></div>",
+     "ta": {
+      "text": "பசுமைக் காலநிலை நிதியம் (Green Climate Fund) பற்றிய கூற்றுகளைக் கவனிக்க:<br>1. இது UNEP கட்டமைப்பின் கீழான ஒரு நிதி அமைப்பு.<br>2. இது தென் கொரியாவின் இஞ்சியோன் நகரின் சோங்டோ பகுதியில் உள்ளது.<br>3. இந்தியாவில் இது நபார்டு வங்கியால் நிர்வகிக்கப்படுகிறது.<br>சரியான கூற்று(கள்) எது/எவை?",
+      "options": [
+       "1 மட்டும்",
+       "1 மற்றும் 2 மட்டும்",
+       "1 மற்றும் 3 மட்டும்",
+       "2 மற்றும் 3 மட்டும்"
+      ],
+      "explanation": "பசுமைக் காலநிலை நிதியம் 2010-இல் UNFCCC-இன் கீழ் (UNEP அல்ல) அமைக்கப்பட்டது. அதன் தலைமையகம் தென் கொரியாவின் சோங்டோவில் உள்ளது; இந்தியாவில் அதன் தேசியச் செயலாக்க அமைப்பு நபார்டு. எனவே <mark class=\"key\">2 மற்றும் 3</mark> சரி.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>UNFCCC ரியோ புவி உச்சிமாநாட்டில் (1992) ஏற்கப்பட்டது · கியோட்டோ நெறிமுறை (1997) · பாரிஸ் ஒப்பந்தம் (2015) வெப்பநிலை உயர்வை 2 °C-க்குக் கீழ் வைக்க இலக்கு.</li><li>சிவராமன் குழுவின் பரிந்துரைப்படி நபார்டு 1982-இல் அமைக்கப்பட்டது.</li></ul></div>"
+     }
     }
    ]
   }
