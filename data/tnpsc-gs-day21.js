@@ -29,7 +29,17 @@
       "16%"
      ],
      "answer": 2,
-     "explanation": "One year's interest = (₹3,900 − ₹3,300)/3 = ₹200; sum = ₹3,300 − 4 × 200 = ₹2,500 → R = 200/2,500 × 100 = <mark class=\"key\">8%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For SI the interest is the same every year; for CI it grows every year.</li><li>SI = PRT/100 · Amount = P + SI.</li></ul></div>"
+     "explanation": "One year's interest = (₹3,900 − ₹3,300)/3 = ₹200; sum = ₹3,300 − 4 × 200 = ₹2,500 → R = 200/2,500 × 100 = <mark class=\"key\">8%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For SI the interest is the same every year; for CI it grows every year.</li><li>SI = PRT/100 · Amount = P + SI.</li></ul></div>",
+     "ta": {
+      "text": "தனிவட்டியில் ஒரு தொகை 4 ஆண்டுகளில் ₹3,300 ஆகவும், 7 ஆண்டுகளில் ₹3,900 ஆகவும் ஆகிறது. வட்டி வீதத்தைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஓராண்டு வட்டி = (₹3,900 − ₹3,300)/3 = ₹200; அசல் = ₹3,300 − 4 × 200 = ₹2,500 → R = 200/2,500 × 100 = <mark class=\"key\">8%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனிவட்டியில் ஒவ்வோர் ஆண்டும் வட்டி ஒன்றே; கூட்டுவட்டியில் அது ஒவ்வோர் ஆண்டும் கூடும்.</li><li>தனிவட்டி = PRT/100 · தொகை = P + தனிவட்டி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "1440"
      ],
      "answer": 1,
-     "explanation": "LCM(18, 24, 30) = 360; next multiple of 360 after 1000 = <mark class=\"key\">1080</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF always divides the LCM; two consecutive numbers always have HCF 1.</li><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li></ul></div>"
+     "explanation": "LCM(18, 24, 30) = 360; next multiple of 360 after 1000 = <mark class=\"key\">1080</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF always divides the LCM; two consecutive numbers always have HCF 1.</li><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li></ul></div>",
+     "ta": {
+      "text": "18, 24, 30 ஆகியவற்றால் மீதியின்றி வகுபடும் மிகச்சிறிய நான்கிலக்க எண்ணைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மீ.சி.ம.(18, 24, 30) = 360; 1000-க்குப் பின் வரும் 360-இன் மடங்கு = <mark class=\"key\">1080</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மீ.பொ.கா. எப்போதும் மீ.சி.ம.-ஐ வகுக்கும்; அடுத்தடுத்த இரு எண்களின் மீ.பொ.கா. எப்போதும் 1.</li><li>பின்னங்களின் மீ.பொ.கா. = தொகுதிகளின் மீ.பொ.கா. ÷ பகுதிகளின் மீ.சி.ம.; பின்னங்களின் மீ.சி.ம. = தொகுதிகளின் மீ.சி.ம. ÷ பகுதிகளின் மீ.பொ.கா.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "30"
      ],
      "answer": 3,
-     "explanation": "Let them be 5k and 7k: 13(5k + 10) = 10(7k + 10) → k = 6 → smaller = <mark class=\"key\">30</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>If a : b = c : d, then ad = bc (product of extremes = product of means).</li><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li></ul></div>"
+     "explanation": "Let them be 5k and 7k: 13(5k + 10) = 10(7k + 10) → k = 6 → smaller = <mark class=\"key\">30</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>If a : b = c : d, then ad = bc (product of extremes = product of means).</li><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li></ul></div>",
+     "ta": {
+      "text": "இரு எண்கள் 5 : 7 என்ற விகிதத்தில் உள்ளன. ஒவ்வொன்றுடனும் 10 கூட்டினால், விகிதம் 10 : 13 ஆகிறது. சிறிய எண்ணைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "எண்கள் 5k, 7k என்க: 13(5k + 10) = 10(7k + 10) → k = 6 → சிறிய எண் = <mark class=\"key\">30</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>a : b = c : d எனில், ad = bc (கடைசி உறுப்புகளின் பெருக்கற்பலன் = நடு உறுப்புகளின் பெருக்கற்பலன்).</li><li>a, b-இன் இடை விகிதசமம் = √(ab) · a, b, c-க்கு நான்காம் விகிதசமம் = bc/a.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "361"
      ],
      "answer": 2,
-     "explanation": "LCM(12, 18, 30) = 180 → required = 180 + 1 = <mark class=\"key\">181</mark><br><span class=\"tip\">💡 Tip: Same remainder in each case → LCM + remainder.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li></ul></div>"
+     "explanation": "LCM(12, 18, 30) = 180 → required = 180 + 1 = <mark class=\"key\">181</mark><br><span class=\"tip\">💡 Tip: Same remainder in each case → LCM + remainder.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li></ul></div>",
+     "ta": {
+      "text": "12, 18, 30 ஆகியவற்றால் வகுக்கும்போது ஒவ்வொரு முறையும் மீதி 1 தரும் மிகச்சிறிய எண்ணைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மீ.சி.ம.(12, 18, 30) = 180 → தேவையான எண் = 180 + 1 = <mark class=\"key\">181</mark><br><span class=\"tip\">💡 குறிப்பு: ஒவ்வொரு முறையும் ஒரே மீதி → மீ.சி.ம. + மீதி.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இரு எண்களின் பெருக்கற்பலன் = மீ.பொ.கா. × மீ.சி.ம. (இரண்டு எண்களுக்கு மட்டும்).</li><li>பின்னங்களின் மீ.பொ.கா. = தொகுதிகளின் மீ.பொ.கா. ÷ பகுதிகளின் மீ.சி.ம.; பின்னங்களின் மீ.சி.ம. = தொகுதிகளின் மீ.சி.ம. ÷ பகுதிகளின் மீ.பொ.கா.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "180 seconds"
      ],
      "answer": 3,
-     "explanation": "LCM(9, 12, 15) = <mark class=\"key\">180 seconds</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF always divides the LCM; two consecutive numbers always have HCF 1.</li><li>'Greatest number that divides…' → HCF · 'least number divisible by…' → LCM.</li></ul></div>"
+     "explanation": "LCM(9, 12, 15) = <mark class=\"key\">180 seconds</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF always divides the LCM; two consecutive numbers always have HCF 1.</li><li>'Greatest number that divides…' → HCF · 'least number divisible by…' → LCM.</li></ul></div>",
+     "ta": {
+      "text": "மூன்று மணிகள் முறையே 9, 12, 15 வினாடி இடைவெளிகளில் ஒலிக்கின்றன. இப்போது அவை ஒன்றாக ஒலித்தால், மீண்டும் எத்தனை வினாடிகளுக்குப் பின் ஒன்றாக ஒலிக்கும்?",
+      "options": [
+       "360 வினாடிகள்",
+       "3 வினாடிகள்",
+       "36 வினாடிகள்",
+       "180 வினாடிகள்"
+      ],
+      "explanation": "மீ.சி.ம.(9, 12, 15) = <mark class=\"key\">180 வினாடிகள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மீ.பொ.கா. எப்போதும் மீ.சி.ம.-ஐ வகுக்கும்; அடுத்தடுத்த இரு எண்களின் மீ.பொ.கா. எப்போதும் 1.</li><li>'வகுக்கும் மிகப்பெரிய எண்…' → மீ.பொ.கா. · 'வகுபடும் மிகச்சிறிய எண்…' → மீ.சி.ம.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "3/8"
      ],
      "answer": 1,
-     "explanation": "LCM = LCM(3, 9) ÷ HCF(4, 8) = 9/4 = <mark class=\"key\">9/4</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Greatest number that divides…' → HCF · 'least number divisible by…' → LCM.</li><li>HCF always divides the LCM; two consecutive numbers always have HCF 1.</li></ul></div>"
+     "explanation": "LCM = LCM(3, 9) ÷ HCF(4, 8) = 9/4 = <mark class=\"key\">9/4</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Greatest number that divides…' → HCF · 'least number divisible by…' → LCM.</li><li>HCF always divides the LCM; two consecutive numbers always have HCF 1.</li></ul></div>",
+     "ta": {
+      "text": "3/4, 9/8 ஆகியவற்றின் மீ.சி.ம.-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மீ.சி.ம. = மீ.சி.ம.(3, 9) ÷ மீ.பொ.கா.(4, 8) = 9/4 = <mark class=\"key\">9/4</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>'வகுக்கும் மிகப்பெரிய எண்…' → மீ.பொ.கா. · 'வகுபடும் மிகச்சிறிய எண்…' → மீ.சி.ம.</li><li>மீ.பொ.கா. எப்போதும் மீ.சி.ம.-ஐ வகுக்கும்; அடுத்தடுத்த இரு எண்களின் மீ.பொ.கா. எப்போதும் 1.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "₹2,100"
      ],
      "answer": 3,
-     "explanation": "Half-yearly: rate 10% for 2 periods → 10,000 × (110/100)² = ₹12,100 → CI = <mark class=\"key\">₹2,100</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For 2 years: CI − SI = P(R/100)² · for 3 years: P(R/100)²(3 + R/100).</li><li>Half-yearly compounding: take R/2 per period and 2n periods.</li></ul></div>"
+     "explanation": "Half-yearly: rate 10% for 2 periods → 10,000 × (110/100)² = ₹12,100 → CI = <mark class=\"key\">₹2,100</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For 2 years: CI − SI = P(R/100)² · for 3 years: P(R/100)²(3 + R/100).</li><li>Half-yearly compounding: take R/2 per period and 2n periods.</li></ul></div>",
+     "ta": {
+      "text": "அரையாண்டுக்கு ஒருமுறை கூட்டப்படும் ஆண்டுக்கு 20% வீதத்தில் ₹10,000-க்கு 1 ஆண்டுக்கான கூட்டுவட்டியைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அரையாண்டு: 2 காலங்களுக்கு 10% → 10,000 × (110/100)² = ₹12,100 → கூட்டுவட்டி = <mark class=\"key\">₹2,100</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>2 ஆண்டுகளுக்கு: கூட்டுவட்டி − தனிவட்டி = P(R/100)² · 3 ஆண்டுகளுக்கு: P(R/100)²(3 + R/100).</li><li>அரையாண்டுக் கூட்டுவட்டி: ஒரு காலத்திற்கு R/2, மொத்தம் 2n காலங்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "36,100"
      ],
      "answer": 2,
-     "explanation": "= [n(n + 1)/2]² = 210² = <mark class=\"key\">44,100</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1² + 2² + … + n² = n(n + 1)(2n + 1)/6 · 1³ + … + n³ = [n(n + 1)/2]².</li><li>nth term of an AP = a + (n − 1)d · sum = n/2 [2a + (n − 1)d] = n/2 (first + last).</li></ul></div>"
+     "explanation": "= [n(n + 1)/2]² = 210² = <mark class=\"key\">44,100</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1² + 2² + … + n² = n(n + 1)(2n + 1)/6 · 1³ + … + n³ = [n(n + 1)/2]².</li><li>nth term of an AP = a + (n − 1)d · sum = n/2 [2a + (n − 1)d] = n/2 (first + last).</li></ul></div>",
+     "ta": {
+      "text": "1³ + 2³ + 3³ + … + 20³-இன் மதிப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "= [n(n + 1)/2]² = 210² = <mark class=\"key\">44,100</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1² + 2² + … + n² = n(n + 1)(2n + 1)/6 · 1³ + … + n³ = [n(n + 1)/2]².</li><li>கூட்டுத்தொடரின் n-ஆவது உறுப்பு = a + (n − 1)d · கூடுதல் = n/2 [2a + (n − 1)d] = n/2 (முதல் + கடைசி).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "64 cm³"
      ],
      "answer": 3,
-     "explanation": "6a² = 96 → a² = 16 → a = 4 cm → volume = 4³ = <mark class=\"key\">64 cm³</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Cylinder: V = πr²h, CSA = 2πrh · cone: V = ⅓πr²h, CSA = πrl.</li><li>Cube: V = a³, TSA = 6a² · cuboid: V = lbh, TSA = 2(lb + bh + hl).</li></ul></div>"
+     "explanation": "6a² = 96 → a² = 16 → a = 4 cm → volume = 4³ = <mark class=\"key\">64 cm³</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Cylinder: V = πr²h, CSA = 2πrh · cone: V = ⅓πr²h, CSA = πrl.</li><li>Cube: V = a³, TSA = 6a² · cuboid: V = lbh, TSA = 2(lb + bh + hl).</li></ul></div>",
+     "ta": {
+      "text": "ஒரு கனசதுரத்தின் மொத்தப் புறப்பரப்பு 96 செ.மீ.². அதன் கனஅளவைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "6a² = 96 → a² = 16 → a = 4 செ.மீ. → கனஅளவு = 4³ = <mark class=\"key\">64 செ.மீ.³</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>உருளை: V = πr²h, வளைபரப்பு = 2πrh · கூம்பு: V = ⅓πr²h, வளைபரப்பு = πrl.</li><li>கனசதுரம்: V = a³, மொ.பு.ப. = 6a² · கனச்செவ்வகம்: V = lbh, மொ.பு.ப. = 2(lb + bh + hl).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "42"
      ],
      "answer": 1,
-     "explanation": "Mean proportional = √(32 × 50) = √1600 = <mark class=\"key\">40</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li></ul></div>"
+     "explanation": "Mean proportional = √(32 × 50) = √1600 = <mark class=\"key\">40</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li></ul></div>",
+     "ta": {
+      "text": "32, 50 ஆகியவற்றின் இடை விகிதசமத்தைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இடை விகிதசமம் = √(32 × 50) = √1600 = <mark class=\"key\">40</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>a, b-இன் இடை விகிதசமம் = √(ab) · a, b, c-க்கு நான்காம் விகிதசமம் = bc/a.</li><li>N-ஐ p : q : r என்ற விகிதத்தில் பிரிக்க, ஒவ்வொரு பங்கும் = N × பங்கு ÷ (p + q + r).</li></ul></div>"
+     }
     }
    ]
   },
@@ -164,7 +264,17 @@
       "Wednesday"
      ],
      "answer": 2,
-     "explanation": "45 ÷ 7 leaves 3 (odd days) → Friday + 3 = <mark class=\"key\">Monday</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Leap year: divisible by 4; century years must be divisible by 400.</li><li>Clock angle = |30H − 5.5M| · the hands coincide 11 times in 12 hours.</li></ul></div>"
+     "explanation": "45 ÷ 7 leaves 3 (odd days) → Friday + 3 = <mark class=\"key\">Monday</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Leap year: divisible by 4; century years must be divisible by 400.</li><li>Clock angle = |30H − 5.5M| · the hands coincide 11 times in 12 hours.</li></ul></div>",
+     "ta": {
+      "text": "இன்று வெள்ளிக்கிழமை எனில், 45 நாட்களுக்குப் பின் என்ன கிழமை?",
+      "options": [
+       "செவ்வாய்க்கிழமை",
+       "ஞாயிற்றுக்கிழமை",
+       "திங்கட்கிழமை",
+       "புதன்கிழமை"
+      ],
+      "explanation": "45 ÷ 7 மீதி 3 (மிகை நாட்கள்) → வெள்ளி + 3 = <mark class=\"key\">திங்கட்கிழமை</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>லீப் ஆண்டு: 4-ஆல் வகுபடும்; நூற்றாண்டு ஆண்டுகள் 400-ஆல் வகுபட வேண்டும்.</li><li>கடிகாரக் கோணம் = |30H − 5.5M| · 12 மணி நேரத்தில் முட்கள் 11 முறை ஒன்றிணையும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -177,7 +287,17 @@
       "30"
      ],
      "answer": 0,
-     "explanation": "Rule: a + b means 2a + 3b. Check: 31, 20 ✓ → 7 + 5 = <mark class=\"key\">29</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Try common rules: a × b ± a, a² + b², a × b + (a + b), (a + b) × (a − b).</li><li>The rule must work for EVERY given example before you use it.</li></ul></div>"
+     "explanation": "Rule: a + b means 2a + 3b. Check: 31, 20 ✓ → 7 + 5 = <mark class=\"key\">29</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Try common rules: a × b ± a, a² + b², a × b + (a + b), (a + b) × (a − b).</li><li>The rule must work for EVERY given example before you use it.</li></ul></div>",
+     "ta": {
+      "text": "8 + 5 = 31, 7 + 2 = 20 எனில், 7 + 5 = ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "விதி: a + b என்பது 2a + 3b. சரிபார்ப்பு: 31, 20 ✓ → 7 + 5 = <mark class=\"key\">29</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பொதுவான விதிகளை முயல்க: a × b ± a, a² + b², a × b + (a + b), (a + b) × (a − b).</li><li>விதியைப் பயன்படுத்தும் முன் அது கொடுக்கப்பட்ட ஒவ்வோர் எடுத்துக்காட்டுக்கும் பொருந்த வேண்டும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -190,7 +310,17 @@
       "23"
      ],
      "answer": 2,
-     "explanation": "Total = 9 + 16 − 1 = <mark class=\"key\">24</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Letter positions from the right = 27 − position from the left.</li><li>Total = position from top + position from bottom − 1.</li></ul></div>"
+     "explanation": "Total = 9 + 16 − 1 = <mark class=\"key\">24</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Letter positions from the right = 27 − position from the left.</li><li>Total = position from top + position from bottom − 1.</li></ul></div>",
+     "ta": {
+      "text": "மாணவர்களின் ஒரு வரிசையில் பாலா முன்னிருந்து 9-ஆவதாகவும் பின்னிருந்து 16-ஆவதாகவும் உள்ளார். வரிசையில் எத்தனை மாணவர்கள் உள்ளனர்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மொத்தம் = 9 + 16 − 1 = <mark class=\"key\">24</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வலமிருந்து எழுத்தின் இடம் = 27 − இடமிருந்து இடம்.</li><li>மொத்தம் = மேலிருந்து இடம் + கீழிருந்து இடம் − 1.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -203,7 +333,17 @@
       "OJBS"
      ],
      "answer": 1,
-     "explanation": "The letters are written in reverse order → <mark class=\"key\">NIAR</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Write the position numbers of both words and compare letter by letter.</li><li>Common codes: shift +k / −k, opposite letter (27 − n), reverse order, position sum.</li></ul></div>"
+     "explanation": "The letters are written in reverse order → <mark class=\"key\">NIAR</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Write the position numbers of both words and compare letter by letter.</li><li>Common codes: shift +k / −k, opposite letter (27 − n), reverse order, position sum.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு குறியீட்டில் MANGO என்பது OGNAM என எழுதப்படுகிறது. RAIN எவ்வாறு எழுதப்படும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "எழுத்துகள் தலைகீழ் வரிசையில் எழுதப்படுகின்றன → <mark class=\"key\">NIAR</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இரு சொற்களின் இட எண்களையும் எழுதி, எழுத்து எழுத்தாக ஒப்பிடுக.</li><li>பொதுவான குறியீடுகள்: +k / −k நகர்வு, எதிர் எழுத்து (27 − n), தலைகீழ் வரிசை, இட எண் கூடுதல்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -216,7 +356,17 @@
       "49"
      ],
      "answer": 1,
-     "explanation": "Pattern: n² + 1 (n = 3, 4, …) → <mark class=\"key\">50</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check differences first; if they grow, check the differences of the differences.</li><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li></ul></div>"
+     "explanation": "Pattern: n² + 1 (n = 3, 4, …) → <mark class=\"key\">50</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check differences first; if they grow, check the differences of the differences.</li><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li></ul></div>",
+     "ta": {
+      "text": "விடுபட்ட உறுப்பைக் காண்க: 10, 17, 26, 37, ?, 65",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: n² + 1 (n = 3, 4, …) → <mark class=\"key\">50</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதலில் வித்தியாசங்களைப் பாருங்கள்; அவை கூடினால், வித்தியாசங்களின் வித்தியாசங்களைப் பாருங்கள்.</li><li>1–20 வரையிலான வர்க்கங்களும் 1–12 வரையிலான கனங்களும் தொடர் வினாக்களில் நேரத்தை மிச்சப்படுத்தும்.</li></ul></div>"
+     }
     }
    ]
   },
@@ -234,7 +384,17 @@
       "Satyagraha is physical force"
      ],
      "answer": 0,
-     "explanation": "Wishing well even to the person who hurt you shows that <mark class=\"key\">satyagraha is the law of love for all</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Gandhi first used satyagraha in South Africa (1906); in India: Champaran (1917), Kheda (1918), Ahmedabad mill strike (1918).</li><li>Gandhi called satyagraha 'soul force' — the opposite of physical force.</li></ul></div>"
+     "explanation": "Wishing well even to the person who hurt you shows that <mark class=\"key\">satyagraha is the law of love for all</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Gandhi first used satyagraha in South Africa (1906); in India: Champaran (1917), Kheda (1918), Ahmedabad mill strike (1918).</li><li>Gandhi called satyagraha 'soul force' — the opposite of physical force.</li></ul></div>",
+     "ta": {
+      "text": "பத்தியைப் படிக்க: 'சத்தியாகிரகம் என்ற சொல் உண்மை, உறுதியாகப் பற்றுதல் என்ற இரு சொற்களின் சேர்க்கை. சத்தியாகிரகத்தின் அடிப்படையான அகிம்சையைக் காந்தியடிகள் இவ்வாறு விளக்குகிறார்: ஒருவர் தன்னை அகிம்சைவாதி எனக் கூறினால், தமக்குத் தீங்கு செய்தவர் மீதும் அவர் கோபம் கொள்ளக் கூடாது. அவருக்குத் தீங்கு நினைக்காமல், நன்மையே நினைப்பார்.' இப்பத்தியின் சிறந்த உட்பொருள் எது?",
+      "options": [
+       "சத்தியாகிரகம் அனைவருக்குமான அன்பின் நெறி",
+       "சத்தியாகிரகம் போராட்டத்திற்கான ஆயுதம்",
+       "சத்தியாகிரகம் பலவீனர்களின் ஆயுதம்",
+       "சத்தியாகிரகம் உடல் வலிமை"
+      ],
+      "explanation": "தீங்கு செய்தவருக்கும் நன்மை நினைப்பது <mark class=\"key\">சத்தியாகிரகம் அனைவருக்குமான அன்பின் நெறி</mark> என்பதைக் காட்டுகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>காந்தி முதலில் தென்னாப்பிரிக்காவில் (1906) சத்தியாகிரகத்தைப் பயன்படுத்தினார்; இந்தியாவில்: சம்பாரண் (1917), கேடா (1918), அகமதாபாத் ஆலை வேலைநிறுத்தம் (1918).</li><li>காந்தி சத்தியாகிரகத்தை 'ஆன்ம பலம்' என்றார் — உடல் வலிமைக்கு எதிரானது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -247,7 +407,17 @@
       "Annie Besant"
      ],
      "answer": 1,
-     "explanation": "Dr. <mark class=\"key\">B.R. Ambedkar</mark> started the Marathi fortnightly 'Mooknayak' (Leader of the Voiceless) in 1920.<div class=\"pts\"><b>📚 Also know</b><ul><li>His other papers: Bahishkrit Bharat (1927), Janata, Prabuddha Bharat.</li><li>He founded the Bahishkrit Hitakarini Sabha (1924) and led the Mahad Satyagraha (1927).</li></ul></div>"
+     "explanation": "Dr. <mark class=\"key\">B.R. Ambedkar</mark> started the Marathi fortnightly 'Mooknayak' (Leader of the Voiceless) in 1920.<div class=\"pts\"><b>📚 Also know</b><ul><li>His other papers: Bahishkrit Bharat (1927), Janata, Prabuddha Bharat.</li><li>He founded the Bahishkrit Hitakarini Sabha (1924) and led the Mahad Satyagraha (1927).</li></ul></div>",
+     "ta": {
+      "text": "'மூக்நாயக்' என்ற இதழுடன் தொடர்புடையவர் யார்?",
+      "options": [
+       "ஜோதிபா பூலே",
+       "பி.ஆர். அம்பேத்கர்",
+       "எம்.என். ராய்",
+       "அன்னி பெசன்ட்"
+      ],
+      "explanation": "டாக்டர் <mark class=\"key\">பி.ஆர். அம்பேத்கர்</mark> 1920-இல் 'மூக்நாயக்' (குரலற்றோரின் தலைவர்) என்ற மராத்தி இருவார இதழைத் தொடங்கினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவரது பிற இதழ்கள்: பகிஷ்கிருத் பாரத் (1927), ஜனதா, பிரபுத்த பாரத்.</li><li>அவர் பகிஷ்கிருத் ஹிதகாரிணி சபாவை (1924) நிறுவி, மகத் சத்தியாகிரகத்தை (1927) நடத்தினார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -260,7 +430,17 @@
       "8 April 1857"
      ],
      "answer": 3,
-     "explanation": "Mangal Pandey attacked British officers at Barrackpore on 29 March 1857 and was hanged on <mark class=\"key\">8 April 1857</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Revolt of 1857 began at Meerut on 10 May 1857; the rebels marched to Delhi and proclaimed Bahadur Shah II emperor.</li><li>Immediate cause: greased cartridges of the Enfield rifle.</li></ul></div>"
+     "explanation": "Mangal Pandey attacked British officers at Barrackpore on 29 March 1857 and was hanged on <mark class=\"key\">8 April 1857</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Revolt of 1857 began at Meerut on 10 May 1857; the rebels marched to Delhi and proclaimed Bahadur Shah II emperor.</li><li>Immediate cause: greased cartridges of the Enfield rifle.</li></ul></div>",
+     "ta": {
+      "text": "மங்கள் பாண்டே தூக்கிலிடப்பட்ட நாள்",
+      "options": [
+       "9 மே 1857",
+       "24 ஏப்ரல் 1857",
+       "10 மே 1857",
+       "8 ஏப்ரல் 1857"
+      ],
+      "explanation": "மங்கள் பாண்டே 29 மார்ச் 1857 அன்று பாரக்பூரில் பிரிட்டிஷ் அதிகாரிகளைத் தாக்கினார்; <mark class=\"key\">8 ஏப்ரல் 1857</mark> அன்று தூக்கிலிடப்பட்டார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1857 பெருங்கிளர்ச்சி 10 மே 1857 அன்று மீரட்டில் தொடங்கியது; கிளர்ச்சியாளர்கள் டெல்லிக்குச் சென்று இரண்டாம் பகதூர் ஷாவைப் பேரரசராக அறிவித்தனர்.</li><li>உடனடிக் காரணம்: என்ஃபீல்டு துப்பாக்கியின் கொழுப்பு தடவிய தோட்டாக்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -273,7 +453,17 @@
       "R.C. Majumdar"
      ],
      "answer": 0,
-     "explanation": "<mark class=\"key\">V.A. Smith</mark> called Samudragupta the 'Indian Napoleon' because of his many victories.<div class=\"pts\"><b>📚 Also know</b><ul><li>His conquests are recorded in the Allahabad Pillar inscription written by his court poet Harisena.</li><li>He defeated Vishnugopa of Kanchi in his southern campaign · he was also a musician (shown playing the veena on coins).</li></ul></div>"
+     "explanation": "<mark class=\"key\">V.A. Smith</mark> called Samudragupta the 'Indian Napoleon' because of his many victories.<div class=\"pts\"><b>📚 Also know</b><ul><li>His conquests are recorded in the Allahabad Pillar inscription written by his court poet Harisena.</li><li>He defeated Vishnugopa of Kanchi in his southern campaign · he was also a musician (shown playing the veena on coins).</li></ul></div>",
+     "ta": {
+      "text": "சமுத்திரகுப்தரை 'இந்தியாவின் நெப்போலியன்' என வர்ணித்த வரலாற்றாசிரியர் யார்?",
+      "options": [
+       "வி.ஏ. ஸ்மித்",
+       "ஆர்.கே. முகர்ஜி",
+       "எச்.சி. ராய்சௌத்ரி",
+       "ஆர்.சி. மஜூம்தார்"
+      ],
+      "explanation": "பல வெற்றிகளின் காரணமாக <mark class=\"key\">வி.ஏ. ஸ்மித்</mark> சமுத்திரகுப்தரை 'இந்திய நெப்போலியன்' என அழைத்தார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவரது வெற்றிகள் அவைப்புலவர் ஹரிசேனர் எழுதிய அலகாபாத் தூண் கல்வெட்டில் பதிவாகியுள்ளன.</li><li>தென்னிந்தியப் படையெடுப்பில் காஞ்சியின் விஷ்ணுகோபனை வென்றார் · அவர் ஓர் இசைக்கலைஞருமாவார் (நாணயங்களில் வீணை இசைப்பதாகக் காட்டப்படுகிறார்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -286,7 +476,17 @@
       "(a)5 (b)3 (c)2 (d)4 (e)1"
      ],
      "answer": 2,
-     "explanation": "Adil Shahi — Bijapur · Nizam Shahi — Ahmadnagar · Imad Shahi — Berar · Qutb Shahi — Golconda · Barid Shahi — Bidar.<br>Answer: <mark class=\"key\">(a)4 (b)1 (c)5 (d)3 (e)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Four of them (not Berar) fought together and defeated Vijayanagar at Talikota (1565).</li></ul></div>"
+     "explanation": "Adil Shahi — Bijapur · Nizam Shahi — Ahmadnagar · Imad Shahi — Berar · Qutb Shahi — Golconda · Barid Shahi — Bidar.<br>Answer: <mark class=\"key\">(a)4 (b)1 (c)5 (d)3 (e)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Four of them (not Berar) fought together and defeated Vijayanagar at Talikota (1565).</li></ul></div>",
+     "ta": {
+      "text": "தக்காண சுல்தானியங்களை (பாமினி அரசின் வாரிசுகள்) அவற்றின் தலைநகரங்களுடன் பொருத்துக:<br>(a) அடில் ஷாஹி (b) நிஜாம் ஷாஹி (c) இமாத் ஷாஹி (d) குதுப் ஷாஹி (e) பரீத் ஷாஹி<br>1. அகமதுநகர் 2. பீதர் 3. கோல்கொண்டா 4. பீஜப்பூர் 5. பீரார்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அடில் ஷாஹி — பீஜப்பூர் · நிஜாம் ஷாஹி — அகமதுநகர் · இமாத் ஷாஹி — பீரார் · குதுப் ஷாஹி — கோல்கொண்டா · பரீத் ஷாஹி — பீதர்.<br>விடை: <mark class=\"key\">(a)4 (b)1 (c)5 (d)3 (e)2</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவற்றில் நான்கு (பீரார் தவிர) ஒன்றுசேர்ந்து தலைக்கோட்டைப் போரில் (1565) விஜயநகரைத் தோற்கடித்தன.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -299,7 +499,17 @@
       "(1) and (3) are wrong"
      ],
      "answer": 0,
-     "explanation": "Ramachandra Deva ruled Devagiri (Yadavas) and Prataparudra Deva ruled Warangal (Kakatiyas) — the places are swapped, so <mark class=\"key\">(1) and (2) are wrong</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Vira Ballala III — Hoysalas of Dwarasamudra · Vira Pandya — Pandyas of Madurai.</li><li>Malik Kafur led Alauddin's southern campaigns and reached Madurai in 1311.</li></ul></div>"
+     "explanation": "Ramachandra Deva ruled Devagiri (Yadavas) and Prataparudra Deva ruled Warangal (Kakatiyas) — the places are swapped, so <mark class=\"key\">(1) and (2) are wrong</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Vira Ballala III — Hoysalas of Dwarasamudra · Vira Pandya — Pandyas of Madurai.</li><li>Malik Kafur led Alauddin's southern campaigns and reached Madurai in 1311.</li></ul></div>",
+     "ta": {
+      "text": "அலாவுதீன் கில்ஜியின் சமகாலத்தவர்களில் தவறான பொருத்தங்களைத் தேர்ந்தெடுக்க:<br>(1) இராமச்சந்திர தேவர் — வாரங்கல்<br>(2) பிரதாபருத்ர தேவர் — தேவகிரி<br>(3) மூன்றாம் வீர வல்லாளன் — துவாரசமுத்திரம்<br>(4) வீரபாண்டியன் — மதுரை",
+      "options": [
+       "(1), (2) தவறு",
+       "(2), (3) தவறு",
+       "(3), (4) தவறு",
+       "(1), (3) தவறு"
+      ],
+      "explanation": "இராமச்சந்திர தேவர் தேவகிரியை (யாதவர்) ஆண்டார்; பிரதாபருத்ர தேவர் வாரங்கலை (காகதீயர்) ஆண்டார் — இடங்கள் மாறியுள்ளன; எனவே <mark class=\"key\">(1), (2) தவறு</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மூன்றாம் வீர வல்லாளன் — துவாரசமுத்திரத்தின் ஹொய்சளர் · வீரபாண்டியன் — மதுரைப் பாண்டியர்.</li><li>மாலிக் கபூர் அலாவுதீனின் தென்னிந்தியப் படையெடுப்புகளை நடத்தி 1311-இல் மதுரையை அடைந்தார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -312,7 +522,17 @@
       "Calcutta"
      ],
      "answer": 0,
-     "explanation": "The Muslim League's <mark class=\"key\">Lahore</mark> session (March 1940, presided by Jinnah) passed the Pakistan Resolution.<div class=\"pts\"><b>📚 Also know</b><ul><li>The word 'Pakistan' was coined by Choudhry Rahmat Ali (1933).</li><li>Muhammad Iqbal (Allahabad, 1930) first spoke of a separate Muslim state in the north-west.</li></ul></div>"
+     "explanation": "The Muslim League's <mark class=\"key\">Lahore</mark> session (March 1940, presided by Jinnah) passed the Pakistan Resolution.<div class=\"pts\"><b>📚 Also know</b><ul><li>The word 'Pakistan' was coined by Choudhry Rahmat Ali (1933).</li><li>Muhammad Iqbal (Allahabad, 1930) first spoke of a separate Muslim state in the north-west.</li></ul></div>",
+     "ta": {
+      "text": "பாகிஸ்தான் கோரிக்கை முதன்முதலில் முறையாக ______ மாநாட்டில் (1940) முன்வைக்கப்பட்டது.",
+      "options": [
+       "லாகூர்",
+       "சென்னை",
+       "லக்னோ",
+       "கல்கத்தா"
+      ],
+      "explanation": "முஸ்லிம் லீகின் <mark class=\"key\">லாகூர்</mark> மாநாடு (மார்ச் 1940, ஜின்னா தலைமை) பாகிஸ்தான் தீர்மானத்தை நிறைவேற்றியது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>'பாகிஸ்தான்' என்ற சொல்லை உருவாக்கியவர் சௌத்ரி ரஹ்மத் அலி (1933).</li><li>முகமது இக்பால் (அலகாபாத், 1930) வடமேற்கில் தனி முஸ்லிம் நாடு பற்றி முதலில் பேசினார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -325,7 +545,17 @@
       "(a)1 (b)4 (c)3 (d)2"
      ],
      "answer": 1,
-     "explanation": "Delhi Durbar (George V, partition of Bengal cancelled) — 1911 · Vernacular Press Act (Lytton) — 1878 · Ilbert Bill (Ripon) — 1883 · Alipore case (Aurobindo) — 1908.<br>Answer: <mark class=\"key\">(a)4 (b)3 (c)1 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Ripon repealed the Vernacular Press Act in 1882.</li></ul></div>"
+     "explanation": "Delhi Durbar (George V, partition of Bengal cancelled) — 1911 · Vernacular Press Act (Lytton) — 1878 · Ilbert Bill (Ripon) — 1883 · Alipore case (Aurobindo) — 1908.<br>Answer: <mark class=\"key\">(a)4 (b)3 (c)1 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Ripon repealed the Vernacular Press Act in 1882.</li></ul></div>",
+     "ta": {
+      "text": "பொருத்துக:<br>(a) டெல்லி தர்பார் (b) வட்டார மொழிப் பத்திரிகைச் சட்டம் (c) இல்பர்ட் மசோதா (d) அலிப்பூர் வெடிகுண்டு சதி வழக்கு<br>1. 1883 2. 1908 3. 1878 4. 1911",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "டெல்லி தர்பார் (ஐந்தாம் ஜார்ஜ், வங்கப் பிரிவினை ரத்து) — 1911 · வட்டார மொழிப் பத்திரிகைச் சட்டம் (லிட்டன்) — 1878 · இல்பர்ட் மசோதா (ரிப்பன்) — 1883 · அலிப்பூர் வழக்கு (அரவிந்தர்) — 1908.<br>விடை: <mark class=\"key\">(a)4 (b)3 (c)1 (d)2</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ரிப்பன் 1882-இல் வட்டார மொழிப் பத்திரிகைச் சட்டத்தை நீக்கினார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -338,7 +568,17 @@
       "Birsa Munda"
      ],
      "answer": 3,
-     "explanation": "<mark class=\"key\">Birsa Munda</mark>, born 15 November 1875, led the Ulgulan (great tumult) of the Mundas; 15 November is Janjatiya Gaurav Divas since 2021.<div class=\"pts\"><b>📚 Also know</b><ul><li>Jharkhand was formed on his birthday (15 November 2000).</li><li>Sido and Kanhu led the Santhal rebellion (1855–56).</li></ul></div>"
+     "explanation": "<mark class=\"key\">Birsa Munda</mark>, born 15 November 1875, led the Ulgulan (great tumult) of the Mundas; 15 November is Janjatiya Gaurav Divas since 2021.<div class=\"pts\"><b>📚 Also know</b><ul><li>Jharkhand was formed on his birthday (15 November 2000).</li><li>Sido and Kanhu led the Santhal rebellion (1855–56).</li></ul></div>",
+     "ta": {
+      "text": "யாருடைய பிறந்தநாள் ஜன்ஜாதிய கௌரவ் திவஸ் (பழங்குடியினர் பெருமை தினம்) எனக் கொண்டாடப்படுகிறது?",
+      "options": [
+       "கொர்ரா மல்லய்யா",
+       "சித்தோ",
+       "கான்ஹு",
+       "பிர்சா முண்டா"
+      ],
+      "explanation": "15 நவம்பர் 1875-இல் பிறந்த <mark class=\"key\">பிர்சா முண்டா</mark> முண்டாக்களின் 'உல்குலான்' (பெருங்கிளர்ச்சி) நடத்தினார்; 2021 முதல் நவம்பர் 15 ஜன்ஜாதிய கௌரவ் திவஸ் ஆகும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவரது பிறந்தநாளில் (15 நவம்பர் 2000) ஜார்க்கண்ட் உருவாக்கப்பட்டது.</li><li>சித்தோவும் கான்ஹுவும் சந்தால் கிளர்ச்சியை (1855–56) நடத்தினர்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -351,7 +591,17 @@
       "Alauddin Khilji"
      ],
      "answer": 0,
-     "explanation": "<mark class=\"key\">Shivaji</mark> used swift hill-fort based guerrilla tactics (ganimi kava) against the Mughals and Adil Shahis.<div class=\"pts\"><b>📚 Also know</b><ul><li>He was crowned Chhatrapati at Raigad in 1674.</li><li>Ashtapradhan — his council of eight ministers (Peshwa was the chief).</li></ul></div>"
+     "explanation": "<mark class=\"key\">Shivaji</mark> used swift hill-fort based guerrilla tactics (ganimi kava) against the Mughals and Adil Shahis.<div class=\"pts\"><b>📚 Also know</b><ul><li>He was crowned Chhatrapati at Raigad in 1674.</li><li>Ashtapradhan — his council of eight ministers (Peshwa was the chief).</li></ul></div>",
+     "ta": {
+      "text": "'இந்தியாவில் கொரில்லாப் போர்முறையின் தந்தை' என அழைக்கப்படுபவர் யார்?",
+      "options": [
+       "சிவாஜி",
+       "பாலாஜி பாஜிராவ்",
+       "ஹர்ஷவர்த்தனர்",
+       "அலாவுதீன் கில்ஜி"
+      ],
+      "explanation": "<mark class=\"key\">சிவாஜி</mark> முகலாயருக்கும் அடில் ஷாஹிகளுக்கும் எதிராக மலைக்கோட்டைகளை அடிப்படையாகக் கொண்ட விரைவான கொரில்லா உத்திகளை (கனிமி காவா) பயன்படுத்தினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவர் 1674-இல் ராய்கட்டில் சத்ரபதியாக முடிசூட்டப்பட்டார்.</li><li>அஷ்டப்பிரதான் — அவரது எட்டு அமைச்சர்கள் அடங்கிய குழு (பேஷ்வா தலைமை அமைச்சர்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -364,7 +614,17 @@
       "Nasiruddin Khusrau Shah — 1321–1324"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">Alauddin Khalji ruled 1296–1316</mark>. Jalaluddin ruled 1290–1296; Mubarak Shah 1316–1320; Khusrau Khan only in 1320.<div class=\"pts\"><b>📚 Also know</b><ul><li>Alauddin: market control, branding of horses (dagh), Malik Kafur's southern campaigns.</li><li>The Tughlaq dynasty began with Ghiyasuddin in 1320.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Alauddin Khalji ruled 1296–1316</mark>. Jalaluddin ruled 1290–1296; Mubarak Shah 1316–1320; Khusrau Khan only in 1320.<div class=\"pts\"><b>📚 Also know</b><ul><li>Alauddin: market control, branding of horses (dagh), Malik Kafur's southern campaigns.</li><li>The Tughlaq dynasty began with Ghiyasuddin in 1320.</li></ul></div>",
+     "ta": {
+      "text": "ஆட்சிக் காலத்துடன் சரியாகப் பொருத்தப்பட்டது எது?",
+      "options": [
+       "ஜலாலுதீன் பெரோஸ் கில்ஜி — 1292–1295",
+       "அலாவுதீன் கில்ஜி — 1296–1316",
+       "குத்புதீன் முபாரக் ஷா — 1310–1320",
+       "நசிருதீன் குஸ்ரு ஷா — 1321–1324"
+      ],
+      "explanation": "<mark class=\"key\">அலாவுதீன் கில்ஜி 1296–1316</mark> வரை ஆண்டார். ஜலாலுதீன் 1290–1296; முபாரக் ஷா 1316–1320; குஸ்ரு கான் 1320-இல் மட்டும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அலாவுதீன்: சந்தைக் கட்டுப்பாடு, குதிரைகளுக்கு முத்திரையிடல் (தாக்), மாலிக் கபூரின் தென்னிந்தியப் படையெடுப்புகள்.</li><li>துக்ளக் வம்சம் 1320-இல் கியாசுதீனுடன் தொடங்கியது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -377,7 +637,17 @@
       "Tenali Ramakrishna"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">Nandi Thimmana</mark>, one of the Ashtadiggajas of Krishnadevaraya, wrote it.<div class=\"pts\"><b>📚 Also know</b><ul><li>Allasani Peddana — 'Manucharitra' (Andhra Kavita Pitamaha).</li><li>Krishnadevaraya himself wrote 'Amuktamalyada'.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Nandi Thimmana</mark>, one of the Ashtadiggajas of Krishnadevaraya, wrote it.<div class=\"pts\"><b>📚 Also know</b><ul><li>Allasani Peddana — 'Manucharitra' (Andhra Kavita Pitamaha).</li><li>Krishnadevaraya himself wrote 'Amuktamalyada'.</li></ul></div>",
+     "ta": {
+      "text": "'பாரிஜாதாபஹரணமு' என்ற தெலுங்கு நூலை எழுதியவர் யார்?",
+      "options": [
+       "அல்லசானி பெத்தண்ணா",
+       "நந்தி திம்மண்ணா",
+       "தூர்ஜடி",
+       "தெனாலி ராமகிருஷ்ணா"
+      ],
+      "explanation": "கிருஷ்ணதேவராயரின் அஷ்டதிக்கஜங்களில் ஒருவரான <mark class=\"key\">நந்தி திம்மண்ணா</mark> இதை எழுதினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அல்லசானி பெத்தண்ணா — 'மனுசரித்திரம்' (ஆந்திர கவிதா பிதாமகர்).</li><li>கிருஷ்ணதேவராயரே 'ஆமுக்தமால்யதா' எழுதினார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -390,7 +660,17 @@
       "[A] and [R] are correct but [R] is not the correct explanation of [A]"
      ],
      "answer": 1,
-     "explanation": "Unity came only when railways, posts, the press and English education spread under British rule and created national awareness. <mark class=\"key\">Both correct, [R] explains [A]</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Railways: 1853 (Bombay–Thane) · telegraph and postal reforms: Dalhousie.</li></ul></div>"
+     "explanation": "Unity came only when railways, posts, the press and English education spread under British rule and created national awareness. <mark class=\"key\">Both correct, [R] explains [A]</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Railways: 1853 (Bombay–Thane) · telegraph and postal reforms: Dalhousie.</li></ul></div>",
+     "ta": {
+      "text": "கூற்று [A]: சந்திரகுப்த மௌரியர், அசோகர், சமுத்திரகுப்தர், அலாவுதீன் கில்ஜி, அக்பர் போன்ற வலிமைமிக்க அரசர்கள் இந்திய அரசுகளை வென்றனர்; ஆனால் இந்தியாவின் உண்மையான ஒற்றுமை எய்தப்படவில்லை.<br>காரணம் [R]: போக்குவரத்து, தகவல் தொடர்பு வசதிகளும் தேசிய உணர்வும் இல்லாததால் இந்தியா ஒன்றுபடவில்லை.",
+      "options": [
+       "[A] சரி, [R] தவறு",
+       "[A], [R] இரண்டும் சரி; [R] என்பது [A]-க்குச் சரியான விளக்கம்",
+       "[A] தவறு, [R] சரி",
+       "[A], [R] இரண்டும் சரி; ஆனால் [R] என்பது [A]-க்குச் சரியான விளக்கம் அல்ல"
+      ],
+      "explanation": "பிரிட்டிஷ் ஆட்சியில் இருப்புப் பாதைகள், அஞ்சல், பத்திரிகைகள், ஆங்கிலக் கல்வி பரவி தேசிய விழிப்புணர்வு ஏற்பட்ட பிறகே ஒற்றுமை வந்தது. <mark class=\"key\">இரண்டும் சரி; [R], [A]-ஐ விளக்குகிறது</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இருப்புப் பாதை: 1853 (பம்பாய்–தானே) · தந்தி மற்றும் அஞ்சல் சீர்திருத்தங்கள்: டல்ஹௌசி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -403,7 +683,17 @@
       "Babur and Humayun"
      ],
      "answer": 0,
-     "explanation": "Rahim, son of Bairam Khan, was one of the 'Navaratnas' of <mark class=\"key\">Akbar</mark> and served <mark class=\"key\">Jahangir</mark> too; famous for his Hindi dohas.<div class=\"pts\"><b>📚 Also know</b><ul><li>Other Navaratnas: Birbal, Tansen, Abul Fazl, Faizi, Todar Mal, Man Singh.</li><li>Rahim translated Baburnama into Persian.</li></ul></div>"
+     "explanation": "Rahim, son of Bairam Khan, was one of the 'Navaratnas' of <mark class=\"key\">Akbar</mark> and served <mark class=\"key\">Jahangir</mark> too; famous for his Hindi dohas.<div class=\"pts\"><b>📚 Also know</b><ul><li>Other Navaratnas: Birbal, Tansen, Abul Fazl, Faizi, Todar Mal, Man Singh.</li><li>Rahim translated Baburnama into Persian.</li></ul></div>",
+     "ta": {
+      "text": "அப்துர் ரஹீம் கான்-இ-கானான் யாருடைய ஆட்சிக் காலத்தில் கவிஞராக இருந்தார்?",
+      "options": [
+       "அக்பர், ஜஹாங்கீர்",
+       "ஜஹாங்கீர், ஷாஜகான்",
+       "ஷாஜகான், ஔரங்கசீப்",
+       "பாபர், ஹுமாயூன்"
+      ],
+      "explanation": "பைராம் கானின் மகனான ரஹீம் <mark class=\"key\">அக்பரின்</mark> 'நவரத்தினங்களில்' ஒருவர்; <mark class=\"key\">ஜஹாங்கீரிடமும்</mark> பணியாற்றினார்; இந்தி 'தோஹா'க்களுக்குப் புகழ்பெற்றவர்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பிற நவரத்தினங்கள்: பீர்பால், தான்சேன், அபுல் ஃபசல், ஃபைசி, தோடர்மால், மான்சிங்.</li><li>ரஹீம் பாபர்நாமாவைப் பாரசீக மொழியில் மொழிபெயர்த்தார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -416,7 +706,17 @@
       "(1) and (4) are incorrect"
      ],
      "answer": 0,
-     "explanation": "The Theosophical Society was founded by Madame Blavatsky and Colonel Olcott (1875); New India was Annie Besant's paper. So <mark class=\"key\">(1) and (2)</mark> are wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>Theosophical Society HQ: Adyar, Chennai (1882).</li><li>Gokhale founded the Servants of India Society (1905).</li></ul></div>"
+     "explanation": "The Theosophical Society was founded by Madame Blavatsky and Colonel Olcott (1875); New India was Annie Besant's paper. So <mark class=\"key\">(1) and (2)</mark> are wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>Theosophical Society HQ: Adyar, Chennai (1882).</li><li>Gokhale founded the Servants of India Society (1905).</li></ul></div>",
+     "ta": {
+      "text": "தவறாகப் பொருத்தப்பட்டவை எவை?<br>(1) அன்னி பெசன்ட் — பிரம்மஞான சபையின் நிறுவனர்<br>(2) கோபால கிருஷ்ண கோகலே — 'நியூ இந்தியா' இதழின் நிறுவனர்<br>(3) பாபா ராம் சிங் — நாம்தாரி இயக்கத்தின் நிறுவனர்<br>(4) ஈஸ்வர சந்திர வித்யாசாகர் — விதவை மறுமணச் சட்டம் (1856)",
+      "options": [
+       "(1), (2) தவறு",
+       "(2), (3) தவறு",
+       "(3), (4) தவறு",
+       "(1), (4) தவறு"
+      ],
+      "explanation": "பிரம்மஞான சபையை நிறுவியவர்கள் மேடம் பிளாவட்ஸ்கியும் கர்னல் ஆல்காட்டும் (1875); 'நியூ இந்தியா' அன்னி பெசன்டின் இதழ். எனவே <mark class=\"key\">(1), (2)</mark> தவறு.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பிரம்மஞான சபையின் தலைமையகம்: அடையாறு, சென்னை (1882).</li><li>கோகலே இந்திய ஊழியர் சங்கத்தை (1905) நிறுவினார்.</li></ul></div>"
+     }
     }
    ]
   }

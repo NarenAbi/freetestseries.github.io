@@ -29,7 +29,17 @@
       "10"
      ],
      "answer": 1,
-     "explanation": "Subtract the remainders: 228 and 192 → HCF(228, 192) = <mark class=\"key\">12</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li></ul></div>"
+     "explanation": "Subtract the remainders: 228 and 192 → HCF(228, 192) = <mark class=\"key\">12</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li></ul></div>",
+     "ta": {
+      "text": "239, 201 ஆகியவற்றை வகுக்கும்போது முறையே 11, 9 ஆகிய மீதிகளைத் தரும் மிகப்பெரிய எண்ணைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மீதிகளைக் கழிக்க: 228, 192 → மீ.பொ.கா.(228, 192) = <mark class=\"key\">12</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இரு எண்களின் பெருக்கற்பலன் = மீ.பொ.கா. × மீ.சி.ம. (இரண்டு எண்களுக்கு மட்டும்).</li><li>பின்னங்களின் மீ.பொ.கா. = தொகுதிகளின் மீ.பொ.கா. ÷ பகுதிகளின் மீ.சி.ம.; பின்னங்களின் மீ.சி.ம. = தொகுதிகளின் மீ.சி.ம. ÷ பகுதிகளின் மீ.பொ.கா.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "43 cm"
      ],
      "answer": 0,
-     "explanation": "Perimeter = πr + 2r = 22 + 14 = <mark class=\"key\">36 cm</mark><br><span class=\"tip\">💡 Tip: Don't forget the straight edge (the diameter).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Side up by x% → area up by (2x + x²/100)%.</li><li>Circle: area πr², circumference 2πr · semicircle perimeter = πr + 2r.</li></ul></div>"
+     "explanation": "Perimeter = πr + 2r = 22 + 14 = <mark class=\"key\">36 cm</mark><br><span class=\"tip\">💡 Tip: Don't forget the straight edge (the diameter).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Side up by x% → area up by (2x + x²/100)%.</li><li>Circle: area πr², circumference 2πr · semicircle perimeter = πr + 2r.</li></ul></div>",
+     "ta": {
+      "text": "7 செ.மீ. ஆரமுள்ள அரைவட்டத் தட்டின் சுற்றளவைக் காண்க. (π = 22/7)",
+      "options": [
+       "36 செ.மீ.",
+       "22 செ.மீ.",
+       "44 செ.மீ.",
+       "43 செ.மீ."
+      ],
+      "explanation": "சுற்றளவு = πr + 2r = 22 + 14 = <mark class=\"key\">36 செ.மீ.</mark><br><span class=\"tip\">💡 குறிப்பு: நேர் விளிம்பை (விட்டத்தை) மறக்க வேண்டாம்.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பக்கம் x% கூடினால் → பரப்பளவு (2x + x²/100)% கூடும்.</li><li>வட்டம்: பரப்பளவு πr², சுற்றளவு 2πr · அரைவட்டச் சுற்றளவு = πr + 2r.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "366"
      ],
      "answer": 0,
-     "explanation": "Pass mark = 165 + 15 = 180 = 45% of maximum → maximum = 180 × 100 ÷ 45 = <mark class=\"key\">400</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li></ul></div>"
+     "explanation": "Pass mark = 165 + 15 = 180 = 45% of maximum → maximum = 180 × 100 ÷ 45 = <mark class=\"key\">400</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li></ul></div>",
+     "ta": {
+      "text": "தேர்ச்சி பெற ஒரு மாணவர் 45% மதிப்பெண் பெற வேண்டும். அவர் 165 மதிப்பெண் பெற்று 15 மதிப்பெண்களில் தோல்வியடைகிறார். மொத்த மதிப்பெண் என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "தேர்ச்சி மதிப்பெண் = 165 + 15 = 180 = மொத்தத்தின் 45% → மொத்தம் = 180 × 100 ÷ 45 = <mark class=\"key\">400</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>y-இன் x% = x-இன் y% (எ.கா. 50-இன் 8% = 8-இன் 50% = 4).</li><li>அடுத்தடுத்த a%, b% மாற்றங்கள் → நிகர மாற்றம் = a + b + ab/100 (குறைவுக்கு − பயன்படுத்துக).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "60%"
      ],
      "answer": 2,
-     "explanation": "24/80 × 100 = <mark class=\"key\">30%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li></ul></div>"
+     "explanation": "24/80 × 100 = <mark class=\"key\">30%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li></ul></div>",
+     "ta": {
+      "text": "80-இல் 24 என்பது எத்தனை சதவீதம்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "24/80 × 100 = <mark class=\"key\">30%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>விலை r% உயர்ந்தால் → செலவு மாறாமல் இருக்கப் பயன்பாட்டை r/(100 + r) × 100% குறைக்கவும்.</li><li>அடுத்தடுத்த a%, b% மாற்றங்கள் → நிகர மாற்றம் = a + b + ab/100 (குறைவுக்கு − பயன்படுத்துக).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "2 years"
      ],
      "answer": 3,
-     "explanation": "SI = ₹1,600 → T = 100 × SI/(PR) = 100 × 1,600/(10,000 × 8) = <mark class=\"key\">2 years</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>SI = PRT/100 · Amount = P + SI.</li><li>For SI the interest is the same every year; for CI it grows every year.</li></ul></div>"
+     "explanation": "SI = ₹1,600 → T = 100 × SI/(PR) = 100 × 1,600/(10,000 × 8) = <mark class=\"key\">2 years</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>SI = PRT/100 · Amount = P + SI.</li><li>For SI the interest is the same every year; for CI it grows every year.</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு 8% தனிவட்டியில் ₹10,000 எத்தனை ஆண்டுகளில் ₹11,600 ஆகும்?",
+      "options": [
+       "4 ஆண்டுகள்",
+       "1 ஆண்டு",
+       "3 ஆண்டுகள்",
+       "2 ஆண்டுகள்"
+      ],
+      "explanation": "தனிவட்டி = ₹1,600 → T = 100 × தனிவட்டி/(PR) = 100 × 1,600/(10,000 × 8) = <mark class=\"key\">2 ஆண்டுகள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனிவட்டி = PRT/100 · தொகை = P + தனிவட்டி.</li><li>தனிவட்டியில் ஒவ்வோர் ஆண்டும் வட்டி ஒன்றே; கூட்டுவட்டியில் அது ஒவ்வோர் ஆண்டும் கூடும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "63"
      ],
      "answer": 0,
-     "explanation": "BODMAS: 2 × 5 = 10 and 35 ÷ 5 = 7 → 58 + 10 − 7 = <mark class=\"key\">61</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>a² − b² = (a + b)(a − b) · (a + b)² − (a − b)² = 4ab.</li><li>a³ − b³ = (a − b)(a² + ab + b²) · a³ + b³ = (a + b)(a² − ab + b²).</li></ul></div>"
+     "explanation": "BODMAS: 2 × 5 = 10 and 35 ÷ 5 = 7 → 58 + 10 − 7 = <mark class=\"key\">61</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>a² − b² = (a + b)(a − b) · (a + b)² − (a − b)² = 4ab.</li><li>a³ − b³ = (a − b)(a² + ab + b²) · a³ + b³ = (a + b)(a² − ab + b²).</li></ul></div>",
+     "ta": {
+      "text": "சுருக்குக: 58 + 2 × 5 − 35 ÷ 5",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "BODMAS: 2 × 5 = 10, 35 ÷ 5 = 7 → 58 + 10 − 7 = <mark class=\"key\">61</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>a² − b² = (a + b)(a − b) · (a + b)² − (a − b)² = 4ab.</li><li>a³ − b³ = (a − b)(a² + ab + b²) · a³ + b³ = (a + b)(a² − ab + b²).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "125 cm"
      ],
      "answer": 0,
-     "explanation": "Side = HCF(1250, 1500) = <mark class=\"key\">250 cm</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Greatest number that divides…' → HCF · 'least number divisible by…' → LCM.</li><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li></ul></div>"
+     "explanation": "Side = HCF(1250, 1500) = <mark class=\"key\">250 cm</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Greatest number that divides…' → HCF · 'least number divisible by…' → LCM.</li><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li></ul></div>",
+     "ta": {
+      "text": "ஓர் அறையின் நீளம் 1,250 செ.மீ., அகலம் 1,500 செ.மீ. தரையில் சரியாகப் பொருந்தும் மிகப்பெரிய சதுர ஓடு (பக்கம்) எது?",
+      "options": [
+       "250 செ.மீ.",
+       "260 செ.மீ.",
+       "500 செ.மீ.",
+       "125 செ.மீ."
+      ],
+      "explanation": "பக்கம் = மீ.பொ.கா.(1250, 1500) = <mark class=\"key\">250 செ.மீ.</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>'வகுக்கும் மிகப்பெரிய எண்…' → மீ.பொ.கா. · 'வகுபடும் மிகச்சிறிய எண்…' → மீ.சி.ம.</li><li>பின்னங்களின் மீ.பொ.கா. = தொகுதிகளின் மீ.பொ.கா. ÷ பகுதிகளின் மீ.சி.ம.; பின்னங்களின் மீ.சி.ம. = தொகுதிகளின் மீ.சி.ம. ÷ பகுதிகளின் மீ.பொ.கா.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "3,157"
      ],
      "answer": 1,
-     "explanation": "Winner 62%, loser 38% → margin = 24% of total = 1,200 → total = 1,200 × 100 ÷ 24 = <mark class=\"key\">5,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li></ul></div>"
+     "explanation": "Winner 62%, loser 38% → margin = 24% of total = 1,200 → total = 1,200 × 100 ÷ 24 = <mark class=\"key\">5,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li></ul></div>",
+     "ta": {
+      "text": "இரு வேட்பாளர்களுக்கு இடையேயான தேர்தலில், ஒருவர் செல்லத்தக்க வாக்குகளில் 38% பெற்று 1,200 வாக்குகளில் தோற்றார். மொத்தச் செல்லத்தக்க வாக்குகளைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "வென்றவர் 62%, தோற்றவர் 38% → வித்தியாசம் = மொத்தத்தின் 24% = 1,200 → மொத்தம் = 1,200 × 100 ÷ 24 = <mark class=\"key\">5,000</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>விலை r% உயர்ந்தால் → செலவு மாறாமல் இருக்கப் பயன்பாட்டை r/(100 + r) × 100% குறைக்கவும்.</li><li>அடுத்தடுத்த a%, b% மாற்றங்கள் → நிகர மாற்றம் = a + b + ab/100 (குறைவுக்கு − பயன்படுத்துக).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "15% profit"
      ],
      "answer": 1,
-     "explanation": "Profit = ₹150 on cost ₹1,500 → 150/1500 × 100 = <mark class=\"key\">10% profit</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li></ul></div>"
+     "explanation": "Profit = ₹150 on cost ₹1,500 → 150/1500 × 100 = <mark class=\"key\">10% profit</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li></ul></div>",
+     "ta": {
+      "text": "₹1,500-க்கு வாங்கிய ஒரு பொருள் ₹1,650-க்கு விற்கப்படுகிறது. இலாப சதவீதத்தைக் காண்க.",
+      "options": [
+       "9 1/11% இலாபம்",
+       "10% இலாபம்",
+       "10% நட்டம்",
+       "15% இலாபம்"
+      ],
+      "explanation": "அடக்கவிலை ₹1,500-இல் இலாபம் ₹150 → 150/1500 × 100 = <mark class=\"key\">10% இலாபம்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இலாப%, நட்ட% எப்போதும் அடக்கவிலையின் மீது; தள்ளுபடி எப்போதும் குறித்த விலையின் மீது.</li><li>விலை r% உயர்ந்தால் → செலவு மாறாமல் இருக்கப் பயன்பாட்டை r/(100 + r) × 100% குறைக்கவும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "43 days"
      ],
      "answer": 0,
-     "explanation": "M₁D₁ = M₂D₂ → 18 × 15 = 6 × D → D = <mark class=\"key\">45 days</mark><br><span class=\"tip\">💡 Tip: More men → fewer days (inverse proportion).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Wages are shared in the ratio of work done (efficiency × days).</li><li>If A takes a days, A does 1/a of the work in one day.</li></ul></div>"
+     "explanation": "M₁D₁ = M₂D₂ → 18 × 15 = 6 × D → D = <mark class=\"key\">45 days</mark><br><span class=\"tip\">💡 Tip: More men → fewer days (inverse proportion).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Wages are shared in the ratio of work done (efficiency × days).</li><li>If A takes a days, A does 1/a of the work in one day.</li></ul></div>",
+     "ta": {
+      "text": "18 ஆண்கள் ஒரு சுவரை 15 நாட்களில் கட்டுவர். அதே சுவரைக் கட்ட 6 ஆண்களுக்கு எத்தனை நாட்கள் ஆகும்?",
+      "options": [
+       "45 நாட்கள்",
+       "47 நாட்கள்",
+       "5 நாட்கள்",
+       "43 நாட்கள்"
+      ],
+      "explanation": "M₁D₁ = M₂D₂ → 18 × 15 = 6 × D → D = <mark class=\"key\">45 நாட்கள்</mark><br><span class=\"tip\">💡 குறிப்பு: அதிக ஆட்கள் → குறைந்த நாட்கள் (எதிர் விகிதம்).</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கூலி செய்த வேலையின் விகிதத்தில் (திறன் × நாட்கள்) பகிரப்படும்.</li><li>A ஒரு வேலையை a நாட்களில் முடித்தால், ஒரு நாளில் வேலையின் 1/a பங்கைச் செய்வார்.</li></ul></div>"
+     }
     }
    ]
   },
@@ -164,7 +264,17 @@
       "Sister"
      ],
      "answer": 3,
-     "explanation": "Grandfather's only son = Senthil's father, so she is his father's daughter — his sister. → <mark class=\"key\">Sister</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Draw a small family tree: + for male, − for female, = for couple.</li><li>'Only son of my father' = me (if I am male) · 'my mother's only daughter' = me (if I am female) or my sister.</li></ul></div>"
+     "explanation": "Grandfather's only son = Senthil's father, so she is his father's daughter — his sister. → <mark class=\"key\">Sister</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Draw a small family tree: + for male, − for female, = for couple.</li><li>'Only son of my father' = me (if I am male) · 'my mother's only daughter' = me (if I am female) or my sister.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு பெண்ணைச் சுட்டிக்காட்டி செந்தில், 'இவர் என் தாத்தாவின் ஒரே மகனின் மகள்' என்றார். அப்பெண்ணுக்கும் செந்திலுக்கும் உள்ள உறவு என்ன?",
+      "options": [
+       "ஒன்றுவிட்ட சகோதரி",
+       "தாய்",
+       "மகள்",
+       "சகோதரி"
+      ],
+      "explanation": "தாத்தாவின் ஒரே மகன் = செந்திலின் தந்தை; எனவே அவர் தந்தையின் மகள் — அவரது சகோதரி. → <mark class=\"key\">சகோதரி</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சிறிய குடும்ப மரம் வரைக: ஆணுக்கு +, பெண்ணுக்கு −, தம்பதிக்கு =.</li><li>'என் தந்தையின் ஒரே மகன்' = நான் (நான் ஆணாக இருந்தால்) · 'என் தாயின் ஒரே மகள்' = நான் (நான் பெண்ணாக இருந்தால்) அல்லது என் சகோதரி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -177,7 +287,17 @@
       "171"
      ],
      "answer": 2,
-     "explanation": "Replace the symbols: 29 − 4 + 9 × 16 → BODMAS → <mark class=\"key\">169</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Replace every symbol first, then apply BODMAS.</li><li>BODMAS: Brackets, Orders, Division, Multiplication, Addition, Subtraction.</li></ul></div>"
+     "explanation": "Replace the symbols: 29 − 4 + 9 × 16 → BODMAS → <mark class=\"key\">169</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Replace every symbol first, then apply BODMAS.</li><li>BODMAS: Brackets, Orders, Division, Multiplication, Addition, Subtraction.</li></ul></div>",
+     "ta": {
+      "text": "'−' என்பது +, '×' என்பது −, '÷' என்பது × எனில், 29 × 4 − 9 ÷ 16-இன் மதிப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "குறிகளை மாற்ற: 29 − 4 + 9 × 16 → BODMAS → <mark class=\"key\">169</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதலில் எல்லாக் குறிகளையும் மாற்றி, பின் BODMAS-ஐப் பயன்படுத்துக.</li><li>BODMAS: அடைப்புக்குறி, அடுக்கு, வகுத்தல், பெருக்கல், கூட்டல், கழித்தல்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -190,7 +310,17 @@
       "S"
      ],
      "answer": 1,
-     "explanation": "11th letter from the left = K. Moving 8 to the left → position 3 = <mark class=\"key\">C</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Letter positions from the right = 27 − position from the left.</li><li>Total = position from top + position from bottom − 1.</li></ul></div>"
+     "explanation": "11th letter from the left = K. Moving 8 to the left → position 3 = <mark class=\"key\">C</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Letter positions from the right = 27 − position from the left.</li><li>Total = position from top + position from bottom − 1.</li></ul></div>",
+     "ta": {
+      "text": "ஆங்கில அகரவரிசையில் இடமிருந்து 11-ஆவது எழுத்துக்கு இடப்புறம் 8-ஆவதாக உள்ள எழுத்து எது?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இடமிருந்து 11-ஆவது எழுத்து = K. இடப்புறம் 8 நகர → இடம் 3 = <mark class=\"key\">C</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வலமிருந்து எழுத்தின் இடம் = 27 − இடமிருந்து இடம்.</li><li>மொத்தம் = மேலிருந்து இடம் + கீழிருந்து இடம் − 1.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -203,7 +333,17 @@
       "124"
      ],
      "answer": 3,
-     "explanation": "Pattern: n² + 3 (n = 6, 7, …) → <mark class=\"key\">124</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li><li>Check differences first; if they grow, check the differences of the differences.</li></ul></div>"
+     "explanation": "Pattern: n² + 3 (n = 6, 7, …) → <mark class=\"key\">124</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li><li>Check differences first; if they grow, check the differences of the differences.</li></ul></div>",
+     "ta": {
+      "text": "அடுத்த உறுப்பைக் காண்க: 39, 52, 67, 84, 103, ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: n² + 3 (n = 6, 7, …) → <mark class=\"key\">124</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1–20 வரையிலான வர்க்கங்களும் 1–12 வரையிலான கனங்களும் தொடர் வினாக்களில் நேரத்தை மிச்சப்படுத்தும்.</li><li>முதலில் வித்தியாசங்களைப் பாருங்கள்; அவை கூடினால், வித்தியாசங்களின் வித்தியாசங்களைப் பாருங்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -216,7 +356,17 @@
       "BEH"
      ],
      "answer": 1,
-     "explanation": "In the others the letters move +3 each time; <mark class=\"key\">TWX</mark> breaks the pattern.<div class=\"pts\"><b>📚 Also know</b><ul><li>For letter groups, find the gap pattern inside each group.</li><li>Test simple properties first: even/odd, prime, square, cube, multiple of a number.</li><li>Letter positions: A1 E5 J10 O15 T20 Z26 — remember 'EJOTY' (5, 10, 15, 20, 25).</li></ul></div>"
+     "explanation": "In the others the letters move +3 each time; <mark class=\"key\">TWX</mark> breaks the pattern.<div class=\"pts\"><b>📚 Also know</b><ul><li>For letter groups, find the gap pattern inside each group.</li><li>Test simple properties first: even/odd, prime, square, cube, multiple of a number.</li><li>Letter positions: A1 E5 J10 O15 T20 Z26 — remember 'EJOTY' (5, 10, 15, 20, 25).</li></ul></div>",
+     "ta": {
+      "text": "பொருந்தாததைக் கண்டறிக: TWX, GJM, DGJ, BEH, HKN",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மற்றவற்றில் எழுத்துகள் ஒவ்வொரு முறையும் +3 நகர்கின்றன; <mark class=\"key\">TWX</mark> இந்த அமைப்பை மீறுகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எழுத்துக் குழுக்களுக்கு, ஒவ்வொரு குழுவுக்குள்ளும் இடைவெளி அமைப்பைக் கண்டறிக.</li><li>முதலில் எளிய பண்புகளைச் சோதிக்க: இரட்டை/ஒற்றை, பகா எண், வர்க்கம், கனம், ஓர் எண்ணின் மடங்கு.</li><li>எழுத்து இடங்கள்: A1 E5 J10 O15 T20 Z26 — 'EJOTY' (5, 10, 15, 20, 25) என நினைவில் கொள்க.</li></ul></div>"
+     }
     }
    ]
   },
@@ -234,7 +384,17 @@
       "1.1111 moles"
      ],
      "answer": 1,
-     "explanation": "2 litres of water = 2000 g. Molar mass of water H<sub>2</sub>O = 2 + 16 = 18 g/mol.<br>Moles = 2000 / 18 = <mark class=\"key\">111.11 moles</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Number of moles = mass ÷ molar mass · 1 mole = 6.022 × 10<sup>23</sup> particles (Avogadro number).</li><li>1 mole of any gas at STP occupies 22.4 litres.</li></ul></div>"
+     "explanation": "2 litres of water = 2000 g. Molar mass of water H<sub>2</sub>O = 2 + 16 = 18 g/mol.<br>Moles = 2000 / 18 = <mark class=\"key\">111.11 moles</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Number of moles = mass ÷ molar mass · 1 mole = 6.022 × 10<sup>23</sup> particles (Avogadro number).</li><li>1 mole of any gas at STP occupies 22.4 litres.</li></ul></div>",
+     "ta": {
+      "text": "ஒருவர் நாளொன்றுக்குச் சராசரியாக 2 லிட்டர் நீர் அருந்தினால், இவ்வளவை மோல்களில் குறிப்பிடுக. (நீரின் அடர்த்தி = 1 g/mL)",
+      "options": [
+       "11.111 மோல்கள்",
+       "111.11 மோல்கள்",
+       "1111.1 மோல்கள்",
+       "1.1111 மோல்கள்"
+      ],
+      "explanation": "2 லிட்டர் நீர் = 2000 g. நீரின் (H<sub>2</sub>O) மோலார் நிறை = 2 + 16 = 18 g/mol.<br>மோல்கள் = 2000 / 18 = <mark class=\"key\">111.11 மோல்கள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மோல்களின் எண்ணிக்கை = நிறை ÷ மோலார் நிறை · 1 மோல் = 6.022 × 10<sup>23</sup> துகள்கள் (அவகாட்ரோ எண்).</li><li>STP-இல் எந்த வாயுவின் 1 மோலும் 22.4 லிட்டர் இடத்தை நிரப்பும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -247,7 +407,17 @@
       "Alkalinity"
      ],
      "answer": 1,
-     "explanation": "Dissolved salts carry electric current, so the electrical conductivity (EC) of soil tells us its <mark class=\"key\">salinity</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>EC is measured in deci-siemens per metre (dS/m); soil above 4 dS/m is called saline.</li><li>Soil acidity/alkalinity is measured by pH · gypsum is used to reclaim alkaline (sodic) soils, lime for acidic soils.</li></ul></div>"
+     "explanation": "Dissolved salts carry electric current, so the electrical conductivity (EC) of soil tells us its <mark class=\"key\">salinity</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>EC is measured in deci-siemens per metre (dS/m); soil above 4 dS/m is called saline.</li><li>Soil acidity/alkalinity is measured by pH · gypsum is used to reclaim alkaline (sodic) soils, lime for acidic soils.</li></ul></div>",
+     "ta": {
+      "text": "மின் கடத்துத்திறன் என்பது மண்ணின் எதன் அளவீடு?",
+      "options": [
+       "அமிலத்தன்மை",
+       "உவர்தன்மை",
+       "ஈரப்பதம்",
+       "காரத்தன்மை"
+      ],
+      "explanation": "கரைந்துள்ள உப்புகள் மின்னோட்டத்தைக் கடத்துவதால், மண்ணின் மின் கடத்துத்திறன் (EC) அதன் <mark class=\"key\">உவர்தன்மையைத்</mark> தெரிவிக்கிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>EC டெசி-சீமென்ஸ்/மீட்டர் (dS/m) அலகில் அளக்கப்படுகிறது; 4 dS/m-க்கு மேல் உள்ள மண் உவர் மண் எனப்படும்.</li><li>மண்ணின் அமில/காரத்தன்மை pH-ஆல் அளக்கப்படுகிறது · கார (சோடிய) மண்ணைச் சீர்செய்ய ஜிப்சம், அமில மண்ணுக்குச் சுண்ணாம்பு பயன்படுகின்றன.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -260,7 +430,17 @@
       "The 2023 Nobel Prize in Chemistry was shared by two scientists"
      ],
      "answer": 3,
-     "explanation": "The 2023 Chemistry Nobel was shared by THREE scientists — Moungi Bawendi, Louis Brus and Alexei Ekimov. So <mark class=\"key\">'shared by two scientists'</mark> is wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>Quantum dots are tiny nanocrystals; smaller dots glow blue, bigger ones red.</li><li>They are used in QLED TV screens, LED lamps and medical imaging.</li></ul></div>"
+     "explanation": "The 2023 Chemistry Nobel was shared by THREE scientists — Moungi Bawendi, Louis Brus and Alexei Ekimov. So <mark class=\"key\">'shared by two scientists'</mark> is wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>Quantum dots are tiny nanocrystals; smaller dots glow blue, bigger ones red.</li><li>They are used in QLED TV screens, LED lamps and medical imaging.</li></ul></div>",
+     "ta": {
+      "text": "தவறான கூற்றைத் தேர்ந்தெடுக்க.",
+      "options": [
+       "குவாண்டம் புள்ளிகள் அவற்றின் அளவைப் பொறுத்து வெவ்வேறு நிறங்களைக் கொண்டுள்ளன",
+       "2023 வேதியியல் நோபல் பரிசு குவாண்டம் புள்ளிகளைக் கண்டறிந்ததற்காக வழங்கப்பட்டது",
+       "குவாண்டம் புள்ளிகள் கணினித் திரைகளை ஒளிரச் செய்கின்றன",
+       "2023 வேதியியல் நோபல் பரிசு இரண்டு அறிவியலாளர்களால் பகிர்ந்துகொள்ளப்பட்டது"
+      ],
+      "explanation": "2023 வேதியியல் நோபல் பரிசு மூன்று அறிவியலாளர்களால் — மௌங்கி பவெண்டி, லூயிஸ் புரூஸ், அலெக்ஸி எகிமோவ் — பகிர்ந்துகொள்ளப்பட்டது. எனவே <mark class=\"key\">'இரண்டு அறிவியலாளர்களால் பகிர்ந்துகொள்ளப்பட்டது'</mark> என்பது தவறு.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>குவாண்டம் புள்ளிகள் மிகச்சிறிய நானோ படிகங்கள்; சிறிய புள்ளிகள் நீல நிறத்திலும், பெரியவை சிவப்பு நிறத்திலும் ஒளிரும்.</li><li>அவை QLED தொலைக்காட்சித் திரைகள், LED விளக்குகள், மருத்துவ உருவரைவுகளில் பயன்படுகின்றன.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -273,7 +453,17 @@
       "P. Veeramuthuvel"
      ],
      "answer": 3,
-     "explanation": "<mark class=\"key\">P. Veeramuthuvel</mark> from Villupuram, Tamil Nadu, was the project director of Chandrayaan-3.<div class=\"pts\"><b>📚 Also know</b><ul><li>Chandrayaan-3 landed near the Moon's south pole on 23 August 2023 (now National Space Day); the landing point is called 'Shiv Shakti' point.</li><li>Lander: Vikram · Rover: Pragyan · launch vehicle: LVM3.</li><li>Mylswamy Annadurai (Chandrayaan-1) and M. Vanitha (Chandrayaan-2) were also Tamil Nadu scientists.</li></ul></div>"
+     "explanation": "<mark class=\"key\">P. Veeramuthuvel</mark> from Villupuram, Tamil Nadu, was the project director of Chandrayaan-3.<div class=\"pts\"><b>📚 Also know</b><ul><li>Chandrayaan-3 landed near the Moon's south pole on 23 August 2023 (now National Space Day); the landing point is called 'Shiv Shakti' point.</li><li>Lander: Vikram · Rover: Pragyan · launch vehicle: LVM3.</li><li>Mylswamy Annadurai (Chandrayaan-1) and M. Vanitha (Chandrayaan-2) were also Tamil Nadu scientists.</li></ul></div>",
+     "ta": {
+      "text": "சந்திரயான்-3 திட்டத்தின் திட்ட இயக்குநர் யார்?",
+      "options": [
+       "மயில்சாமி அண்ணாதுரை",
+       "கே. சிவன்",
+       "எஸ். சோம்நாத்",
+       "பி. வீரமுத்துவேல்"
+      ],
+      "explanation": "தமிழ்நாடு, விழுப்புரத்தைச் சேர்ந்த <mark class=\"key\">பி. வீரமுத்துவேல்</mark> சந்திரயான்-3 திட்ட இயக்குநர்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சந்திரயான்-3 23 ஆகஸ்ட் 2023 அன்று நிலவின் தென்துருவம் அருகே தரையிறங்கியது (தற்போது தேசிய விண்வெளி தினம்); தரையிறங்கிய இடம் 'சிவசக்தி' புள்ளி எனப்படுகிறது.</li><li>தரையிறங்கி: விக்ரம் · உலாவி: பிரக்யான் · ஏவுகலன்: LVM3.</li><li>மயில்சாமி அண்ணாதுரை (சந்திரயான்-1), எம். வனிதா (சந்திரயான்-2) ஆகியோரும் தமிழ்நாட்டு அறிவியலாளர்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -286,7 +476,17 @@
       "Alkyl phosphates"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">2,6-di-tert-butyl-4-methylphenol (BHT)</mark> is an antioxidant added to petrol to stop gum formation.<div class=\"pts\"><b>📚 Also know</b><ul><li>TEL was an anti-knocking agent (now banned because of lead pollution).</li><li>Octane number measures the anti-knocking quality of petrol; cetane number is for diesel.</li></ul></div>"
+     "explanation": "<mark class=\"key\">2,6-di-tert-butyl-4-methylphenol (BHT)</mark> is an antioxidant added to petrol to stop gum formation.<div class=\"pts\"><b>📚 Also know</b><ul><li>TEL was an anti-knocking agent (now banned because of lead pollution).</li><li>Octane number measures the anti-knocking quality of petrol; cetane number is for diesel.</li></ul></div>",
+     "ta": {
+      "text": "பெட்ரோலில் பிசின் (gum) உருவாவதைக் குறைக்கப் பயன்படும் ஆக்சிஜனேற்றத் தடுப்பான்",
+      "options": [
+       "TEL (டெட்ரா எத்தில் லெட்)",
+       "2,6-டை-டெர்ட்-பியூட்டைல்-4-மெத்தில்பீனால்",
+       "ஆல்கைல் நைட்ரேட்டுகள்",
+       "ஆல்கைல் பாஸ்பேட்டுகள்"
+      ],
+      "explanation": "<mark class=\"key\">2,6-டை-டெர்ட்-பியூட்டைல்-4-மெத்தில்பீனால் (BHT)</mark> பிசின் உருவாவதைத் தடுக்கப் பெட்ரோலில் சேர்க்கப்படும் ஆக்சிஜனேற்றத் தடுப்பான்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>TEL ஒரு எதிர்-அதிர்வுக் காரணி (ஈய மாசு காரணமாகத் தற்போது தடைசெய்யப்பட்டுள்ளது).</li><li>ஆக்டேன் எண் பெட்ரோலின் எதிர்-அதிர்வுத் தன்மையை அளக்கிறது; சீட்டேன் எண் டீசலுக்கானது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -299,7 +499,17 @@
       "Samagra Shiksha"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">Aarogya Setu</mark> was launched in April 2020 for COVID-19 contact tracing and health services.<div class=\"pts\"><b>📚 Also know</b><ul><li>ePathshala — NCERT's e-learning app · AMRUT — urban water and sewerage mission · Samagra Shiksha — school education scheme.</li><li>Ayushman Bharat Digital Mission gives every citizen an ABHA health ID.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Aarogya Setu</mark> was launched in April 2020 for COVID-19 contact tracing and health services.<div class=\"pts\"><b>📚 Also know</b><ul><li>ePathshala — NCERT's e-learning app · AMRUT — urban water and sewerage mission · Samagra Shiksha — school education scheme.</li><li>Ayushman Bharat Digital Mission gives every citizen an ABHA health ID.</li></ul></div>",
+     "ta": {
+      "text": "இந்திய அரசு அறிமுகப்படுத்திய சுகாதாரச் சேவைச் செயலி",
+      "options": [
+       "இ-பாடசாலா",
+       "அம்ருத்",
+       "ஆரோக்கிய சேது",
+       "சமக்ர சிக்‌ஷா"
+      ],
+      "explanation": "<mark class=\"key\">ஆரோக்கிய சேது</mark> கோவிட்-19 தொடர்புத் தடமறிதல் மற்றும் சுகாதாரச் சேவைகளுக்காக ஏப்ரல் 2020-இல் அறிமுகப்படுத்தப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இ-பாடசாலா — NCERT-இன் மின்-கற்றல் செயலி · அம்ருத் — நகர்ப்புறக் குடிநீர், கழிவுநீர் இயக்கம் · சமக்ர சிக்‌ஷா — பள்ளிக் கல்வித் திட்டம்.</li><li>ஆயுஷ்மான் பாரத் டிஜிட்டல் இயக்கம் ஒவ்வொரு குடிமகனுக்கும் ABHA சுகாதார அடையாள எண் வழங்குகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -312,7 +522,17 @@
       "Spiny clam shrimp"
      ],
      "answer": 3,
-     "explanation": "Leptestheria chalukya is a new species of <mark class=\"key\">spiny clam shrimp</mark>, found in Belagavi, Karnataka, and named after the Chalukya dynasty.<div class=\"pts\"><b>📚 Also know</b><ul><li>Clam shrimps are small crustaceans that live in temporary freshwater pools.</li><li>Crustaceans (crab, prawn, shrimp) belong to phylum Arthropoda.</li></ul></div>"
+     "explanation": "Leptestheria chalukya is a new species of <mark class=\"key\">spiny clam shrimp</mark>, found in Belagavi, Karnataka, and named after the Chalukya dynasty.<div class=\"pts\"><b>📚 Also know</b><ul><li>Clam shrimps are small crustaceans that live in temporary freshwater pools.</li><li>Crustaceans (crab, prawn, shrimp) belong to phylum Arthropoda.</li></ul></div>",
+     "ta": {
+      "text": "அண்மையில் கர்நாடகாவில் கண்டறியப்பட்ட லெப்டெஸ்தீரியா சாளுக்யா எந்தக் குழுவைச் சேர்ந்தது?",
+      "options": [
+       "ஏலியஸ் இறால்",
+       "ஆக்டினிமீனஸ் கோயாஸ்",
+       "கண்ணாடி இறால்",
+       "முள் சிப்பி இறால் (spiny clam shrimp)"
+      ],
+      "explanation": "லெப்டெஸ்தீரியா சாளுக்யா என்பது <mark class=\"key\">முள் சிப்பி இறாலின்</mark> புதிய இனம்; கர்நாடகாவின் பெலகாவியில் கண்டறியப்பட்டு, சாளுக்கிய வம்சத்தின் பெயர் சூட்டப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சிப்பி இறால்கள் தற்காலிக நன்னீர்க் குட்டைகளில் வாழும் சிறிய ஓட்டுடலிகள் (crustaceans).</li><li>ஓட்டுடலிகள் (நண்டு, இறால்) கணுக்காலிகள் (Arthropoda) தொகுதியைச் சேர்ந்தவை.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -325,7 +545,17 @@
       "2 and 3 are correct"
      ],
      "answer": 3,
-     "explanation": "The Greeks led in medicine (Hippocrates) and mathematics (Euclid, Pythagoras), and the Romans in engineering (roads, aqueducts). The Babylonians are known for astronomy, not fire. So <mark class=\"key\">2 and 3</mark> are correct.<div class=\"pts\"><b>📚 Also know</b><ul><li>Hippocrates is called the 'Father of Medicine' · Euclid the 'Father of Geometry'.</li></ul></div>"
+     "explanation": "The Greeks led in medicine (Hippocrates) and mathematics (Euclid, Pythagoras), and the Romans in engineering (roads, aqueducts). The Babylonians are known for astronomy, not fire. So <mark class=\"key\">2 and 3</mark> are correct.<div class=\"pts\"><b>📚 Also know</b><ul><li>Hippocrates is called the 'Father of Medicine' · Euclid the 'Father of Geometry'.</li></ul></div>",
+     "ta": {
+      "text": "சரியான பொருத்தங்களைத் தேர்ந்தெடுக்க. நவீன அறிவியல் தொடங்கும் முன், கண்டுபிடிப்புத் துறையில் முன்னணியில் இருந்தோர்:<br>1. பாபிலோனியர் — நெருப்பு<br>2. கிரேக்கர் — மருத்துவம், கணிதம்<br>3. ரோமானியர் — பொறியியல்<br>4. இஸ்ரேலியர் — வானியல்",
+      "options": [
+       "1, 2 சரி",
+       "3, 4 சரி",
+       "1, 4 சரி",
+       "2, 3 சரி"
+      ],
+      "explanation": "கிரேக்கர் மருத்துவத்திலும் (ஹிப்போகிரட்டீஸ்) கணிதத்திலும் (யூக்ளிட், பிதாகரஸ்), ரோமானியர் பொறியியலிலும் (சாலைகள், நீர்வழிப் பாலங்கள்) முன்னணியில் இருந்தனர். பாபிலோனியர் வானியலுக்குப் பெயர் பெற்றவர்கள், நெருப்புக்கு அல்ல. எனவே <mark class=\"key\">2, 3</mark> சரி.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஹிப்போகிரட்டீஸ் 'மருத்துவத்தின் தந்தை' · யூக்ளிட் 'வடிவியலின் தந்தை'.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -338,7 +568,17 @@
       "25 ohm"
      ],
      "answer": 0,
-     "explanation": "Ohm's law: R = V/I = 120/12 = <mark class=\"key\">10 ohm</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Power P = VI = 120 × 12 = 1440 W.</li><li>Ohm's law V = IR · P = VI = I<sup>2</sup>R = V<sup>2</sup>/R · 1 kWh = 1 unit of electricity.</li></ul></div>"
+     "explanation": "Ohm's law: R = V/I = 120/12 = <mark class=\"key\">10 ohm</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Power P = VI = 120 × 12 = 1440 W.</li><li>Ohm's law V = IR · P = VI = I<sup>2</sup>R = V<sup>2</sup>/R · 1 kWh = 1 unit of electricity.</li></ul></div>",
+     "ta": {
+      "text": "120 V மின்சுற்றுடன் இணைக்கப்படும்போது ஒரு மின் வாணலி 12 A மின்னோட்டத்தை எடுக்கிறது. அதன் மின்தடை என்ன?",
+      "options": [
+       "10 ஓம்",
+       "15 ஓம்",
+       "20 ஓம்",
+       "25 ஓம்"
+      ],
+      "explanation": "ஓம் விதி: R = V/I = 120/12 = <mark class=\"key\">10 ஓம்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>திறன் P = VI = 120 × 12 = 1440 W.</li><li>ஓம் விதி V = IR · P = VI = I<sup>2</sup>R = V<sup>2</sup>/R · 1 kWh = 1 யூனிட் மின்சாரம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -351,7 +591,17 @@
       "Srinivasa Ramanujan"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">Jawaharlal Nehru</mark> used the term in 'The Discovery of India' (1946).<div class=\"pts\"><b>📚 Also know</b><ul><li>Developing scientific temper is a Fundamental Duty — Article 51A(h).</li><li>National Science Day: 28 February.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Jawaharlal Nehru</mark> used the term in 'The Discovery of India' (1946).<div class=\"pts\"><b>📚 Also know</b><ul><li>Developing scientific temper is a Fundamental Duty — Article 51A(h).</li><li>National Science Day: 28 February.</li></ul></div>",
+     "ta": {
+      "text": "'அறிவியல் மனப்பான்மை' என்ற சொல்லை முதலில் பிரபலப்படுத்தியவர் யார்?",
+      "options": [
+       "டாக்டர் ஏ.பி.ஜே. அப்துல் கலாம்",
+       "பண்டித ஜவஹர்லால் நேரு",
+       "சர் சி.வி. ராமன்",
+       "சீனிவாச ராமானுஜன்"
+      ],
+      "explanation": "<mark class=\"key\">ஜவஹர்லால் நேரு</mark> 'இந்தியாவைக் கண்டுணர்தல்' (1946) நூலில் இச்சொல்லைப் பயன்படுத்தினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அறிவியல் மனப்பான்மையை வளர்த்தல் ஓர் அடிப்படைக் கடமை — சட்டப்பிரிவு 51A(h).</li><li>தேசிய அறிவியல் தினம்: பிப்ரவரி 28.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -364,7 +614,17 @@
       "Ecesis – Migration – Nudation – Reaction – Stabilisation"
      ],
      "answer": 1,
-     "explanation": "Bare area forms (nudation) → seeds arrive (migration) → they establish (ecesis) → they change the habitat (reaction) → a stable climax community (stabilisation).<br>Order: <mark class=\"key\">Nudation – Migration – Ecesis – Reaction – Stabilisation</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>First organisms on bare rock are pioneer species — lichens.</li></ul></div>"
+     "explanation": "Bare area forms (nudation) → seeds arrive (migration) → they establish (ecesis) → they change the habitat (reaction) → a stable climax community (stabilisation).<br>Order: <mark class=\"key\">Nudation – Migration – Ecesis – Reaction – Stabilisation</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>First organisms on bare rock are pioneer species — lichens.</li></ul></div>",
+     "ta": {
+      "text": "உயிரியல் வழிமுறை மாற்றத்தின் (biotic succession) படிநிலைகளின் சரியான வரிசையைத் தேர்ந்தெடுக்க.",
+      "options": [
+       "இடப்பெயர்வு – நிலைபெறுதல் – வெற்றுநிலம் – நிலைப்படுதல் – வினை",
+       "வெற்றுநிலம் – இடப்பெயர்வு – நிலைபெறுதல் – வினை – நிலைப்படுதல்",
+       "வெற்றுநிலம் – நிலைபெறுதல் – இடப்பெயர்வு – வினை – நிலைப்படுதல்",
+       "நிலைபெறுதல் – இடப்பெயர்வு – வெற்றுநிலம் – வினை – நிலைப்படுதல்"
+      ],
+      "explanation": "வெற்றுப் பகுதி உருவாகிறது (Nudation) → விதைகள் வந்து சேர்கின்றன (Migration) → அவை நிலைபெறுகின்றன (Ecesis) → அவை வாழிடத்தை மாற்றுகின்றன (Reaction) → நிலையான உச்சநிலைச் சமுதாயம் (Stabilisation).<br>வரிசை: <mark class=\"key\">வெற்றுநிலம் – இடப்பெயர்வு – நிலைபெறுதல் – வினை – நிலைப்படுதல்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வெற்றுப் பாறையில் முதலில் தோன்றும் உயிரினங்கள் முன்னோடி இனங்கள் — லைக்கன்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -377,7 +637,17 @@
       "Sum total of mutation"
      ],
      "answer": 0,
-     "explanation": "A gene pool is the <mark class=\"key\">sum total of all genes (alleles) in an interbreeding (Mendelian) population</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Hardy–Weinberg principle: gene frequencies stay constant if there is no mutation, migration, selection or drift.</li><li>Genetic drift — chance changes, strongest in small populations.</li></ul></div>"
+     "explanation": "A gene pool is the <mark class=\"key\">sum total of all genes (alleles) in an interbreeding (Mendelian) population</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Hardy–Weinberg principle: gene frequencies stay constant if there is no mutation, migration, selection or drift.</li><li>Genetic drift — chance changes, strongest in small populations.</li></ul></div>",
+     "ta": {
+      "text": "மரபணுத் தொகுப்பு (gene pool) என்பது",
+      "options": [
+       "ஒரு மெண்டலியக் கூட்டத்திலுள்ள மரபணுக்களின் மொத்தம்",
+       "மரபணு நகர்வின் மொத்தம்",
+       "வெளிக்குடியேற்றத்தின் மொத்தம்",
+       "சடுதி மாற்றத்தின் மொத்தம்"
+      ],
+      "explanation": "மரபணுத் தொகுப்பு என்பது <mark class=\"key\">இனக்கலப்பு செய்யும் (மெண்டலிய) கூட்டத்திலுள்ள அனைத்து மரபணுக்களின் (அல்லீல்களின்) மொத்தம்</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஹார்டி–வீன்பெர்க் கோட்பாடு: சடுதி மாற்றம், இடப்பெயர்வு, தேர்வு, நகர்வு இல்லாவிடில் மரபணு நிகழ்வெண்கள் மாறாமல் இருக்கும்.</li><li>மரபணு நகர்வு — தற்செயல் மாற்றங்கள்; சிறிய கூட்டங்களில் அதிகம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -390,7 +660,17 @@
       "An AI-based health management app"
      ],
      "answer": 0,
-     "explanation": "Cotton Ace uses <mark class=\"key\">artificial intelligence to detect pests (pink bollworm) and advise farmers</mark> in time.<div class=\"pts\"><b>📚 Also know</b><ul><li>Bt cotton has a gene from Bacillus thuringiensis (Cry protein) that kills bollworms.</li><li>Kisan e-Mitra is an AI chatbot for PM-KISAN queries.</li></ul></div>"
+     "explanation": "Cotton Ace uses <mark class=\"key\">artificial intelligence to detect pests (pink bollworm) and advise farmers</mark> in time.<div class=\"pts\"><b>📚 Also know</b><ul><li>Bt cotton has a gene from Bacillus thuringiensis (Cry protein) that kills bollworms.</li><li>Kisan e-Mitra is an AI chatbot for PM-KISAN queries.</li></ul></div>",
+     "ta": {
+      "text": "காட்டன் ஏஸ் (Cotton Ace) செயலி என்பது",
+      "options": [
+       "செயற்கை நுண்ணறிவு அடிப்படையிலான பூச்சி மேலாண்மை அமைப்பு",
+       "செயற்கை நுண்ணறிவு அடிப்படையிலான கோவிட் கண்டறியும் செயலி",
+       "செயற்கை நுண்ணறிவு அடிப்படையிலான வருகைப் பதிவு அமைப்பு",
+       "செயற்கை நுண்ணறிவு அடிப்படையிலான சுகாதார மேலாண்மைச் செயலி"
+      ],
+      "explanation": "காட்டன் ஏஸ் <mark class=\"key\">செயற்கை நுண்ணறிவைப் பயன்படுத்திப் பூச்சிகளைக் (இளஞ்சிவப்புக் காய்ப்புழு) கண்டறிந்து விவசாயிகளுக்கு உரிய நேரத்தில் ஆலோசனை</mark> வழங்குகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>Bt பருத்தியில் பேசில்லஸ் துரிஞ்ஜியென்சிஸ் பாக்டீரியாவின் மரபணு (Cry புரதம்) உள்ளது; அது காய்ப்புழுக்களைக் கொல்லும்.</li><li>கிசான் இ-மித்ரா PM-KISAN வினாக்களுக்கான செயற்கை நுண்ணறிவு அரட்டைச் செயலி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -403,7 +683,17 @@
       "(1) and (4) only"
      ],
      "answer": 0,
-     "explanation": "World Rabies Day is 28 September (Louis Pasteur's death anniversary) and World Tourism Day is 27 September — swapped. <mark class=\"key\">(1) and (2)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>India's Teachers' Day: 5 September (Dr. S. Radhakrishnan).</li><li>Rabies vaccine — Louis Pasteur (1885).</li></ul></div>"
+     "explanation": "World Rabies Day is 28 September (Louis Pasteur's death anniversary) and World Tourism Day is 27 September — swapped. <mark class=\"key\">(1) and (2)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>India's Teachers' Day: 5 September (Dr. S. Radhakrishnan).</li><li>Rabies vaccine — Louis Pasteur (1885).</li></ul></div>",
+     "ta": {
+      "text": "இவற்றுள் தவறாகப் பொருத்தப்பட்ட தினம் எது?<br>(1) உலக வெறிநாய்க்கடி நோய் தினம் — செப்டம்பர் 27<br>(2) உலகச் சுற்றுலா தினம் — செப்டம்பர் 28<br>(3) சர்வதேச அமைதி தினம் — செப்டம்பர் 21<br>(4) உலக ஆசிரியர் தினம் — அக்டோபர் 5",
+      "options": [
+       "(1), (2) மட்டும்",
+       "(2), (3) மட்டும்",
+       "(3), (4) மட்டும்",
+       "(1), (4) மட்டும்"
+      ],
+      "explanation": "உலக வெறிநாய்க்கடி நோய் தினம் செப்டம்பர் 28 (லூயி பாஸ்டர் நினைவு நாள்); உலகச் சுற்றுலா தினம் செப்டம்பர் 27 — இடம் மாறியுள்ளன. <mark class=\"key\">(1), (2)</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இந்திய ஆசிரியர் தினம்: செப்டம்பர் 5 (டாக்டர் எஸ். ராதாகிருஷ்ணன்).</li><li>வெறிநாய்க்கடி தடுப்பூசி — லூயி பாஸ்டர் (1885).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -416,7 +706,17 @@
       "Raman effect"
      ],
      "answer": 0,
-     "explanation": "The <mark class=\"key\">Doppler effect</mark> — apparent frequency rises as the source comes nearer and falls as it moves away.<div class=\"pts\"><b>📚 Also know</b><ul><li>Used in radar speed guns, SONAR, and to find that galaxies move away (red shift).</li><li>Zeeman effect — splitting of spectral lines in a magnetic field; Stark — in an electric field.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">Doppler effect</mark> — apparent frequency rises as the source comes nearer and falls as it moves away.<div class=\"pts\"><b>📚 Also know</b><ul><li>Used in radar speed guns, SONAR, and to find that galaxies move away (red shift).</li><li>Zeeman effect — splitting of spectral lines in a magnetic field; Stark — in an electric field.</li></ul></div>",
+     "ta": {
+      "text": "ஓர் ஆம்புலன்ஸ் அருகே வரும்போதும் விலகிச் செல்லும்போதும் அதன் ஒலியின் சுருதி மாறுவது போல் தோன்றுகிறது. இதற்குக் காரணம்",
+      "options": [
+       "டாப்ளர் விளைவு",
+       "ஸ்டார்க் விளைவு",
+       "ஜீமன் விளைவு",
+       "ராமன் விளைவு"
+      ],
+      "explanation": "<mark class=\"key\">டாப்ளர் விளைவு</mark> — மூலம் அருகே வரும்போது தோற்ற அதிர்வெண் கூடுகிறது; விலகும்போது குறைகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ரேடார் வேகத் துப்பாக்கிகள், SONAR ஆகியவற்றிலும், விண்மீன் திரள்கள் விலகிச் செல்வதைக் கண்டறியவும் (செம்பெயர்ச்சி) பயன்படுகிறது.</li><li>ஜீமன் விளைவு — காந்தப்புலத்தில் நிறமாலைக் கோடுகள் பிரிதல்; ஸ்டார்க் — மின்புலத்தில்.</li></ul></div>"
+     }
     }
    ]
   }
