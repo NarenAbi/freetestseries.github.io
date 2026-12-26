@@ -29,7 +29,17 @@
       "₹66,000"
      ],
      "answer": 2,
-     "explanation": "70,000 × 0.96 = 67,200 → × 0.96 = <mark class=\"key\">₹64,512</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Depreciation: value = P(1 − r/100)<sup>n</sup>.</li></ul></div>"
+     "explanation": "70,000 × 0.96 = 67,200 → × 0.96 = <mark class=\"key\">₹64,512</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Depreciation: value = P(1 − r/100)<sup>n</sup>.</li></ul></div>",
+     "ta": {
+      "text": "இரண்டு ஆண்டுகளுக்கு முன் ஒரு மோட்டார் சைக்கிளின் மதிப்பு ₹70,000. அது ஆண்டுக்கு 4% தேய்மானம் அடைகிறது. அதன் தற்போதைய மதிப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "70,000 × 0.96 = 67,200 → × 0.96 = <mark class=\"key\">₹64,512</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தேய்மானம்: மதிப்பு = P(1 − r/100)<sup>n</sup>.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "HCF"
      ],
      "answer": 1,
-     "explanation": "Two different primes are co-prime (HCF 1), so LCM = <mark class=\"key\">product</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Example: 5 and 7 → LCM 35.</li></ul></div>"
+     "explanation": "Two different primes are co-prime (HCF 1), so LCM = <mark class=\"key\">product</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Example: 5 and 7 → LCM 35.</li></ul></div>",
+     "ta": {
+      "text": "அடுத்தடுத்த இரு பகா எண்களின் மீ.சி.ம. அவற்றின் எதற்குச் சமம்?",
+      "options": [
+       "கூடுதல்",
+       "பெருக்கற்பலன்",
+       "வித்தியாசம்",
+       "மீ.பொ.கா."
+      ],
+      "explanation": "இரு வெவ்வேறு பகா எண்கள் சார்பகா எண்கள் (மீ.பொ.கா. 1); எனவே மீ.சி.ம. = <mark class=\"key\">பெருக்கற்பலன்</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எடுத்துக்காட்டு: 5, 7 → மீ.சி.ம. 35.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "1 : 4"
      ],
      "answer": 1,
-     "explanation": "Semicircle = half the circle → πr² : πr²/2 = <mark class=\"key\">2 : 1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Perimeter of a semicircle = πr + 2r.</li></ul></div>"
+     "explanation": "Semicircle = half the circle → πr² : πr²/2 = <mark class=\"key\">2 : 1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Perimeter of a semicircle = πr + 2r.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு வட்டத்தின் பரப்பளவுக்கும் அதன் அரைவட்டத்தின் பரப்பளவுக்கும் உள்ள விகிதம்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அரைவட்டம் = வட்டத்தின் பாதி → πr² : πr²/2 = <mark class=\"key\">2 : 1</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அரைவட்டத்தின் சுற்றளவு = πr + 2r.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "Loss 2%"
      ],
      "answer": 3,
-     "explanation": "Total cost = 4,26,000 + 9,000 + 15,000 = 4,50,000. Loss = 9,000 → 9,000/4,50,000 × 100 = <mark class=\"key\">2% loss</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Overhead expenses are added to the cost price.</li></ul></div>"
+     "explanation": "Total cost = 4,26,000 + 9,000 + 15,000 = 4,50,000. Loss = 9,000 → 9,000/4,50,000 × 100 = <mark class=\"key\">2% loss</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Overhead expenses are added to the cost price.</li></ul></div>",
+     "ta": {
+      "text": "செந்தில் ஒரு காரை ₹4,26,000-க்கு வாங்கி, போக்குவரத்துக்கு ₹9,000-உம் காப்பீட்டுக்கு ₹15,000-உம் செலவழித்து, அதை ₹4,41,000-க்கு விற்றார். அவரது இலாப அல்லது நட்ட சதவீதம் என்ன?",
+      "options": [
+       "இலாபம் 5%",
+       "நட்டம் 5%",
+       "இலாபம் 2%",
+       "நட்டம் 2%"
+      ],
+      "explanation": "மொத்த அடக்கவிலை = 4,26,000 + 9,000 + 15,000 = 4,50,000. நட்டம் = 9,000 → 9,000/4,50,000 × 100 = <mark class=\"key\">2% நட்டம்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கூடுதல் செலவுகள் அடக்கவிலையுடன் சேர்க்கப்படும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "1, 2"
      ],
      "answer": 2,
-     "explanation": "2x − 1 = ±3 → x = 2 or x = −1 → <mark class=\"key\">−1, 2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A square equation usually has two roots — check both signs.</li></ul></div>"
+     "explanation": "2x − 1 = ±3 → x = 2 or x = −1 → <mark class=\"key\">−1, 2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A square equation usually has two roots — check both signs.</li></ul></div>",
+     "ta": {
+      "text": "(2x − 1)² = 9-இன் தீர்வு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "2x − 1 = ±3 → x = 2 அல்லது x = −1 → <mark class=\"key\">−1, 2</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வர்க்கச் சமன்பாட்டுக்குப் பொதுவாக இரண்டு மூலங்கள் உண்டு — இரு குறிகளையும் சரிபார்க்கவும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "25 days"
      ],
      "answer": 1,
-     "explanation": "Together = ab/(a + b) = 20 × 30 / 50 = <mark class=\"key\">12 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Units: work = 60; A 3/day, B 2/day → 5/day → 12 days.</li></ul></div>"
+     "explanation": "Together = ab/(a + b) = 20 × 30 / 50 = <mark class=\"key\">12 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Units: work = 60; A 3/day, B 2/day → 5/day → 12 days.</li></ul></div>",
+     "ta": {
+      "text": "A ஒரு வேலையை 20 நாட்களிலும் B 30 நாட்களிலும் செய்வர். இருவரும் சேர்ந்து எவ்வளவு காலம் எடுப்பர்?",
+      "options": [
+       "15 நாட்கள்",
+       "12 நாட்கள்",
+       "20 நாட்கள்",
+       "25 நாட்கள்"
+      ],
+      "explanation": "சேர்ந்து = ab/(a + b) = 20 × 30 / 50 = <mark class=\"key\">12 நாட்கள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அலகுகள்: வேலை = 60; A நாளுக்கு 3, B நாளுக்கு 2 → நாளுக்கு 5 → 12 நாட்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "8%"
      ],
      "answer": 3,
-     "explanation": "SI = 6,440. Time = 1¾ = 7/4 years. R = 6,440 × 100 / (46,000 × 7/4) = 6,44,000 / 80,500 = <mark class=\"key\">8%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Convert months to years: 9 months = 3/4 year.</li></ul></div>"
+     "explanation": "SI = 6,440. Time = 1¾ = 7/4 years. R = 6,440 × 100 / (46,000 × 7/4) = 6,44,000 / 80,500 = <mark class=\"key\">8%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Convert months to years: 9 months = 3/4 year.</li></ul></div>",
+     "ta": {
+      "text": "₹46,000 தனிவட்டிக்குக் கடனாகக் கொடுக்கப்பட்டது. 1 ஆண்டு 9 மாதங்களின் முடிவில் தொகை ₹52,440 ஆனது. ஆண்டு வட்டி வீதத்தைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "தனிவட்டி = 6,440. காலம் = 1¾ = 7/4 ஆண்டுகள். R = 6,440 × 100 / (46,000 × 7/4) = 6,44,000 / 80,500 = <mark class=\"key\">8%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மாதங்களை ஆண்டுகளாக மாற்றுக: 9 மாதங்கள் = 3/4 ஆண்டு.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "7"
      ],
      "answer": 1,
-     "explanation": "(2,6), (3,5), (4,4), (5,3), (6,2) → <mark class=\"key\">5</mark> outcomes (probability 5/36).<div class=\"pts\"><b>📚 Also know</b><ul><li>Sum 7 has the most outcomes (6).</li></ul></div>"
+     "explanation": "(2,6), (3,5), (4,4), (5,3), (6,2) → <mark class=\"key\">5</mark> outcomes (probability 5/36).<div class=\"pts\"><b>📚 Also know</b><ul><li>Sum 7 has the most outcomes (6).</li></ul></div>",
+     "ta": {
+      "text": "இரண்டு பகடைகள் உருட்டப்படும்போது, முகங்களின் கூடுதல் 8 ஆக வரும் விளைவுகளின் எண்ணிக்கை",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "(2,6), (3,5), (4,4), (5,3), (6,2) → <mark class=\"key\">5</mark> விளைவுகள் (நிகழ்தகவு 5/36).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கூடுதல் 7-க்கே மிக அதிக விளைவுகள் (6).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "(x − 1)"
      ],
      "answer": 0,
-     "explanation": "2x² − 18 = 2(x − 3)(x + 3) and x² − 2x − 3 = (x − 3)(x + 1). Common factor = <mark class=\"key\">(x − 3)</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Factorise each expression fully, then pick the common factors.</li></ul></div>"
+     "explanation": "2x² − 18 = 2(x − 3)(x + 3) and x² − 2x − 3 = (x − 3)(x + 1). Common factor = <mark class=\"key\">(x − 3)</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Factorise each expression fully, then pick the common factors.</li></ul></div>",
+     "ta": {
+      "text": "2x² − 18, x² − 2x − 3 ஆகியவற்றின் மீ.பொ.வ.-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "2x² − 18 = 2(x − 3)(x + 3), x² − 2x − 3 = (x − 3)(x + 1). பொதுக் காரணி = <mark class=\"key\">(x − 3)</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஒவ்வொரு கோவையையும் முழுமையாகக் காரணிப்படுத்தி, பொதுக் காரணிகளைத் தேர்ந்தெடுக்க.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "500"
      ],
      "answer": 2,
-     "explanation": "Literate females = 100 − 35 − 24 − 8 = 33%. Difference = 35% − 33% = 2% of 2,50,000 = <mark class=\"key\">5,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Work with percentages first, convert to numbers only at the end.</li></ul></div>"
+     "explanation": "Literate females = 100 − 35 − 24 − 8 = 33%. Difference = 35% − 33% = 2% of 2,50,000 = <mark class=\"key\">5,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Work with percentages first, convert to numbers only at the end.</li></ul></div>",
+     "ta": {
+      "text": "2,50,000 பேர் கொண்ட ஒரு வட்ட விளக்கப்படம் காட்டுவது: படித்த ஆண்கள் 35%, படிக்காத ஆண்கள் 24%, படிக்காத பெண்கள் 8%, மீதமுள்ளோர் படித்த பெண்கள். படித்த ஆண்களுக்கும் படித்த பெண்களுக்கும் உள்ள எண்ணிக்கை வித்தியாசம் என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "படித்த பெண்கள் = 100 − 35 − 24 − 8 = 33%. வித்தியாசம் = 35% − 33% = 2,50,000-இன் 2% = <mark class=\"key\">5,000</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதலில் சதவீதங்களில் கணக்கிட்டு, கடைசியில் மட்டும் எண்களாக மாற்றுக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -159,7 +259,17 @@
       "12"
      ],
      "answer": 2,
-     "explanation": "Sₙ = n/2 [2 + 4(n − 1)] = n(2n − 1) = 190 → n = 10 (10 × 19 = 190) → <mark class=\"key\">10 terms</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Sₙ = n/2 [2a + (n − 1)d].</li></ul></div>"
+     "explanation": "Sₙ = n/2 [2 + 4(n − 1)] = n(2n − 1) = 190 → n = 10 (10 × 19 = 190) → <mark class=\"key\">10 terms</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Sₙ = n/2 [2a + (n − 1)d].</li></ul></div>",
+     "ta": {
+      "text": "1 + 5 + 9 + … என்ற தொடரில் கூடுதல் 190 ஆக எத்தனை உறுப்புகளை எடுக்க வேண்டும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "Sₙ = n/2 [2 + 4(n − 1)] = n(2n − 1) = 190 → n = 10 (10 × 19 = 190) → <mark class=\"key\">10 உறுப்புகள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>Sₙ = n/2 [2a + (n − 1)d].</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -172,7 +282,17 @@
       "24, 32"
      ],
      "answer": 1,
-     "explanation": "5k + 7k + 8 = 56 → 12k = 48 → k = 4 → <mark class=\"key\">20 and 28</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Each person adds 4 years, so the sum grows by 8.</li></ul></div>"
+     "explanation": "5k + 7k + 8 = 56 → 12k = 48 → k = 4 → <mark class=\"key\">20 and 28</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Each person adds 4 years, so the sum grows by 8.</li></ul></div>",
+     "ta": {
+      "text": "ராகுல், ஹாரூன் ஆகியோரின் வயதுகள் 5 : 7 என்ற விகிதத்தில் உள்ளன. நான்கு ஆண்டுகளுக்குப் பின் அவர்களின் வயதுகளின் கூடுதல் 56 ஆக இருக்கும். அவர்களின் தற்போதைய வயதுகளைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "5k + 7k + 8 = 56 → 12k = 48 → k = 4 → <mark class=\"key\">20 மற்றும் 28</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஒவ்வொருவருக்கும் 4 ஆண்டுகள் கூடுவதால், கூடுதல் 8 கூடும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -185,7 +305,17 @@
       "Unchanged"
      ],
      "answer": 2,
-     "explanation": "100 → 120 → 120 × 0.8 = 96 → <mark class=\"key\">4% less</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Shortcut: +x% then −x% always gives a loss of x²/100 %.</li></ul></div>"
+     "explanation": "100 → 120 → 120 × 0.8 = 96 → <mark class=\"key\">4% less</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Shortcut: +x% then −x% always gives a loss of x²/100 %.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு பொருளின் விலை 20% உயர்த்தப்பட்டுப் பின் 20% குறைக்கப்படுகிறது. இறுதி விலை",
+      "options": [
+       "20% குறைவு",
+       "20% அதிகம்",
+       "4% குறைவு",
+       "மாற்றமில்லை"
+      ],
+      "explanation": "100 → 120 → 120 × 0.8 = 96 → <mark class=\"key\">4% குறைவு</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சுருக்கு வழி: +x%, பின் −x% எப்போதும் x²/100 % இழப்பைத் தரும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -198,7 +328,17 @@
       "40.32%"
      ],
      "answer": 0,
-     "explanation": "Girls = 240 → 240/560 × 100 = 3/7 × 100 = <mark class=\"key\">42.86%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1/7 = 14.29%, so 3/7 = 42.86%.</li></ul></div>"
+     "explanation": "Girls = 240 → 240/560 × 100 = 3/7 × 100 = <mark class=\"key\">42.86%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1/7 = 14.29%, so 3/7 = 42.86%.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு பள்ளியில் 560 மாணவர்கள் உள்ளனர்; அவர்களில் 320 பேர் மாணவர்கள் (ஆண்கள்). மாணவிகளின் சதவீதத்தைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மாணவிகள் = 240 → 240/560 × 100 = 3/7 × 100 = <mark class=\"key\">42.86%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1/7 = 14.29%; எனவே 3/7 = 42.86%.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -211,7 +351,17 @@
       "20"
      ],
      "answer": 0,
-     "explanation": "Total = 5 × 28 = 140; p + r + t = 72 → q + s = 68 → mean = <mark class=\"key\">34</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Mean × count = total — always convert means to totals.</li></ul></div>"
+     "explanation": "Total = 5 × 28 = 140; p + r + t = 72 → q + s = 68 → mean = <mark class=\"key\">34</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Mean × count = total — always convert means to totals.</li></ul></div>",
+     "ta": {
+      "text": "p, q, r, s, t ஆகியவற்றின் சராசரி 28. p, r, t ஆகியவற்றின் சராசரி 24. q, s ஆகியவற்றின் சராசரியைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மொத்தம் = 5 × 28 = 140; p + r + t = 72 → q + s = 68 → சராசரி = <mark class=\"key\">34</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சராசரி × எண்ணிக்கை = மொத்தம் — சராசரிகளை எப்போதும் மொத்தங்களாக மாற்றுக.</li></ul></div>"
+     }
     }
    ]
   },
@@ -229,7 +379,17 @@
       "Redress citizens' grievances"
      ],
      "answer": 3,
-     "explanation": "The Lokpal (at the Centre) and Lokayuktas (in the States) were created to <mark class=\"key\">redress citizens' grievances</mark> against corruption by public servants.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Lokpal and Lokayuktas Act was passed in 2013; Lokpal has a chairperson and up to 8 members, half of them judicial members.</li><li>The idea came from the Ombudsman of Sweden; the First Administrative Reforms Commission (1966) recommended it.</li><li>Maharashtra was the first State to set up a Lokayukta (1971); Tamil Nadu set up its Lokayukta in 2018.</li></ul></div>"
+     "explanation": "The Lokpal (at the Centre) and Lokayuktas (in the States) were created to <mark class=\"key\">redress citizens' grievances</mark> against corruption by public servants.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Lokpal and Lokayuktas Act was passed in 2013; Lokpal has a chairperson and up to 8 members, half of them judicial members.</li><li>The idea came from the Ombudsman of Sweden; the First Administrative Reforms Commission (1966) recommended it.</li><li>Maharashtra was the first State to set up a Lokayukta (1971); Tamil Nadu set up its Lokayukta in 2018.</li></ul></div>",
+     "ta": {
+      "text": "லோக்பால், லோக் ஆயுக்தா அமைக்கப்பட்டதன் நோக்கம்",
+      "options": [
+       "மாநில அரசுகளின் புகார்கள், மேல்முறையீடுகளை ஆராய்தல்",
+       "மத்திய அரசின் கீழுள்ள அனைத்துக் கண்காணிப்புப் பணிகளையும் கண்காணித்தல்",
+       "இணையக் குற்றங்களை எதிர்த்தல்",
+       "குடிமக்களின் குறைகளைத் தீர்த்தல்"
+      ],
+      "explanation": "பொது ஊழியர்களின் ஊழலுக்கு எதிரான <mark class=\"key\">குடிமக்களின் குறைகளைத் தீர்க்க</mark> லோக்பால் (மத்தியில்), லோக் ஆயுக்தாக்கள் (மாநிலங்களில்) உருவாக்கப்பட்டன.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>லோக்பால், லோக் ஆயுக்தா சட்டம் 2013-இல் நிறைவேற்றப்பட்டது; லோக்பாலில் ஒரு தலைவரும் அதிகபட்சம் 8 உறுப்பினர்களும் — அவர்களில் பாதி நீதித்துறை உறுப்பினர்கள்.</li><li>இக்கருத்து சுவீடனின் 'ஆம்பட்ஸ்மேன்' முறையிலிருந்து வந்தது; முதல் நிர்வாகச் சீர்திருத்த ஆணையம் (1966) பரிந்துரைத்தது.</li><li>லோக் ஆயுக்தாவை முதலில் அமைத்த மாநிலம் மகாராஷ்டிரா (1971); தமிழ்நாடு 2018-இல் அமைத்தது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -242,7 +402,17 @@
       "Sarkaria Commission"
      ],
      "answer": 2,
-     "explanation": "The CVC was set up in 1964 on the recommendation of the <mark class=\"key\">Santhanam Committee</mark> on prevention of corruption. It got statutory status by the CVC Act, 2003.<div class=\"pts\"><b>📚 Also know</b><ul><li>CVC is a multi-member body: one Central Vigilance Commissioner and up to two Vigilance Commissioners, for 4 years or till age 65.</li><li>Sarkaria Commission (1983) studied Centre–State relations.</li></ul></div>"
+     "explanation": "The CVC was set up in 1964 on the recommendation of the <mark class=\"key\">Santhanam Committee</mark> on prevention of corruption. It got statutory status by the CVC Act, 2003.<div class=\"pts\"><b>📚 Also know</b><ul><li>CVC is a multi-member body: one Central Vigilance Commissioner and up to two Vigilance Commissioners, for 4 years or till age 65.</li><li>Sarkaria Commission (1983) studied Centre–State relations.</li></ul></div>",
+     "ta": {
+      "text": "மத்தியக் கண்காணிப்பு ஆணையம் (CVC) எந்தக் குழு அல்லது ஆணையத்தின் பரிந்துரையின்பேரில் அமைக்கப்பட்டது?",
+      "options": [
+       "எஸ்.ஆர். தாஸ் ஆணையம்",
+       "நிர்வாகச் சீர்திருத்த ஆணையம்",
+       "சந்தானம் குழு",
+       "சர்க்காரியா ஆணையம்"
+      ],
+      "explanation": "ஊழல் தடுப்பு குறித்த <mark class=\"key\">சந்தானம் குழுவின்</mark> பரிந்துரையின்பேரில் 1964-இல் CVC அமைக்கப்பட்டது. CVC சட்டம், 2003 மூலம் சட்டப்பூர்வ அந்தஸ்து பெற்றது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>CVC ஒரு பல்லுறுப்பினர் அமைப்பு: ஒரு மத்தியக் கண்காணிப்பு ஆணையர், அதிகபட்சம் இரண்டு கண்காணிப்பு ஆணையர்கள்; பதவிக்காலம் 4 ஆண்டுகள் அல்லது 65 வயது வரை.</li><li>சர்க்காரியா ஆணையம் (1983) மத்திய–மாநில உறவுகளை ஆய்வு செய்தது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -255,7 +425,17 @@
       "(ii) and (iv) only"
      ],
      "answer": 1,
-     "explanation": "Rule of law means law is supreme, above everyone and above politics, and every person is <mark class=\"key\">equal before the law</mark> — so (i) and (iii).<div class=\"pts\"><b>📚 Also know</b><ul><li>The idea was given by A.V. Dicey (Britain). In India, Article 14 gives 'equality before law' and 'equal protection of laws'.</li><li>'Equality before law' (British idea) is negative; 'equal protection of laws' (American idea) is positive.</li><li>Rule of law is part of the basic structure of the Constitution.</li></ul></div>"
+     "explanation": "Rule of law means law is supreme, above everyone and above politics, and every person is <mark class=\"key\">equal before the law</mark> — so (i) and (iii).<div class=\"pts\"><b>📚 Also know</b><ul><li>The idea was given by A.V. Dicey (Britain). In India, Article 14 gives 'equality before law' and 'equal protection of laws'.</li><li>'Equality before law' (British idea) is negative; 'equal protection of laws' (American idea) is positive.</li><li>Rule of law is part of the basic structure of the Constitution.</li></ul></div>",
+     "ta": {
+      "text": "'சட்டத்தின் ஆட்சி' என்ற கருத்தைச் சரியாக விளக்கும் கூற்றுகளைத் தேர்ந்தெடுக்க:<br>(i) சட்டத்தின் ஆட்சி என்பது சட்டத்தை அரசியலுக்கு மேல் உயர்த்துவது.<br>(ii) சட்டத்தின் ஆட்சி என்பது வெவ்வேறு பிரிவு மக்களுக்கு அரசு வெவ்வேறு சட்டங்களைக் கொண்டிருக்கலாம் என்பது.<br>(iii) சட்டத்தின் ஆட்சி என்பது சட்டத்தின் முன் அனைவரும் சமம் என்பது.<br>(iv) சட்டத்தின் ஆட்சி அரசின் தெய்வீகத் தோற்றத்தை அடிப்படையாகக் கொண்டது.",
+      "options": [
+       "(i) மற்றும் (ii) மட்டும்",
+       "(i) மற்றும் (iii) மட்டும்",
+       "(ii) மற்றும் (iii) மட்டும்",
+       "(ii) மற்றும் (iv) மட்டும்"
+      ],
+      "explanation": "சட்டத்தின் ஆட்சி என்றால் சட்டமே உயர்ந்தது — அனைவருக்கும் மேலானது, அரசியலுக்கும் மேலானது; ஒவ்வொருவரும் <mark class=\"key\">சட்டத்தின் முன் சமம்</mark> — எனவே (i) மற்றும் (iii).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இக்கருத்தைத் தந்தவர் ஏ.வி. டைசி (பிரிட்டன்). இந்தியாவில் பிரிவு 14 'சட்டத்தின் முன் சமத்துவம்', 'சட்டங்களின் சமப் பாதுகாப்பு' ஆகியவற்றைத் தருகிறது.</li><li>'சட்டத்தின் முன் சமத்துவம்' (பிரிட்டிஷ் கருத்து) எதிர்மறையானது; 'சட்டங்களின் சமப் பாதுகாப்பு' (அமெரிக்கக் கருத்து) நேர்மறையானது.</li><li>சட்டத்தின் ஆட்சி அரசியலமைப்பின் அடிப்படைக் கட்டமைப்பின் ஒரு பகுதி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -268,7 +448,17 @@
       "(2) is incorrect"
      ],
      "answer": 1,
-     "explanation": "Giani Zail Singh's Vice-President was R. Venkataraman, not K.R. Narayanan. So <mark class=\"key\">(4) is incorrect</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>K.R. Narayanan was Vice-President under Shankar Dayal Sharma (1992–97), then President (1997–2002).</li><li>Vice-Presidents who became President: S. Radhakrishnan, Zakir Husain, V.V. Giri, R. Venkataraman, S.D. Sharma, K.R. Narayanan.</li><li>The Vice-President is the ex-officio Chairman of the Rajya Sabha (Article 64).</li></ul></div>"
+     "explanation": "Giani Zail Singh's Vice-President was R. Venkataraman, not K.R. Narayanan. So <mark class=\"key\">(4) is incorrect</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>K.R. Narayanan was Vice-President under Shankar Dayal Sharma (1992–97), then President (1997–2002).</li><li>Vice-Presidents who became President: S. Radhakrishnan, Zakir Husain, V.V. Giri, R. Venkataraman, S.D. Sharma, K.R. Narayanan.</li><li>The Vice-President is the ex-officio Chairman of the Rajya Sabha (Article 64).</li></ul></div>",
+     "ta": {
+      "text": "ஒரே காலத்தில் பதவி வகித்த குடியரசுத் தலைவர் — துணைக் குடியரசுத் தலைவர் இணைகளில் தவறானதைத் தேர்ந்தெடுக்க:<br>(1) கே.ஆர். நாராயணன் — கிருஷன் காந்த்<br>(2) எஸ். இராதாகிருஷ்ணன் — ஜாகிர் உசேன்<br>(3) ஆர். வெங்கட்ராமன் — சங்கர் தயாள் சர்மா<br>(4) கியானி ஜெயில் சிங் — கே.ஆர். நாராயணன்",
+      "options": [
+       "(3) தவறு",
+       "(4) தவறு",
+       "(1) மற்றும் (2) தவறு",
+       "(2) தவறு"
+      ],
+      "explanation": "கியானி ஜெயில் சிங்கின் துணைக் குடியரசுத் தலைவர் ஆர். வெங்கட்ராமன்; கே.ஆர். நாராயணன் அல்ல. எனவே <mark class=\"key\">(4) தவறு</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கே.ஆர். நாராயணன் சங்கர் தயாள் சர்மாவின் கீழ் துணைக் குடியரசுத் தலைவராக (1992–97), பின் குடியரசுத் தலைவராக (1997–2002) இருந்தார்.</li><li>குடியரசுத் தலைவரான துணைக் குடியரசுத் தலைவர்கள்: எஸ். இராதாகிருஷ்ணன், ஜாகிர் உசேன், வி.வி. கிரி, ஆர். வெங்கட்ராமன், எஸ்.டி. சர்மா, கே.ஆர். நாராயணன்.</li><li>துணைக் குடியரசுத் தலைவர் மாநிலங்களவையின் அலுவல்வழித் தலைவர் (பிரிவு 64).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -281,7 +471,17 @@
       "(2) and (4)"
      ],
      "answer": 2,
-     "explanation": "DEO means District Election Officer and ERO means Electoral Registration Officer. So <mark class=\"key\">(3) and (4)</mark> are wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>Election Commission: Article 324 · multi-member since 1993 (CEC + 2 Election Commissioners).</li><li>The Chief Electoral Officer of a State is appointed by the ECI in consultation with the State Government.</li><li>National Voters' Day: 25 January (ECI founded on 25 January 1950).</li></ul></div>"
+     "explanation": "DEO means District Election Officer and ERO means Electoral Registration Officer. So <mark class=\"key\">(3) and (4)</mark> are wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>Election Commission: Article 324 · multi-member since 1993 (CEC + 2 Election Commissioners).</li><li>The Chief Electoral Officer of a State is appointed by the ECI in consultation with the State Government.</li><li>National Voters' Day: 25 January (ECI founded on 25 January 1950).</li></ul></div>",
+     "ta": {
+      "text": "தேர்தல் அமைப்பு தொடர்பாகத் தவறாகப் பொருத்தப்பட்ட இணைகளைக் கண்டறிக:<br>(1) ECI — இந்தியத் தேர்தல் ஆணையம்<br>(2) CEO — தலைமைத் தேர்தல் அலுவலர்<br>(3) DEO — வளர்ச்சித் தேர்தல் அலுவலர்<br>(4) ERO — தேர்தல் பதிவு அலுவலர் (Election Registration Officer)",
+      "options": [
+       "(1) மற்றும் (2)",
+       "(1) மற்றும் (3)",
+       "(3) மற்றும் (4)",
+       "(2) மற்றும் (4)"
+      ],
+      "explanation": "DEO என்பது மாவட்டத் தேர்தல் அலுவலர் (District Election Officer); ERO என்பது வாக்காளர் பதிவு அலுவலர் (Electoral Registration Officer). எனவே <mark class=\"key\">(3) மற்றும் (4)</mark> தவறு.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தேர்தல் ஆணையம்: பிரிவு 324 · 1993 முதல் பல்லுறுப்பினர் அமைப்பு (தலைமைத் தேர்தல் ஆணையர் + 2 தேர்தல் ஆணையர்கள்).</li><li>மாநிலத்தின் தலைமைத் தேர்தல் அலுவலரை மாநில அரசைக் கலந்தாலோசித்துத் தேர்தல் ஆணையம் நியமிக்கிறது.</li><li>தேசிய வாக்காளர் தினம்: ஜனவரி 25 (தேர்தல் ஆணையம் 25 ஜனவரி 1950 அன்று தொடங்கப்பட்டது).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -294,7 +494,17 @@
       "Article 39"
      ],
      "answer": 0,
-     "explanation": "After the 86th Amendment (2002), <mark class=\"key\">Article 45</mark> directs the State to provide early childhood care and education for all children until they complete six years.<div class=\"pts\"><b>📚 Also know</b><ul><li>The same amendment added Article 21A (free and compulsory education for 6–14 years) and Fundamental Duty 51A(k).</li><li>Right to Education Act: 2009, in force from 1 April 2010.</li><li>Article 41: right to work, education and public assistance · Article 42: just and humane conditions of work and maternity relief.</li></ul></div>"
+     "explanation": "After the 86th Amendment (2002), <mark class=\"key\">Article 45</mark> directs the State to provide early childhood care and education for all children until they complete six years.<div class=\"pts\"><b>📚 Also know</b><ul><li>The same amendment added Article 21A (free and compulsory education for 6–14 years) and Fundamental Duty 51A(k).</li><li>Right to Education Act: 2009, in force from 1 April 2010.</li><li>Article 41: right to work, education and public assistance · Article 42: just and humane conditions of work and maternity relief.</li></ul></div>",
+     "ta": {
+      "text": "அரசிடமிருந்து தொடக்கக் குழந்தைப் பருவப் பராமரிப்பு மற்றும் கல்வி பெறும் உரிமை குழந்தைகளுக்கு எந்தப் பிரிவின் கீழ் உள்ளது?",
+      "options": [
+       "சட்டப்பிரிவு 45",
+       "சட்டப்பிரிவு 41",
+       "சட்டப்பிரிவு 42",
+       "சட்டப்பிரிவு 39"
+      ],
+      "explanation": "86-ஆவது திருத்தத்திற்குப் (2002) பின், <mark class=\"key\">சட்டப்பிரிவு 45</mark> அனைத்துக் குழந்தைகளுக்கும் ஆறு வயது நிறைவடையும் வரை தொடக்கக் குழந்தைப் பருவப் பராமரிப்பு மற்றும் கல்வி வழங்க அரசுக்கு வழிகாட்டுகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அதே திருத்தம் பிரிவு 21A-ஐயும் (6–14 வயதுக்கு இலவசக் கட்டாயக் கல்வி) அடிப்படைக் கடமை 51A(k)-ஐயும் சேர்த்தது.</li><li>கல்வி உரிமைச் சட்டம்: 2009, 1 ஏப்ரல் 2010 முதல் நடைமுறை.</li><li>பிரிவு 41: வேலை, கல்வி, பொது உதவிக்கான உரிமை · பிரிவு 42: நியாயமான, மனிதாபிமான வேலை நிலைமைகளும் மகப்பேறு நிவாரணமும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -307,7 +517,17 @@
       "All of the above"
      ],
      "answer": 0,
-     "explanation": "The JVP Committee (1948–49) — Jawaharlal Nehru, Vallabhbhai Patel and Pattabhi Sitaramayya — examined the demand for <mark class=\"key\">linguistic States</mark> and advised against it for the time being.<div class=\"pts\"><b>📚 Also know</b><ul><li>Before it, the Dhar Commission (1948) also rejected the linguistic basis.</li><li>Andhra State was formed in 1953 after Potti Sriramulu's death in a fast.</li><li>The States Reorganisation Commission (Fazl Ali, K.M. Panikkar, H.N. Kunzru) led to the States Reorganisation Act, 1956.</li></ul></div>"
+     "explanation": "The JVP Committee (1948–49) — Jawaharlal Nehru, Vallabhbhai Patel and Pattabhi Sitaramayya — examined the demand for <mark class=\"key\">linguistic States</mark> and advised against it for the time being.<div class=\"pts\"><b>📚 Also know</b><ul><li>Before it, the Dhar Commission (1948) also rejected the linguistic basis.</li><li>Andhra State was formed in 1953 after Potti Sriramulu's death in a fast.</li><li>The States Reorganisation Commission (Fazl Ali, K.M. Panikkar, H.N. Kunzru) led to the States Reorganisation Act, 1956.</li></ul></div>",
+     "ta": {
+      "text": "JVP குழு எதனுடன் தொடர்புடையது?",
+      "options": [
+       "மொழிவாரியாகப் புதிய மாநிலங்களை உருவாக்குதல்",
+       "தேசிய மொழிக் கொள்கையை வரைதல்",
+       "இந்தியாவின் தொழில்மயமாக்கல்",
+       "மேற்கூறிய அனைத்தும்"
+      ],
+      "explanation": "JVP குழு (1948–49) — ஜவஹர்லால் நேரு, வல்லபாய் படேல், பட்டாபி சீதாராமையா — <mark class=\"key\">மொழிவாரி மாநிலக்</mark> கோரிக்கையை ஆய்வு செய்து, அப்போதைக்கு அதற்கு எதிராகப் பரிந்துரைத்தது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அதற்கு முன் தார் ஆணையமும் (1948) மொழிவாரி அடிப்படையை நிராகரித்தது.</li><li>பொட்டி ஸ்ரீராமுலு உண்ணாவிரதத்தில் உயிர் நீத்ததைத் தொடர்ந்து 1953-இல் ஆந்திர மாநிலம் உருவானது.</li><li>மாநில மறுசீரமைப்பு ஆணையம் (ஃபசல் அலி, கே.எம். பணிக்கர், எச்.என். குன்ஸ்ரு) மாநில மறுசீரமைப்புச் சட்டம், 1956-க்கு வழிவகுத்தது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -320,7 +540,17 @@
       "(i), (ii), (iii) and (iv)"
      ],
      "answer": 2,
-     "explanation": "Tamil Nadu abolished its Legislative Council in 1986. Telangana, Bihar and Karnataka have councils — <mark class=\"key\">(i), (iii) and (iv)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Six States have Legislative Councils: Andhra Pradesh, Telangana, Bihar, Karnataka, Maharashtra and Uttar Pradesh.</li><li>Article 169: Parliament can create or abolish a council if the State Assembly passes a resolution by a special majority.</li></ul></div>"
+     "explanation": "Tamil Nadu abolished its Legislative Council in 1986. Telangana, Bihar and Karnataka have councils — <mark class=\"key\">(i), (iii) and (iv)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Six States have Legislative Councils: Andhra Pradesh, Telangana, Bihar, Karnataka, Maharashtra and Uttar Pradesh.</li><li>Article 169: Parliament can create or abolish a council if the State Assembly passes a resolution by a special majority.</li></ul></div>",
+     "ta": {
+      "text": "ஈரவை சட்டமன்றம் கொண்ட மாநிலங்களைக் கண்டறிக:<br>(i) தெலங்கானா (ii) தமிழ்நாடு (iii) பீகார் (iv) கர்நாடகா",
+      "options": [
+       "(i), (ii) மற்றும் (iii) மட்டும்",
+       "(ii), (iii) மற்றும் (iv) மட்டும்",
+       "(i), (iii) மற்றும் (iv) மட்டும்",
+       "(i), (ii), (iii) மற்றும் (iv)"
+      ],
+      "explanation": "தமிழ்நாடு 1986-இல் தனது சட்ட மேலவையைக் கலைத்தது. தெலங்கானா, பீகார், கர்நாடகா ஆகியவற்றில் மேலவை உள்ளது — <mark class=\"key\">(i), (iii) மற்றும் (iv)</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஆறு மாநிலங்களில் சட்ட மேலவை உள்ளது: ஆந்திரப் பிரதேசம், தெலங்கானா, பீகார், கர்நாடகா, மகாராஷ்டிரா, உத்தரப் பிரதேசம்.</li><li>பிரிவு 169: மாநிலச் சட்டமன்றம் சிறப்புப் பெரும்பான்மையுடன் தீர்மானம் நிறைவேற்றினால், நாடாளுமன்றம் மேலவையை உருவாக்கலாம் அல்லது கலைக்கலாம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -333,7 +563,17 @@
       "Canadian Constitution"
      ],
      "answer": 2,
-     "explanation": "Fundamental Rights were borrowed from the <mark class=\"key\">USA</mark> (Bill of Rights), along with judicial review, independence of judiciary and the impeachment of the President.<div class=\"pts\"><b>📚 Also know</b><ul><li>Ireland: Directive Principles · UK: parliamentary system, rule of law, single citizenship · Canada: federation with a strong Centre.</li><li>USSR: Fundamental Duties · Australia: Concurrent List · Germany (Weimar): suspension of rights during emergency.</li></ul></div>"
+     "explanation": "Fundamental Rights were borrowed from the <mark class=\"key\">USA</mark> (Bill of Rights), along with judicial review, independence of judiciary and the impeachment of the President.<div class=\"pts\"><b>📚 Also know</b><ul><li>Ireland: Directive Principles · UK: parliamentary system, rule of law, single citizenship · Canada: federation with a strong Centre.</li><li>USSR: Fundamental Duties · Australia: Concurrent List · Germany (Weimar): suspension of rights during emergency.</li></ul></div>",
+     "ta": {
+      "text": "இந்திய அரசியலமைப்பை உருவாக்கியோர் அடிப்படை உரிமைகள் என்ற கருத்தை எந்நாட்டு அரசியலமைப்பிலிருந்து பெற்றனர்?",
+      "options": [
+       "ஐக்கிய இராச்சியம்",
+       "அயர்லாந்து",
+       "அமெரிக்கா",
+       "கனடா"
+      ],
+      "explanation": "அடிப்படை உரிமைகள் <mark class=\"key\">அமெரிக்காவிடமிருந்து</mark> (உரிமைகள் மசோதா) பெறப்பட்டன; நீதிப் புனராய்வு, நீதித்துறையின் சுதந்திரம், குடியரசுத் தலைவரைப் பதவி நீக்கம் செய்தல் ஆகியவையும் அங்கிருந்தே.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அயர்லாந்து: நெறிமுறையுறுத்தும் கொள்கைகள் · பிரிட்டன்: நாடாளுமன்ற முறை, சட்டத்தின் ஆட்சி, ஒற்றைக் குடியுரிமை · கனடா: வலுவான மத்திய அரசுடன் கூடிய கூட்டாட்சி.</li><li>சோவியத் ஒன்றியம்: அடிப்படைக் கடமைகள் · ஆஸ்திரேலியா: பொதுப் பட்டியல் · ஜெர்மனி (வைமர்): அவசரநிலையின்போது உரிமைகளை நிறுத்தி வைத்தல்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -346,7 +586,17 @@
       "Swaran Singh case"
      ],
      "answer": 1,
-     "explanation": "In the <mark class=\"key\">Kesavananda Bharati case (1973)</mark> the Supreme Court held that the Preamble is part of the Constitution and gave the 'basic structure' doctrine.<div class=\"pts\"><b>📚 Also know</b><ul><li>Berubari case (1960) had said the Preamble is NOT part of the Constitution.</li><li>The Preamble has been amended once — by the 42nd Amendment (1976), adding 'Socialist', 'Secular' and 'Integrity'.</li><li>S.R. Bommai (1994): misuse of Article 356 and secularism as basic structure.</li></ul></div>"
+     "explanation": "In the <mark class=\"key\">Kesavananda Bharati case (1973)</mark> the Supreme Court held that the Preamble is part of the Constitution and gave the 'basic structure' doctrine.<div class=\"pts\"><b>📚 Also know</b><ul><li>Berubari case (1960) had said the Preamble is NOT part of the Constitution.</li><li>The Preamble has been amended once — by the 42nd Amendment (1976), adding 'Socialist', 'Secular' and 'Integrity'.</li><li>S.R. Bommai (1994): misuse of Article 356 and secularism as basic structure.</li></ul></div>",
+     "ta": {
+      "text": "'முகவுரை அரசியலமைப்பின் ஒரு பகுதி' என உச்ச நீதிமன்றம் அறிவித்தது எந்த வழக்கில்?",
+      "options": [
+       "கோலக்நாத் வழக்கு",
+       "கேசவானந்த பாரதி வழக்கு",
+       "எஸ்.ஆர். பொம்மை வழக்கு",
+       "ஸ்வரண் சிங் வழக்கு"
+      ],
+      "explanation": "<mark class=\"key\">கேசவானந்த பாரதி வழக்கில் (1973)</mark> முகவுரை அரசியலமைப்பின் ஒரு பகுதி என உச்ச நீதிமன்றம் கூறி, 'அடிப்படைக் கட்டமைப்பு' கோட்பாட்டைத் தந்தது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பெருபாரி வழக்கு (1960) முகவுரை அரசியலமைப்பின் பகுதி அல்ல என்றது.</li><li>முகவுரை ஒருமுறை திருத்தப்பட்டுள்ளது — 42-ஆவது திருத்தம் (1976): 'சமதர்மம்', 'மதச்சார்பின்மை', 'ஒருமைப்பாடு' சேர்க்கப்பட்டன.</li><li>எஸ்.ஆர். பொம்மை (1994): பிரிவு 356-இன் தவறான பயன்பாடு; மதச்சார்பின்மை அடிப்படைக் கட்டமைப்பின் பகுதி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -359,7 +609,17 @@
       "Administrative Reforms Commission"
      ],
      "answer": 1,
-     "explanation": "Article 280 — <mark class=\"key\">Finance Commission</mark>, set up by the President every five years.<div class=\"pts\"><b>📚 Also know</b><ul><li>Art 324 — Election Commission · NHRC is statutory (1993 Act) · Administrative Reforms Commission is set up by executive order.</li><li>16th Finance Commission chairman: Arvind Panagariya.</li></ul></div>"
+     "explanation": "Article 280 — <mark class=\"key\">Finance Commission</mark>, set up by the President every five years.<div class=\"pts\"><b>📚 Also know</b><ul><li>Art 324 — Election Commission · NHRC is statutory (1993 Act) · Administrative Reforms Commission is set up by executive order.</li><li>16th Finance Commission chairman: Arvind Panagariya.</li></ul></div>",
+     "ta": {
+      "text": "இந்திய அரசியலமைப்பின் சட்டப்பிரிவு 280 எதற்கு வழிவகுக்கிறது?",
+      "options": [
+       "இந்தியத் தேர்தல் ஆணையம்",
+       "நிதி ஆணையம்",
+       "தேசிய மனித உரிமைகள் ஆணையம்",
+       "நிர்வாகச் சீர்திருத்த ஆணையம்"
+      ],
+      "explanation": "சட்டப்பிரிவு 280 — ஐந்தாண்டுகளுக்கு ஒருமுறை குடியரசுத் தலைவரால் அமைக்கப்படும் <mark class=\"key\">நிதி ஆணையம்</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பிரிவு 324 — தேர்தல் ஆணையம் · NHRC சட்டப்பூர்வ அமைப்பு (1993 சட்டம்) · நிர்வாகச் சீர்திருத்த ஆணையம் நிர்வாக ஆணையால் அமைக்கப்படுகிறது.</li><li>16-ஆவது நிதி ஆணையத் தலைவர்: அரவிந்த் பனகாரியா.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -372,7 +632,17 @@
       "(a)3 (b)4 (c)1 (d)2"
      ],
      "answer": 2,
-     "explanation": "Order: Rajendra Prasad, Radhakrishnan, Zakir Husain (3rd), V.V. Giri (4th), Fakhruddin Ali Ahmed (5th), Neelam Sanjiva Reddy (6th).<br>Answer: <mark class=\"key\">(a)3 (b)1 (c)4 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Neelam Sanjiva Reddy was elected unopposed · Zakir Husain was the first President to die in office.</li></ul></div>"
+     "explanation": "Order: Rajendra Prasad, Radhakrishnan, Zakir Husain (3rd), V.V. Giri (4th), Fakhruddin Ali Ahmed (5th), Neelam Sanjiva Reddy (6th).<br>Answer: <mark class=\"key\">(a)3 (b)1 (c)4 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Neelam Sanjiva Reddy was elected unopposed · Zakir Husain was the first President to die in office.</li></ul></div>",
+     "ta": {
+      "text": "குடியரசுத் தலைவர்களை அவர்களின் வரிசை எண்ணுடன் பொருத்துக:<br>(a) பக்ருதீன் அலி அகமது (b) வி.வி. கிரி (c) ஜாகிர் உசேன் (d) நீலம் சஞ்சீவ ரெட்டி<br>1. நான்காவது 2. ஆறாவது 3. ஐந்தாவது 4. மூன்றாவது",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "வரிசை: ராஜேந்திர பிரசாத், இராதாகிருஷ்ணன், ஜாகிர் உசேன் (3-ஆவது), வி.வி. கிரி (4-ஆவது), பக்ருதீன் அலி அகமது (5-ஆவது), நீலம் சஞ்சீவ ரெட்டி (6-ஆவது).<br>விடை: <mark class=\"key\">(a)3 (b)1 (c)4 (d)2</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நீலம் சஞ்சீவ ரெட்டி போட்டியின்றித் தேர்ந்தெடுக்கப்பட்டார் · பதவியில் இருக்கும்போதே மறைந்த முதல் குடியரசுத் தலைவர் ஜாகிர் உசேன்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -385,7 +655,17 @@
       "42nd Amendment Act"
      ],
      "answer": 2,
-     "explanation": "The <mark class=\"key\">97th Amendment (2011)</mark> added the right to form cooperatives to Article 19(1)(c), Article 43B (DPSP) and Part IX-B.<div class=\"pts\"><b>📚 Also know</b><ul><li>86th Amendment — Right to Education (Art 21A) · 44th — Right to property removed from FRs.</li><li>Ministry of Cooperation was created in 2021.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">97th Amendment (2011)</mark> added the right to form cooperatives to Article 19(1)(c), Article 43B (DPSP) and Part IX-B.<div class=\"pts\"><b>📚 Also know</b><ul><li>86th Amendment — Right to Education (Art 21A) · 44th — Right to property removed from FRs.</li><li>Ministry of Cooperation was created in 2021.</li></ul></div>",
+     "ta": {
+      "text": "கூட்டுறவுச் சங்கங்கள் எந்தத் திருத்தச் சட்டத்தின் மூலம் அரசியலமைப்பு அந்தஸ்து (பகுதி IX-B) பெற்றன?",
+      "options": [
+       "44-ஆவது திருத்தச் சட்டம்",
+       "86-ஆவது திருத்தச் சட்டம்",
+       "97-ஆவது திருத்தச் சட்டம்",
+       "42-ஆவது திருத்தச் சட்டம்"
+      ],
+      "explanation": "<mark class=\"key\">97-ஆவது திருத்தம் (2011)</mark> கூட்டுறவுச் சங்கங்களை அமைக்கும் உரிமையைப் பிரிவு 19(1)(c)-இலும், பிரிவு 43B-ஐயும் (நெறிமுறைக் கொள்கை), பகுதி IX-B-ஐயும் சேர்த்தது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>86-ஆவது திருத்தம் — கல்வி உரிமை (பிரிவு 21A) · 44-ஆவது — சொத்துரிமை அடிப்படை உரிமைகளிலிருந்து நீக்கம்.</li><li>கூட்டுறவு அமைச்சகம் 2021-இல் உருவாக்கப்பட்டது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -398,7 +678,17 @@
       "Article 22(1)"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">Article 21A</mark> (86th Amendment, 2002) — free and compulsory education for children aged 6 to 14. The RTE Act came into force on 1 April 2010.<div class=\"pts\"><b>📚 Also know</b><ul><li>25% seats for weaker sections in private schools (Section 12).</li><li>Art 45 now covers early childhood care up to 6 years.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Article 21A</mark> (86th Amendment, 2002) — free and compulsory education for children aged 6 to 14. The RTE Act came into force on 1 April 2010.<div class=\"pts\"><b>📚 Also know</b><ul><li>25% seats for weaker sections in private schools (Section 12).</li><li>Art 45 now covers early childhood care up to 6 years.</li></ul></div>",
+     "ta": {
+      "text": "கல்வி உரிமை எந்தச் சட்டப்பிரிவின் கீழ் உறுதி செய்யப்பட்டுள்ளது?",
+      "options": [
+       "சட்டப்பிரிவு 21",
+       "சட்டப்பிரிவு 21A",
+       "சட்டப்பிரிவு 22",
+       "சட்டப்பிரிவு 22(1)"
+      ],
+      "explanation": "<mark class=\"key\">சட்டப்பிரிவு 21A</mark> (86-ஆவது திருத்தம், 2002) — 6 முதல் 14 வயது வரையிலான குழந்தைகளுக்கு இலவசக் கட்டாயக் கல்வி. கல்வி உரிமைச் சட்டம் 1 ஏப்ரல் 2010 முதல் நடைமுறைக்கு வந்தது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனியார் பள்ளிகளில் நலிந்த பிரிவினருக்கு 25% இடங்கள் (பிரிவு 12).</li><li>பிரிவு 45 தற்போது 6 வயது வரையிலான தொடக்கக் குழந்தைப் பருவப் பராமரிப்பைக் குறிக்கிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -411,7 +701,17 @@
       "All are federal"
      ],
      "answer": 1,
-     "explanation": "A federation needs a RIGID constitution; a flexible one is a unitary feature. <mark class=\"key\">Only (i)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Other unitary features: single citizenship, integrated judiciary, all-India services, emergency provisions, appointed Governor.</li><li>K.C. Wheare called India 'quasi-federal'.</li></ul></div>"
+     "explanation": "A federation needs a RIGID constitution; a flexible one is a unitary feature. <mark class=\"key\">Only (i)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Other unitary features: single citizenship, integrated judiciary, all-India services, emergency provisions, appointed Governor.</li><li>K.C. Wheare called India 'quasi-federal'.</li></ul></div>",
+     "ta": {
+      "text": "அரசியலமைப்பின் கூட்டாட்சி அல்லாத பண்பைக் கண்டறிக:<br>(i) நெகிழும் அரசியலமைப்பு (ii) சுதந்திரமான நீதித்துறை (iii) ஈரவைச் சட்டமன்றம் (iv) அரசியலமைப்பின் மேலாண்மை",
+      "options": [
+       "(i) மற்றும் (iv)",
+       "(i) மட்டும்",
+       "(iv) மட்டும்",
+       "அனைத்தும் கூட்டாட்சிப் பண்புகள்"
+      ],
+      "explanation": "கூட்டாட்சிக்கு நெகிழாத (rigid) அரசியலமைப்பு தேவை; நெகிழும் அரசியலமைப்பு ஒற்றையாட்சிப் பண்பு. <mark class=\"key\">(i) மட்டும்</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பிற ஒற்றையாட்சிப் பண்புகள்: ஒற்றைக் குடியுரிமை, ஒருங்கிணைந்த நீதித்துறை, அகில இந்தியப் பணிகள், அவசரநிலை விதிகள், நியமிக்கப்படும் ஆளுநர்.</li><li>கே.சி. வேர் இந்தியாவை 'அரைக் கூட்டாட்சி' (quasi-federal) என்றார்.</li></ul></div>"
+     }
     }
    ]
   }

@@ -29,7 +29,17 @@
       "₹54,150"
      ],
      "answer": 3,
-     "explanation": "60,000 × 0.95 = 57,000 → × 0.95 = <mark class=\"key\">₹54,150</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Two years of r% depreciation: multiply by (1 − r/100) twice.</li></ul></div>"
+     "explanation": "60,000 × 0.95 = 57,000 → × 0.95 = <mark class=\"key\">₹54,150</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Two years of r% depreciation: multiply by (1 − r/100) twice.</li></ul></div>",
+     "ta": {
+      "text": "2 ஆண்டுகளுக்கு முன் ஒரு மோட்டார் சைக்கிளின் மதிப்பு ₹60,000. அது ஆண்டுக்கு 5% தேய்மானம் அடைகிறது. அதன் தற்போதைய மதிப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "60,000 × 0.95 = 57,000 → × 0.95 = <mark class=\"key\">₹54,150</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இரண்டு ஆண்டுகள் r% தேய்மானம்: (1 − r/100)-ஆல் இருமுறை பெருக்குக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "₹1,537.50"
      ],
      "answer": 2,
-     "explanation": "A gets 3/5 of 95% = 57% of the profit. 57% = 855 → 1% = 15 → total = <mark class=\"key\">₹1,500</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Take the charity out first, then split the remainder in the ratio.</li></ul></div>"
+     "explanation": "A gets 3/5 of 95% = 57% of the profit. 57% = 855 → 1% = 15 → total = <mark class=\"key\">₹1,500</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Take the charity out first, then split the remainder in the ratio.</li></ul></div>",
+     "ta": {
+      "text": "A, B ஆகியோர் ஒரு தொழிலில் 3 : 2 என்ற விகிதத்தில் முதலீடு செய்கின்றனர். மொத்த இலாபத்தில் 5% அறக்கொடைக்குச் சென்று, A-இன் பங்கு ₹855 எனில், மொத்த இலாபம்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "A-க்கு 95%-இல் 3/5 = இலாபத்தில் 57%. 57% = 855 → 1% = 15 → மொத்தம் = <mark class=\"key\">₹1,500</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதலில் அறக்கொடையைக் கழித்து, மீதியை விகிதத்தில் பிரிக்க.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "120"
      ],
      "answer": 2,
-     "explanation": "80% of x = 80 → x = <mark class=\"key\">100</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>After a decrease of r%, the value is (100 − r)% of the original.</li></ul></div>"
+     "explanation": "80% of x = 80 → x = <mark class=\"key\">100</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>After a decrease of r%, the value is (100 − r)% of the original.</li></ul></div>",
+     "ta": {
+      "text": "ஓர் எண்ணை 20% குறைத்தால் 80 கிடைக்கிறது. அந்த எண்ணைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "x-இன் 80% = 80 → x = <mark class=\"key\">100</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>r% குறைந்த பின் மதிப்பு, தொடக்க மதிப்பின் (100 − r)% ஆகும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "10"
      ],
      "answer": 2,
-     "explanation": "Five values in order — the middle one is 4a = 8 → a = <mark class=\"key\">2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Median of n (odd) values = the ((n + 1)/2)th value.</li></ul></div>"
+     "explanation": "Five values in order — the middle one is 4a = 8 → a = <mark class=\"key\">2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Median of n (odd) values = the ((n + 1)/2)th value.</li></ul></div>",
+     "ta": {
+      "text": "a, 2a, 4a, 6a, 9a (a &gt; 0) ஆகியவற்றின் இடைநிலை அளவு 8 எனில், a-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஏறுவரிசையில் ஐந்து மதிப்புகள் — நடுவிலுள்ளது 4a = 8 → a = <mark class=\"key\">2</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>n (ஒற்றை) மதிப்புகளின் இடைநிலை = ((n + 1)/2)-ஆவது மதிப்பு.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "32"
      ],
      "answer": 3,
-     "explanation": "Arrange: 24, 29, 30, 34, 35, 38. Even count → average of 3rd and 4th = (30 + 34)/2 = <mark class=\"key\">32</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Always sort the data before finding the median.</li></ul></div>"
+     "explanation": "Arrange: 24, 29, 30, 34, 35, 38. Even count → average of 3rd and 4th = (30 + 34)/2 = <mark class=\"key\">32</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Always sort the data before finding the median.</li></ul></div>",
+     "ta": {
+      "text": "24, 29, 34, 38, 35, 30 ஆகியவற்றின் இடைநிலை அளவு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "வரிசைப்படுத்த: 24, 29, 30, 34, 35, 38. இரட்டை எண்ணிக்கை → 3-ஆவது, 4-ஆவது மதிப்புகளின் சராசரி = (30 + 34)/2 = <mark class=\"key\">32</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இடைநிலை காணும் முன் எப்போதும் தரவுகளை வரிசைப்படுத்துக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "1, 1, 1, 2, 5"
      ],
      "answer": 1,
-     "explanation": "1, 3, 3, 3, 5 → mean 15/5 = 3, median 3, mode 3 → <mark class=\"key\">1, 3, 3, 3, 5</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A symmetric distribution has mean = median = mode.</li></ul></div>"
+     "explanation": "1, 3, 3, 3, 5 → mean 15/5 = 3, median 3, mode 3 → <mark class=\"key\">1, 3, 3, 3, 5</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A symmetric distribution has mean = median = mode.</li></ul></div>",
+     "ta": {
+      "text": "எந்த எண் தொகுப்பிற்குக் கூட்டுச் சராசரி, இடைநிலை, முகடு மூன்றும் சமம்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "1, 3, 3, 3, 5 → சராசரி 15/5 = 3, இடைநிலை 3, முகடு 3 → <mark class=\"key\">1, 3, 3, 3, 5</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சமச்சீர்ப் பரவலில் சராசரி = இடைநிலை = முகடு.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "14520"
      ],
      "answer": 2,
-     "explanation": "Σn = 15 × 16/2 = 120; Σn³ = (Σn)² = 14400. Difference = 14400 − 120 = <mark class=\"key\">14280</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Sum of cubes = (sum of numbers)².</li></ul></div>"
+     "explanation": "Σn = 15 × 16/2 = 120; Σn³ = (Σn)² = 14400. Difference = 14400 − 120 = <mark class=\"key\">14280</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Sum of cubes = (sum of numbers)².</li></ul></div>",
+     "ta": {
+      "text": "(1³ + 2³ + 3³ + … + 15³) − (1 + 2 + 3 + … + 15)-இன் மதிப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "Σn = 15 × 16/2 = 120; Σn³ = (Σn)² = 14400. வித்தியாசம் = 14400 − 120 = <mark class=\"key\">14280</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கனங்களின் கூடுதல் = (எண்களின் கூடுதல்)².</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "10, 15"
      ],
      "answer": 0,
-     "explanation": "Numbers = 5a, 5b with a, b co-prime: 25ab = 300 → ab = 12 → (3, 4) → <mark class=\"key\">15 and 20</mark> (both two-digit).<div class=\"pts\"><b>📚 Also know</b><ul><li>(1, 12) gives 5 and 60 — 5 is not two-digit.</li></ul></div>"
+     "explanation": "Numbers = 5a, 5b with a, b co-prime: 25ab = 300 → ab = 12 → (3, 4) → <mark class=\"key\">15 and 20</mark> (both two-digit).<div class=\"pts\"><b>📚 Also know</b><ul><li>(1, 12) gives 5 and 60 — 5 is not two-digit.</li></ul></div>",
+     "ta": {
+      "text": "இரு ஈரிலக்க எண்களின் பெருக்கற்பலன் 300, அவற்றின் மீ.பொ.கா. 5. அவ்வெண்கள்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "எண்கள் = 5a, 5b (a, b சார்பகா): 25ab = 300 → ab = 12 → (3, 4) → <mark class=\"key\">15 மற்றும் 20</mark> (இரண்டும் ஈரிலக்கம்).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>(1, 12) தருவது 5, 60 — 5 ஈரிலக்க எண் அல்ல.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "6"
      ],
      "answer": 1,
-     "explanation": "Multiples of 15 between 40 and 100: 45, 60, 75, 90 (= 15 × 3, 4, 5, 6). Co-prime pairs of (3, 4, 5, 6): (3,4), (3,5), (4,5), (5,6) → <mark class=\"key\">4</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>(3,6) and (4,6) share a factor, so their HCF is more than 15.</li></ul></div>"
+     "explanation": "Multiples of 15 between 40 and 100: 45, 60, 75, 90 (= 15 × 3, 4, 5, 6). Co-prime pairs of (3, 4, 5, 6): (3,4), (3,5), (4,5), (5,6) → <mark class=\"key\">4</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>(3,6) and (4,6) share a factor, so their HCF is more than 15.</li></ul></div>",
+     "ta": {
+      "text": "40-க்கும் 100-க்கும் இடையே மீ.பொ.கா. 15 கொண்ட எண் இணைகள் எத்தனை?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "40-க்கும் 100-க்கும் இடையிலான 15-இன் மடங்குகள்: 45, 60, 75, 90 (= 15 × 3, 4, 5, 6). (3, 4, 5, 6)-இன் சார்பகா இணைகள்: (3,4), (3,5), (4,5), (5,6) → <mark class=\"key\">4</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>(3,6), (4,6) பொதுக் காரணியைக் கொண்டுள்ளதால் அவற்றின் மீ.பொ.கா. 15-ஐவிட அதிகம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "53.8"
      ],
      "answer": 1,
-     "explanation": "a³ − b³ = (a − b)(a² + ab + b²) → result = a − b = 8.94 − 3.56 = <mark class=\"key\">5.38</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Spot the identity — no need to multiply.</li></ul></div>"
+     "explanation": "a³ − b³ = (a − b)(a² + ab + b²) → result = a − b = 8.94 − 3.56 = <mark class=\"key\">5.38</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Spot the identity — no need to multiply.</li></ul></div>",
+     "ta": {
+      "text": "(8.94³ − 3.56³) ÷ (8.94² + 8.94 × 3.56 + 3.56²)-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "a³ − b³ = (a − b)(a² + ab + b²) → விடை = a − b = 8.94 − 3.56 = <mark class=\"key\">5.38</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முற்றொருமையைக் கண்டறிக — பெருக்க வேண்டிய அவசியமில்லை.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -159,7 +259,17 @@
       "Number"
      ],
      "answer": 2,
-     "explanation": "That count is the <mark class=\"key\">frequency</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>The value with the highest frequency is the mode.</li></ul></div>"
+     "explanation": "That count is the <mark class=\"key\">frequency</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>The value with the highest frequency is the mode.</li></ul></div>",
+     "ta": {
+      "text": "கொடுக்கப்பட்ட தரவில் ஒரு மதிப்பு எத்தனை முறை வருகிறது என்பது அதன் ______ எனப்படும்.",
+      "options": [
+       "நேர்க்கோட்டுக் குறி (Tally mark)",
+       "தரவு",
+       "நிகழ்வெண்",
+       "எண்"
+      ],
+      "explanation": "அந்த எண்ணிக்கையே <mark class=\"key\">நிகழ்வெண்</mark> (frequency).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மிக அதிக நிகழ்வெண் கொண்ட மதிப்பு முகடு.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -172,7 +282,17 @@
       "42"
      ],
      "answer": 1,
-     "explanation": "12 parts = 108 → 1 part = 9 → larger = 7 × 9 = <mark class=\"key\">63</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Smaller = 45; check 45 + 63 = 108 ✓</li></ul></div>"
+     "explanation": "12 parts = 108 → 1 part = 9 → larger = 7 × 9 = <mark class=\"key\">63</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Smaller = 45; check 45 + 63 = 108 ✓</li></ul></div>",
+     "ta": {
+      "text": "இரு எண்கள் 5 : 7 என்ற விகிதத்தில் உள்ளன; அவற்றின் கூடுதல் 108. பெரிய எண்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "12 பங்குகள் = 108 → 1 பங்கு = 9 → பெரிய எண் = 7 × 9 = <mark class=\"key\">63</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சிறிய எண் = 45; சரிபார்ப்பு 45 + 63 = 108 ✓</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -185,7 +305,17 @@
       "z = 4x"
      ],
      "answer": 0,
-     "explanation": "xy/100 = 50 → xy = 5000; zy/100 = 25 → zy = 2500. Dividing: x/z = 2 → <mark class=\"key\">x = 2z</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Write each percentage as an equation, then divide to cancel the common term.</li></ul></div>"
+     "explanation": "xy/100 = 50 → xy = 5000; zy/100 = 25 → zy = 2500. Dividing: x/z = 2 → <mark class=\"key\">x = 2z</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Write each percentage as an equation, then divide to cancel the common term.</li></ul></div>",
+     "ta": {
+      "text": "x-இன் y% என்பது 50, y-இன் z% என்பது 25 எனில், x-க்கும் z-க்கும் உள்ள தொடர்பு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "xy/100 = 50 → xy = 5000; zy/100 = 25 → zy = 2500. வகுக்க: x/z = 2 → <mark class=\"key\">x = 2z</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஒவ்வொரு சதவீதத்தையும் சமன்பாடாக எழுதி, பொது உறுப்பை நீக்க வகுக்கவும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -198,7 +328,17 @@
       "4 years"
      ],
      "answer": 0,
-     "explanation": "Amount = 34,347 → 34,347/30,000 = 1.1449 = (1.07)² → <mark class=\"key\">2 years</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares to remember: 1.05² = 1.1025, 1.07² = 1.1449, 1.1² = 1.21.</li></ul></div>"
+     "explanation": "Amount = 34,347 → 34,347/30,000 = 1.1449 = (1.07)² → <mark class=\"key\">2 years</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares to remember: 1.05² = 1.1025, 1.07² = 1.1449, 1.1² = 1.21.</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு 7% வீதத்தில் ₹30,000-க்கான கூட்டுவட்டி ₹4,347. காலம்",
+      "options": [
+       "2 ஆண்டுகள்",
+       "2½ ஆண்டுகள்",
+       "3 ஆண்டுகள்",
+       "4 ஆண்டுகள்"
+      ],
+      "explanation": "தொகை = 34,347 → 34,347/30,000 = 1.1449 = (1.07)² → <mark class=\"key\">2 ஆண்டுகள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நினைவில் கொள்ள வேண்டிய வர்க்கங்கள்: 1.05² = 1.1025, 1.07² = 1.1449, 1.1² = 1.21.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -211,7 +351,17 @@
       "36"
      ],
      "answer": 0,
-     "explanation": "874 − 598 = 276; 598 = 2 × 276 + 46; 276 = 6 × 46 → HCF = <mark class=\"key\">46</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Euclid's method: divide the larger by the smaller and repeat with the remainder.</li></ul></div>"
+     "explanation": "874 − 598 = 276; 598 = 2 × 276 + 46; 276 = 6 × 46 → HCF = <mark class=\"key\">46</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Euclid's method: divide the larger by the smaller and repeat with the remainder.</li></ul></div>",
+     "ta": {
+      "text": "598, 874 ஆகியவற்றின் மீ.பொ.கா.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "874 − 598 = 276; 598 = 2 × 276 + 46; 276 = 6 × 46 → மீ.பொ.கா. = <mark class=\"key\">46</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>யூக்ளிட் முறை: பெரிய எண்ணைச் சிறிய எண்ணால் வகுத்து, மீதியுடன் தொடர்க.</li></ul></div>"
+     }
     }
    ]
   },
@@ -229,7 +379,17 @@
       "11 January 2012"
      ],
      "answer": 3,
-     "explanation": "The CMCHIS was launched on <mark class=\"key\">11 January 2012</mark>; it gives cashless treatment up to ₹5 lakh per family per year in empanelled hospitals.<div class=\"pts\"><b>📚 Also know</b><ul><li>It replaced the Kalaignar Insurance Scheme (2009) · now linked with PM-JAY.</li><li>Makkalai Thedi Maruthuvam (2021) brings health care to people's doorsteps.</li></ul></div>"
+     "explanation": "The CMCHIS was launched on <mark class=\"key\">11 January 2012</mark>; it gives cashless treatment up to ₹5 lakh per family per year in empanelled hospitals.<div class=\"pts\"><b>📚 Also know</b><ul><li>It replaced the Kalaignar Insurance Scheme (2009) · now linked with PM-JAY.</li><li>Makkalai Thedi Maruthuvam (2021) brings health care to people's doorsteps.</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாடு முதலமைச்சரின் விரிவான மருத்துவக் காப்பீட்டுத் திட்டம் எப்போது தொடங்கப்பட்டது?",
+      "options": [
+       "9 ஜனவரி 2009",
+       "10 ஜனவரி 2009",
+       "9 டிசம்பர் 2012",
+       "11 ஜனவரி 2012"
+      ],
+      "explanation": "CMCHIS <mark class=\"key\">11 ஜனவரி 2012</mark> அன்று தொடங்கப்பட்டது; பட்டியலிடப்பட்ட மருத்துவமனைகளில் குடும்பத்திற்கு ஆண்டுக்கு ₹5 லட்சம் வரை பணமில்லாச் சிகிச்சை அளிக்கிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இது கலைஞர் காப்பீட்டுத் திட்டத்திற்குப் (2009) பதிலாக வந்தது · தற்போது PM-JAY-உடன் இணைக்கப்பட்டுள்ளது.</li><li>மக்களைத் தேடி மருத்துவம் (2021) மக்களின் வீட்டு வாசலுக்கே மருத்துவச் சேவையைக் கொண்டு செல்கிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -242,7 +402,17 @@
       "(i) and (iv) only"
      ],
      "answer": 1,
-     "explanation": "India is a MIXED economy (not purely capitalist) and still faces unemployment. <mark class=\"key\">(ii) and (iii)</mark> are true.<div class=\"pts\"><b>📚 Also know</b><ul><li>About 45% of India's workers are in agriculture, but it gives only about 18% of GDP.</li><li>India held the G20 presidency in 2023 (New Delhi summit; African Union joined).</li></ul></div>"
+     "explanation": "India is a MIXED economy (not purely capitalist) and still faces unemployment. <mark class=\"key\">(ii) and (iii)</mark> are true.<div class=\"pts\"><b>📚 Also know</b><ul><li>About 45% of India's workers are in agriculture, but it gives only about 18% of GDP.</li><li>India held the G20 presidency in 2023 (New Delhi summit; African Union joined).</li></ul></div>",
+     "ta": {
+      "text": "இந்தியப் பொருளாதாரம் பற்றிய கூற்றுகளில் சரியானவை எவை?<br>(i) இது ஒரு முழுமையான முதலாளித்துவப் பொருளாதாரம்.<br>(ii) அதிக மக்கள் ஈடுபட்டுள்ள தொழில் வேளாண்மை.<br>(iii) இந்தியா G20-இன் உறுப்பு நாடு.<br>(iv) இது போதுமான வேலைவாய்ப்பை உருவாக்குகிறது.",
+      "options": [
+       "(i) மற்றும் (ii) மட்டும்",
+       "(ii) மற்றும் (iii) மட்டும்",
+       "(iii) மற்றும் (iv) மட்டும்",
+       "(i) மற்றும் (iv) மட்டும்"
+      ],
+      "explanation": "இந்தியா ஒரு கலப்புப் பொருளாதாரம் (முழுமையான முதலாளித்துவம் அல்ல); இன்னும் வேலையின்மையை எதிர்கொள்கிறது. <mark class=\"key\">(ii) மற்றும் (iii)</mark> சரி.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இந்தியத் தொழிலாளர்களில் ஏறக்குறைய 45% வேளாண்மையில் உள்ளனர்; ஆனால் அது GDP-இல் ஏறக்குறைய 18% மட்டுமே தருகிறது.</li><li>இந்தியா 2023-இல் G20 தலைமைப் பொறுப்பை வகித்தது (புது டெல்லி உச்சிமாநாடு; ஆப்பிரிக்க ஒன்றியம் இணைந்தது).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -255,7 +425,17 @@
       "[A] is true but [R] is false"
      ],
      "answer": 3,
-     "explanation": "NITI Aayog replaced the Planning Commission on 1 January 2015, and it DOES act as a knowledge hub and monitors programmes. <mark class=\"key\">[A] true, [R] false</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Chairman: the Prime Minister · Governing Council: all CMs and LGs.</li><li>It follows cooperative federalism and a 'bottom-up' approach.</li></ul></div>"
+     "explanation": "NITI Aayog replaced the Planning Commission on 1 January 2015, and it DOES act as a knowledge hub and monitors programmes. <mark class=\"key\">[A] true, [R] false</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Chairman: the Prime Minister · Governing Council: all CMs and LGs.</li><li>It follows cooperative federalism and a 'bottom-up' approach.</li></ul></div>",
+     "ta": {
+      "text": "கூற்று [A]: திட்டக் குழுவுக்குப் பதிலாக நிதி ஆயோக் அமைக்கப்பட்டுள்ளது.<br>காரணம் [R]: நிதி ஆயோக் அறிவு மையமாகச் செயல்படுவதில்லை; அரசின் கொள்கைகளின் செயலாக்கத்தையும் கண்காணிப்பதில்லை.",
+      "options": [
+       "[A] தவறு, ஆனால் [R] சரி",
+       "[A], [R] இரண்டும் சரி",
+       "[A], [R] இரண்டும் சரி; [R] என்பது [A]-க்குச் சரியான விளக்கம்",
+       "[A] சரி, ஆனால் [R] தவறு"
+      ],
+      "explanation": "நிதி ஆயோக் 1 ஜனவரி 2015 அன்று திட்டக் குழுவுக்குப் பதிலாக அமைக்கப்பட்டது; அது அறிவு மையமாகச் செயல்பட்டுத் திட்டங்களைக் கண்காணிக்கவும் செய்கிறது. <mark class=\"key\">[A] சரி, [R] தவறு</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தலைவர்: பிரதமர் · ஆட்சிமன்றக் குழு: அனைத்து முதலமைச்சர்களும் துணைநிலை ஆளுநர்களும்.</li><li>இது கூட்டுறவுக் கூட்டாட்சியையும் 'கீழிருந்து மேல்' அணுகுமுறையையும் பின்பற்றுகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -268,7 +448,17 @@
       "1 July 2018"
      ],
      "answer": 0,
-     "explanation": "GST came into force on <mark class=\"key\">1 July 2017</mark> (101st Constitutional Amendment, 2016).<div class=\"pts\"><b>📚 Also know</b><ul><li>GST Council: Article 279A, chaired by the Union Finance Minister.</li><li>Slabs (from September 2025): mainly 5% and 18%, with 40% for luxury/sin goods.</li></ul></div>"
+     "explanation": "GST came into force on <mark class=\"key\">1 July 2017</mark> (101st Constitutional Amendment, 2016).<div class=\"pts\"><b>📚 Also know</b><ul><li>GST Council: Article 279A, chaired by the Union Finance Minister.</li><li>Slabs (from September 2025): mainly 5% and 18%, with 40% for luxury/sin goods.</li></ul></div>",
+     "ta": {
+      "text": "இந்தியாவில் GST எப்போது நடைமுறைக்கு வந்தது?",
+      "options": [
+       "1 ஜூலை 2017",
+       "10 ஜூலை 2017",
+       "29 ஜூலை 2017",
+       "1 ஜூலை 2018"
+      ],
+      "explanation": "GST <mark class=\"key\">1 ஜூலை 2017</mark> அன்று நடைமுறைக்கு வந்தது (101-ஆவது அரசியலமைப்புத் திருத்தம், 2016).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>GST மன்றம்: பிரிவு 279A, மத்திய நிதியமைச்சர் தலைமையில்.</li><li>வரி அடுக்குகள் (செப்டம்பர் 2025 முதல்): முக்கியமாக 5%, 18%; ஆடம்பர/தீங்குப் பொருட்களுக்கு 40%.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -281,7 +471,17 @@
       "1 and 4 only"
      ],
      "answer": 2,
-     "explanation": "HYV seeds were mainly for cereals — wheat, rice, maize, jowar and bajra — so <mark class=\"key\">1 and 2</mark>. Pulses and oilseeds were left behind.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Green Revolution began in 1966–67, mainly in Punjab, Haryana and western UP.</li><li>Norman Borlaug — father of the world Green Revolution (Nobel Peace Prize 1970).</li></ul></div>"
+     "explanation": "HYV seeds were mainly for cereals — wheat, rice, maize, jowar and bajra — so <mark class=\"key\">1 and 2</mark>. Pulses and oilseeds were left behind.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Green Revolution began in 1966–67, mainly in Punjab, Haryana and western UP.</li><li>Norman Borlaug — father of the world Green Revolution (Nobel Peace Prize 1970).</li></ul></div>",
+     "ta": {
+      "text": "பசுமைப் புரட்சி முக்கியமாக எவற்றின் அதிக மகசூல் தரும் வகைகளுக்கு மட்டுமே வரையறுக்கப்பட்டிருந்தது?<br>1. நெல், கோதுமை<br>2. மக்காச்சோளம், சோளம்<br>3. பருப்பு வகைகள், கரும்பு<br>4. எண்ணெய் வித்துகள், கரும்பு",
+      "options": [
+       "1 மற்றும் 3 மட்டும்",
+       "2 மற்றும் 3 மட்டும்",
+       "1 மற்றும் 2 மட்டும்",
+       "1 மற்றும் 4 மட்டும்"
+      ],
+      "explanation": "அதிக மகசூல் விதைகள் முக்கியமாகத் தானியங்களுக்கு — கோதுமை, நெல், மக்காச்சோளம், சோளம், கம்பு — எனவே <mark class=\"key\">1 மற்றும் 2</mark>. பருப்பு வகைகளும் எண்ணெய் வித்துகளும் பின்தங்கின.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பசுமைப் புரட்சி 1966–67-இல் முக்கியமாகப் பஞ்சாப், ஹரியானா, மேற்கு உத்தரப் பிரதேசத்தில் தொடங்கியது.</li><li>நார்மன் போர்லாக் — உலகப் பசுமைப் புரட்சியின் தந்தை (அமைதிக்கான நோபல் பரிசு 1970).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -294,7 +494,17 @@
       "12 April 2005"
      ],
      "answer": 3,
-     "explanation": "NRHM was launched on <mark class=\"key\">12 April 2005</mark>; it brought ASHA workers to every village.<div class=\"pts\"><b>📚 Also know</b><ul><li>In 2013 it became part of the National Health Mission along with the National Urban Health Mission.</li><li>Janani Suraksha Yojana (2005) promotes institutional deliveries.</li></ul></div>"
+     "explanation": "NRHM was launched on <mark class=\"key\">12 April 2005</mark>; it brought ASHA workers to every village.<div class=\"pts\"><b>📚 Also know</b><ul><li>In 2013 it became part of the National Health Mission along with the National Urban Health Mission.</li><li>Janani Suraksha Yojana (2005) promotes institutional deliveries.</li></ul></div>",
+     "ta": {
+      "text": "தேசிய ஊரகச் சுகாதார இயக்கம் (NRHM) தொடங்கப்பட்ட நாள்",
+      "options": [
+       "10 மே 2010",
+       "15 மே 2015",
+       "10 ஏப்ரல் 2020",
+       "12 ஏப்ரல் 2005"
+      ],
+      "explanation": "NRHM <mark class=\"key\">12 ஏப்ரல் 2005</mark> அன்று தொடங்கப்பட்டது; ஒவ்வொரு கிராமத்திற்கும் ASHA பணியாளர்களைக் கொண்டு வந்தது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>2013-இல் தேசிய நகர்ப்புறச் சுகாதார இயக்கத்துடன் சேர்ந்து தேசிய சுகாதார இயக்கத்தின் பகுதியானது.</li><li>ஜனனி சுரக்ஷா யோஜனா (2005) மருத்துவமனைப் பிரசவங்களை ஊக்குவிக்கிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -307,7 +517,17 @@
       "Amma Clinic"
      ],
      "answer": 1,
-     "explanation": "The <mark class=\"key\">Arokkiyam</mark> scheme promoted Siddha, Ayurveda and Homoeopathy remedies (like Kabasura Kudineer) to boost immunity.<div class=\"pts\"><b>📚 Also know</b><ul><li>Kabasura Kudineer is a Siddha herbal decoction.</li><li>Tamil Nadu has a separate Directorate of Indian Medicine and Homoeopathy.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">Arokkiyam</mark> scheme promoted Siddha, Ayurveda and Homoeopathy remedies (like Kabasura Kudineer) to boost immunity.<div class=\"pts\"><b>📚 Also know</b><ul><li>Kabasura Kudineer is a Siddha herbal decoction.</li><li>Tamil Nadu has a separate Directorate of Indian Medicine and Homoeopathy.</li></ul></div>",
+     "ta": {
+      "text": "கோவிட்-19-ஐத் தடுக்கவும் கட்டுப்படுத்தவும் இந்திய மருத்துவம் மற்றும் ஹோமியோபதியைப் பயன்படுத்தித் தமிழ்நாட்டில் செயல்படுத்தப்பட்ட சுகாதாரத் திட்டம் எது?",
+      "options": [
+       "மாநிலச் சுகாதார இயக்கம்",
+       "ஆரோக்கியம்",
+       "நாவல் கொரோனா வைரஸ் திட்டம்",
+       "அம்மா கிளினிக்"
+      ],
+      "explanation": "<mark class=\"key\">ஆரோக்கியம்</mark> திட்டம் நோய் எதிர்ப்புச் சக்தியை அதிகரிக்கச் சித்தா, ஆயுர்வேதம், ஹோமியோபதி மருந்துகளை (கபசுரக் குடிநீர் போன்றவை) ஊக்குவித்தது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கபசுரக் குடிநீர் ஒரு சித்த மூலிகைக் கஷாயம்.</li><li>தமிழ்நாட்டில் இந்திய மருத்துவம் மற்றும் ஹோமியோபதிக்குத் தனி இயக்குநரகம் உள்ளது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -320,7 +540,17 @@
       "Tamil Nadu Industrial Investment Corporation Ltd."
      ],
      "answer": 3,
-     "explanation": "<mark class=\"key\">TIIC</mark> (1949) is a State Government body that gives loans to industries; the others are central PSUs.<div class=\"pts\"><b>📚 Also know</b><ul><li>NLC India — Neyveli (lignite, power) · Salem Steel Plant — part of SAIL (stainless steel).</li><li>Other TN State bodies: SIPCOT, TIDCO, TANSIDCO.</li></ul></div>"
+     "explanation": "<mark class=\"key\">TIIC</mark> (1949) is a State Government body that gives loans to industries; the others are central PSUs.<div class=\"pts\"><b>📚 Also know</b><ul><li>NLC India — Neyveli (lignite, power) · Salem Steel Plant — part of SAIL (stainless steel).</li><li>Other TN State bodies: SIPCOT, TIDCO, TANSIDCO.</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாட்டில் உள்ள பின்வரும் தொழில்களில் மத்திய அரசு நிறுவனம் அல்லாதது எது?",
+      "options": [
+       "BHEL, திருச்சிராப்பள்ளி",
+       "நெய்வேலி பழுப்பு நிலக்கரி நிறுவனம்",
+       "சேலம் உருக்காலை",
+       "தமிழ்நாடு தொழில் முதலீட்டுக் கழகம்"
+      ],
+      "explanation": "<mark class=\"key\">TIIC</mark> (1949) தொழில்களுக்குக் கடன் வழங்கும் மாநில அரசு அமைப்பு; மற்றவை மத்தியப் பொதுத்துறை நிறுவனங்கள்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>NLC இந்தியா — நெய்வேலி (பழுப்பு நிலக்கரி, மின்சாரம்) · சேலம் உருக்காலை — SAIL-இன் ஒரு பகுதி (துருப்பிடிக்காத எஃகு).</li><li>பிற தமிழ்நாட்டு மாநில அமைப்புகள்: SIPCOT, TIDCO, TANSIDCO.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -333,7 +563,17 @@
       "6 September 1952"
      ],
      "answer": 2,
-     "explanation": "The NDC was set up on <mark class=\"key\">6 August 1952</mark> to involve the States in planning; the PM chairs it and all CMs are members.<div class=\"pts\"><b>📚 Also know</b><ul><li>It approved Five-Year Plans · it is not constitutional or statutory.</li><li>Planning Commission: 15 March 1950.</li></ul></div>"
+     "explanation": "The NDC was set up on <mark class=\"key\">6 August 1952</mark> to involve the States in planning; the PM chairs it and all CMs are members.<div class=\"pts\"><b>📚 Also know</b><ul><li>It approved Five-Year Plans · it is not constitutional or statutory.</li><li>Planning Commission: 15 March 1950.</li></ul></div>",
+     "ta": {
+      "text": "தேசிய வளர்ச்சிக் குழு தோற்றுவிக்கப்பட்ட நாள்",
+      "options": [
+       "5 ஜூன் 1952",
+       "5 ஜூலை 1952",
+       "6 ஆகஸ்ட் 1952",
+       "6 செப்டம்பர் 1952"
+      ],
+      "explanation": "திட்டமிடலில் மாநிலங்களை ஈடுபடுத்த <mark class=\"key\">6 ஆகஸ்ட் 1952</mark> அன்று தேசிய வளர்ச்சிக் குழு அமைக்கப்பட்டது; பிரதமர் தலைவர், அனைத்து முதலமைச்சர்களும் உறுப்பினர்கள்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இது ஐந்தாண்டுத் திட்டங்களுக்கு ஒப்புதல் அளித்தது · இது அரசியலமைப்பு அமைப்போ சட்டப்பூர்வ அமைப்போ அல்ல.</li><li>திட்டக் குழு: 15 மார்ச் 1950.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -346,7 +586,17 @@
       "20-point model"
      ],
      "answer": 1,
-     "explanation": "The Second Plan (1956–61) followed the <mark class=\"key\">Mahalanobis model</mark>, stressing heavy industries.<div class=\"pts\"><b>📚 Also know</b><ul><li>First Plan (1951–56) followed the Harrod–Domar model and stressed agriculture.</li><li>Steel plants of the 2nd Plan: Bhilai (USSR), Rourkela (Germany), Durgapur (UK).</li></ul></div>"
+     "explanation": "The Second Plan (1956–61) followed the <mark class=\"key\">Mahalanobis model</mark>, stressing heavy industries.<div class=\"pts\"><b>📚 Also know</b><ul><li>First Plan (1951–56) followed the Harrod–Domar model and stressed agriculture.</li><li>Steel plants of the 2nd Plan: Bhilai (USSR), Rourkela (Germany), Durgapur (UK).</li></ul></div>",
+     "ta": {
+      "text": "இரண்டாம் ஐந்தாண்டுத் திட்டம் எந்த மாதிரியை அடிப்படையாகக் கொண்டது?",
+      "options": [
+       "இந்திரா காந்தி மாதிரி",
+       "மகலனோபிஸ் மாதிரி",
+       "ஹாரட்–டோமர் மாதிரி",
+       "20 அம்ச மாதிரி"
+      ],
+      "explanation": "இரண்டாம் திட்டம் (1956–61) கனரகத் தொழில்களுக்கு முக்கியத்துவம் அளித்த <mark class=\"key\">மகலனோபிஸ் மாதிரியைப்</mark> பின்பற்றியது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதல் திட்டம் (1951–56) ஹாரட்–டோமர் மாதிரியைப் பின்பற்றி வேளாண்மைக்கு முக்கியத்துவம் அளித்தது.</li><li>2-ஆம் திட்ட உருக்காலைகள்: பிலாய் (சோவியத் ஒன்றியம்), ரூர்கேலா (ஜெர்மனி), துர்காபூர் (பிரிட்டன்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -359,7 +609,17 @@
       "(i), (ii), (iii) and (iv)"
      ],
      "answer": 2,
-     "explanation": "Agri-Export Zones for cut flowers are at Hosur, Ooty (Nilgiris) and Nilakottai (Dindigul) — <mark class=\"key\">(i), (ii) and (iii)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>APEDA promotes agricultural exports; AEZs were started in 2001.</li><li>Hosur is a leading rose and cut-flower centre.</li></ul></div>"
+     "explanation": "Agri-Export Zones for cut flowers are at Hosur, Ooty (Nilgiris) and Nilakottai (Dindigul) — <mark class=\"key\">(i), (ii) and (iii)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>APEDA promotes agricultural exports; AEZs were started in 2001.</li><li>Hosur is a leading rose and cut-flower centre.</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாட்டில் வேளாண் ஏற்றுமதி மண்டலங்கள் அமைந்துள்ள இடங்கள்<br>(i) ஓசூர் (ii) ஊட்டி (iii) நிலக்கோட்டை (iv) மதுரை",
+      "options": [
+       "(ii) மற்றும் (iv)",
+       "(i) மற்றும் (ii)",
+       "(i), (ii) மற்றும் (iii)",
+       "(i), (ii), (iii) மற்றும் (iv)"
+      ],
+      "explanation": "கொய்மலர்களுக்கான வேளாண் ஏற்றுமதி மண்டலங்கள் ஓசூர், ஊட்டி (நீலகிரி), நிலக்கோட்டை (திண்டுக்கல்) ஆகிய இடங்களில் உள்ளன — <mark class=\"key\">(i), (ii) மற்றும் (iii)</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>APEDA வேளாண் ஏற்றுமதியை ஊக்குவிக்கிறது; வேளாண் ஏற்றுமதி மண்டலங்கள் 2001-இல் தொடங்கப்பட்டன.</li><li>ஓசூர் ரோஜா, கொய்மலர் உற்பத்தியில் முன்னணி மையம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -372,7 +632,17 @@
       "Supply theory"
      ],
      "answer": 2,
-     "explanation": "The <mark class=\"key\">Malthusian theory</mark> (Thomas Malthus, 1798) said population grows geometrically (1, 2, 4, 8…) and food arithmetically (1, 2, 3, 4…), causing misery unless checked.<div class=\"pts\"><b>📚 Also know</b><ul><li>Malthus suggested preventive checks (late marriage) and positive checks (famine, disease).</li><li>Theory of demographic transition explains population change in stages.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">Malthusian theory</mark> (Thomas Malthus, 1798) said population grows geometrically (1, 2, 4, 8…) and food arithmetically (1, 2, 3, 4…), causing misery unless checked.<div class=\"pts\"><b>📚 Also know</b><ul><li>Malthus suggested preventive checks (late marriage) and positive checks (famine, disease).</li><li>Theory of demographic transition explains population change in stages.</li></ul></div>",
+     "ta": {
+      "text": "மக்கள்தொகை பெருக்குத் தொடர் வீதத்திலும் உணவு உற்பத்தி கூட்டுத் தொடர் வீதத்திலும் பெருகுகின்றன என்று கூறும் கோட்பாடு எது?",
+      "options": [
+       "உகந்த மக்கள்தொகைக் கோட்பாடு",
+       "கார்ல் மார்க்ஸ் கோட்பாடு",
+       "மால்தூசியன் கோட்பாடு",
+       "அளிப்புக் கோட்பாடு"
+      ],
+      "explanation": "<mark class=\"key\">மால்தூசியன் கோட்பாடு</mark> (தாமஸ் மால்தஸ், 1798): மக்கள்தொகை பெருக்கு வீதத்திலும் (1, 2, 4, 8…) உணவு கூட்டு வீதத்திலும் (1, 2, 3, 4…) பெருகுவதால், கட்டுப்படுத்தாவிடில் துன்பம் ஏற்படும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மால்தஸ் தடுப்புத் தடைகளையும் (தாமதத் திருமணம்) இயற்கைத் தடைகளையும் (பஞ்சம், நோய்) கூறினார்.</li><li>மக்கள்தொகை மாற்றக் கோட்பாடு மக்கள்தொகை மாற்றத்தைப் படிநிலைகளாக விளக்குகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -385,7 +655,17 @@
       "2018–19"
      ],
      "answer": 2,
-     "explanation": "From <mark class=\"key\">2017–18</mark> the Railway Budget became part of the Union Budget, ending a 92-year practice (separate since 1924, Acworth Committee).<div class=\"pts\"><b>📚 Also know</b><ul><li>The same year the budget date moved to 1 February.</li><li>Union Budget = Annual Financial Statement (Article 112).</li></ul></div>"
+     "explanation": "From <mark class=\"key\">2017–18</mark> the Railway Budget became part of the Union Budget, ending a 92-year practice (separate since 1924, Acworth Committee).<div class=\"pts\"><b>📚 Also know</b><ul><li>The same year the budget date moved to 1 February.</li><li>Union Budget = Annual Financial Statement (Article 112).</li></ul></div>",
+     "ta": {
+      "text": "இரயில்வே வரவு-செலவுத் திட்டம் எந்த நிதியாண்டு முதல் மத்திய வரவு-செலவுத் திட்டத்துடன் இணைக்கப்பட்டது?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "<mark class=\"key\">2017–18</mark> முதல் இரயில்வே வரவு-செலவுத் திட்டம் மத்திய வரவு-செலவுத் திட்டத்தின் பகுதியானது; 92 ஆண்டுக்கால நடைமுறை முடிவுக்கு வந்தது (1924 முதல் தனியாக, ஆக்வொர்த் குழு).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அதே ஆண்டு வரவு-செலவுத் திட்டத் தேதி பிப்ரவரி 1-க்கு மாற்றப்பட்டது.</li><li>மத்திய வரவு-செலவுத் திட்டம் = ஆண்டு நிதி அறிக்கை (பிரிவு 112).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -398,7 +678,17 @@
       "(a)1 (b)3 (c)4 (d)2"
      ],
      "answer": 1,
-     "explanation": "Rangarajan — 12th · Kelkar — 13th · Y.V. Reddy — 14th · N.K. Singh — 15th.<br>Answer: <mark class=\"key\">(a)4 (b)3 (c)2 (d)1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>The 14th FC raised the States' share of central taxes to 42%; the 15th set it at 41%.</li></ul></div>"
+     "explanation": "Rangarajan — 12th · Kelkar — 13th · Y.V. Reddy — 14th · N.K. Singh — 15th.<br>Answer: <mark class=\"key\">(a)4 (b)3 (c)2 (d)1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>The 14th FC raised the States' share of central taxes to 42%; the 15th set it at 41%.</li></ul></div>",
+     "ta": {
+      "text": "நிதி ஆணையத் தலைவர்களைப் பொருத்துக:<br>(a) சி. ரங்கராஜன் (b) என்.கே. சிங் (c) டாக்டர் ஒய்.வி. ரெட்டி (d) டாக்டர் விஜய் எல். கேல்கர்<br>1. 13-ஆவது நிதி ஆணையம் 2. 14-ஆவது நிதி ஆணையம் 3. 15-ஆவது நிதி ஆணையம் 4. 12-ஆவது நிதி ஆணையம்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ரங்கராஜன் — 12-ஆவது · கேல்கர் — 13-ஆவது · ஒய்.வி. ரெட்டி — 14-ஆவது · என்.கே. சிங் — 15-ஆவது.<br>விடை: <mark class=\"key\">(a)4 (b)3 (c)2 (d)1</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>14-ஆவது நிதி ஆணையம் மத்திய வரிகளில் மாநிலங்களின் பங்கை 42% ஆக உயர்த்தியது; 15-ஆவது அதை 41% ஆக நிர்ணயித்தது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -411,7 +701,17 @@
       "964"
      ],
      "answer": 2,
-     "explanation": "India's sex ratio in Census 2011 was <mark class=\"key\">940</mark> females per 1000 males (provisional figure; final 943).<div class=\"pts\"><b>📚 Also know</b><ul><li>Highest: Kerala (1084) · lowest: Haryana (879).</li><li>Tamil Nadu: 996.</li></ul></div>"
+     "explanation": "India's sex ratio in Census 2011 was <mark class=\"key\">940</mark> females per 1000 males (provisional figure; final 943).<div class=\"pts\"><b>📚 Also know</b><ul><li>Highest: Kerala (1084) · lowest: Haryana (879).</li><li>Tamil Nadu: 996.</li></ul></div>",
+     "ta": {
+      "text": "2011 மக்கள்தொகைக் கணக்கெடுப்பின்படி இந்தியாவின் பாலின விகிதம்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "2011 கணக்கெடுப்பில் இந்தியாவின் பாலின விகிதம் 1000 ஆண்களுக்கு <mark class=\"key\">940</mark> பெண்கள் (தற்காலிக எண்ணிக்கை; இறுதி 943).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அதிகம்: கேரளா (1084) · குறைவு: ஹரியானா (879).</li><li>தமிழ்நாடு: 996.</li></ul></div>"
+     }
     }
    ]
   }
