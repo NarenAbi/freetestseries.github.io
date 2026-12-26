@@ -29,7 +29,17 @@
       "₹500"
      ],
      "answer": 3,
-     "explanation": "CP = SP × 100/(100 + gain%) = ₹575 × 100/115 = <mark class=\"key\">₹500</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li></ul></div>"
+     "explanation": "CP = SP × 100/(100 + gain%) = ₹575 × 100/115 = <mark class=\"key\">₹500</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li></ul></div>",
+     "ta": {
+      "text": "ஒரு கடிகாரத்தை ₹575-க்கு விற்பதால் ஒரு கடைக்காரர் 15% இலாபம் பெறுகிறார். அடக்கவிலை என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அ.வி. = வி.வி. × 100/(100 + இலாப%) = ₹575 × 100/115 = <mark class=\"key\">₹500</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இலாப%, நட்ட% எப்போதும் அடக்கவிலையின் மீது; தள்ளுபடி எப்போதும் குறித்த விலையின் மீது.</li><li>அடுத்தடுத்த a%, b% மாற்றங்கள் → நிகர மாற்றம் = a + b + ab/100 (குறைவுக்கு − பயன்படுத்துக).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "10080"
      ],
      "answer": 3,
-     "explanation": "LCM(9, 15, 21) = 315; next multiple of 315 after 10000 = <mark class=\"key\">10080</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF always divides the LCM; two consecutive numbers always have HCF 1.</li><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li></ul></div>"
+     "explanation": "LCM(9, 15, 21) = 315; next multiple of 315 after 10000 = <mark class=\"key\">10080</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF always divides the LCM; two consecutive numbers always have HCF 1.</li><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li></ul></div>",
+     "ta": {
+      "text": "9, 15, 21 ஆகியவற்றால் மீதியின்றி வகுபடும் மிகச்சிறிய ஐந்து இலக்க எண்ணைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மீ.சி.ம.(9, 15, 21) = 315; 10000-க்குப் பின் வரும் 315-இன் மடங்கு = <mark class=\"key\">10080</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மீ.பொ.கா. எப்போதும் மீ.சி.ம.-ஐ வகுக்கும்; அடுத்தடுத்த இரு எண்களின் மீ.பொ.கா. எப்போதும் 1.</li><li>இரு எண்களின் பெருக்கற்பலன் = மீ.பொ.கா. × மீ.சி.ம. (இரண்டு எண்களுக்கு மட்டும்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "12 years"
      ],
      "answer": 3,
-     "explanation": "Let the ages be 4k and 5k: (4k + 6)/(5k + 6) = 6/7 → 7(4k + 6) = 6(5k + 6) → k = 3.<br>Arun = 4 × 3 = <mark class=\"key\">12 years</mark><br><span class=\"tip\">💡 Tip: Check — 12 and 15 now; after 6 years 18 and 21, which is 6 : 7 ✓</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li><li>If a : b = c : d, then ad = bc (product of extremes = product of means).</li></ul></div>"
+     "explanation": "Let the ages be 4k and 5k: (4k + 6)/(5k + 6) = 6/7 → 7(4k + 6) = 6(5k + 6) → k = 3.<br>Arun = 4 × 3 = <mark class=\"key\">12 years</mark><br><span class=\"tip\">💡 Tip: Check — 12 and 15 now; after 6 years 18 and 21, which is 6 : 7 ✓</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li><li>If a : b = c : d, then ad = bc (product of extremes = product of means).</li></ul></div>",
+     "ta": {
+      "text": "அருண், பாலா ஆகியோரின் தற்போதைய வயதுகள் 4 : 5 என்ற விகிதத்தில் உள்ளன. 6 ஆண்டுகளுக்குப் பின் விகிதம் 6 : 7 ஆக இருக்கும். அருணின் தற்போதைய வயது என்ன?",
+      "options": [
+       "10 ஆண்டுகள்",
+       "18 ஆண்டுகள்",
+       "15 ஆண்டுகள்",
+       "12 ஆண்டுகள்"
+      ],
+      "explanation": "வயதுகள் 4k, 5k என்க: (4k + 6)/(5k + 6) = 6/7 → 7(4k + 6) = 6(5k + 6) → k = 3.<br>அருண் = 4 × 3 = <mark class=\"key\">12 ஆண்டுகள்</mark><br><span class=\"tip\">💡 குறிப்பு: சரிபார்ப்பு — இப்போது 12, 15; 6 ஆண்டுகளுக்குப் பின் 18, 21; இது 6 : 7 ✓</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>a, b-இன் இடை விகிதசமம் = √(ab) · a, b, c-க்கு நான்காம் விகிதசமம் = bc/a.</li><li>a : b = c : d எனில், ad = bc (கடைசி உறுப்புகளின் பெருக்கற்பலன் = நடு உறுப்புகளின் பெருக்கற்பலன்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "28"
      ],
      "answer": 1,
-     "explanation": "5 + 10 + 12 = <mark class=\"key\">27</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares to remember: 11² = 121, 12² = 144, 13² = 169, 14² = 196, 15² = 225.</li><li>√(a + b) is NOT √a + √b.</li></ul></div>"
+     "explanation": "5 + 10 + 12 = <mark class=\"key\">27</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares to remember: 11² = 121, 12² = 144, 13² = 169, 14² = 196, 15² = 225.</li><li>√(a + b) is NOT √a + √b.</li></ul></div>",
+     "ta": {
+      "text": "√25 + √100 + √144-இன் மதிப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "5 + 10 + 12 = <mark class=\"key\">27</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நினைவில் கொள்ள வேண்டிய வர்க்கங்கள்: 11² = 121, 12² = 144, 13² = 169, 14² = 196, 15² = 225.</li><li>√(a + b) என்பது √a + √b அல்ல.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "a decrease of 2¼%"
      ],
      "answer": 3,
-     "explanation": "Net = 15 − 15 − (15 × 15)/100 = −2¼ → a <mark class=\"key\">decrease of 2¼%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li></ul></div>"
+     "explanation": "Net = 15 − 15 − (15 × 15)/100 = −2¼ → a <mark class=\"key\">decrease of 2¼%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li></ul></div>",
+     "ta": {
+      "text": "ஓர் எண் முதலில் 15% அதிகரிக்கப்பட்டுப் பின் 15% குறைக்கப்படுகிறது. நிகர மாற்றம்",
+      "options": [
+       "2¼% அதிகரிப்பு",
+       "1½% குறைவு",
+       "மாற்றம் இல்லை",
+       "2¼% குறைவு"
+      ],
+      "explanation": "நிகரம் = 15 − 15 − (15 × 15)/100 = −2¼ → <mark class=\"key\">2¼% குறைவு</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>y-இன் x% = x-இன் y% (எ.கா. 50-இன் 8% = 8-இன் 50% = 4).</li><li>விலை r% உயர்ந்தால் → செலவு மாறாமல் இருக்கப் பயன்பாட்டை r/(100 + r) × 100% குறைக்கவும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "12"
      ],
      "answer": 1,
-     "explanation": "Other = HCF × LCM ÷ given number = 8 × 96 ÷ 24 = <mark class=\"key\">32</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li></ul></div>"
+     "explanation": "Other = HCF × LCM ÷ given number = 8 × 96 ÷ 24 = <mark class=\"key\">32</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li></ul></div>",
+     "ta": {
+      "text": "இரு எண்களின் மீ.பொ.கா. 8, மீ.சி.ம. 96. ஓர் எண் 24 எனில், மற்றொன்றைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மற்றொன்று = மீ.பொ.கா. × மீ.சி.ம. ÷ கொடுக்கப்பட்ட எண் = 8 × 96 ÷ 24 = <mark class=\"key\">32</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பின்னங்களின் மீ.பொ.கா. = தொகுதிகளின் மீ.பொ.கா. ÷ பகுதிகளின் மீ.சி.ம.; பின்னங்களின் மீ.சி.ம. = தொகுதிகளின் மீ.சி.ம. ÷ பகுதிகளின் மீ.பொ.கா.</li><li>இரு எண்களின் பெருக்கற்பலன் = மீ.பொ.கா. × மீ.சி.ம. (இரண்டு எண்களுக்கு மட்டும்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "₹12,000"
      ],
      "answer": 0,
-     "explanation": "P = 100 × SI/(RT) = 100 × 1,800/(10 × 3) = <mark class=\"key\">₹6,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li><li>SI = PRT/100 · Amount = P + SI.</li></ul></div>"
+     "explanation": "P = 100 × SI/(RT) = 100 × 1,800/(10 × 3) = <mark class=\"key\">₹6,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li><li>SI = PRT/100 · Amount = P + SI.</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு 10% வீதத்தில் 3 ஆண்டுகளில் ₹1,800 தனிவட்டி தரும் அசல் எது?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "P = 100 × தனிவட்டி/(RT) = 100 × 1,800/(10 × 3) = <mark class=\"key\">₹6,000</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனிவட்டியில் T ஆண்டுகளில் ஒரு தொகை n மடங்கானால் → R = 100(n − 1)/T.</li><li>தனிவட்டி = PRT/100 · தொகை = P + தனிவட்டி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "26"
      ],
      "answer": 2,
-     "explanation": "n = (last − first)/d + 1 = (132 − 17)/5 + 1 = <mark class=\"key\">24</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1 + 2 + … + n = n(n + 1)/2 · sum of first n odd numbers = n².</li><li>nth term of an AP = a + (n − 1)d · sum = n/2 [2a + (n − 1)d] = n/2 (first + last).</li></ul></div>"
+     "explanation": "n = (last − first)/d + 1 = (132 − 17)/5 + 1 = <mark class=\"key\">24</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1 + 2 + … + n = n(n + 1)/2 · sum of first n odd numbers = n².</li><li>nth term of an AP = a + (n − 1)d · sum = n/2 [2a + (n − 1)d] = n/2 (first + last).</li></ul></div>",
+     "ta": {
+      "text": "17, 22, 27, …, 132 என்ற கூட்டுத்தொடரில் எத்தனை உறுப்புகள் உள்ளன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "n = (கடைசி − முதல்)/d + 1 = (132 − 17)/5 + 1 = <mark class=\"key\">24</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1 + 2 + … + n = n(n + 1)/2 · முதல் n ஒற்றை எண்களின் கூடுதல் = n².</li><li>கூட்டுத்தொடரின் n-ஆவது உறுப்பு = a + (n − 1)d · கூடுதல் = n/2 [2a + (n − 1)d] = n/2 (முதல் + கடைசி).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "30 cm³"
      ],
      "answer": 0,
-     "explanation": "6a² = 54 → a² = 9 → a = 3 cm → volume = 3³ = <mark class=\"key\">27 cm³</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1 m³ = 1000 litres · 1 litre = 1000 cm³.</li><li>Cylinder: V = πr²h, CSA = 2πrh · cone: V = ⅓πr²h, CSA = πrl.</li></ul></div>"
+     "explanation": "6a² = 54 → a² = 9 → a = 3 cm → volume = 3³ = <mark class=\"key\">27 cm³</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1 m³ = 1000 litres · 1 litre = 1000 cm³.</li><li>Cylinder: V = πr²h, CSA = 2πrh · cone: V = ⅓πr²h, CSA = πrl.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு கனசதுரத்தின் மொத்தப் புறப்பரப்பு 54 செ.மீ.². அதன் கனஅளவைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "6a² = 54 → a² = 9 → a = 3 செ.மீ. → கனஅளவு = 3³ = <mark class=\"key\">27 செ.மீ.³</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1 மீ.³ = 1000 லிட்டர் · 1 லிட்டர் = 1000 செ.மீ.³.</li><li>உருளை: V = πr²h, வளைபரப்பு = 2πrh · கூம்பு: V = ⅓πr²h, வளைபரப்பு = πrl.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "385 cm²"
      ],
      "answer": 0,
-     "explanation": "CSA = 2πrh = 2 × 22/7 × 3½ × 10 = <mark class=\"key\">220 cm²</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Sphere: V = ⁴⁄₃πr³, SA = 4πr² · hemisphere TSA = 3πr².</li><li>Cylinder: V = πr²h, CSA = 2πrh · cone: V = ⅓πr²h, CSA = πrl.</li></ul></div>"
+     "explanation": "CSA = 2πrh = 2 × 22/7 × 3½ × 10 = <mark class=\"key\">220 cm²</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Sphere: V = ⁴⁄₃πr³, SA = 4πr² · hemisphere TSA = 3πr².</li><li>Cylinder: V = πr²h, CSA = 2πrh · cone: V = ⅓πr²h, CSA = πrl.</li></ul></div>",
+     "ta": {
+      "text": "3½ செ.மீ. ஆரமும் 10 செ.மீ. உயரமும் உள்ள உருளையின் வளைபரப்பைக் காண்க. (π = 22/7)",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "வளைபரப்பு = 2πrh = 2 × 22/7 × 3½ × 10 = <mark class=\"key\">220 செ.மீ.²</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கோளம்: V = ⁴⁄₃πr³, புறப்பரப்பு = 4πr² · அரைக்கோள மொ.பு.ப. = 3πr².</li><li>உருளை: V = πr²h, வளைபரப்பு = 2πrh · கூம்பு: V = ⅓πr²h, வளைபரப்பு = πrl.</li></ul></div>"
+     }
     }
    ]
   },
@@ -164,7 +264,17 @@
       "54"
      ],
      "answer": 2,
-     "explanation": "Pattern: differences grow by 3 (3, 6, 9, 12, 15) → <mark class=\"key\">52</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li></ul></div>"
+     "explanation": "Pattern: differences grow by 3 (3, 6, 9, 12, 15) → <mark class=\"key\">52</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li></ul></div>",
+     "ta": {
+      "text": "அடுத்த உறுப்பைக் காண்க: 7, 10, 16, 25, 37, ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: வித்தியாசங்கள் 3 கூடுகின்றன (3, 6, 9, 12, 15) → <mark class=\"key\">52</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>×, வர்க்கங்கள் (n²), கனங்கள் (n³), n² ± 1, அல்லது மாறி மாறி வரும் இரு தொடர்களைத் தேடுக.</li><li>1–20 வரையிலான வர்க்கங்களும் 1–12 வரையிலான கனங்களும் தொடர் வினாக்களில் நேரத்தை மிச்சப்படுத்தும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -177,7 +287,17 @@
       "Friday"
      ],
      "answer": 1,
-     "explanation": "100 ÷ 7 leaves 2 (odd days) → Tuesday + 2 = <mark class=\"key\">Thursday</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Clock angle = |30H − 5.5M| · the hands coincide 11 times in 12 hours.</li><li>Leap year: divisible by 4; century years must be divisible by 400.</li></ul></div>"
+     "explanation": "100 ÷ 7 leaves 2 (odd days) → Tuesday + 2 = <mark class=\"key\">Thursday</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Clock angle = |30H − 5.5M| · the hands coincide 11 times in 12 hours.</li><li>Leap year: divisible by 4; century years must be divisible by 400.</li></ul></div>",
+     "ta": {
+      "text": "இன்று செவ்வாய்க்கிழமை எனில், 100 நாட்களுக்குப் பின் என்ன கிழமை?",
+      "options": [
+       "புதன்கிழமை",
+       "வியாழக்கிழமை",
+       "சனிக்கிழமை",
+       "வெள்ளிக்கிழமை"
+      ],
+      "explanation": "100 ÷ 7 மீதி 2 (மிகை நாட்கள்) → செவ்வாய் + 2 = <mark class=\"key\">வியாழக்கிழமை</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கடிகாரக் கோணம் = |30H − 5.5M| · 12 மணி நேரத்தில் முட்கள் 11 முறை ஒன்றிணையும்.</li><li>லீப் ஆண்டு: 4-ஆல் வகுபடும்; நூற்றாண்டு ஆண்டுகள் 400-ஆல் வகுபட வேண்டும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -190,7 +310,17 @@
       "31"
      ],
      "answer": 1,
-     "explanation": "Rule: a + b means 2a + 3b. Check: 33, 42 ✓ → 3 + 8 = <mark class=\"key\">30</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>The rule must work for EVERY given example before you use it.</li><li>Try common rules: a × b ± a, a² + b², a × b + (a + b), (a + b) × (a − b).</li></ul></div>"
+     "explanation": "Rule: a + b means 2a + 3b. Check: 33, 42 ✓ → 3 + 8 = <mark class=\"key\">30</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>The rule must work for EVERY given example before you use it.</li><li>Try common rules: a × b ± a, a² + b², a × b + (a + b), (a + b) × (a − b).</li></ul></div>",
+     "ta": {
+      "text": "6 + 7 = 33, 9 + 8 = 42 எனில், 3 + 8 = ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "விதி: a + b என்பது 2a + 3b. சரிபார்ப்பு: 33, 42 ✓ → 3 + 8 = <mark class=\"key\">30</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>விதியைப் பயன்படுத்தும் முன் அது கொடுக்கப்பட்ட ஒவ்வோர் எடுத்துக்காட்டுக்கும் பொருந்த வேண்டும்.</li><li>பொதுவான விதிகளை முயல்க: a × b ± a, a² + b², a × b + (a + b), (a + b) × (a − b).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -203,7 +333,17 @@
       "24-15-12-6-23"
      ],
      "answer": 2,
-     "explanation": "Each letter is written as its position number → <mark class=\"key\">3-12-15-21-4</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Write the position numbers of both words and compare letter by letter.</li><li>Common codes: shift +k / −k, opposite letter (27 − n), reverse order, position sum.</li></ul></div>"
+     "explanation": "Each letter is written as its position number → <mark class=\"key\">3-12-15-21-4</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Write the position numbers of both words and compare letter by letter.</li><li>Common codes: shift +k / −k, opposite letter (27 − n), reverse order, position sum.</li></ul></div>",
+     "ta": {
+      "text": "LAMP என்பது 12-1-13-16 என எழுதப்பட்டால், CLOUD எவ்வாறு எழுதப்படும்? (A = 1, B = 2, …)",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஒவ்வோர் எழுத்தும் அதன் இட எண்ணாக எழுதப்படுகிறது → <mark class=\"key\">3-12-15-21-4</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இரு சொற்களின் இட எண்களையும் எழுதி, எழுத்துக்கு எழுத்து ஒப்பிடுக.</li><li>பொதுவான குறியீடுகள்: +k / −k நகர்வு, எதிர் எழுத்து (27 − n), தலைகீழ் வரிசை, இட எண் கூடுதல்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -216,7 +356,17 @@
       "Uncle"
      ],
      "answer": 0,
-     "explanation": "Divya is Siva's daughter; Anitha is Divya's child → Siva is Anitha's grandfather. → <mark class=\"key\">Grandfather</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Only son of my father' = me (if I am male) · 'my mother's only daughter' = me (if I am female) or my sister.</li><li>Draw a small family tree: + for male, − for female, = for couple.</li></ul></div>"
+     "explanation": "Divya is Siva's daughter; Anitha is Divya's child → Siva is Anitha's grandfather. → <mark class=\"key\">Grandfather</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Only son of my father' = me (if I am male) · 'my mother's only daughter' = me (if I am female) or my sister.</li><li>Draw a small family tree: + for male, − for female, = for couple.</li></ul></div>",
+     "ta": {
+      "text": "சிவா குமாரின் தந்தை. குமார் திவ்யாவின் சகோதரர். திவ்யா அனிதாவின் தாய். சிவாவுக்கும் அனிதாவுக்கும் உள்ள உறவு என்ன?",
+      "options": [
+       "தாத்தா",
+       "தந்தை",
+       "சகோதரர்",
+       "மாமா / சித்தப்பா"
+      ],
+      "explanation": "திவ்யா சிவாவின் மகள்; அனிதா திவ்யாவின் குழந்தை → சிவா அனிதாவின் தாத்தா. → <mark class=\"key\">தாத்தா</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>'என் தந்தையின் ஒரே மகன்' = நான் (நான் ஆணாக இருந்தால்) · 'என் தாயின் ஒரே மகள்' = நான் (நான் பெண்ணாக இருந்தால்) அல்லது என் சகோதரி.</li><li>சிறிய குடும்ப மரம் வரைக: ஆணுக்கு +, பெண்ணுக்கு −, தம்பதிக்கு =.</li></ul></div>"
+     }
     }
    ]
   },
@@ -234,7 +384,17 @@
       "5 December 2019"
      ],
      "answer": 2,
-     "explanation": "A Presidential Order on <mark class=\"key\">5 August 2019</mark> ended J&amp;K's special status; the J&amp;K Reorganisation Act created two UTs (J&amp;K and Ladakh) from 31 October 2019.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Supreme Court upheld it in December 2023.</li></ul></div>"
+     "explanation": "A Presidential Order on <mark class=\"key\">5 August 2019</mark> ended J&amp;K's special status; the J&amp;K Reorganisation Act created two UTs (J&amp;K and Ladakh) from 31 October 2019.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Supreme Court upheld it in December 2023.</li></ul></div>",
+     "ta": {
+      "text": "சட்டப்பிரிவு 370 எப்போது நீக்கப்பட்டது (செயலற்றதாக்கப்பட்டது)?",
+      "options": [
+       "5 ஜனவரி 2019",
+       "5 மார்ச் 2019",
+       "5 ஆகஸ்ட் 2019",
+       "5 டிசம்பர் 2019"
+      ],
+      "explanation": "<mark class=\"key\">5 ஆகஸ்ட் 2019</mark> அன்று குடியரசுத் தலைவர் ஆணை ஜம்மு-காஷ்மீரின் சிறப்பு அந்தஸ்தை நீக்கியது; ஜம்மு-காஷ்மீர் மறுசீரமைப்புச் சட்டம் 31 அக்டோபர் 2019 முதல் இரண்டு ஒன்றியப் பிரதேசங்களை (ஜம்மு-காஷ்மீர், லடாக்) உருவாக்கியது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>உச்ச நீதிமன்றம் டிசம்பர் 2023-இல் இதை உறுதி செய்தது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -247,7 +407,17 @@
       "Nepali"
      ],
      "answer": 0,
-     "explanation": "The 71st Amendment added Konkani, Manipuri and Nepali. <mark class=\"key\">Dogri</mark> came with the 92nd Amendment (2003).<div class=\"pts\"><b>📚 Also know</b><ul><li>The Eighth Schedule now has 22 languages.</li></ul></div>"
+     "explanation": "The 71st Amendment added Konkani, Manipuri and Nepali. <mark class=\"key\">Dogri</mark> came with the 92nd Amendment (2003).<div class=\"pts\"><b>📚 Also know</b><ul><li>The Eighth Schedule now has 22 languages.</li></ul></div>",
+     "ta": {
+      "text": "71-ஆவது திருத்தத்தால் (1992) எட்டாவது அட்டவணையில் சேர்க்கப்படாத மொழி எது?",
+      "options": [
+       "டோக்ரி",
+       "கொங்கணி",
+       "மணிப்புரி",
+       "நேபாளி"
+      ],
+      "explanation": "71-ஆவது திருத்தம் கொங்கணி, மணிப்புரி, நேபாளி ஆகியவற்றைச் சேர்த்தது. <mark class=\"key\">டோக்ரி</mark> 92-ஆவது திருத்தத்தால் (2003) சேர்க்கப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எட்டாவது அட்டவணையில் தற்போது 22 மொழிகள் உள்ளன.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -260,7 +430,17 @@
       "1999"
      ],
      "answer": 0,
-     "explanation": "EVMs were first used on a large scale in the November <mark class=\"key\">1998</mark> Assembly elections (16 constituencies in MP, Rajasthan and Delhi).<div class=\"pts\"><b>📚 Also know</b><ul><li>The very first trial was in Paravur (Kerala) in 1982.</li><li>All Lok Sabha seats used EVMs from 2004 · VVPAT first used in 2013.</li></ul></div>"
+     "explanation": "EVMs were first used on a large scale in the November <mark class=\"key\">1998</mark> Assembly elections (16 constituencies in MP, Rajasthan and Delhi).<div class=\"pts\"><b>📚 Also know</b><ul><li>The very first trial was in Paravur (Kerala) in 1982.</li><li>All Lok Sabha seats used EVMs from 2004 · VVPAT first used in 2013.</li></ul></div>",
+     "ta": {
+      "text": "இந்தியாவில் (பொதுத் தேர்தல்களில்) மின்னணு வாக்குப்பதிவு இயந்திரங்கள் முதன்முதலில் பயன்படுத்தப்பட்ட ஆண்டு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "<mark class=\"key\">1998</mark> நவம்பர் சட்டமன்றத் தேர்தல்களில் (மத்தியப் பிரதேசம், ராஜஸ்தான், டெல்லியின் 16 தொகுதிகள்) முதன்முதலில் பெரிய அளவில் பயன்படுத்தப்பட்டன.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மிக முதல் சோதனை 1982-இல் பரவூரில் (கேரளா) நடந்தது.</li><li>2004 முதல் அனைத்து மக்களவைத் தொகுதிகளிலும் பயன்பாடு · VVPAT முதலில் 2013-இல் பயன்படுத்தப்பட்டது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -273,7 +453,17 @@
       "Lalit Mathur Committee"
      ],
      "answer": 2,
-     "explanation": "The <mark class=\"key\">L.M. Singhvi Committee (1986)</mark> recommended constitutional recognition — achieved by the 73rd Amendment (1992).<div class=\"pts\"><b>📚 Also know</b><ul><li>Ashok Mehta (1977) recommended a two-tier system.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">L.M. Singhvi Committee (1986)</mark> recommended constitutional recognition — achieved by the 73rd Amendment (1992).<div class=\"pts\"><b>📚 Also know</b><ul><li>Ashok Mehta (1977) recommended a two-tier system.</li></ul></div>",
+     "ta": {
+      "text": "பஞ்சாயத்துகளுக்கு அரசமைப்பு அந்தஸ்தைப் பரிந்துரைத்த குழு எது?",
+      "options": [
+       "ஜி.வி.கே. ராவ் குழு",
+       "அசோக் மேத்தா குழு",
+       "எல்.எம். சிங்வி குழு",
+       "லலித் மாத்தூர் குழு"
+      ],
+      "explanation": "<mark class=\"key\">எல்.எம். சிங்வி குழு (1986)</mark> அரசமைப்பு அங்கீகாரத்தைப் பரிந்துரைத்தது — 73-ஆவது திருத்தத்தால் (1992) நிறைவேறியது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அசோக் மேத்தா (1977) இரண்டடுக்கு முறையைப் பரிந்துரைத்தார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -286,7 +476,17 @@
       "Finance Minister"
      ],
      "answer": 1,
-     "explanation": "Under Article 151 the CAG gives Union audit reports to the <mark class=\"key\">President</mark>, who lays them before Parliament (examined by the Public Accounts Committee).<div class=\"pts\"><b>📚 Also know</b><ul><li>State reports go to the Governor.</li><li>CAG — Article 148; term 6 years or age 65.</li></ul></div>"
+     "explanation": "Under Article 151 the CAG gives Union audit reports to the <mark class=\"key\">President</mark>, who lays them before Parliament (examined by the Public Accounts Committee).<div class=\"pts\"><b>📚 Also know</b><ul><li>State reports go to the Governor.</li><li>CAG — Article 148; term 6 years or age 65.</li></ul></div>",
+     "ta": {
+      "text": "இந்தியத் தலைமைக் கணக்குத் தணிக்கையாளர் (ஒன்றியக் கணக்குகள் குறித்த) தனது தணிக்கை அறிக்கைகளைச் சமர்ப்பிப்பது",
+      "options": [
+       "ஒன்றிய நாடாளுமன்றம்",
+       "இந்தியக் குடியரசுத் தலைவர்",
+       "பிரதமர்",
+       "நிதி அமைச்சர்"
+      ],
+      "explanation": "சட்டப்பிரிவு 151-இன் கீழ் தலைமைக் கணக்குத் தணிக்கையாளர் ஒன்றியத் தணிக்கை அறிக்கைகளைக் <mark class=\"key\">குடியரசுத் தலைவரிடம்</mark> அளிக்கிறார்; அவர் அவற்றை நாடாளுமன்றத்தில் வைக்கிறார் (பொதுக் கணக்குக் குழு ஆய்வு செய்கிறது).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மாநில அறிக்கைகள் ஆளுநரிடம் அளிக்கப்படுகின்றன.</li><li>தலைமைக் கணக்குத் தணிக்கையாளர் — சட்டப்பிரிவு 148; பதவிக்காலம் 6 ஆண்டுகள் அல்லது 65 வயது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -299,7 +499,17 @@
       "North-Eastern Council"
      ],
      "answer": 1,
-     "explanation": "The Sarkaria Commission (1983–88) studied <mark class=\"key\">Centre–State relations</mark>; the Inter-State Council (Art 263) was set up in 1990 on its advice.<div class=\"pts\"><b>📚 Also know</b><ul><li>Punchhi Commission (2007) — second review of Centre–State relations.</li><li>Rajamannar Committee (1969) — set up by Tamil Nadu.</li></ul></div>"
+     "explanation": "The Sarkaria Commission (1983–88) studied <mark class=\"key\">Centre–State relations</mark>; the Inter-State Council (Art 263) was set up in 1990 on its advice.<div class=\"pts\"><b>📚 Also know</b><ul><li>Punchhi Commission (2007) — second review of Centre–State relations.</li><li>Rajamannar Committee (1969) — set up by Tamil Nadu.</li></ul></div>",
+     "ta": {
+      "text": "சர்க்காரியா ஆணையத்தின் பரிந்துரைகள் தொடர்புடையது",
+      "options": [
+       "மாநிலங்களுக்கிடையேயான மன்றம்",
+       "மைய–மாநில உறவுகள்",
+       "மாநிலங்களுக்கிடையேயான நீர்த் தகராறுகள்",
+       "வடகிழக்கு மன்றம்"
+      ],
+      "explanation": "சர்க்காரியா ஆணையம் (1983–88) <mark class=\"key\">மைய–மாநில உறவுகளை</mark> ஆய்வு செய்தது; அதன் ஆலோசனைப்படி மாநிலங்களுக்கிடையேயான மன்றம் (சட்டப்பிரிவு 263) 1990-இல் அமைக்கப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பூஞ்ச் ஆணையம் (2007) — மைய–மாநில உறவுகளின் இரண்டாவது மறுஆய்வு.</li><li>ராஜமன்னார் குழு (1969) — தமிழ்நாட்டால் அமைக்கப்பட்டது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -312,7 +522,17 @@
       "Arjuna Award"
      ],
      "answer": 2,
-     "explanation": "The <mark class=\"key\">Khel Ratna</mark> (renamed Major Dhyan Chand Khel Ratna in 2021) is India's highest sports honour, for the best performance over the previous four years.<div class=\"pts\"><b>📚 Also know</b><ul><li>Dronacharya — coaches · Arjuna — consistent performance · Dhyan Chand Award — lifetime contribution.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">Khel Ratna</mark> (renamed Major Dhyan Chand Khel Ratna in 2021) is India's highest sports honour, for the best performance over the previous four years.<div class=\"pts\"><b>📚 Also know</b><ul><li>Dronacharya — coaches · Arjuna — consistent performance · Dhyan Chand Award — lifetime contribution.</li></ul></div>",
+     "ta": {
+      "text": "நான்கு ஆண்டுகளில் விளையாட்டில் சிறந்து விளங்கியதற்காக வழங்கப்படும் விருது எது?",
+      "options": [
+       "தியான் சந்த் விருது",
+       "துரோணாச்சார்யா விருது",
+       "ராஜீவ் காந்தி கேல் ரத்னா விருது",
+       "அர்ஜுனா விருது"
+      ],
+      "explanation": "<mark class=\"key\">கேல் ரத்னா</mark> (2021-இல் மேஜர் தியான் சந்த் கேல் ரத்னா எனப் பெயர் மாற்றம்) இந்தியாவின் மிக உயர்ந்த விளையாட்டு விருது; முந்தைய நான்கு ஆண்டுகளின் சிறந்த செயல்பாட்டுக்காக வழங்கப்படுகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>துரோணாச்சார்யா — பயிற்சியாளர்கள் · அர்ஜுனா — தொடர்ச்சியான சிறப்புச் செயல்பாடு · தியான் சந்த் விருது — வாழ்நாள் பங்களிப்பு.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -325,7 +545,17 @@
       "Representative democracy"
      ],
      "answer": 3,
-     "explanation": "In <mark class=\"key\">representative (indirect) democracy</mark> people elect representatives who make laws — as in India.<div class=\"pts\"><b>📚 Also know</b><ul><li>Oligarchy — rule by a few.</li></ul></div>"
+     "explanation": "In <mark class=\"key\">representative (indirect) democracy</mark> people elect representatives who make laws — as in India.<div class=\"pts\"><b>📚 Also know</b><ul><li>Oligarchy — rule by a few.</li></ul></div>",
+     "ta": {
+      "text": "தேர்ந்தெடுக்கப்பட்ட பிரதிநிதிகள் மூலம் வாக்காளர்கள் மறைமுகமாக அரசில் பங்கேற்கும் முறை எது?",
+      "options": [
+       "நேரடி மக்களாட்சி",
+       "முடியாட்சி",
+       "சிலராட்சி",
+       "பிரதிநிதித்துவ மக்களாட்சி"
+      ],
+      "explanation": "<mark class=\"key\">பிரதிநிதித்துவ (மறைமுக) மக்களாட்சியில்</mark> மக்கள் சட்டம் இயற்றும் பிரதிநிதிகளைத் தேர்ந்தெடுக்கின்றனர் — இந்தியாவைப் போல.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சிலராட்சி — சிலரின் ஆட்சி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -338,7 +568,17 @@
       "Finland"
      ],
      "answer": 2,
-     "explanation": "The ICJ sits at The Hague, <mark class=\"key\">Netherlands</mark> (Peace Palace) — 15 judges, 9-year terms.<div class=\"pts\"><b>📚 Also know</b><ul><li>Indian judges at the ICJ: B.N. Rau, Nagendra Singh, R.S. Pathak, Dalveer Bhandari.</li></ul></div>"
+     "explanation": "The ICJ sits at The Hague, <mark class=\"key\">Netherlands</mark> (Peace Palace) — 15 judges, 9-year terms.<div class=\"pts\"><b>📚 Also know</b><ul><li>Indian judges at the ICJ: B.N. Rau, Nagendra Singh, R.S. Pathak, Dalveer Bhandari.</li></ul></div>",
+     "ta": {
+      "text": "சர்வதேச நீதிமன்றம் அமைந்துள்ள நாடு",
+      "options": [
+       "சீனா",
+       "அமெரிக்கா",
+       "நெதர்லாந்து",
+       "பின்லாந்து"
+      ],
+      "explanation": "சர்வதேச நீதிமன்றம் <mark class=\"key\">நெதர்லாந்தின்</mark> தி ஹேக் நகரில் (அமைதி அரண்மனை) அமைந்துள்ளது — 15 நீதிபதிகள், 9 ஆண்டுப் பதவிக்காலம்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சர்வதேச நீதிமன்றத்தின் இந்திய நீதிபதிகள்: பி.என். ராவ், நாகேந்திர சிங், ஆர்.எஸ். பதக், தல்வீர் பண்டாரி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -351,7 +591,17 @@
       "1648"
      ],
      "answer": 2,
-     "explanation": "Published in <mark class=\"key\">1748</mark>, it put forward the theory of separation of powers (legislature, executive, judiciary).<div class=\"pts\"><b>📚 Also know</b><ul><li>Rousseau — 'The Social Contract' (1762).</li></ul></div>"
+     "explanation": "Published in <mark class=\"key\">1748</mark>, it put forward the theory of separation of powers (legislature, executive, judiciary).<div class=\"pts\"><b>📚 Also know</b><ul><li>Rousseau — 'The Social Contract' (1762).</li></ul></div>",
+     "ta": {
+      "text": "மாண்டெஸ்கியூவின் 'சட்டங்களின் உணர்வு' (The Spirit of Laws) வெளியான ஆண்டு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "<mark class=\"key\">1748</mark>-இல் வெளியான இந்நூல் அதிகாரப் பிரிவினைக் கோட்பாட்டை (சட்டமன்றம், நிர்வாகம், நீதித்துறை) முன்வைத்தது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ரூசோ — 'சமூக ஒப்பந்தம்' (1762).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -364,7 +614,17 @@
       "Article 170"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">Article 168</mark> — every State has a Legislature (Governor + one or two Houses).<div class=\"pts\"><b>📚 Also know</b><ul><li>Art 169 — creation/abolition of Legislative Councils · Art 170 — composition of Legislative Assemblies.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Article 168</mark> — every State has a Legislature (Governor + one or two Houses).<div class=\"pts\"><b>📚 Also know</b><ul><li>Art 169 — creation/abolition of Legislative Councils · Art 170 — composition of Legislative Assemblies.</li></ul></div>",
+     "ta": {
+      "text": "மாநிலச் சட்டமன்றங்களின் அமைப்பு பற்றிய சட்டப்பிரிவு எது?",
+      "options": [
+       "சட்டப்பிரிவு 167",
+       "சட்டப்பிரிவு 168",
+       "சட்டப்பிரிவு 169",
+       "சட்டப்பிரிவு 170"
+      ],
+      "explanation": "<mark class=\"key\">சட்டப்பிரிவு 168</mark> — ஒவ்வொரு மாநிலத்துக்கும் ஒரு சட்டமன்றம் (ஆளுநர் + ஓர் அவை அல்லது இரு அவைகள்).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சட்டப்பிரிவு 169 — மேலவைகளை உருவாக்குதல்/கலைத்தல் · சட்டப்பிரிவு 170 — சட்டப்பேரவைகளின் அமைப்பு.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -377,7 +637,17 @@
       "Constitutional Amendment Bill"
      ],
      "answer": 3,
-     "explanation": "A <mark class=\"key\">Constitutional Amendment Bill</mark> (Art 368) needs a special majority in each House; there is no joint sitting for it.<div class=\"pts\"><b>📚 Also know</b><ul><li>Money Bills: Lok Sabha only; Rajya Sabha can delay them for just 14 days.</li></ul></div>"
+     "explanation": "A <mark class=\"key\">Constitutional Amendment Bill</mark> (Art 368) needs a special majority in each House; there is no joint sitting for it.<div class=\"pts\"><b>📚 Also know</b><ul><li>Money Bills: Lok Sabha only; Rajya Sabha can delay them for just 14 days.</li></ul></div>",
+     "ta": {
+      "text": "நாடாளுமன்றத்தின் ஒவ்வோர் அவையிலும் தனித்தனியே சிறப்புப் பெரும்பான்மையுடன் நிறைவேற்றப்பட வேண்டிய மசோதா எது?",
+      "options": [
+       "சாதாரண மசோதா",
+       "பண மசோதா",
+       "நிதி மசோதா",
+       "அரசமைப்புத் திருத்த மசோதா"
+      ],
+      "explanation": "<mark class=\"key\">அரசமைப்புத் திருத்த மசோதாவுக்கு</mark> (சட்டப்பிரிவு 368) ஒவ்வோர் அவையிலும் சிறப்புப் பெரும்பான்மை தேவை; இதற்குக் கூட்டு அமர்வு கிடையாது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பண மசோதாக்கள்: மக்களவையில் மட்டும்; மாநிலங்களவை அவற்றை 14 நாட்கள் மட்டுமே தாமதப்படுத்தலாம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -390,7 +660,17 @@
       "6"
      ],
      "answer": 0,
-     "explanation": "The Commission has been multi-member since 1993: <mark class=\"key\">1 CEC + 2 Election Commissioners</mark> = 3.<div class=\"pts\"><b>📚 Also know</b><ul><li>Art 324 · the CEC has the same status as a Supreme Court judge.</li></ul></div>"
+     "explanation": "The Commission has been multi-member since 1993: <mark class=\"key\">1 CEC + 2 Election Commissioners</mark> = 3.<div class=\"pts\"><b>📚 Also know</b><ul><li>Art 324 · the CEC has the same status as a Supreme Court judge.</li></ul></div>",
+     "ta": {
+      "text": "இந்தியத் தேர்தல் ஆணையத்தில் எத்தனை தேர்தல் ஆணையர்கள் (தலைமைத் தேர்தல் ஆணையர் உட்பட) உள்ளனர்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "1993 முதல் ஆணையம் பல உறுப்பினர் அமைப்பு: <mark class=\"key\">1 தலைமைத் தேர்தல் ஆணையர் + 2 தேர்தல் ஆணையர்கள்</mark> = 3.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சட்டப்பிரிவு 324 · தலைமைத் தேர்தல் ஆணையருக்கு உச்ச நீதிமன்ற நீதிபதிக்கு இணையான அந்தஸ்து.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -403,7 +683,17 @@
       "1, 2 and 3"
      ],
      "answer": 0,
-     "explanation": "A joint sitting (Art 108, chaired by the Speaker) is held only for <mark class=\"key\">ordinary Bills</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Joint sittings so far: Dowry Prohibition (1961), Banking Service Commission repeal (1978), POTA (2002).</li></ul></div>"
+     "explanation": "A joint sitting (Art 108, chaired by the Speaker) is held only for <mark class=\"key\">ordinary Bills</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Joint sittings so far: Dowry Prohibition (1961), Banking Service Commission repeal (1978), POTA (2002).</li></ul></div>",
+     "ta": {
+      "text": "மக்களவைக்கும் மாநிலங்களவைக்கும் இடையே முட்டுக்கட்டை ஏற்பட்டால் எந்த வகையில் கூட்டு அமர்வு கூட்டப்படும்?<br>(1) சாதாரணச் சட்டமியற்றல் (2) பண மசோதா (3) அரசமைப்புத் திருத்த மசோதா",
+      "options": [
+       "1 மட்டும்",
+       "2, 3",
+       "1, 3",
+       "1, 2, 3"
+      ],
+      "explanation": "கூட்டு அமர்வு (சட்டப்பிரிவு 108, சபாநாயகர் தலைமையில்) <mark class=\"key\">சாதாரண மசோதாக்களுக்கு</mark> மட்டுமே நடைபெறும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இதுவரை நடந்த கூட்டு அமர்வுகள்: வரதட்சணைத் தடை (1961), வங்கிச் சேவை ஆணைய ரத்து (1978), பொடா (2002).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -416,7 +706,17 @@
       "Rajya Sabha"
      ],
      "answer": 0,
-     "explanation": "The PAC reports to the <mark class=\"key\">Lok Sabha</mark> (Speaker); it examines the CAG's audit reports.<div class=\"pts\"><b>📚 Also know</b><ul><li>PAC: 22 members (15 LS + 7 RS) · chairman by convention from the opposition since 1967.</li></ul></div>"
+     "explanation": "The PAC reports to the <mark class=\"key\">Lok Sabha</mark> (Speaker); it examines the CAG's audit reports.<div class=\"pts\"><b>📚 Also know</b><ul><li>PAC: 22 members (15 LS + 7 RS) · chairman by convention from the opposition since 1967.</li></ul></div>",
+     "ta": {
+      "text": "பொதுக் கணக்குக் குழுவின் அறிக்கை சமர்ப்பிக்கப்படுவது",
+      "options": [
+       "மக்களவை",
+       "பிரதமர் அலுவலகம்",
+       "குடியரசுத் தலைவர் அலுவலகம்",
+       "மாநிலங்களவை"
+      ],
+      "explanation": "பொதுக் கணக்குக் குழு <mark class=\"key\">மக்களவைக்கு</mark> (சபாநாயகர்) அறிக்கை அளிக்கிறது; அது தலைமைக் கணக்குத் தணிக்கையாளரின் தணிக்கை அறிக்கைகளை ஆய்வு செய்கிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பொதுக் கணக்குக் குழு: 22 உறுப்பினர்கள் (மக்களவை 15 + மாநிலங்களவை 7) · 1967 முதல் மரபுப்படி தலைவர் எதிர்க்கட்சியைச் சேர்ந்தவர்.</li></ul></div>"
+     }
     }
    ]
   }

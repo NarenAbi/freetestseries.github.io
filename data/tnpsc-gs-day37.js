@@ -29,7 +29,17 @@
       "3 years"
      ],
      "answer": 1,
-     "explanation": "SI = ₹400 → T = 100 × SI/(PR) = 100 × 400/(2,500 × 8) = <mark class=\"key\">2 years</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li><li>SI = PRT/100 · Amount = P + SI.</li></ul></div>"
+     "explanation": "SI = ₹400 → T = 100 × SI/(PR) = 100 × 400/(2,500 × 8) = <mark class=\"key\">2 years</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li><li>SI = PRT/100 · Amount = P + SI.</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு 8% தனிவட்டியில் ₹2,500 எத்தனை ஆண்டுகளில் ₹2,900 ஆகும்?",
+      "options": [
+       "4 ஆண்டுகள்",
+       "2 ஆண்டுகள்",
+       "1 ஆண்டு",
+       "3 ஆண்டுகள்"
+      ],
+      "explanation": "தனிவட்டி = ₹400 → T = 100 × தனிவட்டி/(PR) = 100 × 400/(2,500 × 8) = <mark class=\"key\">2 ஆண்டுகள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனிவட்டியில் T ஆண்டுகளில் ஒரு தொகை n மடங்கானால் → R = 100(n − 1)/T.</li><li>தனிவட்டி = PRT/100 · தொகை = P + தனிவட்டி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "74"
      ],
      "answer": 1,
-     "explanation": "Mean proportional = √(32 × 162) = √5184 = <mark class=\"key\">72</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>If a : b = c : d, then ad = bc (product of extremes = product of means).</li><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li></ul></div>"
+     "explanation": "Mean proportional = √(32 × 162) = √5184 = <mark class=\"key\">72</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>If a : b = c : d, then ad = bc (product of extremes = product of means).</li><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li></ul></div>",
+     "ta": {
+      "text": "32, 162 ஆகியவற்றின் இடை விகிதசமத்தைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இடை விகிதசமம் = √(32 × 162) = √5184 = <mark class=\"key\">72</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>a : b = c : d எனில், ad = bc (கடைசி உறுப்புகளின் பெருக்கற்பலன் = நடு உறுப்புகளின் பெருக்கற்பலன்).</li><li>N-ஐ p : q : r என்ற விகிதத்தில் பிரிக்க, ஒவ்வொரு பங்கும் = N × பங்கு ÷ (p + q + r).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "129%"
      ],
      "answer": 2,
-     "explanation": "(1 + 50/100)² = 2¼ → increase = <mark class=\"key\">125%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Rhombus area = ½ d₁d₂ · square area = ½ (diagonal)².</li><li>Rectangle: area lb, perimeter 2(l + b), diagonal √(l² + b²).</li></ul></div>"
+     "explanation": "(1 + 50/100)² = 2¼ → increase = <mark class=\"key\">125%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Rhombus area = ½ d₁d₂ · square area = ½ (diagonal)².</li><li>Rectangle: area lb, perimeter 2(l + b), diagonal √(l² + b²).</li></ul></div>",
+     "ta": {
+      "text": "ஒரு சதுரத்தின் ஒவ்வொரு பக்கமும் 50% அதிகரிக்கப்பட்டால், அதன் பரப்பளவு எத்தனை சதவீதம் அதிகரிக்கும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "(1 + 50/100)² = 2¼ → அதிகரிப்பு = <mark class=\"key\">125%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சாய்சதுரப் பரப்பு = ½ d₁d₂ · சதுரப் பரப்பு = ½ (மூலைவிட்டம்)².</li><li>செவ்வகம்: பரப்பளவு lb, சுற்றளவு 2(l + b), மூலைவிட்டம் √(l² + b²).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "5%"
      ],
      "answer": 3,
-     "explanation": "4/80 × 100 = <mark class=\"key\">5%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li></ul></div>"
+     "explanation": "4/80 × 100 = <mark class=\"key\">5%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li></ul></div>",
+     "ta": {
+      "text": "80-இல் 4 என்பது எத்தனை சதவீதம்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "4/80 × 100 = <mark class=\"key\">5%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>y-இன் x% = x-இன் y% (எ.கா. 50-இன் 8% = 8-இன் 50% = 4).</li><li>அடுத்தடுத்த a%, b% மாற்றங்கள் → நிகர மாற்றம் = a + b + ab/100 (குறைவுக்கு − பயன்படுத்துக).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "240 cm²"
      ],
      "answer": 3,
-     "explanation": "Area = ½ × d₁ × d₂ = ½ × 16 × 30 = <mark class=\"key\">240 cm²</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Side up by x% → area up by (2x + x²/100)%.</li><li>Rectangle: area lb, perimeter 2(l + b), diagonal √(l² + b²).</li></ul></div>"
+     "explanation": "Area = ½ × d₁ × d₂ = ½ × 16 × 30 = <mark class=\"key\">240 cm²</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Side up by x% → area up by (2x + x²/100)%.</li><li>Rectangle: area lb, perimeter 2(l + b), diagonal √(l² + b²).</li></ul></div>",
+     "ta": {
+      "text": "ஒரு சாய்சதுரத்தின் மூலைவிட்டங்கள் 16 செ.மீ., 30 செ.மீ. அதன் பரப்பளவைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "பரப்பளவு = ½ × d₁ × d₂ = ½ × 16 × 30 = <mark class=\"key\">240 செ.மீ.²</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பக்கம் x% கூடினால் → பரப்பளவு (2x + x²/100)% கூடும்.</li><li>செவ்வகம்: பரப்பளவு lb, சுற்றளவு 2(l + b), மூலைவிட்டம் √(l² + b²).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "70"
      ],
      "answer": 2,
-     "explanation": "Numbers = 2k and 5k with k = HCF = 6 → 12 and 30 → LCM = 6 × 2 × 5 = <mark class=\"key\">60</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li><li>'Greatest number that divides…' → HCF · 'least number divisible by…' → LCM.</li></ul></div>"
+     "explanation": "Numbers = 2k and 5k with k = HCF = 6 → 12 and 30 → LCM = 6 × 2 × 5 = <mark class=\"key\">60</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li><li>'Greatest number that divides…' → HCF · 'least number divisible by…' → LCM.</li></ul></div>",
+     "ta": {
+      "text": "இரு எண்கள் 2 : 5 என்ற விகிதத்தில் உள்ளன; அவற்றின் மீ.பொ.கா. 6. அவற்றின் மீ.சி.ம.-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "எண்கள் = 2k, 5k; k = மீ.பொ.கா. = 6 → 12, 30 → மீ.சி.ம. = 6 × 2 × 5 = <mark class=\"key\">60</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இரு எண்களின் பெருக்கற்பலன் = மீ.பொ.கா. × மீ.சி.ம. (இரண்டு எண்களுக்கு மட்டும்).</li><li>'வகுக்கும் மிகப்பெரிய எண்…' → மீ.பொ.கா. · 'வகுபடும் மிகச்சிறிய எண்…' → மீ.சி.ம.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "5"
      ],
      "answer": 2,
-     "explanation": "Use differences: 269 − 131 = 138 and 311 − 269 = 42 → HCF(138, 42) = <mark class=\"key\">6</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li></ul></div>"
+     "explanation": "Use differences: 269 − 131 = 138 and 311 − 269 = 42 → HCF(138, 42) = <mark class=\"key\">6</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li></ul></div>",
+     "ta": {
+      "text": "131, 269, 311 ஆகியவற்றை வகுக்கும்போது ஒவ்வொரு முறையும் ஒரே மீதியைத் தரும் மிகப்பெரிய எண்ணைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "வித்தியாசங்களைப் பயன்படுத்துக: 269 − 131 = 138, 311 − 269 = 42 → மீ.பொ.கா.(138, 42) = <mark class=\"key\">6</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இரு எண்களின் பெருக்கற்பலன் = மீ.பொ.கா. × மீ.சி.ம. (இரண்டு எண்களுக்கு மட்டும்).</li><li>பின்னங்களின் மீ.பொ.கா. = தொகுதிகளின் மீ.பொ.கா. ÷ பகுதிகளின் மீ.சி.ம.; பின்னங்களின் மீ.சி.ம. = தொகுதிகளின் மீ.சி.ம. ÷ பகுதிகளின் மீ.பொ.கா.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "₹5,000"
      ],
      "answer": 3,
-     "explanation": "P(R/100)² = ₹32 → P = 32 × (100/8)² = <mark class=\"key\">₹5,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For 2 years: CI − SI = P(R/100)² · for 3 years: P(R/100)²(3 + R/100).</li><li>Half-yearly compounding: take R/2 per period and 2n periods.</li></ul></div>"
+     "explanation": "P(R/100)² = ₹32 → P = 32 × (100/8)² = <mark class=\"key\">₹5,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For 2 years: CI − SI = P(R/100)² · for 3 years: P(R/100)²(3 + R/100).</li><li>Half-yearly compounding: take R/2 per period and 2n periods.</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு 8% வீதத்தில் ஒரு தொகைக்கு 2 ஆண்டுகளுக்கான கூட்டுவட்டிக்கும் தனிவட்டிக்கும் உள்ள வித்தியாசம் ₹32. அசலைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "P(R/100)² = ₹32 → P = 32 × (100/8)² = <mark class=\"key\">₹5,000</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>2 ஆண்டுகளுக்கு: கூட்டுவட்டி − தனிவட்டி = P(R/100)² · 3 ஆண்டுகளுக்கு: P(R/100)²(3 + R/100).</li><li>அரையாண்டுக் கூட்டுவட்டி: ஒரு காலத்துக்கு R/2, மொத்தம் 2n காலங்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "₹1,500"
      ],
      "answer": 2,
-     "explanation": "Total parts = 2 + 3 + 4 = 9 → one part = ₹6,750 ÷ 9 = ₹750.<br>B's share = 3 × ₹750 = <mark class=\"key\">₹2,250</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li></ul></div>"
+     "explanation": "Total parts = 2 + 3 + 4 = 9 → one part = ₹6,750 ÷ 9 = ₹750.<br>B's share = 3 × ₹750 = <mark class=\"key\">₹2,250</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li></ul></div>",
+     "ta": {
+      "text": "₹6,750-ஐ A, B, C இடையே 2 : 3 : 4 என்ற விகிதத்தில் பிரிக்கவும். B-இன் பங்கு என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மொத்தப் பங்குகள் = 2 + 3 + 4 = 9 → ஒரு பங்கு = ₹6,750 ÷ 9 = ₹750.<br>B-இன் பங்கு = 3 × ₹750 = <mark class=\"key\">₹2,250</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>a, b-இன் இடை விகிதசமம் = √(ab) · a, b, c-க்கு நான்காம் விகிதசமம் = bc/a.</li><li>N-ஐ p : q : r என்ற விகிதத்தில் பிரிக்க, ஒவ்வொரு பங்கும் = N × பங்கு ÷ (p + q + r).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "5 : 6 : 14"
      ],
      "answer": 3,
-     "explanation": "Make B the same in both ratios: A : B = 15 : 18 and B : C = 18 : 42 → <mark class=\"key\">5 : 6 : 14</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li><li>If a : b = c : d, then ad = bc (product of extremes = product of means).</li></ul></div>"
+     "explanation": "Make B the same in both ratios: A : B = 15 : 18 and B : C = 18 : 42 → <mark class=\"key\">5 : 6 : 14</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li><li>If a : b = c : d, then ad = bc (product of extremes = product of means).</li></ul></div>",
+     "ta": {
+      "text": "A : B = 5 : 6, B : C = 3 : 7 எனில், A : B : C-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இரு விகிதங்களிலும் B-ஐச் சமமாக்குக: A : B = 15 : 18, B : C = 18 : 42 → <mark class=\"key\">5 : 6 : 14</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>N-ஐ p : q : r என்ற விகிதத்தில் பிரிக்க, ஒவ்வொரு பங்கும் = N × பங்கு ÷ (p + q + r).</li><li>a : b = c : d எனில், ad = bc (கடைசி உறுப்புகளின் பெருக்கற்பலன் = நடு உறுப்புகளின் பெருக்கற்பலன்).</li></ul></div>"
+     }
     }
    ]
   },
@@ -164,7 +264,17 @@
       "43"
      ],
      "answer": 2,
-     "explanation": "Replace the symbols: 38 × 5 ÷ 5 + 8 → BODMAS → <mark class=\"key\">46</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>BODMAS: Brackets, Orders, Division, Multiplication, Addition, Subtraction.</li><li>Replace every symbol first, then apply BODMAS.</li></ul></div>"
+     "explanation": "Replace the symbols: 38 × 5 ÷ 5 + 8 → BODMAS → <mark class=\"key\">46</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>BODMAS: Brackets, Orders, Division, Multiplication, Addition, Subtraction.</li><li>Replace every symbol first, then apply BODMAS.</li></ul></div>",
+     "ta": {
+      "text": "'+' என்பது ×, '−' என்பது ÷, '÷' என்பது + எனில், 38 + 5 − 5 ÷ 8-இன் மதிப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "குறிகளை மாற்ற: 38 × 5 ÷ 5 + 8 → BODMAS → <mark class=\"key\">46</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>BODMAS: அடைப்புக்குறி, அடுக்கு, வகுத்தல், பெருக்கல், கூட்டல், கழித்தல்.</li><li>முதலில் எல்லாக் குறிகளையும் மாற்றி, பின் BODMAS-ஐப் பயன்படுத்துக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -177,7 +287,17 @@
       "11 km"
      ],
      "answer": 1,
-     "explanation": "The two walks are at right angles → distance = √(6² + 8²) = <mark class=\"key\">10 km</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Directions: N up, S down, E right, W left — draw it.</li><li>Pythagorean triples (3-4-5, 6-8-10, 5-12-13) give the shortest distance quickly.</li></ul></div>"
+     "explanation": "The two walks are at right angles → distance = √(6² + 8²) = <mark class=\"key\">10 km</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Directions: N up, S down, E right, W left — draw it.</li><li>Pythagorean triples (3-4-5, 6-8-10, 5-12-13) give the shortest distance quickly.</li></ul></div>",
+     "ta": {
+      "text": "திவ்யா 6 கி.மீ. தெற்கே நடந்து, பின் 8 கி.மீ. மேற்கே நடக்கிறார். தொடக்கப் புள்ளியிலிருந்து திவ்யா எவ்வளவு தொலைவில் உள்ளார்?",
+      "options": [
+       "2 கி.மீ.",
+       "10 கி.மீ.",
+       "14 கி.மீ.",
+       "11 கி.மீ."
+      ],
+      "explanation": "இரு நடைகளும் செங்கோணத்தில் உள்ளன → தொலைவு = √(6² + 8²) = <mark class=\"key\">10 கி.மீ.</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>திசைகள்: வடக்கு மேலே, தெற்கு கீழே, கிழக்கு வலது, மேற்கு இடது — படம் வரைக.</li><li>பிதாகரஸ் மூவெண்கள் (3-4-5, 6-8-10, 5-12-13) குறுகிய தொலைவை விரைவாகத் தரும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -190,7 +310,17 @@
       "55"
      ],
      "answer": 0,
-     "explanation": "Pattern: × 2 each time → <mark class=\"key\">56</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check differences first; if they grow, check the differences of the differences.</li><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li></ul></div>"
+     "explanation": "Pattern: × 2 each time → <mark class=\"key\">56</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check differences first; if they grow, check the differences of the differences.</li><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li></ul></div>",
+     "ta": {
+      "text": "விடுபட்ட உறுப்பைக் காண்க: 7, 14, 28, ?, 112, 224",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: ஒவ்வொரு முறையும் × 2 → <mark class=\"key\">56</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதலில் வித்தியாசங்களைப் பாருங்கள்; அவை கூடினால், வித்தியாசங்களின் வித்தியாசங்களைப் பாருங்கள்.</li><li>1–20 வரையிலான வர்க்கங்களும் 1–12 வரையிலான கனங்களும் தொடர் வினாக்களில் நேரத்தை மிச்சப்படுத்தும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -203,7 +333,17 @@
       "17"
      ],
      "answer": 0,
-     "explanation": "Rank from bottom = 30 − 13 + 1 = <mark class=\"key\">18</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Letter positions from the right = 27 − position from the left.</li><li>Total = position from top + position from bottom − 1.</li></ul></div>"
+     "explanation": "Rank from bottom = 30 − 13 + 1 = <mark class=\"key\">18</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Letter positions from the right = 27 − position from the left.</li><li>Total = position from top + position from bottom − 1.</li></ul></div>",
+     "ta": {
+      "text": "30 மாணவர்கள் உள்ள ஒரு வகுப்பில் மாலதி மேலிருந்து 13-ஆவது இடத்தில் உள்ளார். கீழிருந்து மாலதியின் இடம் என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "கீழிருந்து இடம் = 30 − 13 + 1 = <mark class=\"key\">18</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வலமிருந்து எழுத்தின் இடம் = 27 − இடமிருந்து இடம்.</li><li>மொத்தம் = மேலிருந்து இடம் + கீழிருந்து இடம் − 1.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -216,7 +356,17 @@
       "272"
      ],
      "answer": 3,
-     "explanation": "All the others are perfect squares; <mark class=\"key\">272</mark> is not.<div class=\"pts\"><b>📚 Also know</b><ul><li>Test simple properties first: even/odd, prime, square, cube, multiple of a number.</li><li>For letter groups, find the gap pattern inside each group.</li></ul></div>"
+     "explanation": "All the others are perfect squares; <mark class=\"key\">272</mark> is not.<div class=\"pts\"><b>📚 Also know</b><ul><li>Test simple properties first: even/odd, prime, square, cube, multiple of a number.</li><li>For letter groups, find the gap pattern inside each group.</li></ul></div>",
+     "ta": {
+      "text": "பொருந்தாததைக் கண்டறிக: 289, 256, 144, 100, 272",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மற்றவை அனைத்தும் முழு வர்க்கங்கள்; <mark class=\"key\">272</mark> அல்ல.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதலில் எளிய பண்புகளைச் சோதிக்க: இரட்டை/ஒற்றை, பகா எண், வர்க்கம், கனம், ஓர் எண்ணின் மடங்கு.</li><li>எழுத்துக் குழுக்களுக்கு, ஒவ்வொரு குழுவுக்குள்ளும் இடைவெளி அமைப்பைக் கண்டறிக.</li></ul></div>"
+     }
     }
    ]
   },
@@ -234,7 +384,17 @@
       "Noah Mian"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">Dudu Mian</mark>, son of Haji Shariatullah (founder of the Faraizi movement in Bengal), told peasants not to pay rent to zamindars.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Faraizi movement began in 1818 in eastern Bengal.</li><li>Titu Mir led the Wahabi-inspired peasant revolt in Bengal (bamboo fort, 1831).</li></ul></div>"
+     "explanation": "<mark class=\"key\">Dudu Mian</mark>, son of Haji Shariatullah (founder of the Faraizi movement in Bengal), told peasants not to pay rent to zamindars.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Faraizi movement began in 1818 in eastern Bengal.</li><li>Titu Mir led the Wahabi-inspired peasant revolt in Bengal (bamboo fort, 1831).</li></ul></div>",
+     "ta": {
+      "text": "'நிலம் இறைவனுக்குச் சொந்தமானது'; அதன் மீது வாடகை அல்லது வரி வசூலிப்பது இறைச் சட்டத்துக்கு எதிரானது என அறிவித்தவர் யார்?",
+      "options": [
+       "ஷரியத்துல்லா",
+       "துது மியான்",
+       "டிட்டு மிர்",
+       "நோவா மியான்"
+      ],
+      "explanation": "வங்காளத்தில் பராசி இயக்கத்தை நிறுவிய ஹாஜி ஷரியத்துல்லாவின் மகன் <mark class=\"key\">துது மியான்</mark>, ஜமீன்தார்களுக்கு வாடகை செலுத்த வேண்டாம் என விவசாயிகளிடம் கூறினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பராசி இயக்கம் 1818-இல் கிழக்கு வங்காளத்தில் தொடங்கியது.</li><li>டிட்டு மிர் வங்காளத்தில் வஹாபி சார்ந்த விவசாயிகள் கிளர்ச்சியை நடத்தினார் (மூங்கில் கோட்டை, 1831).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -247,7 +407,17 @@
       "Captain Lakshmi"
      ],
      "answer": 0,
-     "explanation": "<mark class=\"key\">Usha Mehta</mark> ran the Congress Radio secretly in 1942.<div class=\"pts\"><b>📚 Also know</b><ul><li>Aruna Asaf Ali hoisted the flag at Gowalia Tank Maidan on 9 August 1942 — 'Heroine of 1942'.</li><li>Quit India Resolution: 8 August 1942, Bombay — 'Do or Die'.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Usha Mehta</mark> ran the Congress Radio secretly in 1942.<div class=\"pts\"><b>📚 Also know</b><ul><li>Aruna Asaf Ali hoisted the flag at Gowalia Tank Maidan on 9 August 1942 — 'Heroine of 1942'.</li><li>Quit India Resolution: 8 August 1942, Bombay — 'Do or Die'.</li></ul></div>",
+     "ta": {
+      "text": "வெள்ளையனே வெளியேறு இயக்கத்தின்போது பம்பாயிலிருந்து இரகசிய வானொலியை நடத்தியவர் யார்?",
+      "options": [
+       "உஷா மேத்தா",
+       "பிரீத்திலதா வதேதார்",
+       "அருணா ஆசப் அலி",
+       "கேப்டன் லட்சுமி"
+      ],
+      "explanation": "<mark class=\"key\">உஷா மேத்தா</mark> 1942-இல் காங்கிரஸ் வானொலியை இரகசியமாக நடத்தினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அருணா ஆசப் அலி 9 ஆகஸ்ட் 1942 அன்று கோவாலியா டேங்க் மைதானத்தில் கொடியேற்றினார் — '1942-இன் கதாநாயகி'.</li><li>வெள்ளையனே வெளியேறு தீர்மானம்: 8 ஆகஸ்ட் 1942, பம்பாய் — 'செய் அல்லது செத்து மடி'.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -260,7 +430,17 @@
       "Tej Bahadur"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">Sher Shah Suri</mark> defeated Humayun at Chausa (1539) and Kannauj (1540) and founded the Sur dynasty.<div class=\"pts\"><b>📚 Also know</b><ul><li>He introduced the silver 'rupiya', rebuilt the Grand Trunk Road, and built sarais.</li><li>Humayun regained Delhi in 1555.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Sher Shah Suri</mark> defeated Humayun at Chausa (1539) and Kannauj (1540) and founded the Sur dynasty.<div class=\"pts\"><b>📚 Also know</b><ul><li>He introduced the silver 'rupiya', rebuilt the Grand Trunk Road, and built sarais.</li><li>Humayun regained Delhi in 1555.</li></ul></div>",
+     "ta": {
+      "text": "சூர் வம்சத்தை நிறுவியவர்",
+      "options": [
+       "அக்பர்",
+       "ஷெர் ஷா",
+       "பாபர்",
+       "தேஜ் பகதூர்"
+      ],
+      "explanation": "<mark class=\"key\">ஷெர் ஷா சூரி</mark> சௌசா (1539), கன்னோசி (1540) போர்களில் ஹுமாயூனைத் தோற்கடித்துச் சூர் வம்சத்தை நிறுவினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவர் வெள்ளி 'ரூபியா'வை அறிமுகப்படுத்தினார், பெருஞ்சாலையை (Grand Trunk Road) மீண்டும் அமைத்தார், சத்திரங்களைக் கட்டினார்.</li><li>ஹுமாயூன் 1555-இல் டெல்லியை மீட்டார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -273,7 +453,17 @@
       "Peshwa (Pant Pradhan)"
      ],
      "answer": 0,
-     "explanation": "The <mark class=\"key\">Nyayadhish</mark> was in charge of justice.<div class=\"pts\"><b>📚 Also know</b><ul><li>Peshwa — prime minister · Sumant — foreign affairs · Panditrao — religious matters · Senapati — army.</li><li>Amatya — finance · Sachiv — correspondence · Mantri — king's daily affairs.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">Nyayadhish</mark> was in charge of justice.<div class=\"pts\"><b>📚 Also know</b><ul><li>Peshwa — prime minister · Sumant — foreign affairs · Panditrao — religious matters · Senapati — army.</li><li>Amatya — finance · Sachiv — correspondence · Mantri — king's daily affairs.</li></ul></div>",
+     "ta": {
+      "text": "சிவாஜியின் அஷ்டப்பிரதானில் தலைமை நீதிபதி எவ்வாறு அழைக்கப்பட்டார்?",
+      "options": [
+       "நியாயாதீஷ்",
+       "பண்டிட்ராவ்",
+       "சுமந்த்",
+       "பேஷ்வா (பந்த் பிரதான்)"
+      ],
+      "explanation": "<mark class=\"key\">நியாயாதீஷ்</mark> நீதித்துறைக்குப் பொறுப்பானவர்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பேஷ்வா — பிரதம அமைச்சர் · சுமந்த் — வெளியுறவு · பண்டிட்ராவ் — சமய விவகாரங்கள் · சேனாபதி — படை.</li><li>அமாத்யா — நிதி · சச்சிவ் — கடிதப் போக்குவரத்து · மந்திரி — மன்னரின் அன்றாட அலுவல்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -286,7 +476,17 @@
       "Ramananda"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">Surdas</mark>, a devotee of Krishna, wrote the Sursagar in Braj Bhasha.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tulsidas wrote the Ramcharitmanas (Awadhi) · Mirabai — Rajput princess, devotee of Krishna.</li><li>Tukaram was a Marathi saint (abhangs).</li></ul></div>"
+     "explanation": "<mark class=\"key\">Surdas</mark>, a devotee of Krishna, wrote the Sursagar in Braj Bhasha.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tulsidas wrote the Ramcharitmanas (Awadhi) · Mirabai — Rajput princess, devotee of Krishna.</li><li>Tukaram was a Marathi saint (abhangs).</li></ul></div>",
+     "ta": {
+      "text": "'ஆக்ராவின் பார்வையற்ற கவிஞர்' என அறியப்பட்ட அக்பர் காலக் கவிஞர் யார்?",
+      "options": [
+       "துக்காராம்",
+       "மீராபாய்",
+       "சூர்தாஸ்",
+       "ராமானந்தர்"
+      ],
+      "explanation": "கிருஷ்ண பக்தரான <mark class=\"key\">சூர்தாஸ்</mark> பிரஜ் பாஷையில் 'சூர்சாகர்' எழுதினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>துளசிதாசர் 'ராமசரிதமானஸ்' (அவதி) எழுதினார் · மீராபாய் — கிருஷ்ண பக்தையான ராஜபுத்திர இளவரசி.</li><li>துக்காராம் மராத்தியத் துறவி (அபங்கங்கள்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -299,7 +499,17 @@
       "Muhammad Iqbal — Urdu poet"
      ],
      "answer": 1,
-     "explanation": "The Konark temple (Odisha) is a SUN temple, built by Narasimhadeva I of the Eastern Ganga dynasty. So <mark class=\"key\">'Konark — Shiva temple'</mark> is wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>Baburnama (Tuzuk-i-Baburi) was written by Babur in Turki.</li><li>Iqbal wrote 'Saare Jahan Se Achha'.</li></ul></div>"
+     "explanation": "The Konark temple (Odisha) is a SUN temple, built by Narasimhadeva I of the Eastern Ganga dynasty. So <mark class=\"key\">'Konark — Shiva temple'</mark> is wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>Baburnama (Tuzuk-i-Baburi) was written by Babur in Turki.</li><li>Iqbal wrote 'Saare Jahan Se Achha'.</li></ul></div>",
+     "ta": {
+      "text": "தவறான இணையைக் கண்டறிக:",
+      "options": [
+       "பாபர்நாமா — சுயசரிதை",
+       "கோனார்க் — சிவன் கோயில்",
+       "குதுப்மினார் — வெற்றிக் கோபுரம்",
+       "முகமது இக்பால் — உருதுக் கவிஞர்"
+      ],
+      "explanation": "கோனார்க் கோயில் (ஒடிசா) கிழக்குக் கங்க வம்சத்தின் முதலாம் நரசிம்மதேவனால் கட்டப்பட்ட சூரியன் கோயில். எனவே <mark class=\"key\">'கோனார்க் — சிவன் கோயில்'</mark> தவறு.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பாபர்நாமா (துசுக்-இ-பாபரி) பாபரால் துருக்கிய மொழியில் எழுதப்பட்டது.</li><li>இக்பால் 'சாரே ஜஹான் சே அச்சா' எழுதினார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -312,7 +522,17 @@
       "1, 2, 3 and 4"
      ],
      "answer": 3,
-     "explanation": "All four periods are correct: <mark class=\"key\">1, 2, 3 and 4</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>1813 Charter Act gave ₹1 lakh a year for education · Macaulay's Minute 1835 · Wood's Despatch 1854 (Magna Carta of English education).</li><li>Hunter Commission 1882 · Sadler Commission 1917 · universities of Calcutta, Bombay and Madras: 1857.</li></ul></div>"
+     "explanation": "All four periods are correct: <mark class=\"key\">1, 2, 3 and 4</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>1813 Charter Act gave ₹1 lakh a year for education · Macaulay's Minute 1835 · Wood's Despatch 1854 (Magna Carta of English education).</li><li>Hunter Commission 1882 · Sadler Commission 1917 · universities of Calcutta, Bombay and Madras: 1857.</li></ul></div>",
+     "ta": {
+      "text": "பிரிட்டிஷ் இந்தியாவில் கல்வி பெரும்பாலும் நான்கு காலகட்டங்களாகப் பிரிக்கப்படுகிறது: 1. தொடக்கம் முதல் 1813 2. 1813–1853 3. 1854–1920 4. 1921–1947. இவற்றுள் சரியானவை எவை?",
+      "options": [
+       "1, 2 மட்டும்",
+       "1, 3 மட்டும்",
+       "2, 4 மட்டும்",
+       "1, 2, 3, 4"
+      ],
+      "explanation": "நான்கு காலகட்டங்களும் சரி: <mark class=\"key\">1, 2, 3, 4</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1813 பட்டயச் சட்டம் கல்விக்கு ஆண்டுக்கு ₹1 லட்சம் ஒதுக்கியது · மெக்காலே குறிப்பு 1835 · வுட்டின் அறிக்கை 1854 (ஆங்கிலக் கல்வியின் மகாசாசனம்).</li><li>ஹண்டர் குழு 1882 · சாட்லர் குழு 1917 · கல்கத்தா, பம்பாய், சென்னைப் பல்கலைக்கழகங்கள்: 1857.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -325,7 +545,17 @@
       "(1), (2) and (4)"
      ],
      "answer": 2,
-     "explanation": "Hoysalas ruled from Dwarasamudra (Halebidu), Yadavas from Devagiri, Pallavas from Kanchipuram. Only <mark class=\"key\">Kakatiyas — Warangal (3)</mark> is right.<div class=\"pts\"><b>📚 Also know</b><ul><li>Pandyas — Madurai · Cholas — Thanjavur, later Gangaikonda Cholapuram.</li><li>Rani Rudramadevi was a famous Kakatiya ruler.</li></ul></div>"
+     "explanation": "Hoysalas ruled from Dwarasamudra (Halebidu), Yadavas from Devagiri, Pallavas from Kanchipuram. Only <mark class=\"key\">Kakatiyas — Warangal (3)</mark> is right.<div class=\"pts\"><b>📚 Also know</b><ul><li>Pandyas — Madurai · Cholas — Thanjavur, later Gangaikonda Cholapuram.</li><li>Rani Rudramadevi was a famous Kakatiya ruler.</li></ul></div>",
+     "ta": {
+      "text": "வம்சம், தலைநகர் இணைகளில் சரியாகப் பொருந்தியது எது?<br>1. ஹொய்சாளர் — தேவகிரி<br>2. யாதவர் — துவாரசமுத்திரம்<br>3. காகதீயர் — வாரங்கல்<br>4. பல்லவர் — மதுரை",
+      "options": [
+       "(1), (2)",
+       "(3), (4)",
+       "(3) மட்டும்",
+       "(1), (2), (4)"
+      ],
+      "explanation": "ஹொய்சாளர்கள் துவாரசமுத்திரத்திலிருந்தும் (ஹளேபீடு), யாதவர்கள் தேவகிரியிலிருந்தும், பல்லவர்கள் காஞ்சிபுரத்திலிருந்தும் ஆண்டனர். <mark class=\"key\">காகதீயர் — வாரங்கல் (3)</mark> மட்டுமே சரி.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பாண்டியர் — மதுரை · சோழர் — தஞ்சாவூர், பின்னர் கங்கைகொண்ட சோழபுரம்.</li><li>ராணி ருத்ரமாதேவி புகழ்பெற்ற காகதீய ஆட்சியாளர்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -338,7 +568,17 @@
       "(1) and (3)"
      ],
      "answer": 0,
-     "explanation": "Malik Kafur was Alauddin Khalji's general, and the 'Forty' (Turkan-i-Chahalgani) was formed by Iltutmish. So <mark class=\"key\">(2) and (4)</mark> are wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>Aibak was called 'Lakh Baksh' (giver of lakhs) for his generosity.</li><li>Muhammad bin Tughlaq: token copper currency, shifting capital to Daulatabad.</li></ul></div>"
+     "explanation": "Malik Kafur was Alauddin Khalji's general, and the 'Forty' (Turkan-i-Chahalgani) was formed by Iltutmish. So <mark class=\"key\">(2) and (4)</mark> are wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>Aibak was called 'Lakh Baksh' (giver of lakhs) for his generosity.</li><li>Muhammad bin Tughlaq: token copper currency, shifting capital to Daulatabad.</li></ul></div>",
+     "ta": {
+      "text": "தவறாகப் பொருத்தப்பட்ட இணைகள் எவை?<br>1. குத்புதீன் ஐபக் — லாக் பக்ஷ்<br>2. இல்துத்மிஷ் — மாலிக் காபூர்<br>3. முகமது பின் துக்ளக் — அடையாள நாணயம்<br>4. பெரோஸ் துக்ளக் — நாற்பதின்மர் (சாஹல்கானி)",
+      "options": [
+       "(2), (4)",
+       "(2), (3)",
+       "(1), (2)",
+       "(1), (3)"
+      ],
+      "explanation": "மாலிக் காபூர் அலாவுதீன் கில்ஜியின் தளபதி; 'நாற்பதின்மர்' (துர்கான்-இ-சாஹல்கானி) இல்துத்மிஷால் உருவாக்கப்பட்டது. எனவே <mark class=\"key\">(2), (4)</mark> தவறு.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஐபக் தனது வள்ளல் தன்மைக்காக 'லாக் பக்ஷ்' (லட்சங்களை வழங்குபவர்) என அழைக்கப்பட்டார்.</li><li>முகமது பின் துக்ளக்: செப்பு அடையாள நாணயம், தலைநகரைத் தௌலதாபாத்துக்கு மாற்றியது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -351,7 +591,17 @@
       "(i) and (iii) only"
      ],
      "answer": 2,
-     "explanation": "The early Congress (Moderates) sought all three — <mark class=\"key\">(i), (ii) and (iii)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Moderates used 'prayer, petition and protest' · leaders: Naoroji, Gokhale, Pherozeshah Mehta, Surendranath Banerjee.</li><li>Extremists (Lal-Bal-Pal) demanded Swaraj.</li></ul></div>"
+     "explanation": "The early Congress (Moderates) sought all three — <mark class=\"key\">(i), (ii) and (iii)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Moderates used 'prayer, petition and protest' · leaders: Naoroji, Gokhale, Pherozeshah Mehta, Surendranath Banerjee.</li><li>Extremists (Lal-Bal-Pal) demanded Swaraj.</li></ul></div>",
+     "ta": {
+      "text": "இந்திய தேசிய காங்கிரஸின் தொடக்ககால முக்கிய நோக்கங்கள் எவை?<br>(i) அரசில் இந்தியர்களுக்குப் பிரதிநிதித்துவம்<br>(ii) தேசிய ஒற்றுமையை வளர்த்தல்<br>(iii) பொதுக் கருத்தைப் பயிற்றுவித்து ஒருங்கிணைத்தல்",
+      "options": [
+       "(i) மட்டும்",
+       "(ii), (iii) மட்டும்",
+       "(i), (ii), (iii)",
+       "(i), (iii) மட்டும்"
+      ],
+      "explanation": "தொடக்ககாலக் காங்கிரஸ் (மிதவாதிகள்) மூன்றையும் நாடியது — <mark class=\"key\">(i), (ii), (iii)</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மிதவாதிகள் 'வேண்டுகோள், மனு, எதிர்ப்பு' முறையைப் பயன்படுத்தினர் · தலைவர்கள்: நௌரோஜி, கோகலே, பெரோஸ்ஷா மேத்தா, சுரேந்திரநாத் பானர்ஜி.</li><li>தீவிரவாதிகள் (லால்-பால்-பால்) சுயராஜ்யத்தைக் கோரினர்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -364,7 +614,17 @@
       "Sri Lanka"
      ],
      "answer": 0,
-     "explanation": "Tagore wrote 'Jana Gana Mana' (India) and 'Amar Shonar Bangla' (<mark class=\"key\">Bangladesh</mark>).<div class=\"pts\"><b>📚 Also know</b><ul><li>Sri Lanka's anthem was written by his student Ananda Samarakoon.</li><li>Jana Gana Mana was first sung at the Calcutta INC session (1911); adopted 24 January 1950 (52 seconds).</li></ul></div>"
+     "explanation": "Tagore wrote 'Jana Gana Mana' (India) and 'Amar Shonar Bangla' (<mark class=\"key\">Bangladesh</mark>).<div class=\"pts\"><b>📚 Also know</b><ul><li>Sri Lanka's anthem was written by his student Ananda Samarakoon.</li><li>Jana Gana Mana was first sung at the Calcutta INC session (1911); adopted 24 January 1950 (52 seconds).</li></ul></div>",
+     "ta": {
+      "text": "இரவீந்திரநாத் தாகூர் இந்தியாவுக்கும் எந்த நாட்டுக்கும் தேசிய கீதங்களை இயற்றினார்?",
+      "options": [
+       "வங்கதேசம்",
+       "பாகிஸ்தான்",
+       "இங்கிலாந்து",
+       "இலங்கை"
+      ],
+      "explanation": "தாகூர் 'ஜன கண மன' (இந்தியா), 'அமர் சோனார் பங்களா' (<mark class=\"key\">வங்கதேசம்</mark>) ஆகியவற்றை எழுதினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இலங்கையின் தேசிய கீதத்தை அவரது மாணவர் ஆனந்த சமரகோன் எழுதினார்.</li><li>ஜன கண மன முதலில் கல்கத்தா காங்கிரஸ் மாநாட்டில் (1911) பாடப்பட்டது; 24 ஜனவரி 1950 அன்று ஏற்கப்பட்டது (52 வினாடிகள்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -377,7 +637,17 @@
       "Tarabai Shinde"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">Pandita Ramabai</mark> started Sharada Sadan in Bombay in 1889 (later moved to Pune).<div class=\"pts\"><b>📚 Also know</b><ul><li>She founded the Arya Mahila Samaj and wrote 'The High-Caste Hindu Woman'.</li><li>Tarabai Shinde wrote 'Stri Purush Tulana' (1882).</li></ul></div>"
+     "explanation": "<mark class=\"key\">Pandita Ramabai</mark> started Sharada Sadan in Bombay in 1889 (later moved to Pune).<div class=\"pts\"><b>📚 Also know</b><ul><li>She founded the Arya Mahila Samaj and wrote 'The High-Caste Hindu Woman'.</li><li>Tarabai Shinde wrote 'Stri Purush Tulana' (1882).</li></ul></div>",
+     "ta": {
+      "text": "இந்து விதவைகளுக்காகப் பம்பாயில் சாரதா சதனை (கல்வி இல்லம்) திறந்தவர் யார்?",
+      "options": [
+       "மூவலூர் இராமாமிர்தம்",
+       "டாக்டர் முத்துலட்சுமி ரெட்டி",
+       "பண்டித ரமாபாய்",
+       "தாராபாய் ஷிண்டே"
+      ],
+      "explanation": "<mark class=\"key\">பண்டித ரமாபாய்</mark> 1889-இல் பம்பாயில் சாரதா சதனைத் தொடங்கினார் (பின்னர் பூனாவுக்கு மாற்றப்பட்டது).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவர் ஆர்ய மகிளா சமாஜை நிறுவி, 'The High-Caste Hindu Woman' நூலை எழுதினார்.</li><li>தாராபாய் ஷிண்டே 'ஸ்திரீ புருஷ துலனா' (1882) எழுதினார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -390,7 +660,17 @@
       "Kalpana Dutt"
      ],
      "answer": 2,
-     "explanation": "Captain <mark class=\"key\">Lakshmi Sahgal</mark> (Lakshmi Swaminathan, of Madras) led the women's regiment of the INA.<div class=\"pts\"><b>📚 Also know</b><ul><li>Subhas Chandra Bose took charge of the INA in 1943 · 'Give me blood, I will give you freedom' · 'Dilli Chalo'.</li><li>INA trials at the Red Fort (1945) united the nation.</li></ul></div>"
+     "explanation": "Captain <mark class=\"key\">Lakshmi Sahgal</mark> (Lakshmi Swaminathan, of Madras) led the women's regiment of the INA.<div class=\"pts\"><b>📚 Also know</b><ul><li>Subhas Chandra Bose took charge of the INA in 1943 · 'Give me blood, I will give you freedom' · 'Dilli Chalo'.</li><li>INA trials at the Red Fort (1945) united the nation.</li></ul></div>",
+     "ta": {
+      "text": "இந்திய தேசிய இராணுவத்தின் ஜான்சி ராணி படைப்பிரிவுக்குத் தலைமை தாங்கியவர் யார்?",
+      "options": [
+       "அருணா ஆசப் அலி",
+       "உஷா மேத்தா",
+       "கேப்டன் லட்சுமி",
+       "கல்பனா தத்"
+      ],
+      "explanation": "சென்னையைச் சேர்ந்த கேப்டன் <mark class=\"key\">லட்சுமி சேகல்</mark> (லட்சுமி சுவாமிநாதன்) இந்திய தேசிய இராணுவத்தின் பெண்கள் படைப்பிரிவுக்குத் தலைமை தாங்கினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சுபாஷ் சந்திர போஸ் 1943-இல் இந்திய தேசிய இராணுவத்தின் பொறுப்பை ஏற்றார் · 'எனக்கு இரத்தம் கொடுங்கள், நான் உங்களுக்குச் சுதந்திரம் தருகிறேன்' · 'டெல்லி சலோ'.</li><li>செங்கோட்டையில் நடந்த இந்திய தேசிய இராணுவ விசாரணைகள் (1945) நாட்டை ஒன்றிணைத்தன.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -403,7 +683,17 @@
       "S.R. Rao"
      ],
      "answer": 1,
-     "explanation": "The excavations of 1921–22 were carried out under <mark class=\"key\">Sir John Marshall</mark>, Director-General of the ASI, who announced the Indus civilisation in 1924.<div class=\"pts\"><b>📚 Also know</b><ul><li>Daya Ram Sahni (Harappa) and R.D. Banerji (Mohenjodaro) led the digs.</li><li>Mortimer Wheeler excavated later (1940s).</li></ul></div>"
+     "explanation": "The excavations of 1921–22 were carried out under <mark class=\"key\">Sir John Marshall</mark>, Director-General of the ASI, who announced the Indus civilisation in 1924.<div class=\"pts\"><b>📚 Also know</b><ul><li>Daya Ram Sahni (Harappa) and R.D. Banerji (Mohenjodaro) led the digs.</li><li>Mortimer Wheeler excavated later (1940s).</li></ul></div>",
+     "ta": {
+      "text": "மொகஞ்சதாரோ, ஹரப்பா யாருடைய வழிகாட்டுதலில் அகழ்வாய்வு செய்யப்பட்டன?",
+      "options": [
+       "மார்டிமர் வீலர்",
+       "சர் ஜான் மார்ஷல்",
+       "அலெக்சாண்டர் கன்னிங்ஹாம்",
+       "எஸ்.ஆர். ராவ்"
+      ],
+      "explanation": "1921–22 அகழ்வாய்வுகள் இந்தியத் தொல்லியல் துறையின் தலைமை இயக்குநர் <mark class=\"key\">சர் ஜான் மார்ஷலின்</mark> கீழ் நடைபெற்றன; அவர் 1924-இல் சிந்துவெளி நாகரிகத்தை அறிவித்தார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தயாராம் சாஹ்னி (ஹரப்பா), ஆர்.டி. பானர்ஜி (மொகஞ்சதாரோ) அகழ்வாய்வுகளை நடத்தினர்.</li><li>மார்டிமர் வீலர் பின்னர் (1940-களில்) அகழ்வாய்வு செய்தார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -416,7 +706,17 @@
       "Immortality of the soul"
      ],
      "answer": 3,
-     "explanation": "The four truths are: life is suffering, desire causes it, suffering can end, and the Eightfold Path ends it. Buddhism does not teach an immortal soul — <mark class=\"key\">immortality of the soul</mark> is not one of them.<div class=\"pts\"><b>📚 Also know</b><ul><li>Buddha: born at Lumbini, enlightened at Bodh Gaya, first sermon at Sarnath, died at Kushinagar.</li><li>Tripitakas are in Pali.</li></ul></div>"
+     "explanation": "The four truths are: life is suffering, desire causes it, suffering can end, and the Eightfold Path ends it. Buddhism does not teach an immortal soul — <mark class=\"key\">immortality of the soul</mark> is not one of them.<div class=\"pts\"><b>📚 Also know</b><ul><li>Buddha: born at Lumbini, enlightened at Bodh Gaya, first sermon at Sarnath, died at Kushinagar.</li><li>Tripitakas are in Pali.</li></ul></div>",
+     "ta": {
+      "text": "புத்தமதத்தின் நான்கு உயரிய உண்மைகளில் இடம்பெறாதது",
+      "options": [
+       "துன்பம்",
+       "துன்பத்தின் காரணம்",
+       "துன்பம் நீங்குதல்",
+       "ஆன்மாவின் அழியாமை"
+      ],
+      "explanation": "நான்கு உண்மைகள்: வாழ்க்கை துன்பமயமானது, ஆசையே அதன் காரணம், துன்பம் நீங்கக்கூடியது, எண்வகை வழி அதை நீக்கும். புத்தமதம் அழியாத ஆன்மாவைப் போதிப்பதில்லை — <mark class=\"key\">ஆன்மாவின் அழியாமை</mark> அவற்றுள் ஒன்றல்ல.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>புத்தர்: லும்பினியில் பிறந்தார், புத்தகயாவில் ஞானம் பெற்றார், சாரநாத்தில் முதல் போதனை, குசிநகரில் மறைந்தார்.</li><li>திரிபிடகங்கள் பாலி மொழியில் உள்ளன.</li></ul></div>"
+     }
     }
    ]
   }
