@@ -29,7 +29,17 @@
       "20"
      ],
      "answer": 3,
-     "explanation": "Other = HCF × LCM ÷ given number = 4 × 80 ÷ 16 = <mark class=\"key\">20</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li></ul></div>"
+     "explanation": "Other = HCF × LCM ÷ given number = 4 × 80 ÷ 16 = <mark class=\"key\">20</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li></ul></div>",
+     "ta": {
+      "text": "இரு எண்களின் மீ.பொ.கா. 4, மீ.சி.ம. 80. ஓர் எண் 16 எனில், மற்றொன்றைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மற்றொன்று = மீ.பொ.கா. × மீ.சி.ம. ÷ கொடுக்கப்பட்ட எண் = 4 × 80 ÷ 16 = <mark class=\"key\">20</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இரு எண்களின் பெருக்கற்பலன் = மீ.பொ.கா. × மீ.சி.ம. (இரண்டு எண்களுக்கு மட்டும்).</li><li>பின்னங்களின் மீ.பொ.கா. = தொகுதிகளின் மீ.பொ.கா. ÷ பகுதிகளின் மீ.சி.ம.; பின்னங்களின் மீ.சி.ம. = தொகுதிகளின் மீ.சி.ம. ÷ பகுதிகளின் மீ.பொ.கா.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "43"
      ],
      "answer": 0,
-     "explanation": "n = (last − first)/d + 1 = (204 − 4)/5 + 1 = <mark class=\"key\">41</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1² + 2² + … + n² = n(n + 1)(2n + 1)/6 · 1³ + … + n³ = [n(n + 1)/2]².</li><li>nth term of an AP = a + (n − 1)d · sum = n/2 [2a + (n − 1)d] = n/2 (first + last).</li></ul></div>"
+     "explanation": "n = (last − first)/d + 1 = (204 − 4)/5 + 1 = <mark class=\"key\">41</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1² + 2² + … + n² = n(n + 1)(2n + 1)/6 · 1³ + … + n³ = [n(n + 1)/2]².</li><li>nth term of an AP = a + (n − 1)d · sum = n/2 [2a + (n − 1)d] = n/2 (first + last).</li></ul></div>",
+     "ta": {
+      "text": "4, 9, 14, …, 204 என்ற கூட்டுத்தொடரில் எத்தனை உறுப்புகள் உள்ளன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "n = (கடைசி − முதல்)/d + 1 = (204 − 4)/5 + 1 = <mark class=\"key\">41</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1² + 2² + … + n² = n(n + 1)(2n + 1)/6 · 1³ + … + n³ = [n(n + 1)/2]².</li><li>கூட்டுத்தொடரின் n-ஆவது உறுப்பு = a + (n − 1)d · கூடுதல் = n/2 [2a + (n − 1)d] = n/2 (முதல் + கடைசி).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "11,088 cm²"
      ],
      "answer": 1,
-     "explanation": "2πr = 264 → r = 42 cm → area = 22/7 × 42² = <mark class=\"key\">5,544 cm²</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Rhombus area = ½ d₁d₂ · square area = ½ (diagonal)².</li><li>Side up by x% → area up by (2x + x²/100)%.</li></ul></div>"
+     "explanation": "2πr = 264 → r = 42 cm → area = 22/7 × 42² = <mark class=\"key\">5,544 cm²</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Rhombus area = ½ d₁d₂ · square area = ½ (diagonal)².</li><li>Side up by x% → area up by (2x + x²/100)%.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு வட்டத்தின் சுற்றளவு 264 செ.மீ. அதன் பரப்பளவைக் காண்க. (π = 22/7)",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "2πr = 264 → r = 42 செ.மீ. → பரப்பளவு = 22/7 × 42² = <mark class=\"key\">5,544 செ.மீ.²</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சாய்சதுரப் பரப்பு = ½ d₁d₂ · சதுரப் பரப்பு = ½ (மூலைவிட்டம்)².</li><li>பக்கம் x% கூடினால் → பரப்பளவு (2x + x²/100)% கூடும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "22%"
      ],
      "answer": 1,
-     "explanation": "Interest = 3 × P in 15 years → R = 3 × 100/15 = <mark class=\"key\">20%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>SI = PRT/100 · Amount = P + SI.</li><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li></ul></div>"
+     "explanation": "Interest = 3 × P in 15 years → R = 3 × 100/15 = <mark class=\"key\">20%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>SI = PRT/100 · Amount = P + SI.</li><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li></ul></div>",
+     "ta": {
+      "text": "தனிவட்டியில் ஒரு தொகை 15 ஆண்டுகளில் நான்கு மடங்காகிறது. வட்டி வீதம் என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "15 ஆண்டுகளில் வட்டி = 3 × P → R = 3 × 100/15 = <mark class=\"key\">20%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனிவட்டி = PRT/100 · தொகை = P + தனிவட்டி.</li><li>தனிவட்டியில் T ஆண்டுகளில் ஒரு தொகை n மடங்கானால் → R = 100(n − 1)/T.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "16"
      ],
      "answer": 2,
-     "explanation": "Number = (12/3)³ = 4³ = <mark class=\"key\">64</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Sphere: V = ⁴⁄₃πr³, SA = 4πr² · hemisphere TSA = 3πr².</li><li>Cube: V = a³, TSA = 6a² · cuboid: V = lbh, TSA = 2(lb + bh + hl).</li></ul></div>"
+     "explanation": "Number = (12/3)³ = 4³ = <mark class=\"key\">64</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Sphere: V = ⁴⁄₃πr³, SA = 4πr² · hemisphere TSA = 3πr².</li><li>Cube: V = a³, TSA = 6a² · cuboid: V = lbh, TSA = 2(lb + bh + hl).</li></ul></div>",
+     "ta": {
+      "text": "12 செ.மீ. ஆரமுள்ள ஓர் உலோகக் கோளம் உருக்கப்பட்டு 3 செ.மீ. ஆரமுள்ள சிறு கோளங்களாக வார்க்கப்படுகிறது. எத்தனை சிறு கோளங்கள் கிடைக்கும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "எண்ணிக்கை = (12/3)³ = 4³ = <mark class=\"key\">64</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கோளம்: V = ⁴⁄₃πr³, புறப்பரப்பு = 4πr² · அரைக்கோள மொ.பு.ப. = 3πr².</li><li>கனசதுரம்: V = a³, மொ.பு.ப. = 6a² · கனச்செவ்வகம்: V = lbh, மொ.பு.ப. = 2(lb + bh + hl).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "27"
      ],
      "answer": 1,
-     "explanation": "7 + 8 + 14 = <mark class=\"key\">29</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares to remember: 11² = 121, 12² = 144, 13² = 169, 14² = 196, 15² = 225.</li><li>√(a + b) is NOT √a + √b.</li></ul></div>"
+     "explanation": "7 + 8 + 14 = <mark class=\"key\">29</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares to remember: 11² = 121, 12² = 144, 13² = 169, 14² = 196, 15² = 225.</li><li>√(a + b) is NOT √a + √b.</li></ul></div>",
+     "ta": {
+      "text": "√49 + √64 + √196-இன் மதிப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "7 + 8 + 14 = <mark class=\"key\">29</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நினைவில் கொள்ள வேண்டிய வர்க்கங்கள்: 11² = 121, 12² = 144, 13² = 169, 14² = 196, 15² = 225.</li><li>√(a + b) என்பது √a + √b அல்ல.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "30 days"
      ],
      "answer": 3,
-     "explanation": "B's one day = 1/10 − 1/15 = 1/30 → B alone = <mark class=\"key\">30 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (men × days × hours ÷ work).</li><li>A and B together: ab/(a + b) days.</li></ul></div>"
+     "explanation": "B's one day = 1/10 − 1/15 = 1/30 → B alone = <mark class=\"key\">30 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (men × days × hours ÷ work).</li><li>A and B together: ab/(a + b) days.</li></ul></div>",
+     "ta": {
+      "text": "A, B இருவரும் சேர்ந்து ஒரு வேலையை 10 நாட்களில் செய்வர். A தனியாக அதை 15 நாட்களில் செய்வார். B தனியாக அதை எத்தனை நாட்களில் செய்வார்?",
+      "options": [
+       "5 நாட்கள்",
+       "45 நாட்கள்",
+       "25 நாட்கள்",
+       "30 நாட்கள்"
+      ],
+      "explanation": "B-இன் ஒரு நாள் வேலை = 1/10 − 1/15 = 1/30 → B தனியாக = <mark class=\"key\">30 நாட்கள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (ஆட்கள் × நாட்கள் × மணிகள் ÷ வேலை).</li><li>A, B இருவரும் சேர்ந்து: ab/(a + b) நாட்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "160 cm²"
      ],
      "answer": 0,
-     "explanation": "Area = ½ × d₁ × d₂ = ½ × 24 × 32 = <mark class=\"key\">384 cm²</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Rectangle: area lb, perimeter 2(l + b), diagonal √(l² + b²).</li><li>Side up by x% → area up by (2x + x²/100)%.</li></ul></div>"
+     "explanation": "Area = ½ × d₁ × d₂ = ½ × 24 × 32 = <mark class=\"key\">384 cm²</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Rectangle: area lb, perimeter 2(l + b), diagonal √(l² + b²).</li><li>Side up by x% → area up by (2x + x²/100)%.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு சாய்சதுரத்தின் மூலைவிட்டங்கள் 24 செ.மீ., 32 செ.மீ. அதன் பரப்பளவைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "பரப்பளவு = ½ × d₁ × d₂ = ½ × 24 × 32 = <mark class=\"key\">384 செ.மீ.²</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>செவ்வகம்: பரப்பளவு lb, சுற்றளவு 2(l + b), மூலைவிட்டம் √(l² + b²).</li><li>பக்கம் x% கூடினால் → பரப்பளவு (2x + x²/100)% கூடும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "192"
      ],
      "answer": 1,
-     "explanation": "Numbers = 2k and 3k with k = HCF = 16 → 32 and 48 → LCM = 16 × 2 × 3 = <mark class=\"key\">96</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF always divides the LCM; two consecutive numbers always have HCF 1.</li><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li></ul></div>"
+     "explanation": "Numbers = 2k and 3k with k = HCF = 16 → 32 and 48 → LCM = 16 × 2 × 3 = <mark class=\"key\">96</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF always divides the LCM; two consecutive numbers always have HCF 1.</li><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li></ul></div>",
+     "ta": {
+      "text": "இரு எண்கள் 2 : 3 என்ற விகிதத்தில் உள்ளன; அவற்றின் மீ.பொ.கா. 16. அவற்றின் மீ.சி.ம.-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "எண்கள் = 2k, 3k; k = மீ.பொ.கா. = 16 → 32, 48 → மீ.சி.ம. = 16 × 2 × 3 = <mark class=\"key\">96</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மீ.பொ.கா. எப்போதும் மீ.சி.ம.-ஐ வகுக்கும்; அடுத்தடுத்த இரு எண்களின் மீ.பொ.கா. எப்போதும் 1.</li><li>பின்னங்களின் மீ.பொ.கா. = தொகுதிகளின் மீ.பொ.கா. ÷ பகுதிகளின் மீ.சி.ம.; பின்னங்களின் மீ.சி.ம. = தொகுதிகளின் மீ.சி.ம. ÷ பகுதிகளின் மீ.பொ.கா.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "₹720"
      ],
      "answer": 1,
-     "explanation": "SI = PRT/100 = 4,000 × 5 × 3/100 = <mark class=\"key\">₹600</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li><li>SI = PRT/100 · Amount = P + SI.</li></ul></div>"
+     "explanation": "SI = PRT/100 = 4,000 × 5 × 3/100 = <mark class=\"key\">₹600</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li><li>SI = PRT/100 · Amount = P + SI.</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு 5% வீதத்தில் ₹4,000-க்கு 3 ஆண்டுகளுக்கான தனிவட்டியைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "தனிவட்டி = PRT/100 = 4,000 × 5 × 3/100 = <mark class=\"key\">₹600</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனிவட்டியில் T ஆண்டுகளில் ஒரு தொகை n மடங்கானால் → R = 100(n − 1)/T.</li><li>தனிவட்டி = PRT/100 · தொகை = P + தனிவட்டி.</li></ul></div>"
+     }
     }
    ]
   },
@@ -164,7 +264,17 @@
       "DKAZS"
      ],
      "answer": 1,
-     "explanation": "Each letter moves −1 (W → V) → TABLE becomes <mark class=\"key\">SZAKD</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li><li>Common codes: shift +k / −k, opposite letter (27 − n), reverse order, position sum.</li></ul></div>"
+     "explanation": "Each letter moves −1 (W → V) → TABLE becomes <mark class=\"key\">SZAKD</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li><li>Common codes: shift +k / −k, opposite letter (27 − n), reverse order, position sum.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு குறியீட்டில் WINDOW என்பது VHMCNV என எழுதப்படுகிறது. அதே குறியீட்டில் TABLE எவ்வாறு எழுதப்படும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஒவ்வோர் எழுத்தும் −1 நகர்கிறது (W → V) → TABLE என்பது <mark class=\"key\">SZAKD</mark> ஆகும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எதிர் எழுத்துகளின் கூடுதல் 27: A–Z, B–Y, C–X, M–N.</li><li>பொதுவான குறியீடுகள்: +k / −k நகர்வு, எதிர் எழுத்து (27 − n), தலைகீழ் வரிசை, இட எண் கூடுதல்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -177,7 +287,17 @@
       "Mother"
      ],
      "answer": 3,
-     "explanation": "Siva is Lakshmi's son and Sudha is Siva's sister, so Lakshmi is Sudha's mother. → <mark class=\"key\">Mother</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Draw a small family tree: + for male, − for female, = for couple.</li><li>'Only son of my father' = me (if I am male) · 'my mother's only daughter' = me (if I am female) or my sister.</li></ul></div>"
+     "explanation": "Siva is Lakshmi's son and Sudha is Siva's sister, so Lakshmi is Sudha's mother. → <mark class=\"key\">Mother</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Draw a small family tree: + for male, − for female, = for couple.</li><li>'Only son of my father' = me (if I am male) · 'my mother's only daughter' = me (if I am female) or my sister.</li></ul></div>",
+     "ta": {
+      "text": "சுதா சிவாவின் சகோதரி. சிவா லட்சுமியின் மகன். லட்சுமிக்கும் சுதாவுக்கும் உள்ள உறவு என்ன?",
+      "options": [
+       "சகோதரி",
+       "பாட்டி",
+       "அத்தை",
+       "தாய்"
+      ],
+      "explanation": "சிவா லட்சுமியின் மகன்; சுதா சிவாவின் சகோதரி; எனவே லட்சுமி சுதாவின் தாய். → <mark class=\"key\">தாய்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சிறிய குடும்ப மரம் வரைக: ஆணுக்கு +, பெண்ணுக்கு −, தம்பதிக்கு =.</li><li>'என் தந்தையின் ஒரே மகன்' = நான் (நான் ஆணாக இருந்தால்) · 'என் தாயின் ஒரே மகள்' = நான் (நான் பெண்ணாக இருந்தால்) அல்லது என் சகோதரி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -190,7 +310,17 @@
       "729"
      ],
      "answer": 1,
-     "explanation": "Pattern: n³ + 1 (n = 4, 5, …) → <mark class=\"key\">730</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check differences first; if they grow, check the differences of the differences.</li><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li></ul></div>"
+     "explanation": "Pattern: n³ + 1 (n = 4, 5, …) → <mark class=\"key\">730</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check differences first; if they grow, check the differences of the differences.</li><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li></ul></div>",
+     "ta": {
+      "text": "அடுத்த உறுப்பைக் காண்க: 65, 126, 217, 344, 513, ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: n³ + 1 (n = 4, 5, …) → <mark class=\"key\">730</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதலில் வித்தியாசங்களைப் பாருங்கள்; அவை கூடினால், வித்தியாசங்களின் வித்தியாசங்களைப் பாருங்கள்.</li><li>1–20 வரையிலான வர்க்கங்களும் 1–12 வரையிலான கனங்களும் தொடர் வினாக்களில் நேரத்தை மிச்சப்படுத்தும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -203,7 +333,17 @@
       "Saturday"
      ],
      "answer": 1,
-     "explanation": "100 ÷ 7 leaves 2 (odd days) → Wednesday + 2 = <mark class=\"key\">Friday</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Leap year: divisible by 4; century years must be divisible by 400.</li><li>Clock angle = |30H − 5.5M| · the hands coincide 11 times in 12 hours.</li></ul></div>"
+     "explanation": "100 ÷ 7 leaves 2 (odd days) → Wednesday + 2 = <mark class=\"key\">Friday</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Leap year: divisible by 4; century years must be divisible by 400.</li><li>Clock angle = |30H − 5.5M| · the hands coincide 11 times in 12 hours.</li></ul></div>",
+     "ta": {
+      "text": "இன்று புதன்கிழமை எனில், 100 நாட்களுக்குப் பின் என்ன கிழமை?",
+      "options": [
+       "ஞாயிற்றுக்கிழமை",
+       "வெள்ளிக்கிழமை",
+       "வியாழக்கிழமை",
+       "சனிக்கிழமை"
+      ],
+      "explanation": "100 ÷ 7 மீதி 2 (மிகை நாட்கள்) → புதன் + 2 = <mark class=\"key\">வெள்ளிக்கிழமை</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>லீப் ஆண்டு: 4-ஆல் வகுபடும்; நூற்றாண்டு ஆண்டுகள் 400-ஆல் வகுபட வேண்டும்.</li><li>கடிகாரக் கோணம் = |30H − 5.5M| · 12 மணி நேரத்தில் முட்கள் 11 முறை ஒன்றிணையும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -216,7 +356,17 @@
       "17"
      ],
      "answer": 2,
-     "explanation": "Rule: a + b means (a + b) × (a − b). Check: 15, 77 ✓ → 5 + 3 = <mark class=\"key\">16</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Try common rules: a × b ± a, a² + b², a × b + (a + b), (a + b) × (a − b).</li><li>The rule must work for EVERY given example before you use it.</li></ul></div>"
+     "explanation": "Rule: a + b means (a + b) × (a − b). Check: 15, 77 ✓ → 5 + 3 = <mark class=\"key\">16</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Try common rules: a × b ± a, a² + b², a × b + (a + b), (a + b) × (a − b).</li><li>The rule must work for EVERY given example before you use it.</li></ul></div>",
+     "ta": {
+      "text": "8 + 7 = 15, 9 + 2 = 77 எனில், 5 + 3 = ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "விதி: a + b என்பது (a + b) × (a − b). சரிபார்ப்பு: 15, 77 ✓ → 5 + 3 = <mark class=\"key\">16</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பொதுவான விதிகளை முயல்க: a × b ± a, a² + b², a × b + (a + b), (a + b) × (a − b).</li><li>விதியைப் பயன்படுத்தும் முன் அது கொடுக்கப்பட்ட ஒவ்வோர் எடுத்துக்காட்டுக்கும் பொருந்த வேண்டும்.</li></ul></div>"
+     }
     }
    ]
   },
@@ -234,7 +384,17 @@
       "17 April 1996"
      ],
      "answer": 2,
-     "explanation": "The TN SHRC was set up on <mark class=\"key\">17 April 1997</mark> under the Protection of Human Rights Act, 1993.<div class=\"pts\"><b>📚 Also know</b><ul><li>NHRC: 12 October 1993.</li><li>Human Rights Day: 10 December (UDHR, 1948).</li></ul></div>"
+     "explanation": "The TN SHRC was set up on <mark class=\"key\">17 April 1997</mark> under the Protection of Human Rights Act, 1993.<div class=\"pts\"><b>📚 Also know</b><ul><li>NHRC: 12 October 1993.</li><li>Human Rights Day: 10 December (UDHR, 1948).</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாடு மாநில மனித உரிமைகள் ஆணையம் அமைக்கப்பட்ட நாள்",
+      "options": [
+       "17 ஏப்ரல் 1991",
+       "17 ஏப்ரல் 1994",
+       "17 ஏப்ரல் 1997",
+       "17 ஏப்ரல் 1996"
+      ],
+      "explanation": "மனித உரிமைகள் பாதுகாப்புச் சட்டம், 1993-இன் கீழ் தமிழ்நாடு மாநில மனித உரிமைகள் ஆணையம் <mark class=\"key\">17 ஏப்ரல் 1997</mark> அன்று அமைக்கப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தேசிய மனித உரிமைகள் ஆணையம்: 12 அக்டோபர் 1993.</li><li>மனித உரிமைகள் தினம்: டிசம்பர் 10 (உலக மனித உரிமைகள் பிரகடனம், 1948).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -247,7 +407,17 @@
       "Bhutan"
      ],
      "answer": 3,
-     "explanation": "<mark class=\"key\">Bhutan</mark> — its fourth king, Jigme Singye Wangchuck, introduced GNH in the 1970s.<div class=\"pts\"><b>📚 Also know</b><ul><li>The UN World Happiness Report ranks Finland first in recent years.</li><li>International Day of Happiness: 20 March.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Bhutan</mark> — its fourth king, Jigme Singye Wangchuck, introduced GNH in the 1970s.<div class=\"pts\"><b>📚 Also know</b><ul><li>The UN World Happiness Report ranks Finland first in recent years.</li><li>International Day of Happiness: 20 March.</li></ul></div>",
+     "ta": {
+      "text": "முன்னேற்றத்தை அளவிட 'மொத்தத் தேசிய மகிழ்ச்சி'யைப் பயன்படுத்தும் நாடு எது?",
+      "options": [
+       "இந்தியா",
+       "வங்கதேசம்",
+       "ஸ்வீடன்",
+       "பூடான்"
+      ],
+      "explanation": "<mark class=\"key\">பூடான்</mark> — அதன் நான்காவது மன்னர் ஜிக்மே சிங்யே வாங்சுக் 1970-களில் மொத்தத் தேசிய மகிழ்ச்சியை அறிமுகப்படுத்தினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஐ.நா. உலக மகிழ்ச்சி அறிக்கையில் அண்மை ஆண்டுகளில் பின்லாந்து முதலிடம் வகிக்கிறது.</li><li>சர்வதேச மகிழ்ச்சி தினம்: மார்ச் 20.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -260,7 +430,17 @@
       "2006"
      ],
      "answer": 0,
-     "explanation": "The MTP Act was passed in <mark class=\"key\">1971</mark>; the 2021 amendment raised the limit to 24 weeks for special categories.<div class=\"pts\"><b>📚 Also know</b><ul><li>PCPNDT Act (1994) bans sex selection.</li></ul></div>"
+     "explanation": "The MTP Act was passed in <mark class=\"key\">1971</mark>; the 2021 amendment raised the limit to 24 weeks for special categories.<div class=\"pts\"><b>📚 Also know</b><ul><li>PCPNDT Act (1994) bans sex selection.</li></ul></div>",
+     "ta": {
+      "text": "மருத்துவ முறையில் கருக்கலைப்பை (MTP) இந்திய அரசு சட்டப்பூர்வமாக்கிய ஆண்டு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "MTP சட்டம் <mark class=\"key\">1971</mark>-இல் இயற்றப்பட்டது; 2021 திருத்தம் சிறப்புப் பிரிவினருக்கு வரம்பை 24 வாரங்களாக உயர்த்தியது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>PCPNDT சட்டம் (1994) பாலினத் தேர்வைத் தடை செய்கிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -273,7 +453,17 @@
       "1972"
      ],
      "answer": 2,
-     "explanation": "NSS was launched on 24 September <mark class=\"key\">1969</mark> (Gandhi centenary year) in colleges.<div class=\"pts\"><b>📚 Also know</b><ul><li>Motto: 'Not Me But You'.</li><li>NCC was formed in 1948.</li></ul></div>"
+     "explanation": "NSS was launched on 24 September <mark class=\"key\">1969</mark> (Gandhi centenary year) in colleges.<div class=\"pts\"><b>📚 Also know</b><ul><li>Motto: 'Not Me But You'.</li><li>NCC was formed in 1948.</li></ul></div>",
+     "ta": {
+      "text": "நாட்டு நலப்பணித் திட்டம் (NSS) அறிமுகப்படுத்தப்பட்ட ஆண்டு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "NSS 24 செப்டம்பர் <mark class=\"key\">1969</mark> அன்று (காந்தி நூற்றாண்டு ஆண்டு) கல்லூரிகளில் தொடங்கப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>குறிக்கோள்: 'எனக்காக அல்ல, உனக்காக' (Not Me But You).</li><li>தேசிய மாணவர் படை (NCC) 1948-இல் உருவாக்கப்பட்டது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -286,7 +476,17 @@
       "All the above"
      ],
      "answer": 3,
-     "explanation": "All three are owned by the Government of India → <mark class=\"key\">all the above</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Food Corporation of India (1965) handles procurement, storage and the PDS.</li><li>Maharatna, Navratna and Miniratna are categories of CPSEs.</li></ul></div>"
+     "explanation": "All three are owned by the Government of India → <mark class=\"key\">all the above</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Food Corporation of India (1965) handles procurement, storage and the PDS.</li><li>Maharatna, Navratna and Miniratna are categories of CPSEs.</li></ul></div>",
+     "ta": {
+      "text": "பின்வருவனவற்றுள் பொதுத்துறை நிறுவனம் எது?",
+      "options": [
+       "FCI — இந்திய உணவுக் கழகம்",
+       "FCI — இந்திய உரக் கழகம்",
+       "JCI — இந்திய சணல் கழகம்",
+       "மேற்கூறிய அனைத்தும்"
+      ],
+      "explanation": "மூன்றும் இந்திய அரசுக்குச் சொந்தமானவை → <mark class=\"key\">மேற்கூறிய அனைத்தும்</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இந்திய உணவுக் கழகம் (1965) கொள்முதல், சேமிப்பு, பொது விநியோக முறையைக் கவனிக்கிறது.</li><li>மகாரத்னா, நவரத்னா, மினிரத்னா ஆகியவை மத்தியப் பொதுத்துறை நிறுவனங்களின் வகைகள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -299,7 +499,17 @@
       "1955"
      ],
      "answer": 3,
-     "explanation": "The Essential Commodities Act, <mark class=\"key\">1955</mark>, lets the government control the production, supply and prices of essential goods (stock limits against hoarding).<div class=\"pts\"><b>📚 Also know</b><ul><li>Amended in 2020 to remove cereals, pulses, onion etc. except in emergencies.</li></ul></div>"
+     "explanation": "The Essential Commodities Act, <mark class=\"key\">1955</mark>, lets the government control the production, supply and prices of essential goods (stock limits against hoarding).<div class=\"pts\"><b>📚 Also know</b><ul><li>Amended in 2020 to remove cereals, pulses, onion etc. except in emergencies.</li></ul></div>",
+     "ta": {
+      "text": "அத்தியாவசியப் பண்டங்கள் சட்டம் இயற்றப்பட்ட ஆண்டு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அத்தியாவசியப் பண்டங்கள் சட்டம், <mark class=\"key\">1955</mark> அத்தியாவசியப் பொருட்களின் உற்பத்தி, விநியோகம், விலையைக் கட்டுப்படுத்த அரசுக்கு அதிகாரம் அளிக்கிறது (பதுக்கலுக்கு எதிரான இருப்பு வரம்புகள்).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>2020-இல் திருத்தப்பட்டு, அவசரநிலை தவிர தானியங்கள், பருப்பு, வெங்காயம் போன்றவை நீக்கப்பட்டன.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -312,7 +522,17 @@
       "Production law"
      ],
      "answer": 0,
-     "explanation": "Physiocracy = <mark class=\"key\">rule of nature</mark>. The physiocrats (Quesnay, 18th-century France) held that land/agriculture alone produces a surplus.<div class=\"pts\"><b>📚 Also know</b><ul><li>Quesnay's 'Tableau Économique'.</li><li>Laissez-faire came from the physiocrats.</li></ul></div>"
+     "explanation": "Physiocracy = <mark class=\"key\">rule of nature</mark>. The physiocrats (Quesnay, 18th-century France) held that land/agriculture alone produces a surplus.<div class=\"pts\"><b>📚 Also know</b><ul><li>Quesnay's 'Tableau Économique'.</li><li>Laissez-faire came from the physiocrats.</li></ul></div>",
+     "ta": {
+      "text": "'பிசியோகிரசி' (Physiocracy) என்பதன் பொருள்",
+      "options": [
+       "இயற்கையின் ஆட்சி",
+       "செயற்கைச் சட்டம்",
+       "சட்டபூர்வச் சட்டம்",
+       "உற்பத்திச் சட்டம்"
+      ],
+      "explanation": "பிசியோகிரசி = <mark class=\"key\">இயற்கையின் ஆட்சி</mark>. பிசியோகிராட்டுகள் (கெனே, 18-ஆம் நூற்றாண்டு பிரான்ஸ்) நிலம்/வேளாண்மை மட்டுமே உபரியை உருவாக்கும் எனக் கருதினர்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கெனேயின் 'பொருளாதார அட்டவணை' (Tableau Économique).</li><li>'தலையிடாக் கொள்கை' (Laissez-faire) பிசியோகிராட்டுகளிடமிருந்து வந்தது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -325,7 +545,17 @@
       "None of these"
      ],
      "answer": 2,
-     "explanation": "It became the <mark class=\"key\">National Rural Employment Programme (NREP)</mark> in 1980.<div class=\"pts\"><b>📚 Also know</b><ul><li>RLEGP: 1983 · NREP + RLEGP merged into Jawahar Rozgar Yojana (1989).</li><li>MGNREGA (2005): 100 days of guaranteed wage work.</li></ul></div>"
+     "explanation": "It became the <mark class=\"key\">National Rural Employment Programme (NREP)</mark> in 1980.<div class=\"pts\"><b>📚 Also know</b><ul><li>RLEGP: 1983 · NREP + RLEGP merged into Jawahar Rozgar Yojana (1989).</li><li>MGNREGA (2005): 100 days of guaranteed wage work.</li></ul></div>",
+     "ta": {
+      "text": "வேலைக்கு உணவுத் திட்டம் அக்டோபர் 1980-இல் மறுசீரமைக்கப்பட்டு எவ்வாறு பெயர் மாற்றப்பட்டது?",
+      "options": [
+       "ஊரக நிலமற்றோர் வேலை உறுதித் திட்டம்",
+       "ஜவஹர் ரோஜ்கார் யோஜனா",
+       "தேசிய ஊரக வேலைவாய்ப்புத் திட்டம்",
+       "இவற்றில் எதுவுமில்லை"
+      ],
+      "explanation": "1980-இல் அது <mark class=\"key\">தேசிய ஊரக வேலைவாய்ப்புத் திட்டம் (NREP)</mark> ஆனது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>RLEGP: 1983 · NREP + RLEGP ஜவஹர் ரோஜ்கார் யோஜனாவாக (1989) இணைக்கப்பட்டன.</li><li>MGNREGA (2005): 100 நாள் உறுதியான கூலி வேலை.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -338,7 +568,17 @@
       "Virudhunagar"
      ],
      "answer": 1,
-     "explanation": "Kamuthi (2016) is in <mark class=\"key\">Ramanathapuram</mark> district.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Nadu's green energy spots: Muppandal (wind, Kanyakumari), Kamuthi (solar), Kudankulam (nuclear, Tirunelveli).</li><li>Tamil Nadu is one of India's leaders in wind and solar power.</li></ul></div>"
+     "explanation": "Kamuthi (2016) is in <mark class=\"key\">Ramanathapuram</mark> district.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Nadu's green energy spots: Muppandal (wind, Kanyakumari), Kamuthi (solar), Kudankulam (nuclear, Tirunelveli).</li><li>Tamil Nadu is one of India's leaders in wind and solar power.</li></ul></div>",
+     "ta": {
+      "text": "ஒருகாலத்தில் ஒரே இடத்தில் அமைந்த உலகின் மிகப்பெரிய சூரியமின் நிலையமான 648 மெகாவாட் கமுதி சூரியமின் நிலையம் எந்த மாவட்டத்தில் உள்ளது?",
+      "options": [
+       "திருநெல்வேலி",
+       "இராமநாதபுரம்",
+       "தூத்துக்குடி",
+       "விருதுநகர்"
+      ],
+      "explanation": "கமுதி (2016) <mark class=\"key\">இராமநாதபுரம்</mark> மாவட்டத்தில் உள்ளது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தமிழ்நாட்டின் பசுமை ஆற்றல் இடங்கள்: முப்பந்தல் (காற்று, கன்னியாகுமரி), கமுதி (சூரிய ஒளி), கூடங்குளம் (அணு, திருநெல்வேலி).</li><li>காற்று, சூரிய மின்சக்தியில் தமிழ்நாடு இந்தியாவின் முன்னணி மாநிலங்களில் ஒன்று.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -351,7 +591,17 @@
       "Free bus travel for women"
      ],
      "answer": 0,
-     "explanation": "Mudhalvarin Mugavari is a single department that receives and settles <mark class=\"key\">public grievances</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>It brought together the CM Special Cell, CM Helpline (1100) and 'Ungal Thoguthiyil Mudhalamaichar' petitions.</li><li>Good governance = quick, transparent public service delivery.</li></ul></div>"
+     "explanation": "Mudhalvarin Mugavari is a single department that receives and settles <mark class=\"key\">public grievances</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>It brought together the CM Special Cell, CM Helpline (1100) and 'Ungal Thoguthiyil Mudhalamaichar' petitions.</li><li>Good governance = quick, transparent public service delivery.</li></ul></div>",
+     "ta": {
+      "text": "2021-இல் தமிழ்நாடு அரசு தொடங்கிய 'முதல்வரின் முகவரி' எதற்கானது?",
+      "options": [
+       "பொதுமக்களின் குறைதீர்ப்பு",
+       "மாணவர்களுக்குத் திறன் பயிற்சி",
+       "ஏழைகளுக்கு வீட்டுவசதி",
+       "பெண்களுக்கு இலவசப் பேருந்துப் பயணம்"
+      ],
+      "explanation": "முதல்வரின் முகவரி <mark class=\"key\">பொதுமக்களின் குறைகளைப்</mark> பெற்றுத் தீர்க்கும் ஒரே துறை.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இது முதல்வர் தனிப்பிரிவு, முதல்வர் உதவி மையம் (1100), 'உங்கள் தொகுதியில் முதலமைச்சர்' மனுக்கள் ஆகியவற்றை ஒன்றிணைத்தது.</li><li>நல்லாட்சி = விரைவான, வெளிப்படையான பொதுச்சேவை வழங்கல்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -364,7 +614,17 @@
       "Make up for learning loss of school children after COVID-19"
      ],
      "answer": 3,
-     "explanation": "Volunteers teach children near their homes in the evening to bridge the <mark class=\"key\">COVID-19 learning loss</mark> (launched 2021).<div class=\"pts\"><b>📚 Also know</b><ul><li>'Ennum Ezhuthum' (2022) — foundational reading and maths for classes 1–3.</li><li>Chief Minister's Breakfast Scheme (2022) — breakfast for government primary school children.</li></ul></div>"
+     "explanation": "Volunteers teach children near their homes in the evening to bridge the <mark class=\"key\">COVID-19 learning loss</mark> (launched 2021).<div class=\"pts\"><b>📚 Also know</b><ul><li>'Ennum Ezhuthum' (2022) — foundational reading and maths for classes 1–3.</li><li>Chief Minister's Breakfast Scheme (2022) — breakfast for government primary school children.</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாடு அரசு 'இல்லம் தேடிக் கல்வி'யைத் தொடங்கியதன் நோக்கம்",
+      "options": [
+       "இலவச மடிக்கணினி வழங்குதல்",
+       "பள்ளிகளில் காலை உணவு வழங்குதல்",
+       "ஆசிரியர்களுக்கு வெளிநாட்டில் பயிற்சி",
+       "கோவிட்-19-க்குப் பின் பள்ளிக் குழந்தைகளின் கற்றல் இழப்பை ஈடுசெய்தல்"
+      ],
+      "explanation": "<mark class=\"key\">கோவிட்-19 கற்றல் இழப்பை</mark> ஈடுசெய்யத் தன்னார்வலர்கள் மாலை நேரத்தில் குழந்தைகளுக்கு அவர்களது வீடுகளுக்கு அருகே கற்பிக்கின்றனர் (2021-இல் தொடக்கம்).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>'எண்ணும் எழுத்தும்' (2022) — 1–3 வகுப்புகளுக்கு அடிப்படை வாசிப்பு, கணிதம்.</li><li>முதலமைச்சரின் காலை உணவுத் திட்டம் (2022) — அரசு தொடக்கப் பள்ளிக் குழந்தைகளுக்குக் காலை உணவு.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -377,7 +637,17 @@
       "Pension for senior citizens"
      ],
      "answer": 2,
-     "explanation": "Naan Mudhalvan gives <mark class=\"key\">skill training, industry courses and career guidance</mark> to college students.<div class=\"pts\"><b>📚 Also know</b><ul><li>Run with the Tamil Nadu Skill Development Corporation.</li><li>Pudhumai Penn (girls) and Tamil Pudhalvan (boys) give ₹1,000 a month to government-school students in higher education.</li></ul></div>"
+     "explanation": "Naan Mudhalvan gives <mark class=\"key\">skill training, industry courses and career guidance</mark> to college students.<div class=\"pts\"><b>📚 Also know</b><ul><li>Run with the Tamil Nadu Skill Development Corporation.</li><li>Pudhumai Penn (girls) and Tamil Pudhalvan (boys) give ₹1,000 a month to government-school students in higher education.</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாட்டின் 'நான் முதல்வன்' திட்டத்தின் (2022) முக்கிய நோக்கம்",
+      "options": [
+       "விவசாயிகளுக்கு இலவச மின்சாரம்",
+       "கிராமங்களுக்குக் குடிநீர்",
+       "கல்லூரி மாணவர்களுக்குத் திறன் மேம்பாடும் வேலைவாய்ப்பு வழிகாட்டலும்",
+       "மூத்த குடிமக்களுக்கு ஓய்வூதியம்"
+      ],
+      "explanation": "நான் முதல்வன் கல்லூரி மாணவர்களுக்குத் <mark class=\"key\">திறன் பயிற்சி, தொழில்துறைப் படிப்புகள், வேலைவாய்ப்பு வழிகாட்டல்</mark> வழங்குகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தமிழ்நாடு திறன் மேம்பாட்டுக் கழகத்துடன் இணைந்து செயல்படுத்தப்படுகிறது.</li><li>புதுமைப் பெண் (மாணவிகள்), தமிழ்ப் புதல்வன் (மாணவர்கள்) — உயர்கல்வி பயிலும் அரசுப் பள்ளி மாணவர்களுக்கு மாதம் ₹1,000.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -390,7 +660,17 @@
       "₹1,500 per month"
      ],
      "answer": 1,
-     "explanation": "The scheme gives <mark class=\"key\">₹1,000 per month</mark> to women heads of families; launched on 15 September 2023 (Anna's birth anniversary) at Kancheepuram.<div class=\"pts\"><b>📚 Also know</b><ul><li>It recognises the unpaid work of women at home.</li><li>'Vidiyal Payanam' — free travel for women in town buses.</li></ul></div>"
+     "explanation": "The scheme gives <mark class=\"key\">₹1,000 per month</mark> to women heads of families; launched on 15 September 2023 (Anna's birth anniversary) at Kancheepuram.<div class=\"pts\"><b>📚 Also know</b><ul><li>It recognises the unpaid work of women at home.</li><li>'Vidiyal Payanam' — free travel for women in town buses.</li></ul></div>",
+     "ta": {
+      "text": "'கலைஞர் மகளிர் உரிமைத் தொகை'யின் கீழ் தகுதியுள்ள குடும்பத் தலைவிகள் பெறுவது",
+      "options": [
+       "மாதம் ₹500",
+       "மாதம் ₹1,000",
+       "மாதம் ₹2,000",
+       "மாதம் ₹1,500"
+      ],
+      "explanation": "இத்திட்டம் குடும்பத் தலைவிகளுக்கு <mark class=\"key\">மாதம் ₹1,000</mark> வழங்குகிறது; 15 செப்டம்பர் 2023 அன்று (அண்ணா பிறந்தநாள்) காஞ்சிபுரத்தில் தொடங்கப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வீட்டில் பெண்கள் செய்யும் ஊதியமற்ற உழைப்பை இது அங்கீகரிக்கிறது.</li><li>'விடியல் பயணம்' — நகரப் பேருந்துகளில் பெண்களுக்கு இலவசப் பயணம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -403,7 +683,17 @@
       "2008"
      ],
      "answer": 0,
-     "explanation": "The first Amma Unavagams opened in Chennai in <mark class=\"key\">2013</mark>, serving idli, sambar rice and curd rice at very low prices.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Nadu has a universal Public Distribution System — rice is free on family cards.</li><li>Food security in TN also comes through the Nutritious Meal and Breakfast schemes.</li></ul></div>"
+     "explanation": "The first Amma Unavagams opened in Chennai in <mark class=\"key\">2013</mark>, serving idli, sambar rice and curd rice at very low prices.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Nadu has a universal Public Distribution System — rice is free on family cards.</li><li>Food security in TN also comes through the Nutritious Meal and Breakfast schemes.</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாட்டின் மானிய விலை உணவகங்களான 'அம்மா உணவகம்' தொடங்கப்பட்ட ஆண்டு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "முதல் அம்மா உணவகங்கள் <mark class=\"key\">2013</mark>-இல் சென்னையில் திறக்கப்பட்டு, இட்லி, சாம்பார் சாதம், தயிர் சாதம் ஆகியவற்றை மிகக் குறைந்த விலையில் வழங்கின.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தமிழ்நாட்டில் அனைவருக்குமான பொது விநியோக முறை உள்ளது — குடும்ப அட்டைகளுக்கு அரிசி இலவசம்.</li><li>சத்துணவு, காலை உணவுத் திட்டங்கள் மூலமும் தமிழ்நாட்டில் உணவுப் பாதுகாப்பு வழங்கப்படுகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -416,7 +706,17 @@
       "Madurai"
      ],
      "answer": 3,
-     "explanation": "The first Uzhavar Sandhai opened at Anna Nagar, <mark class=\"key\">Madurai</mark> (1999).<div class=\"pts\"><b>📚 Also know</b><ul><li>Farmers sell directly to consumers — no middlemen, better price for both.</li><li>The idea is the same as the national e-NAM (online agricultural market, 2016).</li></ul></div>"
+     "explanation": "The first Uzhavar Sandhai opened at Anna Nagar, <mark class=\"key\">Madurai</mark> (1999).<div class=\"pts\"><b>📚 Also know</b><ul><li>Farmers sell directly to consumers — no middlemen, better price for both.</li><li>The idea is the same as the national e-NAM (online agricultural market, 2016).</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாட்டின் முதல் 'உழவர் சந்தை' 1999-இல் திறக்கப்பட்ட இடம்",
+      "options": [
+       "கோயம்புத்தூர்",
+       "சேலம்",
+       "தஞ்சாவூர்",
+       "மதுரை"
+      ],
+      "explanation": "முதல் உழவர் சந்தை <mark class=\"key\">மதுரை</mark> அண்ணா நகரில் (1999) திறக்கப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>விவசாயிகள் நேரடியாக நுகர்வோருக்கு விற்கின்றனர் — இடைத்தரகர் இல்லை; இருவருக்கும் நல்ல விலை.</li><li>இதே கருத்து தேசிய e-NAM (இணையவழி வேளாண் சந்தை, 2016)-இலும் உள்ளது.</li></ul></div>"
+     }
     }
    ]
   }

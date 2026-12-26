@@ -29,7 +29,17 @@
       "₹600"
      ],
      "answer": 3,
-     "explanation": "For 2 years, CI − SI = P(R/100)² = 15,000 × (20/100)² = <mark class=\"key\">₹600</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For 2 years: CI − SI = P(R/100)² · for 3 years: P(R/100)²(3 + R/100).</li><li>Amount = P(1 + R/100)ⁿ · CI = Amount − P.</li></ul></div>"
+     "explanation": "For 2 years, CI − SI = P(R/100)² = 15,000 × (20/100)² = <mark class=\"key\">₹600</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For 2 years: CI − SI = P(R/100)² · for 3 years: P(R/100)²(3 + R/100).</li><li>Amount = P(1 + R/100)ⁿ · CI = Amount − P.</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு 20% வீதத்தில் ₹15,000-க்கு 2 ஆண்டுகளுக்கான கூட்டுவட்டிக்கும் தனிவட்டிக்கும் உள்ள வித்தியாசத்தைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "2 ஆண்டுகளுக்கு, கூட்டுவட்டி − தனிவட்டி = P(R/100)² = 15,000 × (20/100)² = <mark class=\"key\">₹600</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>2 ஆண்டுகளுக்கு: கூட்டுவட்டி − தனிவட்டி = P(R/100)² · 3 ஆண்டுகளுக்கு: P(R/100)²(3 + R/100).</li><li>தொகை = P(1 + R/100)ⁿ · கூட்டுவட்டி = தொகை − P.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "₹6,000"
      ],
      "answer": 1,
-     "explanation": "Total parts = 1 + 2 + 3 = 6 → one part = ₹7,200 ÷ 6 = ₹1,200.<br>C's share = 3 × ₹1,200 = <mark class=\"key\">₹3,600</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li><li>If a : b = c : d, then ad = bc (product of extremes = product of means).</li></ul></div>"
+     "explanation": "Total parts = 1 + 2 + 3 = 6 → one part = ₹7,200 ÷ 6 = ₹1,200.<br>C's share = 3 × ₹1,200 = <mark class=\"key\">₹3,600</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li><li>If a : b = c : d, then ad = bc (product of extremes = product of means).</li></ul></div>",
+     "ta": {
+      "text": "₹7,200-ஐ A, B, C இடையே 1 : 2 : 3 என்ற விகிதத்தில் பிரிக்கவும். C-இன் பங்கு என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மொத்தப் பங்குகள் = 1 + 2 + 3 = 6 → ஒரு பங்கு = ₹7,200 ÷ 6 = ₹1,200.<br>C-இன் பங்கு = 3 × ₹1,200 = <mark class=\"key\">₹3,600</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>a, b-இன் இடை விகிதசமம் = √(ab) · a, b, c-க்கு நான்காம் விகிதசமம் = bc/a.</li><li>a : b = c : d எனில், ad = bc (கடைசி உறுப்புகளின் பெருக்கற்பலன் = நடு உறுப்புகளின் பெருக்கற்பலன்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "1 : 1"
      ],
      "answer": 2,
-     "explanation": "Put x = 3 and y = 4: (9 + 16) : (12 + 12) = 25 : 24 = <mark class=\"key\">25 : 24</mark><br><span class=\"tip\">💡 Tip: For a ratio question, any pair in the given ratio works — take the simplest.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li></ul></div>"
+     "explanation": "Put x = 3 and y = 4: (9 + 16) : (12 + 12) = 25 : 24 = <mark class=\"key\">25 : 24</mark><br><span class=\"tip\">💡 Tip: For a ratio question, any pair in the given ratio works — take the simplest.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li></ul></div>",
+     "ta": {
+      "text": "x : y = 3 : 4 எனில், (3x + 4y) : (4x + 3y)-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "x = 3, y = 4 எனப் பிரதியிட: (9 + 16) : (12 + 12) = 25 : 24 = <mark class=\"key\">25 : 24</mark><br><span class=\"tip\">💡 குறிப்பு: விகித வினாவில், கொடுக்கப்பட்ட விகிதத்திலுள்ள எந்த இணையும் பொருந்தும் — மிக எளியதை எடுக்க.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>a, b-இன் இடை விகிதசமம் = √(ab) · a, b, c-க்கு நான்காம் விகிதசமம் = bc/a.</li><li>N-ஐ p : q : r என்ற விகிதத்தில் பிரிக்க, ஒவ்வொரு பங்கும் = N × பங்கு ÷ (p + q + r).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "30%"
      ],
      "answer": 2,
-     "explanation": "Gain = (10 − 8)/8 × 100 = <mark class=\"key\">25%</mark><br><span class=\"tip\">💡 Tip: Divide by the number SOLD (8), not the number bought.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li></ul></div>"
+     "explanation": "Gain = (10 − 8)/8 × 100 = <mark class=\"key\">25%</mark><br><span class=\"tip\">💡 Tip: Divide by the number SOLD (8), not the number bought.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li></ul></div>",
+     "ta": {
+      "text": "10 பேனாக்களின் அடக்கவிலை 8 பேனாக்களின் விற்பனைவிலைக்குச் சமம். இலாப சதவீதம்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இலாபம் = (10 − 8)/8 × 100 = <mark class=\"key\">25%</mark><br><span class=\"tip\">💡 குறிப்பு: வாங்கிய எண்ணிக்கையால் அல்ல, விற்ற எண்ணிக்கையால் (8) வகுக்கவும்.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>விலை r% உயர்ந்தால் → செலவு மாறாமல் இருக்கப் பயன்பாட்டை r/(100 + r) × 100% குறைக்கவும்.</li><li>இலாப%, நட்ட% எப்போதும் அடக்கவிலையின் மீது; தள்ளுபடி எப்போதும் குறித்த விலையின் மீது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "20 : 28 : 35"
      ],
      "answer": 0,
-     "explanation": "Make B the same in both ratios: A : B = 16 : 28 and B : C = 28 : 35 → <mark class=\"key\">16 : 28 : 35</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li></ul></div>"
+     "explanation": "Make B the same in both ratios: A : B = 16 : 28 and B : C = 28 : 35 → <mark class=\"key\">16 : 28 : 35</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li></ul></div>",
+     "ta": {
+      "text": "A : B = 4 : 7, B : C = 4 : 5 எனில், A : B : C-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இரு விகிதங்களிலும் B-ஐச் சமமாக்குக: A : B = 16 : 28, B : C = 28 : 35 → <mark class=\"key\">16 : 28 : 35</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>N-ஐ p : q : r என்ற விகிதத்தில் பிரிக்க, ஒவ்வொரு பங்கும் = N × பங்கு ÷ (p + q + r).</li><li>a, b-இன் இடை விகிதசமம் = √(ab) · a, b, c-க்கு நான்காம் விகிதசமம் = bc/a.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "₹2,000"
      ],
      "answer": 3,
-     "explanation": "CP = SP × 100/(100 + gain%) = ₹2,400 × 100/120 = <mark class=\"key\">₹2,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li></ul></div>"
+     "explanation": "CP = SP × 100/(100 + gain%) = ₹2,400 × 100/120 = <mark class=\"key\">₹2,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு கடிகாரத்தை ₹2,400-க்கு விற்பதால் ஒரு கடைக்காரர் 20% இலாபம் பெறுகிறார். அடக்கவிலை என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அ.வி. = வி.வி. × 100/(100 + இலாப%) = ₹2,400 × 100/120 = <mark class=\"key\">₹2,000</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இலாப%, நட்ட% எப்போதும் அடக்கவிலையின் மீது; தள்ளுபடி எப்போதும் குறித்த விலையின் மீது.</li><li>விலை r% உயர்ந்தால் → செலவு மாறாமல் இருக்கப் பயன்பாட்டை r/(100 + r) × 100% குறைக்கவும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "₹2,500"
      ],
      "answer": 3,
-     "explanation": "Interest for 2 years = ₹3,250 − ₹2,950 = ₹300 → one year = ₹150 → 3 years = ₹450 → sum = ₹2,950 − ₹450 = <mark class=\"key\">₹2,500</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For SI the interest is the same every year; for CI it grows every year.</li><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li></ul></div>"
+     "explanation": "Interest for 2 years = ₹3,250 − ₹2,950 = ₹300 → one year = ₹150 → 3 years = ₹450 → sum = ₹2,950 − ₹450 = <mark class=\"key\">₹2,500</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For SI the interest is the same every year; for CI it grows every year.</li><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li></ul></div>",
+     "ta": {
+      "text": "தனிவட்டியில் ஒரு தொகை 3 ஆண்டுகளில் ₹2,950 ஆகவும், 5 ஆண்டுகளில் ₹3,250 ஆகவும் ஆகிறது. அசலைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "2 ஆண்டு வட்டி = ₹3,250 − ₹2,950 = ₹300 → ஓராண்டு = ₹150 → 3 ஆண்டுகள் = ₹450 → அசல் = ₹2,950 − ₹450 = <mark class=\"key\">₹2,500</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனிவட்டியில் ஒவ்வோர் ஆண்டும் வட்டி ஒன்றே; கூட்டுவட்டியில் அது ஒவ்வோர் ஆண்டும் கூடும்.</li><li>தனிவட்டியில் T ஆண்டுகளில் ஒரு தொகை n மடங்கானால் → R = 100(n − 1)/T.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "840"
      ],
      "answer": 0,
-     "explanation": "LCM(14, 21, 35) = 210; next multiple of 210 after 1000 = <mark class=\"key\">1050</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li><li>'Greatest number that divides…' → HCF · 'least number divisible by…' → LCM.</li></ul></div>"
+     "explanation": "LCM(14, 21, 35) = 210; next multiple of 210 after 1000 = <mark class=\"key\">1050</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li><li>'Greatest number that divides…' → HCF · 'least number divisible by…' → LCM.</li></ul></div>",
+     "ta": {
+      "text": "14, 21, 35 ஆகியவற்றால் மீதியின்றி வகுபடும் மிகச்சிறிய நான்கு இலக்க எண்ணைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மீ.சி.ம.(14, 21, 35) = 210; 1000-க்குப் பின் வரும் 210-இன் மடங்கு = <mark class=\"key\">1050</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பின்னங்களின் மீ.பொ.கா. = தொகுதிகளின் மீ.பொ.கா. ÷ பகுதிகளின் மீ.சி.ம.; பின்னங்களின் மீ.சி.ம. = தொகுதிகளின் மீ.சி.ம. ÷ பகுதிகளின் மீ.பொ.கா.</li><li>'வகுக்கும் மிகப்பெரிய எண்…' → மீ.பொ.கா. · 'வகுபடும் மிகச்சிறிய எண்…' → மீ.சி.ம.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "28"
      ],
      "answer": 2,
-     "explanation": "Let them be 4k and 5k: 13(4k + 12) = 11(5k + 12) → k = 8 → smaller = <mark class=\"key\">32</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>a : b and b : c → make the common term equal: multiply to get a·c : b·c : b·d.</li><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li></ul></div>"
+     "explanation": "Let them be 4k and 5k: 13(4k + 12) = 11(5k + 12) → k = 8 → smaller = <mark class=\"key\">32</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>a : b and b : c → make the common term equal: multiply to get a·c : b·c : b·d.</li><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li></ul></div>",
+     "ta": {
+      "text": "இரு எண்கள் 4 : 5 என்ற விகிதத்தில் உள்ளன. ஒவ்வொன்றுடனும் 12 கூட்டினால், விகிதம் 11 : 13 ஆகிறது. சிறிய எண்ணைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "எண்கள் 4k, 5k என்க: 13(4k + 12) = 11(5k + 12) → k = 8 → சிறிய எண் = <mark class=\"key\">32</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>a : b, b : c → பொது உறுப்பைச் சமமாக்குக: பெருக்கி a·c : b·c : b·d பெறுக.</li><li>N-ஐ p : q : r என்ற விகிதத்தில் பிரிக்க, ஒவ்வொரு பங்கும் = N × பங்கு ÷ (p + q + r).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "1,386 cm³"
      ],
      "answer": 0,
-     "explanation": "V = ⅓πr²h = ⅓ × 22/7 × 7² × 9 = <mark class=\"key\">462 cm³</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Cylinder: V = πr²h, CSA = 2πrh · cone: V = ⅓πr²h, CSA = πrl.</li><li>1 m³ = 1000 litres · 1 litre = 1000 cm³.</li></ul></div>"
+     "explanation": "V = ⅓πr²h = ⅓ × 22/7 × 7² × 9 = <mark class=\"key\">462 cm³</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Cylinder: V = πr²h, CSA = 2πrh · cone: V = ⅓πr²h, CSA = πrl.</li><li>1 m³ = 1000 litres · 1 litre = 1000 cm³.</li></ul></div>",
+     "ta": {
+      "text": "7 செ.மீ. ஆரமும் 9 செ.மீ. உயரமும் உள்ள கூம்பின் கனஅளவைக் காண்க. (π = 22/7)",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "V = ⅓πr²h = ⅓ × 22/7 × 7² × 9 = <mark class=\"key\">462 செ.மீ.³</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>உருளை: V = πr²h, வளைபரப்பு = 2πrh · கூம்பு: V = ⅓πr²h, வளைபரப்பு = πrl.</li><li>1 மீ.³ = 1000 லிட்டர் · 1 லிட்டர் = 1000 செ.மீ.³.</li></ul></div>"
+     }
     }
    ]
   },
@@ -164,7 +264,17 @@
       "JKL"
      ],
      "answer": 3,
-     "explanation": "Inside a group letters go +1; each group starts 3 letters after the previous one → <mark class=\"key\">JKL</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li><li>In letter series, find the gap between letters inside a group and between groups.</li></ul></div>"
+     "explanation": "Inside a group letters go +1; each group starts 3 letters after the previous one → <mark class=\"key\">JKL</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li><li>In letter series, find the gap between letters inside a group and between groups.</li></ul></div>",
+     "ta": {
+      "text": "விடுபட்ட குழுவைக் காண்க: DEF, GHI, ?, MNO, PQR",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "குழுவுக்குள் எழுத்துகள் +1 ஆகச் செல்கின்றன; ஒவ்வொரு குழுவும் முந்தையதிலிருந்து 3 எழுத்துகள் தள்ளித் தொடங்குகிறது → <mark class=\"key\">JKL</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எதிர் எழுத்துகளின் கூடுதல் 27: A–Z, B–Y, C–X, M–N.</li><li>எழுத்துத் தொடரில், குழுவுக்குள்ளும் குழுக்களுக்கு இடையேயும் உள்ள இடைவெளியைக் கண்டறிக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -177,7 +287,17 @@
       "146"
      ],
      "answer": 3,
-     "explanation": "All the others are multiples of 13; <mark class=\"key\">146</mark> is not.<div class=\"pts\"><b>📚 Also know</b><ul><li>For letter groups, find the gap pattern inside each group.</li><li>Test simple properties first: even/odd, prime, square, cube, multiple of a number.</li></ul></div>"
+     "explanation": "All the others are multiples of 13; <mark class=\"key\">146</mark> is not.<div class=\"pts\"><b>📚 Also know</b><ul><li>For letter groups, find the gap pattern inside each group.</li><li>Test simple properties first: even/odd, prime, square, cube, multiple of a number.</li></ul></div>",
+     "ta": {
+      "text": "பொருந்தாததைக் கண்டறிக: 52, 91, 146, 39, 78",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மற்றவை அனைத்தும் 13-இன் மடங்குகள்; <mark class=\"key\">146</mark> அல்ல.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எழுத்துக் குழுக்களுக்கு, ஒவ்வொரு குழுவுக்குள்ளும் இடைவெளி அமைப்பைக் கண்டறிக.</li><li>முதலில் எளிய பண்புகளைச் சோதிக்க: இரட்டை/ஒற்றை, பகா எண், வர்க்கம், கனம், ஓர் எண்ணின் மடங்கு.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -190,7 +310,17 @@
       "35"
      ],
      "answer": 0,
-     "explanation": "Pattern: differences grow by 2 (2, 4, 6, 8, 10) → <mark class=\"key\">34</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check differences first; if they grow, check the differences of the differences.</li><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li></ul></div>"
+     "explanation": "Pattern: differences grow by 2 (2, 4, 6, 8, 10) → <mark class=\"key\">34</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check differences first; if they grow, check the differences of the differences.</li><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li></ul></div>",
+     "ta": {
+      "text": "அடுத்த உறுப்பைக் காண்க: 4, 6, 10, 16, 24, ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: வித்தியாசங்கள் 2 கூடுகின்றன (2, 4, 6, 8, 10) → <mark class=\"key\">34</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதலில் வித்தியாசங்களைப் பாருங்கள்; அவை கூடினால், வித்தியாசங்களின் வித்தியாசங்களைப் பாருங்கள்.</li><li>1–20 வரையிலான வர்க்கங்களும் 1–12 வரையிலான கனங்களும் தொடர் வினாக்களில் நேரத்தை மிச்சப்படுத்தும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -203,7 +333,17 @@
       "44"
      ],
      "answer": 0,
-     "explanation": "Add the letter positions: BOOK = 2 + 15 + 15 + 11 → <mark class=\"key\">43</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Write the position numbers of both words and compare letter by letter.</li><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li></ul></div>"
+     "explanation": "Add the letter positions: BOOK = 2 + 15 + 15 + 11 → <mark class=\"key\">43</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Write the position numbers of both words and compare letter by letter.</li><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li></ul></div>",
+     "ta": {
+      "text": "LEMON = 59 எனில், BOOK = ? (A = 1, B = 2, …, Z = 26)",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "எழுத்து இட எண்களைக் கூட்டுக: BOOK = 2 + 15 + 15 + 11 → <mark class=\"key\">43</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இரு சொற்களின் இட எண்களையும் எழுதி, எழுத்துக்கு எழுத்து ஒப்பிடுக.</li><li>எதிர் எழுத்துகளின் கூடுதல் 27: A–Z, B–Y, C–X, M–N.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -216,7 +356,17 @@
       "16 km"
      ],
      "answer": 1,
-     "explanation": "The two walks are at right angles → distance = √(9² + 12²) = <mark class=\"key\">15 km</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Directions: N up, S down, E right, W left — draw it.</li><li>Pythagorean triples (3-4-5, 6-8-10, 5-12-13) give the shortest distance quickly.</li></ul></div>"
+     "explanation": "The two walks are at right angles → distance = √(9² + 12²) = <mark class=\"key\">15 km</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Directions: N up, S down, E right, W left — draw it.</li><li>Pythagorean triples (3-4-5, 6-8-10, 5-12-13) give the shortest distance quickly.</li></ul></div>",
+     "ta": {
+      "text": "சிவா 9 கி.மீ. தெற்கே நடந்து, பின் 12 கி.மீ. கிழக்கே நடக்கிறார். தொடக்கப் புள்ளியிலிருந்து சிவா எவ்வளவு தொலைவில் உள்ளார்?",
+      "options": [
+       "21 கி.மீ.",
+       "15 கி.மீ.",
+       "3 கி.மீ.",
+       "16 கி.மீ."
+      ],
+      "explanation": "இரு நடைகளும் செங்கோணத்தில் உள்ளன → தொலைவு = √(9² + 12²) = <mark class=\"key\">15 கி.மீ.</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>திசைகள்: வடக்கு மேலே, தெற்கு கீழே, கிழக்கு வலது, மேற்கு இடது — படம் வரைக.</li><li>பிதாகரஸ் மூவெண்கள் (3-4-5, 6-8-10, 5-12-13) குறுகிய தொலைவை விரைவாகத் தரும்.</li></ul></div>"
+     }
     }
    ]
   },
@@ -234,7 +384,17 @@
       "43rd Amendment"
      ],
      "answer": 1,
-     "explanation": "The <mark class=\"key\">42nd Amendment (1976)</mark> added 'Socialist', 'Secular' and 'Integrity'.<div class=\"pts\"><b>📚 Also know</b><ul><li>S.R. Bommai (1994): secularism is part of the basic structure.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">42nd Amendment (1976)</mark> added 'Socialist', 'Secular' and 'Integrity'.<div class=\"pts\"><b>📚 Also know</b><ul><li>S.R. Bommai (1994): secularism is part of the basic structure.</li></ul></div>",
+     "ta": {
+      "text": "'மதச்சார்பற்ற' என்ற சொல் முகவுரையில் எந்தத் திருத்தத்தால் சேர்க்கப்பட்டது?",
+      "options": [
+       "40-ஆவது திருத்தம்",
+       "42-ஆவது திருத்தம்",
+       "44-ஆவது திருத்தம்",
+       "43-ஆவது திருத்தம்"
+      ],
+      "explanation": "<mark class=\"key\">42-ஆவது திருத்தம் (1976)</mark> 'சமதர்ம', 'மதச்சார்பற்ற', 'ஒருமைப்பாடு' ஆகிய சொற்களைச் சேர்த்தது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எஸ்.ஆர். பொம்மை (1994): மதச்சார்பின்மை அடிப்படைக் கட்டமைப்பின் ஒரு பகுதி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -247,7 +407,17 @@
       "Article 74(2)"
      ],
      "answer": 1,
-     "explanation": "This is <mark class=\"key\">Article 75(1)</mark>. Art 75(2): ministers hold office at the President's pleasure · Art 75(3): collective responsibility to the Lok Sabha.<div class=\"pts\"><b>📚 Also know</b><ul><li>Art 74(1): Council of Ministers to aid and advise the President.</li><li>91st Amendment: ministry size limited to 15% of the Lok Sabha.</li></ul></div>"
+     "explanation": "This is <mark class=\"key\">Article 75(1)</mark>. Art 75(2): ministers hold office at the President's pleasure · Art 75(3): collective responsibility to the Lok Sabha.<div class=\"pts\"><b>📚 Also know</b><ul><li>Art 74(1): Council of Ministers to aid and advise the President.</li><li>91st Amendment: ministry size limited to 15% of the Lok Sabha.</li></ul></div>",
+     "ta": {
+      "text": "'பிரதமர் குடியரசுத் தலைவரால் நியமிக்கப்படுவார்; பிற அமைச்சர்கள் பிரதமரின் ஆலோசனைப்படி குடியரசுத் தலைவரால் நியமிக்கப்படுவர்' — இது இடம்பெற்றுள்ளது",
+      "options": [
+       "சட்டப்பிரிவு 74(1)",
+       "சட்டப்பிரிவு 75(1)",
+       "சட்டப்பிரிவு 75(2)",
+       "சட்டப்பிரிவு 74(2)"
+      ],
+      "explanation": "இது <mark class=\"key\">சட்டப்பிரிவு 75(1)</mark>. சட்டப்பிரிவு 75(2): அமைச்சர்கள் குடியரசுத் தலைவரின் விருப்பம் உள்ளவரை பதவியில் இருப்பர் · சட்டப்பிரிவு 75(3): மக்களவைக்குக் கூட்டுப் பொறுப்பு.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சட்டப்பிரிவு 74(1): குடியரசுத் தலைவருக்கு உதவி, ஆலோசனை வழங்க அமைச்சரவை.</li><li>91-ஆவது திருத்தம்: அமைச்சரவையின் அளவு மக்களவையின் 15%-க்குள் வரம்பிடப்பட்டது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -260,7 +430,17 @@
       "Finance Ministry"
      ],
      "answer": 0,
-     "explanation": "UTs are administered by the President through an administrator, under the <mark class=\"key\">Ministry of Home Affairs</mark> (Article 239).<div class=\"pts\"><b>📚 Also know</b><ul><li>Delhi, Puducherry and Jammu &amp; Kashmir have legislatures.</li><li>Delhi's special status: Article 239AA (69th Amendment).</li></ul></div>"
+     "explanation": "UTs are administered by the President through an administrator, under the <mark class=\"key\">Ministry of Home Affairs</mark> (Article 239).<div class=\"pts\"><b>📚 Also know</b><ul><li>Delhi, Puducherry and Jammu &amp; Kashmir have legislatures.</li><li>Delhi's special status: Article 239AA (69th Amendment).</li></ul></div>",
+     "ta": {
+      "text": "குடியரசுத் தலைவர் ஒன்றியப் பிரதேசங்களை எந்த அமைச்சகத்தின் மூலம் நிர்வகிக்கிறார்?",
+      "options": [
+       "உள்துறை அமைச்சகம்",
+       "வெளியுறவு அமைச்சகம்",
+       "பாதுகாப்பு அமைச்சகம்",
+       "நிதி அமைச்சகம்"
+      ],
+      "explanation": "ஒன்றியப் பிரதேசங்கள் <mark class=\"key\">உள்துறை அமைச்சகத்தின்</mark> கீழ், ஒரு நிர்வாகி மூலம் குடியரசுத் தலைவரால் நிர்வகிக்கப்படுகின்றன (சட்டப்பிரிவு 239).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>டெல்லி, புதுச்சேரி, ஜம்மு &amp; காஷ்மீர் ஆகியவற்றுக்குச் சட்டமன்றங்கள் உள்ளன.</li><li>டெல்லியின் சிறப்பு நிலை: சட்டப்பிரிவு 239AA (69-ஆவது திருத்தம்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -273,7 +453,17 @@
       "(a)3 (b)1 (c)4 (d)2"
      ],
      "answer": 2,
-     "explanation": "Singhvi (1986) — revitalising PRIs (constitutional status) · GVK Rao (1985) — administrative arrangements · Balwant Rai Mehta (1957) — review of the CDP · Ashok Mehta (1977) — strengthening PRIs.<br>Answer: <mark class=\"key\">(a)4 (b)1 (c)2 (d)3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Constitutional status came with the 73rd Amendment (1992).</li></ul></div>"
+     "explanation": "Singhvi (1986) — revitalising PRIs (constitutional status) · GVK Rao (1985) — administrative arrangements · Balwant Rai Mehta (1957) — review of the CDP · Ashok Mehta (1977) — strengthening PRIs.<br>Answer: <mark class=\"key\">(a)4 (b)1 (c)2 (d)3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Constitutional status came with the 73rd Amendment (1992).</li></ul></div>",
+     "ta": {
+      "text": "பஞ்சாயத்து ராஜ் குழுக்களை அவற்றின் நோக்கத்துடன் பொருத்துக:<br>(a) எல்.எம். சிங்வி (b) ஜி.வி.கே. ராவ் (c) பல்வந்த்ராய் மேத்தா (d) அசோக் மேத்தா<br>1. ஊரக வளர்ச்சிக்கான நிர்வாக ஏற்பாடுகள் 2. சமுதாய வளர்ச்சித் திட்டம் 3. பஞ்சாயத்து முறையை மீட்டெடுத்து வலுப்படுத்துதல் 4. பஞ்சாயத்து ராஜ் அமைப்புகளுக்குப் புத்துயிரூட்டல்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "சிங்வி (1986) — பஞ்சாயத்து ராஜ் அமைப்புகளுக்குப் புத்துயிரூட்டல் (அரசமைப்பு அந்தஸ்து) · ஜி.வி.கே. ராவ் (1985) — நிர்வாக ஏற்பாடுகள் · பல்வந்த்ராய் மேத்தா (1957) — சமுதாய வளர்ச்சித் திட்ட ஆய்வு · அசோக் மேத்தா (1977) — பஞ்சாயத்து ராஜ் அமைப்புகளை வலுப்படுத்துதல்.<br>விடை: <mark class=\"key\">(a)4 (b)1 (c)2 (d)3</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>73-ஆவது திருத்தத்தால் (1992) அரசமைப்பு அந்தஸ்து கிடைத்தது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -286,7 +476,17 @@
       "Election manifesto"
      ],
      "answer": 2,
-     "explanation": "The EC allots a reserved <mark class=\"key\">election symbol</mark> to recognised parties.<div class=\"pts\"><b>📚 Also know</b><ul><li>National party: recognised in 4 or more States (or 2% Lok Sabha seats from 3 States, or 6% votes + 4 MPs).</li><li>Election Commission: Article 324.</li></ul></div>"
+     "explanation": "The EC allots a reserved <mark class=\"key\">election symbol</mark> to recognised parties.<div class=\"pts\"><b>📚 Also know</b><ul><li>National party: recognised in 4 or more States (or 2% Lok Sabha seats from 3 States, or 6% votes + 4 MPs).</li><li>Election Commission: Article 324.</li></ul></div>",
+     "ta": {
+      "text": "அங்கீகரிக்கப்பட்ட அரசியல் கட்சிக்குத் தேர்தல் ஆணையம் வழங்குவது எது?",
+      "options": [
+       "கட்சிப் பெயர்",
+       "தேர்தல் நிதி",
+       "தேர்தல் சின்னம்",
+       "தேர்தல் அறிக்கை"
+      ],
+      "explanation": "அங்கீகரிக்கப்பட்ட கட்சிகளுக்குத் தேர்தல் ஆணையம் ஒதுக்கப்பட்ட <mark class=\"key\">தேர்தல் சின்னத்தை</mark> வழங்குகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தேசியக் கட்சி: 4 அல்லது அதற்கு மேற்பட்ட மாநிலங்களில் அங்கீகாரம் (அல்லது 3 மாநிலங்களிலிருந்து 2% மக்களவை இடங்கள், அல்லது 6% வாக்குகள் + 4 எம்.பி.க்கள்).</li><li>தேர்தல் ஆணையம்: சட்டப்பிரிவு 324.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -299,7 +499,17 @@
       "None of the above"
      ],
      "answer": 0,
-     "explanation": "FRs have reasonable restrictions (not absolute) but can be enforced in court (Articles 32 and 226). <mark class=\"key\">(II) only</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Art 20 and 21 cannot be suspended even in a national emergency (44th Amendment).</li></ul></div>"
+     "explanation": "FRs have reasonable restrictions (not absolute) but can be enforced in court (Articles 32 and 226). <mark class=\"key\">(II) only</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Art 20 and 21 cannot be suspended even in a national emergency (44th Amendment).</li></ul></div>",
+     "ta": {
+      "text": "கவனிக்க:<br>(I) இந்திய அடிப்படை உரிமைகள் வரம்பற்றவை.<br>(II) அடிப்படை உரிமைகள் நீதிமன்றத்தில் செயல்படுத்தத்தக்கவை.<br>எது சரி?",
+      "options": [
+       "(II) மட்டும்",
+       "(I) மட்டும்",
+       "(I), (II) இரண்டும்",
+       "மேற்கூறிய எதுவுமில்லை"
+      ],
+      "explanation": "அடிப்படை உரிமைகளுக்கு நியாயமான கட்டுப்பாடுகள் உண்டு (வரம்பற்றவை அல்ல); ஆனால் நீதிமன்றத்தில் செயல்படுத்தலாம் (சட்டப்பிரிவு 32, 226). <mark class=\"key\">(II) மட்டும்</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சட்டப்பிரிவு 20, 21 தேசிய அவசரநிலையிலும் நிறுத்தி வைக்கப்பட முடியாது (44-ஆவது திருத்தம்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -312,7 +522,17 @@
       "Article 172"
      ],
      "answer": 0,
-     "explanation": "<mark class=\"key\">Article 105</mark> — powers and privileges of Parliament and its members (freedom of speech in the House).<div class=\"pts\"><b>📚 Also know</b><ul><li>Art 194 — privileges of State legislatures.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Article 105</mark> — powers and privileges of Parliament and its members (freedom of speech in the House).<div class=\"pts\"><b>📚 Also know</b><ul><li>Art 194 — privileges of State legislatures.</li></ul></div>",
+     "ta": {
+      "text": "நாடாளுமன்றச் சிறப்புரிமைகள் குறிப்பிடப்பட்டுள்ள சட்டப்பிரிவு",
+      "options": [
+       "சட்டப்பிரிவு 105",
+       "சட்டப்பிரிவு 194",
+       "சட்டப்பிரிவு 186",
+       "சட்டப்பிரிவு 172"
+      ],
+      "explanation": "<mark class=\"key\">சட்டப்பிரிவு 105</mark> — நாடாளுமன்றம், அதன் உறுப்பினர்களின் அதிகாரங்களும் சிறப்புரிமைகளும் (அவையில் பேச்சுச் சுதந்திரம்).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சட்டப்பிரிவு 194 — மாநிலச் சட்டமன்றங்களின் சிறப்புரிமைகள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -325,7 +545,17 @@
       "1988"
      ],
      "answer": 1,
-     "explanation": "The TN Legislative Council was abolished in <mark class=\"key\">1986</mark> (MGR government; Act effective 1 November 1986).<div class=\"pts\"><b>📚 Also know</b><ul><li>Creation/abolition of a Council: Article 169 — State Assembly resolution + Parliament's law.</li><li>States with Councils now: 6 (UP, Bihar, Maharashtra, Karnataka, AP, Telangana).</li></ul></div>"
+     "explanation": "The TN Legislative Council was abolished in <mark class=\"key\">1986</mark> (MGR government; Act effective 1 November 1986).<div class=\"pts\"><b>📚 Also know</b><ul><li>Creation/abolition of a Council: Article 169 — State Assembly resolution + Parliament's law.</li><li>States with Councils now: 6 (UP, Bihar, Maharashtra, Karnataka, AP, Telangana).</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாடு சட்டமன்ற மேலவை கலைக்கப்பட்ட ஆண்டு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "தமிழ்நாடு சட்டமன்ற மேலவை <mark class=\"key\">1986</mark>-இல் கலைக்கப்பட்டது (எம்.ஜி.ஆர். அரசு; சட்டம் 1 நவம்பர் 1986 முதல் நடைமுறை).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மேலவையை உருவாக்குதல்/கலைத்தல்: சட்டப்பிரிவு 169 — மாநிலச் சட்டமன்றத் தீர்மானம் + நாடாளுமன்றச் சட்டம்.</li><li>தற்போது மேலவை உள்ள மாநிலங்கள்: 6 (உ.பி., பீகார், மகாராஷ்டிரா, கர்நாடகா, ஆந்திரா, தெலங்கானா).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -338,7 +568,17 @@
       "He should have completed 35 years of age"
      ],
      "answer": 1,
-     "explanation": "The electoral college includes ELECTED MPs AND elected MLAs of States, Delhi and Puducherry. So <mark class=\"key\">'elected by Parliament alone'</mark> is wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>Article 54 (electoral college) and 55 (manner of election).</li><li>Nominated members do not vote.</li></ul></div>"
+     "explanation": "The electoral college includes ELECTED MPs AND elected MLAs of States, Delhi and Puducherry. So <mark class=\"key\">'elected by Parliament alone'</mark> is wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>Article 54 (electoral college) and 55 (manner of election).</li><li>Nominated members do not vote.</li></ul></div>",
+     "ta": {
+      "text": "இந்தியக் குடியரசுத் தலைவர் தேர்தல் பற்றிய தவறான கூற்றைக் கண்டறிக.",
+      "options": [
+       "அவர் இந்தியக் குடிமகனாக இருக்க வேண்டும்",
+       "அவர் நாடாளுமன்ற இரு அவைகளின் உறுப்பினர்களால் மட்டுமே தேர்ந்தெடுக்கப்படுகிறார்",
+       "அவர் எந்த ஆதாயம் தரும் பதவியையும் வகிக்கக் கூடாது",
+       "அவர் 35 வயது நிறைவடைந்தவராக இருக்க வேண்டும்"
+      ],
+      "explanation": "வாக்காளர் குழுவில் தேர்ந்தெடுக்கப்பட்ட எம்.பி.க்களும், மாநிலங்கள், டெல்லி, புதுச்சேரியின் தேர்ந்தெடுக்கப்பட்ட எம்.எல்.ஏ.க்களும் உள்ளனர். எனவே <mark class=\"key\">'நாடாளுமன்றத்தால் மட்டுமே தேர்ந்தெடுக்கப்படுகிறார்'</mark> என்பது தவறு.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சட்டப்பிரிவு 54 (வாக்காளர் குழு), 55 (தேர்தல் முறை).</li><li>நியமன உறுப்பினர்கள் வாக்களிப்பதில்லை.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -351,7 +591,17 @@
       "The Vice-President"
      ],
      "answer": 1,
-     "explanation": "Under the collegium system (Second and Third Judges cases, 1993 and 1998), the <mark class=\"key\">CJI-led collegium</mark> recommends names.<div class=\"pts\"><b>📚 Also know</b><ul><li>The NJAC (99th Amendment) was struck down in 2015.</li><li>Article 124 — Supreme Court.</li></ul></div>"
+     "explanation": "Under the collegium system (Second and Third Judges cases, 1993 and 1998), the <mark class=\"key\">CJI-led collegium</mark> recommends names.<div class=\"pts\"><b>📚 Also know</b><ul><li>The NJAC (99th Amendment) was struck down in 2015.</li><li>Article 124 — Supreme Court.</li></ul></div>",
+     "ta": {
+      "text": "உச்ச நீதிமன்ற நீதிபதிகள் குடியரசுத் தலைவரால் யாருடைய கலந்தாலோசனையுடன் நியமிக்கப்படுகின்றனர்?",
+      "options": [
+       "பிரதமர்",
+       "இந்தியத் தலைமை நீதிபதி தலைமையிலான கொலீஜியம்",
+       "சட்ட அமைச்சர்",
+       "குடியரசுத் துணைத் தலைவர்"
+      ],
+      "explanation": "கொலீஜியம் முறையின் கீழ் (இரண்டாம், மூன்றாம் நீதிபதிகள் வழக்குகள், 1993, 1998), <mark class=\"key\">தலைமை நீதிபதி தலைமையிலான கொலீஜியம்</mark> பெயர்களைப் பரிந்துரைக்கிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தேசிய நீதிபதிகள் நியமன ஆணையம் (99-ஆவது திருத்தம்) 2015-இல் ரத்து செய்யப்பட்டது.</li><li>சட்டப்பிரிவு 124 — உச்ச நீதிமன்றம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -364,7 +614,17 @@
       "93rd Amendment, 2005"
      ],
      "answer": 2,
-     "explanation": "The <mark class=\"key\">92nd Amendment (2003)</mark> added these four languages.<div class=\"pts\"><b>📚 Also know</b><ul><li>71st (1992): Konkani, Manipuri, Nepali · 21st (1967): Sindhi.</li><li>Tamil was the first classical language (2004).</li></ul></div>"
+     "explanation": "The <mark class=\"key\">92nd Amendment (2003)</mark> added these four languages.<div class=\"pts\"><b>📚 Also know</b><ul><li>71st (1992): Konkani, Manipuri, Nepali · 21st (1967): Sindhi.</li><li>Tamil was the first classical language (2004).</li></ul></div>",
+     "ta": {
+      "text": "போடோ, டோக்ரி, மைதிலி, சந்தாலி ஆகியவற்றை எட்டாவது அட்டவணையில் சேர்த்து, மொழிகளின் எண்ணிக்கையை 22 ஆக உயர்த்திய திருத்தம் எது?",
+      "options": [
+       "90-ஆவது திருத்தம், 2003",
+       "91-ஆவது திருத்தம், 2003",
+       "92-ஆவது திருத்தம், 2003",
+       "93-ஆவது திருத்தம், 2005"
+      ],
+      "explanation": "<mark class=\"key\">92-ஆவது திருத்தம் (2003)</mark> இந்த நான்கு மொழிகளைச் சேர்த்தது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>71-ஆவது (1992): கொங்கணி, மணிப்புரி, நேபாளி · 21-ஆவது (1967): சிந்தி.</li><li>தமிழ் முதல் செம்மொழி (2004).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -377,7 +637,17 @@
       "63rd Amendment"
      ],
      "answer": 1,
-     "explanation": "The <mark class=\"key\">61st Amendment (1988)</mark> (Rajiv Gandhi government) lowered the voting age — Article 326.<div class=\"pts\"><b>📚 Also know</b><ul><li>National Voters' Day: 25 January.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">61st Amendment (1988)</mark> (Rajiv Gandhi government) lowered the voting age — Article 326.<div class=\"pts\"><b>📚 Also know</b><ul><li>National Voters' Day: 25 January.</li></ul></div>",
+     "ta": {
+      "text": "பொதுத் தேர்தல்களில் வாக்களிக்கும் வயதை 21-இலிருந்து 18 ஆகக் குறைத்தது",
+      "options": [
+       "60-ஆவது திருத்தம்",
+       "61-ஆவது திருத்தம்",
+       "62-ஆவது திருத்தம்",
+       "63-ஆவது திருத்தம்"
+      ],
+      "explanation": "<mark class=\"key\">61-ஆவது திருத்தம் (1988)</mark> (ராஜீவ் காந்தி அரசு) வாக்களிக்கும் வயதைக் குறைத்தது — சட்டப்பிரிவு 326.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தேசிய வாக்காளர் தினம்: ஜனவரி 25.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -390,7 +660,17 @@
       "National Commission for Backward Classes"
      ],
      "answer": 2,
-     "explanation": "The 89th Amendment split the joint commission; the <mark class=\"key\">National Commission for Scheduled Tribes</mark> (Art 338A) started in 2004.<div class=\"pts\"><b>📚 Also know</b><ul><li>Art 338 — NCSC · Art 338B — NCBC (102nd Amendment, 2018).</li></ul></div>"
+     "explanation": "The 89th Amendment split the joint commission; the <mark class=\"key\">National Commission for Scheduled Tribes</mark> (Art 338A) started in 2004.<div class=\"pts\"><b>📚 Also know</b><ul><li>Art 338 — NCSC · Art 338B — NCBC (102nd Amendment, 2018).</li></ul></div>",
+     "ta": {
+      "text": "சட்டப்பிரிவு 338A-இன் கீழ், 19 பிப்ரவரி 2004 முதல் அமைக்கப்பட்ட ஆணையம் எது?",
+      "options": [
+       "தேசிய மனித உரிமைகள் ஆணையம்",
+       "தேசிய மகளிர் ஆணையம்",
+       "தேசியப் பட்டியல் பழங்குடியினர் ஆணையம்",
+       "தேசியப் பிற்படுத்தப்பட்டோர் ஆணையம்"
+      ],
+      "explanation": "89-ஆவது திருத்தம் கூட்டு ஆணையத்தைப் பிரித்தது; <mark class=\"key\">தேசியப் பட்டியல் பழங்குடியினர் ஆணையம்</mark> (சட்டப்பிரிவு 338A) 2004-இல் தொடங்கியது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சட்டப்பிரிவு 338 — தேசியப் பட்டியல் சாதியினர் ஆணையம் · சட்டப்பிரிவு 338B — தேசியப் பிற்படுத்தப்பட்டோர் ஆணையம் (102-ஆவது திருத்தம், 2018).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -403,7 +683,17 @@
       "(a)3 (b)4 (c)2 (d)1"
      ],
      "answer": 3,
-     "explanation": "Art 14 — equality before law · Art 15 — no discrimination on religion, race, caste, sex, place of birth · Art 16 — equal opportunity in public jobs · Art 18 — abolition of titles.<br>Answer: <mark class=\"key\">(a)3 (b)4 (c)2 (d)1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Art 17 — abolition of untouchability.</li></ul></div>"
+     "explanation": "Art 14 — equality before law · Art 15 — no discrimination on religion, race, caste, sex, place of birth · Art 16 — equal opportunity in public jobs · Art 18 — abolition of titles.<br>Answer: <mark class=\"key\">(a)3 (b)4 (c)2 (d)1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Art 17 — abolition of untouchability.</li></ul></div>",
+     "ta": {
+      "text": "பொருத்துக:<br>(a) சட்டப்பிரிவு 14 (b) சட்டப்பிரிவு 15 (c) சட்டப்பிரிவு 16 (d) சட்டப்பிரிவு 18<br>1. பட்டங்கள் ஒழிப்பு 2. பொது வேலைவாய்ப்பில் சம வாய்ப்பு 3. சட்டத்தின் முன் சமத்துவம் 4. பாகுபாடு காட்டுதல் தடை",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "சட்டப்பிரிவு 14 — சட்டத்தின் முன் சமத்துவம் · சட்டப்பிரிவு 15 — மதம், இனம், சாதி, பாலினம், பிறப்பிடம் அடிப்படையில் பாகுபாடு இல்லை · சட்டப்பிரிவு 16 — அரசு வேலைகளில் சம வாய்ப்பு · சட்டப்பிரிவு 18 — பட்டங்கள் ஒழிப்பு.<br>விடை: <mark class=\"key\">(a)3 (b)4 (c)2 (d)1</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சட்டப்பிரிவு 17 — தீண்டாமை ஒழிப்பு.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -416,7 +706,17 @@
       "2009"
      ],
      "answer": 1,
-     "explanation": "The Act was passed in <mark class=\"key\">2005</mark> and came into force on 26 October 2006.<div class=\"pts\"><b>📚 Also know</b><ul><li>It covers physical, sexual, verbal, emotional and economic abuse.</li><li>Dowry Prohibition Act: 1961.</li></ul></div>"
+     "explanation": "The Act was passed in <mark class=\"key\">2005</mark> and came into force on 26 October 2006.<div class=\"pts\"><b>📚 Also know</b><ul><li>It covers physical, sexual, verbal, emotional and economic abuse.</li><li>Dowry Prohibition Act: 1961.</li></ul></div>",
+     "ta": {
+      "text": "குடும்ப வன்முறையிலிருந்து பெண்களைப் பாதுகாக்கும் சட்டத்தை நாடாளுமன்றம் இயற்றிய ஆண்டு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இச்சட்டம் <mark class=\"key\">2005</mark>-இல் இயற்றப்பட்டு, 26 அக்டோபர் 2006 முதல் நடைமுறைக்கு வந்தது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இது உடல், பாலியல், வாய்மொழி, உணர்ச்சி, பொருளாதார ரீதியிலான துன்புறுத்தல்களை உள்ளடக்குகிறது.</li><li>வரதட்சணைத் தடைச் சட்டம்: 1961.</li></ul></div>"
+     }
     }
    ]
   }
