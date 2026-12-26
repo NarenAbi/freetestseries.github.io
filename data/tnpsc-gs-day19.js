@@ -29,7 +29,17 @@
       "60 days"
      ],
      "answer": 1,
-     "explanation": "Efficiency A : B = 2 : 1 → together 3 units/day. Work = 3 × 20 = 60 units → A alone = 60 ÷ 2 = <mark class=\"key\">30 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Wages are shared in the ratio of work done (efficiency × days).</li><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (men × days × hours ÷ work).</li></ul></div>"
+     "explanation": "Efficiency A : B = 2 : 1 → together 3 units/day. Work = 3 × 20 = 60 units → A alone = 60 ÷ 2 = <mark class=\"key\">30 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Wages are shared in the ratio of work done (efficiency × days).</li><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (men × days × hours ÷ work).</li></ul></div>",
+     "ta": {
+      "text": "A என்பவர் B-ஐவிட இருமடங்கு திறமையானவர். இருவரும் சேர்ந்து ஒரு வேலையை 20 நாட்களில் முடிப்பர். A தனியாக எவ்வளவு காலம் எடுப்பார்?",
+      "options": [
+       "40 நாட்கள்",
+       "30 நாட்கள்",
+       "50 நாட்கள்",
+       "60 நாட்கள்"
+      ],
+      "explanation": "திறன் A : B = 2 : 1 → சேர்ந்து நாளுக்கு 3 அலகுகள். வேலை = 3 × 20 = 60 அலகுகள் → A தனியாக = 60 ÷ 2 = <mark class=\"key\">30 நாட்கள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கூலி செய்த வேலையின் விகிதத்தில் (திறன் × நாட்கள்) பகிரப்படும்.</li><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (ஆட்கள் × நாட்கள் × மணிகள் ÷ வேலை).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "48"
      ],
      "answer": 1,
-     "explanation": "Other = HCF × LCM ÷ given number = 6 × 126 ÷ 18 = <mark class=\"key\">42</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li></ul></div>"
+     "explanation": "Other = HCF × LCM ÷ given number = 6 × 126 ÷ 18 = <mark class=\"key\">42</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li></ul></div>",
+     "ta": {
+      "text": "இரு எண்களின் மீ.பொ.கா. 6, மீ.சி.ம. 126. ஓர் எண் 18 எனில், மற்றொன்றைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மற்றொன்று = மீ.பொ.கா. × மீ.சி.ம. ÷ கொடுக்கப்பட்ட எண் = 6 × 126 ÷ 18 = <mark class=\"key\">42</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இரு எண்களின் பெருக்கற்பலன் = மீ.பொ.கா. × மீ.சி.ம. (இரண்டு எண்களுக்கு மட்டும்).</li><li>பின்னங்களின் மீ.பொ.கா. = தொகுதிகளின் மீ.பொ.கா. ÷ பகுதிகளின் மீ.சி.ம.; பின்னங்களின் மீ.சி.ம. = தொகுதிகளின் மீ.சி.ம. ÷ பகுதிகளின் மீ.பொ.கா.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "6,084"
      ],
      "answer": 3,
-     "explanation": "= [n(n + 1)/2]² = 78² = <mark class=\"key\">6,084</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Number of terms = (last − first)/d + 1.</li><li>1² + 2² + … + n² = n(n + 1)(2n + 1)/6 · 1³ + … + n³ = [n(n + 1)/2]².</li></ul></div>"
+     "explanation": "= [n(n + 1)/2]² = 78² = <mark class=\"key\">6,084</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Number of terms = (last − first)/d + 1.</li><li>1² + 2² + … + n² = n(n + 1)(2n + 1)/6 · 1³ + … + n³ = [n(n + 1)/2]².</li></ul></div>",
+     "ta": {
+      "text": "1³ + 2³ + 3³ + … + 12³-இன் மதிப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "= [n(n + 1)/2]² = 78² = <mark class=\"key\">6,084</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>உறுப்புகளின் எண்ணிக்கை = (கடைசி − முதல்)/d + 1.</li><li>1² + 2² + … + n² = n(n + 1)(2n + 1)/6 · 1³ + … + n³ = [n(n + 1)/2]².</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "6 days"
      ],
      "answer": 1,
-     "explanation": "M₁D₁ = M₂D₂ → 15 × 16 = 30 × D → D = <mark class=\"key\">8 days</mark><br><span class=\"tip\">💡 Tip: More men → fewer days (inverse proportion).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>A and B together: ab/(a + b) days.</li><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (men × days × hours ÷ work).</li></ul></div>"
+     "explanation": "M₁D₁ = M₂D₂ → 15 × 16 = 30 × D → D = <mark class=\"key\">8 days</mark><br><span class=\"tip\">💡 Tip: More men → fewer days (inverse proportion).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>A and B together: ab/(a + b) days.</li><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (men × days × hours ÷ work).</li></ul></div>",
+     "ta": {
+      "text": "15 ஆண்கள் ஒரு சுவரை 16 நாட்களில் கட்டுவர். அதே சுவரைக் கட்ட 30 ஆண்களுக்கு எத்தனை நாட்கள் ஆகும்?",
+      "options": [
+       "10 நாட்கள்",
+       "8 நாட்கள்",
+       "32 நாட்கள்",
+       "6 நாட்கள்"
+      ],
+      "explanation": "M₁D₁ = M₂D₂ → 15 × 16 = 30 × D → D = <mark class=\"key\">8 நாட்கள்</mark><br><span class=\"tip\">💡 குறிப்பு: அதிக ஆட்கள் → குறைந்த நாட்கள் (எதிர் விகிதம்).</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>A, B இருவரும் சேர்ந்து: ab/(a + b) நாட்கள்.</li><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (ஆட்கள் × நாட்கள் × மணிகள் ÷ வேலை).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "410"
      ],
      "answer": 1,
-     "explanation": "a² − b² = (a + b)(a − b) → answer = a + b = <mark class=\"key\">400</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>a² − b² = (a + b)(a − b) · (a + b)² − (a − b)² = 4ab.</li><li>Take out the common factor first: a×b + a×c = a(b + c).</li></ul></div>"
+     "explanation": "a² − b² = (a + b)(a − b) → answer = a + b = <mark class=\"key\">400</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>a² − b² = (a + b)(a − b) · (a + b)² − (a − b)² = 4ab.</li><li>Take out the common factor first: a×b + a×c = a(b + c).</li></ul></div>",
+     "ta": {
+      "text": "சுருக்குக: (346 × 346 − 54 × 54) ÷ (346 − 54)",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "a² − b² = (a + b)(a − b) → விடை = a + b = <mark class=\"key\">400</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>a² − b² = (a + b)(a − b) · (a + b)² − (a − b)² = 4ab.</li><li>முதலில் பொதுக் காரணியை வெளியே எடுக்க: a×b + a×c = a(b + c).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "₹1,760"
      ],
      "answer": 2,
-     "explanation": "₹2,000 × 90/100 = ₹1,800, then × 95/100 = <mark class=\"key\">₹1,710</mark><br><span class=\"tip\">💡 Tip: Successive discounts are NOT added — 10% + 5% gives less than 15%.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li></ul></div>"
+     "explanation": "₹2,000 × 90/100 = ₹1,800, then × 95/100 = <mark class=\"key\">₹1,710</mark><br><span class=\"tip\">💡 Tip: Successive discounts are NOT added — 10% + 5% gives less than 15%.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li></ul></div>",
+     "ta": {
+      "text": "ஒரு மிக்சியின் குறித்த விலை ₹2,000. அடுத்தடுத்து 10%, 5% தள்ளுபடிகள் வழங்கப்படுகின்றன. விற்பனை விலையைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "₹2,000 × 90/100 = ₹1,800; பின் × 95/100 = <mark class=\"key\">₹1,710</mark><br><span class=\"tip\">💡 குறிப்பு: அடுத்தடுத்த தள்ளுபடிகளைக் கூட்டக் கூடாது — 10% + 5% என்பது 15%-ஐவிடக் குறைவு.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>விலை r% உயர்ந்தால் → செலவு மாறாமல் இருக்கப் பயன்பாட்டை r/(100 + r) × 100% குறைக்கவும்.</li><li>அடுத்தடுத்த a%, b% மாற்றங்கள் → நிகர மாற்றம் = a + b + ab/100 (குறைவுக்கு − பயன்படுத்துக).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "124 cm"
      ],
      "answer": 2,
-     "explanation": "Diagonals bisect at right angles → side = √(7² + 24²) = 25 cm → perimeter = 4 × 25 = <mark class=\"key\">100 cm</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Rectangle: area lb, perimeter 2(l + b), diagonal √(l² + b²).</li><li>Side up by x% → area up by (2x + x²/100)%.</li></ul></div>"
+     "explanation": "Diagonals bisect at right angles → side = √(7² + 24²) = 25 cm → perimeter = 4 × 25 = <mark class=\"key\">100 cm</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Rectangle: area lb, perimeter 2(l + b), diagonal √(l² + b²).</li><li>Side up by x% → area up by (2x + x²/100)%.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு சாய்சதுரத்தின் மூலைவிட்டங்கள் 14 செ.மீ., 48 செ.மீ. அதன் சுற்றளவைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மூலைவிட்டங்கள் செங்கோணத்தில் இருசமக்கூறிடும் → பக்கம் = √(7² + 24²) = 25 செ.மீ. → சுற்றளவு = 4 × 25 = <mark class=\"key\">100 செ.மீ.</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>செவ்வகம்: பரப்பளவு lb, சுற்றளவு 2(l + b), மூலைவிட்டம் √(l² + b²).</li><li>பக்கம் x% கூடினால் → பரப்பளவு (2x + x²/100)% கூடும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "450"
      ],
      "answer": 0,
-     "explanation": "Numbers = 3k and 5k with k = HCF = 15 → 45 and 75 → LCM = 15 × 3 × 5 = <mark class=\"key\">225</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li><li>'Greatest number that divides…' → HCF · 'least number divisible by…' → LCM.</li></ul></div>"
+     "explanation": "Numbers = 3k and 5k with k = HCF = 15 → 45 and 75 → LCM = 15 × 3 × 5 = <mark class=\"key\">225</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li><li>'Greatest number that divides…' → HCF · 'least number divisible by…' → LCM.</li></ul></div>",
+     "ta": {
+      "text": "இரு எண்கள் 3 : 5 என்ற விகிதத்தில் உள்ளன; அவற்றின் மீ.பொ.கா. 15. அவற்றின் மீ.சி.ம.-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "எண்கள் = 3k, 5k; k = மீ.பொ.கா. = 15 → 45, 75 → மீ.சி.ம. = 15 × 3 × 5 = <mark class=\"key\">225</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பின்னங்களின் மீ.பொ.கா. = தொகுதிகளின் மீ.பொ.கா. ÷ பகுதிகளின் மீ.சி.ம.; பின்னங்களின் மீ.சி.ம. = தொகுதிகளின் மீ.சி.ம. ÷ பகுதிகளின் மீ.பொ.கா.</li><li>'வகுக்கும் மிகப்பெரிய எண்…' → மீ.பொ.கா. · 'வகுபடும் மிகச்சிறிய எண்…' → மீ.சி.ம.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "₹3,500"
      ],
      "answer": 0,
-     "explanation": "P = 100 × SI/(RT) = 100 × 750/(7½ × 4) = <mark class=\"key\">₹2,500</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>SI = PRT/100 · Amount = P + SI.</li><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li></ul></div>"
+     "explanation": "P = 100 × SI/(RT) = 100 × 750/(7½ × 4) = <mark class=\"key\">₹2,500</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>SI = PRT/100 · Amount = P + SI.</li><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு 7½% வீதத்தில் 4 ஆண்டுகளில் ₹750 தனிவட்டி தரும் அசல் எது?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "P = 100 × தனிவட்டி/(RT) = 100 × 750/(7½ × 4) = <mark class=\"key\">₹2,500</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனிவட்டி = PRT/100 · தொகை = P + தனிவட்டி.</li><li>தனிவட்டியில் T ஆண்டுகளில் ஒரு தொகை n மடங்கானால் → R = 100(n − 1)/T.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "no profit, no loss"
      ],
      "answer": 1,
-     "explanation": "Take CP = 100 → MP = 140 → SP = 140 × 75/100 = 105 → <mark class=\"key\">5% profit</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li></ul></div>"
+     "explanation": "Take CP = 100 → MP = 140 → SP = 140 × 75/100 = 105 → <mark class=\"key\">5% profit</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li></ul></div>",
+     "ta": {
+      "text": "ஒரு வணிகர் தன் பொருட்களுக்கு அடக்கவிலையைவிட 40% அதிகமாக விலை குறித்து 25% தள்ளுபடி தருகிறார். அவரது இலாப சதவீதம்",
+      "options": [
+       "7% இலாபம்",
+       "5% இலாபம்",
+       "15% இலாபம்",
+       "இலாபமும் இல்லை, நட்டமும் இல்லை"
+      ],
+      "explanation": "அ.வி. = 100 என்க → குறித்த விலை = 140 → வி.வி. = 140 × 75/100 = 105 → <mark class=\"key\">5% இலாபம்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இலாப%, நட்ட% எப்போதும் அடக்கவிலையின் மீது; தள்ளுபடி எப்போதும் குறித்த விலையின் மீது.</li><li>அடுத்தடுத்த a%, b% மாற்றங்கள் → நிகர மாற்றம் = a + b + ab/100 (குறைவுக்கு − பயன்படுத்துக).</li></ul></div>"
+     }
     }
    ]
   },
@@ -164,7 +264,17 @@
       "43"
      ],
      "answer": 3,
-     "explanation": "Pattern: two series mixed: 5, 8, 11 … and 33, 38, 43 … → <mark class=\"key\">43</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check differences first; if they grow, check the differences of the differences.</li><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li></ul></div>"
+     "explanation": "Pattern: two series mixed: 5, 8, 11 … and 33, 38, 43 … → <mark class=\"key\">43</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check differences first; if they grow, check the differences of the differences.</li><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li></ul></div>",
+     "ta": {
+      "text": "அடுத்த உறுப்பைக் காண்க: 5, 33, 8, 38, 11, ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: இரு தொடர்கள் கலந்துள்ளன: 5, 8, 11 … மற்றும் 33, 38, 43 … → <mark class=\"key\">43</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதலில் வித்தியாசங்களைப் பாருங்கள்; அவை கூடினால், வித்தியாசங்களின் வித்தியாசங்களைப் பாருங்கள்.</li><li>1–20 வரையிலான வர்க்கங்களும் 1–12 வரையிலான கனங்களும் தொடர் வினாக்களில் நேரத்தை மிச்சப்படுத்தும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -177,7 +287,17 @@
       "174"
      ],
      "answer": 3,
-     "explanation": "Replace the symbols: 37 × 4 − 4 + 30 → BODMAS → <mark class=\"key\">174</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>BODMAS: Brackets, Orders, Division, Multiplication, Addition, Subtraction.</li><li>Replace every symbol first, then apply BODMAS.</li></ul></div>"
+     "explanation": "Replace the symbols: 37 × 4 − 4 + 30 → BODMAS → <mark class=\"key\">174</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>BODMAS: Brackets, Orders, Division, Multiplication, Addition, Subtraction.</li><li>Replace every symbol first, then apply BODMAS.</li></ul></div>",
+     "ta": {
+      "text": "'+' என்பது −, '−' என்பது ×, '÷' என்பது + எனில், 37 − 4 + 4 ÷ 30-இன் மதிப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "குறிகளை மாற்ற: 37 × 4 − 4 + 30 → BODMAS → <mark class=\"key\">174</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>BODMAS: அடைப்புக்குறி, அடுக்கு, வகுத்தல், பெருக்கல், கூட்டல், கழித்தல்.</li><li>முதலில் எல்லாக் குறிகளையும் மாற்றி, பின் BODMAS-ஐப் பயன்படுத்துக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -190,7 +310,17 @@
       "Father"
      ],
      "answer": 0,
-     "explanation": "'My father's only son' is Karthik himself, so the man is Karthik's son. → <mark class=\"key\">Son</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Only son of my father' = me (if I am male) · 'my mother's only daughter' = me (if I am female) or my sister.</li><li>Draw a small family tree: + for male, − for female, = for couple.</li></ul></div>"
+     "explanation": "'My father's only son' is Karthik himself, so the man is Karthik's son. → <mark class=\"key\">Son</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Only son of my father' = me (if I am male) · 'my mother's only daughter' = me (if I am female) or my sister.</li><li>Draw a small family tree: + for male, − for female, = for couple.</li></ul></div>",
+     "ta": {
+      "text": "ஒருவரைச் சுட்டிக்காட்டி கார்த்திக், 'இவர் என் தந்தையின் ஒரே மகனின் மகன்' என்றார். அவருக்கும் கார்த்திக்கிற்கும் உள்ள உறவு என்ன?",
+      "options": [
+       "மகன்",
+       "சகோதரர்",
+       "மருமகன் (சகோதரரின் மகன்)",
+       "தந்தை"
+      ],
+      "explanation": "'என் தந்தையின் ஒரே மகன்' என்பது கார்த்திக்கே; எனவே அவர் கார்த்திக்கின் மகன். → <mark class=\"key\">மகன்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>'என் தந்தையின் ஒரே மகன்' = நான் (நான் ஆணாக இருந்தால்) · 'என் தாயின் ஒரே மகள்' = நான் (நான் பெண்ணாக இருந்தால்) அல்லது என் சகோதரி.</li><li>சிறிய குடும்ப மரம் வரைக: ஆணுக்கு +, பெண்ணுக்கு −, தம்பதிக்கு =.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -203,7 +333,17 @@
       "HIK"
      ],
      "answer": 2,
-     "explanation": "Inside a group letters go +1; each group starts 3 letters after the previous one → <mark class=\"key\">HIJ</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Letter positions: A1 E5 J10 O15 T20 Z26 — remember 'EJOTY' (5, 10, 15, 20, 25).</li><li>In letter series, find the gap between letters inside a group and between groups.</li></ul></div>"
+     "explanation": "Inside a group letters go +1; each group starts 3 letters after the previous one → <mark class=\"key\">HIJ</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Letter positions: A1 E5 J10 O15 T20 Z26 — remember 'EJOTY' (5, 10, 15, 20, 25).</li><li>In letter series, find the gap between letters inside a group and between groups.</li></ul></div>",
+     "ta": {
+      "text": "விடுபட்ட குழுவைக் காண்க: EFG, ?, KLM, NOP, QRS",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "குழுவுக்குள் எழுத்துகள் +1 ஆகச் செல்கின்றன; ஒவ்வொரு குழுவும் முந்தையதிலிருந்து 3 எழுத்துகள் தள்ளித் தொடங்குகிறது → <mark class=\"key\">HIJ</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எழுத்து இடங்கள்: A1 E5 J10 O15 T20 Z26 — 'EJOTY' (5, 10, 15, 20, 25) என நினைவில் கொள்க.</li><li>எழுத்துத் தொடர்களில், குழுவுக்குள்ளும் குழுக்களுக்கு இடையிலும் உள்ள இடைவெளியைக் கண்டறிக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -216,7 +356,17 @@
       "217"
      ],
      "answer": 2,
-     "explanation": "Rule: n → n³. So 6 → <mark class=\"key\">216</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check differences first; if they grow, check the differences of the differences.</li><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li></ul></div>"
+     "explanation": "Rule: n → n³. So 6 → <mark class=\"key\">216</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check differences first; if they grow, check the differences of the differences.</li><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li></ul></div>",
+     "ta": {
+      "text": "8 : 512 :: 6 : ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "விதி: n → n³. எனவே 6 → <mark class=\"key\">216</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதலில் வித்தியாசங்களைப் பாருங்கள்; அவை கூடினால், வித்தியாசங்களின் வித்தியாசங்களைப் பாருங்கள்.</li><li>1–20 வரையிலான வர்க்கங்களும் 1–12 வரையிலான கனங்களும் தொடர் வினாக்களில் நேரத்தை மிச்சப்படுத்தும்.</li></ul></div>"
+     }
     }
    ]
   },
@@ -234,7 +384,17 @@
       "(a)3 (b)4 (c)1 (d)2"
      ],
      "answer": 0,
-     "explanation": "World Environment Day — 5 June · Earth Day — 22 April · World Water Day — 22 March · National Pollution Prevention Day — 2 December (remembering the Bhopal gas tragedy, 1984).<br>Answer: <mark class=\"key\">(a)3 (b)1 (c)4 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Ozone Day — 16 September · Wildlife Day — 3 March · Biodiversity Day — 22 May · Forest Day — 21 March.</li></ul></div>"
+     "explanation": "World Environment Day — 5 June · Earth Day — 22 April · World Water Day — 22 March · National Pollution Prevention Day — 2 December (remembering the Bhopal gas tragedy, 1984).<br>Answer: <mark class=\"key\">(a)3 (b)1 (c)4 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Ozone Day — 16 September · Wildlife Day — 3 March · Biodiversity Day — 22 May · Forest Day — 21 March.</li></ul></div>",
+     "ta": {
+      "text": "சுற்றுச்சூழல் தினங்களை அவற்றின் தேதிகளுடன் பொருத்துக:<br>(a) உலகச் சுற்றுச்சூழல் தினம் (b) புவி தினம் (c) உலக நீர் தினம் (d) தேசிய மாசுக் கட்டுப்பாட்டு தினம்<br>1. ஏப்ரல் 22 2. டிசம்பர் 2 3. ஜூன் 5 4. மார்ச் 22",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "உலகச் சுற்றுச்சூழல் தினம் — ஜூன் 5 · புவி தினம் — ஏப்ரல் 22 · உலக நீர் தினம் — மார்ச் 22 · தேசிய மாசுக் கட்டுப்பாட்டு தினம் — டிசம்பர் 2 (போபால் விஷவாயு விபத்து, 1984-ஐ நினைவுகூர்ந்து).<br>விடை: <mark class=\"key\">(a)3 (b)1 (c)4 (d)2</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஓசோன் தினம் — செப்டம்பர் 16 · வனவிலங்கு தினம் — மார்ச் 3 · பல்லுயிர்ப் பெருக்க தினம் — மே 22 · வன தினம் — மார்ச் 21.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -247,7 +407,17 @@
       "Gondwana sedimentary province"
      ],
      "answer": 2,
-     "explanation": "The <mark class=\"key\">Cenozoic sedimentary province</mark> — mainly the alluvium of the Indo-Gangetic–Brahmaputra plains — has thick, porous layers that store huge amounts of groundwater.<div class=\"pts\"><b>📚 Also know</b><ul><li>Crystalline (hard rock) areas of the Deccan plateau, including much of Tamil Nadu, store little groundwater.</li><li>The Central Ground Water Board monitors groundwater in India.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">Cenozoic sedimentary province</mark> — mainly the alluvium of the Indo-Gangetic–Brahmaputra plains — has thick, porous layers that store huge amounts of groundwater.<div class=\"pts\"><b>📚 Also know</b><ul><li>Crystalline (hard rock) areas of the Deccan plateau, including much of Tamil Nadu, store little groundwater.</li><li>The Central Ground Water Board monitors groundwater in India.</li></ul></div>",
+     "ta": {
+      "text": "இந்தியாவின் எந்த நிலத்தடி நீர் மாகாணம் நிலத்தடி நீர் வளத்தில் செழிப்பானது?",
+      "options": [
+       "முன்கேம்பிரியப் படிக மாகாணம்",
+       "முன்கேம்பிரியப் படிவு மாகாணம்",
+       "சினோசோயிக் படிவு மாகாணம்",
+       "கோண்ட்வானா படிவு மாகாணம்"
+      ],
+      "explanation": "<mark class=\"key\">சினோசோயிக் படிவு மாகாணம்</mark> — முக்கியமாகச் சிந்து–கங்கை–பிரம்மபுத்திரா சமவெளிகளின் வண்டல் மண் — தடிமனான, நுண்துளையுள்ள அடுக்குகளைக் கொண்டு பெருமளவு நிலத்தடி நீரைச் சேமிக்கிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தமிழ்நாட்டின் பெரும்பகுதி உட்பட தக்காணப் பீடபூமியின் படிக (கடினப் பாறை) பகுதிகள் குறைந்த நிலத்தடி நீரையே சேமிக்கின்றன.</li><li>மத்திய நிலத்தடி நீர் வாரியம் இந்தியாவின் நிலத்தடி நீரைக் கண்காணிக்கிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -260,7 +430,17 @@
       "Rajasthan type"
      ],
      "answer": 1,
-     "explanation": "The <mark class=\"key\">Tamil Nadu coast type</mark> gets little rain from the South-West monsoon (rain-shadow area) and most of its rain from the North-East monsoon in October–December.<div class=\"pts\"><b>📚 Also know</b><ul><li>Chennai gets its heaviest rain in October and November.</li><li>Cyclones from the Bay of Bengal in the NE monsoon season bring heavy rain to coastal Tamil Nadu.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">Tamil Nadu coast type</mark> gets little rain from the South-West monsoon (rain-shadow area) and most of its rain from the North-East monsoon in October–December.<div class=\"pts\"><b>📚 Also know</b><ul><li>Chennai gets its heaviest rain in October and November.</li><li>Cyclones from the Bay of Bengal in the NE monsoon season bring heavy rain to coastal Tamil Nadu.</li></ul></div>",
+     "ta": {
+      "text": "இந்தியப் பருவக்காற்றுக் காலநிலை பல வகைகளாகப் பிரிக்கப்படுகிறது. கோடைப் பருவக்காற்றின்போது குறைந்த மழையும் குளிர்காலத்தில் அதிக மழையும் பெறும் நிலை எந்த வகைக்குரியது?",
+      "options": [
+       "அசாம் வகை",
+       "தமிழ்நாடு கடற்கரை வகை",
+       "பஞ்சாப் வகை",
+       "ராஜஸ்தான் வகை"
+      ],
+      "explanation": "<mark class=\"key\">தமிழ்நாடு கடற்கரை வகை</mark> தென்மேற்குப் பருவக்காற்றிலிருந்து குறைந்த மழையும் (மழை மறைவுப் பகுதி), அக்டோபர்–டிசம்பரில் வடகிழக்குப் பருவக்காற்றிலிருந்து பெரும்பாலான மழையும் பெறுகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சென்னை அக்டோபர், நவம்பரில் அதிக மழை பெறுகிறது.</li><li>வடகிழக்குப் பருவக்காற்றுக் காலத்தில் வங்காள விரிகுடாவிலிருந்து வரும் புயல்கள் கடலோரத் தமிழ்நாட்டுக்குக் கனமழையைத் தருகின்றன.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -273,7 +453,17 @@
       "Baiga"
      ],
      "answer": 0,
-     "explanation": "The <mark class=\"key\">Charan</mark> tribe lives in Gujarat (Gir forest area along with the Rabari and Bharvad).<div class=\"pts\"><b>📚 Also know</b><ul><li>Ho — Jharkhand · Kamar — Chhattisgarh · Baiga — Madhya Pradesh.</li><li>Largest tribe of India: Bhil · Tamil Nadu tribes: Toda, Kota, Irula, Kurumba.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">Charan</mark> tribe lives in Gujarat (Gir forest area along with the Rabari and Bharvad).<div class=\"pts\"><b>📚 Also know</b><ul><li>Ho — Jharkhand · Kamar — Chhattisgarh · Baiga — Madhya Pradesh.</li><li>Largest tribe of India: Bhil · Tamil Nadu tribes: Toda, Kota, Irula, Kurumba.</li></ul></div>",
+     "ta": {
+      "text": "இவற்றுள் குஜராத்தைச் சேர்ந்த பழங்குடிக் குழு எது?",
+      "options": [
+       "சாரண்",
+       "ஹோ",
+       "கமார்",
+       "பைகா"
+      ],
+      "explanation": "<mark class=\"key\">சாரண்</mark> பழங்குடியினர் குஜராத்தில் (ரபாரி, பர்வாட் ஆகியோருடன் கிர் வனப் பகுதியில்) வாழ்கின்றனர்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஹோ — ஜார்க்கண்ட் · கமார் — சத்தீஸ்கர் · பைகா — மத்தியப் பிரதேசம்.</li><li>இந்தியாவின் மிகப்பெரிய பழங்குடி: பில் · தமிழ்நாட்டுப் பழங்குடியினர்: தோடா, கோத்தா, இருளர், குறும்பர்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -286,7 +476,17 @@
       "Northern part"
      ],
      "answer": 1,
-     "explanation": "The <mark class=\"key\">western part</mark> (Marusthali) has almost no rivers — it is an area of inland drainage. The Luni is the only major river and flows in the south-east into the Rann of Kutch.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Luni is salty after Balotra.</li><li>Aravalli — the oldest fold mountains of India; Guru Shikhar (Mt Abu) is its highest peak.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">western part</mark> (Marusthali) has almost no rivers — it is an area of inland drainage. The Luni is the only major river and flows in the south-east into the Rann of Kutch.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Luni is salty after Balotra.</li><li>Aravalli — the oldest fold mountains of India; Guru Shikhar (Mt Abu) is its highest peak.</li></ul></div>",
+     "ta": {
+      "text": "ராஜஸ்தான் (தார்) பாலைவனத்தின் எந்தப் பகுதியில் மேற்பரப்பு வடிகால் இல்லை?",
+      "options": [
+       "கிழக்குப் பகுதி",
+       "மேற்குப் பகுதி",
+       "தெற்குப் பகுதி",
+       "வடக்குப் பகுதி"
+      ],
+      "explanation": "<mark class=\"key\">மேற்குப் பகுதியில்</mark> (மருஸ்தலி) ஏறக்குறைய ஆறுகளே இல்லை — அது உள்நாட்டு வடிகால் பகுதி. லூனி மட்டுமே பெரிய ஆறு; அது தென்கிழக்கில் ஓடிக் கட்ச் வளைகுடாவில் (ரண்) கலக்கிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பலோத்ராவுக்குப் பின் லூனி நீர் உப்பாக உள்ளது.</li><li>ஆரவல்லி — இந்தியாவின் மிகப் பழமையான மடிப்பு மலைகள்; குரு சிகர் (மவுண்ட் அபு) அதன் உயர்ந்த சிகரம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -299,7 +499,17 @@
       "Migration"
      ],
      "answer": 2,
-     "explanation": "Density = population ÷ land area, so <mark class=\"key\">density of population</mark> depends on area.<div class=\"pts\"><b>📚 Also know</b><ul><li>India's density (2011): 382 per km² · highest State: Bihar (1106) · lowest: Arunachal Pradesh (17).</li><li>Tamil Nadu: 555 per km².</li></ul></div>"
+     "explanation": "Density = population ÷ land area, so <mark class=\"key\">density of population</mark> depends on area.<div class=\"pts\"><b>📚 Also know</b><ul><li>India's density (2011): 382 per km² · highest State: Bihar (1106) · lowest: Arunachal Pradesh (17).</li><li>Tamil Nadu: 555 per km².</li></ul></div>",
+     "ta": {
+      "text": "பின்வருவனவற்றுள் ஒரு நாட்டின் நிலப்பரப்பைச் சார்ந்தது எது?",
+      "options": [
+       "எழுத்தறிவு",
+       "பாலின விகிதம்",
+       "மக்கள்தொகை அடர்த்தி",
+       "இடப்பெயர்வு"
+      ],
+      "explanation": "அடர்த்தி = மக்கள்தொகை ÷ நிலப்பரப்பு; எனவே <mark class=\"key\">மக்கள்தொகை அடர்த்தி</mark> பரப்பைச் சார்ந்தது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இந்தியாவின் அடர்த்தி (2011): ச.கி.மீ.-க்கு 382 · அதிகம்: பீகார் (1106) · குறைவு: அருணாச்சலப் பிரதேசம் (17).</li><li>தமிழ்நாடு: ச.கி.மீ.-க்கு 555.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -312,7 +522,17 @@
       "None of the above"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">Both</mark> are true. The SW monsoon gives about 75% of India's rainfall.<div class=\"pts\"><b>📚 Also know</b><ul><li>The retreating (north-east) monsoon (October–December) gives Tamil Nadu most of its rain.</li><li>The monsoon first reaches Kerala around 1 June.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Both</mark> are true. The SW monsoon gives about 75% of India's rainfall.<div class=\"pts\"><b>📚 Also know</b><ul><li>The retreating (north-east) monsoon (October–December) gives Tamil Nadu most of its rain.</li><li>The monsoon first reaches Kerala around 1 June.</li></ul></div>",
+     "ta": {
+      "text": "இந்தியப் பருவக்காற்று பற்றிய கூற்றுகளில் சரியானவை எவை?<br>(i) பருவக்காற்று தென்மேற்கிலிருந்து வீசுவதால் தென்மேற்குப் பருவக்காற்று எனப்படுகிறது; இது முன்னேறும் பருவக்காற்று எனவும் அழைக்கப்படுகிறது.<br>(ii) மழைக்காலம் ஜூன் முதல் செப்டம்பர் வரை நீடிக்கிறது.",
+      "options": [
+       "(i) மட்டும்",
+       "(ii) மட்டும்",
+       "(i), (ii) இரண்டும்",
+       "மேற்கூறிய எதுவுமில்லை"
+      ],
+      "explanation": "<mark class=\"key\">இரண்டும்</mark> சரி. தென்மேற்குப் பருவக்காற்று இந்தியாவின் மழைப்பொழிவில் ஏறக்குறைய 75%-ஐத் தருகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பின்னடையும் (வடகிழக்கு) பருவக்காற்று (அக்டோபர்–டிசம்பர்) தமிழ்நாட்டுக்குப் பெரும்பாலான மழையைத் தருகிறது.</li><li>பருவக்காற்று ஏறக்குறைய ஜூன் 1 அன்று கேரளாவை முதலில் அடைகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -325,7 +545,17 @@
       "[A] and [R] are correct and [R] explains [A]"
      ],
      "answer": 2,
-     "explanation": "Tamil Nadu gets about 48% of its rainfall from the NE monsoon, which lasts from <mark class=\"key\">October to December</mark> — so [R] is wrong. <mark class=\"key\">[A] correct, [R] incorrect</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>TN lies in the rain-shadow of the Western Ghats during the SW monsoon.</li></ul></div>"
+     "explanation": "Tamil Nadu gets about 48% of its rainfall from the NE monsoon, which lasts from <mark class=\"key\">October to December</mark> — so [R] is wrong. <mark class=\"key\">[A] correct, [R] incorrect</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>TN lies in the rain-shadow of the Western Ghats during the SW monsoon.</li></ul></div>",
+     "ta": {
+      "text": "கூற்று [A]: வடகிழக்குப் பருவக்காற்று தமிழ்நாட்டுக்கு முக்கிய நீர் ஆதாரம்.<br>காரணம் [R]: தமிழ்நாட்டில் வடகிழக்குப் பருவக்காற்றுக் காலம் செப்டம்பர் முதல் நவம்பர் வரை.",
+      "options": [
+       "[A], [R] இரண்டும் தவறு",
+       "[A], [R] சரி; ஆனால் [R], [A]-ஐ விளக்கவில்லை",
+       "[A] சரி, [R] தவறு",
+       "[A], [R] சரி; [R], [A]-ஐ விளக்குகிறது"
+      ],
+      "explanation": "தமிழ்நாடு தன் மழைப்பொழிவில் ஏறக்குறைய 48%-ஐ வடகிழக்குப் பருவக்காற்றிலிருந்து பெறுகிறது; அது <mark class=\"key\">அக்டோபர் முதல் டிசம்பர் வரை</mark> நீடிக்கிறது — எனவே [R] தவறு. <mark class=\"key\">[A] சரி, [R] தவறு</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தென்மேற்குப் பருவக்காற்றின்போது தமிழ்நாடு மேற்குத் தொடர்ச்சி மலையின் மழை மறைவுப் பகுதியில் உள்ளது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -338,7 +568,17 @@
       "1300 km"
      ],
      "answer": 1,
-     "explanation": "Tamil Nadu's coastline is about <mark class=\"key\">1076 km</mark> — the second longest in India after Gujarat (about 1600 km).<div class=\"pts\"><b>📚 Also know</b><ul><li>It runs from Pulicat (Tiruvallur) to Kanniyakumari, along the Coromandel coast and the Gulf of Mannar.</li><li>India's total coastline is about 7516 km (mainland about 6100 km).</li></ul></div>"
+     "explanation": "Tamil Nadu's coastline is about <mark class=\"key\">1076 km</mark> — the second longest in India after Gujarat (about 1600 km).<div class=\"pts\"><b>📚 Also know</b><ul><li>It runs from Pulicat (Tiruvallur) to Kanniyakumari, along the Coromandel coast and the Gulf of Mannar.</li><li>India's total coastline is about 7516 km (mainland about 6100 km).</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாட்டின் கடற்கரையின் நீளம் ஏறக்குறைய",
+      "options": [
+       "656 கி.மீ.",
+       "1076 கி.மீ.",
+       "1254 கி.மீ.",
+       "1300 கி.மீ."
+      ],
+      "explanation": "தமிழ்நாட்டின் கடற்கரை ஏறக்குறைய <mark class=\"key\">1076 கி.மீ.</mark> — குஜராத்துக்கு (ஏறக்குறைய 1600 கி.மீ.) அடுத்து இந்தியாவில் இரண்டாவது நீளமானது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இது பழவேற்காடு (திருவள்ளூர்) முதல் கன்னியாகுமரி வரை, சோழமண்டலக் கடற்கரை மற்றும் மன்னார் வளைகுடா வழியே நீள்கிறது.</li><li>இந்தியாவின் மொத்தக் கடற்கரை ஏறக்குறைய 7516 கி.மீ. (முதன்மை நிலப்பகுதி ஏறக்குறைய 6100 கி.மீ.).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -351,7 +591,17 @@
       "November – March"
      ],
      "answer": 2,
-     "explanation": "Tamil Nadu gets about half its yearly rain from the NE monsoon in <mark class=\"key\">October – December</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>The SW monsoon (June–September) gives little rain to Tamil Nadu (rain-shadow of the Western Ghats).</li><li>Retreating monsoon winds pick up moisture over the Bay of Bengal.</li></ul></div>"
+     "explanation": "Tamil Nadu gets about half its yearly rain from the NE monsoon in <mark class=\"key\">October – December</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>The SW monsoon (June–September) gives little rain to Tamil Nadu (rain-shadow of the Western Ghats).</li><li>Retreating monsoon winds pick up moisture over the Bay of Bengal.</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாட்டில் வடகிழக்குப் பருவக்காற்றுக் காலம்",
+      "options": [
+       "ஆகஸ்ட் – அக்டோபர்",
+       "செப்டம்பர் – நவம்பர்",
+       "அக்டோபர் – டிசம்பர்",
+       "நவம்பர் – மார்ச்"
+      ],
+      "explanation": "தமிழ்நாடு தனது ஆண்டு மழையில் ஏறக்குறைய பாதியை <mark class=\"key\">அக்டோபர் – டிசம்பரில்</mark> வடகிழக்குப் பருவக்காற்றிலிருந்து பெறுகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தென்மேற்குப் பருவக்காற்று (ஜூன்–செப்டம்பர்) தமிழ்நாட்டுக்குக் குறைந்த மழையையே தருகிறது (மேற்குத் தொடர்ச்சி மலையின் மழை மறைவு).</li><li>பின்னடையும் பருவக்காற்று வங்காள விரிகுடாவின் மேல் ஈரப்பதத்தைப் பெறுகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -364,7 +614,17 @@
       "Rajasthan"
      ],
      "answer": 2,
-     "explanation": "The Sardar Sarovar Dam on the Narmada benefits Gujarat, Madhya Pradesh, Maharashtra and Rajasthan — not <mark class=\"key\">Punjab</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Narmada Bachao Andolan (Medha Patkar, Baba Amte) opposed it over displacement.</li><li>The Statue of Unity stands near the dam (Kevadia, Gujarat).</li></ul></div>"
+     "explanation": "The Sardar Sarovar Dam on the Narmada benefits Gujarat, Madhya Pradesh, Maharashtra and Rajasthan — not <mark class=\"key\">Punjab</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Narmada Bachao Andolan (Medha Patkar, Baba Amte) opposed it over displacement.</li><li>The Statue of Unity stands near the dam (Kevadia, Gujarat).</li></ul></div>",
+     "ta": {
+      "text": "சர்தார் சரோவர் திட்டத்தால் பயன்பெறாத மாநிலம் எது?",
+      "options": [
+       "மத்தியப் பிரதேசம்",
+       "மகாராஷ்டிரா",
+       "பஞ்சாப்",
+       "ராஜஸ்தான்"
+      ],
+      "explanation": "நர்மதை மீதுள்ள சர்தார் சரோவர் அணை குஜராத், மத்தியப் பிரதேசம், மகாராஷ்டிரா, ராஜஸ்தான் ஆகியவற்றுக்குப் பயனளிக்கிறது — <mark class=\"key\">பஞ்சாபுக்கு</mark> அல்ல.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இடப்பெயர்வு காரணமாக நர்மதா பச்சாவோ அந்தோலன் (மேதா பட்கர், பாபா ஆம்தே) இதை எதிர்த்தது.</li><li>ஒற்றுமைச் சிலை அணையின் அருகே உள்ளது (கேவடியா, குஜராத்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -377,7 +637,17 @@
       "Ganga"
      ],
      "answer": 1,
-     "explanation": "The <mark class=\"key\">Narmada</mark> (about 1312 km) flows west through a rift valley between the Vindhyas and Satpuras into the Gulf of Khambhat.<div class=\"pts\"><b>📚 Also know</b><ul><li>Other west-flowing: Tapti (Tapi), Sabarmati, Mahi, Periyar · they form estuaries, not deltas.</li><li>Narmada rises at Amarkantak; Dhuandhar falls is near Jabalpur.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">Narmada</mark> (about 1312 km) flows west through a rift valley between the Vindhyas and Satpuras into the Gulf of Khambhat.<div class=\"pts\"><b>📚 Also know</b><ul><li>Other west-flowing: Tapti (Tapi), Sabarmati, Mahi, Periyar · they form estuaries, not deltas.</li><li>Narmada rises at Amarkantak; Dhuandhar falls is near Jabalpur.</li></ul></div>",
+     "ta": {
+      "text": "இந்தியாவில் மேற்கு நோக்கிப் பாயும் மிக நீளமான ஆறு எது?",
+      "options": [
+       "தபதி",
+       "நர்மதை",
+       "மகாநதி",
+       "கங்கை"
+      ],
+      "explanation": "<mark class=\"key\">நர்மதை</mark> (ஏறக்குறைய 1312 கி.மீ.) விந்திய, சாத்பூரா மலைகளுக்கு இடையேயுள்ள பிளவுப் பள்ளத்தாக்கு வழியே மேற்கு நோக்கிப் பாய்ந்து காம்பே வளைகுடாவில் கலக்கிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மேற்கு நோக்கிப் பாயும் பிற ஆறுகள்: தபதி (தாபி), சபர்மதி, மாஹி, பெரியாறு · இவை கழிமுகங்களை உருவாக்குகின்றன, டெல்டாக்களை அல்ல.</li><li>நர்மதை அமர்கண்டக்கில் உற்பத்தியாகிறது; துவாந்தார் நீர்வீழ்ச்சி ஜபல்பூர் அருகே உள்ளது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -390,7 +660,17 @@
       "(i) and (iii) only"
      ],
      "answer": 2,
-     "explanation": "The Eastern Coastal Plain lies between the Eastern Ghats and the Bay of Bengal, not the Arabian Sea. So <mark class=\"key\">(ii) and (iii)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>It is wider than the western plain and has big deltas (Mahanadi, Godavari, Krishna, Kaveri).</li><li>Lakes: Chilika (Odisha), Kolleru, Pulicat (AP–TN).</li></ul></div>"
+     "explanation": "The Eastern Coastal Plain lies between the Eastern Ghats and the Bay of Bengal, not the Arabian Sea. So <mark class=\"key\">(ii) and (iii)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>It is wider than the western plain and has big deltas (Mahanadi, Godavari, Krishna, Kaveri).</li><li>Lakes: Chilika (Odisha), Kolleru, Pulicat (AP–TN).</li></ul></div>",
+     "ta": {
+      "text": "கிழக்குக் கடற்கரைச் சமவெளி பற்றிய கூற்றுகளில் சரியானவை எவை?<br>(i) இது கிழக்குத் தொடர்ச்சி மலைக்கும் அரபிக் கடலுக்கும் இடையே உள்ளது.<br>(ii) மகாநதி, கிருஷ்ணா ஆறுகளுக்கு இடையிலான சமவெளி வடசர்க்கார் எனப்படுகிறது.<br>(iii) கிருஷ்ணா, காவிரி ஆறுகளுக்கு இடையிலான சமவெளி சோழமண்டலக் கடற்கரை எனப்படுகிறது.",
+      "options": [
+       "(i), (ii) மற்றும் (iii)",
+       "(i) மற்றும் (ii) மட்டும்",
+       "(ii) மற்றும் (iii) மட்டும்",
+       "(i) மற்றும் (iii) மட்டும்"
+      ],
+      "explanation": "கிழக்குக் கடற்கரைச் சமவெளி கிழக்குத் தொடர்ச்சி மலைக்கும் வங்காள விரிகுடாவுக்கும் இடையே உள்ளது; அரபிக் கடலுக்கு அல்ல. எனவே <mark class=\"key\">(ii) மற்றும் (iii)</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இது மேற்குச் சமவெளியைவிட அகலமானது; பெரிய டெல்டாக்களைக் (மகாநதி, கோதாவரி, கிருஷ்ணா, காவிரி) கொண்டது.</li><li>ஏரிகள்: சிலிகா (ஒடிசா), கொல்லேரு, பழவேற்காடு (ஆந்திரா–தமிழ்நாடு).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -403,7 +683,17 @@
       "Kachchh — West Bengal"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">Simlipal — Odisha</mark> is correct. Manas is in Assam, Sundarbans in West Bengal and Kachchh in Gujarat.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Nadu has three: Nilgiri (India's first, 1986), Gulf of Mannar and Agasthyamalai.</li><li>India has 18 biosphere reserves; 12 are in UNESCO's MAB network.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Simlipal — Odisha</mark> is correct. Manas is in Assam, Sundarbans in West Bengal and Kachchh in Gujarat.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Nadu has three: Nilgiri (India's first, 1986), Gulf of Mannar and Agasthyamalai.</li><li>India has 18 biosphere reserves; 12 are in UNESCO's MAB network.</li></ul></div>",
+     "ta": {
+      "text": "எந்த உயிர்க்கோளக் காப்பகம் அதன் மாநிலத்துடன் சரியாகப் பொருத்தப்பட்டுள்ளது?",
+      "options": [
+       "மானஸ் — குஜராத்",
+       "சிம்லிபால் — ஒடிசா",
+       "சுந்தரவனம் — அசாம்",
+       "கட்ச் — மேற்கு வங்காளம்"
+      ],
+      "explanation": "<mark class=\"key\">சிம்லிபால் — ஒடிசா</mark> சரி. மானஸ் அசாமிலும், சுந்தரவனம் மேற்கு வங்காளத்திலும், கட்ச் குஜராத்திலும் உள்ளன.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தமிழ்நாட்டில் மூன்று உள்ளன: நீலகிரி (இந்தியாவின் முதலாவது, 1986), மன்னார் வளைகுடா, அகத்தியமலை.</li><li>இந்தியாவில் 18 உயிர்க்கோளக் காப்பகங்கள்; அவற்றில் 12 யுனெஸ்கோவின் MAB வலையமைப்பில் உள்ளன.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -416,7 +706,17 @@
       "Sutlej"
      ],
      "answer": 1,
-     "explanation": "It is a dam on the <mark class=\"key\">Narmada</mark> in Gujarat.<div class=\"pts\"><b>📚 Also know</b><ul><li>Hirakud — Mahanadi · Bhakra Nangal — Sutlej · Nagarjuna Sagar — Krishna · Mettur — Kaveri.</li><li>Tehri — Bhagirathi (highest dam in India).</li></ul></div>"
+     "explanation": "It is a dam on the <mark class=\"key\">Narmada</mark> in Gujarat.<div class=\"pts\"><b>📚 Also know</b><ul><li>Hirakud — Mahanadi · Bhakra Nangal — Sutlej · Nagarjuna Sagar — Krishna · Mettur — Kaveri.</li><li>Tehri — Bhagirathi (highest dam in India).</li></ul></div>",
+     "ta": {
+      "text": "சர்தார் சரோவர் திட்டம் எந்த ஆற்றின் குறுக்கே கட்டப்பட்டுள்ளது?",
+      "options": [
+       "கிருஷ்ணா",
+       "நர்மதை",
+       "மகாநதி",
+       "சட்லஜ்"
+      ],
+      "explanation": "இது குஜராத்தில் <mark class=\"key\">நர்மதை</mark> ஆற்றின் மீதுள்ள அணை.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஹிராகுட் — மகாநதி · பக்ரா நங்கல் — சட்லஜ் · நாகார்ஜுன சாகர் — கிருஷ்ணா · மேட்டூர் — காவிரி.</li><li>தெஹ்ரி — பாகீரதி (இந்தியாவின் மிக உயரமான அணை).</li></ul></div>"
+     }
     }
    ]
   }

@@ -29,7 +29,17 @@
       "₹500"
      ],
      "answer": 2,
-     "explanation": "For 2 years, CI − SI = P(R/100)² = 10,000 × (5/100)² = <mark class=\"key\">₹25</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Amount = P(1 + R/100)ⁿ · CI = Amount − P.</li><li>For 2 years: CI − SI = P(R/100)² · for 3 years: P(R/100)²(3 + R/100).</li></ul></div>"
+     "explanation": "For 2 years, CI − SI = P(R/100)² = 10,000 × (5/100)² = <mark class=\"key\">₹25</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Amount = P(1 + R/100)ⁿ · CI = Amount − P.</li><li>For 2 years: CI − SI = P(R/100)² · for 3 years: P(R/100)²(3 + R/100).</li></ul></div>",
+     "ta": {
+      "text": "₹10,000-க்கு ஆண்டுக்கு 5% வீதத்தில் 2 ஆண்டுகளுக்கான கூட்டுவட்டிக்கும் தனிவட்டிக்கும் உள்ள வித்தியாசத்தைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "2 ஆண்டுகளுக்கு, கூட்டுவட்டி − தனிவட்டி = P(R/100)² = 10,000 × (5/100)² = <mark class=\"key\">₹25</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தொகை = P(1 + R/100)ⁿ · கூட்டுவட்டி = தொகை − P.</li><li>2 ஆண்டுகளுக்கு: கூட்டுவட்டி − தனிவட்டி = P(R/100)² · 3 ஆண்டுகளுக்கு: P(R/100)²(3 + R/100).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "₹2,000"
      ],
      "answer": 2,
-     "explanation": "Total parts = 1 + 2 + 3 = 6 → one part = ₹2,400 ÷ 6 = ₹400.<br>A's share = 1 × ₹400 = <mark class=\"key\">₹400</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li></ul></div>"
+     "explanation": "Total parts = 1 + 2 + 3 = 6 → one part = ₹2,400 ÷ 6 = ₹400.<br>A's share = 1 × ₹400 = <mark class=\"key\">₹400</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li></ul></div>",
+     "ta": {
+      "text": "₹2,400-ஐ A, B, C இடையே 1 : 2 : 3 என்ற விகிதத்தில் பிரிக்கவும். A-இன் பங்கு என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மொத்தப் பங்குகள் = 1 + 2 + 3 = 6 → ஒரு பங்கு = ₹2,400 ÷ 6 = ₹400.<br>A-இன் பங்கு = 1 × ₹400 = <mark class=\"key\">₹400</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>a, b-இன் இடை விகிதசமம் = √(ab) · a, b, c-க்கு நான்காம் விகிதசமம் = bc/a.</li><li>N-ஐ p : q : r என்ற விகிதத்தில் பிரிக்க, ஒவ்வொரு பங்கும் = N × பங்கு ÷ (p + q + r).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "154 litres"
      ],
      "answer": 0,
-     "explanation": "V = 22/7 × 70² × 100 = 15,40,000 cm³ = <mark class=\"key\">1540 litres</mark> (1 litre = 1000 cm³)<div class=\"pts\"><b>📚 Also know</b><ul><li>Cylinder: V = πr²h, CSA = 2πrh · cone: V = ⅓πr²h, CSA = πrl.</li><li>Cube: V = a³, TSA = 6a² · cuboid: V = lbh, TSA = 2(lb + bh + hl).</li></ul></div>"
+     "explanation": "V = 22/7 × 70² × 100 = 15,40,000 cm³ = <mark class=\"key\">1540 litres</mark> (1 litre = 1000 cm³)<div class=\"pts\"><b>📚 Also know</b><ul><li>Cylinder: V = πr²h, CSA = 2πrh · cone: V = ⅓πr²h, CSA = πrl.</li><li>Cube: V = a³, TSA = 6a² · cuboid: V = lbh, TSA = 2(lb + bh + hl).</li></ul></div>",
+     "ta": {
+      "text": "ஓர் உருளை வடிவத் தொட்டியின் ஆரம் 70 செ.மீ., உயரம் 100 செ.மீ. அது எத்தனை லிட்டர் நீரைக் கொள்ளும்? (π = 22/7)",
+      "options": [
+       "1540 லிட்டர்",
+       "15400 லிட்டர்",
+       "3080 லிட்டர்",
+       "154 லிட்டர்"
+      ],
+      "explanation": "V = 22/7 × 70² × 100 = 15,40,000 cm³ = <mark class=\"key\">1540 லிட்டர்</mark> (1 லிட்டர் = 1000 cm³)<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>உருளை: V = πr²h, வளைபரப்பு = 2πrh · கூம்பு: V = ⅓πr²h, வளைபரப்பு = πrl.</li><li>கனசதுரம்: V = a³, மொ.பு.ப. = 6a² · கனச்செவ்வகம்: V = lbh, மொ.பு.ப. = 2(lb + bh + hl).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "1 : 1"
      ],
      "answer": 0,
-     "explanation": "Put x = 4 and y = 5: (12 + 20) : (16 + 15) = 32 : 31 = <mark class=\"key\">32 : 31</mark><br><span class=\"tip\">💡 Tip: For a ratio question, any pair in the given ratio works — take the simplest.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li></ul></div>"
+     "explanation": "Put x = 4 and y = 5: (12 + 20) : (16 + 15) = 32 : 31 = <mark class=\"key\">32 : 31</mark><br><span class=\"tip\">💡 Tip: For a ratio question, any pair in the given ratio works — take the simplest.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li></ul></div>",
+     "ta": {
+      "text": "x : y = 4 : 5 எனில், (3x + 4y) : (4x + 3y)-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "x = 4, y = 5 எனப் பிரதியிட: (12 + 20) : (16 + 15) = 32 : 31 = <mark class=\"key\">32 : 31</mark><br><span class=\"tip\">💡 குறிப்பு: விகித வினாவில், கொடுக்கப்பட்ட விகிதத்திலுள்ள எந்த இணையும் பொருந்தும் — மிக எளியதை எடுக்க.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>a, b-இன் இடை விகிதசமம் = √(ab) · a, b, c-க்கு நான்காம் விகிதசமம் = bc/a.</li><li>N-ஐ p : q : r என்ற விகிதத்தில் பிரிக்க, ஒவ்வொரு பங்கும் = N × பங்கு ÷ (p + q + r).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "10 days"
      ],
      "answer": 3,
-     "explanation": "Together = ab/(a + b) = 15 × 30/45 = <mark class=\"key\">10 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Wages are shared in the ratio of work done (efficiency × days).</li><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (men × days × hours ÷ work).</li></ul></div>"
+     "explanation": "Together = ab/(a + b) = 15 × 30/45 = <mark class=\"key\">10 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Wages are shared in the ratio of work done (efficiency × days).</li><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (men × days × hours ÷ work).</li></ul></div>",
+     "ta": {
+      "text": "ரவி ஒரு வேலையை 15 நாட்களிலும் குமார் 30 நாட்களிலும் முடிப்பர். இருவரும் சேர்ந்து வேலை செய்தால் எவ்வளவு காலம் ஆகும்?",
+      "options": [
+       "15 நாட்கள்",
+       "22½ நாட்கள்",
+       "12 நாட்கள்",
+       "10 நாட்கள்"
+      ],
+      "explanation": "சேர்ந்து = ab/(a + b) = 15 × 30/45 = <mark class=\"key\">10 நாட்கள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கூலி செய்த வேலையின் விகிதத்தில் (திறன் × நாட்கள்) பகிரப்படும்.</li><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (ஆட்கள் × நாட்கள் × மணிகள் ÷ வேலை).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "17 hours"
      ],
      "answer": 0,
-     "explanation": "Net per hour = 1/12 + 1/20 − 1/15 = 1/15 → time = <mark class=\"key\">15 hours</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Wages are shared in the ratio of work done (efficiency × days).</li><li>A and B together: ab/(a + b) days.</li></ul></div>"
+     "explanation": "Net per hour = 1/12 + 1/20 − 1/15 = 1/15 → time = <mark class=\"key\">15 hours</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Wages are shared in the ratio of work done (efficiency × days).</li><li>A and B together: ab/(a + b) days.</li></ul></div>",
+     "ta": {
+      "text": "A, B குழாய்கள் ஒரு தொட்டியை முறையே 12, 20 மணி நேரத்தில் நிரப்பும்; C குழாய் அதை 15 மணி நேரத்தில் காலி செய்யும். மூன்றும் ஒரே நேரத்தில் திறக்கப்பட்டால், தொட்டி எத்தனை மணி நேரத்தில் நிரம்பும்?",
+      "options": [
+       "15 மணி நேரம்",
+       "30 மணி நேரம்",
+       "7½ மணி நேரம்",
+       "17 மணி நேரம்"
+      ],
+      "explanation": "ஒரு மணி நேர நிகர நிரப்பல் = 1/12 + 1/20 − 1/15 = 1/15 → நேரம் = <mark class=\"key\">15 மணி நேரம்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கூலி செய்த வேலையின் விகிதத்தில் (திறன் × நாட்கள்) பகிரப்படும்.</li><li>A, B இருவரும் சேர்ந்து: ab/(a + b) நாட்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "₹17,480"
      ],
      "answer": 0,
-     "explanation": "Amount = 10,000 × (1 + 20/100)<sup>3</sup> = <mark class=\"key\">₹17,280</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Half-yearly compounding: take R/2 per period and 2n periods.</li><li>For 2 years: CI − SI = P(R/100)² · for 3 years: P(R/100)²(3 + R/100).</li></ul></div>"
+     "explanation": "Amount = 10,000 × (1 + 20/100)<sup>3</sup> = <mark class=\"key\">₹17,280</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Half-yearly compounding: take R/2 per period and 2n periods.</li><li>For 2 years: CI − SI = P(R/100)² · for 3 years: P(R/100)²(3 + R/100).</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு 20% கூட்டுவட்டியில் ₹10,000 3 ஆண்டுகளில் எவ்வளவு ஆகும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "தொகை = 10,000 × (1 + 20/100)<sup>3</sup> = <mark class=\"key\">₹17,280</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அரையாண்டுக் கூட்டுவட்டி: ஒரு காலத்திற்கு R/2, மொத்தம் 2n காலங்கள்.</li><li>2 ஆண்டுகளுக்கு: கூட்டுவட்டி − தனிவட்டி = P(R/100)² · 3 ஆண்டுகளுக்கு: P(R/100)²(3 + R/100).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "4 : 5 : 3"
      ],
      "answer": 1,
-     "explanation": "Make B the same in both ratios: A : B = 8 : 10 and B : C = 10 : 15 → <mark class=\"key\">8 : 10 : 15</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li><li>a : b and b : c → make the common term equal: multiply to get a·c : b·c : b·d.</li></ul></div>"
+     "explanation": "Make B the same in both ratios: A : B = 8 : 10 and B : C = 10 : 15 → <mark class=\"key\">8 : 10 : 15</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li><li>a : b and b : c → make the common term equal: multiply to get a·c : b·c : b·d.</li></ul></div>",
+     "ta": {
+      "text": "A : B = 4 : 5, B : C = 2 : 3 எனில், A : B : C-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இரு விகிதங்களிலும் B-ஐச் சமமாக்குக: A : B = 8 : 10, B : C = 10 : 15 → <mark class=\"key\">8 : 10 : 15</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>N-ஐ p : q : r என்ற விகிதத்தில் பிரிக்க, ஒவ்வொரு பங்கும் = N × பங்கு ÷ (p + q + r).</li><li>a : b, b : c → பொது உறுப்பைச் சமமாக்குக: பெருக்கி a·c : b·c : b·d பெறுக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "20%"
      ],
      "answer": 3,
-     "explanation": "Take B = 100 → A = 125. B is less by 25 on 125 → 25/125 × 100 = <mark class=\"key\">20%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li></ul></div>"
+     "explanation": "Take B = 100 → A = 125. B is less by 25 on 125 → 25/125 × 100 = <mark class=\"key\">20%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li></ul></div>",
+     "ta": {
+      "text": "A-இன் சம்பளம் B-இன் சம்பளத்தைவிட 25% அதிகம். B-இன் சம்பளம் A-இன் சம்பளத்தைவிட எத்தனை சதவீதம் குறைவு?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "B = 100 என்க → A = 125. B 125-இல் 25 குறைவு → 25/125 × 100 = <mark class=\"key\">20%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இலாப%, நட்ட% எப்போதும் அடக்கவிலையின் மீது; தள்ளுபடி எப்போதும் குறித்த விலையின் மீது.</li><li>விலை r% உயர்ந்தால் → செலவு மாறாமல் இருக்கப் பயன்பாட்டை r/(100 + r) × 100% குறைக்கவும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "₹500"
      ],
      "answer": 3,
-     "explanation": "CP = SP × 100/(100 + gain%) = ₹600 × 100/120 = <mark class=\"key\">₹500</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li></ul></div>"
+     "explanation": "CP = SP × 100/(100 + gain%) = ₹600 × 100/120 = <mark class=\"key\">₹500</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு கடிகாரத்தை ₹600-க்கு விற்பதால் ஒரு கடைக்காரர் 20% இலாபம் பெறுகிறார். அடக்கவிலை என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அ.வி. = வி.வி. × 100/(100 + இலாப%) = ₹600 × 100/120 = <mark class=\"key\">₹500</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அடுத்தடுத்த a%, b% மாற்றங்கள் → நிகர மாற்றம் = a + b + ab/100 (குறைவுக்கு − பயன்படுத்துக).</li><li>விலை r% உயர்ந்தால் → செலவு மாறாமல் இருக்கப் பயன்பாட்டை r/(100 + r) × 100% குறைக்கவும்.</li></ul></div>"
+     }
     }
    ]
   },
@@ -164,7 +264,17 @@
       "6"
      ],
      "answer": 2,
-     "explanation": "Pattern: differences grow by 2 (2, 4, 6, 8, 10) → <mark class=\"key\">7</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li><li>Check differences first; if they grow, check the differences of the differences.</li></ul></div>"
+     "explanation": "Pattern: differences grow by 2 (2, 4, 6, 8, 10) → <mark class=\"key\">7</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li><li>Check differences first; if they grow, check the differences of the differences.</li></ul></div>",
+     "ta": {
+      "text": "விடுபட்ட உறுப்பைக் காண்க: 5, ?, 11, 17, 25, 35",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: வித்தியாசங்கள் 2 கூடுகின்றன (2, 4, 6, 8, 10) → <mark class=\"key\">7</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1–20 வரையிலான வர்க்கங்களும் 1–12 வரையிலான கனங்களும் தொடர் வினாக்களில் நேரத்தை மிச்சப்படுத்தும்.</li><li>முதலில் வித்தியாசங்களைப் பாருங்கள்; அவை கூடினால், வித்தியாசங்களின் வித்தியாசங்களைப் பாருங்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -177,7 +287,17 @@
       "FMQNFU"
      ],
      "answer": 2,
-     "explanation": "The letters are written in reverse order → <mark class=\"key\">ELPMET</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Write the position numbers of both words and compare letter by letter.</li><li>Common codes: shift +k / −k, opposite letter (27 − n), reverse order, position sum.</li></ul></div>"
+     "explanation": "The letters are written in reverse order → <mark class=\"key\">ELPMET</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Write the position numbers of both words and compare letter by letter.</li><li>Common codes: shift +k / −k, opposite letter (27 − n), reverse order, position sum.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு குறியீட்டில் WINDOW என்பது WODNIW என எழுதப்படுகிறது. TEMPLE எவ்வாறு எழுதப்படும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "எழுத்துகள் தலைகீழ் வரிசையில் எழுதப்படுகின்றன → <mark class=\"key\">ELPMET</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இரு சொற்களின் இட எண்களையும் எழுதி, எழுத்து எழுத்தாக ஒப்பிடுக.</li><li>பொதுவான குறியீடுகள்: +k / −k நகர்வு, எதிர் எழுத்து (27 − n), தலைகீழ் வரிசை, இட எண் கூடுதல்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -190,7 +310,17 @@
       "3"
      ],
      "answer": 1,
-     "explanation": "Pattern: each term = sum of the two before it → <mark class=\"key\">4</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li><li>Check differences first; if they grow, check the differences of the differences.</li></ul></div>"
+     "explanation": "Pattern: each term = sum of the two before it → <mark class=\"key\">4</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li><li>Check differences first; if they grow, check the differences of the differences.</li></ul></div>",
+     "ta": {
+      "text": "விடுபட்ட உறுப்பைக் காண்க: 5, ?, 9, 13, 22, 35",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: ஒவ்வோர் உறுப்பும் = அதற்கு முந்தைய இரண்டு உறுப்புகளின் கூடுதல் → <mark class=\"key\">4</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1–20 வரையிலான வர்க்கங்களும் 1–12 வரையிலான கனங்களும் தொடர் வினாக்களில் நேரத்தை மிச்சப்படுத்தும்.</li><li>முதலில் வித்தியாசங்களைப் பாருங்கள்; அவை கூடினால், வித்தியாசங்களின் வித்தியாசங்களைப் பாருங்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -203,7 +333,17 @@
       "400"
      ],
      "answer": 3,
-     "explanation": "All the others are perfect cubes; <mark class=\"key\">400</mark> is not.<div class=\"pts\"><b>📚 Also know</b><ul><li>Test simple properties first: even/odd, prime, square, cube, multiple of a number.</li><li>For letter groups, find the gap pattern inside each group.</li></ul></div>"
+     "explanation": "All the others are perfect cubes; <mark class=\"key\">400</mark> is not.<div class=\"pts\"><b>📚 Also know</b><ul><li>Test simple properties first: even/odd, prime, square, cube, multiple of a number.</li><li>For letter groups, find the gap pattern inside each group.</li></ul></div>",
+     "ta": {
+      "text": "பொருந்தாததைக் கண்டறிக: 216, 729, 1000, 512, 400",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மற்றவை அனைத்தும் முழுக் கனங்கள்; <mark class=\"key\">400</mark> கனம் அல்ல.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதலில் எளிய பண்புகளைச் சோதிக்க: இரட்டை/ஒற்றை, பகா எண், வர்க்கம், கனம், ஓர் எண்ணின் மடங்கு.</li><li>எழுத்துக் குழுக்களுக்கு, ஒவ்வொரு குழுவுக்குள்ளும் இடைவெளி அமைப்பைக் கண்டறிக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -216,7 +356,17 @@
       "5 km"
      ],
      "answer": 3,
-     "explanation": "The two walks are at right angles → distance = √(3² + 4²) = <mark class=\"key\">5 km</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Directions: N up, S down, E right, W left — draw it.</li><li>Pythagorean triples (3-4-5, 6-8-10, 5-12-13) give the shortest distance quickly.</li></ul></div>"
+     "explanation": "The two walks are at right angles → distance = √(3² + 4²) = <mark class=\"key\">5 km</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Directions: N up, S down, E right, W left — draw it.</li><li>Pythagorean triples (3-4-5, 6-8-10, 5-12-13) give the shortest distance quickly.</li></ul></div>",
+     "ta": {
+      "text": "செந்தில் 3 கி.மீ. வடக்கே நடந்து, பின் 4 கி.மீ. கிழக்கே நடக்கிறார். தொடக்கப் புள்ளியிலிருந்து செந்தில் எவ்வளவு தொலைவில் உள்ளார்?",
+      "options": [
+       "1 கி.மீ.",
+       "6 கி.மீ.",
+       "7 கி.மீ.",
+       "5 கி.மீ."
+      ],
+      "explanation": "இரு நடைகளும் செங்கோணத்தில் உள்ளன → தொலைவு = √(3² + 4²) = <mark class=\"key\">5 கி.மீ.</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>திசைகள்: வடக்கு மேலே, தெற்கு கீழே, கிழக்கு வலது, மேற்கு இடது — படம் வரைக.</li><li>பிதாகரஸ் மூவெண்கள் (3-4-5, 6-8-10, 5-12-13) குறுகிய தொலைவை விரைவாகத் தரும்.</li></ul></div>"
+     }
     }
    ]
   },
@@ -234,7 +384,17 @@
       "Living conditions"
      ],
      "answer": 1,
-     "explanation": "The MPI (UNDP and Oxford OPHI) has three dimensions — health, education and standard of living. <mark class=\"key\">Market</mark> is not one.<div class=\"pts\"><b>📚 Also know</b><ul><li>It uses 10 indicators globally (12 in India's NITI Aayog national MPI).</li><li>NITI Aayog reported about 24.8 crore Indians moved out of multidimensional poverty (2013–14 to 2022–23).</li></ul></div>"
+     "explanation": "The MPI (UNDP and Oxford OPHI) has three dimensions — health, education and standard of living. <mark class=\"key\">Market</mark> is not one.<div class=\"pts\"><b>📚 Also know</b><ul><li>It uses 10 indicators globally (12 in India's NITI Aayog national MPI).</li><li>NITI Aayog reported about 24.8 crore Indians moved out of multidimensional poverty (2013–14 to 2022–23).</li></ul></div>",
+     "ta": {
+      "text": "பின்வருவனவற்றுள் பன்முக வறுமைக் குறியீட்டின் (MPI) குறிகாட்டி அல்லாதது எது?",
+      "options": [
+       "கல்வி",
+       "சந்தை",
+       "சுகாதாரம்",
+       "வாழ்க்கை நிலைமைகள்"
+      ],
+      "explanation": "MPI (UNDP, ஆக்ஸ்போர்டு OPHI) மூன்று பரிமாணங்களைக் கொண்டது — சுகாதாரம், கல்வி, வாழ்க்கைத் தரம். <mark class=\"key\">சந்தை</mark> அவற்றில் ஒன்றல்ல.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>உலக அளவில் 10 குறிகாட்டிகளைப் பயன்படுத்துகிறது (இந்தியாவின் நிதி ஆயோக் தேசிய MPI-இல் 12).</li><li>ஏறக்குறைய 24.8 கோடி இந்தியர்கள் பன்முக வறுமையிலிருந்து மீண்டதாக நிதி ஆயோக் தெரிவித்தது (2013–14 முதல் 2022–23 வரை).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -247,7 +407,17 @@
       "Quantifying excess female illiteracy"
      ],
      "answer": 2,
-     "explanation": "Amartya Sen used 'missing women' for the women who would be alive if not for <mark class=\"key\">excess female mortality</mark> — neglect, sex-selective abortion and poor care.<div class=\"pts\"><b>📚 Also know</b><ul><li>Child sex ratio (0–6 years) in India: 918 (Census 2011).</li><li>Beti Bachao Beti Padhao was launched in 2015 at Panipat.</li></ul></div>"
+     "explanation": "Amartya Sen used 'missing women' for the women who would be alive if not for <mark class=\"key\">excess female mortality</mark> — neglect, sex-selective abortion and poor care.<div class=\"pts\"><b>📚 Also know</b><ul><li>Child sex ratio (0–6 years) in India: 918 (Census 2011).</li><li>Beti Bachao Beti Padhao was launched in 2015 at Panipat.</li></ul></div>",
+     "ta": {
+      "text": "'காணாமல் போன பெண்கள்' (missing women) என்பதன் பொருள் என்ன?",
+      "options": [
+       "அதிகப்படியான பெண் கருவுறுதலை அளவிடுதல்",
+       "குற்றத்திலிருந்து தப்பியோடும் பெண்களை அளவிடுதல்",
+       "அதிகப்படியான பெண் இறப்பை அளவிடுதல்",
+       "அதிகப்படியான பெண் எழுத்தறிவின்மையை அளவிடுதல்"
+      ],
+      "explanation": "<mark class=\"key\">அதிகப்படியான பெண் இறப்பு</mark> — புறக்கணிப்பு, பாலினத் தேர்வுக் கருக்கலைப்பு, போதிய பராமரிப்பின்மை — இல்லாவிடில் உயிரோடு இருந்திருக்கக்கூடிய பெண்களைக் குறிக்க அமர்த்தியா சென் 'காணாமல் போன பெண்கள்' என்ற சொல்லைப் பயன்படுத்தினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இந்தியாவில் குழந்தைப் பாலின விகிதம் (0–6 வயது): 918 (2011 கணக்கெடுப்பு).</li><li>பெண் குழந்தையைக் காப்போம், பெண் குழந்தைக்குக் கல்வி கற்பிப்போம் திட்டம் 2015-இல் பானிபட்டில் தொடங்கப்பட்டது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -260,7 +430,17 @@
       "All of the above"
      ],
      "answer": 1,
-     "explanation": "Interest receipts and dividends are NON-tax revenue. So tax revenue = <mark class=\"key\">1, 2 and 3</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Direct taxes: income tax, corporation tax · indirect taxes: GST, customs, excise.</li><li>Non-tax revenue: interest, dividends, fees, fines, profits of public enterprises.</li></ul></div>"
+     "explanation": "Interest receipts and dividends are NON-tax revenue. So tax revenue = <mark class=\"key\">1, 2 and 3</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Direct taxes: income tax, corporation tax · indirect taxes: GST, customs, excise.</li><li>Non-tax revenue: interest, dividends, fees, fines, profits of public enterprises.</li></ul></div>",
+     "ta": {
+      "text": "வரி வருவாயில் அடங்குபவை<br>1. வருமானம் மற்றும் செலவு மீதான வரிகள்<br>2. சொத்து மீதான வரிகள்<br>3. பண்டங்கள் மீதான வரிகள்<br>4. வட்டி வரவுகள் மற்றும் பங்காதாயங்கள்",
+      "options": [
+       "1, 2 மற்றும் 4",
+       "1, 2 மற்றும் 3",
+       "3, 4 மற்றும் 2",
+       "மேற்கூறிய அனைத்தும்"
+      ],
+      "explanation": "வட்டி வரவுகளும் பங்காதாயங்களும் வரியல்லா வருவாய். எனவே வரி வருவாய் = <mark class=\"key\">1, 2 மற்றும் 3</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நேர்முக வரிகள்: வருமான வரி, நிறுமவரி · மறைமுக வரிகள்: GST, சுங்கவரி, கலால் வரி.</li><li>வரியல்லா வருவாய்: வட்டி, பங்காதாயம், கட்டணங்கள், அபராதங்கள், பொதுத்துறை நிறுவனங்களின் இலாபம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -273,7 +453,17 @@
       "(a)2 (b)3 (c)1 (d)4"
      ],
      "answer": 1,
-     "explanation": "Growth → growth rate of GDP · inequality → Gini coefficient · regional imbalance → per capita GSDP of States · total output → GDP.<br>Answer: <mark class=\"key\">(a)4 (b)1 (c)2 (d)3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gini coefficient ranges from 0 (perfect equality) to 1 (perfect inequality); shown by the Lorenz curve.</li></ul></div>"
+     "explanation": "Growth → growth rate of GDP · inequality → Gini coefficient · regional imbalance → per capita GSDP of States · total output → GDP.<br>Answer: <mark class=\"key\">(a)4 (b)1 (c)2 (d)3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gini coefficient ranges from 0 (perfect equality) to 1 (perfect inequality); shown by the Lorenz curve.</li></ul></div>",
+     "ta": {
+      "text": "மாறியை அதன் அளவீட்டுடன் பொருத்துக:<br>(a) வருமானத்தின் விரைவான வளர்ச்சி (b) வருமானப் பகிர்வில் அதிக ஏற்றத்தாழ்வு (c) அதிக மண்டல ஏற்றத்தாழ்வு (d) உயர்ந்த மொத்த உற்பத்தி மற்றும் வருமானம்<br>1. கினி குணகம் 2. தலா மொத்த மாநில உள்நாட்டு உற்பத்தி 3. GDP 4. GDP-இன் சராசரி ஆண்டு வளர்ச்சி வீதம்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "வளர்ச்சி → GDP வளர்ச்சி வீதம் · ஏற்றத்தாழ்வு → கினி குணகம் · மண்டல ஏற்றத்தாழ்வு → மாநிலங்களின் தலா GSDP · மொத்த உற்பத்தி → GDP.<br>விடை: <mark class=\"key\">(a)4 (b)1 (c)2 (d)3</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கினி குணகம் 0 (முழுச் சமத்துவம்) முதல் 1 (முழு ஏற்றத்தாழ்வு) வரை; லாரன்ஸ் வளைவரையால் காட்டப்படுகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -286,7 +476,17 @@
       "All the above"
      ],
      "answer": 3,
-     "explanation": "The Second (Evergreen) Green Revolution aims at higher productivity, sustainability and better farm incomes — <mark class=\"key\">all the above</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>M.S. Swaminathan (from Kumbakonam, Tamil Nadu) is the father of India's Green Revolution and coined 'Evergreen Revolution'.</li><li>The first Green Revolution (1960s) used HYV seeds, fertilisers and irrigation, mainly for wheat.</li></ul></div>"
+     "explanation": "The Second (Evergreen) Green Revolution aims at higher productivity, sustainability and better farm incomes — <mark class=\"key\">all the above</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>M.S. Swaminathan (from Kumbakonam, Tamil Nadu) is the father of India's Green Revolution and coined 'Evergreen Revolution'.</li><li>The first Green Revolution (1960s) used HYV seeds, fertilisers and irrigation, mainly for wheat.</li></ul></div>",
+     "ta": {
+      "text": "இரண்டாம் பசுமைப் புரட்சியின் முக்கிய நோக்கம்",
+      "options": [
+       "உணவுப் பாதுகாப்பை ஊக்குவிக்க வேளாண் உற்பத்தித் திறனை உயர்த்துதல்",
+       "நிலையான வேளாண்மையை ஊக்குவித்தல்",
+       "விவசாயிகளின் தலா வருமானத்தை உயர்த்துதல்",
+       "மேற்கூறிய அனைத்தும்"
+      ],
+      "explanation": "இரண்டாம் (என்றும் பசுமையான) பசுமைப் புரட்சி அதிக உற்பத்தித் திறன், நிலைத்தன்மை, சிறந்த விவசாய வருமானம் ஆகியவற்றை நோக்கமாகக் கொண்டது — <mark class=\"key\">மேற்கூறிய அனைத்தும்</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எம்.எஸ். சுவாமிநாதன் (தமிழ்நாடு, கும்பகோணம்) இந்தியப் பசுமைப் புரட்சியின் தந்தை; 'என்றும் பசுமைப் புரட்சி' என்ற சொல்லை உருவாக்கினார்.</li><li>முதல் பசுமைப் புரட்சி (1960-கள்) முக்கியமாகக் கோதுமைக்கு அதிக மகசூல் விதைகள், உரங்கள், பாசனத்தைப் பயன்படுத்தியது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -299,7 +499,17 @@
       "Intramural"
      ],
      "answer": 2,
-     "explanation": "IGST = <mark class=\"key\">Integrated</mark> GST, on inter-State trade and imports; shared between Centre and destination State.<div class=\"pts\"><b>📚 Also know</b><ul><li>Within a State: CGST + SGST.</li><li>GST is a destination-based tax.</li></ul></div>"
+     "explanation": "IGST = <mark class=\"key\">Integrated</mark> GST, on inter-State trade and imports; shared between Centre and destination State.<div class=\"pts\"><b>📚 Also know</b><ul><li>Within a State: CGST + SGST.</li><li>GST is a destination-based tax.</li></ul></div>",
+     "ta": {
+      "text": "'அனைத்து மாநிலங்களுக்கு இடையேயான சரக்கு மற்றும் சேவை வழங்கல்கள் மீது மத்திய அரசு IGST-ஐ விதித்து வசூலிக்கும்.' IGST-இல் 'I' என்பது எதைக் குறிக்கிறது?",
+      "options": [
+       "Internal (உள்)",
+       "Intra (உள்ளக)",
+       "Integrated (ஒருங்கிணைந்த)",
+       "Intramural"
+      ],
+      "explanation": "IGST = <mark class=\"key\">ஒருங்கிணைந்த (Integrated)</mark> GST; மாநிலங்களுக்கு இடையேயான வணிகம் மற்றும் இறக்குமதி மீது விதிக்கப்பட்டு, மத்திய அரசுக்கும் சேருமிட மாநிலத்துக்கும் பகிரப்படுகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஒரு மாநிலத்துக்குள்: CGST + SGST.</li><li>GST என்பது சேருமிட அடிப்படையிலான வரி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -312,7 +522,17 @@
       "Reserve Bank of India"
      ],
      "answer": 3,
-     "explanation": "The <mark class=\"key\">RBI</mark> issues currency notes (except the ₹1 note, issued by the Ministry of Finance); it follows the Minimum Reserve System (since 1957).<div class=\"pts\"><b>📚 Also know</b><ul><li>Coins are minted by the Government of India.</li><li>RBI: 1935; nationalised 1949.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">RBI</mark> issues currency notes (except the ₹1 note, issued by the Ministry of Finance); it follows the Minimum Reserve System (since 1957).<div class=\"pts\"><b>📚 Also know</b><ul><li>Coins are minted by the Government of India.</li><li>RBI: 1935; nationalised 1949.</li></ul></div>",
+     "ta": {
+      "text": "இந்தியாவில் காகிதப் பண முறையை நிர்வகிப்பது",
+      "options": [
+       "வணிக வங்கிகள்",
+       "மாநில அரசு",
+       "மத்திய அரசு",
+       "இந்திய ரிசர்வ் வங்கி"
+      ],
+      "explanation": "<mark class=\"key\">ரிசர்வ் வங்கி</mark> பணத்தாள்களை வெளியிடுகிறது (நிதியமைச்சகம் வெளியிடும் ₹1 தாள் தவிர); குறைந்தபட்ச இருப்பு முறையைப் பின்பற்றுகிறது (1957 முதல்).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நாணயங்கள் இந்திய அரசால் அச்சிடப்படுகின்றன.</li><li>ரிசர்வ் வங்கி: 1935; 1949-இல் தேசியமயமாக்கப்பட்டது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -325,7 +545,17 @@
       "M.N. Roy"
      ],
      "answer": 0,
-     "explanation": "The Sarvodaya Plan (1950) was drafted by <mark class=\"key\">Jayaprakash Narayan</mark>, based on Gandhian ideas.<div class=\"pts\"><b>📚 Also know</b><ul><li>Bombay Plan (1944) — industrialists · Gandhian Plan (1944) — S.N. Agarwal · People's Plan (1945) — M.N. Roy.</li></ul></div>"
+     "explanation": "The Sarvodaya Plan (1950) was drafted by <mark class=\"key\">Jayaprakash Narayan</mark>, based on Gandhian ideas.<div class=\"pts\"><b>📚 Also know</b><ul><li>Bombay Plan (1944) — industrialists · Gandhian Plan (1944) — S.N. Agarwal · People's Plan (1945) — M.N. Roy.</li></ul></div>",
+     "ta": {
+      "text": "சர்வோதயத் திட்டத்தை உருவாக்கியவர்",
+      "options": [
+       "ஜெயப்பிரகாஷ் நாராயண்",
+       "மகாத்மா காந்தி",
+       "ஆச்சார்ய வினோபா பாவே",
+       "எம்.என். ராய்"
+      ],
+      "explanation": "சர்வோதயத் திட்டம் (1950) காந்தியக் கருத்துகளின் அடிப்படையில் <mark class=\"key\">ஜெயப்பிரகாஷ் நாராயணால்</mark> வரையப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பம்பாய்த் திட்டம் (1944) — தொழிலதிபர்கள் · காந்தியத் திட்டம் (1944) — எஸ்.என். அகர்வால் · மக்கள் திட்டம் (1945) — எம்.என். ராய்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -338,7 +568,17 @@
       "(1), (2) and (3)"
      ],
      "answer": 3,
-     "explanation": "Sakhi One Stop Centres, Poorna Shakti Kendras and VCFS are under the National Mission for Empowerment of Women. <mark class=\"key\">(1), (2) and (3)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Women helpline: 181.</li></ul></div>"
+     "explanation": "Sakhi One Stop Centres, Poorna Shakti Kendras and VCFS are under the National Mission for Empowerment of Women. <mark class=\"key\">(1), (2) and (3)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Women helpline: 181.</li></ul></div>",
+     "ta": {
+      "text": "பெண்களுக்கான திட்டங்கள் எவை?<br>(1) சகி (ஒரு நிறுத்த மையம்)<br>(2) பூர்ண சக்தி கேந்திரா<br>(3) கிராம ஒருங்கிணைப்பு மற்றும் வசதியளிப்புச் சேவை<br>(4) நவ-யுவக் திட்டம்",
+      "options": [
+       "(1) மற்றும் (4)",
+       "(3) மற்றும் (4)",
+       "(2) மற்றும் (4)",
+       "(1), (2) மற்றும் (3)"
+      ],
+      "explanation": "சகி ஒரு நிறுத்த மையங்கள், பூர்ண சக்தி கேந்திராக்கள், VCFS ஆகியவை பெண்கள் அதிகாரமளிப்புக்கான தேசிய இயக்கத்தின் கீழ் உள்ளன. <mark class=\"key\">(1), (2) மற்றும் (3)</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பெண்கள் உதவி எண்: 181.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -351,7 +591,17 @@
       "Eighth Plan"
      ],
      "answer": 1,
-     "explanation": "The <mark class=\"key\">Twelfth Plan (2012–17)</mark> — the last Five-Year Plan.<div class=\"pts\"><b>📚 Also know</b><ul><li>Eleventh Plan: 'Faster and More Inclusive Growth'.</li><li>NITI Aayog replaced the Planning Commission on 1 January 2015.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">Twelfth Plan (2012–17)</mark> — the last Five-Year Plan.<div class=\"pts\"><b>📚 Also know</b><ul><li>Eleventh Plan: 'Faster and More Inclusive Growth'.</li><li>NITI Aayog replaced the Planning Commission on 1 January 2015.</li></ul></div>",
+     "ta": {
+      "text": "'விரைவான, அதிக உள்ளடக்கிய மற்றும் நிலையான வளர்ச்சி' என்ற தொலைநோக்கைக் கொண்ட ஐந்தாண்டுத் திட்டம் எது?",
+      "options": [
+       "பத்தாவது திட்டம்",
+       "பன்னிரண்டாவது திட்டம்",
+       "ஒன்பதாவது திட்டம்",
+       "எட்டாவது திட்டம்"
+      ],
+      "explanation": "<mark class=\"key\">பன்னிரண்டாவது திட்டம் (2012–17)</mark> — கடைசி ஐந்தாண்டுத் திட்டம்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பதினொன்றாவது திட்டம்: 'விரைவான மற்றும் அதிக உள்ளடக்கிய வளர்ச்சி'.</li><li>1 ஜனவரி 2015 அன்று திட்டக் குழுவுக்குப் பதிலாக நிதி ஆயோக் அமைக்கப்பட்டது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -364,7 +614,17 @@
       "NITI Aayog"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">Jeevan Pramaan</mark> (2014) is an Aadhaar-based biometric digital life certificate.<div class=\"pts\"><b>📚 Also know</b><ul><li>Jeevan Jyoti — PMJJBY life insurance (₹436/year, ₹2 lakh cover).</li></ul></div>"
+     "explanation": "<mark class=\"key\">Jeevan Pramaan</mark> (2014) is an Aadhaar-based biometric digital life certificate.<div class=\"pts\"><b>📚 Also know</b><ul><li>Jeevan Jyoti — PMJJBY life insurance (₹436/year, ₹2 lakh cover).</li></ul></div>",
+     "ta": {
+      "text": "ஓய்வூதியதாரர்களுக்கான மின்னணு உயிர்வாழ் சான்றிதழின் பெயர் என்ன?",
+      "options": [
+       "ஜீவன் ஜோதி",
+       "ஜீவன் பிரமாண்",
+       "இந்திரதனுஷ்",
+       "நிதி ஆயோக்"
+      ],
+      "explanation": "<mark class=\"key\">ஜீவன் பிரமாண்</mark> (2014) ஆதார் அடிப்படையிலான உயிரியளவியல் மின்னணு உயிர்வாழ் சான்றிதழ்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஜீவன் ஜோதி — PMJJBY ஆயுள் காப்பீடு (ஆண்டுக்கு ₹436, ₹2 லட்சம் காப்பீடு).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -377,7 +637,17 @@
       "70%"
      ],
      "answer": 0,
-     "explanation": "Tamil Nadu has <mark class=\"key\">69%</mark> reservation, protected by the Ninth Schedule (76th Amendment, 1994).<div class=\"pts\"><b>📚 Also know</b><ul><li>Usual Supreme Court ceiling: 50% (Indra Sawhney, 1992).</li><li>Break-up: BC 30 (incl. BC Muslims 3.5), MBC 20, SC 18 (incl. Arunthathiyar 3), ST 1.</li></ul></div>"
+     "explanation": "Tamil Nadu has <mark class=\"key\">69%</mark> reservation, protected by the Ninth Schedule (76th Amendment, 1994).<div class=\"pts\"><b>📚 Also know</b><ul><li>Usual Supreme Court ceiling: 50% (Indra Sawhney, 1992).</li><li>Break-up: BC 30 (incl. BC Muslims 3.5), MBC 20, SC 18 (incl. Arunthathiyar 3), ST 1.</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாட்டில் மொத்த இட ஒதுக்கீடு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "தமிழ்நாட்டில் <mark class=\"key\">69%</mark> இட ஒதுக்கீடு உள்ளது; இது 9-ஆவது அட்டவணையால் (76-ஆவது திருத்தம், 1994) பாதுகாக்கப்படுகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வழக்கமான உச்ச நீதிமன்ற உச்சவரம்பு: 50% (இந்திரா சாஹ்னி, 1992).</li><li>பிரிவுகள்: BC 30 (BC முஸ்லிம்கள் 3.5 உட்பட), MBC 20, SC 18 (அருந்ததியர் 3 உட்பட), ST 1.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -390,7 +660,17 @@
       "Andhra Pradesh"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">Karnataka</mark> launched Stree Shakti (2000–01), forming women's self-help groups.<div class=\"pts\"><b>📚 Also know</b><ul><li>Kerala's similar programme: Kudumbashree (1998).</li><li>Tamil Nadu: Mahalir Thittam (1997).</li></ul></div>"
+     "explanation": "<mark class=\"key\">Karnataka</mark> launched Stree Shakti (2000–01), forming women's self-help groups.<div class=\"pts\"><b>📚 Also know</b><ul><li>Kerala's similar programme: Kudumbashree (1998).</li><li>Tamil Nadu: Mahalir Thittam (1997).</li></ul></div>",
+     "ta": {
+      "text": "கிராமப்புறப் பெண்களுக்குப் பொருளாதார அதிகாரமளிக்க 'ஸ்த்ரீ சக்தி' திட்டத்தை அறிமுகப்படுத்திய மாநில அரசு எது?",
+      "options": [
+       "தமிழ்நாடு",
+       "கேரளா",
+       "கர்நாடகா",
+       "ஆந்திரப் பிரதேசம்"
+      ],
+      "explanation": "<mark class=\"key\">கர்நாடகா</mark> ஸ்த்ரீ சக்தித் திட்டத்தைத் (2000–01) தொடங்கி, பெண்கள் சுயஉதவிக் குழுக்களை உருவாக்கியது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கேரளாவின் இதுபோன்ற திட்டம்: குடும்பஸ்ரீ (1998).</li><li>தமிழ்நாடு: மகளிர் திட்டம் (1997).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -403,7 +683,17 @@
       "Swasthyam"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">SWAYAM</mark> (Study Webs of Active-Learning for Young Aspiring Minds, 2017) offers MOOCs from school to PG level.<div class=\"pts\"><b>📚 Also know</b><ul><li>SWAYAM Prabha — DTH education channels.</li><li>DIKSHA — school teachers' platform.</li></ul></div>"
+     "explanation": "<mark class=\"key\">SWAYAM</mark> (Study Webs of Active-Learning for Young Aspiring Minds, 2017) offers MOOCs from school to PG level.<div class=\"pts\"><b>📚 Also know</b><ul><li>SWAYAM Prabha — DTH education channels.</li><li>DIKSHA — school teachers' platform.</li></ul></div>",
+     "ta": {
+      "text": "பொறியியல், மனிதவியல், சமூக அறிவியல் உள்ளிட்ட இலவச இணையவழிப் படிப்புகளை வழங்கும் தேசியத் திட்டம்",
+      "options": [
+       "சுபம்",
+       "SWAYAM",
+       "சுயம்",
+       "ஸ்வாஸ்தியம்"
+      ],
+      "explanation": "<mark class=\"key\">SWAYAM</mark> (2017) பள்ளி முதல் முதுநிலை வரை MOOC படிப்புகளை வழங்குகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>SWAYAM பிரபா — DTH கல்வி அலைவரிசைகள்.</li><li>DIKSHA — பள்ளி ஆசிரியர்களுக்கான தளம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -416,7 +706,17 @@
       "N. Subramanian"
      ],
      "answer": 2,
-     "explanation": "Dr. <mark class=\"key\">M.S. Swaminathan</mark> (from Kumbakonam) led the introduction of high-yielding wheat and rice; he also called for an 'evergreen revolution'.<div class=\"pts\"><b>📚 Also know</b><ul><li>He headed the National Commission on Farmers (2004) — MSP at C2 + 50%.</li><li>Bharat Ratna 2024 (posthumous).</li></ul></div>"
+     "explanation": "Dr. <mark class=\"key\">M.S. Swaminathan</mark> (from Kumbakonam) led the introduction of high-yielding wheat and rice; he also called for an 'evergreen revolution'.<div class=\"pts\"><b>📚 Also know</b><ul><li>He headed the National Commission on Farmers (2004) — MSP at C2 + 50%.</li><li>Bharat Ratna 2024 (posthumous).</li></ul></div>",
+     "ta": {
+      "text": "இந்தியப் பசுமைப் புரட்சியின் தந்தை என அறியப்படுபவர் யார்?",
+      "options": [
+       "டி.டி. கிருஷ்ணமாச்சாரி",
+       "எஸ். மோகன ரங்கன்",
+       "எம்.எஸ். சுவாமிநாதன்",
+       "என். சுப்பிரமணியன்"
+      ],
+      "explanation": "டாக்டர் <mark class=\"key\">எம்.எஸ். சுவாமிநாதன்</mark> (கும்பகோணம்) அதிக மகசூல் தரும் கோதுமை, நெல் வகைகளை அறிமுகப்படுத்துவதில் முன்னின்றார்; 'என்றும் பசுமைப் புரட்சி'க்கும் அழைப்பு விடுத்தார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவர் தேசிய விவசாயிகள் ஆணையத்திற்கு (2004) தலைமை தாங்கினார் — C2 + 50% என்ற அளவில் குறைந்தபட்ச ஆதரவு விலை.</li><li>பாரத ரத்னா 2024 (மறைவுக்குப் பின்).</li></ul></div>"
+     }
     }
    ]
   }
