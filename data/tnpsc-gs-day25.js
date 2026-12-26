@@ -29,7 +29,17 @@
       "3,660"
      ],
      "answer": 0,
-     "explanation": "n(n + 1)/2 = 60 × 61/2 = <mark class=\"key\">1,830</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>nth term of an AP = a + (n − 1)d · sum = n/2 [2a + (n − 1)d] = n/2 (first + last).</li><li>1 + 2 + … + n = n(n + 1)/2 · sum of first n odd numbers = n².</li></ul></div>"
+     "explanation": "n(n + 1)/2 = 60 × 61/2 = <mark class=\"key\">1,830</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>nth term of an AP = a + (n − 1)d · sum = n/2 [2a + (n − 1)d] = n/2 (first + last).</li><li>1 + 2 + … + n = n(n + 1)/2 · sum of first n odd numbers = n².</li></ul></div>",
+     "ta": {
+      "text": "முதல் 60 இயல் எண்களின் கூடுதலைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "n(n + 1)/2 = 60 × 61/2 = <mark class=\"key\">1,830</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கூட்டுத்தொடரின் n-ஆவது உறுப்பு = a + (n − 1)d · கூடுதல் = n/2 [2a + (n − 1)d] = n/2 (முதல் + கடைசி).</li><li>1 + 2 + … + n = n(n + 1)/2 · முதல் n ஒற்றை எண்களின் கூடுதல் = n².</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "₹29,000"
      ],
      "answer": 2,
-     "explanation": "Amount = 20,000 × (1 + 20/100)<sup>2</sup> = <mark class=\"key\">₹28,800</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For 2 years: CI − SI = P(R/100)² · for 3 years: P(R/100)²(3 + R/100).</li><li>Amount = P(1 + R/100)ⁿ · CI = Amount − P.</li></ul></div>"
+     "explanation": "Amount = 20,000 × (1 + 20/100)<sup>2</sup> = <mark class=\"key\">₹28,800</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For 2 years: CI − SI = P(R/100)² · for 3 years: P(R/100)²(3 + R/100).</li><li>Amount = P(1 + R/100)ⁿ · CI = Amount − P.</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு 20% கூட்டுவட்டியில் ₹20,000 2 ஆண்டுகளில் எவ்வளவு ஆகும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "தொகை = 20,000 × (1 + 20/100)<sup>2</sup> = <mark class=\"key\">₹28,800</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>2 ஆண்டுகளுக்கு: கூட்டுவட்டி − தனிவட்டி = P(R/100)² · 3 ஆண்டுகளுக்கு: P(R/100)²(3 + R/100).</li><li>தொகை = P(1 + R/100)ⁿ · கூட்டுவட்டி = தொகை − P.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "14%"
      ],
      "answer": 2,
-     "explanation": "R = 100 × SI/(P × T) = 100 × 3,600/(15,000 × 2) = <mark class=\"key\">12%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li><li>SI = PRT/100 · Amount = P + SI.</li></ul></div>"
+     "explanation": "R = 100 × SI/(P × T) = 100 × 3,600/(15,000 × 2) = <mark class=\"key\">12%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li><li>SI = PRT/100 · Amount = P + SI.</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு எந்த வீதத்தில் ₹15,000 2 ஆண்டுகளில் ₹3,600 தனிவட்டி தரும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "R = 100 × தனிவட்டி/(P × T) = 100 × 3,600/(15,000 × 2) = <mark class=\"key\">12%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனிவட்டியில் T ஆண்டுகளில் ஒரு தொகை n மடங்கானால் → R = 100(n − 1)/T.</li><li>தனிவட்டி = PRT/100 · தொகை = P + தனிவட்டி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "8"
      ],
      "answer": 1,
-     "explanation": "a : b = c : x → x = bc/a = 8 × 10 ÷ 5 = <mark class=\"key\">16</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li></ul></div>"
+     "explanation": "a : b = c : x → x = bc/a = 8 × 10 ÷ 5 = <mark class=\"key\">16</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li></ul></div>",
+     "ta": {
+      "text": "5, 8, 10 ஆகியவற்றுக்கு நான்காம் விகிதசமத்தைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "a : b = c : x → x = bc/a = 8 × 10 ÷ 5 = <mark class=\"key\">16</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>a, b-இன் இடை விகிதசமம் = √(ab) · a, b, c-க்கு நான்காம் விகிதசமம் = bc/a.</li><li>N-ஐ p : q : r என்ற விகிதத்தில் பிரிக்க, ஒவ்வொரு பங்கும் = N × பங்கு ÷ (p + q + r).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "30%"
      ],
      "answer": 2,
-     "explanation": "(1 + 30/100)² = 1 69/100 → increase = <mark class=\"key\">69%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Side up by x% → area up by (2x + x²/100)%.</li><li>Circle: area πr², circumference 2πr · semicircle perimeter = πr + 2r.</li></ul></div>"
+     "explanation": "(1 + 30/100)² = 1 69/100 → increase = <mark class=\"key\">69%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Side up by x% → area up by (2x + x²/100)%.</li><li>Circle: area πr², circumference 2πr · semicircle perimeter = πr + 2r.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு சதுரத்தின் ஒவ்வொரு பக்கமும் 30% கூட்டப்பட்டால், அதன் பரப்பளவு எத்தனை சதவீதம் கூடும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "(1 + 30/100)² = 1 69/100 → உயர்வு = <mark class=\"key\">69%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பக்கம் x% கூடினால் → பரப்பளவு (2x + x²/100)% கூடும்.</li><li>வட்டம்: பரப்பளவு πr², சுற்றளவு 2πr · அரைவட்டச் சுற்றளவு = πr + 2r.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "24"
      ],
      "answer": 1,
-     "explanation": "LCM(6, 8, 12) = 24 → required = 24 + 2 = <mark class=\"key\">26</mark><br><span class=\"tip\">💡 Tip: Same remainder in each case → LCM + remainder.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li><li>HCF always divides the LCM; two consecutive numbers always have HCF 1.</li></ul></div>"
+     "explanation": "LCM(6, 8, 12) = 24 → required = 24 + 2 = <mark class=\"key\">26</mark><br><span class=\"tip\">💡 Tip: Same remainder in each case → LCM + remainder.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li><li>HCF always divides the LCM; two consecutive numbers always have HCF 1.</li></ul></div>",
+     "ta": {
+      "text": "6, 8, 12 ஆகியவற்றால் வகுக்கும்போது ஒவ்வொரு முறையும் மீதி 2 தரும் மிகச்சிறிய எண்ணைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மீ.சி.ம.(6, 8, 12) = 24 → தேவையான எண் = 24 + 2 = <mark class=\"key\">26</mark><br><span class=\"tip\">💡 குறிப்பு: ஒவ்வொரு முறையும் ஒரே மீதி → மீ.சி.ம. + மீதி.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இரு எண்களின் பெருக்கற்பலன் = மீ.பொ.கா. × மீ.சி.ம. (இரண்டு எண்களுக்கு மட்டும்).</li><li>மீ.பொ.கா. எப்போதும் மீ.சி.ம.-ஐ வகுக்கும்; அடுத்தடுத்த இரு எண்களின் மீ.பொ.கா. எப்போதும் 1.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "8:12 a.m."
      ],
      "answer": 2,
-     "explanation": "LCM(6, 8, 12) = 24 minutes → 8:00 a.m. + 24 min = <mark class=\"key\">8:24 a.m.</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li></ul></div>"
+     "explanation": "LCM(6, 8, 12) = 24 minutes → 8:00 a.m. + 24 min = <mark class=\"key\">8:24 a.m.</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li></ul></div>",
+     "ta": {
+      "text": "மூன்று போக்குவரத்து விளக்குகள் முறையே 6, 8, 12 நிமிடங்களுக்கு ஒருமுறை மாறுகின்றன. காலை 8:00 மணிக்கு அவை ஒன்றாக மாறுகின்றன. மீண்டும் எப்போது ஒன்றாக மாறும்?",
+      "options": [
+       "காலை 8:26",
+       "காலை 8:48",
+       "காலை 8:24",
+       "காலை 8:12"
+      ],
+      "explanation": "மீ.சி.ம.(6, 8, 12) = 24 நிமிடங்கள் → காலை 8:00 + 24 நிமி. = <mark class=\"key\">காலை 8:24</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பின்னங்களின் மீ.பொ.கா. = தொகுதிகளின் மீ.பொ.கா. ÷ பகுதிகளின் மீ.சி.ம.; பின்னங்களின் மீ.சி.ம. = தொகுதிகளின் மீ.சி.ம. ÷ பகுதிகளின் மீ.பொ.கா.</li><li>இரு எண்களின் பெருக்கற்பலன் = மீ.பொ.கா. × மீ.சி.ம. (இரண்டு எண்களுக்கு மட்டும்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "44%"
      ],
      "answer": 3,
-     "explanation": "Net = 20 + 20 + (20 × 20)/100 = <mark class=\"key\">44%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li></ul></div>"
+     "explanation": "Net = 20 + 20 + (20 × 20)/100 = <mark class=\"key\">44%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li></ul></div>",
+     "ta": {
+      "text": "ஓர் அலுவலரின் சம்பளம் முதல் ஆண்டில் 20%-உம் இரண்டாம் ஆண்டில் 20%-உம் உயர்கிறது. இரண்டு ஆண்டுகளில் மொத்த உயர்வு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "நிகர மாற்றம் = 20 + 20 + (20 × 20)/100 = <mark class=\"key\">44%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இலாப%, நட்ட% எப்போதும் அடக்கவிலையின் மீது; தள்ளுபடி எப்போதும் குறித்த விலையின் மீது.</li><li>விலை r% உயர்ந்தால் → செலவு மாறாமல் இருக்கப் பயன்பாட்டை r/(100 + r) × 100% குறைக்கவும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "60%"
      ],
      "answer": 2,
-     "explanation": "Reduction = r/(100 + r) × 100 = 60/160 × 100 = <mark class=\"key\">37½%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li></ul></div>"
+     "explanation": "Reduction = r/(100 + r) × 100 = 60/160 × 100 = <mark class=\"key\">37½%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li></ul></div>",
+     "ta": {
+      "text": "சமையல் எண்ணெயின் விலை 60% உயர்கிறது. செலவு மாறாமல் இருக்க ஒரு குடும்பம் அதன் பயன்பாட்டை எத்தனை சதவீதம் குறைக்க வேண்டும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "குறைப்பு = r/(100 + r) × 100 = 60/160 × 100 = <mark class=\"key\">37½%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அடுத்தடுத்த a%, b% மாற்றங்கள் → நிகர மாற்றம் = a + b + ab/100 (குறைவுக்கு − பயன்படுத்துக).</li><li>y-இன் x% = x-இன் y% (எ.கா. 50-இன் 8% = 8-இன் 50% = 4).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "480 cm"
      ],
      "answer": 1,
-     "explanation": "Diagonals bisect at right angles → side = √(10² + 24²) = 26 cm → perimeter = 4 × 26 = <mark class=\"key\">104 cm</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Rectangle: area lb, perimeter 2(l + b), diagonal √(l² + b²).</li><li>Rhombus area = ½ d₁d₂ · square area = ½ (diagonal)².</li></ul></div>"
+     "explanation": "Diagonals bisect at right angles → side = √(10² + 24²) = 26 cm → perimeter = 4 × 26 = <mark class=\"key\">104 cm</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Rectangle: area lb, perimeter 2(l + b), diagonal √(l² + b²).</li><li>Rhombus area = ½ d₁d₂ · square area = ½ (diagonal)².</li></ul></div>",
+     "ta": {
+      "text": "ஒரு சாய்சதுரத்தின் மூலைவிட்டங்கள் 20 செ.மீ., 48 செ.மீ. அதன் சுற்றளவைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மூலைவிட்டங்கள் செங்கோணத்தில் இருசமக்கூறிடும் → பக்கம் = √(10² + 24²) = 26 செ.மீ. → சுற்றளவு = 4 × 26 = <mark class=\"key\">104 செ.மீ.</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>செவ்வகம்: பரப்பளவு lb, சுற்றளவு 2(l + b), மூலைவிட்டம் √(l² + b²).</li><li>சாய்சதுரப் பரப்பு = ½ d₁d₂ · சதுரப் பரப்பு = ½ (மூலைவிட்டம்)².</li></ul></div>"
+     }
     }
    ]
   },
@@ -164,7 +264,17 @@
       "26"
      ],
      "answer": 1,
-     "explanation": "Pattern: add 4 each time → <mark class=\"key\">25</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li></ul></div>"
+     "explanation": "Pattern: add 4 each time → <mark class=\"key\">25</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li></ul></div>",
+     "ta": {
+      "text": "அடுத்த உறுப்பைக் காண்க: 5, 9, 13, 17, 21, ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: ஒவ்வொரு முறையும் 4 கூட்டுக → <mark class=\"key\">25</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>×, வர்க்கங்கள் (n²), கனங்கள் (n³), n² ± 1, அல்லது மாறி மாறி வரும் இரு தொடர்களைத் தேடுக.</li><li>1–20 வரையிலான வர்க்கங்களும் 1–12 வரையிலான கனங்களும் தொடர் வினாக்களில் நேரத்தை மிச்சப்படுத்தும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -177,7 +287,17 @@
       "239"
      ],
      "answer": 1,
-     "explanation": "Replace the symbols: 27 × 9 + 2 − 10 → BODMAS → <mark class=\"key\">235</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>BODMAS: Brackets, Orders, Division, Multiplication, Addition, Subtraction.</li><li>Replace every symbol first, then apply BODMAS.</li></ul></div>"
+     "explanation": "Replace the symbols: 27 × 9 + 2 − 10 → BODMAS → <mark class=\"key\">235</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>BODMAS: Brackets, Orders, Division, Multiplication, Addition, Subtraction.</li><li>Replace every symbol first, then apply BODMAS.</li></ul></div>",
+     "ta": {
+      "text": "'+' என்பது ×, '−' என்பது +, '÷' என்பது − எனில், 27 + 9 − 2 ÷ 10-இன் மதிப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "குறிகளை மாற்ற: 27 × 9 + 2 − 10 → BODMAS → <mark class=\"key\">235</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>BODMAS: அடைப்புக்குறி, அடுக்கு, வகுத்தல், பெருக்கல், கூட்டல், கழித்தல்.</li><li>முதலில் எல்லாக் குறிகளையும் மாற்றி, பின் BODMAS-ஐப் பயன்படுத்துக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -190,7 +310,17 @@
       "13 km"
      ],
      "answer": 3,
-     "explanation": "The two walks are at right angles → distance = √(5² + 12²) = <mark class=\"key\">13 km</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Pythagorean triples (3-4-5, 6-8-10, 5-12-13) give the shortest distance quickly.</li><li>Directions: N up, S down, E right, W left — draw it.</li></ul></div>"
+     "explanation": "The two walks are at right angles → distance = √(5² + 12²) = <mark class=\"key\">13 km</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Pythagorean triples (3-4-5, 6-8-10, 5-12-13) give the shortest distance quickly.</li><li>Directions: N up, S down, E right, W left — draw it.</li></ul></div>",
+     "ta": {
+      "text": "கோபால் 5 கி.மீ. கிழக்கே நடந்து, பின் 12 கி.மீ. வடக்கே நடக்கிறார். தொடக்கப் புள்ளியிலிருந்து கோபால் எவ்வளவு தொலைவில் உள்ளார்?",
+      "options": [
+       "14 கி.மீ.",
+       "7 கி.மீ.",
+       "17 கி.மீ.",
+       "13 கி.மீ."
+      ],
+      "explanation": "இரு நடைகளும் செங்கோணத்தில் உள்ளன → தொலைவு = √(5² + 12²) = <mark class=\"key\">13 கி.மீ.</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பிதாகரஸ் மூவெண்கள் (3-4-5, 6-8-10, 5-12-13) குறுகிய தொலைவை விரைவாகத் தரும்.</li><li>திசைகள்: வடக்கு மேலே, தெற்கு கீழே, கிழக்கு வலது, மேற்கு இடது — படம் வரைக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -203,7 +333,17 @@
       "15"
      ],
      "answer": 1,
-     "explanation": "Rank from bottom = 23 − 10 + 1 = <mark class=\"key\">14</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Total = position from top + position from bottom − 1.</li><li>Letter positions from the right = 27 − position from the left.</li></ul></div>"
+     "explanation": "Rank from bottom = 23 − 10 + 1 = <mark class=\"key\">14</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Total = position from top + position from bottom − 1.</li><li>Letter positions from the right = 27 − position from the left.</li></ul></div>",
+     "ta": {
+      "text": "23 மாணவர்கள் உள்ள வகுப்பில் பிரியா மேலிருந்து 10-ஆவது தரத்தில் உள்ளார். கீழிருந்து பிரியாவின் தரம் என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "கீழிருந்து தரம் = 23 − 10 + 1 = <mark class=\"key\">14</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மொத்தம் = மேலிருந்து இடம் + கீழிருந்து இடம் − 1.</li><li>வலமிருந்து எழுத்தின் இடம் = 27 − இடமிருந்து இடம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -216,7 +356,17 @@
       "16-12-1-14-20"
      ],
      "answer": 3,
-     "explanation": "Each letter is written as its position number → <mark class=\"key\">16-12-1-14-20</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Common codes: shift +k / −k, opposite letter (27 − n), reverse order, position sum.</li><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li></ul></div>"
+     "explanation": "Each letter is written as its position number → <mark class=\"key\">16-12-1-14-20</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Common codes: shift +k / −k, opposite letter (27 − n), reverse order, position sum.</li><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li></ul></div>",
+     "ta": {
+      "text": "WINDOW என்பது 23-9-14-4-15-23 என எழுதப்பட்டால், PLANT எவ்வாறு எழுதப்படும்? (A = 1, B = 2, …)",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஒவ்வோர் எழுத்தும் அதன் இட எண்ணாக எழுதப்படுகிறது → <mark class=\"key\">16-12-1-14-20</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பொதுவான குறியீடுகள்: +k / −k நகர்வு, எதிர் எழுத்து (27 − n), தலைகீழ் வரிசை, இட எண் கூடுதல்.</li><li>எதிர் எழுத்துகளின் கூடுதல் 27: A–Z, B–Y, C–X, M–N.</li></ul></div>"
+     }
     }
    ]
   },
@@ -234,7 +384,17 @@
       "State level"
      ],
      "answer": 0,
-     "explanation": "The Devolution Index measures how much power (funds, functions, functionaries) is given to <mark class=\"key\">panchayats</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Kerala usually ranks first.</li><li>73rd Amendment — 29 subjects in the Eleventh Schedule.</li></ul></div>"
+     "explanation": "The Devolution Index measures how much power (funds, functions, functionaries) is given to <mark class=\"key\">panchayats</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Kerala usually ranks first.</li><li>73rd Amendment — 29 subjects in the Eleventh Schedule.</li></ul></div>",
+     "ta": {
+      "text": "எந்த நிலையில் மக்களுக்கு அளிக்கப்படும் அதிகாரத்தை அளவிட அரசு அதிகாரப் பகிர்வுக் குறியீட்டைத் (devolution index) தயாரிக்கிறது?",
+      "options": [
+       "ஊராட்சி நிலை",
+       "வட்டார நிலை",
+       "மாவட்ட நிலை",
+       "மாநில நிலை"
+      ],
+      "explanation": "அதிகாரப் பகிர்வுக் குறியீடு <mark class=\"key\">ஊராட்சிகளுக்கு</mark> எவ்வளவு அதிகாரம் (நிதி, பணிகள், பணியாளர்கள்) வழங்கப்படுகிறது என்பதை அளவிடுகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வழக்கமாகக் கேரளா முதலிடம் பெறுகிறது.</li><li>73-ஆவது திருத்தம் — 11-ஆவது அட்டவணையில் 29 துறைகள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -247,7 +407,17 @@
       "National Informatics Centre"
      ],
      "answer": 3,
-     "explanation": "<mark class=\"key\">National Informatics Centre</mark> (1976) — builds e-governance networks and government websites.<div class=\"pts\"><b>📚 Also know</b><ul><li>NICNET connects government offices.</li><li>TN e-governance agency: TNeGA.</li></ul></div>"
+     "explanation": "<mark class=\"key\">National Informatics Centre</mark> (1976) — builds e-governance networks and government websites.<div class=\"pts\"><b>📚 Also know</b><ul><li>NICNET connects government offices.</li><li>TN e-governance agency: TNeGA.</li></ul></div>",
+     "ta": {
+      "text": "NIC என்பதன் விரிவு",
+      "options": [
+       "National Institute of Computation",
+       "National Institute of Crime",
+       "National Information Centre",
+       "National Informatics Centre (தேசியத் தகவலியல் மையம்)"
+      ],
+      "explanation": "<mark class=\"key\">National Informatics Centre (தேசியத் தகவலியல் மையம்)</mark> (1976) — மின்-ஆளுமை வலையமைப்புகளையும் அரசு இணையதளங்களையும் உருவாக்குகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>NICNET அரசு அலுவலகங்களை இணைக்கிறது.</li><li>தமிழ்நாட்டின் மின்-ஆளுமை முகமை: TNeGA.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -260,7 +430,17 @@
       "Co-existence of national and foreign companies"
      ],
      "answer": 1,
-     "explanation": "A mixed economy has both <mark class=\"key\">public and private sectors</mark> working together — India's model from the 1950s.<div class=\"pts\"><b>📚 Also know</b><ul><li>Capitalism — private sector · socialism — state ownership.</li></ul></div>"
+     "explanation": "A mixed economy has both <mark class=\"key\">public and private sectors</mark> working together — India's model from the 1950s.<div class=\"pts\"><b>📚 Also know</b><ul><li>Capitalism — private sector · socialism — state ownership.</li></ul></div>",
+     "ta": {
+      "text": "கலப்புப் பொருளாதாரம் என்பது",
+      "options": [
+       "சிறு, பெருந்தொழில்கள் இணைந்திருத்தல்",
+       "பொது, தனியார் துறைகள் இணைந்திருத்தல்",
+       "வேளாண்மையும் தொழிலும் இணைந்திருத்தல்",
+       "உள்நாட்டு, வெளிநாட்டு நிறுவனங்கள் இணைந்திருத்தல்"
+      ],
+      "explanation": "கலப்புப் பொருளாதாரத்தில் <mark class=\"key\">பொதுத்துறையும் தனியார் துறையும்</mark> இணைந்து செயல்படுகின்றன — 1950-களிலிருந்து இந்தியாவின் மாதிரி.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதலாளித்துவம் — தனியார் துறை · சமதர்மம் — அரசு உடைமை.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -273,7 +453,17 @@
       "Promote religion"
      ],
      "answer": 1,
-     "explanation": "Make in India (25 September 2014) <mark class=\"key\">invites domestic and foreign investment</mark> to make India a manufacturing hub. Symbol: a lion made of gears.<div class=\"pts\"><b>📚 Also know</b><ul><li>PLI (Production Linked Incentive) scheme supports it.</li></ul></div>"
+     "explanation": "Make in India (25 September 2014) <mark class=\"key\">invites domestic and foreign investment</mark> to make India a manufacturing hub. Symbol: a lion made of gears.<div class=\"pts\"><b>📚 Also know</b><ul><li>PLI (Production Linked Incentive) scheme supports it.</li></ul></div>",
+     "ta": {
+      "text": "'இந்தியாவில் தயாரிப்போம்' (Make in India) திட்டத்தின் நோக்கம்",
+      "options": [
+       "வேளாண்மையை வளர்த்தல்",
+       "உள்நாட்டு, வெளிநாட்டு முதலீட்டாளர்களை இந்தியாவில் முதலீடு செய்ய அழைத்தல்",
+       "பண்பாட்டை ஊக்குவித்தல்",
+       "மதத்தை ஊக்குவித்தல்"
+      ],
+      "explanation": "'இந்தியாவில் தயாரிப்போம்' (25 செப்டம்பர் 2014) இந்தியாவை உற்பத்தி மையமாக்க <mark class=\"key\">உள்நாட்டு, வெளிநாட்டு முதலீடுகளை அழைக்கிறது</mark>. சின்னம்: பல்சக்கரங்களால் ஆன சிங்கம்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>PLI (உற்பத்தி சார்ந்த ஊக்கத்தொகை) திட்டம் இதற்குத் துணைபுரிகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -286,7 +476,17 @@
       "Rising standard of living"
      ],
      "answer": 3,
-     "explanation": "Development means people live better — <mark class=\"key\">a rising standard of living</mark> (income, health, education).<div class=\"pts\"><b>📚 Also know</b><ul><li>Growth = quantitative (GDP) · development = qualitative.</li><li>Per capita income is a common indicator.</li></ul></div>"
+     "explanation": "Development means people live better — <mark class=\"key\">a rising standard of living</mark> (income, health, education).<div class=\"pts\"><b>📚 Also know</b><ul><li>Growth = quantitative (GDP) · development = qualitative.</li><li>Per capita income is a common indicator.</li></ul></div>",
+     "ta": {
+      "text": "பொருளாதார வளர்ச்சியின் (development) சிறந்த குறிகாட்டி",
+      "options": [
+       "உயரும் சேமிப்பு",
+       "உயரும் முதலீடு",
+       "உயரும் மூலதன-உற்பத்தி விகிதம்",
+       "உயரும் வாழ்க்கைத் தரம்"
+      ],
+      "explanation": "வளர்ச்சி என்பது மக்கள் சிறப்பாக வாழ்வதாகும் — <mark class=\"key\">உயரும் வாழ்க்கைத் தரம்</mark> (வருமானம், சுகாதாரம், கல்வி).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பொருளாதாரப் பெருக்கம் = அளவுசார் (GDP) · பொருளாதார மேம்பாடு = தரம்சார்.</li><li>தலா வருமானம் ஒரு பொதுவான குறிகாட்டி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -299,7 +499,17 @@
       "South Indian Liberal Federation"
      ],
      "answer": 2,
-     "explanation": "The <mark class=\"key\">Madras Labour Union</mark> was founded in 1918 by B.P. Wadia (with Thiru. Vi. Ka.) for Buckingham and Carnatic Mill workers.<div class=\"pts\"><b>📚 Also know</b><ul><li>AITUC: 1920 (Lala Lajpat Rai first president).</li><li>Trade Unions Act: 1926.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">Madras Labour Union</mark> was founded in 1918 by B.P. Wadia (with Thiru. Vi. Ka.) for Buckingham and Carnatic Mill workers.<div class=\"pts\"><b>📚 Also know</b><ul><li>AITUC: 1920 (Lala Lajpat Rai first president).</li><li>Trade Unions Act: 1926.</li></ul></div>",
+     "ta": {
+      "text": "இந்தியாவின் முதல் முறைப்படுத்தப்பட்ட தொழிற்சங்கம்",
+      "options": [
+       "அகில இந்தியத் தொழிற்சங்கக் காங்கிரஸ்",
+       "சென்னை மகாஜன சபை",
+       "சென்னைத் தொழிலாளர் சங்கம்",
+       "தென்னிந்திய நலவுரிமைச் சங்கம்"
+      ],
+      "explanation": "<mark class=\"key\">சென்னைத் தொழிலாளர் சங்கம்</mark> 1918-இல் பி.பி. வாடியாவால் (திரு.வி.க.-வுடன்) பக்கிங்ஹாம், கர்நாடிக் ஆலைத் தொழிலாளர்களுக்காகத் தொடங்கப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>AITUC: 1920 (முதல் தலைவர் லாலா லஜபதி ராய்).</li><li>தொழிற்சங்கச் சட்டம்: 1926.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -312,7 +522,17 @@
       "Reserve Bank of India model"
      ],
      "answer": 0,
-     "explanation": "State HDI reports follow the <mark class=\"key\">UNDP</mark> method (health, education, income).<div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Nadu's first Human Development Report was released in 2003.</li><li>Kerala has the highest HDI among Indian States.</li></ul></div>"
+     "explanation": "State HDI reports follow the <mark class=\"key\">UNDP</mark> method (health, education, income).<div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Nadu's first Human Development Report was released in 2003.</li><li>Kerala has the highest HDI among Indian States.</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாடு மனித வளர்ச்சிக் குறியீடு எந்த மாதிரியை அடிப்படையாகக் கொண்டது?",
+      "options": [
+       "ஐக்கிய நாடுகள் வளர்ச்சித் திட்ட (UNDP) மாதிரி",
+       "உலக வங்கி மாதிரி",
+       "ஆசிய வளர்ச்சி வங்கி மாதிரி",
+       "இந்திய ரிசர்வ் வங்கி மாதிரி"
+      ],
+      "explanation": "மாநில மனித வளர்ச்சி அறிக்கைகள் <mark class=\"key\">UNDP</mark> முறையைப் (சுகாதாரம், கல்வி, வருமானம்) பின்பற்றுகின்றன.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தமிழ்நாட்டின் முதல் மனித வளர்ச்சி அறிக்கை 2003-இல் வெளியிடப்பட்டது.</li><li>இந்திய மாநிலங்களில் கேரளா அதிக மனித வளர்ச்சிக் குறியீட்டைக் கொண்டுள்ளது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -325,7 +545,17 @@
       "Tamil Nadu"
      ],
      "answer": 3,
-     "explanation": "<mark class=\"key\">Tamil Nadu</mark> was the first to start a Transgender Welfare Board (2008) and a monthly pension for transgender persons.<div class=\"pts\"><b>📚 Also know</b><ul><li>Transgender Persons (Protection of Rights) Act: 2019.</li><li>NALSA v. Union of India (2014) recognised the 'third gender'.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Tamil Nadu</mark> was the first to start a Transgender Welfare Board (2008) and a monthly pension for transgender persons.<div class=\"pts\"><b>📚 Also know</b><ul><li>Transgender Persons (Protection of Rights) Act: 2019.</li><li>NALSA v. Union of India (2014) recognised the 'third gender'.</li></ul></div>",
+     "ta": {
+      "text": "திருநங்கைகளுக்கு ஓய்வூதியத் திட்டத்தை அறிமுகப்படுத்திய இந்தியாவின் முதல் மாநிலம்",
+      "options": [
+       "மகாராஷ்டிரா",
+       "கேரளா",
+       "டெல்லி",
+       "தமிழ்நாடு"
+      ],
+      "explanation": "<mark class=\"key\">தமிழ்நாடு</mark> திருநங்கைகள் நல வாரியத்தையும் (2008) திருநங்கைகளுக்கு மாதாந்திர ஓய்வூதியத்தையும் முதலில் தொடங்கியது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>திருநங்கைகள் (உரிமைகள் பாதுகாப்பு) சட்டம்: 2019.</li><li>NALSA எதிர் இந்திய ஒன்றியம் (2014) 'மூன்றாம் பாலினத்தை' அங்கீகரித்தது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -338,7 +568,17 @@
       "I, II and III"
      ],
      "answer": 3,
-     "explanation": "All three are correct — <mark class=\"key\">I, II and III</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>In 2022 it was converted into the Pudhumai Penn higher education scheme (₹1,000 a month).</li><li>Moovalur Ramamirtham worked to abolish the devadasi system.</li></ul></div>"
+     "explanation": "All three are correct — <mark class=\"key\">I, II and III</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>In 2022 it was converted into the Pudhumai Penn higher education scheme (₹1,000 a month).</li><li>Moovalur Ramamirtham worked to abolish the devadasi system.</li></ul></div>",
+     "ta": {
+      "text": "மூவலூர் இராமாமிர்தம் அம்மையார் நினைவுத் திருமண உதவித் திட்டம் பற்றிச் சரியானவை எவை?<br>I. இது 1989-இல் அறிமுகப்படுத்தப்பட்டது.<br>II. 10-ஆம் வகுப்பு, +2, பட்டம் அல்லது பட்டயம் முடித்த ஏழைப் பெண்களுக்கு உதவி வழங்கப்படுகிறது.<br>III. மணப்பெண் 18 வயது நிறைவடைந்திருக்க வேண்டும்.",
+      "options": [
+       "I, II",
+       "I மட்டும்",
+       "II மட்டும்",
+       "I, II, III"
+      ],
+      "explanation": "மூன்றும் சரி — <mark class=\"key\">I, II, III</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>2022-இல் இது 'புதுமைப் பெண்' உயர்கல்வித் திட்டமாக (மாதம் ₹1,000) மாற்றப்பட்டது.</li><li>மூவலூர் இராமாமிர்தம் தேவதாசி முறையை ஒழிக்கப் பாடுபட்டார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -351,7 +591,17 @@
       "National Rural Health Mission"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">Bharat Nirman</mark> (2005–09) covered irrigation, roads, housing, water, electricity and telephone connections.<div class=\"pts\"><b>📚 Also know</b><ul><li>PMGSY: 2000 · NRLM (Aajeevika): 2011 · NRHM: 2005.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Bharat Nirman</mark> (2005–09) covered irrigation, roads, housing, water, electricity and telephone connections.<div class=\"pts\"><b>📚 Also know</b><ul><li>PMGSY: 2000 · NRLM (Aajeevika): 2011 · NRHM: 2005.</li></ul></div>",
+     "ta": {
+      "text": "ஊரக இந்தியாவுக்கு அடிப்படை வசதிகளையும் உள்கட்டமைப்பையும் வழங்க 2005–06-இல் தொடங்கப்பட்ட திட்டம்",
+      "options": [
+       "பிரதம மந்திரி கிராம சாலைத் திட்டம்",
+       "பாரத் நிர்மாண்",
+       "தேசிய ஊரக வாழ்வாதார இயக்கம்",
+       "தேசிய ஊரக சுகாதார இயக்கம்"
+      ],
+      "explanation": "<mark class=\"key\">பாரத் நிர்மாண்</mark> (2005–09) பாசனம், சாலைகள், வீட்டுவசதி, குடிநீர், மின்சாரம், தொலைபேசி இணைப்புகள் ஆகியவற்றை உள்ளடக்கியது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>PMGSY: 2000 · NRLM (ஆஜீவிகா): 2011 · NRHM: 2005.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -364,7 +614,17 @@
       "10.2.2018"
      ],
      "answer": 1,
-     "explanation": "The full Phase I (45 km) was opened on <mark class=\"key\">10 February 2019</mark>; the first stretch (Koyambedu–Alandur) opened in June 2015.<div class=\"pts\"><b>📚 Also know</b><ul><li>Phase I extension (Wimco Nagar) opened in 2021.</li><li>Chennai Metro is a joint venture of the Union and State governments.</li></ul></div>"
+     "explanation": "The full Phase I (45 km) was opened on <mark class=\"key\">10 February 2019</mark>; the first stretch (Koyambedu–Alandur) opened in June 2015.<div class=\"pts\"><b>📚 Also know</b><ul><li>Phase I extension (Wimco Nagar) opened in 2021.</li><li>Chennai Metro is a joint venture of the Union and State governments.</li></ul></div>",
+     "ta": {
+      "text": "சென்னை மெட்ரோ ரயில் திட்டத்தின் முதல் கட்டம் முழுமையாகச் செயல்பாட்டுக்கு வந்த நாள்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "முழு முதல் கட்டம் (45 கி.மீ.) <mark class=\"key\">10 பிப்ரவரி 2019</mark> அன்று திறக்கப்பட்டது; முதல் பகுதி (கோயம்பேடு–ஆலந்தூர்) ஜூன் 2015-இல் திறக்கப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதல் கட்ட நீட்டிப்பு (விம்கோ நகர்) 2021-இல் திறக்கப்பட்டது.</li><li>சென்னை மெட்ரோ மத்திய, மாநில அரசுகளின் கூட்டு நிறுவனம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -377,7 +637,17 @@
       "1980"
      ],
      "answer": 3,
-     "explanation": "IRDP was extended to the whole country on 2 October <mark class=\"key\">1980</mark> to give assets (loans + subsidy) to rural poor families.<div class=\"pts\"><b>📚 Also know</b><ul><li>In 1999 IRDP and others were merged into SGSY.</li><li>SGSY became NRLM (Aajeevika) in 2011.</li></ul></div>"
+     "explanation": "IRDP was extended to the whole country on 2 October <mark class=\"key\">1980</mark> to give assets (loans + subsidy) to rural poor families.<div class=\"pts\"><b>📚 Also know</b><ul><li>In 1999 IRDP and others were merged into SGSY.</li><li>SGSY became NRLM (Aajeevika) in 2011.</li></ul></div>",
+     "ta": {
+      "text": "ஒருங்கிணைந்த ஊரக வளர்ச்சித் திட்டம் (IRDP) அறிமுகப்படுத்தப்பட்ட ஆண்டு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஊரக ஏழைக் குடும்பங்களுக்குச் சொத்துகளை (கடன் + மானியம்) வழங்க IRDP 2 அக்டோபர் <mark class=\"key\">1980</mark> அன்று நாடு முழுவதும் விரிவுபடுத்தப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1999-இல் IRDP உள்ளிட்டவை SGSY-ஆக இணைக்கப்பட்டன.</li><li>SGSY 2011-இல் NRLM (ஆஜீவிகா) ஆனது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -390,7 +660,17 @@
       "The least populous States"
      ],
      "answer": 2,
-     "explanation": "BIMARU (Bihar, MP, Rajasthan, UP), coined by Ashish Bose, refers to large, <mark class=\"key\">populous</mark> States that lagged in development ('bimar' = sick).<div class=\"pts\"><b>📚 Also know</b><ul><li>Odisha is sometimes added (BIMAROU).</li></ul></div>"
+     "explanation": "BIMARU (Bihar, MP, Rajasthan, UP), coined by Ashish Bose, refers to large, <mark class=\"key\">populous</mark> States that lagged in development ('bimar' = sick).<div class=\"pts\"><b>📚 Also know</b><ul><li>Odisha is sometimes added (BIMAROU).</li></ul></div>",
+     "ta": {
+      "text": "'BIMARU' என்பது எதைக் குறிக்கிறது?",
+      "options": [
+       "மிகக் குறைந்த பிறப்பு விகிதம் கொண்ட மாநிலங்கள்",
+       "மிக அதிக இறப்பு விகிதம் கொண்ட மாநிலங்கள்",
+       "அதிக மக்கள்தொகை கொண்ட (பின்தங்கிய) மாநிலங்கள்",
+       "குறைந்த மக்கள்தொகை கொண்ட மாநிலங்கள்"
+      ],
+      "explanation": "ஆஷிஷ் போஸ் உருவாக்கிய BIMARU (பீகார், மத்தியப் பிரதேசம், ராஜஸ்தான், உத்தரப் பிரதேசம்) வளர்ச்சியில் பின்தங்கிய, <mark class=\"key\">அதிக மக்கள்தொகை கொண்ட</mark> பெரிய மாநிலங்களைக் குறிக்கிறது ('பீமார்' = நோயுற்ற).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சில நேரங்களில் ஒடிசாவும் சேர்க்கப்படுகிறது (BIMAROU).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -403,7 +683,17 @@
       "2000–01"
      ],
      "answer": 1,
-     "explanation": "KCC was launched in August <mark class=\"key\">1998</mark> (1998–99), based on R.V. Gupta Committee advice, by NABARD and RBI.<div class=\"pts\"><b>📚 Also know</b><ul><li>It was extended to fisheries and animal husbandry in 2018–19.</li><li>NABARD: 1982.</li></ul></div>"
+     "explanation": "KCC was launched in August <mark class=\"key\">1998</mark> (1998–99), based on R.V. Gupta Committee advice, by NABARD and RBI.<div class=\"pts\"><b>📚 Also know</b><ul><li>It was extended to fisheries and animal husbandry in 2018–19.</li><li>NABARD: 1982.</li></ul></div>",
+     "ta": {
+      "text": "கிசான் கடன் அட்டைத் (KCC) திட்டம் அறிமுகப்படுத்தப்பட்ட ஆண்டு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஆர்.வி. குப்தா குழுவின் பரிந்துரைப்படி NABARD, ரிசர்வ் வங்கியால் KCC ஆகஸ்ட் <mark class=\"key\">1998</mark>-இல் (1998–99) தொடங்கப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>2018–19-இல் இது மீன்வளம், கால்நடை வளர்ப்புக்கு விரிவுபடுத்தப்பட்டது.</li><li>NABARD: 1982.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -416,7 +706,17 @@
       "2016"
      ],
      "answer": 1,
-     "explanation": "NABARD started the SHG–Bank Linkage pilot in <mark class=\"key\">1992</mark> — the world's largest microfinance programme now.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Nadu: Mahalir Thittam (1997) for women's SHGs.</li><li>Grameen Bank — Muhammad Yunus (Bangladesh).</li></ul></div>"
+     "explanation": "NABARD started the SHG–Bank Linkage pilot in <mark class=\"key\">1992</mark> — the world's largest microfinance programme now.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Nadu: Mahalir Thittam (1997) for women's SHGs.</li><li>Grameen Bank — Muhammad Yunus (Bangladesh).</li></ul></div>",
+     "ta": {
+      "text": "சுயஉதவிக் குழு – வங்கி இணைப்புத் திட்டம் தொடங்கப்பட்ட ஆண்டு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "NABARD <mark class=\"key\">1992</mark>-இல் சுயஉதவிக் குழு–வங்கி இணைப்பு முன்னோடித் திட்டத்தைத் தொடங்கியது — இன்று உலகின் மிகப்பெரிய நுண்கடன் திட்டம்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தமிழ்நாடு: பெண்கள் சுயஉதவிக் குழுக்களுக்கான மகளிர் திட்டம் (1997).</li><li>கிராமீன் வங்கி — முகமது யூனுஸ் (வங்கதேசம்).</li></ul></div>"
+     }
     }
    ]
   }

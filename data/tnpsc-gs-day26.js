@@ -29,7 +29,17 @@
       "252"
      ],
      "answer": 3,
-     "explanation": "Numbers = 4k and 7k with k = HCF = 9 → 36 and 63 → LCM = 9 × 4 × 7 = <mark class=\"key\">252</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF always divides the LCM; two consecutive numbers always have HCF 1.</li><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li></ul></div>"
+     "explanation": "Numbers = 4k and 7k with k = HCF = 9 → 36 and 63 → LCM = 9 × 4 × 7 = <mark class=\"key\">252</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF always divides the LCM; two consecutive numbers always have HCF 1.</li><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li></ul></div>",
+     "ta": {
+      "text": "இரு எண்கள் 4 : 7 என்ற விகிதத்தில் உள்ளன; அவற்றின் மீ.பொ.கா. 9. அவற்றின் மீ.சி.ம.-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "எண்கள் = 4k, 7k; k = மீ.பொ.கா. = 9 → 36, 63 → மீ.சி.ம. = 9 × 4 × 7 = <mark class=\"key\">252</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மீ.பொ.கா. எப்போதும் மீ.சி.ம.-ஐ வகுக்கும்; அடுத்தடுத்த இரு எண்களின் மீ.பொ.கா. எப்போதும் 1.</li><li>பின்னங்களின் மீ.பொ.கா. = தொகுதிகளின் மீ.பொ.கா. ÷ பகுதிகளின் மீ.சி.ம.; பின்னங்களின் மீ.சி.ம. = தொகுதிகளின் மீ.சி.ம. ÷ பகுதிகளின் மீ.பொ.கா.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "26"
      ],
      "answer": 1,
-     "explanation": "Use differences: 245 − 102 = 143 and 765 − 245 = 520 → HCF(143, 520) = <mark class=\"key\">13</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Greatest number that divides…' → HCF · 'least number divisible by…' → LCM.</li><li>HCF always divides the LCM; two consecutive numbers always have HCF 1.</li></ul></div>"
+     "explanation": "Use differences: 245 − 102 = 143 and 765 − 245 = 520 → HCF(143, 520) = <mark class=\"key\">13</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Greatest number that divides…' → HCF · 'least number divisible by…' → LCM.</li><li>HCF always divides the LCM; two consecutive numbers always have HCF 1.</li></ul></div>",
+     "ta": {
+      "text": "102, 245, 765 ஆகியவற்றை வகுக்கும்போது ஒவ்வொரு முறையும் ஒரே மீதியைத் தரும் மிகப்பெரிய எண்ணைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "வித்தியாசங்களைப் பயன்படுத்துக: 245 − 102 = 143, 765 − 245 = 520 → மீ.பொ.கா.(143, 520) = <mark class=\"key\">13</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>'வகுக்கும் மிகப்பெரிய எண்…' → மீ.பொ.கா. · 'வகுபடும் மிகச்சிறிய எண்…' → மீ.சி.ம.</li><li>மீ.பொ.கா. எப்போதும் மீ.சி.ம.-ஐ வகுக்கும்; அடுத்தடுத்த இரு எண்களின் மீ.பொ.கா. எப்போதும் 1.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "₹16,000"
      ],
      "answer": 0,
-     "explanation": "P(R/100)² = ₹96 → P = 96 × (100/8)² = <mark class=\"key\">₹15,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Amount = P(1 + R/100)ⁿ · CI = Amount − P.</li><li>For 2 years: CI − SI = P(R/100)² · for 3 years: P(R/100)²(3 + R/100).</li></ul></div>"
+     "explanation": "P(R/100)² = ₹96 → P = 96 × (100/8)² = <mark class=\"key\">₹15,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Amount = P(1 + R/100)ⁿ · CI = Amount − P.</li><li>For 2 years: CI − SI = P(R/100)² · for 3 years: P(R/100)²(3 + R/100).</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு 8% வீதத்தில் ஒரு தொகைக்கு 2 ஆண்டுகளுக்கான கூட்டுவட்டிக்கும் தனிவட்டிக்கும் உள்ள வித்தியாசம் ₹96. அசலைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "P(R/100)² = ₹96 → P = 96 × (100/8)² = <mark class=\"key\">₹15,000</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தொகை = P(1 + R/100)ⁿ · கூட்டுவட்டி = தொகை − P.</li><li>2 ஆண்டுகளுக்கு: கூட்டுவட்டி − தனிவட்டி = P(R/100)² · 3 ஆண்டுகளுக்கு: P(R/100)²(3 + R/100).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "₹2,000"
      ],
      "answer": 0,
-     "explanation": "Total parts = 3 + 5 + 7 = 15 → one part = ₹6,000 ÷ 15 = ₹400.<br>A's share = 3 × ₹400 = <mark class=\"key\">₹1,200</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>a : b and b : c → make the common term equal: multiply to get a·c : b·c : b·d.</li><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li></ul></div>"
+     "explanation": "Total parts = 3 + 5 + 7 = 15 → one part = ₹6,000 ÷ 15 = ₹400.<br>A's share = 3 × ₹400 = <mark class=\"key\">₹1,200</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>a : b and b : c → make the common term equal: multiply to get a·c : b·c : b·d.</li><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li></ul></div>",
+     "ta": {
+      "text": "₹6,000-ஐ A, B, C இடையே 3 : 5 : 7 என்ற விகிதத்தில் பிரிக்கவும். A-இன் பங்கு என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மொத்தப் பங்குகள் = 3 + 5 + 7 = 15 → ஒரு பங்கு = ₹6,000 ÷ 15 = ₹400.<br>A-இன் பங்கு = 3 × ₹400 = <mark class=\"key\">₹1,200</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>a : b, b : c → பொது உறுப்பைச் சமமாக்குக: பெருக்கி a·c : b·c : b·d பெறுக.</li><li>N-ஐ p : q : r என்ற விகிதத்தில் பிரிக்க, ஒவ்வொரு பங்கும் = N × பங்கு ÷ (p + q + r).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "8 days"
      ],
      "answer": 3,
-     "explanation": "M₁D₁ = M₂D₂ → 24 × 10 = 30 × D → D = <mark class=\"key\">8 days</mark><br><span class=\"tip\">💡 Tip: More men → fewer days (inverse proportion).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>A and B together: ab/(a + b) days.</li><li>If A takes a days, A does 1/a of the work in one day.</li></ul></div>"
+     "explanation": "M₁D₁ = M₂D₂ → 24 × 10 = 30 × D → D = <mark class=\"key\">8 days</mark><br><span class=\"tip\">💡 Tip: More men → fewer days (inverse proportion).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>A and B together: ab/(a + b) days.</li><li>If A takes a days, A does 1/a of the work in one day.</li></ul></div>",
+     "ta": {
+      "text": "24 ஆண்கள் ஒரு சுவரை 10 நாட்களில் கட்டுவர். அதே சுவரைக் கட்ட 30 ஆண்களுக்கு எத்தனை நாட்கள் ஆகும்?",
+      "options": [
+       "11 நாட்கள்",
+       "6 நாட்கள்",
+       "10 நாட்கள்",
+       "8 நாட்கள்"
+      ],
+      "explanation": "M₁D₁ = M₂D₂ → 24 × 10 = 30 × D → D = <mark class=\"key\">8 நாட்கள்</mark><br><span class=\"tip\">💡 குறிப்பு: அதிக ஆட்கள் → குறைந்த நாட்கள் (எதிர் விகிதம்).</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>A, B இருவரும் சேர்ந்து: ab/(a + b) நாட்கள்.</li><li>A ஒரு வேலையை a நாட்களில் முடித்தால், ஒரு நாளில் வேலையின் 1/a பங்கைச் செய்வார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "28 days"
      ],
      "answer": 1,
-     "explanation": "Efficiency A : B = 2 : 1 → together 3 units/day. Work = 3 × 14 = 42 units → A alone = 42 ÷ 2 = <mark class=\"key\">21 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>If A takes a days, A does 1/a of the work in one day.</li><li>A and B together: ab/(a + b) days.</li></ul></div>"
+     "explanation": "Efficiency A : B = 2 : 1 → together 3 units/day. Work = 3 × 14 = 42 units → A alone = 42 ÷ 2 = <mark class=\"key\">21 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>If A takes a days, A does 1/a of the work in one day.</li><li>A and B together: ab/(a + b) days.</li></ul></div>",
+     "ta": {
+      "text": "A என்பவர் B-ஐவிட இருமடங்கு திறமையானவர். இருவரும் சேர்ந்து ஒரு வேலையை 14 நாட்களில் முடிப்பர். A தனியாக எவ்வளவு காலம் எடுப்பார்?",
+      "options": [
+       "35 நாட்கள்",
+       "21 நாட்கள்",
+       "42 நாட்கள்",
+       "28 நாட்கள்"
+      ],
+      "explanation": "திறன் A : B = 2 : 1 → சேர்ந்து நாளுக்கு 3 அலகுகள். வேலை = 3 × 14 = 42 அலகுகள் → A தனியாக = 42 ÷ 2 = <mark class=\"key\">21 நாட்கள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>A ஒரு வேலையை a நாட்களில் முடித்தால், ஒரு நாளில் வேலையின் 1/a பங்கைச் செய்வார்.</li><li>A, B இருவரும் சேர்ந்து: ab/(a + b) நாட்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "216 cm"
      ],
      "answer": 3,
-     "explanation": "Perimeter = πr + 2r = 132 + 84 = <mark class=\"key\">216 cm</mark><br><span class=\"tip\">💡 Tip: Don't forget the straight edge (the diameter).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Side up by x% → area up by (2x + x²/100)%.</li><li>Circle: area πr², circumference 2πr · semicircle perimeter = πr + 2r.</li></ul></div>"
+     "explanation": "Perimeter = πr + 2r = 132 + 84 = <mark class=\"key\">216 cm</mark><br><span class=\"tip\">💡 Tip: Don't forget the straight edge (the diameter).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Side up by x% → area up by (2x + x²/100)%.</li><li>Circle: area πr², circumference 2πr · semicircle perimeter = πr + 2r.</li></ul></div>",
+     "ta": {
+      "text": "42 செ.மீ. ஆரமுள்ள அரைவட்டத் தட்டின் சுற்றளவைக் காண்க. (π = 22/7)",
+      "options": [
+       "132 செ.மீ.",
+       "264 செ.மீ.",
+       "223 செ.மீ.",
+       "216 செ.மீ."
+      ],
+      "explanation": "சுற்றளவு = πr + 2r = 132 + 84 = <mark class=\"key\">216 செ.மீ.</mark><br><span class=\"tip\">💡 குறிப்பு: நேர் விளிம்பை (விட்டத்தை) மறக்க வேண்டாம்.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பக்கம் x% கூடினால் → பரப்பளவு (2x + x²/100)% கூடும்.</li><li>வட்டம்: பரப்பளவு πr², சுற்றளவு 2πr · அரைவட்டச் சுற்றளவு = πr + 2r.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "5 : 3 : 7"
      ],
      "answer": 0,
-     "explanation": "Make B the same in both ratios: A : B = 15 : 21 and B : C = 21 : 49 → <mark class=\"key\">15 : 21 : 49</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>a : b and b : c → make the common term equal: multiply to get a·c : b·c : b·d.</li><li>If a : b = c : d, then ad = bc (product of extremes = product of means).</li></ul></div>"
+     "explanation": "Make B the same in both ratios: A : B = 15 : 21 and B : C = 21 : 49 → <mark class=\"key\">15 : 21 : 49</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>a : b and b : c → make the common term equal: multiply to get a·c : b·c : b·d.</li><li>If a : b = c : d, then ad = bc (product of extremes = product of means).</li></ul></div>",
+     "ta": {
+      "text": "A : B = 5 : 7, B : C = 3 : 7 எனில், A : B : C-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இரு விகிதங்களிலும் B-ஐச் சமமாக்குக: A : B = 15 : 21, B : C = 21 : 49 → <mark class=\"key\">15 : 21 : 49</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>a : b, b : c → பொது உறுப்பைச் சமமாக்குக: பெருக்கி a·c : b·c : b·d பெறுக.</li><li>a : b = c : d எனில், ad = bc (கடைசி உறுப்புகளின் பெருக்கற்பலன் = நடு உறுப்புகளின் பெருக்கற்பலன்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "₹600"
      ],
      "answer": 2,
-     "explanation": "CP = SP × 100/(100 + gain%) = ₹540 × 100/108 = <mark class=\"key\">₹500</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li></ul></div>"
+     "explanation": "CP = SP × 100/(100 + gain%) = ₹540 × 100/108 = <mark class=\"key\">₹500</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li></ul></div>",
+     "ta": {
+      "text": "ஒரு கடிகாரத்தை ₹540-க்கு விற்பதால் ஒரு கடைக்காரர் 8% இலாபம் பெறுகிறார். அடக்கவிலை என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அ.வி. = வி.வி. × 100/(100 + இலாப%) = ₹540 × 100/108 = <mark class=\"key\">₹500</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அடுத்தடுத்த a%, b% மாற்றங்கள் → நிகர மாற்றம் = a + b + ab/100 (குறைவுக்கு − பயன்படுத்துக).</li><li>y-இன் x% = x-இன் y% (எ.கா. 50-இன் 8% = 8-இன் 50% = 4).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "9720"
      ],
      "answer": 1,
-     "explanation": "LCM(6, 8, 10) = 120; 9999 ÷ 120 leaves 39 → 9999 − 39 = <mark class=\"key\">9960</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li></ul></div>"
+     "explanation": "LCM(6, 8, 10) = 120; 9999 ÷ 120 leaves 39 → 9999 − 39 = <mark class=\"key\">9960</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li></ul></div>",
+     "ta": {
+      "text": "6, 8, 10 ஆகியவற்றால் மீதியின்றி வகுபடும் மிகப்பெரிய நான்கிலக்க எண்ணைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மீ.சி.ம.(6, 8, 10) = 120; 9999 ÷ 120 மீதி 39 → 9999 − 39 = <mark class=\"key\">9960</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பின்னங்களின் மீ.பொ.கா. = தொகுதிகளின் மீ.பொ.கா. ÷ பகுதிகளின் மீ.சி.ம.; பின்னங்களின் மீ.சி.ம. = தொகுதிகளின் மீ.சி.ம. ÷ பகுதிகளின் மீ.பொ.கா.</li><li>இரு எண்களின் பெருக்கற்பலன் = மீ.பொ.கா. × மீ.சி.ம. (இரண்டு எண்களுக்கு மட்டும்).</li></ul></div>"
+     }
     }
    ]
   },
@@ -164,7 +264,17 @@
       "36"
      ],
      "answer": 0,
-     "explanation": "Pattern: n² + 1 (n = 1, 2, …) → <mark class=\"key\">37</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li><li>Check differences first; if they grow, check the differences of the differences.</li></ul></div>"
+     "explanation": "Pattern: n² + 1 (n = 1, 2, …) → <mark class=\"key\">37</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li><li>Check differences first; if they grow, check the differences of the differences.</li></ul></div>",
+     "ta": {
+      "text": "அடுத்த உறுப்பைக் காண்க: 2, 5, 10, 17, 26, ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: n² + 1 (n = 1, 2, …) → <mark class=\"key\">37</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>×, வர்க்கங்கள் (n²), கனங்கள் (n³), n² ± 1, அல்லது மாறி மாறி வரும் இரு தொடர்களைத் தேடுக.</li><li>முதலில் வித்தியாசங்களைப் பாருங்கள்; அவை கூடினால், வித்தியாசங்களின் வித்தியாசங்களைப் பாருங்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -177,7 +287,17 @@
       "8"
      ],
      "answer": 0,
-     "explanation": "All the others are perfect cubes; <mark class=\"key\">250</mark> is not.<div class=\"pts\"><b>📚 Also know</b><ul><li>For letter groups, find the gap pattern inside each group.</li><li>Test simple properties first: even/odd, prime, square, cube, multiple of a number.</li></ul></div>"
+     "explanation": "All the others are perfect cubes; <mark class=\"key\">250</mark> is not.<div class=\"pts\"><b>📚 Also know</b><ul><li>For letter groups, find the gap pattern inside each group.</li><li>Test simple properties first: even/odd, prime, square, cube, multiple of a number.</li></ul></div>",
+     "ta": {
+      "text": "பொருந்தாததைக் கண்டறிக: 1000, 64, 250, 8, 729",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மற்றவை அனைத்தும் முழுக் கனங்கள்; <mark class=\"key\">250</mark> கனம் அல்ல.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எழுத்துக் குழுக்களுக்கு, ஒவ்வொரு குழுவுக்குள்ளும் இடைவெளி அமைப்பைக் கண்டறிக.</li><li>முதலில் எளிய பண்புகளைச் சோதிக்க: இரட்டை/ஒற்றை, பகா எண், வர்க்கம், கனம், ஓர் எண்ணின் மடங்கு.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -190,7 +310,17 @@
       "38"
      ],
      "answer": 3,
-     "explanation": "Pattern: n² + 2 (n = 1, 2, …) → <mark class=\"key\">38</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li></ul></div>"
+     "explanation": "Pattern: n² + 2 (n = 1, 2, …) → <mark class=\"key\">38</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li></ul></div>",
+     "ta": {
+      "text": "அடுத்த உறுப்பைக் காண்க: 3, 6, 11, 18, 27, ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: n² + 2 (n = 1, 2, …) → <mark class=\"key\">38</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>×, வர்க்கங்கள் (n²), கனங்கள் (n³), n² ± 1, அல்லது மாறி மாறி வரும் இரு தொடர்களைத் தேடுக.</li><li>1–20 வரையிலான வர்க்கங்களும் 1–12 வரையிலான கனங்களும் தொடர் வினாக்களில் நேரத்தை மிச்சப்படுத்தும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -203,7 +333,17 @@
       "Cousin"
      ],
      "answer": 1,
-     "explanation": "The only daughter of Ravi's mother is Ravi's sister. Her son is Ravi's nephew, so Ravi is his maternal uncle. → <mark class=\"key\">Maternal uncle</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Draw a small family tree: + for male, − for female, = for couple.</li><li>'Only son of my father' = me (if I am male) · 'my mother's only daughter' = me (if I am female) or my sister.</li></ul></div>"
+     "explanation": "The only daughter of Ravi's mother is Ravi's sister. Her son is Ravi's nephew, so Ravi is his maternal uncle. → <mark class=\"key\">Maternal uncle</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Draw a small family tree: + for male, − for female, = for couple.</li><li>'Only son of my father' = me (if I am male) · 'my mother's only daughter' = me (if I am female) or my sister.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு புகைப்படத்தைச் சுட்டிக்காட்டி ரவி, 'இவரது தாய் என் தாயின் ஒரே மகள்' என்றார். புகைப்படத்தில் உள்ளவருக்கும் ரவிக்கும் உள்ள உறவு என்ன?",
+      "options": [
+       "தந்தை",
+       "தாய்மாமன்",
+       "சகோதரர்",
+       "ஒன்றுவிட்ட சகோதரர்"
+      ],
+      "explanation": "ரவியின் தாயின் ஒரே மகள் ரவியின் சகோதரி. அவரது மகன் ரவியின் மருமகன்; எனவே ரவி அவருக்குத் தாய்மாமன். → <mark class=\"key\">தாய்மாமன்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சிறிய குடும்ப மரம் வரைக: ஆணுக்கு +, பெண்ணுக்கு −, தம்பதிக்கு =.</li><li>'என் தந்தையின் ஒரே மகன்' = நான் (நான் ஆணாக இருந்தால்) · 'என் தாயின் ஒரே மகள்' = நான் (நான் பெண்ணாக இருந்தால்) அல்லது என் சகோதரி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -216,7 +356,17 @@
       "EG"
      ],
      "answer": 0,
-     "explanation": "Each letter moves +4 → BD becomes <mark class=\"key\">FH</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li><li>Letter positions: A1 E5 J10 O15 T20 Z26 — remember 'EJOTY' (5, 10, 15, 20, 25).</li></ul></div>"
+     "explanation": "Each letter moves +4 → BD becomes <mark class=\"key\">FH</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li><li>Letter positions: A1 E5 J10 O15 T20 Z26 — remember 'EJOTY' (5, 10, 15, 20, 25).</li></ul></div>",
+     "ta": {
+      "text": "JN : NR :: BD : ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஒவ்வோர் எழுத்தும் +4 நகர்கிறது → BD என்பது <mark class=\"key\">FH</mark> ஆகும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எதிர் எழுத்துகளின் கூடுதல் 27: A–Z, B–Y, C–X, M–N.</li><li>எழுத்து இடங்கள்: A1 E5 J10 O15 T20 Z26 — 'EJOTY' (5, 10, 15, 20, 25) என நினைவில் கொள்க.</li></ul></div>"
+     }
     }
    ]
   },
@@ -234,7 +384,17 @@
       "Nandanar Charithra Keerthanaigal"
      ],
      "answer": 3,
-     "explanation": "The first three are folk songs on the heroes who fought the British (Kattabomman, Khan Sahib — Marudhanayagam). <mark class=\"key\">Nandanar Charithra Keerthanaigal</mark> is a devotional work by Gopalakrishna Bharathi.<div class=\"pts\"><b>📚 Also know</b><ul><li>Folk ballads (kathai padalgal) kept the memory of Tamil freedom fighters alive.</li><li>Veerapandiya Kattabomman was hanged at Kayathar in 1799.</li></ul></div>"
+     "explanation": "The first three are folk songs on the heroes who fought the British (Kattabomman, Khan Sahib — Marudhanayagam). <mark class=\"key\">Nandanar Charithra Keerthanaigal</mark> is a devotional work by Gopalakrishna Bharathi.<div class=\"pts\"><b>📚 Also know</b><ul><li>Folk ballads (kathai padalgal) kept the memory of Tamil freedom fighters alive.</li><li>Veerapandiya Kattabomman was hanged at Kayathar in 1799.</li></ul></div>",
+     "ta": {
+      "text": "பொருந்தாததைக் கண்டறிக:",
+      "options": [
+       "கட்டபொம்மன் கும்மிப்பாடல்",
+       "கான்சாகிபு சண்டை",
+       "கட்டபொம்மன் கூத்து",
+       "நந்தனார் சரித்திரக் கீர்த்தனைகள்"
+      ],
+      "explanation": "முதல் மூன்றும் ஆங்கிலேயரை எதிர்த்துப் போரிட்ட வீரர்களைப் (கட்டபொம்மன், கான்சாகிபு — மருதநாயகம்) பற்றிய நாட்டுப்புறப் பாடல்கள். <mark class=\"key\">நந்தனார் சரித்திரக் கீர்த்தனைகள்</mark> கோபாலகிருஷ்ண பாரதியின் பக்திப் படைப்பு.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நாட்டுப்புறக் கதைப் பாடல்கள் தமிழ் விடுதலை வீரர்களின் நினைவைப் போற்றின.</li><li>வீரபாண்டிய கட்டபொம்மன் 1799-இல் கயத்தாற்றில் தூக்கிலிடப்பட்டார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -247,7 +407,17 @@
       "Knowledge"
      ],
      "answer": 0,
-     "explanation": "Kural 151: just as the earth supports even those who dig it, we must bear with those who insult us — <mark class=\"key\">forbearance</mark> (Poraiyudaimai).<div class=\"pts\"><b>📚 Also know</b><ul><li>Next Kural: forgiving is good, but forgetting the wrong is even better.</li><li>Poraiyudaimai is the 16th adhikaram of Arathuppal.</li></ul></div>"
+     "explanation": "Kural 151: just as the earth supports even those who dig it, we must bear with those who insult us — <mark class=\"key\">forbearance</mark> (Poraiyudaimai).<div class=\"pts\"><b>📚 Also know</b><ul><li>Next Kural: forgiving is good, but forgetting the wrong is even better.</li><li>Poraiyudaimai is the 16th adhikaram of Arathuppal.</li></ul></div>",
+     "ta": {
+      "text": "'அகழ்வாரைத் தாங்கும் நிலம்போல…' — இந்த உவமை கற்பிப்பது",
+      "options": [
+       "பொறையுடைமை",
+       "ஒழுக்கமுடைமை",
+       "நட்பு",
+       "அறிவு"
+      ],
+      "explanation": "'அகழ்வாரைத் தாங்கும் நிலம்போலத் தம்மை இகழ்வார்ப் பொறுத்தல் தலை' — குறள் 151: தோண்டுபவரையும் நிலம் தாங்குவது போல, இகழ்வாரையும் பொறுத்துக்கொள்வதே சிறந்தது — <mark class=\"key\">பொறையுடைமை</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அடுத்த குறள்: பொறுத்தல் நன்று; அத்தீங்கை மறத்தல் அதனினும் நன்று.</li><li>பொறையுடைமை அறத்துப்பாலின் 16-ஆவது அதிகாரம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -260,7 +430,17 @@
       "Meera"
      ],
      "answer": 0,
-     "explanation": "<mark class=\"key\">Erode Tamilanban</mark> wrote 'Oru Vandi Senryu', the first Tamil senryu collection; he won the Sahitya Akademi Award for 'Vanakkam Valluva'.<div class=\"pts\"><b>📚 Also know</b><ul><li>Senryu, like haiku, is a three-line Japanese form, but it is about human life and humour rather than nature.</li><li>Abdul Rahman — 'Aalapanai' (Sahitya Akademi).</li></ul></div>"
+     "explanation": "<mark class=\"key\">Erode Tamilanban</mark> wrote 'Oru Vandi Senryu', the first Tamil senryu collection; he won the Sahitya Akademi Award for 'Vanakkam Valluva'.<div class=\"pts\"><b>📚 Also know</b><ul><li>Senryu, like haiku, is a three-line Japanese form, but it is about human life and humour rather than nature.</li><li>Abdul Rahman — 'Aalapanai' (Sahitya Akademi).</li></ul></div>",
+     "ta": {
+      "text": "தமிழின் முதல் சென்ரியு தொகுப்பான 'ஒரு வண்டி சென்ரியு'வை எழுதியவர் யார்?",
+      "options": [
+       "ஈரோடு தமிழன்பன்",
+       "அப்துல் ரகுமான்",
+       "அறிவுமதி",
+       "மீரா"
+      ],
+      "explanation": "<mark class=\"key\">ஈரோடு தமிழன்பன்</mark> தமிழின் முதல் சென்ரியு தொகுப்பான 'ஒரு வண்டி சென்ரியு'வை எழுதினார்; 'வணக்கம் வள்ளுவ' நூலுக்குச் சாகித்திய அகாதெமி விருது பெற்றார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சென்ரியு, ஹைக்கூ போலவே மூன்றடி ஜப்பானிய வடிவம்; ஆனால் இயற்கையைவிட மனித வாழ்க்கையையும் நகைச்சுவையையும் பேசுகிறது.</li><li>அப்துல் ரகுமான் — 'ஆலாபனை' (சாகித்திய அகாதெமி).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -273,7 +453,17 @@
       "Sivaganga Fort"
      ],
      "answer": 1,
-     "explanation": "The British called <mark class=\"key\">Gingee (Senji) Fort</mark> (Villupuram district) the 'Troy of the East'; Shivaji called it the most impregnable fort in India.<div class=\"pts\"><b>📚 Also know</b><ul><li>It stands on three hills — Rajagiri, Krishnagiri and Chandrayan Durg.</li><li>Raja Desingu ruled here in the 18th century · Tharangambadi (Danish) fort: Dansborg (1620).</li></ul></div>"
+     "explanation": "The British called <mark class=\"key\">Gingee (Senji) Fort</mark> (Villupuram district) the 'Troy of the East'; Shivaji called it the most impregnable fort in India.<div class=\"pts\"><b>📚 Also know</b><ul><li>It stands on three hills — Rajagiri, Krishnagiri and Chandrayan Durg.</li><li>Raja Desingu ruled here in the 18th century · Tharangambadi (Danish) fort: Dansborg (1620).</li></ul></div>",
+     "ta": {
+      "text": "'கிழக்கின் டிராய்' என அழைக்கப்படும் கோட்டை எது?",
+      "options": [
+       "வேலூர்க் கோட்டை",
+       "செஞ்சிக் கோட்டை",
+       "தரங்கம்பாடிக் கோட்டை",
+       "சிவகங்கைக் கோட்டை"
+      ],
+      "explanation": "ஆங்கிலேயர் <mark class=\"key\">செஞ்சிக் கோட்டையை</mark> (விழுப்புரம் மாவட்டம்) 'கிழக்கின் டிராய்' என்றனர்; சிவாஜி அதை இந்தியாவின் மிக அரணான கோட்டை என்றார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இது மூன்று மலைகளின் மீது அமைந்துள்ளது — ராஜகிரி, கிருஷ்ணகிரி, சந்திராயன் துர்க்கம்.</li><li>18-ஆம் நூற்றாண்டில் ராஜா தேசிங்கு இங்கு ஆண்டார் · தரங்கம்பாடி (டேனிஷ்) கோட்டை: டான்ஸ்போர்க் (1620).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -286,7 +476,17 @@
       "Thiruthondar Puranam"
      ],
      "answer": 1,
-     "explanation": "Pathinen Melkanakku = Ettuthokai (8) + Pathuppattu (10). <mark class=\"key\">Thirumurugatruppadai</mark> by Nakkeerar is the first of the Pathuppattu.<div class=\"pts\"><b>📚 Also know</b><ul><li>Thirukkural belongs to the Pathinen Keezhkanakku (18 minor works).</li><li>Thiruppavai — Andal · Thiruthondar Puranam (Periya Puranam) — Sekkizhar.</li></ul></div>"
+     "explanation": "Pathinen Melkanakku = Ettuthokai (8) + Pathuppattu (10). <mark class=\"key\">Thirumurugatruppadai</mark> by Nakkeerar is the first of the Pathuppattu.<div class=\"pts\"><b>📚 Also know</b><ul><li>Thirukkural belongs to the Pathinen Keezhkanakku (18 minor works).</li><li>Thiruppavai — Andal · Thiruthondar Puranam (Periya Puranam) — Sekkizhar.</li></ul></div>",
+     "ta": {
+      "text": "பின்வருவனவற்றுள் 'பதினெண் மேல்கணக்கு' நூல்களில் அடங்குவது எது?",
+      "options": [
+       "திருக்குறள்",
+       "திருமுருகாற்றுப்படை",
+       "திருப்பாவை",
+       "திருத்தொண்டர் புராணம்"
+      ],
+      "explanation": "பதினெண் மேல்கணக்கு = எட்டுத்தொகை (8) + பத்துப்பாட்டு (10). நக்கீரரின் <mark class=\"key\">திருமுருகாற்றுப்படை</mark> பத்துப்பாட்டின் முதல் நூல்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>திருக்குறள் பதினெண் கீழ்க்கணக்கு நூல்களில் அடங்கும்.</li><li>திருப்பாவை — ஆண்டாள் · திருத்தொண்டர் புராணம் (பெரியபுராணம்) — சேக்கிழார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -299,7 +499,17 @@
       "Siruvayal"
      ],
      "answer": 3,
-     "explanation": "The Marudhu brothers (Periya and Chinna Marudhu) of Sivaganga ruled from <mark class=\"key\">Siruvayal</mark>; Kalaiyarkoil was their stronghold.<div class=\"pts\"><b>📚 Also know</b><ul><li>Their Tiruchirappalli Proclamation (1801) called all Indians to unite against the British.</li><li>They were hanged at Tiruppathur (Sivaganga) on 24 October 1801.</li></ul></div>"
+     "explanation": "The Marudhu brothers (Periya and Chinna Marudhu) of Sivaganga ruled from <mark class=\"key\">Siruvayal</mark>; Kalaiyarkoil was their stronghold.<div class=\"pts\"><b>📚 Also know</b><ul><li>Their Tiruchirappalli Proclamation (1801) called all Indians to unite against the British.</li><li>They were hanged at Tiruppathur (Sivaganga) on 24 October 1801.</li></ul></div>",
+     "ta": {
+      "text": "மருது பாண்டியர் சகோதரர்களின் தலைமையிடம்",
+      "options": [
+       "அறந்தாங்கி",
+       "ஒக்கூர்",
+       "பரமக்குடி",
+       "சிறுவயல்"
+      ],
+      "explanation": "சிவகங்கையின் மருது சகோதரர்கள் (பெரிய மருது, சின்ன மருது) <mark class=\"key\">சிறுவயலிலிருந்து</mark> ஆண்டனர்; காளையார்கோயில் அவர்களது அரணாக இருந்தது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவர்களது திருச்சிராப்பள்ளிப் பிரகடனம் (1801) ஆங்கிலேயருக்கு எதிராக அனைத்து இந்தியர்களையும் ஒன்றுபட அழைத்தது.</li><li>அவர்கள் 24 அக்டோபர் 1801 அன்று திருப்பத்தூரில் (சிவகங்கை) தூக்கிலிடப்பட்டனர்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -312,7 +522,17 @@
       "William Hodson"
      ],
      "answer": 1,
-     "explanation": "Colonel <mark class=\"key\">Rollo Gillespie</mark> rushed from Arcot and crushed the mutiny within hours.<div class=\"pts\"><b>📚 Also know</b><ul><li>It broke out on 10 July 1806 against new dress rules (turban, no caste marks, trimmed beards).</li><li>Tipu Sultan's family was held in Vellore Fort; Governor William Bentinck was recalled afterwards.</li></ul></div>"
+     "explanation": "Colonel <mark class=\"key\">Rollo Gillespie</mark> rushed from Arcot and crushed the mutiny within hours.<div class=\"pts\"><b>📚 Also know</b><ul><li>It broke out on 10 July 1806 against new dress rules (turban, no caste marks, trimmed beards).</li><li>Tipu Sultan's family was held in Vellore Fort; Governor William Bentinck was recalled afterwards.</li></ul></div>",
+     "ta": {
+      "text": "வேலூர்க் கலகத்தை (1806) அடக்கிய படைத்தளபதி",
+      "options": [
+       "ஜார்ஜ் கார்மைக்கேல் ஸ்மித்",
+       "ரோலோ கில்லெஸ்பி",
+       "ஜான் நிக்கல்சன்",
+       "வில்லியம் ஹாட்சன்"
+      ],
+      "explanation": "கர்னல் <mark class=\"key\">ரோலோ கில்லெஸ்பி</mark> ஆற்காட்டிலிருந்து விரைந்து வந்து சில மணி நேரங்களில் கலகத்தை அடக்கினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>புதிய உடைக் கட்டுப்பாடுகளுக்கு (தலைப்பாகை, சாதிக்குறிகள் தடை, தாடியைக் குறைத்தல்) எதிராக 10 ஜூலை 1806 அன்று இது வெடித்தது.</li><li>திப்பு சுல்தானின் குடும்பம் வேலூர்க் கோட்டையில் வைக்கப்பட்டிருந்தது; பின்னர் ஆளுநர் வில்லியம் பெண்டிங் திரும்ப அழைக்கப்பட்டார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -325,7 +545,17 @@
       "(a)2 (b)3 (c)1 (d)4"
      ],
      "answer": 2,
-     "explanation": "Jayakanthan — Agnipravesam · Mouni — Azhiyaa Sudar · Pudhumaipithan — Saaba Vimochanam · Ku. Pa. Ra — Vidiyuma.<br>Answer: <mark class=\"key\">(a)2 (b)3 (c)4 (d)1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Jayakanthan won the Jnanpith Award (2002) · Pudhumaipithan's real name was C. Viruthachalam.</li><li>Mouni is called 'the writer's writer' (Pudhumaipithan called him the 'Thirumoolar of Tamil short story').</li></ul></div>"
+     "explanation": "Jayakanthan — Agnipravesam · Mouni — Azhiyaa Sudar · Pudhumaipithan — Saaba Vimochanam · Ku. Pa. Ra — Vidiyuma.<br>Answer: <mark class=\"key\">(a)2 (b)3 (c)4 (d)1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Jayakanthan won the Jnanpith Award (2002) · Pudhumaipithan's real name was C. Viruthachalam.</li><li>Mouni is called 'the writer's writer' (Pudhumaipithan called him the 'Thirumoolar of Tamil short story').</li></ul></div>",
+     "ta": {
+      "text": "ஆசிரியர்களை அவர்களது சிறுகதைகளுடன் பொருத்துக:<br>(a) ஜெயகாந்தன் (b) மௌனி (c) புதுமைப்பித்தன் (d) கு.ப. ராஜகோபாலன்<br>1. விடியுமா 2. அக்கினிப் பிரவேசம் 3. அழியாச் சுடர் 4. சாப விமோசனம்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஜெயகாந்தன் — அக்கினிப் பிரவேசம் · மௌனி — அழியாச் சுடர் · புதுமைப்பித்தன் — சாப விமோசனம் · கு.ப.ரா. — விடியுமா.<br>விடை: <mark class=\"key\">(a)2 (b)3 (c)4 (d)1</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஜெயகாந்தன் ஞானபீட விருது பெற்றார் (2002) · புதுமைப்பித்தனின் இயற்பெயர் சொ. விருத்தாசலம்.</li><li>மௌனி 'எழுத்தாளர்களின் எழுத்தாளர்' எனப்படுகிறார் (புதுமைப்பித்தன் அவரை 'தமிழ்ச் சிறுகதையின் திருமூலர்' என்றார்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -338,7 +568,17 @@
       "Thirunavukkarasar"
      ],
      "answer": 1,
-     "explanation": "Shiva asked <mark class=\"key\">Manikkavasagar</mark>, who had sung Thiruvempavai, to sing a kovai as well — so he wrote Thirukkovaiyar.<div class=\"pts\"><b>📚 Also know</b><ul><li>Manikkavasagar was a minister of the Pandya king at Madurai; he is linked with Thiruperunthurai (Avudaiyarkoil).</li><li>Sambandar, Appar and Sundarar wrote the Thevaram (Thirumurais 1–7).</li></ul></div>"
+     "explanation": "Shiva asked <mark class=\"key\">Manikkavasagar</mark>, who had sung Thiruvempavai, to sing a kovai as well — so he wrote Thirukkovaiyar.<div class=\"pts\"><b>📚 Also know</b><ul><li>Manikkavasagar was a minister of the Pandya king at Madurai; he is linked with Thiruperunthurai (Avudaiyarkoil).</li><li>Sambandar, Appar and Sundarar wrote the Thevaram (Thirumurais 1–7).</li></ul></div>",
+     "ta": {
+      "text": "'பாவை பாடிய வாயால் கோவை பாடுக' — சிவபெருமான் இதை யாரிடம் கூறினார்?",
+      "options": [
+       "சுந்தரர்",
+       "மாணிக்கவாசகர்",
+       "திருஞானசம்பந்தர்",
+       "திருநாவுக்கரசர்"
+      ],
+      "explanation": "திருவெம்பாவை பாடிய <mark class=\"key\">மாணிக்கவாசகரிடம்</mark> கோவையும் பாடுமாறு சிவன் கேட்டார்; எனவே அவர் திருக்கோவையார் இயற்றினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மாணிக்கவாசகர் மதுரையில் பாண்டிய மன்னனின் அமைச்சர்; திருப்பெருந்துறையுடன் (ஆவுடையார்கோயில்) தொடர்புடையவர்.</li><li>சம்பந்தர், அப்பர், சுந்தரர் தேவாரம் பாடினர் (திருமுறைகள் 1–7).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -351,7 +591,17 @@
       "Munuswamy"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">C. Rajagopalachari (Rajaji)</mark> was the only Indian Governor-General (1948–50), Governor of West Bengal (1947–48) and Premier of Madras (1937–39).<div class=\"pts\"><b>📚 Also know</b><ul><li>He was the first recipient of the Bharat Ratna (1954) along with S. Radhakrishnan and C.V. Raman.</li><li>He founded the Swatantra Party (1959) and wrote 'Chakravarthi Thirumagan' (Sahitya Akademi).</li></ul></div>"
+     "explanation": "<mark class=\"key\">C. Rajagopalachari (Rajaji)</mark> was the only Indian Governor-General (1948–50), Governor of West Bengal (1947–48) and Premier of Madras (1937–39).<div class=\"pts\"><b>📚 Also know</b><ul><li>He was the first recipient of the Bharat Ratna (1954) along with S. Radhakrishnan and C.V. Raman.</li><li>He founded the Swatantra Party (1959) and wrote 'Chakravarthi Thirumagan' (Sahitya Akademi).</li></ul></div>",
+     "ta": {
+      "text": "(i) இவர் முதல் இந்திய கவர்னர் ஜெனரல்.<br>(ii) இவர் மேற்கு வங்காள ஆளுநராகப் பணியாற்றினார்.<br>(iii) இவர் 1937-இல் சென்னை மாகாண முதலமைச்சரானார்.<br>இங்கு விவரிக்கப்படுபவர் யார்?",
+      "options": [
+       "காமராசர்",
+       "ராஜாஜி",
+       "நடேசன்",
+       "முனுசாமி"
+      ],
+      "explanation": "<mark class=\"key\">சி. ராஜகோபாலாச்சாரி (ராஜாஜி)</mark> ஒரே இந்திய கவர்னர் ஜெனரல் (1948–50), மேற்கு வங்காள ஆளுநர் (1947–48), சென்னை மாகாண முதலமைச்சர் (1937–39).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எஸ். ராதாகிருஷ்ணன், சி.வி. ராமனுடன் முதல் பாரத ரத்னா (1954) பெற்றவர்.</li><li>அவர் சுதந்திரா கட்சியை (1959) நிறுவினார்; 'சக்கரவர்த்தித் திருமகன்' (சாகித்திய அகாதெமி) எழுதினார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -364,7 +614,17 @@
       "It was started to win political independence"
      ],
      "answer": 1,
-     "explanation": "Periyar's Self-Respect Movement (1925) cared more about <mark class=\"key\">social freedom</mark> — equality, dignity, women's rights and rational thinking — than political power.<div class=\"pts\"><b>📚 Also know</b><ul><li>Its journal: 'Kudi Arasu' (1925) · first Self-Respect conference: Chengalpattu, 1929.</li><li>It promoted self-respect (Suyamariyathai) marriages without priests.</li></ul></div>"
+     "explanation": "Periyar's Self-Respect Movement (1925) cared more about <mark class=\"key\">social freedom</mark> — equality, dignity, women's rights and rational thinking — than political power.<div class=\"pts\"><b>📚 Also know</b><ul><li>Its journal: 'Kudi Arasu' (1925) · first Self-Respect conference: Chengalpattu, 1929.</li><li>It promoted self-respect (Suyamariyathai) marriages without priests.</li></ul></div>",
+     "ta": {
+      "text": "சுயமரியாதை இயக்கம் பற்றிய சரியான கூற்று எது?",
+      "options": [
+       "அது உயர்சாதி இந்துக்களுக்கு எதிரான சமூகப் போராட்டம்",
+       "அது சமூக விடுதலையில் அதிக ஆர்வம் காட்டியது",
+       "அது முக்கியமாக நிலவுடைமை வர்க்கத்தைக் கவர்ந்தது",
+       "அது அரசியல் விடுதலை பெறத் தொடங்கப்பட்டது"
+      ],
+      "explanation": "பெரியாரின் சுயமரியாதை இயக்கம் (1925) அரசியல் அதிகாரத்தைவிட <mark class=\"key\">சமூக விடுதலையில்</mark> — சமத்துவம், மாண்பு, பெண்ணுரிமை, பகுத்தறிவு — அதிக அக்கறை காட்டியது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அதன் இதழ்: 'குடி அரசு' (1925) · முதல் சுயமரியாதை மாநாடு: செங்கல்பட்டு, 1929.</li><li>அது புரோகிதர் இல்லாத சுயமரியாதைத் திருமணங்களை ஊக்குவித்தது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -377,7 +637,17 @@
       "Bank of Madras"
      ],
      "answer": 3,
-     "explanation": "The <mark class=\"key\">Bank of Madras</mark> (1843) was one of the three Presidency banks.<div class=\"pts\"><b>📚 Also know</b><ul><li>Bank of Bengal (1806), Bank of Bombay (1840) and Bank of Madras merged into the Imperial Bank of India (1921), which became the State Bank of India (1955).</li><li>Indian Bank was founded in Chennai in 1907 during the Swadeshi movement.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">Bank of Madras</mark> (1843) was one of the three Presidency banks.<div class=\"pts\"><b>📚 Also know</b><ul><li>Bank of Bengal (1806), Bank of Bombay (1840) and Bank of Madras merged into the Imperial Bank of India (1921), which became the State Bank of India (1955).</li><li>Indian Bank was founded in Chennai in 1907 during the Swadeshi movement.</li></ul></div>",
+     "ta": {
+      "text": "1843-இல் தமிழ்நாட்டில் ஆங்கிலேயரால் தொடங்கப்பட்ட முதல் நவீன வங்கி எது?",
+      "options": [
+       "செட்டிநாடு வங்கி",
+       "ஆர்புத்நாட் &amp; கோ",
+       "மதுரா வங்கி",
+       "சென்னை வங்கி (Bank of Madras)"
+      ],
+      "explanation": "<mark class=\"key\">சென்னை வங்கி (Bank of Madras)</mark> (1843) மூன்று மாகாண வங்கிகளில் ஒன்று.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வங்காள வங்கி (1806), பம்பாய் வங்கி (1840), சென்னை வங்கி ஆகியவை இம்பீரியல் வங்கியாக (1921) இணைந்தன; அது பாரத ஸ்டேட் வங்கி (1955) ஆனது.</li><li>சுதேசி இயக்கத்தின்போது 1907-இல் சென்னையில் இந்தியன் வங்கி தொடங்கப்பட்டது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -390,7 +660,17 @@
       "1, 2, 3 correct; 4 incorrect"
      ],
      "answer": 2,
-     "explanation": "At Odanilai (1802) Chinnamalai DEFEATED the British under Maxwell. <mark class=\"key\">1, 2, 4 correct; 3 incorrect</mark>. He was hanged at Sankagiri fort on 31 July 1805.<div class=\"pts\"><b>📚 Also know</b><ul><li>He fought for Tipu Sultan.</li><li>His memorial is at Odanilai (Erode).</li></ul></div>"
+     "explanation": "At Odanilai (1802) Chinnamalai DEFEATED the British under Maxwell. <mark class=\"key\">1, 2, 4 correct; 3 incorrect</mark>. He was hanged at Sankagiri fort on 31 July 1805.<div class=\"pts\"><b>📚 Also know</b><ul><li>He fought for Tipu Sultan.</li><li>His memorial is at Odanilai (Erode).</li></ul></div>",
+     "ta": {
+      "text": "தீரன் சின்னமலை பற்றிய கூற்றுகள்:<br>1. அவர் ஆங்கில–மைசூர்ப் போர்களில் பங்கேற்றார்.<br>2. அவர் கொங்கு மண்டல வீரர்களை ஆங்கிலேயருக்கு எதிராக அணிதிரட்டினார்.<br>3. 1802-இல் ஓடாநிலைப் போரில் மேக்ஸ்வெல்லால் தோற்கடிக்கப்பட்டார்.<br>4. அவர் சங்ககிரியில் ஆங்கிலேயரால் தூக்கிலிடப்பட்டார்.",
+      "options": [
+       "1 சரி; 2, 3, 4 தவறு",
+       "1, 2 சரி; 3, 4 தவறு",
+       "1, 2, 4 சரி; 3 தவறு",
+       "1, 2, 3 சரி; 4 தவறு"
+      ],
+      "explanation": "ஓடாநிலையில் (1802) சின்னமலை மேக்ஸ்வெல் தலைமையிலான ஆங்கிலேயரைத் தோற்கடித்தார். <mark class=\"key\">1, 2, 4 சரி; 3 தவறு</mark>. அவர் 31 ஜூலை 1805 அன்று சங்ககிரிக் கோட்டையில் தூக்கிலிடப்பட்டார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவர் திப்பு சுல்தானுக்காகப் போரிட்டார்.</li><li>அவரது நினைவிடம் ஓடாநிலையில் (ஈரோடு) உள்ளது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -403,7 +683,17 @@
       "Madras Dravidian Association"
      ],
      "answer": 2,
-     "explanation": "It was founded in 1916 as the <mark class=\"key\">South Indian Liberal Federation</mark>; it got the name 'Justice Party' from its English daily 'Justice'.<div class=\"pts\"><b>📚 Also know</b><ul><li>In 1944 (Salem conference) it became the Dravidar Kazhagam under Periyar.</li></ul></div>"
+     "explanation": "It was founded in 1916 as the <mark class=\"key\">South Indian Liberal Federation</mark>; it got the name 'Justice Party' from its English daily 'Justice'.<div class=\"pts\"><b>📚 Also know</b><ul><li>In 1944 (Salem conference) it became the Dravidar Kazhagam under Periyar.</li></ul></div>",
+     "ta": {
+      "text": "நீதிக்கட்சியின் தொடக்கக்கால (முறையான) பெயர்",
+      "options": [
+       "சென்னை மகாஜன சபை",
+       "சென்னை சுதேசி சங்கம்",
+       "தென்னிந்திய நலவுரிமைச் சங்கம்",
+       "சென்னை திராவிடர் சங்கம்"
+      ],
+      "explanation": "இது 1916-இல் <mark class=\"key\">தென்னிந்திய நலவுரிமைச் சங்கமாகத்</mark> (South Indian Liberal Federation) தொடங்கப்பட்டது; அதன் ஆங்கில நாளிதழான 'ஜஸ்டிஸ்' காரணமாக 'நீதிக்கட்சி' எனப் பெயர் பெற்றது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1944-இல் (சேலம் மாநாடு) பெரியார் தலைமையில் அது திராவிடர் கழகமானது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -416,7 +706,17 @@
       "(a)1 (b)2 (c)4 (d)3"
      ],
      "answer": 0,
-     "explanation": "Chempakaraman Pillai — Nanjilnadu (Thiruvananthapuram region) · Madasamy — Ottapidaram · Vanchinathan — Sengottai · Subramaniya Siva — Vathalagundu.<br>Answer: <mark class=\"key\">(a)3 (b)4 (c)1 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Chempakaraman coined the slogan 'Jai Hind'.</li></ul></div>"
+     "explanation": "Chempakaraman Pillai — Nanjilnadu (Thiruvananthapuram region) · Madasamy — Ottapidaram · Vanchinathan — Sengottai · Subramaniya Siva — Vathalagundu.<br>Answer: <mark class=\"key\">(a)3 (b)4 (c)1 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Chempakaraman coined the slogan 'Jai Hind'.</li></ul></div>",
+     "ta": {
+      "text": "விடுதலைப் போராட்ட வீரர்களை அவர்களது பிறந்த இடங்களுடன் பொருத்துக:<br>(a) செண்பகராமன் (b) மாடசாமி (c) வாஞ்சிநாதன் (d) சுப்பிரமணிய சிவா<br>1. செங்கோட்டை 2. வத்தலக்குண்டு 3. நாஞ்சில்நாடு 4. ஒட்டப்பிடாரம்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "செண்பகராமன் பிள்ளை — நாஞ்சில்நாடு (திருவனந்தபுரம் பகுதி) · மாடசாமி — ஒட்டப்பிடாரம் · வாஞ்சிநாதன் — செங்கோட்டை · சுப்பிரமணிய சிவா — வத்தலக்குண்டு.<br>விடை: <mark class=\"key\">(a)3 (b)4 (c)1 (d)2</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>'ஜெய் ஹிந்த்' முழக்கத்தை உருவாக்கியவர் செண்பகராமன்.</li></ul></div>"
+     }
     }
    ]
   }
