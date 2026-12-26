@@ -29,7 +29,17 @@
       "₹300"
      ],
      "answer": 0,
-     "explanation": "In 3 days A does 3/8 and B does 3/6 = 1/2 of the work. C does 1 − 3/8 − 1/2 = 1/8.<br>C's share = 1200 × 1/8 = <mark class=\"key\">₹150</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Shares are in the ratio of work done: A 450, B 600, C 150.</li></ul></div>"
+     "explanation": "In 3 days A does 3/8 and B does 3/6 = 1/2 of the work. C does 1 − 3/8 − 1/2 = 1/8.<br>C's share = 1200 × 1/8 = <mark class=\"key\">₹150</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Shares are in the ratio of work done: A 450, B 600, C 150.</li></ul></div>",
+     "ta": {
+      "text": "A, B ஆகியோர் ஒரு வேலையை ₹1,200-க்குச் செய்ய ஒப்புக்கொண்டனர். A தனியாக அதை 8 நாட்களிலும் B 6 நாட்களிலும் செய்வர். C-இன் உதவியுடன் அவர்கள் அதை 3 நாட்களில் முடித்தனர். C-இன் பங்கைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "3 நாட்களில் A வேலையின் 3/8-ஐயும், B 3/6 = 1/2-ஐயும் செய்வர். C செய்தது 1 − 3/8 − 1/2 = 1/8.<br>C-இன் பங்கு = 1200 × 1/8 = <mark class=\"key\">₹150</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பங்குகள் செய்த வேலையின் விகிதத்தில்: A 450, B 600, C 150.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "5 days"
      ],
      "answer": 0,
-     "explanation": "6 men = 8 women → 1 man = 4/3 women → 9 men = 12 women.<br>So 9 men + 12 women = 24 women. 8 women take 12 days → 24 women take 12 × 8/24 = <mark class=\"key\">4 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Men × days = constant work (M₁D₁ = M₂D₂).</li></ul></div>"
+     "explanation": "6 men = 8 women → 1 man = 4/3 women → 9 men = 12 women.<br>So 9 men + 12 women = 24 women. 8 women take 12 days → 24 women take 12 × 8/24 = <mark class=\"key\">4 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Men × days = constant work (M₁D₁ = M₂D₂).</li></ul></div>",
+     "ta": {
+      "text": "6 ஆண்கள் அல்லது 8 பெண்கள் ஒரு வேலையை 12 நாட்களில் முடிப்பர். 9 ஆண்களும் 12 பெண்களும் சேர்ந்து அதை எத்தனை நாட்களில் முடிப்பர்?",
+      "options": [
+       "4 நாட்கள்",
+       "3 நாட்கள்",
+       "6 நாட்கள்",
+       "5 நாட்கள்"
+      ],
+      "explanation": "6 ஆண்கள் = 8 பெண்கள் → 1 ஆண் = 4/3 பெண்கள் → 9 ஆண்கள் = 12 பெண்கள்.<br>எனவே 9 ஆண்கள் + 12 பெண்கள் = 24 பெண்கள். 8 பெண்கள் 12 நாட்கள் எடுத்தால் → 24 பெண்கள் 12 × 8/24 = <mark class=\"key\">4 நாட்கள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஆட்கள் × நாட்கள் = மாறாத வேலை (M₁D₁ = M₂D₂).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "50 cm²"
      ],
      "answer": 0,
-     "explanation": "Sides a and 2a: a² + 4a² = 100 → a² = 20.<br>Area = ½ × a × 2a = a² = <mark class=\"key\">20 cm²</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Pythagoras: (hypotenuse)² = sum of squares of the other two sides.</li></ul></div>"
+     "explanation": "Sides a and 2a: a² + 4a² = 100 → a² = 20.<br>Area = ½ × a × 2a = a² = <mark class=\"key\">20 cm²</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Pythagoras: (hypotenuse)² = sum of squares of the other two sides.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு செங்கோண முக்கோணத்தின் ஒரு பக்கம் மற்றொரு பக்கத்தின் இருமடங்கு; கர்ணம் 10 செ.மீ. அம்முக்கோணத்தின் பரப்பளவு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "பக்கங்கள் a, 2a: a² + 4a² = 100 → a² = 20.<br>பரப்பளவு = ½ × a × 2a = a² = <mark class=\"key\">20 cm²</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பிதாகரஸ்: (கர்ணம்)² = மற்ற இரு பக்கங்களின் வர்க்கங்களின் கூடுதல்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "₹2,500"
      ],
      "answer": 3,
-     "explanation": "CI − SI (2 years) = P(r/100)<sup>2</sup> → P × (2/100)<sup>2</sup> = 1 → P × 4/10000 = 1 → P = <mark class=\"key\">₹2,500</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For 3 years: CI − SI = P(r/100)<sup>2</sup>(3 + r/100).</li></ul></div>"
+     "explanation": "CI − SI (2 years) = P(r/100)<sup>2</sup> → P × (2/100)<sup>2</sup> = 1 → P × 4/10000 = 1 → P = <mark class=\"key\">₹2,500</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For 3 years: CI − SI = P(r/100)<sup>2</sup>(3 + r/100).</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு 2% வட்டி வீதத்தில் 2 ஆண்டுகளுக்கு ஒரு தொகையின் கூட்டுவட்டிக்கும் தனிவட்டிக்கும் உள்ள வித்தியாசம் ₹1. அத்தொகை",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "கூட்டுவட்டி − தனிவட்டி (2 ஆண்டுகள்) = P(r/100)<sup>2</sup> → P × (2/100)<sup>2</sup> = 1 → P × 4/10000 = 1 → P = <mark class=\"key\">₹2,500</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>3 ஆண்டுகளுக்கு: கூட்டுவட்டி − தனிவட்டி = P(r/100)<sup>2</sup>(3 + r/100).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "₹3.80"
      ],
      "answer": 2,
-     "explanation": "Half-yearly: 5% for 2 half-years → CI = 1500 × (1.05² − 1) = 1500 × 0.1025 = ₹153.75. SI = ₹150.<br>Difference = <mark class=\"key\">₹3.75</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Shortcut: P × (r/2 ÷ 100)<sup>2</sup> = 1500 × 0.0025 = 3.75.</li></ul></div>"
+     "explanation": "Half-yearly: 5% for 2 half-years → CI = 1500 × (1.05² − 1) = 1500 × 0.1025 = ₹153.75. SI = ₹150.<br>Difference = <mark class=\"key\">₹3.75</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Shortcut: P × (r/2 ÷ 100)<sup>2</sup> = 1500 × 0.0025 = 3.75.</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு 10% வட்டி வீதத்தில் ₹1,500-க்கு ஓராண்டுக்கான கூட்டுவட்டிக்கும் (அரையாண்டுக்கு ஒருமுறை கணக்கிடப்படுவது) தனிவட்டிக்கும் உள்ள வித்தியாசம்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அரையாண்டு: 2 அரையாண்டுகளுக்கு 5% → கூட்டுவட்டி = 1500 × (1.05² − 1) = 1500 × 0.1025 = ₹153.75. தனிவட்டி = ₹150.<br>வித்தியாசம் = <mark class=\"key\">₹3.75</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சுருக்கு வழி: P × (r/2 ÷ 100)<sup>2</sup> = 1500 × 0.0025 = 3.75.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "12 : 19"
      ],
      "answer": 3,
-     "explanation": "Put x = 2, y = 3: (6 + 6) : (4 + 15) = <mark class=\"key\">12 : 19</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Substituting the ratio terms directly is the fastest way.</li></ul></div>"
+     "explanation": "Put x = 2, y = 3: (6 + 6) : (4 + 15) = <mark class=\"key\">12 : 19</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Substituting the ratio terms directly is the fastest way.</li></ul></div>",
+     "ta": {
+      "text": "x : y = 2 : 3 எனில், (3x + 2y) : (2x + 5y)-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "x = 2, y = 3 எனப் பிரதியிட: (6 + 6) : (4 + 15) = <mark class=\"key\">12 : 19</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>விகித உறுப்புகளை நேரடியாகப் பிரதியிடுவதே மிக விரைவான வழி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "150"
      ],
      "answer": 0,
-     "explanation": "Numbers = 2k, 3k, 5k → LCM = 30k = 900 → k = 30. HCF = k = <mark class=\"key\">30</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>When ratio terms are co-prime, the HCF of the numbers is the common multiplier k.</li></ul></div>"
+     "explanation": "Numbers = 2k, 3k, 5k → LCM = 30k = 900 → k = 30. HCF = k = <mark class=\"key\">30</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>When ratio terms are co-prime, the HCF of the numbers is the common multiplier k.</li></ul></div>",
+     "ta": {
+      "text": "மூன்று எண்கள் 2 : 3 : 5 என்ற விகிதத்தில் உள்ளன; அவற்றின் மீ.சி.ம. 900. அவற்றின் மீ.பொ.கா.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "எண்கள் = 2k, 3k, 5k → மீ.சி.ம. = 30k = 900 → k = 30. மீ.பொ.கா. = k = <mark class=\"key\">30</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>விகித உறுப்புகள் சார்பகா எண்களாக இருந்தால், எண்களின் மீ.பொ.கா. பொதுப் பெருக்கி k ஆகும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "44%"
      ],
      "answer": 1,
-     "explanation": "Decrease = 40 on 90 → 40/90 × 100 = 400/9 = <mark class=\"key\">44 4/9 %</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Percentage change is always on the ORIGINAL value.</li></ul></div>"
+     "explanation": "Decrease = 40 on 90 → 40/90 × 100 = 400/9 = <mark class=\"key\">44 4/9 %</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Percentage change is always on the ORIGINAL value.</li></ul></div>",
+     "ta": {
+      "text": "ஆடித் தள்ளுபடி விற்பனையின்போது ஒரு சட்டையின் விலை ₹90-இலிருந்து ₹50-ஆகக் குறைகிறது. விலைக் குறைவின் சதவீதம் என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "குறைவு = 90-இல் 40 → 40/90 × 100 = 400/9 = <mark class=\"key\">44 4/9 %</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சதவீத மாற்றம் எப்போதும் தொடக்க மதிப்பின் மீதே கணக்கிடப்படும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "5%"
      ],
      "answer": 1,
-     "explanation": "3.5/25 × 100 = 3.5 × 4 = <mark class=\"key\">14%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Dividing by 25 = multiplying by 4 and dividing by 100.</li></ul></div>"
+     "explanation": "3.5/25 × 100 = 3.5 × 4 = <mark class=\"key\">14%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Dividing by 25 = multiplying by 4 and dividing by 100.</li></ul></div>",
+     "ta": {
+      "text": "25 கி.கி.-இல் 3.5 கி.கி. என்பது எத்தனை சதவீதம்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "3.5/25 × 100 = 3.5 × 4 = <mark class=\"key\">14%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>25-ஆல் வகுத்தல் = 4-ஆல் பெருக்கி 100-ஆல் வகுத்தல்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "−6"
      ],
      "answer": 1,
-     "explanation": "In a GP the middle term squared = product of its neighbours: (x + 12)<sup>2</sup> = (x + 6)(x + 15).<br>x² + 24x + 144 = x² + 21x + 90 → 3x = −54 → x = <mark class=\"key\">−18</mark><br>Check: −12, −6, −3 → ratio ½ ✓<div class=\"pts\"><b>📚 Also know</b><ul><li>In an AP: 2b = a + c · in a GP: b² = ac.</li></ul></div>"
+     "explanation": "In a GP the middle term squared = product of its neighbours: (x + 12)<sup>2</sup> = (x + 6)(x + 15).<br>x² + 24x + 144 = x² + 21x + 90 → 3x = −54 → x = <mark class=\"key\">−18</mark><br>Check: −12, −6, −3 → ratio ½ ✓<div class=\"pts\"><b>📚 Also know</b><ul><li>In an AP: 2b = a + c · in a GP: b² = ac.</li></ul></div>",
+     "ta": {
+      "text": "x + 6, x + 12, x + 15 ஆகியவை ஒரு பெருக்குத் தொடர்வரிசையின் அடுத்தடுத்த உறுப்புகளாக இருக்க x-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "பெருக்குத் தொடரில் நடு உறுப்பின் வர்க்கம் = அதன் இருபுற உறுப்புகளின் பெருக்கற்பலன்: (x + 12)<sup>2</sup> = (x + 6)(x + 15).<br>x² + 24x + 144 = x² + 21x + 90 → 3x = −54 → x = <mark class=\"key\">−18</mark><br>சரிபார்ப்பு: −12, −6, −3 → பொது விகிதம் ½ ✓<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கூட்டுத் தொடரில்: 2b = a + c · பெருக்குத் தொடரில்: b² = ac.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -159,7 +259,17 @@
       "15th"
      ],
      "answer": 3,
-     "explanation": "a = 16, d = −5. tₙ = a + (n − 1)d → −54 = 16 − 5(n − 1) → n − 1 = 14 → n = <mark class=\"key\">15</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>nth term of an AP: a + (n − 1)d · sum: n/2 [2a + (n − 1)d].</li></ul></div>"
+     "explanation": "a = 16, d = −5. tₙ = a + (n − 1)d → −54 = 16 − 5(n − 1) → n − 1 = 14 → n = <mark class=\"key\">15</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>nth term of an AP: a + (n − 1)d · sum: n/2 [2a + (n − 1)d].</li></ul></div>",
+     "ta": {
+      "text": "16, 11, 6, 1, … என்ற தொடரின் எத்தனையாவது உறுப்பு −54?",
+      "options": [
+       "16-ஆவது",
+       "19-ஆவது",
+       "14-ஆவது",
+       "15-ஆவது"
+      ],
+      "explanation": "a = 16, d = −5. tₙ = a + (n − 1)d → −54 = 16 − 5(n − 1) → n − 1 = 14 → n = <mark class=\"key\">15</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கூட்டுத் தொடரின் n-ஆவது உறுப்பு: a + (n − 1)d · கூடுதல்: n/2 [2a + (n − 1)d].</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -172,7 +282,17 @@
       "70"
      ],
      "answer": 0,
-     "explanation": "Let the sons' total age be S, so Raman = 3S. After 5 years each son is 5 years older, so the sons' total grows by 10.<br>3S + 5 = 2(S + 10) → S = 15 → Raman = <mark class=\"key\">45</mark><br><span class=\"tip\">💡 Tip: With two children, the sum of their ages increases by 2 every year.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Check options quickly: 45 → sons 15; after 5 years 50 = 2 × 25 ✓</li></ul></div>"
+     "explanation": "Let the sons' total age be S, so Raman = 3S. After 5 years each son is 5 years older, so the sons' total grows by 10.<br>3S + 5 = 2(S + 10) → S = 15 → Raman = <mark class=\"key\">45</mark><br><span class=\"tip\">💡 Tip: With two children, the sum of their ages increases by 2 every year.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Check options quickly: 45 → sons 15; after 5 years 50 = 2 × 25 ✓</li></ul></div>",
+     "ta": {
+      "text": "ராமனின் வயது அவரது இரு மகன்களின் வயதுகளின் கூடுதலைப் போல் மூன்று மடங்கு. 5 ஆண்டுகளுக்குப் பின் அவரது வயது அவர்களின் வயதுக் கூடுதலின் இருமடங்காக இருக்கும். ராமனின் தற்போதைய வயது என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மகன்களின் மொத்த வயது S என்க; எனவே ராமன் = 3S. 5 ஆண்டுகளுக்குப் பின் ஒவ்வொரு மகனும் 5 வயது கூடுவதால், மகன்களின் மொத்த வயது 10 கூடும்.<br>3S + 5 = 2(S + 10) → S = 15 → ராமன் = <mark class=\"key\">45</mark><br><span class=\"tip\">💡 குறிப்பு: இரு குழந்தைகளின் வயதுக் கூடுதல் ஒவ்வோர் ஆண்டும் 2 கூடும்.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>விடைகளை விரைவாகச் சரிபார்க்க: 45 → மகன்கள் 15; 5 ஆண்டுகளுக்குப் பின் 50 = 2 × 25 ✓</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -185,7 +305,17 @@
       "₹22,752"
      ],
      "answer": 0,
-     "explanation": "Value = 30,000 × (0.95)<sup>3</sup> = 30,000 × 0.857375 = 25,721.25 ≈ <mark class=\"key\">₹25,721</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Depreciation: A = P(1 − r/100)<sup>n</sup> · growth: A = P(1 + r/100)<sup>n</sup>.</li></ul></div>"
+     "explanation": "Value = 30,000 × (0.95)<sup>3</sup> = 30,000 × 0.857375 = 25,721.25 ≈ <mark class=\"key\">₹25,721</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Depreciation: A = P(1 − r/100)<sup>n</sup> · growth: A = P(1 + r/100)<sup>n</sup>.</li></ul></div>",
+     "ta": {
+      "text": "ஓர் இயந்திரத்தின் மதிப்பு ஒவ்வோர் ஆண்டும் 5% தேய்மானம் அடைகிறது. ஒருவர் அதை ₹30,000-க்கு வாங்குகிறார். மூன்று ஆண்டுகளுக்குப் பின் அதன் மதிப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மதிப்பு = 30,000 × (0.95)<sup>3</sup> = 30,000 × 0.857375 = 25,721.25 ≈ <mark class=\"key\">₹25,721</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தேய்மானம்: A = P(1 − r/100)<sup>n</sup> · வளர்ச்சி: A = P(1 + r/100)<sup>n</sup>.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -198,7 +328,17 @@
       "68 days"
      ],
      "answer": 1,
-     "explanation": "Food = 144 × 28 duck-days. Ducks left = 144 − 32 = 112.<br>Days = 144 × 28 / 112 = <mark class=\"key\">36 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Fewer eaters → food lasts longer (inverse proportion).</li></ul></div>"
+     "explanation": "Food = 144 × 28 duck-days. Ducks left = 144 − 32 = 112.<br>Days = 144 × 28 / 112 = <mark class=\"key\">36 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Fewer eaters → food lasts longer (inverse proportion).</li></ul></div>",
+     "ta": {
+      "text": "ஒரு விவசாயியிடம் 144 வாத்துகளுக்கு 28 நாட்களுக்குப் போதுமான உணவு உள்ளது. அவர் 32 வாத்துகளை விற்றால், உணவு எத்தனை நாட்களுக்கு வரும்?",
+      "options": [
+       "84 நாட்கள்",
+       "36 நாட்கள்",
+       "72 நாட்கள்",
+       "68 நாட்கள்"
+      ],
+      "explanation": "உணவு = 144 × 28 வாத்து-நாட்கள். மீதமுள்ள வாத்துகள் = 144 − 32 = 112.<br>நாட்கள் = 144 × 28 / 112 = <mark class=\"key\">36 நாட்கள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>உண்பவர்கள் குறைந்தால் உணவு அதிக நாட்கள் வரும் (எதிர் விகிதம்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -211,7 +351,17 @@
       "31"
      ],
      "answer": 2,
-     "explanation": "513 = 3³ × 19 and 1134 = 2 × 3⁴ × 7. Common factor = 3³ = <mark class=\"key\">27</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Euclid's method: 1134 = 2 × 513 + 108; 513 = 4 × 108 + 81; 108 = 1 × 81 + 27; 81 = 3 × 27 → HCF 27.</li></ul></div>"
+     "explanation": "513 = 3³ × 19 and 1134 = 2 × 3⁴ × 7. Common factor = 3³ = <mark class=\"key\">27</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Euclid's method: 1134 = 2 × 513 + 108; 513 = 4 × 108 + 81; 108 = 1 × 81 + 27; 81 = 3 × 27 → HCF 27.</li></ul></div>",
+     "ta": {
+      "text": "513, 1134 ஆகியவற்றின் மீ.பொ.கா.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "513 = 3³ × 19, 1134 = 2 × 3⁴ × 7. பொதுக் காரணி = 3³ = <mark class=\"key\">27</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>யூக்ளிட் முறை: 1134 = 2 × 513 + 108; 513 = 4 × 108 + 81; 108 = 1 × 81 + 27; 81 = 3 × 27 → மீ.பொ.கா. 27.</li></ul></div>"
+     }
     }
    ]
   },
@@ -229,7 +379,17 @@
       "Spain"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">France</mark> became the first European country to accept UPI (agreement in 2023; first used at the Eiffel Tower in 2024).<div class=\"pts\"><b>📚 Also know</b><ul><li>UPI was launched in 2016 by the National Payments Corporation of India (NPCI).</li><li>UPI is also used in Singapore, UAE, Bhutan, Nepal, Sri Lanka and Mauritius.</li></ul></div>"
+     "explanation": "<mark class=\"key\">France</mark> became the first European country to accept UPI (agreement in 2023; first used at the Eiffel Tower in 2024).<div class=\"pts\"><b>📚 Also know</b><ul><li>UPI was launched in 2016 by the National Payments Corporation of India (NPCI).</li><li>UPI is also used in Singapore, UAE, Bhutan, Nepal, Sri Lanka and Mauritius.</li></ul></div>",
+     "ta": {
+      "text": "இந்தியாவின் ஒருங்கிணைந்த பணப் பரிவர்த்தனை இடைமுகத்தை (UPI) ஏற்றுக்கொண்ட முதல் ஐரோப்பிய நாடு எது?",
+      "options": [
+       "ஜெர்மனி",
+       "இத்தாலி",
+       "பிரான்ஸ்",
+       "ஸ்பெயின்"
+      ],
+      "explanation": "UPI-ஐ ஏற்ற முதல் ஐரோப்பிய நாடு <mark class=\"key\">பிரான்ஸ்</mark> (2023-இல் ஒப்பந்தம்; 2024-இல் ஈபிள் கோபுரத்தில் முதல் பயன்பாடு).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>UPI 2016-இல் இந்தியத் தேசியப் பணப் பரிவர்த்தனைக் கழகத்தால் (NPCI) தொடங்கப்பட்டது.</li><li>சிங்கப்பூர், ஐக்கிய அரபு அமீரகம், பூடான், நேபாளம், இலங்கை, மொரிஷியஸ் ஆகிய நாடுகளிலும் UPI பயன்படுத்தப்படுகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -242,7 +402,17 @@
       "New Delhi"
      ],
      "answer": 3,
-     "explanation": "India hosted the GPAI summit in <mark class=\"key\">New Delhi</mark> in December 2023, as lead chair of GPAI.<div class=\"pts\"><b>📚 Also know</b><ul><li>India launched the IndiaAI Mission in 2024.</li><li>Tamil Nadu released a State AI policy and set up AI-based e-governance services through TNeGA.</li></ul></div>"
+     "explanation": "India hosted the GPAI summit in <mark class=\"key\">New Delhi</mark> in December 2023, as lead chair of GPAI.<div class=\"pts\"><b>📚 Also know</b><ul><li>India launched the IndiaAI Mission in 2024.</li><li>Tamil Nadu released a State AI policy and set up AI-based e-governance services through TNeGA.</li></ul></div>",
+     "ta": {
+      "text": "டிசம்பர் 2023-இல் நடைபெற்ற செயற்கை நுண்ணறிவுக்கான உலகளாவிய கூட்டாண்மை (GPAI) உச்சிமாநாடு எங்கு நடைபெற்றது?",
+      "options": [
+       "ஹைதராபாத்",
+       "பெங்களூரு",
+       "சென்னை",
+       "புது டெல்லி"
+      ],
+      "explanation": "GPAI-இன் முன்னணித் தலைமை நாடு என்ற முறையில் இந்தியா டிசம்பர் 2023-இல் <mark class=\"key\">புது டெல்லியில்</mark> GPAI உச்சிமாநாட்டை நடத்தியது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இந்தியா 2024-இல் IndiaAI இயக்கத்தைத் தொடங்கியது.</li><li>தமிழ்நாடு மாநில AI கொள்கையை வெளியிட்டு, TNeGA மூலம் AI அடிப்படையிலான மின்னாளுமைச் சேவைகளை அமைத்தது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -255,7 +425,17 @@
       "(i), (ii), (iii) and (iv)"
      ],
      "answer": 3,
-     "explanation": "All four expansions are right — <mark class=\"key\">(i), (ii), (iii) and (iv)</mark>. TNSWAN, TNSDC and DRC are parts of Tamil Nadu's e-governance network.<div class=\"pts\"><b>📚 Also know</b><ul><li>ELCOT and the Tamil Nadu e-Governance Agency (TNeGA) run these.</li><li>SEZ Act: 2005.</li></ul></div>"
+     "explanation": "All four expansions are right — <mark class=\"key\">(i), (ii), (iii) and (iv)</mark>. TNSWAN, TNSDC and DRC are parts of Tamil Nadu's e-governance network.<div class=\"pts\"><b>📚 Also know</b><ul><li>ELCOT and the Tamil Nadu e-Governance Agency (TNeGA) run these.</li><li>SEZ Act: 2005.</li></ul></div>",
+     "ta": {
+      "text": "சரியாகப் பொருத்தப்பட்டவை எவை?<br>(i) SEZ — சிறப்புப் பொருளாதார மண்டலம்<br>(ii) TNSWAN — தமிழ்நாடு மாநில அளவிலான பரப்பு வலையமைப்பு<br>(iii) TNSDC — தமிழ்நாடு மாநிலத் தரவு மையம்<br>(iv) DRC — பேரிடர் மீட்பு மையம்",
+      "options": [
+       "(i) மற்றும் (ii) மட்டும்",
+       "(ii) மற்றும் (iii) மட்டும்",
+       "(i), (ii) மற்றும் (iii) மட்டும்",
+       "(i), (ii), (iii) மற்றும் (iv)"
+      ],
+      "explanation": "நான்கு விரிவாக்கங்களும் சரி — <mark class=\"key\">(i), (ii), (iii) மற்றும் (iv)</mark>. TNSWAN, TNSDC, DRC ஆகியவை தமிழ்நாட்டின் மின்னாளுமை வலையமைப்பின் பகுதிகள்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எல்காட், தமிழ்நாடு மின்னாளுமை முகமை (TNeGA) இவற்றை நடத்துகின்றன.</li><li>சிறப்புப் பொருளாதார மண்டலச் சட்டம்: 2005.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -268,7 +448,17 @@
       "1992"
      ],
      "answer": 3,
-     "explanation": "It began in <mark class=\"key\">1992</mark>: a fixed deposit for families with one or two girl children (with family planning), paid when the girl turns 18.<div class=\"pts\"><b>📚 Also know</b><ul><li>Aim: stop female infanticide and promote girls' education.</li><li>Cradle Baby Scheme also began in 1992 (Salem).</li></ul></div>"
+     "explanation": "It began in <mark class=\"key\">1992</mark>: a fixed deposit for families with one or two girl children (with family planning), paid when the girl turns 18.<div class=\"pts\"><b>📚 Also know</b><ul><li>Aim: stop female infanticide and promote girls' education.</li><li>Cradle Baby Scheme also began in 1992 (Salem).</li></ul></div>",
+     "ta": {
+      "text": "முதலமைச்சரின் பெண் குழந்தைப் பாதுகாப்புத் திட்டம் எந்த ஆண்டு தொடங்கப்பட்டது?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இது <mark class=\"key\">1992</mark>-இல் தொடங்கியது: ஒன்று அல்லது இரண்டு பெண் குழந்தைகளுள்ள (குடும்பக் கட்டுப்பாடு செய்த) குடும்பங்களுக்கு நிலை வைப்புத்தொகை; பெண்ணுக்கு 18 வயதானதும் வழங்கப்படும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நோக்கம்: பெண் சிசுக்கொலையைத் தடுத்து, பெண் கல்வியை ஊக்குவித்தல்.</li><li>தொட்டில் குழந்தைத் திட்டமும் 1992-இல் தொடங்கியது (சேலம்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -281,7 +471,17 @@
       "(a)3 (b)4 (c)1 (d)2"
      ],
      "answer": 3,
-     "explanation": "Trade Unions Act — 1926 · TN Old Age Pension — 1962 (one of the first in India) · Children Act — 1960 · TN State Policy for Senior Citizens — 2006.<br>Answer: <mark class=\"key\">(a)3 (b)4 (c)1 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Juvenile Justice Act later replaced the Children Act (2000, 2015).</li></ul></div>"
+     "explanation": "Trade Unions Act — 1926 · TN Old Age Pension — 1962 (one of the first in India) · Children Act — 1960 · TN State Policy for Senior Citizens — 2006.<br>Answer: <mark class=\"key\">(a)3 (b)4 (c)1 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Juvenile Justice Act later replaced the Children Act (2000, 2015).</li></ul></div>",
+     "ta": {
+      "text": "சட்டங்கள்/திட்டங்களை அவற்றின் ஆண்டுகளுடன் பொருத்துக:<br>(a) இந்தியத் தொழிற்சங்கச் சட்டம் (b) தமிழ்நாடு முதியோர் ஓய்வூதியத் திட்டம் (c) குழந்தைகள் சட்டம் (இந்திய அரசு) (d) முதியோருக்கான மாநிலக் கொள்கை<br>1. 1960 2. 2006 3. 1926 4. 1962",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "தொழிற்சங்கச் சட்டம் — 1926 · தமிழ்நாடு முதியோர் ஓய்வூதியம் — 1962 (இந்தியாவில் முதன்மையானவற்றில் ஒன்று) · குழந்தைகள் சட்டம் — 1960 · தமிழ்நாடு மூத்த குடிமக்களுக்கான மாநிலக் கொள்கை — 2006.<br>விடை: <mark class=\"key\">(a)3 (b)4 (c)1 (d)2</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பின்னர் இளஞ்சிறார் நீதிச் சட்டம் குழந்தைகள் சட்டத்திற்குப் பதிலாக வந்தது (2000, 2015).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -294,7 +494,17 @@
       "1 to 10"
      ],
      "answer": 0,
-     "explanation": "The scheme covers students of <mark class=\"key\">classes 1 to 5</mark>; it began on 15 September 2022 (Madurai) and was extended statewide on 25 August 2023 at Thirukkuvalai.<div class=\"pts\"><b>📚 Also know</b><ul><li>It was later extended to government-aided schools (2024).</li><li>Mid-day meal in TN: Kamarajar (1956) → Nutritious Noon Meal: MGR (1982).</li></ul></div>"
+     "explanation": "The scheme covers students of <mark class=\"key\">classes 1 to 5</mark>; it began on 15 September 2022 (Madurai) and was extended statewide on 25 August 2023 at Thirukkuvalai.<div class=\"pts\"><b>📚 Also know</b><ul><li>It was later extended to government-aided schools (2024).</li><li>Mid-day meal in TN: Kamarajar (1956) → Nutritious Noon Meal: MGR (1982).</li></ul></div>",
+     "ta": {
+      "text": "25 ஆகஸ்ட் 2023 அன்று தமிழ்நாடு அரசு முதலமைச்சரின் காலை உணவுத் திட்டத்தை எந்த வகுப்புகளின் அனைத்து அரசுப் பள்ளி மாணவர்களுக்கும் விரிவுபடுத்தியது?",
+      "options": [
+       "1 முதல் 5",
+       "1 முதல் 6",
+       "1 முதல் 8",
+       "1 முதல் 10"
+      ],
+      "explanation": "இத்திட்டம் <mark class=\"key\">1 முதல் 5 வகுப்பு</mark> மாணவர்களுக்கானது; 15 செப்டம்பர் 2022 அன்று (மதுரை) தொடங்கி, 25 ஆகஸ்ட் 2023 அன்று திருக்குவளையில் மாநிலம் முழுவதும் விரிவுபடுத்தப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பின்னர் அரசு உதவி பெறும் பள்ளிகளுக்கும் விரிவுபடுத்தப்பட்டது (2024).</li><li>தமிழ்நாட்டில் மதிய உணவு: காமராஜர் (1956) → சத்துணவுத் திட்டம்: எம்.ஜி.ஆர். (1982).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -307,7 +517,17 @@
       "Social support"
      ],
      "answer": 0,
-     "explanation": "HDI uses three dimensions: health (<mark class=\"key\">life expectancy at birth</mark>), education (years of schooling) and standard of living (GNI per capita).<div class=\"pts\"><b>📚 Also know</b><ul><li>HDI is published by UNDP; designed by Mahbub ul Haq with Amartya Sen (1990).</li><li>Optimism and social support are used in the World Happiness Report.</li></ul></div>"
+     "explanation": "HDI uses three dimensions: health (<mark class=\"key\">life expectancy at birth</mark>), education (years of schooling) and standard of living (GNI per capita).<div class=\"pts\"><b>📚 Also know</b><ul><li>HDI is published by UNDP; designed by Mahbub ul Haq with Amartya Sen (1990).</li><li>Optimism and social support are used in the World Happiness Report.</li></ul></div>",
+     "ta": {
+      "text": "பின்வருவனவற்றுள் மனித மேம்பாட்டுக் குறியீட்டின் (HDI) அளவுகோல் எது?",
+      "options": [
+       "பிறப்பின்போது எதிர்பார்க்கப்படும் ஆயுட்காலம்",
+       "செல்வம்",
+       "நம்பிக்கை",
+       "சமூக ஆதரவு"
+      ],
+      "explanation": "HDI மூன்று பரிமாணங்களைப் பயன்படுத்துகிறது: சுகாதாரம் (<mark class=\"key\">பிறப்பின்போது எதிர்பார்க்கப்படும் ஆயுட்காலம்</mark>), கல்வி (பள்ளி ஆண்டுகள்), வாழ்க்கைத் தரம் (தலா GNI).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>HDI-ஐ UNDP வெளியிடுகிறது; மஹ்பூப்-உல்-ஹக், அமர்த்தியா சென் உடன் வடிவமைத்தார் (1990).</li><li>நம்பிக்கை, சமூக ஆதரவு ஆகியவை உலக மகிழ்ச்சி அறிக்கையில் பயன்படுத்தப்படுகின்றன.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -320,7 +540,17 @@
       "(a)1 (b)2 (c)3 (d)4"
      ],
      "answer": 3,
-     "explanation": "Marginal holdings (below 1 ha) dominate — <mark class=\"key\">(a)1 (b)2 (c)3 (d)4</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Marginal &lt; 1 ha · small 1–2 ha · semi-medium 2–4 · medium 4–10 · large &gt; 10 ha.</li><li>Average holding size in TN is below 1 hectare.</li></ul></div>"
+     "explanation": "Marginal holdings (below 1 ha) dominate — <mark class=\"key\">(a)1 (b)2 (c)3 (d)4</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Marginal &lt; 1 ha · small 1–2 ha · semi-medium 2–4 · medium 4–10 · large &gt; 10 ha.</li><li>Average holding size in TN is below 1 hectare.</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாட்டு வேளாண்மையில் செயல்பாட்டு நில உடைமைகளை அவற்றின் பங்குடன் பொருத்துக:<br>(a) குறு (b) சிறு (c) நடுத்தர (d) பெரிய<br>1. 77.18% 2. 14.55% 3. 1.85% 4. 0.21%",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "குறு நில உடைமைகள் (1 ஹெக்டேருக்குக் கீழ்) அதிகம் — <mark class=\"key\">(a)1 (b)2 (c)3 (d)4</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>குறு &lt; 1 ஹெ · சிறு 1–2 ஹெ · அரை நடுத்தர 2–4 · நடுத்தர 4–10 · பெரிய &gt; 10 ஹெ.</li><li>தமிழ்நாட்டின் சராசரி நில உடைமை அளவு 1 ஹெக்டேருக்கும் குறைவு.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -333,7 +563,17 @@
       "Interest cost of servicing the debt"
      ],
      "answer": 3,
-     "explanation": "Bank rate, OMO and CRR are RBI tools. <mark class=\"key\">Interest cost of servicing debt</mark> is a fiscal (government budget) item.<div class=\"pts\"><b>📚 Also know</b><ul><li>Others: repo, reverse repo, SLR, MSF · quantitative vs qualitative (moral suasion, margin requirements).</li><li>Monetary Policy Committee: 6 members, chaired by the RBI Governor.</li></ul></div>"
+     "explanation": "Bank rate, OMO and CRR are RBI tools. <mark class=\"key\">Interest cost of servicing debt</mark> is a fiscal (government budget) item.<div class=\"pts\"><b>📚 Also know</b><ul><li>Others: repo, reverse repo, SLR, MSF · quantitative vs qualitative (moral suasion, margin requirements).</li><li>Monetary Policy Committee: 6 members, chaired by the RBI Governor.</li></ul></div>",
+     "ta": {
+      "text": "பின்வருவனவற்றுள் பணக் கொள்கையின் கருவி அல்லாதது எது?",
+      "options": [
+       "வங்கி வீதம்",
+       "திறந்த சந்தை நடவடிக்கைகள்",
+       "ரொக்க இருப்பு விகிதம்",
+       "கடனைச் செலுத்துவதற்கான வட்டிச் செலவு"
+      ],
+      "explanation": "வங்கி வீதம், திறந்த சந்தை நடவடிக்கைகள், ரொக்க இருப்பு விகிதம் ஆகியவை ரிசர்வ் வங்கியின் கருவிகள். <mark class=\"key\">கடனைச் செலுத்துவதற்கான வட்டிச் செலவு</mark> ஒரு நிதி (அரசு வரவு-செலவுத் திட்ட) இனம்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பிற கருவிகள்: ரெப்போ, ரிவர்ஸ் ரெப்போ, SLR, MSF · அளவுசார் vs பண்புசார் கருவிகள் (அறிவுரை வற்புறுத்தல், விளிம்புத் தேவைகள்).</li><li>பணக் கொள்கைக் குழு: 6 உறுப்பினர்கள், ரிசர்வ் வங்கி ஆளுநர் தலைமையில்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -346,7 +586,17 @@
       "(a)1 (b)2 (c)3 (d)4"
      ],
      "answer": 0,
-     "explanation": "Swachh Bharat — Gandhi Jayanti 2014 · Smart Cities — 25 June 2015 · Ujjwala (free LPG for BPL women) — 1 May 2016, Ballia · PM CARES for Children (orphaned by COVID) — 29 May 2021.<br>Answer: <mark class=\"key\">(a)2 (b)1 (c)4 (d)3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Swachh Bharat Mission (Urban) 2.0 was launched in 2021.</li></ul></div>"
+     "explanation": "Swachh Bharat — Gandhi Jayanti 2014 · Smart Cities — 25 June 2015 · Ujjwala (free LPG for BPL women) — 1 May 2016, Ballia · PM CARES for Children (orphaned by COVID) — 29 May 2021.<br>Answer: <mark class=\"key\">(a)2 (b)1 (c)4 (d)3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Swachh Bharat Mission (Urban) 2.0 was launched in 2021.</li></ul></div>",
+     "ta": {
+      "text": "திட்டங்களை அவை தொடங்கப்பட்ட தேதிகளுடன் பொருத்துக:<br>(a) தூய்மை இந்தியா இயக்கம் (b) பொலிவுறு நகரங்கள் இயக்கம் (c) குழந்தைகளுக்கான PM CARES (d) பிரதமரின் உஜ்வாலா திட்டம்<br>1. 25-6-2015 2. 2-10-2014 3. 1-5-2016 4. 29-5-2021",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "தூய்மை இந்தியா — காந்தி ஜெயந்தி 2014 · பொலிவுறு நகரங்கள் — 25 ஜூன் 2015 · உஜ்வாலா (வறுமைக் கோட்டுக்குக் கீழுள்ள பெண்களுக்கு இலவச LPG) — 1 மே 2016, பல்லியா · குழந்தைகளுக்கான PM CARES (கோவிட்டால் பெற்றோரை இழந்தோர்) — 29 மே 2021.<br>விடை: <mark class=\"key\">(a)2 (b)1 (c)4 (d)3</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தூய்மை இந்தியா இயக்கம் (நகர்ப்புறம்) 2.0 2021-இல் தொடங்கப்பட்டது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -359,7 +609,17 @@
       "Maharashtra"
      ],
      "answer": 2,
-     "explanation": "Maharashtra is first and <mark class=\"key\">Tamil Nadu</mark> is second (about 9% of national GDP).<div class=\"pts\"><b>📚 Also know</b><ul><li>TN aims to become a 1 trillion dollar economy by 2030.</li><li>TN is the most urbanised large State (48% in 2011).</li></ul></div>"
+     "explanation": "Maharashtra is first and <mark class=\"key\">Tamil Nadu</mark> is second (about 9% of national GDP).<div class=\"pts\"><b>📚 Also know</b><ul><li>TN aims to become a 1 trillion dollar economy by 2030.</li><li>TN is the most urbanised large State (48% in 2011).</li></ul></div>",
+     "ta": {
+      "text": "இந்தியாவின் GDP-க்கு இரண்டாவது அதிகப் பங்களிக்கும் மாநிலம் எது?",
+      "options": [
+       "குஜராத்",
+       "உத்தரப் பிரதேசம்",
+       "தமிழ்நாடு",
+       "மகாராஷ்டிரா"
+      ],
+      "explanation": "மகாராஷ்டிரா முதலிடம்; <mark class=\"key\">தமிழ்நாடு</mark> இரண்டாமிடம் (தேசிய GDP-இல் ஏறக்குறைய 9%).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>2030-க்குள் 1 டிரில்லியன் டாலர் பொருளாதாரமாக மாறத் தமிழ்நாடு இலக்கு வைத்துள்ளது.</li><li>பெரிய மாநிலங்களில் அதிக நகரமயமானது தமிழ்நாடு (2011-இல் 48%).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -372,7 +632,17 @@
       "Kalaignar Kaappeettu Thittam"
      ],
      "answer": 3,
-     "explanation": "It began as the <mark class=\"key\">Kalaignar Kaappeettu Thittam</mark> (2009) and was renamed CMCHIS in 2012.<div class=\"pts\"><b>📚 Also know</b><ul><li>Families with annual income up to ₹1.2 lakh get cover of ₹5 lakh per year.</li><li>It is linked with Ayushman Bharat PM-JAY.</li></ul></div>"
+     "explanation": "It began as the <mark class=\"key\">Kalaignar Kaappeettu Thittam</mark> (2009) and was renamed CMCHIS in 2012.<div class=\"pts\"><b>📚 Also know</b><ul><li>Families with annual income up to ₹1.2 lakh get cover of ₹5 lakh per year.</li><li>It is linked with Ayushman Bharat PM-JAY.</li></ul></div>",
+     "ta": {
+      "text": "முதலமைச்சரின் விரிவான மருத்துவக் காப்பீட்டுத் திட்டம் முன்பு எவ்வாறு அழைக்கப்பட்டது?",
+      "options": [
+       "அம்மா காப்பீடு",
+       "புதிய மருத்துவக் காப்பீட்டுத் திட்டம்",
+       "சுகாதாரம் மற்றும் குடும்பநலம்",
+       "கலைஞர் காப்பீட்டுத் திட்டம்"
+      ],
+      "explanation": "இது <mark class=\"key\">கலைஞர் காப்பீட்டுத் திட்டமாகத்</mark> (2009) தொடங்கி, 2012-இல் CMCHIS எனப் பெயர் மாற்றப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஆண்டு வருமானம் ₹1.2 லட்சம் வரையுள்ள குடும்பங்களுக்கு ஆண்டுக்கு ₹5 லட்சம் காப்பீடு.</li><li>இது ஆயுஷ்மான் பாரத் PM-JAY-உடன் இணைக்கப்பட்டுள்ளது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -385,7 +655,17 @@
       "2 and 4 are correct"
      ],
      "answer": 3,
-     "explanation": "Adam Smith is the father of capitalism (and gave the wealth definition); Alfred Marshall gave the welfare definition. So <mark class=\"key\">2 and 4</mark> are correct.<div class=\"pts\"><b>📚 Also know</b><ul><li>Adam Smith — 'Wealth of Nations' (1776) · Marshall — 'Principles of Economics' (1890) · Robbins — scarcity (1932).</li><li>Samuelson gave the growth definition · Keynes — father of macroeconomics.</li></ul></div>"
+     "explanation": "Adam Smith is the father of capitalism (and gave the wealth definition); Alfred Marshall gave the welfare definition. So <mark class=\"key\">2 and 4</mark> are correct.<div class=\"pts\"><b>📚 Also know</b><ul><li>Adam Smith — 'Wealth of Nations' (1776) · Marshall — 'Principles of Economics' (1890) · Robbins — scarcity (1932).</li><li>Samuelson gave the growth definition · Keynes — father of macroeconomics.</li></ul></div>",
+     "ta": {
+      "text": "சரியான பொருத்தங்களைத் தேர்ந்தெடுக்க:<br>1. முதலாளித்துவத்தின் தந்தை — ஆல்ஃபிரட் மார்ஷல்<br>2. சமதர்மத்தின் தந்தை — கார்ல் மார்க்ஸ்<br>3. பொருளியலின் நல இலக்கணம் — ஆடம் ஸ்மித்<br>4. பொருளியலின் பற்றாக்குறை இலக்கணம் — லயனல் ராபின்ஸ்",
+      "options": [
+       "1 மற்றும் 3 சரியானவை",
+       "1 மற்றும் 2 சரியானவை",
+       "2 மற்றும் 3 சரியானவை",
+       "2 மற்றும் 4 சரியானவை"
+      ],
+      "explanation": "ஆடம் ஸ்மித் முதலாளித்துவத்தின் தந்தை (செல்வ இலக்கணம் தந்தவர்); ஆல்ஃபிரட் மார்ஷல் நல இலக்கணம் தந்தவர். எனவே <mark class=\"key\">2 மற்றும் 4</mark> சரியானவை.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஆடம் ஸ்மித் — 'நாடுகளின் செல்வம்' (1776) · மார்ஷல் — 'பொருளியல் கோட்பாடுகள்' (1890) · ராபின்ஸ் — பற்றாக்குறை (1932).</li><li>சாமுவேல்சன் வளர்ச்சி இலக்கணம் தந்தார் · கீன்ஸ் — பேரியல் பொருளியலின் தந்தை.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -398,7 +678,17 @@
       "Taxes on income other than agricultural income"
      ],
      "answer": 0,
-     "explanation": "<mark class=\"key\">Capitation tax</mark> is in the State List (entry 61); the Union collects corporation tax and income tax (except on agricultural income).<div class=\"pts\"><b>📚 Also know</b><ul><li>Agricultural income tax, land revenue, stamp duty (partly) and taxes on liquor are State subjects.</li><li>Corporation tax is the biggest direct tax for the Centre.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Capitation tax</mark> is in the State List (entry 61); the Union collects corporation tax and income tax (except on agricultural income).<div class=\"pts\"><b>📚 Also know</b><ul><li>Agricultural income tax, land revenue, stamp duty (partly) and taxes on liquor are State subjects.</li><li>Corporation tax is the biggest direct tax for the Centre.</li></ul></div>",
+     "ta": {
+      "text": "பின்வருவனவற்றுள் மத்திய அரசின் வருவாய் மூலம் அல்லாதது எது?",
+      "options": [
+       "தலைவரி (Capitation tax)",
+       "வெளிநாட்டுக் கடன்கள்",
+       "நிறுமவரி",
+       "வேளாண் வருமானம் தவிர்த்த பிற வருமானங்கள் மீதான வரி"
+      ],
+      "explanation": "<mark class=\"key\">தலைவரி</mark> மாநிலப் பட்டியலில் (இனம் 61) உள்ளது; மத்திய அரசு நிறுமவரியையும் வருமான வரியையும் (வேளாண் வருமானம் தவிர) வசூலிக்கிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வேளாண் வருமான வரி, நில வருவாய், முத்திரைத் தீர்வை (பகுதியளவு), மதுபான வரிகள் மாநிலத் துறைகள்.</li><li>மத்திய அரசின் மிகப்பெரிய நேர்முக வரி நிறுமவரி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -411,7 +701,17 @@
       "(a)3 (b)4 (c)1 (d)2"
      ],
      "answer": 0,
-     "explanation": "IRDP started in selected districts in 1976 (all over India from 1980) · TRYSEM 1979 · NREP 1980 · RLEGP 1983.<br>Answer: <mark class=\"key\">(a)4 (b)3 (c)2 (d)1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>NREP and RLEGP were merged into Jawahar Rozgar Yojana (1989).</li><li>IRDP, TRYSEM, DWCRA and others were merged into SGSY (1999), later NRLM (Aajeevika, 2011).</li></ul></div>"
+     "explanation": "IRDP started in selected districts in 1976 (all over India from 1980) · TRYSEM 1979 · NREP 1980 · RLEGP 1983.<br>Answer: <mark class=\"key\">(a)4 (b)3 (c)2 (d)1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>NREP and RLEGP were merged into Jawahar Rozgar Yojana (1989).</li><li>IRDP, TRYSEM, DWCRA and others were merged into SGSY (1999), later NRLM (Aajeevika, 2011).</li></ul></div>",
+     "ta": {
+      "text": "ஊரகத் திட்டங்களை அவை தொடங்கிய ஆண்டுகளுடன் பொருத்துக:<br>(a) IRDP (b) TRYSEM (c) NREP (d) RLEGP<br>1. 1983 2. 1980 3. 1979 4. 1976",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "IRDP 1976-இல் தேர்ந்தெடுக்கப்பட்ட மாவட்டங்களில் தொடங்கியது (1980 முதல் இந்தியா முழுவதும்) · TRYSEM 1979 · NREP 1980 · RLEGP 1983.<br>விடை: <mark class=\"key\">(a)4 (b)3 (c)2 (d)1</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>NREP, RLEGP ஆகியவை ஜவஹர் ரோஜ்கார் யோஜனாவுடன் (1989) இணைக்கப்பட்டன.</li><li>IRDP, TRYSEM, DWCRA மற்றும் பிற திட்டங்கள் SGSY-உடன் (1999) இணைக்கப்பட்டு, பின்னர் NRLM (ஆஜீவிகா, 2011) ஆனது.</li></ul></div>"
+     }
     }
    ]
   }

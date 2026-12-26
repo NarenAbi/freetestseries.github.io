@@ -29,7 +29,17 @@
       "146"
      ],
      "answer": 1,
-     "explanation": "Product of two numbers = LCM × HCF → 108 × x = 432 × 36.<br>x = 432 × 36 / 108 = 4 × 36 = <mark class=\"key\">144</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>This rule works only for TWO numbers.</li></ul></div>"
+     "explanation": "Product of two numbers = LCM × HCF → 108 × x = 432 × 36.<br>x = 432 × 36 / 108 = 4 × 36 = <mark class=\"key\">144</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>This rule works only for TWO numbers.</li></ul></div>",
+     "ta": {
+      "text": "இரு எண்களின் மீ.சி.ம. 432, மீ.பொ.கா. 36. ஓர் எண் 108 எனில், மற்றொரு எண்ணைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இரு எண்களின் பெருக்கற்பலன் = மீ.சி.ம. × மீ.பொ.கா. → 108 × x = 432 × 36.<br>x = 432 × 36 / 108 = 4 × 36 = <mark class=\"key\">144</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இவ்விதி இரண்டு எண்களுக்கு மட்டுமே பொருந்தும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "1 : 8"
      ],
      "answer": 0,
-     "explanation": "Total parts = 18. One part = 180/18 = 10.<br>Shares: 10 × 10 = 100 and 8 × 10 = 80 → <mark class=\"key\">100 : 80</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Share = total × (its ratio term / sum of terms).</li></ul></div>"
+     "explanation": "Total parts = 18. One part = 180/18 = 10.<br>Shares: 10 × 10 = 100 and 8 × 10 = 80 → <mark class=\"key\">100 : 80</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Share = total × (its ratio term / sum of terms).</li></ul></div>",
+     "ta": {
+      "text": "180-ஐ 10 : 8 என்ற விகிதத்தில் பிரிக்கவும்.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மொத்தப் பங்குகள் = 18. ஒரு பங்கு = 180/18 = 10.<br>பங்குகள்: 10 × 10 = 100, 8 × 10 = 80 → <mark class=\"key\">100 : 80</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பங்கு = மொத்தம் × (அதன் விகித உறுப்பு / உறுப்புகளின் கூடுதல்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "₹600"
      ],
      "answer": 0,
-     "explanation": "SI = 2000 × 5 × 2 / 100 = <mark class=\"key\">₹200</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>5% of 2000 = 100 per year → 2 years = 200.</li></ul></div>"
+     "explanation": "SI = 2000 × 5 × 2 / 100 = <mark class=\"key\">₹200</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>5% of 2000 = 100 per year → 2 years = 200.</li></ul></div>",
+     "ta": {
+      "text": "₹2,000-க்கு ஆண்டுக்கு 5% வட்டி வீதத்தில் 2 ஆண்டுகளுக்கான தனிவட்டியைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "தனிவட்டி = 2000 × 5 × 2 / 100 = <mark class=\"key\">₹200</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>2000-இன் 5% = ஆண்டுக்கு 100 → 2 ஆண்டுகள் = 200.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "4 years"
      ],
      "answer": 2,
-     "explanation": "1600 × 1.05 = 1680 → × 1.05 = 1764 → × 1.05 = 1852.20.<br>So it takes <mark class=\"key\">3 years</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1.05³ = 1.157625 — worth remembering.</li></ul></div>"
+     "explanation": "1600 × 1.05 = 1680 → × 1.05 = 1764 → × 1.05 = 1852.20.<br>So it takes <mark class=\"key\">3 years</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1.05³ = 1.157625 — worth remembering.</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு 5% கூட்டுவட்டி வீதத்தில் ₹1,600 எத்தனை ஆண்டுகளில் ₹1,852.20 ஆகும்?",
+      "options": [
+       "2 ஆண்டுகள்",
+       "2½ ஆண்டுகள்",
+       "3 ஆண்டுகள்",
+       "4 ஆண்டுகள்"
+      ],
+      "explanation": "1600 × 1.05 = 1680 → × 1.05 = 1764 → × 1.05 = 1852.20.<br>எனவே <mark class=\"key\">3 ஆண்டுகள்</mark> ஆகும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1.05³ = 1.157625 — நினைவில் கொள்ளத் தக்கது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "4 days"
      ],
      "answer": 1,
-     "explanation": "B's one-day work = 1/6 − 1/24 = (4 − 1)/24 = 3/24 = 1/8.<br>B alone takes <mark class=\"key\">8 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Units method: work = 24 units; A does 1/day, together 4/day → B does 3/day → 24/3 = 8.</li></ul></div>"
+     "explanation": "B's one-day work = 1/6 − 1/24 = (4 − 1)/24 = 3/24 = 1/8.<br>B alone takes <mark class=\"key\">8 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Units method: work = 24 units; A does 1/day, together 4/day → B does 3/day → 24/3 = 8.</li></ul></div>",
+     "ta": {
+      "text": "A ஒரு வேலையை 24 நாட்களில் செய்வார். A, B இருவரும் சேர்ந்து அதை 6 நாட்களில் முடிப்பர். B தனியாக எத்தனை நாட்களில் முடிப்பார்?",
+      "options": [
+       "10 நாட்கள்",
+       "8 நாட்கள்",
+       "6 நாட்கள்",
+       "4 நாட்கள்"
+      ],
+      "explanation": "B-இன் ஒருநாள் வேலை = 1/6 − 1/24 = (4 − 1)/24 = 3/24 = 1/8.<br>B தனியாக <mark class=\"key\">8 நாட்கள்</mark> எடுப்பார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அலகு முறை: வேலை = 24 அலகுகள்; A நாளுக்கு 1, சேர்ந்து நாளுக்கு 4 → B நாளுக்கு 3 → 24/3 = 8.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "₹90"
      ],
      "answer": 2,
-     "explanation": "For 2 years: CI − SI = P(r/100)<sup>2</sup> = 8000 × (1/10)<sup>2</sup> = <mark class=\"key\">₹80</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>SI = 1600, CI = 8000 × 1.21 − 8000 = 1680 → difference 80.</li></ul></div>"
+     "explanation": "For 2 years: CI − SI = P(r/100)<sup>2</sup> = 8000 × (1/10)<sup>2</sup> = <mark class=\"key\">₹80</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>SI = 1600, CI = 8000 × 1.21 − 8000 = 1680 → difference 80.</li></ul></div>",
+     "ta": {
+      "text": "₹8,000-க்கு ஆண்டுக்கு 10% வட்டி வீதத்தில் 2 ஆண்டுகளுக்கான தனிவட்டிக்கும் கூட்டுவட்டிக்கும் உள்ள வித்தியாசம்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "2 ஆண்டுகளுக்கு: கூட்டுவட்டி − தனிவட்டி = P(r/100)<sup>2</sup> = 8000 × (1/10)<sup>2</sup> = <mark class=\"key\">₹80</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனிவட்டி = 1600, கூட்டுவட்டி = 8000 × 1.21 − 8000 = 1680 → வித்தியாசம் 80.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "₹1,800"
      ],
      "answer": 2,
-     "explanation": "P × (1.04)<sup>2</sup> = 2028 → P × 1.0816 = 2028 → P = <mark class=\"key\">₹1,875</mark><br><span class=\"tip\">💡 Tip: 1.04 = 26/25, so P = 2028 × 625/676 = 3 × 625 = 1875 (676 × 3 = 2028).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Writing rates as fractions (4% = 1/25, 5% = 1/20, 10% = 1/10) makes CI sums easy without a calculator.</li></ul></div>"
+     "explanation": "P × (1.04)<sup>2</sup> = 2028 → P × 1.0816 = 2028 → P = <mark class=\"key\">₹1,875</mark><br><span class=\"tip\">💡 Tip: 1.04 = 26/25, so P = 2028 × 625/676 = 3 × 625 = 1875 (676 × 3 = 2028).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Writing rates as fractions (4% = 1/25, 5% = 1/20, 10% = 1/10) makes CI sums easy without a calculator.</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு 4% கூட்டுவட்டியில் ஒரு தொகை 2 ஆண்டுகளில் ₹2,028 ஆகிறது. அசலைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "P × (1.04)<sup>2</sup> = 2028 → P × 1.0816 = 2028 → P = <mark class=\"key\">₹1,875</mark><br><span class=\"tip\">💡 குறிப்பு: 1.04 = 26/25; எனவே P = 2028 × 625/676 = 3 × 625 = 1875 (676 × 3 = 2028).</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வீதங்களைப் பின்னங்களாக எழுதினால் (4% = 1/25, 5% = 1/20, 10% = 1/10) கணிப்பான் இல்லாமலே கூட்டுவட்டிக் கணக்குகள் எளிதாகும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "90"
      ],
      "answer": 3,
-     "explanation": "Parts = 3 + 5 = 8; one part = 144/8 = 18. Larger number = 5 × 18 = <mark class=\"key\">90</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Smaller = 3 × 18 = 54; check 54 + 90 = 144 ✓</li></ul></div>"
+     "explanation": "Parts = 3 + 5 = 8; one part = 144/8 = 18. Larger number = 5 × 18 = <mark class=\"key\">90</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Smaller = 3 × 18 = 54; check 54 + 90 = 144 ✓</li></ul></div>",
+     "ta": {
+      "text": "இரு எண்கள் 3 : 5 என்ற விகிதத்தில் உள்ளன. அவற்றின் கூடுதல் 144 எனில், பெரிய எண் எது?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "பங்குகள் = 3 + 5 = 8; ஒரு பங்கு = 144/8 = 18. பெரிய எண் = 5 × 18 = <mark class=\"key\">90</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சிறிய எண் = 3 × 18 = 54; சரிபார்ப்பு 54 + 90 = 144 ✓</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "Cannot be found"
      ],
      "answer": 2,
-     "explanation": "9(a + 8d) = 15(a + 14d) → 9a + 72d = 15a + 210d → 6a = −138d → a = −23d.<br>t₂₄ = a + 23d = −23d + 23d = <mark class=\"key\">0</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>General rule: if m·tₘ = n·tₙ (m ≠ n), then t₍ₘ₊ₙ₎ = 0.</li></ul></div>"
+     "explanation": "9(a + 8d) = 15(a + 14d) → 9a + 72d = 15a + 210d → 6a = −138d → a = −23d.<br>t₂₄ = a + 23d = −23d + 23d = <mark class=\"key\">0</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>General rule: if m·tₘ = n·tₙ (m ≠ n), then t₍ₘ₊ₙ₎ = 0.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு கூட்டுத் தொடர்வரிசையில் 9-ஆவது உறுப்பின் 9 மடங்கு, 15-ஆவது உறுப்பின் 15 மடங்குக்குச் சமம். 24-ஆவது உறுப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       "காண இயலாது"
+      ],
+      "explanation": "9(a + 8d) = 15(a + 14d) → 9a + 72d = 15a + 210d → 6a = −138d → a = −23d.<br>t₂₄ = a + 23d = −23d + 23d = <mark class=\"key\">0</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பொது விதி: m·tₘ = n·tₙ (m ≠ n) எனில், t₍ₘ₊ₙ₎ = 0.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "₹12"
      ],
      "answer": 0,
-     "explanation": "CI − SI (2 years) = P(r/100)<sup>2</sup> = 5000 × (4/100)<sup>2</sup> = 5000 × 16/10000 = <mark class=\"key\">₹8</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>The difference is the interest earned on the first year's interest (4% of ₹200 = ₹8).</li></ul></div>"
+     "explanation": "CI − SI (2 years) = P(r/100)<sup>2</sup> = 5000 × (4/100)<sup>2</sup> = 5000 × 16/10000 = <mark class=\"key\">₹8</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>The difference is the interest earned on the first year's interest (4% of ₹200 = ₹8).</li></ul></div>",
+     "ta": {
+      "text": "₹5,000-க்கு ஆண்டுக்கு 4% வட்டி வீதத்தில் 2 ஆண்டுகளுக்கான கூட்டுவட்டிக்கும் தனிவட்டிக்கும் உள்ள வித்தியாசம்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "கூட்டுவட்டி − தனிவட்டி (2 ஆண்டுகள்) = P(r/100)<sup>2</sup> = 5000 × (4/100)<sup>2</sup> = 5000 × 16/10000 = <mark class=\"key\">₹8</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இந்த வித்தியாசம் முதல் ஆண்டு வட்டியின் மீது ஈட்டிய வட்டியே (₹200-இன் 4% = ₹8).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -159,7 +259,17 @@
       "20%"
      ],
      "answer": 1,
-     "explanation": "R = 100 × SI / (P × T) = 100 × 100 / (1000 × 1) = <mark class=\"key\">10%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>SI = PNR/100, so R = 100 × SI / (P × N).</li></ul></div>"
+     "explanation": "R = 100 × SI / (P × T) = 100 × 100 / (1000 × 1) = <mark class=\"key\">10%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>SI = PNR/100, so R = 100 × SI / (P × N).</li></ul></div>",
+     "ta": {
+      "text": "₹1,000-க்கு ஓராண்டுக்கான தனிவட்டி ₹100. வட்டி வீதத்தைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "R = 100 × தனிவட்டி / (P × T) = 100 × 100 / (1000 × 1) = <mark class=\"key\">10%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனிவட்டி = PNR/100; எனவே R = 100 × தனிவட்டி / (P × N).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -172,7 +282,17 @@
       "3"
      ],
      "answer": 2,
-     "explanation": "8x = 24 × 3 → x = 72/8 = <mark class=\"key\">9</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of extremes = product of means.</li></ul></div>"
+     "explanation": "8x = 24 × 3 → x = 72/8 = <mark class=\"key\">9</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of extremes = product of means.</li></ul></div>",
+     "ta": {
+      "text": "x : 24 :: 3 : 8 எனில், x-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "8x = 24 × 3 → x = 72/8 = <mark class=\"key\">9</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கடைசி உறுப்புகளின் பெருக்கற்பலன் = நடு உறுப்புகளின் பெருக்கற்பலன்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -185,7 +305,17 @@
       "38,784"
      ],
      "answer": 1,
-     "explanation": "LCM = product / HCF = 96 × 404 / 4 = 24 × 404 = <mark class=\"key\">9696</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF × LCM = product of the two numbers.</li></ul></div>"
+     "explanation": "LCM = product / HCF = 96 × 404 / 4 = 24 × 404 = <mark class=\"key\">9696</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF × LCM = product of the two numbers.</li></ul></div>",
+     "ta": {
+      "text": "96, 404 ஆகியவற்றின் மீ.பொ.கா. 4. அவற்றின் மீ.சி.ம. என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மீ.சி.ம. = பெருக்கற்பலன் / மீ.பொ.கா. = 96 × 404 / 4 = 24 × 404 = <mark class=\"key\">9696</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மீ.பொ.கா. × மீ.சி.ம. = இரு எண்களின் பெருக்கற்பலன்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -198,7 +328,17 @@
       "31½"
      ],
      "answer": 0,
-     "explanation": "a = 2, d = 1½. t₂₁ = a + 20d = 2 + 20 × 1.5 = 2 + 30 = <mark class=\"key\">32</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>tₙ = a + (n − 1)d.</li></ul></div>"
+     "explanation": "a = 2, d = 1½. t₂₁ = a + 20d = 2 + 20 × 1.5 = 2 + 30 = <mark class=\"key\">32</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>tₙ = a + (n − 1)d.</li></ul></div>",
+     "ta": {
+      "text": "2, 3½, 5, 6½, … என்ற கூட்டுத் தொடர்வரிசையின் 21-ஆவது உறுப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "a = 2, d = 1½. t₂₁ = a + 20d = 2 + 20 × 1.5 = 2 + 30 = <mark class=\"key\">32</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>tₙ = a + (n − 1)d.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -211,7 +351,17 @@
       "1540"
      ],
      "answer": 3,
-     "explanation": "First term t₁ = 1, last term t₂₈ = 4 × 28 − 3 = 109.<br>S = n/2 × (first + last) = 14 × 110 = <mark class=\"key\">1540</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Sₙ = n/2 [2a + (n − 1)d] = n/2 (a + l).</li></ul></div>"
+     "explanation": "First term t₁ = 1, last term t₂₈ = 4 × 28 − 3 = 109.<br>S = n/2 × (first + last) = 14 × 110 = <mark class=\"key\">1540</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Sₙ = n/2 [2a + (n − 1)d] = n/2 (a + l).</li></ul></div>",
+     "ta": {
+      "text": "n-ஆவது உறுப்பு 4n − 3 ஆகக் கொண்ட கூட்டுத் தொடர்வரிசையின் முதல் 28 உறுப்புகளின் கூடுதலைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "முதல் உறுப்பு t₁ = 1, கடைசி உறுப்பு t₂₈ = 4 × 28 − 3 = 109.<br>S = n/2 × (முதல் + கடைசி) = 14 × 110 = <mark class=\"key\">1540</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>Sₙ = n/2 [2a + (n − 1)d] = n/2 (a + l).</li></ul></div>"
+     }
     }
    ]
   },
@@ -229,7 +379,17 @@
       "Climate literacy"
      ],
      "answer": 0,
-     "explanation": "Earth Day 2020 (50th anniversary) had the theme <mark class=\"key\">Climate action</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Earth Day is observed on 22 April every year; it started in 1970 in the USA.</li><li>2018: End plastic pollution · 2019: Protect our species · 2024: Planet vs Plastics.</li></ul></div>"
+     "explanation": "Earth Day 2020 (50th anniversary) had the theme <mark class=\"key\">Climate action</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Earth Day is observed on 22 April every year; it started in 1970 in the USA.</li><li>2018: End plastic pollution · 2019: Protect our species · 2024: Planet vs Plastics.</li></ul></div>",
+     "ta": {
+      "text": "2020-ஆம் ஆண்டு புவி தினத்தின் கருப்பொருள் என்ன?",
+      "options": [
+       "காலநிலை நடவடிக்கை",
+       "நம் உயிரினங்களைப் பாதுகாப்போம்",
+       "நெகிழி மாசுபாட்டை ஒழிப்போம்",
+       "காலநிலை கல்வியறிவு"
+      ],
+      "explanation": "புவி தினம் 2020 (50-ஆவது ஆண்டு) கருப்பொருள் <mark class=\"key\">காலநிலை நடவடிக்கை</mark> (Climate action).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>புவி தினம் ஒவ்வோர் ஆண்டும் ஏப்ரல் 22 அன்று கடைப்பிடிக்கப்படுகிறது; 1970-இல் அமெரிக்காவில் தொடங்கியது.</li><li>2018: நெகிழி மாசுபாட்டை ஒழிப்போம் · 2019: நம் உயிரினங்களைப் பாதுகாப்போம் · 2024: புவி vs நெகிழி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -242,7 +402,17 @@
       "Energy, economy and environment"
      ],
      "answer": 3,
-     "explanation": "The 3E concept links <mark class=\"key\">energy, economy and environment</mark> — development must balance all three.<div class=\"pts\"><b>📚 Also know</b><ul><li>3R: Reduce, Reuse, Recycle (waste management).</li><li>Sustainable development: meeting today's needs without harming the needs of future generations (Brundtland Report, 1987).</li></ul></div>"
+     "explanation": "The 3E concept links <mark class=\"key\">energy, economy and environment</mark> — development must balance all three.<div class=\"pts\"><b>📚 Also know</b><ul><li>3R: Reduce, Reuse, Recycle (waste management).</li><li>Sustainable development: meeting today's needs without harming the needs of future generations (Brundtland Report, 1987).</li></ul></div>",
+     "ta": {
+      "text": "சுற்றுச்சூழல் திட்டமிடலில் '3E' என்பது என்ன?",
+      "options": [
+       "குறைத்தல், மறுபயன்பாடு, மறுசுழற்சி",
+       "ஆற்றல், பொருளாதாரம், தொலைநோக்கு",
+       "பணிச்சூழலியல், பரிணாமம், பொருளாதாரம்",
+       "ஆற்றல், பொருளாதாரம், சுற்றுச்சூழல்"
+      ],
+      "explanation": "3E கருத்து <mark class=\"key\">ஆற்றல் (Energy), பொருளாதாரம் (Economy), சுற்றுச்சூழல் (Environment)</mark> ஆகியவற்றை இணைக்கிறது — வளர்ச்சி இம்மூன்றையும் சமன் செய்ய வேண்டும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>3R: குறைத்தல், மறுபயன்பாடு, மறுசுழற்சி (கழிவு மேலாண்மை).</li><li>நிலையான வளர்ச்சி: எதிர்காலத் தலைமுறையின் தேவைகளுக்குத் தீங்கின்றி இன்றைய தேவைகளைப் பூர்த்தி செய்தல் (பிரண்ட்லேண்ட் அறிக்கை, 1987).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -255,7 +425,17 @@
       "Non-conventional sources of energy"
      ],
      "answer": 2,
-     "explanation": "Traditional sources such as coal, petroleum, natural gas and firewood are called <mark class=\"key\">conventional sources of energy</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Non-conventional: solar, wind, tidal, geothermal, biomass.</li><li>Coal is the largest source of electricity in India.</li></ul></div>"
+     "explanation": "Traditional sources such as coal, petroleum, natural gas and firewood are called <mark class=\"key\">conventional sources of energy</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Non-conventional: solar, wind, tidal, geothermal, biomass.</li><li>Coal is the largest source of electricity in India.</li></ul></div>",
+     "ta": {
+      "text": "நீண்ட காலமாகப் பல்வேறு தேவைகளுக்குப் பயன்படுத்தப்பட்டு வரும் பாரம்பரிய ஆற்றல் மூலங்கள் எவ்வாறு அழைக்கப்படுகின்றன?",
+      "options": [
+       "புதுப்பிக்கத்தக்க ஆற்றல் மூலங்கள்",
+       "புதுப்பிக்க இயலாத ஆற்றல் மூலங்கள்",
+       "மரபுசார் ஆற்றல் மூலங்கள்",
+       "மரபுசாரா ஆற்றல் மூலங்கள்"
+      ],
+      "explanation": "நிலக்கரி, பெட்ரோலியம், இயற்கை எரிவாயு, விறகு போன்ற பாரம்பரிய மூலங்கள் <mark class=\"key\">மரபுசார் ஆற்றல் மூலங்கள்</mark> எனப்படுகின்றன.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மரபுசாரா மூலங்கள்: சூரிய, காற்று, ஓத, புவிவெப்ப, உயிர்த்திரள் ஆற்றல்.</li><li>இந்தியாவில் மின்சாரத்தின் மிகப்பெரிய மூலம் நிலக்கரி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -268,7 +448,17 @@
       "Ethylene dibromide"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">Endosulfan</mark> sprayed on cashew plantations in Kasaragod (Kerala) caused serious birth defects and illness. Kerala and Karnataka banned it, and the Supreme Court banned it across India in 2011.<div class=\"pts\"><b>📚 Also know</b><ul><li>Endosulfan is an organochlorine insecticide, listed under the Stockholm Convention on persistent organic pollutants.</li><li>DDT also is an organochlorine; it accumulates in food chains (biomagnification).</li></ul></div>"
+     "explanation": "<mark class=\"key\">Endosulfan</mark> sprayed on cashew plantations in Kasaragod (Kerala) caused serious birth defects and illness. Kerala and Karnataka banned it, and the Supreme Court banned it across India in 2011.<div class=\"pts\"><b>📚 Also know</b><ul><li>Endosulfan is an organochlorine insecticide, listed under the Stockholm Convention on persistent organic pollutants.</li><li>DDT also is an organochlorine; it accumulates in food chains (biomagnification).</li></ul></div>",
+     "ta": {
+      "text": "தீங்கான விளைவுகள் காரணமாகக் கேரளா, கர்நாடகாவில் தடை செய்யப்பட்ட பூச்சிக்கொல்லி எது?",
+      "options": [
+       "கேம்மெக்சேன்",
+       "நாஃப்தலீன்",
+       "எண்டோசல்ஃபான்",
+       "எத்திலீன் டைபுரோமைடு"
+      ],
+      "explanation": "காசர்கோட்டில் (கேரளா) முந்திரித் தோட்டங்களில் தெளிக்கப்பட்ட <mark class=\"key\">எண்டோசல்ஃபான்</mark> கடுமையான பிறவிக் குறைபாடுகளையும் நோய்களையும் ஏற்படுத்தியது. கேரளா, கர்நாடகா அதைத் தடை செய்தன; 2011-இல் உச்ச நீதிமன்றம் இந்தியா முழுவதும் தடை விதித்தது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எண்டோசல்ஃபான் ஒரு கரிமக்குளோரின் பூச்சிக்கொல்லி; நீடித்த கரிம மாசுபடுத்திகள் குறித்த ஸ்டாக்ஹோம் உடன்படிக்கையில் பட்டியலிடப்பட்டுள்ளது.</li><li>DDT-யும் கரிமக்குளோரினே; அது உணவுச் சங்கிலியில் சேர்ந்து பெருகும் (உயிரியப் பெருக்கம்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -281,7 +471,17 @@
       "Cement industry pollutants"
      ],
      "answer": 0,
-     "explanation": "'Anthropo' means human; pollutants from human activities are <mark class=\"key\">anthropogenic pollutants</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Natural pollutants: volcanic ash, pollen, forest-fire smoke.</li><li>Primary pollutants are emitted directly (SO₂, CO); secondary ones form in air (ozone, PAN, smog).</li></ul></div>"
+     "explanation": "'Anthropo' means human; pollutants from human activities are <mark class=\"key\">anthropogenic pollutants</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Natural pollutants: volcanic ash, pollen, forest-fire smoke.</li><li>Primary pollutants are emitted directly (SO₂, CO); secondary ones form in air (ozone, PAN, smog).</li></ul></div>",
+     "ta": {
+      "text": "மனித நடவடிக்கைகளால் வெளியிடப்படும் மாசுபடுத்திகள் எவ்வாறு அழைக்கப்படுகின்றன?",
+      "options": [
+       "மானுடவியல் (மனிதச் செயல்) மாசுபடுத்திகள்",
+       "தொழிற்சாலை மாசுபடுத்திகள்",
+       "தோல் தொழிற்சாலை மாசுபடுத்திகள்",
+       "சிமெண்ட் தொழிற்சாலை மாசுபடுத்திகள்"
+      ],
+      "explanation": "'ஆந்த்ரோபோ' என்றால் மனிதன்; மனித நடவடிக்கைகளிலிருந்து வரும் மாசுபடுத்திகள் <mark class=\"key\">மானுடவியல் (anthropogenic) மாசுபடுத்திகள்</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இயற்கை மாசுபடுத்திகள்: எரிமலைச் சாம்பல், மகரந்தம், காட்டுத்தீப் புகை.</li><li>முதன்மை மாசுபடுத்திகள் நேரடியாக வெளியிடப்படுகின்றன (SO₂, CO); இரண்டாம்நிலை மாசுபடுத்திகள் காற்றில் உருவாகின்றன (ஓசோன், PAN, புகைமூட்டம்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -294,7 +494,17 @@
       "(3) and (4) only"
      ],
      "answer": 3,
-     "explanation": "Tok-E-25, Basalin and Dalapon are weed-killers (herbicides), while Blitox, Captan and Tilt are fungicides — the two lists are swapped. <mark class=\"key\">(3) and (4)</mark> are wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>Malathion is an organophosphate insecticide · Sevin = carbaryl.</li><li>Bordeaux mixture (copper sulphate + lime) — the first fungicide.</li></ul></div>"
+     "explanation": "Tok-E-25, Basalin and Dalapon are weed-killers (herbicides), while Blitox, Captan and Tilt are fungicides — the two lists are swapped. <mark class=\"key\">(3) and (4)</mark> are wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>Malathion is an organophosphate insecticide · Sevin = carbaryl.</li><li>Bordeaux mixture (copper sulphate + lime) — the first fungicide.</li></ul></div>",
+     "ta": {
+      "text": "தவறாகப் பொருத்தப்பட்டது/பட்டவை எது/எவை?<br>(1) செயற்கை உரங்கள் — யூரியா, அம்மோனியம் சல்பேட், பொட்டாஷ்<br>(2) பூச்சிக்கொல்லிகள் — செவின், மாலத்தியான், தயோடான்<br>(3) பூஞ்சைக்கொல்லிகள் — டோக்-E-25, பசாலின், டலபான்<br>(4) களைக்கொல்லிகள் — பிளைட்டாக்ஸ், கேப்டான், டில்ட்",
+      "options": [
+       "(1) மட்டும்",
+       "(1) மற்றும் (2) மட்டும்",
+       "(2) மற்றும் (3) மட்டும்",
+       "(3) மற்றும் (4) மட்டும்"
+      ],
+      "explanation": "டோக்-E-25, பசாலின், டலபான் களைக்கொல்லிகள்; பிளைட்டாக்ஸ், கேப்டான், டில்ட் பூஞ்சைக்கொல்லிகள் — இரண்டு பட்டியல்களும் இடம் மாறியுள்ளன. <mark class=\"key\">(3) மற்றும் (4)</mark> தவறு.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மாலத்தியான் ஒரு கரிமப் பாஸ்பேட் பூச்சிக்கொல்லி · செவின் = கார்பரில்.</li><li>போர்டோ கலவை (மயில்துத்தம் + சுண்ணாம்பு) — முதல் பூஞ்சைக்கொல்லி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -307,7 +517,17 @@
       "Nitrogen and sulphur (oxides)"
      ],
      "answer": 3,
-     "explanation": "Oxides of <mark class=\"key\">nitrogen and sulphur</mark> (NOx, SO₂) dissolve in rain to form nitric and sulphuric acids. Normal rain pH ≈ 5.6; acid rain is below that.<div class=\"pts\"><b>📚 Also know</b><ul><li>Acid rain damaged the Taj Mahal (Mathura refinery) — 'marble cancer'.</li><li>Main sources: coal power plants and vehicles.</li></ul></div>"
+     "explanation": "Oxides of <mark class=\"key\">nitrogen and sulphur</mark> (NOx, SO₂) dissolve in rain to form nitric and sulphuric acids. Normal rain pH ≈ 5.6; acid rain is below that.<div class=\"pts\"><b>📚 Also know</b><ul><li>Acid rain damaged the Taj Mahal (Mathura refinery) — 'marble cancer'.</li><li>Main sources: coal power plants and vehicles.</li></ul></div>",
+     "ta": {
+      "text": "அமில மழைக்குக் காரணமான வாயுக்கள் எவை?",
+      "options": [
+       "ஆக்சிஜன் மற்றும் ஹீலியம்",
+       "ஹீலியம் மற்றும் நைட்ரஜன்",
+       "ஹைட்ரஜன் மற்றும் சல்ஃபர்",
+       "நைட்ரஜன் மற்றும் சல்ஃபர் (ஆக்சைடுகள்)"
+      ],
+      "explanation": "<mark class=\"key\">நைட்ரஜன் மற்றும் சல்ஃபரின்</mark> ஆக்சைடுகள் (NOx, SO₂) மழைநீரில் கரைந்து நைட்ரிக், சல்ஃபியூரிக் அமிலங்களை உருவாக்குகின்றன. சாதாரண மழையின் pH ≈ 5.6; அமில மழை அதைவிடக் குறைவு.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அமில மழை தாஜ்மஹாலைச் சேதப்படுத்தியது (மதுரா சுத்திகரிப்பு ஆலை) — 'பளிங்குப் புற்றுநோய்'.</li><li>முக்கிய மூலங்கள்: நிலக்கரி மின் நிலையங்கள், வாகனங்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -320,7 +540,17 @@
       "Ethylene — fruit ripening"
      ],
      "answer": 2,
-     "explanation": "Cytokinins actually DELAY senescence (ageing of leaves) — they keep leaves green. So <mark class=\"key\">cytokinin — promotes senescence</mark> is wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>Auxin: apical dominance, rooting of cuttings · Gibberellin: stem elongation, seed germination, bolting.</li><li>Ethylene: a gaseous hormone that ripens fruits · Abscisic acid (ABA): the 'stress hormone' — closes stomata, causes dormancy and leaf fall.</li></ul></div>"
+     "explanation": "Cytokinins actually DELAY senescence (ageing of leaves) — they keep leaves green. So <mark class=\"key\">cytokinin — promotes senescence</mark> is wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>Auxin: apical dominance, rooting of cuttings · Gibberellin: stem elongation, seed germination, bolting.</li><li>Ethylene: a gaseous hormone that ripens fruits · Abscisic acid (ABA): the 'stress hormone' — closes stomata, causes dormancy and leaf fall.</li></ul></div>",
+     "ta": {
+      "text": "பின்வருவனவற்றுள் சரியாகப் பொருத்தப்படாதது எது?",
+      "options": [
+       "ஆக்சின் — நுனி ஆதிக்கம்",
+       "ஜிப்பரெல்லின் — அமைலேஸ் செயல்பாட்டை அதிகரிக்கிறது",
+       "சைட்டோகைனின் — மூப்படைதலைத் தூண்டுகிறது",
+       "எத்திலீன் — கனி பழுத்தல்"
+      ],
+      "explanation": "சைட்டோகைனின்கள் உண்மையில் மூப்படைதலைத் (இலைகள் முதுமையடைதல்) தாமதப்படுத்துகின்றன — இலைகளைப் பசுமையாக வைக்கின்றன. எனவே <mark class=\"key\">சைட்டோகைனின் — மூப்படைதலைத் தூண்டுகிறது</mark> என்பது தவறு.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஆக்சின்: நுனி ஆதிக்கம், தண்டுத் துண்டுகளில் வேர்விடுதல் · ஜிப்பரெல்லின்: தண்டு நீட்சி, விதை முளைத்தல், போல்டிங்.</li><li>எத்திலீன்: கனிகளைப் பழுக்க வைக்கும் வாயு ஹார்மோன் · அப்சிசிக் அமிலம் (ABA): 'அழுத்த ஹார்மோன்' — இலைத்துளைகளை மூடுகிறது, உறக்கநிலை, இலையுதிர்வை ஏற்படுத்துகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -333,7 +563,17 @@
       "None of these"
      ],
      "answer": 0,
-     "explanation": "Biscuits become soft when they absorb moisture from the air. The air inside a fridge is dry, so <mark class=\"key\">low humidity</mark> keeps them crisp.<div class=\"pts\"><b>📚 Also know</b><ul><li>Humidity = amount of water vapour in the air; it is measured by a hygrometer.</li><li>Silica gel packets are put in packages to absorb moisture.</li></ul></div>"
+     "explanation": "Biscuits become soft when they absorb moisture from the air. The air inside a fridge is dry, so <mark class=\"key\">low humidity</mark> keeps them crisp.<div class=\"pts\"><b>📚 Also know</b><ul><li>Humidity = amount of water vapour in the air; it is measured by a hygrometer.</li><li>Silica gel packets are put in packages to absorb moisture.</li></ul></div>",
+     "ta": {
+      "text": "குளிர்சாதனப் பெட்டியில் வைக்கப்படும் பிஸ்கட்டுகள் மொறுமொறுப்பாக இருப்பது எதனால்?",
+      "options": [
+       "குறைந்த ஈரப்பதம்",
+       "குறைந்த வெப்பநிலை",
+       "அதிகப் பாதுகாப்பு",
+       "இவற்றில் எதுவுமில்லை"
+      ],
+      "explanation": "காற்றிலிருந்து ஈரத்தை உறிஞ்சும்போது பிஸ்கட்டுகள் மென்மையாகின்றன. குளிர்சாதனப் பெட்டியினுள் காற்று வறண்டது; எனவே <mark class=\"key\">குறைந்த ஈரப்பதம்</mark> அவற்றை மொறுமொறுப்பாக வைக்கிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஈரப்பதம் = காற்றிலுள்ள நீராவியின் அளவு; அது ஈரமானி (hygrometer) மூலம் அளக்கப்படுகிறது.</li><li>ஈரத்தை உறிஞ்சச் சிப்பங்களில் சிலிக்கா ஜெல் பொட்டலங்கள் வைக்கப்படுகின்றன.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -346,7 +586,17 @@
       "African swine fever"
      ],
      "answer": 1,
-     "explanation": "In July 2022 (and again in August 2024) the WHO declared <mark class=\"key\">monkeypox (mpox)</mark> a Public Health Emergency of International Concern.<div class=\"pts\"><b>📚 Also know</b><ul><li>Mpox is caused by a virus of the Orthopoxvirus family (same family as smallpox).</li><li>COVID-19 was declared a PHEIC in January 2020 · WHO headquarters: Geneva.</li></ul></div>"
+     "explanation": "In July 2022 (and again in August 2024) the WHO declared <mark class=\"key\">monkeypox (mpox)</mark> a Public Health Emergency of International Concern.<div class=\"pts\"><b>📚 Also know</b><ul><li>Mpox is caused by a virus of the Orthopoxvirus family (same family as smallpox).</li><li>COVID-19 was declared a PHEIC in January 2020 · WHO headquarters: Geneva.</li></ul></div>",
+     "ta": {
+      "text": "அண்மையில் உலக சுகாதார நிறுவனம் எந்த நோய்ப் பரவலை 'பன்னாட்டுக் கவலைக்குரிய பொதுச் சுகாதார அவசரநிலை' என அறிவித்தது?",
+      "options": [
+       "தக்காளிக் காய்ச்சல்",
+       "குரங்கம்மை",
+       "பறவைக் காய்ச்சல்",
+       "ஆப்பிரிக்கப் பன்றிக் காய்ச்சல்"
+      ],
+      "explanation": "ஜூலை 2022-இலும் (மீண்டும் ஆகஸ்ட் 2024-இலும்) உலக சுகாதார நிறுவனம் <mark class=\"key\">குரங்கம்மையை (mpox)</mark> பன்னாட்டுக் கவலைக்குரிய பொதுச் சுகாதார அவசரநிலையாக அறிவித்தது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>குரங்கம்மை ஆர்த்தோபாக்ஸ் வைரஸ் குடும்பத்தைச் சேர்ந்த வைரஸால் ஏற்படுகிறது (பெரியம்மையின் அதே குடும்பம்).</li><li>கோவிட்-19 ஜனவரி 2020-இல் PHEIC என அறிவிக்கப்பட்டது · உலக சுகாதார நிறுவனத் தலைமையகம்: ஜெனீவா.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -359,7 +609,17 @@
       "Carbonate, bicarbonate and hydroxide"
      ],
      "answer": 3,
-     "explanation": "Alkalinity of water is its ability to neutralise acids. It comes mainly from <mark class=\"key\">carbonate, bicarbonate and hydroxide</mark> ions, which dissolve from rocks like limestone.<div class=\"pts\"><b>📚 Also know</b><ul><li>pH 7 is neutral; below 7 acidic, above 7 basic. Drinking water: pH 6.5–8.5.</li><li>Hardness of water is due to calcium and magnesium salts — temporary hardness (bicarbonates) is removed by boiling.</li></ul></div>"
+     "explanation": "Alkalinity of water is its ability to neutralise acids. It comes mainly from <mark class=\"key\">carbonate, bicarbonate and hydroxide</mark> ions, which dissolve from rocks like limestone.<div class=\"pts\"><b>📚 Also know</b><ul><li>pH 7 is neutral; below 7 acidic, above 7 basic. Drinking water: pH 6.5–8.5.</li><li>Hardness of water is due to calcium and magnesium salts — temporary hardness (bicarbonates) is removed by boiling.</li></ul></div>",
+     "ta": {
+      "text": "நீரின் இயற்கைக் காரத்தன்மைக்கு முக்கிய மூலங்களாக உள்ள பாறைகளில் இருப்பவை",
+      "options": [
+       "இரும்பு, அலுமினியம், கால்சியம்",
+       "போரேட்டுகள், சல்பேட்டுகள், பாஸ்பேட்டுகள்",
+       "கால்சியம், சோடியம், பொட்டாசியம்",
+       "கார்பனேட், பைகார்பனேட், ஹைட்ராக்சைடு"
+      ],
+      "explanation": "நீரின் காரத்தன்மை என்பது அமிலங்களை நடுநிலையாக்கும் அதன் திறன். இது முக்கியமாகச் சுண்ணாம்புக்கல் போன்ற பாறைகளிலிருந்து கரையும் <mark class=\"key\">கார்பனேட், பைகார்பனேட், ஹைட்ராக்சைடு</mark> அயனிகளிலிருந்து வருகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>pH 7 நடுநிலை; 7-க்குக் கீழ் அமிலம், 7-க்கு மேல் காரம். குடிநீர்: pH 6.5–8.5.</li><li>நீரின் கடினத்தன்மை கால்சியம், மெக்னீசியம் உப்புகளால் ஏற்படுகிறது — தற்காலிகக் கடினத்தன்மை (பைகார்பனேட்டுகள்) கொதிக்க வைப்பதால் நீங்கும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -372,7 +632,17 @@
       "Calcium"
      ],
      "answer": 2,
-     "explanation": "The thyroid gland uses <mark class=\"key\">iodine</mark> to make the hormones thyroxine (T4) and triiodothyronine (T3).<div class=\"pts\"><b>📚 Also know</b><ul><li>Lack of iodine causes goitre (swelling of the thyroid) — that is why iodised salt is used.</li><li>Thyroid hormones control metabolism; deficiency in children causes cretinism.</li></ul></div>"
+     "explanation": "The thyroid gland uses <mark class=\"key\">iodine</mark> to make the hormones thyroxine (T4) and triiodothyronine (T3).<div class=\"pts\"><b>📚 Also know</b><ul><li>Lack of iodine causes goitre (swelling of the thyroid) — that is why iodised salt is used.</li><li>Thyroid hormones control metabolism; deficiency in children causes cretinism.</li></ul></div>",
+     "ta": {
+      "text": "தைராய்டு சுரப்பியில் அதிக அளவில் சேரும் தனிமம்",
+      "options": [
+       "குளோரின்",
+       "புரோமின்",
+       "அயோடின்",
+       "கால்சியம்"
+      ],
+      "explanation": "தைராய்டு சுரப்பி <mark class=\"key\">அயோடினைப்</mark> பயன்படுத்தித் தைராக்சின் (T4), டிரைஅயோடோதைரோனின் (T3) ஹார்மோன்களை உருவாக்குகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அயோடின் குறைபாடு முன்கழுத்துக் கழலையை (goitre) ஏற்படுத்தும் — எனவே அயோடின் கலந்த உப்பு பயன்படுத்தப்படுகிறது.</li><li>தைராய்டு ஹார்மோன்கள் வளர்சிதை மாற்றத்தைக் கட்டுப்படுத்துகின்றன; குழந்தைகளில் குறைபாடு கிரெட்டினிசத்தை ஏற்படுத்தும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -385,7 +655,17 @@
       "Mendel"
      ],
      "answer": 3,
-     "explanation": "Gregor Johann <mark class=\"key\">Mendel</mark> found the laws of inheritance by experiments on pea plants (Pisum sativum), published in 1866.<div class=\"pts\"><b>📚 Also know</b><ul><li>Mendel's laws: dominance, segregation and independent assortment.</li><li>Monohybrid ratio 3 : 1 (phenotype), 1 : 2 : 1 (genotype) · Dihybrid ratio 9 : 3 : 3 : 1.</li><li>The word 'genetics' was coined by William Bateson.</li></ul></div>"
+     "explanation": "Gregor Johann <mark class=\"key\">Mendel</mark> found the laws of inheritance by experiments on pea plants (Pisum sativum), published in 1866.<div class=\"pts\"><b>📚 Also know</b><ul><li>Mendel's laws: dominance, segregation and independent assortment.</li><li>Monohybrid ratio 3 : 1 (phenotype), 1 : 2 : 1 (genotype) · Dihybrid ratio 9 : 3 : 3 : 1.</li><li>The word 'genetics' was coined by William Bateson.</li></ul></div>",
+     "ta": {
+      "text": "மரபியலின் தந்தை",
+      "options": [
+       "வோல்ஃப்",
+       "டார்வின்",
+       "வீஸ்மேன்",
+       "மெண்டல்"
+      ],
+      "explanation": "கிரிகர் ஜோஹன் <mark class=\"key\">மெண்டல்</mark> பட்டாணிச் செடிகளில் (பைசம் சட்டைவம்) சோதனைகள் செய்து பாரம்பரிய விதிகளைக் கண்டறிந்தார்; 1866-இல் வெளியிட்டார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மெண்டலின் விதிகள்: ஓங்குதன்மை, தனித்துப் பிரிதல், சார்பின்றி ஒதுங்குதல்.</li><li>ஒற்றைப்பண்புக் கலப்பு விகிதம் 3 : 1 (புறத்தோற்றம்), 1 : 2 : 1 (மரபணுவகை) · இருபண்புக் கலப்பு விகிதம் 9 : 3 : 3 : 1.</li><li>'மரபியல்' (genetics) என்ற சொல்லை உருவாக்கியவர் வில்லியம் பேட்சன்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -398,7 +678,17 @@
       "Funk"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">Karl Landsteiner</mark> discovered the A, B and O blood groups in 1900–01, and the Rh factor later (1940, with Wiener).<div class=\"pts\"><b>📚 Also know</b><ul><li>O negative is the universal donor; AB positive is the universal recipient.</li><li>Robert Brown discovered the cell nucleus · Casimir Funk coined the word 'vitamine' · Walter Cannon coined 'homeostasis'.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Karl Landsteiner</mark> discovered the A, B and O blood groups in 1900–01, and the Rh factor later (1940, with Wiener).<div class=\"pts\"><b>📚 Also know</b><ul><li>O negative is the universal donor; AB positive is the universal recipient.</li><li>Robert Brown discovered the cell nucleus · Casimir Funk coined the word 'vitamine' · Walter Cannon coined 'homeostasis'.</li></ul></div>",
+     "ta": {
+      "text": "இரத்த வகைகளைக் கண்டறிந்தவர்",
+      "options": [
+       "ராபர்ட் பிரவுன்",
+       "கேனன்",
+       "கார்ல் லேண்ட்ஸ்டெய்னர்",
+       "ஃபங்க்"
+      ],
+      "explanation": "<mark class=\"key\">கார்ல் லேண்ட்ஸ்டெய்னர்</mark> 1900–01-இல் A, B, O இரத்த வகைகளையும், பின்னர் Rh காரணியையும் (1940, வீனருடன்) கண்டறிந்தார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>O நெகட்டிவ் அனைவருக்கும் கொடுக்கக்கூடியவர்; AB பாசிட்டிவ் அனைவரிடமிருந்தும் பெறக்கூடியவர்.</li><li>ராபர்ட் பிரவுன் செல் உட்கருவைக் கண்டறிந்தார் · காசிமிர் ஃபங்க் 'வைட்டமின்' என்ற சொல்லை உருவாக்கினார் · வால்டர் கேனன் 'ஹோமியோஸ்டாசிஸ்' என்ற சொல்லை உருவாக்கினார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -411,7 +701,17 @@
       "No significant change"
      ],
      "answer": 1,
-     "explanation": "During meiosis (pachytene stage), non-sister chromatids of homologous chromosomes exchange parts. This gives <mark class=\"key\">recombination of genes</mark> — new combinations in the offspring.<div class=\"pts\"><b>📚 Also know</b><ul><li>The enzyme involved is recombinase · the cross-over points are called chiasmata.</li><li>Linkage keeps genes together; crossing over breaks linkage.</li></ul></div>"
+     "explanation": "During meiosis (pachytene stage), non-sister chromatids of homologous chromosomes exchange parts. This gives <mark class=\"key\">recombination of genes</mark> — new combinations in the offspring.<div class=\"pts\"><b>📚 Also know</b><ul><li>The enzyme involved is recombinase · the cross-over points are called chiasmata.</li><li>Linkage keeps genes together; crossing over breaks linkage.</li></ul></div>",
+     "ta": {
+      "text": "குறுக்கே கலத்தல் (crossing over) விளைவிப்பது",
+      "options": [
+       "சைட்டோபிளாச மறுசீரமைப்பு",
+       "மரபணுக்களின் மறுசேர்க்கை",
+       "முழுமையான பிணைப்பு",
+       "குறிப்பிடத்தக்க மாற்றம் இல்லை"
+      ],
+      "explanation": "குன்றல் பகுப்பின்போது (பாக்கிட்டீன் நிலை), ஒத்த குரோமோசோம்களின் சகோதரியல்லாத குரோமாடிட்கள் பகுதிகளைப் பரிமாறிக்கொள்கின்றன. இது <mark class=\"key\">மரபணுக்களின் மறுசேர்க்கையைத்</mark> தருகிறது — சந்ததியில் புதிய சேர்க்கைகள்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இதில் ஈடுபடும் நொதி ரீகாம்பினேஸ் · குறுக்கே கலக்கும் புள்ளிகள் கயாஸ்மாக்கள் எனப்படுகின்றன.</li><li>பிணைப்பு மரபணுக்களை ஒன்றாக வைக்கிறது; குறுக்கே கலத்தல் பிணைப்பை உடைக்கிறது.</li></ul></div>"
+     }
     }
    ]
   }
