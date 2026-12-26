@@ -136,11 +136,14 @@ def cmd_merge(datadir):
                 bysig = {osig(o): o for o in q["options"]}
                 sig = r["sig"] or [osig(o) for o in q["options"]]
                 assert set(sig) == set(bysig), ("option mismatch", k, r["file"])
-                tmap = {}
-                for L, sg in zip("ABCD", sig):
-                    v = r["o"].get(L, "=").strip()
-                    tmap[bysig[sg]] = "" if v in ("", "=") else D.rich(v)
-                q["ta"] = {"text": D.rich(r["q"].strip()), "options": [tmap[o] for o in q["options"]], "explanation": expl_ta(r["e"])}
+                vals = [r["o"].get(L, "=").strip() for L in "ABCD"]
+                vals = ["" if v in ("", "=") else D.rich(v) for v in vals]
+                cur = [osig(o) for o in q["options"]]
+                if cur == sig: opts = vals                      # same order as exported
+                else:                                           # options were shuffled since export
+                    assert len(set(sig)) == 4, ("ambiguous options after shuffle", k, r["file"])
+                    pos = {sg: i for i, sg in enumerate(sig)}; opts = [vals[pos[c]] for c in cur]
+                q["ta"] = {"text": D.rich(r["q"].strip()), "options": opts, "explanation": expl_ta(r["e"])}
                 assert q["ta"]["text"] and r["e"].strip(), ("empty Tamil", k, r["file"])
                 assert "==" in r["e"], ("Tamil solution needs ==answer==", k, r["file"])
                 used.add(k); have += 1

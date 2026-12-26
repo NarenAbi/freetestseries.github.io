@@ -29,7 +29,17 @@
       "₹27,500"
      ],
      "answer": 1,
-     "explanation": "For 2 years: CI − SI = P(r/100)<sup>2</sup> → 240 = P × (8/100)<sup>2</sup> = P × 64/10000.<br>P = 240 × 10000 / 64 = <mark class=\"key\">₹37,500</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For 3 years: CI − SI = P(r/100)<sup>2</sup>(3 + r/100).</li><li>The difference comes from 'interest on interest'.</li></ul></div>"
+     "explanation": "For 2 years: CI − SI = P(r/100)<sup>2</sup> → 240 = P × (8/100)<sup>2</sup> = P × 64/10000.<br>P = 240 × 10000 / 64 = <mark class=\"key\">₹37,500</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For 3 years: CI − SI = P(r/100)<sup>2</sup>(3 + r/100).</li><li>The difference comes from 'interest on interest'.</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு 8% வட்டி வீதத்தில் 2 ஆண்டுகளுக்கு ஒரு தொகையின் கூட்டுவட்டிக்கும் தனிவட்டிக்கும் உள்ள வித்தியாசம் ₹240 எனில், அசலைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "2 ஆண்டுகளுக்கு: கூட்டுவட்டி − தனிவட்டி = P(r/100)<sup>2</sup> → 240 = P × (8/100)<sup>2</sup> = P × 64/10000.<br>P = 240 × 10000 / 64 = <mark class=\"key\">₹37,500</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>3 ஆண்டுகளுக்கு: கூட்டுவட்டி − தனிவட்டி = P(r/100)<sup>2</sup>(3 + r/100).</li><li>இந்த வித்தியாசம் 'வட்டிக்கு வட்டி' காரணமாக வருகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "20 litres"
      ],
      "answer": 3,
-     "explanation": "We need the greatest number that divides 80, 100 and 120 exactly — the HCF.<br>HCF(80, 100, 120) = <mark class=\"key\">20 litres</mark><br><span class=\"tip\">💡 Tip: 'Greatest … exactly divides / measures' → HCF. 'Least … divisible by all / meet again' → LCM.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF of 80 and 100 is 20; 20 also divides 120.</li></ul></div>"
+     "explanation": "We need the greatest number that divides 80, 100 and 120 exactly — the HCF.<br>HCF(80, 100, 120) = <mark class=\"key\">20 litres</mark><br><span class=\"tip\">💡 Tip: 'Greatest … exactly divides / measures' → HCF. 'Least … divisible by all / meet again' → LCM.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF of 80 and 100 is 20; 20 also divides 120.</li></ul></div>",
+     "ta": {
+      "text": "80 லிட்டர், 100 லிட்டர், 120 லிட்டர் பாலைச் சரியாக அளக்கக்கூடிய பாத்திரத்தின் அதிகபட்ச கொள்ளளவு என்ன?",
+      "options": [
+       "40 லிட்டர்",
+       "30 லிட்டர்",
+       "10 லிட்டர்",
+       "20 லிட்டர்"
+      ],
+      "explanation": "80, 100, 120 ஆகியவற்றைச் சரியாக வகுக்கும் மிகப்பெரிய எண் தேவை — அதாவது மீ.பொ.கா.<br>மீ.பொ.கா.(80, 100, 120) = <mark class=\"key\">20 லிட்டர்</mark><br><span class=\"tip\">💡 குறிப்பு: 'சரியாக வகுக்கும் / அளக்கும் மிகப்பெரிய …' → மீ.பொ.கா. 'அனைத்தாலும் வகுபடும் மிகச்சிறிய … / மீண்டும் சந்திக்கும்' → மீ.சி.ம.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>80, 100-இன் மீ.பொ.கா. 20; 20 என்பது 120-ஐயும் வகுக்கும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "1/7"
      ],
      "answer": 0,
-     "explanation": "A leap year has 366 days = 52 weeks + 2 extra days.<br>The 2 extra days can be (Sun, Mon), (Mon, Tue), … (Sat, Sun) — 7 cases; Sunday appears in 2 of them.<br>Probability = <mark class=\"key\">2/7</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Ordinary year: 365 = 52 weeks + 1 day → probability of 53 Sundays = 1/7.</li></ul></div>"
+     "explanation": "A leap year has 366 days = 52 weeks + 2 extra days.<br>The 2 extra days can be (Sun, Mon), (Mon, Tue), … (Sat, Sun) — 7 cases; Sunday appears in 2 of them.<br>Probability = <mark class=\"key\">2/7</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Ordinary year: 365 = 52 weeks + 1 day → probability of 53 Sundays = 1/7.</li></ul></div>",
+     "ta": {
+      "text": "சமவாய்ப்பு முறையில் தேர்ந்தெடுக்கப்படும் ஒரு லீப் ஆண்டில் 53 ஞாயிற்றுக்கிழமைகள் இருப்பதற்கான நிகழ்தகவு என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "லீப் ஆண்டில் 366 நாட்கள் = 52 வாரங்கள் + 2 கூடுதல் நாட்கள்.<br>அந்த 2 நாட்கள் (ஞாயிறு, திங்கள்), (திங்கள், செவ்வாய்), … (சனி, ஞாயிறு) — 7 வாய்ப்புகள்; அவற்றில் 2-இல் ஞாயிறு வருகிறது.<br>நிகழ்தகவு = <mark class=\"key\">2/7</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சாதாரண ஆண்டு: 365 = 52 வாரங்கள் + 1 நாள் → 53 ஞாயிறுகளுக்கான நிகழ்தகவு = 1/7.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "₹10,000; ₹14,000; ₹4,000"
      ],
      "answer": 2,
-     "explanation": "Pay is shared in the ratio of work done per day: 1/5 : 1/6 : 1/10 = 6 : 5 : 3 (multiply by 30).<br>One part = 28,000/14 = 2,000 → <mark class=\"key\">₹12,000; ₹10,000; ₹6,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Working together for the same time, wages ∝ efficiency ∝ 1/(days taken).</li></ul></div>"
+     "explanation": "Pay is shared in the ratio of work done per day: 1/5 : 1/6 : 1/10 = 6 : 5 : 3 (multiply by 30).<br>One part = 28,000/14 = 2,000 → <mark class=\"key\">₹12,000; ₹10,000; ₹6,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Working together for the same time, wages ∝ efficiency ∝ 1/(days taken).</li></ul></div>",
+     "ta": {
+      "text": "X, Y, Z ஆகியோர் ஒரு வேலையை முறையே 5, 6, 10 நாட்களில் செய்வர். அனைவரும் சேர்ந்து வேலை செய்ததற்கு ₹28,000 வழங்கப்பட்டது. ஒவ்வொருவரின் பங்கையும் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "கூலி ஒரு நாளில் செய்யும் வேலையின் விகிதத்தில் பகிரப்படும்: 1/5 : 1/6 : 1/10 = 6 : 5 : 3 (30-ஆல் பெருக்க).<br>ஒரு பங்கு = 28,000/14 = 2,000 → <mark class=\"key\">₹12,000; ₹10,000; ₹6,000</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஒரே காலம் சேர்ந்து வேலை செய்தால், கூலி ∝ திறன் ∝ 1/(எடுத்துக்கொள்ளும் நாட்கள்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "15"
      ],
      "answer": 2,
-     "explanation": "In 1 day: man 1/5 + woman 1/10 = 3/10 of the work. Remaining 7/10 must come from boys.<br>Each boy does 1/20 per day → boys = (7/10) ÷ (1/20) = <mark class=\"key\">14</mark><br><span class=\"tip\">💡 Tip: Take work = 20 units: man 4, woman 2, boy 1 per day → 20 − 6 = 14 boys.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Units method: total work = LCM of the days; each person's units per day = LCM ÷ their days.</li></ul></div>"
+     "explanation": "In 1 day: man 1/5 + woman 1/10 = 3/10 of the work. Remaining 7/10 must come from boys.<br>Each boy does 1/20 per day → boys = (7/10) ÷ (1/20) = <mark class=\"key\">14</mark><br><span class=\"tip\">💡 Tip: Take work = 20 units: man 4, woman 2, boy 1 per day → 20 − 6 = 14 boys.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Units method: total work = LCM of the days; each person's units per day = LCM ÷ their days.</li></ul></div>",
+     "ta": {
+      "text": "ஓர் ஆண், ஒரு பெண், ஒரு சிறுவன் ஒரு வேலையை முறையே 5, 10, 20 நாட்களில் செய்வர். ஓர் ஆணும் ஒரு பெண்ணும் அந்த வேலையை 1 நாளில் முடிக்க எத்தனை சிறுவர்கள் உதவ வேண்டும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "1 நாளில்: ஆண் 1/5 + பெண் 1/10 = வேலையின் 3/10. மீதி 7/10 சிறுவர்களால் செய்யப்பட வேண்டும்.<br>ஒரு சிறுவன் நாளுக்கு 1/20 செய்வான் → சிறுவர்கள் = (7/10) ÷ (1/20) = <mark class=\"key\">14</mark><br><span class=\"tip\">💡 குறிப்பு: வேலை = 20 அலகுகள் என எடுக்க: ஆண் நாளுக்கு 4, பெண் 2, சிறுவன் 1 → 20 − 6 = 14 சிறுவர்கள்.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அலகு முறை: மொத்த வேலை = நாட்களின் மீ.சி.ம.; ஒவ்வொருவரின் நாள் அலகுகள் = மீ.சி.ம. ÷ அவரது நாட்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "25"
      ],
      "answer": 2,
-     "explanation": "Take work = LCM(40, 48, 60) = 240 units → A+B = 6, B+C = 5, C+A = 4 units/day.<br>2(A+B+C) = 15 → A+B+C = 7.5 units/day → 240/7.5 = <mark class=\"key\">32 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Adding the three pair-rates counts each person twice — so halve it.</li></ul></div>"
+     "explanation": "Take work = LCM(40, 48, 60) = 240 units → A+B = 6, B+C = 5, C+A = 4 units/day.<br>2(A+B+C) = 15 → A+B+C = 7.5 units/day → 240/7.5 = <mark class=\"key\">32 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Adding the three pair-rates counts each person twice — so halve it.</li></ul></div>",
+     "ta": {
+      "text": "A, B இருவரும் ஒரு வேலையை 40 நாட்களிலும், B, C இருவரும் 48 நாட்களிலும், C, A இருவரும் 60 நாட்களிலும் முடிப்பர். மூவரும் சேர்ந்து அதை எத்தனை நாட்களில் முடிப்பர்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "வேலை = மீ.சி.ம.(40, 48, 60) = 240 அலகுகள் → A+B = 6, B+C = 5, C+A = 4 அலகுகள்/நாள்.<br>2(A+B+C) = 15 → A+B+C = 7.5 அலகுகள்/நாள் → 240/7.5 = <mark class=\"key\">32 நாட்கள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மூன்று இணை வீதங்களைக் கூட்டினால் ஒவ்வொருவரும் இருமுறை கணக்கிடப்படுவர் — எனவே பாதியாக்கவும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "228 cm²"
      ],
      "answer": 1,
-     "explanation": "New cuboid = 9 × 3 × 3 cm.<br>TSA = 2(lb + bh + hl) = 2(27 + 9 + 27) = 2 × 63 = <mark class=\"key\">126 cm²</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: 3 cubes have 18 faces of 9 cm² = 162; 4 faces get hidden → 14 × 9 = 126 ✓</li></ul></div>"
+     "explanation": "New cuboid = 9 × 3 × 3 cm.<br>TSA = 2(lb + bh + hl) = 2(27 + 9 + 27) = 2 × 63 = <mark class=\"key\">126 cm²</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: 3 cubes have 18 faces of 9 cm² = 162; 4 faces get hidden → 14 × 9 = 126 ✓</li></ul></div>",
+     "ta": {
+      "text": "3 செ.மீ. பக்கமுடைய மூன்று சம கனசதுரங்கள் ஒன்றன்பின் ஒன்றாக இணைக்கப்படுகின்றன. உருவாகும் கனச்செவ்வகத்தின் மொத்தப் புறப்பரப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "புதிய கனச்செவ்வகம் = 9 × 3 × 3 செ.மீ.<br>மொத்தப் புறப்பரப்பு = 2(lb + bh + hl) = 2(27 + 9 + 27) = 2 × 63 = <mark class=\"key\">126 cm²</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சரிபார்ப்பு: 3 கனசதுரங்களுக்கு 9 cm² அளவுள்ள 18 முகங்கள் = 162; 4 முகங்கள் மறைகின்றன → 14 × 9 = 126 ✓</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "₹4,000"
      ],
      "answer": 0,
-     "explanation": "SI for 12 years at 5% = 60% of P → 0.6P = 3,600 → P = <mark class=\"key\">₹6,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>P = 100 × SI / (N × R) = 100 × 3600 / 60 = 6000.</li></ul></div>"
+     "explanation": "SI for 12 years at 5% = 60% of P → 0.6P = 3,600 → P = <mark class=\"key\">₹6,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>P = 100 × SI / (N × R) = 100 × 3600 / 60 = 6000.</li></ul></div>",
+     "ta": {
+      "text": "தீபிகா ஒரு தொகைக்கு ஆண்டுக்கு 5% வட்டி வீதத்தில் 12 ஆண்டுகளுக்கு ₹3,600 தனிவட்டியாகச் செலுத்தினார். அந்தத் தொகையைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "5% வீதத்தில் 12 ஆண்டுகளுக்கான தனிவட்டி = P-இன் 60% → 0.6P = 3,600 → P = <mark class=\"key\">₹6,000</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>P = 100 × தனிவட்டி / (N × R) = 100 × 3600 / 60 = 6000.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "Equal to their HCF"
      ],
      "answer": 1,
-     "explanation": "For co-prime numbers HCF = 1, so LCM = product = <mark class=\"key\">119</mark> (119 = 7 × 17).<div class=\"pts\"><b>📚 Also know</b><ul><li>HCF × LCM = product of the two numbers.</li></ul></div>"
+     "explanation": "For co-prime numbers HCF = 1, so LCM = product = <mark class=\"key\">119</mark> (119 = 7 × 17).<div class=\"pts\"><b>📚 Also know</b><ul><li>HCF × LCM = product of the two numbers.</li></ul></div>",
+     "ta": {
+      "text": "இரண்டு சார்பகா எண்களின் பெருக்கற்பலன் 119. அவற்றின் மீ.சி.ம.-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       "அவற்றின் மீ.பொ.கா.-க்குச் சமம்"
+      ],
+      "explanation": "சார்பகா எண்களுக்கு மீ.பொ.கா. = 1, எனவே மீ.சி.ம. = பெருக்கற்பலன் = <mark class=\"key\">119</mark> (119 = 7 × 17).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மீ.பொ.கா. × மீ.சி.ம. = இரு எண்களின் பெருக்கற்பலன்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "21"
      ],
      "answer": 2,
-     "explanation": "425 = 5² × 17 · 255 = 3 × 5 × 17 · 4131 = 3⁵ × 17. Common factor = <mark class=\"key\">17</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Greatest number that divides exactly' = HCF.</li></ul></div>"
+     "explanation": "425 = 5² × 17 · 255 = 3 × 5 × 17 · 4131 = 3⁵ × 17. Common factor = <mark class=\"key\">17</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Greatest number that divides exactly' = HCF.</li></ul></div>",
+     "ta": {
+      "text": "425, 4131, 255 ஆகியவற்றைச் சரியாக வகுக்கும் மிகப்பெரிய எண்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "425 = 5² × 17 · 255 = 3 × 5 × 17 · 4131 = 3⁵ × 17. பொதுக் காரணி = <mark class=\"key\">17</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>'சரியாக வகுக்கும் மிகப்பெரிய எண்' = மீ.பொ.கா.</li></ul></div>"
+     }
     }
    ]
   },
@@ -164,7 +264,17 @@
       "16"
      ],
      "answer": 0,
-     "explanation": "Replace: 4 − 3 × 5 + 30 ÷ 2.<br>BODMAS: 3 × 5 = 15, 30 ÷ 2 = 15 → 4 − 15 + 15 = <mark class=\"key\">4</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Always do ÷ and × before + and − after replacing the symbols.</li></ul></div>"
+     "explanation": "Replace: 4 − 3 × 5 + 30 ÷ 2.<br>BODMAS: 3 × 5 = 15, 30 ÷ 2 = 15 → 4 − 15 + 15 = <mark class=\"key\">4</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Always do ÷ and × before + and − after replacing the symbols.</li></ul></div>",
+     "ta": {
+      "text": "A என்பது +, B என்பது −, C என்பது ×, D என்பது ÷ எனில், 4 B 3 C 5 A 30 D 2-இன் மதிப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மாற்றுக: 4 − 3 × 5 + 30 ÷ 2.<br>BODMAS: 3 × 5 = 15, 30 ÷ 2 = 15 → 4 − 15 + 15 = <mark class=\"key\">4</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>குறியீடுகளை மாற்றிய பின், எப்போதும் ÷, × ஆகியவற்றை +, − க்கு முன் செய்யவும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -177,7 +287,17 @@
       "144"
      ],
      "answer": 1,
-     "explanation": "Each term is the sum of the two before: 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, <mark class=\"key\">233</mark> (13th).<div class=\"pts\"><b>📚 Also know</b><ul><li>Consecutive Fibonacci ratios approach the golden ratio 1.618.</li></ul></div>"
+     "explanation": "Each term is the sum of the two before: 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, <mark class=\"key\">233</mark> (13th).<div class=\"pts\"><b>📚 Also know</b><ul><li>Consecutive Fibonacci ratios approach the golden ratio 1.618.</li></ul></div>",
+     "ta": {
+      "text": "1, 1, 2, 3, 5, … என்ற ஃபிபோனச்சி தொடரின் 13-ஆவது எண்ணைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஒவ்வொரு உறுப்பும் முந்தைய இரண்டு உறுப்புகளின் கூடுதல்: 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, <mark class=\"key\">233</mark> (13-ஆவது).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அடுத்தடுத்த ஃபிபோனச்சி எண்களின் விகிதம் தங்க விகிதம் 1.618-ஐ நெருங்கும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -190,7 +310,17 @@
       "29 V 25"
      ],
      "answer": 2,
-     "explanation": "Look at the three parts separately.<br>First numbers: 16, 18, 21, 25 → +2, +3, +4, so next +5 = 30.<br>Letters: D(4), G(7), K(11), P(16) → +3, +4, +5, so next +6 = 22 = V.<br>Last numbers: 7, 10, 14, 19 → +3, +4, +5, so next +6 = 25.<br>Answer: <mark class=\"key\">30 V 25</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Letter positions: A1 E5 J10 O15 T20 Y25 — the 'EJOTY' trick makes counting fast.</li><li>In mixed series, split the number and letter parts and solve each one alone.</li></ul></div>"
+     "explanation": "Look at the three parts separately.<br>First numbers: 16, 18, 21, 25 → +2, +3, +4, so next +5 = 30.<br>Letters: D(4), G(7), K(11), P(16) → +3, +4, +5, so next +6 = 22 = V.<br>Last numbers: 7, 10, 14, 19 → +3, +4, +5, so next +6 = 25.<br>Answer: <mark class=\"key\">30 V 25</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Letter positions: A1 E5 J10 O15 T20 Y25 — the 'EJOTY' trick makes counting fast.</li><li>In mixed series, split the number and letter parts and solve each one alone.</li></ul></div>",
+     "ta": {
+      "text": "விடுபட்ட உறுப்பைக் காண்க: 16 D 7, 18 G 10, 21 K 14, 25 P 19, ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மூன்று பகுதிகளையும் தனித்தனியாகப் பார்க்கவும்.<br>முதல் எண்கள்: 16, 18, 21, 25 → +2, +3, +4, எனவே அடுத்து +5 = 30.<br>எழுத்துக்கள்: D(4), G(7), K(11), P(16) → +3, +4, +5, எனவே அடுத்து +6 = 22 = V.<br>கடைசி எண்கள்: 7, 10, 14, 19 → +3, +4, +5, எனவே அடுத்து +6 = 25.<br>விடை: <mark class=\"key\">30 V 25</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எழுத்து இடங்கள்: A1 E5 J10 O15 T20 Y25 — 'EJOTY' நுட்பம் எண்ணுவதை வேகமாக்கும்.</li><li>கலப்புத் தொடர்களில் எண் பகுதியையும் எழுத்துப் பகுதியையும் பிரித்து, ஒவ்வொன்றையும் தனியாகத் தீர்க்கவும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -203,7 +333,17 @@
       "NROW"
      ],
      "answer": 3,
-     "explanation": "Each letter is replaced by its opposite letter (A↔Z, B↔Y, C↔X …). The pair always adds to 27.<br>B(2)→Y(25), E(5)→V(22), A(1)→Z(26), T(20)→G(7) ✓<br>M(13)→N(14), I(9)→R(18), L(12)→O(15), D(4)→W(23) → <mark class=\"key\">NROW</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Opposite pairs to remember: A-Z, B-Y, C-X, D-W, E-V, F-U, G-T, H-S, I-R, J-Q, K-P, L-O, M-N.</li><li>Quick check: position + opposite position = 27.</li></ul></div>"
+     "explanation": "Each letter is replaced by its opposite letter (A↔Z, B↔Y, C↔X …). The pair always adds to 27.<br>B(2)→Y(25), E(5)→V(22), A(1)→Z(26), T(20)→G(7) ✓<br>M(13)→N(14), I(9)→R(18), L(12)→O(15), D(4)→W(23) → <mark class=\"key\">NROW</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Opposite pairs to remember: A-Z, B-Y, C-X, D-W, E-V, F-U, G-T, H-S, I-R, J-Q, K-P, L-O, M-N.</li><li>Quick check: position + opposite position = 27.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு குறிப்பிட்ட குறியீட்டு மொழியில் BEAT என்பது YVZG என எழுதப்படுகிறது. அதே குறியீட்டில் MILD எவ்வாறு எழுதப்படும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஒவ்வொரு எழுத்தும் அதன் எதிர் எழுத்தால் மாற்றப்படுகிறது (A↔Z, B↔Y, C↔X …). இந்த இணையின் கூடுதல் எப்போதும் 27.<br>B(2)→Y(25), E(5)→V(22), A(1)→Z(26), T(20)→G(7) ✓<br>M(13)→N(14), I(9)→R(18), L(12)→O(15), D(4)→W(23) → <mark class=\"key\">NROW</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நினைவில் கொள்ள வேண்டிய எதிர் இணைகள்: A-Z, B-Y, C-X, D-W, E-V, F-U, G-T, H-S, I-R, J-Q, K-P, L-O, M-N.</li><li>விரைவுச் சரிபார்ப்பு: இடம் + எதிர் இடம் = 27.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -216,7 +356,17 @@
       "SSUG"
      ],
      "answer": 0,
-     "explanation": "Find the rule in the first pair: R(18)→N(14) is −4, J(10)→N(14) is +4, P(16)→L(12) is −4, L(12)→P(16) is +4.<br>So the pattern is −4, +4, −4, +4.<br>Y(25)−4 = U, A(1)+4 = E, W(23)−4 = S, C(3)+4 = G → <mark class=\"key\">UESG</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>In letter analogies, write the position number under each letter — the rule becomes easy to see.</li></ul></div>"
+     "explanation": "Find the rule in the first pair: R(18)→N(14) is −4, J(10)→N(14) is +4, P(16)→L(12) is −4, L(12)→P(16) is +4.<br>So the pattern is −4, +4, −4, +4.<br>Y(25)−4 = U, A(1)+4 = E, W(23)−4 = S, C(3)+4 = G → <mark class=\"key\">UESG</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>In letter analogies, write the position number under each letter — the rule becomes easy to see.</li></ul></div>",
+     "ta": {
+      "text": "RJPL : NNLP :: YAWC : ?  (A = 1, B = 2, C = 3, …, Z = 26)",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "முதல் இணையில் விதியைக் காண்க: R(18)→N(14) என்பது −4, J(10)→N(14) என்பது +4, P(16)→L(12) என்பது −4, L(12)→P(16) என்பது +4.<br>எனவே அமைப்பு −4, +4, −4, +4.<br>Y(25)−4 = U, A(1)+4 = E, W(23)−4 = S, C(3)+4 = G → <mark class=\"key\">UESG</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எழுத்து ஒப்புமைகளில், ஒவ்வொரு எழுத்தின் கீழும் அதன் இட எண்ணை எழுதினால் விதி எளிதாகத் தெரியும்.</li></ul></div>"
+     }
     }
    ]
   },
@@ -234,7 +384,17 @@
       "(I), (II) and (IV) only"
      ],
      "answer": 3,
-     "explanation": "The Home Rule Movement was started by Annie Besant and Tilak (1916), not by the Justice Party. The rest are true: <mark class=\"key\">(I), (II) and (IV)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Staff Selection Board: 1924 → Madras Service Commission: 1929 (first in India).</li><li>The Justice Party opposed the Home Rule League, as it saw it as dominated by the upper castes.</li></ul></div>"
+     "explanation": "The Home Rule Movement was started by Annie Besant and Tilak (1916), not by the Justice Party. The rest are true: <mark class=\"key\">(I), (II) and (IV)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Staff Selection Board: 1924 → Madras Service Commission: 1929 (first in India).</li><li>The Justice Party opposed the Home Rule League, as it saw it as dominated by the upper castes.</li></ul></div>",
+     "ta": {
+      "text": "நீதிக்கட்சி பற்றிய எந்தக் கூற்றுகள் சரியானவை?<br>(I) இது இந்தியாவில் பிராமணரல்லாதோர் இயக்கத்தின் ஊற்றுக்கண் ஆகும்.<br>(II) இதன் ஆட்சி அரசு அலுவலர்களைத் தேர்ந்தெடுக்கப் பணியாளர் தேர்வு வாரியத்தை நிறுவியது.<br>(III) இது இந்தியா முழுவதும் தன்னாட்சி இயக்கத்தை முன்மொழிந்தது.<br>(IV) இது இந்து சமய அறநிலையச் சட்டத்தை அறிமுகப்படுத்தியது.",
+      "options": [
+       "(I) மற்றும் (II) மட்டும்",
+       "(I) மற்றும் (IV) மட்டும்",
+       "(I), (II) மற்றும் (III) மட்டும்",
+       "(I), (II) மற்றும் (IV) மட்டும்"
+      ],
+      "explanation": "தன்னாட்சி இயக்கத்தை (1916) அன்னி பெசன்டும் திலகரும் தொடங்கினர்; நீதிக்கட்சி அல்ல. மற்றவை சரி: <mark class=\"key\">(I), (II) மற்றும் (IV)</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பணியாளர் தேர்வு வாரியம்: 1924 → சென்னை பணியாளர் தேர்வாணையம்: 1929 (இந்தியாவில் முதன்முதலில்).</li><li>தன்னாட்சிக் கழகம் உயர் சாதியினரின் ஆதிக்கத்தில் இருப்பதாகக் கருதியதால் நீதிக்கட்சி அதை எதிர்த்தது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -247,7 +407,17 @@
       "(c) only"
      ],
      "answer": 0,
-     "explanation": "Ayothidas Pandithar started 'Oru Paisa Tamizhan' in 1907 (later 'Tamizhan'). The Rahnumai Mazdayasnan Sabha was a PARSI reform body (Naoroji Furdonji, Dadabhai Naoroji). So <mark class=\"key\">(a) only</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Ayothidas Pandithar founded the Sakya Buddhist Society (1898) and the Dravida Mahajana Sabha (1891).</li><li>Serampore (Bengal) Baptist mission: William Carey, 1800.</li></ul></div>"
+     "explanation": "Ayothidas Pandithar started 'Oru Paisa Tamizhan' in 1907 (later 'Tamizhan'). The Rahnumai Mazdayasnan Sabha was a PARSI reform body (Naoroji Furdonji, Dadabhai Naoroji). So <mark class=\"key\">(a) only</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Ayothidas Pandithar founded the Sakya Buddhist Society (1898) and the Dravida Mahajana Sabha (1891).</li><li>Serampore (Bengal) Baptist mission: William Carey, 1800.</li></ul></div>",
+     "ta": {
+      "text": "சரியான கூற்று(களை)த் தேர்வு செய்க:<br>(a) அயோத்திதாச பண்டிதர் 'ஒரு பைசா தமிழன்' என்ற பெயரில் வாராந்திரப் பத்திரிகை ஒன்றைத் தொடங்கினார்.<br>(b) செராம்பூர் மதப்பரப்பாளர்களே இந்தியாவிற்கு இரண்டாவதாக வருகை தந்த நற்செய்தி பாப்டிஸ்ட் மறைப்பணியாளர்கள் ஆவர்.<br>(c) ரஹ்னுமாய் மஸ்தயஸ்னன் சபா 1851-இல் பௌத்தர்களால் நிறுவப்பட்டது.",
+      "options": [
+       "(a) மட்டும்",
+       "(a) மற்றும் (b) மட்டும்",
+       "(a) மற்றும் (c) மட்டும்",
+       "(c) மட்டும்"
+      ],
+      "explanation": "அயோத்திதாச பண்டிதர் 1907-இல் 'ஒரு பைசா தமிழன்' இதழைத் தொடங்கினார் (பின்னர் 'தமிழன்'). ரஹ்னுமாய் மஸ்தயஸ்னன் சபா ஒரு பார்சி சீர்திருத்த அமைப்பு (நௌரோஜி ஃபர்தூன்ஜி, தாதாபாய் நௌரோஜி). எனவே <mark class=\"key\">(a) மட்டும்</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அயோத்திதாச பண்டிதர் சாக்கிய பௌத்த சங்கத்தையும் (1898) திராவிட மகாஜன சபையையும் (1891) நிறுவினார்.</li><li>செராம்பூர் (வங்காளம்) பாப்டிஸ்ட் மிஷன்: வில்லியம் கேரி, 1800.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -260,7 +430,17 @@
       "3, 1, 4, 2"
      ],
      "answer": 2,
-     "explanation": "Rajaraja I (985–1014) → Kulottunga I (1070–1120) → Vikrama Chola (1118–1135) → Kulottunga II (1133–1150).<br>Order: <mark class=\"key\">1, 3, 2, 4</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Rajaraja I built the Brihadeeswarar temple, Thanjavur (1010) · Rajendra I built Gangaikonda Cholapuram.</li><li>Kulottunga I abolished tolls — called 'Sungam Thavirtha Cholan'.</li><li>Kulottunga II was a patron of Sekkizhar (Periya Puranam).</li></ul></div>"
+     "explanation": "Rajaraja I (985–1014) → Kulottunga I (1070–1120) → Vikrama Chola (1118–1135) → Kulottunga II (1133–1150).<br>Order: <mark class=\"key\">1, 3, 2, 4</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Rajaraja I built the Brihadeeswarar temple, Thanjavur (1010) · Rajendra I built Gangaikonda Cholapuram.</li><li>Kulottunga I abolished tolls — called 'Sungam Thavirtha Cholan'.</li><li>Kulottunga II was a patron of Sekkizhar (Periya Puranam).</li></ul></div>",
+     "ta": {
+      "text": "சோழ மன்னர்களைக் காலவரிசைப்படி வரிசைப்படுத்துக:<br>1. முதலாம் இராஜராஜன் 2. விக்கிரம சோழன் 3. முதலாம் குலோத்துங்கன் 4. இரண்டாம் குலோத்துங்கன்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "முதலாம் இராஜராஜன் (985–1014) → முதலாம் குலோத்துங்கன் (1070–1120) → விக்கிரம சோழன் (1118–1135) → இரண்டாம் குலோத்துங்கன் (1133–1150).<br>வரிசை: <mark class=\"key\">1, 3, 2, 4</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதலாம் இராஜராஜன் தஞ்சை பெருவுடையார் (பிரகதீஸ்வரர்) கோயிலைக் கட்டினார் (1010) · முதலாம் இராஜேந்திரன் கங்கைகொண்ட சோழபுரத்தைக் கட்டினார்.</li><li>முதலாம் குலோத்துங்கன் சுங்க வரியை நீக்கியதால் 'சுங்கம் தவிர்த்த சோழன்' என அழைக்கப்பட்டார்.</li><li>இரண்டாம் குலோத்துங்கன் சேக்கிழாரை (பெரியபுராணம்) ஆதரித்தார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -273,7 +453,17 @@
       "(iii) and (iv) only"
      ],
      "answer": 2,
-     "explanation": "Kural 510: 'Theraan thelivum therindhaankan aiyuravum theeraa idumbai tharum' — trusting someone untested and doubting someone tested both bring endless sorrow. So <mark class=\"key\">(i) and (ii)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>This Kural is in 'Therindhu Thelidhal' (choosing after testing), Porutpal.</li><li>Thirukkural: 133 adhikarams × 10 = 1330 kurals; 3 parts — Aram 38, Porul 70, Inbam 25 adhikarams.</li></ul></div>"
+     "explanation": "Kural 510: 'Theraan thelivum therindhaankan aiyuravum theeraa idumbai tharum' — trusting someone untested and doubting someone tested both bring endless sorrow. So <mark class=\"key\">(i) and (ii)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>This Kural is in 'Therindhu Thelidhal' (choosing after testing), Porutpal.</li><li>Thirukkural: 133 adhikarams × 10 = 1330 kurals; 3 parts — Aram 38, Porul 70, Inbam 25 adhikarams.</li></ul></div>",
+     "ta": {
+      "text": "தீராத துன்பத்தைத் தருவது எது என வள்ளுவர் கூறுகிறார்?<br>(i) ஆராயாமல் ஒருவரை நண்பராகத் தேர்ந்தெடுத்தல்<br>(ii) ஆராய்ந்து தெளிந்த நண்பரை ஐயப்படுதல்<br>(iii) அன்புடையவராக இருத்தல்<br>(iv) பண்பட்ட நாகரிகத்தைப் போற்றுதல்",
+      "options": [
+       "(i) மட்டும்",
+       "(ii) மற்றும் (iii) மட்டும்",
+       "(i) மற்றும் (ii) மட்டும்",
+       "(iii) மற்றும் (iv) மட்டும்"
+      ],
+      "explanation": "குறள் 510: 'தேரான் தெளிவும் தெளிந்தான்கண் ஐயுறவும் தீரா இடும்பை தரும்' — ஆராயாதவரை நம்புவதும், ஆராய்ந்து தெளிந்தவரை ஐயுறுவதும் தீராத துன்பம் தரும். எனவே <mark class=\"key\">(i) மற்றும் (ii)</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இக்குறள் பொருட்பாலில் 'தெரிந்து தெளிதல்' அதிகாரத்தில் உள்ளது.</li><li>திருக்குறள்: 133 அதிகாரங்கள் × 10 = 1330 குறள்கள்; 3 பால்கள் — அறம் 38, பொருள் 70, இன்பம் 25 அதிகாரங்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -286,7 +476,17 @@
       "Playing dice without a board"
      ],
      "answer": 3,
-     "explanation": "Kural 401: 'Arangindri vattaadi attre nirampiya nool indrik kottik kolal' — speaking in an assembly without full learning is like <mark class=\"key\">playing dice without a board</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>This is the first Kural of the adhikaram 'Kallaamai' (lack of learning).</li><li>'Kalvi' adhikaram: 'Kedil vizhuchelvam kalvi…' — learning is the wealth that never decays.</li></ul></div>"
+     "explanation": "Kural 401: 'Arangindri vattaadi attre nirampiya nool indrik kottik kolal' — speaking in an assembly without full learning is like <mark class=\"key\">playing dice without a board</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>This is the first Kural of the adhikaram 'Kallaamai' (lack of learning).</li><li>'Kalvi' adhikaram: 'Kedil vizhuchelvam kalvi…' — learning is the wealth that never decays.</li></ul></div>",
+     "ta": {
+      "text": "'முழுமையாகக் கற்காமல் கற்றோர் அவையில் பேசுவது …' போன்றது — வள்ளுவர் கூறும் உவமை எது?",
+      "options": [
+       "மனிதனுக்கும் விலங்குக்கும் உள்ள வேறுபாடு",
+       "முலையில்லாப் பெண் ஏங்குதல்",
+       "மண்ணால் செய்த பொம்மையின் அழகு",
+       "அரங்கு இல்லாமல் சூதாடுதல்"
+      ],
+      "explanation": "குறள் 401: 'அரங்கின்றி வட்டாடி யற்றே நிரம்பிய நூலின்றிக் கோட்டி கொளல்' — நிறைந்த கல்வியின்றி அவையில் பேசுவது <mark class=\"key\">அரங்கு இல்லாமல் சூதாடுவதைப்</mark> போன்றது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இது 'கல்லாமை' அதிகாரத்தின் முதல் குறள்.</li><li>'கல்வி' அதிகாரம்: 'கேடில் விழுச்செல்வம் கல்வி யொருவற்கு மாடல்ல மற்றை யவை' — அழியாத செல்வம் கல்வியே.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -299,7 +499,17 @@
       "4, 1, 3, 2"
      ],
      "answer": 1,
-     "explanation": "Kural 385: 'Iyatralum eettalum kaathalum kaatha vaguththalum valladhu arasu' — create (iyatral), acquire (eettal), protect (kaathal) and plan its use (vaguththal).<br>Order: <mark class=\"key\">2, 3, 1, 4</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>This Kural is in the adhikaram 'Iraimaatchi' (greatness of a king).</li><li>Valluvar is also called Poyyamozhi Pulavar, Theyva Pulavar, Naayanar, Senaap Pothar.</li></ul></div>"
+     "explanation": "Kural 385: 'Iyatralum eettalum kaathalum kaatha vaguththalum valladhu arasu' — create (iyatral), acquire (eettal), protect (kaathal) and plan its use (vaguththal).<br>Order: <mark class=\"key\">2, 3, 1, 4</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>This Kural is in the adhikaram 'Iraimaatchi' (greatness of a king).</li><li>Valluvar is also called Poyyamozhi Pulavar, Theyva Pulavar, Naayanar, Senaap Pothar.</li></ul></div>",
+     "ta": {
+      "text": "வள்ளுவர் கூறும் வரிசைப்படி அரசனின் கடமைகளை வரிசைப்படுத்துக:<br>1. காத்தல் 2. இயற்றல் (பொருள் உருவாக்குதல்) 3. ஈட்டல் 4. காத்த வகுத்தல்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "குறள் 385: 'இயற்றலும் ஈட்டலும் காத்தலும் காத்த வகுத்தலும் வல்ல தரசு' — இயற்றல், ஈட்டல், காத்தல், வகுத்தல்.<br>வரிசை: <mark class=\"key\">2, 3, 1, 4</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இக்குறள் 'இறைமாட்சி' அதிகாரத்தில் உள்ளது.</li><li>வள்ளுவர் பொய்யாமொழிப் புலவர், தெய்வப் புலவர், நாயனார், செந்நாப் போதார் எனவும் அழைக்கப்படுகிறார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -312,7 +522,17 @@
       "Ku. Alagirisami"
      ],
      "answer": 3,
-     "explanation": "'Anbalippu' is a short story collection by <mark class=\"key\">Ku. Alagirisami</mark>, which won the Sahitya Akademi Award (1970).<div class=\"pts\"><b>📚 Also know</b><ul><li>T. Janakiraman — 'Mogamul', 'Sakthi Vaidhyam' (Sahitya Akademi) · Rajam Krishnan — 'Verukku Neer' · Thilagavathi — 'Kal Maram'.</li><li>Pudhumaipithan is called the father of the modern Tamil short story.</li></ul></div>"
+     "explanation": "'Anbalippu' is a short story collection by <mark class=\"key\">Ku. Alagirisami</mark>, which won the Sahitya Akademi Award (1970).<div class=\"pts\"><b>📚 Also know</b><ul><li>T. Janakiraman — 'Mogamul', 'Sakthi Vaidhyam' (Sahitya Akademi) · Rajam Krishnan — 'Verukku Neer' · Thilagavathi — 'Kal Maram'.</li><li>Pudhumaipithan is called the father of the modern Tamil short story.</li></ul></div>",
+     "ta": {
+      "text": "'அன்பளிப்பு' என்ற சிறுகதையின் ஆசிரியர் யார்?",
+      "options": [
+       "தி. ஜானகிராமன்",
+       "ராஜம் கிருஷ்ணன்",
+       "திலகவதி",
+       "கு. அழகிரிசாமி"
+      ],
+      "explanation": "'அன்பளிப்பு' <mark class=\"key\">கு. அழகிரிசாமி</mark> எழுதிய சிறுகதைத் தொகுப்பு; இது சாகித்ய அகாதெமி விருது (1970) பெற்றது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தி. ஜானகிராமன் — 'மோகமுள்', 'சக்தி வைத்தியம்' (சாகித்ய அகாதெமி) · ராஜம் கிருஷ்ணன் — 'வேருக்கு நீர்' · திலகவதி — 'கல்மரம்'.</li><li>புதுமைப்பித்தன் நவீனத் தமிழ்ச் சிறுகதையின் தந்தை என அழைக்கப்படுகிறார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -325,7 +545,17 @@
       "1922"
      ],
      "answer": 2,
-     "explanation": "It was formed in <mark class=\"key\">1916</mark> (20 November) by Dr. T.M. Nair, Sir P. Theagaraya Chetty and Dr. C. Natesa Mudaliar.<div class=\"pts\"><b>📚 Also know</b><ul><li>Its English paper was 'Justice', which gave the party its popular name; Tamil paper 'Dravidan'.</li><li>The 'Non-Brahmin Manifesto' was issued in December 1916.</li><li>It won the first election under the 1919 Act (1920); A. Subbarayalu Reddiar became first Chief Minister (Premier).</li></ul></div>"
+     "explanation": "It was formed in <mark class=\"key\">1916</mark> (20 November) by Dr. T.M. Nair, Sir P. Theagaraya Chetty and Dr. C. Natesa Mudaliar.<div class=\"pts\"><b>📚 Also know</b><ul><li>Its English paper was 'Justice', which gave the party its popular name; Tamil paper 'Dravidan'.</li><li>The 'Non-Brahmin Manifesto' was issued in December 1916.</li><li>It won the first election under the 1919 Act (1920); A. Subbarayalu Reddiar became first Chief Minister (Premier).</li></ul></div>",
+     "ta": {
+      "text": "நீதிக்கட்சி (தென்னிந்திய நலவுரிமைச் சங்கம்) எந்த ஆண்டு தொடங்கப்பட்டது?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "டாக்டர் டி.எம். நாயர், சர் பிட்டி. தியாகராயர், டாக்டர் சி. நடேச முதலியார் ஆகியோரால் <mark class=\"key\">1916</mark> (நவம்பர் 20) இல் தொடங்கப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அதன் ஆங்கில இதழ் 'Justice' — இதனால் கட்சிக்கு 'நீதிக்கட்சி' என்ற பெயர் வந்தது; தமிழ் இதழ் 'திராவிடன்'.</li><li>'பிராமணரல்லாதோர் அறிக்கை' டிசம்பர் 1916-இல் வெளியிடப்பட்டது.</li><li>1919 சட்டத்தின் கீழ் நடந்த முதல் தேர்தலில் (1920) வென்றது; ஏ. சுப்பராயலு ரெட்டியார் முதல் முதலமைச்சர் (பிரீமியர்) ஆனார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -338,7 +568,17 @@
       "Dr. Subbarayan"
      ],
      "answer": 0,
-     "explanation": "<mark class=\"key\">M.C. Rajah</mark> (Mylai Chinnathambi Pillai Rajah) was nominated to the Legislative Council in 1920.<div class=\"pts\"><b>📚 Also know</b><ul><li>He founded the Adi Dravida Mahajana Sabha and wrote 'The Oppressed Hindus' (1925).</li><li>Rettaimalai Srinivasan and M.C. Rajah were key leaders of the Adi Dravida movement.</li><li>Rettaimalai Srinivasan attended the Round Table Conferences with Ambedkar.</li></ul></div>"
+     "explanation": "<mark class=\"key\">M.C. Rajah</mark> (Mylai Chinnathambi Pillai Rajah) was nominated to the Legislative Council in 1920.<div class=\"pts\"><b>📚 Also know</b><ul><li>He founded the Adi Dravida Mahajana Sabha and wrote 'The Oppressed Hindus' (1925).</li><li>Rettaimalai Srinivasan and M.C. Rajah were key leaders of the Adi Dravida movement.</li><li>Rettaimalai Srinivasan attended the Round Table Conferences with Ambedkar.</li></ul></div>",
+     "ta": {
+      "text": "1920-இல் சென்னை சட்ட மேலவைக்கு நியமிக்கப்பட்ட தமிழ்நாட்டின் முதல் பட்டியலினத் தலைவர் யார்?",
+      "options": [
+       "எம்.சி. ராஜா",
+       "ஆர். வீரையன்",
+       "சின்னசாமி",
+       "டாக்டர் சுப்பராயன்"
+      ],
+      "explanation": "<mark class=\"key\">எம்.சி. ராஜா</mark> (மயிலை சின்னதம்பி பிள்ளை ராஜா) 1920-இல் சட்ட மேலவைக்கு நியமிக்கப்பட்டார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவர் ஆதி திராவிட மகாஜன சபையை நிறுவி, 'The Oppressed Hindus' (1925) என்ற நூலை எழுதினார்.</li><li>இரட்டைமலை சீனிவாசனும் எம்.சி. ராஜாவும் ஆதி திராவிடர் இயக்கத்தின் முக்கியத் தலைவர்கள்.</li><li>இரட்டைமலை சீனிவாசன் அம்பேத்கருடன் வட்டமேசை மாநாடுகளில் கலந்து கொண்டார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -351,7 +591,17 @@
       "C.N. Annadurai"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">Dr. Muthulakshmi Reddy</mark>, India's first woman legislator (1926) and first woman Deputy President of the Legislative Council, wrote this book.<div class=\"pts\"><b>📚 Also know</b><ul><li>She pushed the abolition of the Devadasi system (Act passed in 1947) and founded the Avvai Home (1930) and the Adyar Cancer Institute (1954).</li><li>She was the first woman medical graduate (house surgeon) in the Madras Presidency.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Dr. Muthulakshmi Reddy</mark>, India's first woman legislator (1926) and first woman Deputy President of the Legislative Council, wrote this book.<div class=\"pts\"><b>📚 Also know</b><ul><li>She pushed the abolition of the Devadasi system (Act passed in 1947) and founded the Avvai Home (1930) and the Adyar Cancer Institute (1954).</li><li>She was the first woman medical graduate (house surgeon) in the Madras Presidency.</li></ul></div>",
+     "ta": {
+      "text": "'My Experience as a Legislator' என்ற நூலை எழுதியவர்",
+      "options": [
+       "சி. ராஜகோபாலாச்சாரி",
+       "டாக்டர் முத்துலட்சுமி ரெட்டி",
+       "ஈ.வெ. ராமசாமி",
+       "சி.என். அண்ணாதுரை"
+      ],
+      "explanation": "இந்தியாவின் முதல் பெண் சட்டமன்ற உறுப்பினரும் (1926) சட்ட மேலவையின் முதல் பெண் துணைத் தலைவருமான <mark class=\"key\">டாக்டர் முத்துலட்சுமி ரெட்டி</mark> இந்நூலை எழுதினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவர் தேவதாசி முறை ஒழிப்புக்காகப் போராடினார் (சட்டம் 1947), அவ்வை இல்லம் (1930), அடையாறு புற்றுநோய் நிறுவனம் (1954) ஆகியவற்றை நிறுவினார்.</li><li>சென்னை மாகாணத்தின் முதல் பெண் மருத்துவப் பட்டதாரி (ஹவுஸ் சர்ஜன்) அவரே.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -364,7 +614,17 @@
       "(ii) and (iii) only"
      ],
      "answer": 0,
-     "explanation": "Kural 467: 'Ennith thuniga karumam thunindhapin ennuvam enbadhu izhukku' — think well, then act. The Kural speaks only of thinking before acting: <mark class=\"key\">(i) only</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>This Kural is in the adhikaram 'Therindhu Seyalvagai'.</li><li>'Kaalam arital' is the adhikaram about choosing the right time.</li></ul></div>"
+     "explanation": "Kural 467: 'Ennith thuniga karumam thunindhapin ennuvam enbadhu izhukku' — think well, then act. The Kural speaks only of thinking before acting: <mark class=\"key\">(i) only</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>This Kural is in the adhikaram 'Therindhu Seyalvagai'.</li><li>'Kaalam arital' is the adhikaram about choosing the right time.</li></ul></div>",
+     "ta": {
+      "text": "'எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு' — இக்குறளின்படி ஒரு செயலில் எவ்வாறு ஈடுபட வேண்டும்?<br>(i) நன்றாகச் சிந்தித்த பிறகு செயல்பட வேண்டும்<br>(ii) மிகுந்த பொருள் சேர்த்த பிறகு செயல்பட வேண்டும்<br>(iii) தக்க காலமறிந்து செயல்பட வேண்டும்",
+      "options": [
+       "(i) மட்டும்",
+       "(i) மற்றும் (ii) மட்டும்",
+       "(i) மற்றும் (iii) மட்டும்",
+       "(ii) மற்றும் (iii) மட்டும்"
+      ],
+      "explanation": "குறள் 467: நன்கு எண்ணிய பின்பே செயலில் இறங்க வேண்டும்; இறங்கிய பின் எண்ணுவது குற்றம். இக்குறள் செயலுக்கு முன் சிந்திப்பதை மட்டுமே கூறுகிறது: <mark class=\"key\">(i) மட்டும்</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இக்குறள் 'தெரிந்து செயல்வகை' அதிகாரத்தில் உள்ளது.</li><li>சரியான காலத்தைத் தேர்வு செய்வது பற்றியது 'காலம் அறிதல்' அதிகாரம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -377,7 +637,17 @@
       "Arisil Kizhar"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">Idaikkadar</mark> praised the Kural as packing the seven seas into a hole bored in a mustard seed and shrinking it further.<div class=\"pts\"><b>📚 Also know</b><ul><li>Avvaiyar's praise: 'Anuvaith thulaiththu ezh kadalaip pugattik kurugath thariththa kural' (an atom instead of a mustard seed).</li><li>These praises are collected in 'Thiruvalluva Maalai'.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Idaikkadar</mark> praised the Kural as packing the seven seas into a hole bored in a mustard seed and shrinking it further.<div class=\"pts\"><b>📚 Also know</b><ul><li>Avvaiyar's praise: 'Anuvaith thulaiththu ezh kadalaip pugattik kurugath thariththa kural' (an atom instead of a mustard seed).</li><li>These praises are collected in 'Thiruvalluva Maalai'.</li></ul></div>",
+     "ta": {
+      "text": "'கடுகைத் துளைத்தேழ் கடலைப் புகட்டிக் குறுகத் தறித்த குறள்' — திருக்குறளைப் புகழ்ந்து இவ்வாறு கூறியவர் யார்?",
+      "options": [
+       "ஔவையார்",
+       "நக்கீரர்",
+       "இடைக்காடர்",
+       "அரிசில் கிழார்"
+      ],
+      "explanation": "கடுகைத் துளைத்து அதில் ஏழு கடல்களையும் புகுத்தி, மேலும் குறுக்கியது போன்றது குறள் என <mark class=\"key\">இடைக்காடர்</mark> புகழ்ந்தார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஔவையாரின் புகழுரை: 'அணுவைத் துளைத்தேழ் கடலைப் புகட்டிக் குறுகத் தறித்த குறள்' (கடுகுக்குப் பதிலாக அணு).</li><li>இப்புகழுரைகள் 'திருவள்ளுவ மாலை'யில் தொகுக்கப்பட்டுள்ளன.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -390,7 +660,17 @@
       "Andal"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">Nammazhvar</mark> (Satakopan, Maaran) of Thirukkurugur is praised so; his Thiruvaimozhi is called the 'Dravida Vedam' (Tamil Veda).<div class=\"pts\"><b>📚 Also know</b><ul><li>Nalayira Divya Prabandham (4000 hymns) was compiled by Nathamuni.</li><li>Andal is the only woman Azhwar · Thirumangai Azhvar has the most songs after Nammazhvar.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Nammazhvar</mark> (Satakopan, Maaran) of Thirukkurugur is praised so; his Thiruvaimozhi is called the 'Dravida Vedam' (Tamil Veda).<div class=\"pts\"><b>📚 Also know</b><ul><li>Nalayira Divya Prabandham (4000 hymns) was compiled by Nathamuni.</li><li>Andal is the only woman Azhwar · Thirumangai Azhvar has the most songs after Nammazhvar.</li></ul></div>",
+     "ta": {
+      "text": "'வேதம் தமிழ் செய்த மாறன்' என அழைக்கப்படுபவர் யார்?",
+      "options": [
+       "பெரியாழ்வார்",
+       "நம்மாழ்வார்",
+       "திருமங்கையாழ்வார்",
+       "ஆண்டாள்"
+      ],
+      "explanation": "திருக்குருகூரைச் சேர்ந்த <mark class=\"key\">நம்மாழ்வார்</mark> (சடகோபன், மாறன்) இவ்வாறு போற்றப்படுகிறார்; அவரது திருவாய்மொழி 'திராவிட வேதம்' (தமிழ் வேதம்) என அழைக்கப்படுகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நாலாயிரத் திவ்யப் பிரபந்தத்தை (4000 பாசுரங்கள்) தொகுத்தவர் நாதமுனி.</li><li>ஆழ்வார்களில் ஒரே பெண் ஆண்டாள் · நம்மாழ்வாருக்கு அடுத்து அதிகப் பாடல்கள் பாடியவர் திருமங்கையாழ்வார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -403,7 +683,17 @@
       "(a)1 (b)3 (c)2 (d)4"
      ],
      "answer": 1,
-     "explanation": "Mayon (Thirumal) — Mullai · Seyon (Murugan) — Kurinji · Vendhan (Indra) — Marudham · Varunan — Neythal.<br>Answer: <mark class=\"key\">(a)3 (b)2 (c)4 (d)1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Palai's deity is Kotravai.</li><li>Kurinji — hills · Mullai — forest · Marudham — farmland · Neythal — seashore.</li></ul></div>"
+     "explanation": "Mayon (Thirumal) — Mullai · Seyon (Murugan) — Kurinji · Vendhan (Indra) — Marudham · Varunan — Neythal.<br>Answer: <mark class=\"key\">(a)3 (b)2 (c)4 (d)1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Palai's deity is Kotravai.</li><li>Kurinji — hills · Mullai — forest · Marudham — farmland · Neythal — seashore.</li></ul></div>",
+     "ta": {
+      "text": "தெய்வங்களை அவற்றின் திணைகளுடன் பொருத்துக:<br>(a) மாயோன் (b) சேயோன் (c) வேந்தன் (d) வருணன்<br>1. நெய்தல் 2. குறிஞ்சி 3. முல்லை 4. மருதம்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மாயோன் (திருமால்) — முல்லை · சேயோன் (முருகன்) — குறிஞ்சி · வேந்தன் (இந்திரன்) — மருதம் · வருணன் — நெய்தல்.<br>விடை: <mark class=\"key\">(a)3 (b)2 (c)4 (d)1</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பாலைத் திணையின் தெய்வம் கொற்றவை.</li><li>குறிஞ்சி — மலை · முல்லை — காடு · மருதம் — வயல் · நெய்தல் — கடற்கரை.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -416,7 +706,17 @@
       "1806"
      ],
      "answer": 3,
-     "explanation": "The Vellore sepoy mutiny broke out on 10 July <mark class=\"key\">1806</mark> against new dress rules (turban, no caste marks, trimmed beards).<div class=\"pts\"><b>📚 Also know</b><ul><li>It is called the first major sepoy revolt against the British — 51 years before 1857.</li><li>Tipu Sultan's family was kept in Vellore fort.</li></ul></div>"
+     "explanation": "The Vellore sepoy mutiny broke out on 10 July <mark class=\"key\">1806</mark> against new dress rules (turban, no caste marks, trimmed beards).<div class=\"pts\"><b>📚 Also know</b><ul><li>It is called the first major sepoy revolt against the British — 51 years before 1857.</li><li>Tipu Sultan's family was kept in Vellore fort.</li></ul></div>",
+     "ta": {
+      "text": "வேலூர் கலகம் நடைபெற்ற ஆண்டு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "புதிய உடை விதிகளுக்கு (தலைப்பாகை, சாதிக் குறிகள் தடை, தாடி ஒழுங்கு) எதிராக வேலூர் சிப்பாய் கலகம் <mark class=\"key\">1806</mark> ஜூலை 10 அன்று வெடித்தது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இது 1857-க்கு 51 ஆண்டுகள் முன்னதாக ஆங்கிலேயருக்கு எதிராக நடந்த முதல் பெரிய சிப்பாய் கலகம் எனப்படுகிறது.</li><li>திப்பு சுல்தானின் குடும்பத்தினர் வேலூர் கோட்டையில் வைக்கப்பட்டிருந்தனர்.</li></ul></div>"
+     }
     }
    ]
   }

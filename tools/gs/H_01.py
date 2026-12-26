@@ -2,7 +2,7 @@
 Q("Dr. Annie Besant joined the Theosophical Society. What does 'Theosophy' mean?",
   ["Divine right", "Political freedom", "Divine wisdom", "Wisdom and knowledge"], "C",
   "'Theosophy' comes from two Greek words — theos (God) and sophia (wisdom). So it means ==divine wisdom==.\n"
-  "• The Theosophical Society was founded in New York in 1875 by Madame H.P. Blavatsky and Colonel H.S. Olcott; its headquarters moved to Adyar, Chennai in 1886.\n"
+  "• The Theosophical Society was founded in New York in 1875 by Madame H.P. Blavatsky and Colonel H.S. Olcott; its headquarters moved to Adyar, Chennai in 1882.\n"
   "• Annie Besant started the Home Rule League in 1916 (Tilak started his own the same year) and became the first woman President of the INC (Calcutta, 1917).\n"
   "• She ran the newspapers 'New India' and 'Commonweal'.", y=2024)
 

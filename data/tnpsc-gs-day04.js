@@ -29,7 +29,17 @@
       "8"
      ],
      "answer": 0,
-     "explanation": "More workers → fewer days. This is inverse proportion, so men × days stays the same.<br>60 × 7 = 42 × D → D = 420 / 42 = <mark class=\"key\">10 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Work rule: M<sub>1</sub>D<sub>1</sub> = M<sub>2</sub>D<sub>2</sub> (add hours H and work W if given: M<sub>1</sub>D<sub>1</sub>H<sub>1</sub>/W<sub>1</sub> = M<sub>2</sub>D<sub>2</sub>H<sub>2</sub>/W<sub>2</sub>).</li><li>Direct proportion: both increase together (more work, more days). Inverse: one up, other down.</li></ul></div>"
+     "explanation": "More workers → fewer days. This is inverse proportion, so men × days stays the same.<br>60 × 7 = 42 × D → D = 420 / 42 = <mark class=\"key\">10 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Work rule: M<sub>1</sub>D<sub>1</sub> = M<sub>2</sub>D<sub>2</sub> (add hours H and work W if given: M<sub>1</sub>D<sub>1</sub>H<sub>1</sub>/W<sub>1</sub> = M<sub>2</sub>D<sub>2</sub>H<sub>2</sub>/W<sub>2</sub>).</li><li>Direct proportion: both increase together (more work, more days). Inverse: one up, other down.</li></ul></div>",
+     "ta": {
+      "text": "60 தொழிலாளர்கள் ஒரு பருத்திப் பொதியை 7 நாட்களில் நூற்பர். 42 தொழிலாளர்கள் அதை எத்தனை நாட்களில் நூற்பர்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "தொழிலாளர்கள் அதிகமானால் நாட்கள் குறையும். இது எதிர் விகிதம்; எனவே ஆட்கள் × நாட்கள் மாறாது.<br>60 × 7 = 42 × D → D = 420 / 42 = <mark class=\"key\">10 நாட்கள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வேலை விதி: M<sub>1</sub>D<sub>1</sub> = M<sub>2</sub>D<sub>2</sub> (மணி நேரம் H, வேலை W கொடுக்கப்பட்டால்: M<sub>1</sub>D<sub>1</sub>H<sub>1</sub>/W<sub>1</sub> = M<sub>2</sub>D<sub>2</sub>H<sub>2</sub>/W<sub>2</sub>).</li><li>நேர் விகிதம்: இரண்டும் சேர்ந்து அதிகரிக்கும் (அதிக வேலை, அதிக நாட்கள்). எதிர் விகிதம்: ஒன்று ஏறினால் மற்றது இறங்கும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "14508"
      ],
      "answer": 3,
-     "explanation": "A number divisible by both must be a multiple of their LCM.<br>156 = 2<sup>2</sup> × 3 × 13 and 124 = 2<sup>2</sup> × 31 → LCM = 4 × 3 × 13 × 31 = 4836.<br>Multiples: 4836, 9672 (4 digits), 14508 (5 digits) → <mark class=\"key\">14508</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>LCM = product of the highest powers of all prime factors. HCF = product of the lowest powers of common factors.</li><li>For two numbers: HCF × LCM = product of the numbers.</li></ul></div>"
+     "explanation": "A number divisible by both must be a multiple of their LCM.<br>156 = 2<sup>2</sup> × 3 × 13 and 124 = 2<sup>2</sup> × 31 → LCM = 4 × 3 × 13 × 31 = 4836.<br>Multiples: 4836, 9672 (4 digits), 14508 (5 digits) → <mark class=\"key\">14508</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>LCM = product of the highest powers of all prime factors. HCF = product of the lowest powers of common factors.</li><li>For two numbers: HCF × LCM = product of the numbers.</li></ul></div>",
+     "ta": {
+      "text": "156 மற்றும் 124 ஆகியவற்றால் சரியாக வகுபடும் மிகச்சிறிய 5 இலக்க எண் எது?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இரண்டாலும் வகுபடும் எண் அவற்றின் மீ.சி.ம.-இன் மடங்காக இருக்க வேண்டும்.<br>156 = 2<sup>2</sup> × 3 × 13, 124 = 2<sup>2</sup> × 31 → மீ.சி.ம. = 4 × 3 × 13 × 31 = 4836.<br>மடங்குகள்: 4836, 9672 (4 இலக்கம்), 14508 (5 இலக்கம்) → <mark class=\"key\">14508</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மீ.சி.ம. = அனைத்துப் பகா காரணிகளின் உயர்ந்த அடுக்குகளின் பெருக்கற்பலன். மீ.பொ.கா. = பொதுக் காரணிகளின் குறைந்த அடுக்குகளின் பெருக்கற்பலன்.</li><li>இரு எண்களுக்கு: மீ.பொ.கா. × மீ.சி.ம. = எண்களின் பெருக்கற்பலன்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "1524"
      ],
      "answer": 0,
-     "explanation": "Smallest number divisible by both = LCM(254, 508). Since 508 = 2 × 254, LCM = 508.<br>Add the remainder: 508 + 4 = <mark class=\"key\">512</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Same remainder r in each case' → answer = LCM + r.</li><li>'Remainders differ but (divisor − remainder) is the same k' → answer = LCM − k.</li></ul></div>"
+     "explanation": "Smallest number divisible by both = LCM(254, 508). Since 508 = 2 × 254, LCM = 508.<br>Add the remainder: 508 + 4 = <mark class=\"key\">512</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Same remainder r in each case' → answer = LCM + r.</li><li>'Remainders differ but (divisor − remainder) is the same k' → answer = LCM − k.</li></ul></div>",
+     "ta": {
+      "text": "254 மற்றும் 508-ஆல் வகுக்கும்போது ஒவ்வொரு முறையும் மீதி 4 தரும் மிகச்சிறிய எண்ணைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இரண்டாலும் வகுபடும் மிகச்சிறிய எண் = மீ.சி.ம.(254, 508). 508 = 2 × 254 என்பதால் மீ.சி.ம. = 508.<br>மீதியைக் கூட்டுக: 508 + 4 = <mark class=\"key\">512</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>'ஒவ்வொரு முறையும் ஒரே மீதி r' → விடை = மீ.சி.ம. + r.</li><li>'மீதிகள் வேறுபட்டு (வகுத்தி − மீதி) ஒரே k ஆக இருந்தால்' → விடை = மீ.சி.ம. − k.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "₹75"
      ],
      "answer": 1,
-     "explanation": "The saving is the discount. 20% of the marked price = ₹25.<br>Marked price = 25 × 100 / 20 = <mark class=\"key\">₹125</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Discount is always calculated on the marked (list) price.</li><li>Selling price = marked price × (100 − discount%)/100 → here she paid ₹100.</li></ul></div>"
+     "explanation": "The saving is the discount. 20% of the marked price = ₹25.<br>Marked price = 25 × 100 / 20 = <mark class=\"key\">₹125</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Discount is always calculated on the marked (list) price.</li><li>Selling price = marked price × (100 − discount%)/100 → here she paid ₹100.</li></ul></div>",
+     "ta": {
+      "text": "குறள்மதி 20% தள்ளுபடியால் ₹25 சேமித்து ஒரு மழைக்கோட்டு வாங்கினார். மழைக்கோட்டின் உண்மை விலை என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "சேமிப்பே தள்ளுபடி. குறித்த விலையின் 20% = ₹25.<br>குறித்த விலை = 25 × 100 / 20 = <mark class=\"key\">₹125</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தள்ளுபடி எப்போதும் குறித்த விலையின் மீதே கணக்கிடப்படுகிறது.</li><li>விற்பனை விலை = குறித்த விலை × (100 − தள்ளுபடி%)/100 → இங்கு அவர் செலுத்தியது ₹100.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "95, 105"
      ],
      "answer": 2,
-     "explanation": "Let the numbers be x and x + 2. x + x + 2 = 200 → 2x = 198 → x = 99.<br>The numbers are <mark class=\"key\">99 and 101</mark><br><span class=\"tip\">💡 Tip: Two consecutive odd numbers sit on either side of half the sum: 200 ÷ 2 = 100 → 99 and 101.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Consecutive numbers differ by 1; consecutive odd or even numbers differ by 2.</li></ul></div>"
+     "explanation": "Let the numbers be x and x + 2. x + x + 2 = 200 → 2x = 198 → x = 99.<br>The numbers are <mark class=\"key\">99 and 101</mark><br><span class=\"tip\">💡 Tip: Two consecutive odd numbers sit on either side of half the sum: 200 ÷ 2 = 100 → 99 and 101.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Consecutive numbers differ by 1; consecutive odd or even numbers differ by 2.</li></ul></div>",
+     "ta": {
+      "text": "கூடுதல் 200 ஆகும் இரண்டு அடுத்தடுத்த ஒற்றை எண்களைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "எண்கள் x மற்றும் x + 2 என்க. x + x + 2 = 200 → 2x = 198 → x = 99.<br>எண்கள் <mark class=\"key\">99 மற்றும் 101</mark><br><span class=\"tip\">💡 குறிப்பு: அடுத்தடுத்த இரண்டு ஒற்றை எண்கள் கூடுதலின் பாதிக்கு இருபுறமும் இருக்கும்: 200 ÷ 2 = 100 → 99 மற்றும் 101.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அடுத்தடுத்த எண்களின் வேறுபாடு 1; அடுத்தடுத்த ஒற்றை அல்லது இரட்டை எண்களின் வேறுபாடு 2.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "27 days"
      ],
      "answer": 1,
-     "explanation": "Farmers × days is constant: 12 × 49 = 21 × D → D = 588 / 21 = 28 days.<br>Days reduced = 49 − 28 = <mark class=\"key\">21 days</mark><br><span class=\"tip\">💡 Tip: Read the question twice — it asks how many days are REDUCED, not the new number of days (28 is a trap option).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Inverse proportion: M<sub>1</sub>D<sub>1</sub> = M<sub>2</sub>D<sub>2</sub>.</li></ul></div>"
+     "explanation": "Farmers × days is constant: 12 × 49 = 21 × D → D = 588 / 21 = 28 days.<br>Days reduced = 49 − 28 = <mark class=\"key\">21 days</mark><br><span class=\"tip\">💡 Tip: Read the question twice — it asks how many days are REDUCED, not the new number of days (28 is a trap option).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Inverse proportion: M<sub>1</sub>D<sub>1</sub> = M<sub>2</sub>D<sub>2</sub>.</li></ul></div>",
+     "ta": {
+      "text": "12 விவசாயிகள் ஒரு வயலை 49 நாட்களில் உழுவர். 21 விவசாயிகள் அதே வயலை உழுதால் வேலை எத்தனை நாட்கள் குறையும்?",
+      "options": [
+       "28 நாட்கள்",
+       "21 நாட்கள்",
+       "20 நாட்கள்",
+       "27 நாட்கள்"
+      ],
+      "explanation": "விவசாயிகள் × நாட்கள் மாறாது: 12 × 49 = 21 × D → D = 588 / 21 = 28 நாட்கள்.<br>குறையும் நாட்கள் = 49 − 28 = <mark class=\"key\">21 நாட்கள்</mark><br><span class=\"tip\">💡 குறிப்பு: வினாவை இருமுறை படிக்கவும் — எத்தனை நாட்கள் குறையும் என்று கேட்கிறது, புதிய நாட்களின் எண்ணிக்கையை அல்ல (28 ஒரு பொறி விடை).</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எதிர் விகிதம்: M<sub>1</sub>D<sub>1</sub> = M<sub>2</sub>D<sub>2</sub>.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "25080 seconds"
      ],
      "answer": 0,
-     "explanation": "7 hours = 7 × 3600 = 25200 s · 16 minutes = 16 × 60 = 960 s · plus 20 s.<br>25200 + 960 + 20 = <mark class=\"key\">26180 seconds</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1 hour = 60 minutes = 3600 seconds · 1 day = 86,400 seconds.</li></ul></div>"
+     "explanation": "7 hours = 7 × 3600 = 25200 s · 16 minutes = 16 × 60 = 960 s · plus 20 s.<br>25200 + 960 + 20 = <mark class=\"key\">26180 seconds</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1 hour = 60 minutes = 3600 seconds · 1 day = 86,400 seconds.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு செயற்கைக்கோள் 7 மணி 16 நிமிடம் 20 விநாடிகளில் அதன் சுற்றுப்பாதையில் நிலைநிறுத்தப்படுகிறது. இந்நேரத்தை விநாடிகளில் குறிப்பிடுக.",
+      "options": [
+       "26180 விநாடிகள்",
+       "26080 விநாடிகள்",
+       "25180 விநாடிகள்",
+       "25080 விநாடிகள்"
+      ],
+      "explanation": "7 மணி = 7 × 3600 = 25200 வி · 16 நிமிடம் = 16 × 60 = 960 வி · கூடுதலாக 20 வி.<br>25200 + 960 + 20 = <mark class=\"key\">26180 விநாடிகள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1 மணி = 60 நிமிடம் = 3600 விநாடிகள் · 1 நாள் = 86,400 விநாடிகள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "2,13,500"
      ],
      "answer": 1,
-     "explanation": "Going back 2 years, divide by (1.06)<sup>2</sup> = 1.1236.<br>P = 238765 / 1.1236 = <mark class=\"key\">2,12,500</mark><br>Quick check: 212500 × 1.06 = 225250 → × 1.06 = 238765 ✓.<div class=\"pts\"><b>📚 Also know</b><ul><li>Growth: P<sub>n</sub> = P(1 + r/100)<sup>n</sup> · Earlier population: P = P<sub>n</sub> / (1 + r/100)<sup>n</sup>.</li><li>Depreciation (value falling): P<sub>n</sub> = P(1 − r/100)<sup>n</sup>.</li></ul></div>"
+     "explanation": "Going back 2 years, divide by (1.06)<sup>2</sup> = 1.1236.<br>P = 238765 / 1.1236 = <mark class=\"key\">2,12,500</mark><br>Quick check: 212500 × 1.06 = 225250 → × 1.06 = 238765 ✓.<div class=\"pts\"><b>📚 Also know</b><ul><li>Growth: P<sub>n</sub> = P(1 + r/100)<sup>n</sup> · Earlier population: P = P<sub>n</sub> / (1 + r/100)<sup>n</sup>.</li><li>Depreciation (value falling): P<sub>n</sub> = P(1 − r/100)<sup>n</sup>.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு நகரத்தின் மக்கள்தொகை ஆண்டுக்கு 6% வீதத்தில் அதிகரிக்கிறது. 2018-ஆம் ஆண்டில் அது 2,38,765. 2016-ஆம் ஆண்டின் மக்கள்தொகையைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "2 ஆண்டுகள் பின்னோக்கிச் செல்ல, (1.06)<sup>2</sup> = 1.1236-ஆல் வகுக்கவும்.<br>P = 238765 / 1.1236 = <mark class=\"key\">2,12,500</mark><br>விரைவுச் சரிபார்ப்பு: 212500 × 1.06 = 225250 → × 1.06 = 238765 ✓.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வளர்ச்சி: P<sub>n</sub> = P(1 + r/100)<sup>n</sup> · முந்தைய மக்கள்தொகை: P = P<sub>n</sub> / (1 + r/100)<sup>n</sup>.</li><li>தேய்மானம் (மதிப்பு குறைதல்): P<sub>n</sub> = P(1 − r/100)<sup>n</sup>.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "₹100.00"
      ],
      "answer": 0,
-     "explanation": "Half-yearly: rate becomes 5/2 = 2.5% per half-year, and 1 year = 2 half-years.<br>A = 4000 × (1.025)<sup>2</sup> = 4000 × 1.050625 = 4202.50 → CI = <mark class=\"key\">₹202.50</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Half-yearly: R/2 and 2n · Quarterly: R/4 and 4n.</li><li>Simple interest here would be ₹200; compounding adds the 'interest on interest' of ₹2.50.</li></ul></div>"
+     "explanation": "Half-yearly: rate becomes 5/2 = 2.5% per half-year, and 1 year = 2 half-years.<br>A = 4000 × (1.025)<sup>2</sup> = 4000 × 1.050625 = 4202.50 → CI = <mark class=\"key\">₹202.50</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Half-yearly: R/2 and 2n · Quarterly: R/4 and 4n.</li><li>Simple interest here would be ₹200; compounding adds the 'interest on interest' of ₹2.50.</li></ul></div>",
+     "ta": {
+      "text": "அசல் = ₹4,000, வட்டி வீதம் = ஆண்டுக்கு 5%, காலம் = 1 ஆண்டு, அரையாண்டுக்கு ஒருமுறை வட்டி கணக்கிடப்படுகிறது. கூட்டுவட்டியைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அரையாண்டு: வீதம் 5/2 = அரையாண்டுக்கு 2.5%; 1 ஆண்டு = 2 அரையாண்டுகள்.<br>A = 4000 × (1.025)<sup>2</sup> = 4000 × 1.050625 = 4202.50 → கூட்டுவட்டி = <mark class=\"key\">₹202.50</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அரையாண்டு: R/2 மற்றும் 2n · காலாண்டு: R/4 மற்றும் 4n.</li><li>இங்கு தனிவட்டி ₹200; கூட்டுவட்டியில் 'வட்டிக்கு வட்டி' ₹2.50 கூடுகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "12 : π"
      ],
      "answer": 1,
-     "explanation": "If the cube has side a, the sphere that fits inside has diameter a, so radius a/2.<br>Cube = a<sup>3</sup> · Sphere = 4/3 π (a/2)<sup>3</sup> = πa<sup>3</sup>/6.<br>Ratio = a<sup>3</sup> : πa<sup>3</sup>/6 = <mark class=\"key\">6 : π</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Sphere: volume 4/3 πr<sup>3</sup>, surface area 4πr<sup>2</sup> · Hemisphere: volume 2/3 πr<sup>3</sup>, total surface 3πr<sup>2</sup>.</li><li>Cube: volume a<sup>3</sup>, total surface 6a<sup>2</sup>, diagonal a√3.</li></ul></div>"
+     "explanation": "If the cube has side a, the sphere that fits inside has diameter a, so radius a/2.<br>Cube = a<sup>3</sup> · Sphere = 4/3 π (a/2)<sup>3</sup> = πa<sup>3</sup>/6.<br>Ratio = a<sup>3</sup> : πa<sup>3</sup>/6 = <mark class=\"key\">6 : π</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Sphere: volume 4/3 πr<sup>3</sup>, surface area 4πr<sup>2</sup> · Hemisphere: volume 2/3 πr<sup>3</sup>, total surface 3πr<sup>2</sup>.</li><li>Cube: volume a<sup>3</sup>, total surface 6a<sup>2</sup>, diagonal a√3.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு கனசதுரத்தின் கன அளவுக்கும், அதனுள் சரியாகப் பொருந்தும் கோளத்தின் கன அளவுக்கும் உள்ள விகிதத்தைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "கனசதுரத்தின் பக்கம் a எனில், அதனுள் பொருந்தும் கோளத்தின் விட்டம் a, ஆரம் a/2.<br>கனசதுரம் = a<sup>3</sup> · கோளம் = 4/3 π (a/2)<sup>3</sup> = πa<sup>3</sup>/6.<br>விகிதம் = a<sup>3</sup> : πa<sup>3</sup>/6 = <mark class=\"key\">6 : π</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கோளம்: கன அளவு 4/3 πr<sup>3</sup>, புறப்பரப்பு 4πr<sup>2</sup> · அரைக்கோளம்: கன அளவு 2/3 πr<sup>3</sup>, மொத்தப் புறப்பரப்பு 3πr<sup>2</sup>.</li><li>கனசதுரம்: கன அளவு a<sup>3</sup>, மொத்தப் புறப்பரப்பு 6a<sup>2</sup>, மூலைவிட்டம் a√3.</li></ul></div>"
+     }
     }
    ]
   },
@@ -164,7 +264,17 @@
       "9249"
      ],
      "answer": 2,
-     "explanation": "Rearrange the digits from largest to smallest:<br>1089 → 9810 · 8769 → 9876 · 9159 → 9951 · 9249 → 9942.<br>The highest is 9951, which came from <mark class=\"key\">9159</mark><br><span class=\"tip\">💡 Tip: Compare digit by digit from the left — 99… beats 98….</span><div class=\"pts\"><b>📚 Also know</b><ul><li>The largest number from given digits: arrange them in descending order; the smallest: ascending order (but a 0 cannot come first).</li></ul></div>"
+     "explanation": "Rearrange the digits from largest to smallest:<br>1089 → 9810 · 8769 → 9876 · 9159 → 9951 · 9249 → 9942.<br>The highest is 9951, which came from <mark class=\"key\">9159</mark><br><span class=\"tip\">💡 Tip: Compare digit by digit from the left — 99… beats 98….</span><div class=\"pts\"><b>📚 Also know</b><ul><li>The largest number from given digits: arrange them in descending order; the smallest: ascending order (but a 0 cannot come first).</li></ul></div>",
+     "ta": {
+      "text": "ஒவ்வொரு எண்ணின் இலக்கங்களையும் இறங்கு வரிசையில் அமைத்தால், எந்த எண் மிகப் பெரியதாகும்?<br>1089, 8769, 9159, 9249",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இலக்கங்களைப் பெரியதிலிருந்து சிறியதாக அமைக்க:<br>1089 → 9810 · 8769 → 9876 · 9159 → 9951 · 9249 → 9942.<br>மிகப் பெரியது 9951; அது <mark class=\"key\">9159</mark>-இலிருந்து வந்தது.<br><span class=\"tip\">💡 குறிப்பு: இடமிருந்து ஒவ்வொரு இலக்கமாக ஒப்பிடுக — 99… என்பது 98…-ஐ விடப் பெரியது.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கொடுக்கப்பட்ட இலக்கங்களில் மிகப் பெரிய எண்: இறங்கு வரிசை; மிகச் சிறிய எண்: ஏறு வரிசை (ஆனால் 0 முதலில் வரக் கூடாது).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -177,7 +287,17 @@
       "38"
      ],
      "answer": 0,
-     "explanation": "Rule: (product) − (difference): 3 × 7 − 4 = 17 · 5 × 8 − 3 = 37 · 6 × 7 − 1 = <mark class=\"key\">41</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>In such puzzles '+' is only a symbol — test product, sum of squares and difference.</li></ul></div>"
+     "explanation": "Rule: (product) − (difference): 3 × 7 − 4 = 17 · 5 × 8 − 3 = 37 · 6 × 7 − 1 = <mark class=\"key\">41</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>In such puzzles '+' is only a symbol — test product, sum of squares and difference.</li></ul></div>",
+     "ta": {
+      "text": "விடுபட்ட எண்ணைக் காண்க: 3 + 7 = 17, 5 + 8 = 37, 6 + 7 = ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "விதி: (பெருக்கற்பலன்) − (வித்தியாசம்): 3 × 7 − 4 = 17 · 5 × 8 − 3 = 37 · 6 × 7 − 1 = <mark class=\"key\">41</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இத்தகைய புதிர்களில் '+' ஒரு குறியீடு மட்டுமே — பெருக்கல், வர்க்கங்களின் கூடுதல், வித்தியாசம் ஆகியவற்றைச் சோதிக்கவும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -190,7 +310,17 @@
       "K7"
      ],
      "answer": 0,
-     "explanation": "Letters jump by 3: A, D, G, J, M. Numbers go −7, +4, −7, +4: 17, 10, 14, 7, 11.<br>Answer: <mark class=\"key\">J7</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Solve letters and numbers as two separate series.</li></ul></div>"
+     "explanation": "Letters jump by 3: A, D, G, J, M. Numbers go −7, +4, −7, +4: 17, 10, 14, 7, 11.<br>Answer: <mark class=\"key\">J7</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Solve letters and numbers as two separate series.</li></ul></div>",
+     "ta": {
+      "text": "தொடரில் விடுபட்டதை நிரப்புக: A17, D10, G14, ___, M11",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "எழுத்துக்கள் 3 இடங்கள் தாவுகின்றன: A, D, G, J, M. எண்கள் −7, +4, −7, +4: 17, 10, 14, 7, 11.<br>விடை: <mark class=\"key\">J7</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எழுத்துக்களையும் எண்களையும் இரண்டு தனித் தொடர்களாகத் தீர்க்கவும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -203,7 +333,17 @@
       "Father"
      ],
      "answer": 3,
-     "explanation": "'My father's only son' is Kannan himself. So the boy is Kannan's son → Kannan is his <mark class=\"key\">father</mark>.<br><span class=\"tip\">💡 Tip: Start from the end of the sentence and replace each phrase by a person.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>'My father's only son' = me (if I am male) · 'my mother's only daughter' = me (if I am female).</li></ul></div>"
+     "explanation": "'My father's only son' is Kannan himself. So the boy is Kannan's son → Kannan is his <mark class=\"key\">father</mark>.<br><span class=\"tip\">💡 Tip: Start from the end of the sentence and replace each phrase by a person.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>'My father's only son' = me (if I am male) · 'my mother's only daughter' = me (if I am female).</li></ul></div>",
+     "ta": {
+      "text": "ஒரு சிறுவனைப் பார்த்து கண்ணன், 'இவன் என் தந்தையின் ஒரே மகனுடைய மகன்' என்றார். கண்ணன் அச்சிறுவனுக்கு என்ன உறவு?",
+      "options": [
+       "மகன்",
+       "பேரன்",
+       "தாத்தா",
+       "தந்தை"
+      ],
+      "explanation": "'என் தந்தையின் ஒரே மகன்' என்பது கண்ணனே. எனவே சிறுவன் கண்ணனின் மகன் → கண்ணன் அவனுக்குத் <mark class=\"key\">தந்தை</mark>.<br><span class=\"tip\">💡 குறிப்பு: வாக்கியத்தின் இறுதியிலிருந்து தொடங்கி, ஒவ்வொரு சொற்றொடரையும் ஒரு நபராக மாற்றுக.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>'என் தந்தையின் ஒரே மகன்' = நான் (ஆணாக இருந்தால்) · 'என் தாயின் ஒரே மகள்' = நான் (பெண்ணாக இருந்தால்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -216,7 +356,17 @@
       "7:00 p.m."
      ],
      "answer": 2,
-     "explanation": "100 hours = 4 days (96 hours) + 4 hours. After 4 full days it is again 7 a.m.; 4 more hours → <mark class=\"key\">11:00 a.m.</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For clock-time questions, remove complete days (multiples of 24 hours) first.</li></ul></div>"
+     "explanation": "100 hours = 4 days (96 hours) + 4 hours. After 4 full days it is again 7 a.m.; 4 more hours → <mark class=\"key\">11:00 a.m.</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For clock-time questions, remove complete days (multiples of 24 hours) first.</li></ul></div>",
+     "ta": {
+      "text": "காலை 7 மணிக்குப் பிறகு 100 மணி நேரம் கழித்து நேரம் என்னவாக இருக்கும்?",
+      "options": [
+       "காலை 7:00",
+       "இரவு 11:00",
+       "காலை 11:00",
+       "மாலை 7:00"
+      ],
+      "explanation": "100 மணி = 4 நாட்கள் (96 மணி) + 4 மணி. 4 முழு நாட்களுக்குப் பின் மீண்டும் காலை 7 மணி; மேலும் 4 மணி → <mark class=\"key\">காலை 11:00</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கடிகார நேர வினாக்களில், முதலில் முழு நாட்களை (24 மணியின் மடங்குகள்) நீக்குக.</li></ul></div>"
+     }
     }
    ]
   },
@@ -234,7 +384,17 @@
       "Vishnu"
      ],
      "answer": 2,
-     "explanation": "Rudra of the Rig Veda later became <mark class=\"key\">Shiva</mark>, also called Shambhu, Mahadeva and Pashupati.<div class=\"pts\"><b>📚 Also know</b><ul><li>A seal from Mohenjodaro shows a figure called 'Proto-Shiva' or Pashupati, surrounded by animals.</li><li>Shaivism in Tamil Nadu: the 63 Nayanmars; Vaishnavism: the 12 Azhwars.</li></ul></div>"
+     "explanation": "Rudra of the Rig Veda later became <mark class=\"key\">Shiva</mark>, also called Shambhu, Mahadeva and Pashupati.<div class=\"pts\"><b>📚 Also know</b><ul><li>A seal from Mohenjodaro shows a figure called 'Proto-Shiva' or Pashupati, surrounded by animals.</li><li>Shaivism in Tamil Nadu: the 63 Nayanmars; Vaishnavism: the 12 Azhwars.</li></ul></div>",
+     "ta": {
+      "text": "(i) 'சம்பு' என்பது இக்கடவுளின் மற்றொரு பெயர்.<br>(ii) வேதகாலக் கடவுள் ருத்திரன் இவருடன் அடையாளப்படுத்தப்படுகிறார்.<br>மேலே விவரிக்கப்பட்ட கடவுள் யார்?",
+      "options": [
+       "பிரம்மா",
+       "முருகன்",
+       "சிவன்",
+       "விஷ்ணு"
+      ],
+      "explanation": "ரிக் வேதத்தின் ருத்திரன் பின்னர் <mark class=\"key\">சிவன்</mark> ஆனார்; சம்பு, மகாதேவன், பசுபதி எனவும் அழைக்கப்படுகிறார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மொஹஞ்சதாரோவில் கிடைத்த ஒரு முத்திரையில் விலங்குகள் சூழ்ந்த 'முதல் சிவன்' அல்லது பசுபதி உருவம் உள்ளது.</li><li>தமிழ்நாட்டில் சைவம்: 63 நாயன்மார்கள்; வைணவம்: 12 ஆழ்வார்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -247,7 +407,17 @@
       "Nizam-ul-Mulk"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">Malik Ahmad</mark> (Ahmad Nizam Shah) founded the Nizam Shahi kingdom in 1490 and built Ahmadnagar.<div class=\"pts\"><b>📚 Also know</b><ul><li>Adil Shahi (Bijapur) — Yusuf Adil Shah · Qutb Shahi (Golconda) — Quli Qutb Shah · Imad Shahi (Berar) — Fathullah Imad-ul-Mulk · Barid Shahi (Bidar) — Qasim Barid.</li><li>The Bahmani kingdom (1347) was founded by Alauddin Hasan Bahman Shah.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Malik Ahmad</mark> (Ahmad Nizam Shah) founded the Nizam Shahi kingdom in 1490 and built Ahmadnagar.<div class=\"pts\"><b>📚 Also know</b><ul><li>Adil Shahi (Bijapur) — Yusuf Adil Shah · Qutb Shahi (Golconda) — Quli Qutb Shah · Imad Shahi (Berar) — Fathullah Imad-ul-Mulk · Barid Shahi (Bidar) — Qasim Barid.</li><li>The Bahmani kingdom (1347) was founded by Alauddin Hasan Bahman Shah.</li></ul></div>",
+     "ta": {
+      "text": "அகமதுநகர் நிஜாம் ஷாஹி அரசை நிறுவியவர்",
+      "options": [
+       "ஹசன் ஷா",
+       "மாலிக் அகமது",
+       "முகமது ஷா",
+       "நிஜாம்-உல்-முல்க்"
+      ],
+      "explanation": "<mark class=\"key\">மாலிக் அகமது</mark> (அகமது நிஜாம் ஷா) 1490-இல் நிஜாம் ஷாஹி அரசை நிறுவி அகமதுநகரைக் கட்டினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஆதில் ஷாஹி (பீஜப்பூர்) — யூசுப் ஆதில் ஷா · குதுப் ஷாஹி (கோல்கொண்டா) — குலி குதுப் ஷா · இமாத் ஷாஹி (பீரார்) — ஃபதுல்லா இமாத்-உல்-முல்க் · பரீத் ஷாஹி (பீதர்) — காசிம் பரீத்.</li><li>பாமினி அரசை (1347) நிறுவியவர் அலாவுதீன் ஹசன் பாமன் ஷா.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -260,7 +430,17 @@
       "(a)3 (b)4 (c)2 (d)1"
      ],
      "answer": 0,
-     "explanation": "Bairam Khan's regency ended in 1560 → slavery of war captives stopped 1562 → pilgrimage tax abolished 1563 → jizya abolished 1564.<br>Answer: <mark class=\"key\">(a)2 (b)1 (c)3 (d)4</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Ibadat Khana (1575) at Fatehpur Sikri · Din-i-Ilahi (1582) · Mansabdari system.</li><li>Aurangzeb reimposed jizya in 1679.</li></ul></div>"
+     "explanation": "Bairam Khan's regency ended in 1560 → slavery of war captives stopped 1562 → pilgrimage tax abolished 1563 → jizya abolished 1564.<br>Answer: <mark class=\"key\">(a)2 (b)1 (c)3 (d)4</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Ibadat Khana (1575) at Fatehpur Sikri · Din-i-Ilahi (1582) · Mansabdari system.</li><li>Aurangzeb reimposed jizya in 1679.</li></ul></div>",
+     "ta": {
+      "text": "அக்பரின் சீர்திருத்தங்களை அவற்றின் ஆண்டுகளுடன் பொருத்துக:<br>(a) ஜிசியா வரி நீக்கம் (b) புனிதப் பயண வரி நீக்கம் (c) போர்க் கைதிகளை அடிமையாக்குதல் நீக்கம் (d) பைராம் கானின் வீழ்ச்சி<br>1. 1563 2. 1564 3. 1562 4. 1560",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "பைராம் கானின் பாதுகாவலர் ஆட்சி 1560-இல் முடிந்தது → போர்க் கைதிகளை அடிமையாக்குதல் 1562-இல் நிறுத்தம் → புனிதப் பயண வரி 1563-இல் நீக்கம் → ஜிசியா 1564-இல் நீக்கம்.<br>விடை: <mark class=\"key\">(a)2 (b)1 (c)3 (d)4</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இபாதத் கானா (1575), ஃபதேப்பூர் சிக்ரி · தீன்-இ-இலாஹி (1582) · மன்சப்தாரி முறை.</li><li>ஔரங்கசீப் 1679-இல் ஜிசியாவை மீண்டும் விதித்தார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -273,7 +453,17 @@
       "(ii) and (iii)"
      ],
      "answer": 1,
-     "explanation": "The first session was held at Bombay (Gokuldas Tejpal Sanskrit College), 28–31 December 1885, with 72 delegates — not Calcutta. So <mark class=\"key\">(i) and (iii)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>It was first planned for Poona, but was moved to Bombay because of cholera.</li><li>'Safety valve' theory: the Congress was meant to release Indian discontent safely.</li></ul></div>"
+     "explanation": "The first session was held at Bombay (Gokuldas Tejpal Sanskrit College), 28–31 December 1885, with 72 delegates — not Calcutta. So <mark class=\"key\">(i) and (iii)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>It was first planned for Poona, but was moved to Bombay because of cholera.</li><li>'Safety valve' theory: the Congress was meant to release Indian discontent safely.</li></ul></div>",
+     "ta": {
+      "text": "இந்திய தேசிய காங்கிரஸ் பற்றிய எந்தக் கூற்றுகள் சரியானவை?<br>(i) அகில இந்திய அமைப்பு என்ற கருத்துக்கு இறுதி வடிவம் கொடுத்த பெருமை ஏ.ஓ. ஹியூமைச் சேரும்.<br>(ii) முதல் மாநாடு டிசம்பர் 1885-இல் கல்கத்தாவில் நடைபெற்றது.<br>(iii) அதற்கு டபிள்யூ.சி. பானர்ஜி தலைமை தாங்கினார்.",
+      "options": [
+       "(i) மட்டும்",
+       "(i) மற்றும் (iii)",
+       "(i) மற்றும் (ii)",
+       "(ii) மற்றும் (iii)"
+      ],
+      "explanation": "முதல் மாநாடு பம்பாயில் (கோகுல்தாஸ் தேஜ்பால் சமஸ்கிருதக் கல்லூரி), 28–31 டிசம்பர் 1885-இல் 72 பிரதிநிதிகளுடன் நடைபெற்றது — கல்கத்தாவில் அல்ல. எனவே <mark class=\"key\">(i) மற்றும் (iii)</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதலில் பூனாவில் நடத்தத் திட்டமிடப்பட்டது; காலரா காரணமாகப் பம்பாய்க்கு மாற்றப்பட்டது.</li><li>'பாதுகாப்பு வால்வு' கோட்பாடு: இந்தியர்களின் அதிருப்தியைப் பாதுகாப்பாக வெளியேற்றவே காங்கிரஸ் தொடங்கப்பட்டது என்பது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -286,7 +476,17 @@
       "(a)2 (b)4 (c)3 (d)1"
      ],
      "answer": 1,
-     "explanation": "Daimabad — Maharashtra (southernmost-type site; bronze chariot) · Bhagatrav — Gujarat · Ropar — Punjab (first site excavated after Independence) · Kalibangan — Rajasthan (ploughed field, fire altars).<br>Answer: <mark class=\"key\">(a)3 (b)1 (c)4 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gujarat sites: Lothal (dockyard), Dholavira (water reservoirs), Surkotada (horse bones).</li><li>Haryana: Rakhigarhi (largest Harappan site in India), Banawali.</li></ul></div>"
+     "explanation": "Daimabad — Maharashtra (southernmost-type site; bronze chariot) · Bhagatrav — Gujarat · Ropar — Punjab (first site excavated after Independence) · Kalibangan — Rajasthan (ploughed field, fire altars).<br>Answer: <mark class=\"key\">(a)3 (b)1 (c)4 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gujarat sites: Lothal (dockyard), Dholavira (water reservoirs), Surkotada (horse bones).</li><li>Haryana: Rakhigarhi (largest Harappan site in India), Banawali.</li></ul></div>",
+     "ta": {
+      "text": "ஹரப்பா நாகரிகத் தலங்களை அவற்றின் மாநிலங்களுடன் பொருத்துக:<br>(a) தைமாபாத் (b) பகத்ராவ் (c) ரோபர் (d) காளிபங்கன்<br>1. குஜராத் 2. ராஜஸ்தான் 3. மகாராஷ்டிரா 4. பஞ்சாப்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "தைமாபாத் — மகாராஷ்டிரா (வெண்கலத் தேர்) · பகத்ராவ் — குஜராத் · ரோபர் — பஞ்சாப் (சுதந்திரத்திற்குப் பின் அகழாய்வு செய்யப்பட்ட முதல் தலம்) · காளிபங்கன் — ராஜஸ்தான் (உழுத வயல், நெருப்புப் பீடங்கள்).<br>விடை: <mark class=\"key\">(a)3 (b)1 (c)4 (d)2</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>குஜராத் தலங்கள்: லோத்தல் (கப்பல் துறை), தோலாவிரா (நீர்த்தேக்கங்கள்), சுர்கோடடா (குதிரை எலும்புகள்).</li><li>ஹரியானா: ராக்கிகர்ஹி (இந்தியாவின் மிகப்பெரிய ஹரப்பா தலம்), பனவாலி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -299,7 +499,17 @@
       "Calcutta, Bengal"
      ],
      "answer": 2,
-     "explanation": "The headquarters moved to <mark class=\"key\">Adyar, Madras</mark> in 1882. Annie Besant later led the society (president from 1907).<div class=\"pts\"><b>📚 Also know</b><ul><li>The society was founded in 1875 and promoted universal brotherhood and study of Hindu and Buddhist texts.</li><li>Besant started the Central Hindu College at Benares (1898).</li></ul></div>"
+     "explanation": "The headquarters moved to <mark class=\"key\">Adyar, Madras</mark> in 1882. Annie Besant later led the society (president from 1907).<div class=\"pts\"><b>📚 Also know</b><ul><li>The society was founded in 1875 and promoted universal brotherhood and study of Hindu and Buddhist texts.</li><li>Besant started the Central Hindu College at Benares (1898).</li></ul></div>",
+     "ta": {
+      "text": "பிரம்மஞான சபை (Theosophical Society) நியூயார்க்கில் மேடம் எச்.பி. பிளாவட்ஸ்கி, எச்.எஸ். ஆல்காட் ஆகியோரால் நிறுவப்பட்டது. அதன் தலைமையகம் பின்னர் எங்கு மாற்றப்பட்டது?",
+      "options": [
+       "வாஷிங்டன், அமெரிக்கா",
+       "புனே, பம்பாய்",
+       "அடையாறு, சென்னை",
+       "கல்கத்தா, வங்காளம்"
+      ],
+      "explanation": "தலைமையகம் 1882-இல் <mark class=\"key\">அடையாறு, சென்னைக்கு</mark> மாற்றப்பட்டது. பின்னர் அன்னி பெசன்ட் சபையை வழிநடத்தினார் (1907 முதல் தலைவர்).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சபை 1875-இல் நிறுவப்பட்டு, உலகளாவிய சகோதரத்துவத்தையும் இந்து, பௌத்த நூல்களின் ஆய்வையும் வளர்த்தது.</li><li>பெசன்ட் காசியில் மத்திய இந்துக் கல்லூரியைத் தொடங்கினார் (1898).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -312,7 +522,17 @@
       "All are correct"
      ],
      "answer": 2,
-     "explanation": "Saluva Timmarasu (Appaji) was his chief minister, not his son. <mark class=\"key\">I, II and IV</mark> are correct.<div class=\"pts\"><b>📚 Also know</b><ul><li>Krishnadevaraya (Tuluva dynasty) ruled 1509–1529 · his court had the Ashtadiggajas.</li><li>Vijayanagara was founded by Harihara and Bukka (1336).</li></ul></div>"
+     "explanation": "Saluva Timmarasu (Appaji) was his chief minister, not his son. <mark class=\"key\">I, II and IV</mark> are correct.<div class=\"pts\"><b>📚 Also know</b><ul><li>Krishnadevaraya (Tuluva dynasty) ruled 1509–1529 · his court had the Ashtadiggajas.</li><li>Vijayanagara was founded by Harihara and Bukka (1336).</li></ul></div>",
+     "ta": {
+      "text": "கிருஷ்ணதேவராயர் பற்றிய எந்தக் கூற்றுகள் சரியானவை?<br>I. அவர் ஆமுக்தமால்யதா நூலை எழுதினார்.<br>II. போர்த்துகீசியப் பயணி டோமிங்கோ பயஸ் அவரது அவைக்கு வருகை தந்தார்.<br>III. அப்பாஜி (சாளுவ திம்மராசு) அவரது மகன்.<br>IV. கிருஷ்ணதேவராயர் ஒரு வைணவர்.",
+      "options": [
+       "I மட்டும் சரி",
+       "I, II, III சரியானவை",
+       "I, II, IV சரியானவை",
+       "அனைத்தும் சரி"
+      ],
+      "explanation": "சாளுவ திம்மராசு (அப்பாஜி) அவரது தலைமை அமைச்சர், மகன் அல்ல. <mark class=\"key\">I, II, IV</mark> சரியானவை.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கிருஷ்ணதேவராயர் (துளுவ வம்சம்) 1509–1529 ஆட்சி செய்தார் · அவரது அவையில் அஷ்டதிக்கஜங்கள் இருந்தனர்.</li><li>விஜயநகரத்தை நிறுவியவர்கள் ஹரிஹரர், புக்கர் (1336).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -325,7 +545,17 @@
       "Zeenat Mahal"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">Lal Kunwar</mark>, a dancer, had great influence over Jahandar Shah (1712–13); his rule was called the 'rule of the lampoon (Lal Kunwar)'.<div class=\"pts\"><b>📚 Also know</b><ul><li>Jahandar Shah was killed by Farrukhsiyar with the help of the Sayyid brothers ('king makers').</li><li>Zeenat Mahal — wife of Bahadur Shah Zafar.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Lal Kunwar</mark>, a dancer, had great influence over Jahandar Shah (1712–13); his rule was called the 'rule of the lampoon (Lal Kunwar)'.<div class=\"pts\"><b>📚 Also know</b><ul><li>Jahandar Shah was killed by Farrukhsiyar with the help of the Sayyid brothers ('king makers').</li><li>Zeenat Mahal — wife of Bahadur Shah Zafar.</li></ul></div>",
+     "ta": {
+      "text": "முகலாய இளவரசர் (பின்னர் பேரரசர்) ஜஹாந்தர் ஷாவின் மீது செல்வாக்குச் செலுத்திய பெண் யார்?",
+      "options": [
+       "ஜஹனாரா பேகம்",
+       "லால் குன்வர்",
+       "மும்தாஜ் மஹால்",
+       "ஜீனத் மஹால்"
+      ],
+      "explanation": "நடனக்கலைஞரான <mark class=\"key\">லால் குன்வர்</mark> ஜஹாந்தர் ஷா (1712–13) மீது பெரும் செல்வாக்குச் செலுத்தினார்; அவரது ஆட்சி 'லால் குன்வரின் ஆட்சி' என ஏளனமாக அழைக்கப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஜஹாந்தர் ஷா, சையத் சகோதரர்களின் ('அரசர்களை உருவாக்குபவர்கள்') உதவியுடன் ஃபரூக்சியரால் கொல்லப்பட்டார்.</li><li>ஜீனத் மஹால் — பகதூர் ஷா ஜாஃபரின் மனைவி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -338,7 +568,17 @@
       "(3) and (4)"
      ],
      "answer": 2,
-     "explanation": "Dayanand founded the Arya Samaj (1875) and Blavatsky the Theosophical Society — swapped. <mark class=\"key\">(2) and (3)</mark> are wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>Ramakrishna Mission: 1897 (Belur) · MAO College, Aligarh: 1875 → Aligarh Muslim University (1920).</li><li>Dayanand: 'Go back to the Vedas', 'Satyarth Prakash'.</li></ul></div>"
+     "explanation": "Dayanand founded the Arya Samaj (1875) and Blavatsky the Theosophical Society — swapped. <mark class=\"key\">(2) and (3)</mark> are wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>Ramakrishna Mission: 1897 (Belur) · MAO College, Aligarh: 1875 → Aligarh Muslim University (1920).</li><li>Dayanand: 'Go back to the Vedas', 'Satyarth Prakash'.</li></ul></div>",
+     "ta": {
+      "text": "பின்வருவனவற்றுள் தவறாகப் பொருத்தப்பட்டவை எவை?<br>(1) விவேகானந்தர் — ராமகிருஷ்ண மிஷன்<br>(2) சுவாமி தயானந்த சரஸ்வதி — பிரம்மஞான சபை<br>(3) எச்.பி. பிளாவட்ஸ்கி — ஆரிய சமாஜம்<br>(4) சையத் அகமது கான் — முகமதிய ஆங்கிலோ-ஓரியண்டல் கல்லூரி",
+      "options": [
+       "(1) மற்றும் (2)",
+       "(2) மற்றும் (4)",
+       "(2) மற்றும் (3)",
+       "(3) மற்றும் (4)"
+      ],
+      "explanation": "தயானந்தர் ஆரிய சமாஜத்தையும் (1875), பிளாவட்ஸ்கி பிரம்மஞான சபையையும் நிறுவினர் — இடம் மாறியுள்ளன. <mark class=\"key\">(2) மற்றும் (3)</mark> தவறு.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ராமகிருஷ்ண மிஷன்: 1897 (பேலூர்) · MAO கல்லூரி, அலிகார்: 1875 → அலிகார் முஸ்லிம் பல்கலைக்கழகம் (1920).</li><li>தயானந்தர்: 'வேதங்களுக்குத் திரும்புக', 'சத்யார்த்த பிரகாஷ்'.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -351,7 +591,17 @@
       "Wisdom and knowledge"
      ],
      "answer": 2,
-     "explanation": "'Theosophy' comes from two Greek words — theos (God) and sophia (wisdom). So it means <mark class=\"key\">divine wisdom</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Theosophical Society was founded in New York in 1875 by Madame H.P. Blavatsky and Colonel H.S. Olcott; its headquarters moved to Adyar, Chennai in 1886.</li><li>Annie Besant started the Home Rule League in 1916 (Tilak started his own the same year) and became the first woman President of the INC (Calcutta, 1917).</li><li>She ran the newspapers 'New India' and 'Commonweal'.</li></ul></div>"
+     "explanation": "'Theosophy' comes from two Greek words — theos (God) and sophia (wisdom). So it means <mark class=\"key\">divine wisdom</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Theosophical Society was founded in New York in 1875 by Madame H.P. Blavatsky and Colonel H.S. Olcott; its headquarters moved to Adyar, Chennai in 1882.</li><li>Annie Besant started the Home Rule League in 1916 (Tilak started his own the same year) and became the first woman President of the INC (Calcutta, 1917).</li><li>She ran the newspapers 'New India' and 'Commonweal'.</li></ul></div>",
+     "ta": {
+      "text": "டாக்டர் அன்னி பெசன்ட் பிரம்மஞான சபையில் சேர்ந்தார். 'தியோசபி' (Theosophy) என்பதன் பொருள் என்ன?",
+      "options": [
+       "தெய்வீக உரிமை",
+       "அரசியல் சுதந்திரம்",
+       "தெய்வீக ஞானம்",
+       "அறிவும் ஞானமும்"
+      ],
+      "explanation": "'தியோசபி' இரண்டு கிரேக்கச் சொற்களிலிருந்து வருகிறது — தியோஸ் (கடவுள்), சோஃபியா (ஞானம்). எனவே அதன் பொருள் <mark class=\"key\">தெய்வீக ஞானம்</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பிரம்மஞான சபை 1875-இல் நியூயார்க்கில் மேடம் எச்.பி. பிளாவட்ஸ்கி, கர்னல் எச்.எஸ். ஆல்காட் ஆகியோரால் நிறுவப்பட்டது; தலைமையகம் 1882-இல் சென்னை அடையாறுக்கு மாற்றப்பட்டது.</li><li>அன்னி பெசன்ட் 1916-இல் தன்னாட்சிக் கழகத்தைத் தொடங்கினார் (அதே ஆண்டு திலகரும் தொடங்கினார்); இந்திய தேசிய காங்கிரஸின் முதல் பெண் தலைவர் ஆனார் (கல்கத்தா, 1917).</li><li>அவர் 'New India', 'Commonweal' ஆகிய இதழ்களை நடத்தினார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -364,7 +614,17 @@
       "Kalidasa"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">Aryabhata</mark> wrote the Aryabhatiya. He explained that the Earth rotates on its axis, worked out the value of π (3.1416) and explained eclipses.<div class=\"pts\"><b>📚 Also know</b><ul><li>Varahamihira was also an astronomer of this age (Brihat Samhita, Pancha Siddhantika), but Aryabhata is the most noted mathematician.</li><li>Vatsyayana wrote the Kamasutra; Kalidasa wrote Abhijnana Shakuntalam and Meghaduta.</li><li>India's first satellite (1975) was named Aryabhata.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Aryabhata</mark> wrote the Aryabhatiya. He explained that the Earth rotates on its axis, worked out the value of π (3.1416) and explained eclipses.<div class=\"pts\"><b>📚 Also know</b><ul><li>Varahamihira was also an astronomer of this age (Brihat Samhita, Pancha Siddhantika), but Aryabhata is the most noted mathematician.</li><li>Vatsyayana wrote the Kamasutra; Kalidasa wrote Abhijnana Shakuntalam and Meghaduta.</li><li>India's first satellite (1975) was named Aryabhata.</li></ul></div>",
+     "ta": {
+      "text": "குப்தர் காலத்தின் புகழ்பெற்ற கணிதவியலாளரும் வானியலாளருமானவர் யார்?",
+      "options": [
+       "வாத்ஸ்யாயனர்",
+       "ஆரியபட்டர்",
+       "வராகமிகிரர்",
+       "காளிதாசர்"
+      ],
+      "explanation": "<mark class=\"key\">ஆரியபட்டர்</mark> 'ஆரியபட்டீயம்' நூலை எழுதினார். பூமி தன் அச்சில் சுழல்கிறது என்று விளக்கினார், π-இன் மதிப்பை (3.1416) கண்டறிந்தார், கிரகணங்களை விளக்கினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வராகமிகிரரும் இக்கால வானியலாளரே (பிருஹத் சம்ஹிதை, பஞ்ச சித்தாந்திகா), ஆனால் ஆரியபட்டரே மிகப் புகழ்பெற்ற கணிதவியலாளர்.</li><li>வாத்ஸ்யாயனர் காமசூத்திரத்தை எழுதினார்; காளிதாசர் அபிஞான சாகுந்தலம், மேகதூதம் ஆகியவற்றை எழுதினார்.</li><li>இந்தியாவின் முதல் செயற்கைக்கோள் (1975) ஆரியபட்டா எனப் பெயரிடப்பட்டது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -377,7 +637,17 @@
       "Aurangzeb"
      ],
      "answer": 1,
-     "explanation": "The Mansabdari system was introduced by <mark class=\"key\">Akbar</mark> in 1570. Every officer got a rank (mansab), shown by 'zat' (personal rank) and 'sawar' (number of horsemen to maintain).<div class=\"pts\"><b>📚 Also know</b><ul><li>Akbar's other reforms: Dahsala land revenue system (with Raja Todar Mal), Din-i-Ilahi (1582), abolition of jizya (1564).</li><li>Mansabdars were paid in cash or by jagirs (land revenue assignments).</li></ul></div>"
+     "explanation": "The Mansabdari system was introduced by <mark class=\"key\">Akbar</mark> in 1570. Every officer got a rank (mansab), shown by 'zat' (personal rank) and 'sawar' (number of horsemen to maintain).<div class=\"pts\"><b>📚 Also know</b><ul><li>Akbar's other reforms: Dahsala land revenue system (with Raja Todar Mal), Din-i-Ilahi (1582), abolition of jizya (1564).</li><li>Mansabdars were paid in cash or by jagirs (land revenue assignments).</li></ul></div>",
+     "ta": {
+      "text": "மன்சப்தாரி முறையை அறிமுகப்படுத்தியவர் யார்?",
+      "options": [
+       "பாபர்",
+       "அக்பர்",
+       "ஜஹாங்கீர்",
+       "ஔரங்கசீப்"
+      ],
+      "explanation": "மன்சப்தாரி முறையை 1570-இல் <mark class=\"key\">அக்பர்</mark> அறிமுகப்படுத்தினார். ஒவ்வொரு அதிகாரிக்கும் 'ஜாத்' (தனிப்பட்ட தரம்), 'சவார்' (பராமரிக்க வேண்டிய குதிரை வீரர்களின் எண்ணிக்கை) மூலம் ஒரு தரம் (மன்சப்) வழங்கப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அக்பரின் பிற சீர்திருத்தங்கள்: தஹ்சாலா நில வருவாய் முறை (ராஜா தோடர்மாலுடன்), தீன்-இ-இலாஹி (1582), ஜிசியா நீக்கம் (1564).</li><li>மன்சப்தார்களுக்குப் பணமாகவோ ஜாகீர்கள் (நில வருவாய் ஒதுக்கீடு) மூலமாகவோ ஊதியம் வழங்கப்பட்டது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -390,7 +660,17 @@
       "Aurangzeb and Shah Jahan"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">Babur</mark> wrote Tuzuk-i-Baburi (Baburnama) in Turki, and <mark class=\"key\">Jahangir</mark> wrote Tuzuk-i-Jahangiri.<div class=\"pts\"><b>📚 Also know</b><ul><li>Humayun-nama was written by Gulbadan Begum, Humayun's sister.</li><li>Akbarnama and Ain-i-Akbari were written by Abul Fazl.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Babur</mark> wrote Tuzuk-i-Baburi (Baburnama) in Turki, and <mark class=\"key\">Jahangir</mark> wrote Tuzuk-i-Jahangiri.<div class=\"pts\"><b>📚 Also know</b><ul><li>Humayun-nama was written by Gulbadan Begum, Humayun's sister.</li><li>Akbarnama and Ain-i-Akbari were written by Abul Fazl.</li></ul></div>",
+     "ta": {
+      "text": "தங்கள் சுயசரிதைகளை எழுதிய இரண்டு முகலாயப் பேரரசர்கள்",
+      "options": [
+       "அக்பர் மற்றும் ஜஹாங்கீர்",
+       "பாபர் மற்றும் ஜஹாங்கீர்",
+       "பாபர் மற்றும் ஹுமாயூன்",
+       "ஔரங்கசீப் மற்றும் ஷாஜஹான்"
+      ],
+      "explanation": "<mark class=\"key\">பாபர்</mark> துருக்கி மொழியில் துசுக்-இ-பாபரி (பாபர்நாமா) நூலையும், <mark class=\"key\">ஜஹாங்கீர்</mark> துசுக்-இ-ஜஹாங்கீரி நூலையும் எழுதினர்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஹுமாயூன்-நாமாவை எழுதியவர் ஹுமாயூனின் சகோதரி குல்பதன் பேகம்.</li><li>அக்பர்நாமா, அயினி அக்பரி ஆகியவற்றை எழுதியவர் அபுல் ஃபசல்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -403,7 +683,17 @@
       "Ahmadnagar"
      ],
      "answer": 2,
-     "explanation": "Mahmud Gawan, the great minister of the Bahmani kingdom, built his famous madrasa at <mark class=\"key\">Bidar</mark> (1472).<div class=\"pts\"><b>📚 Also know</b><ul><li>Bahmani kingdom was founded by Alauddin Hasan Bahman Shah in 1347; capital Gulbarga, later Bidar.</li><li>After it broke up, five Deccan Sultanates arose: Bijapur, Golconda, Ahmadnagar, Berar and Bidar.</li><li>Gol Gumbaz (Bijapur) and Charminar (Golconda/Hyderabad) belong to these kingdoms.</li></ul></div>"
+     "explanation": "Mahmud Gawan, the great minister of the Bahmani kingdom, built his famous madrasa at <mark class=\"key\">Bidar</mark> (1472).<div class=\"pts\"><b>📚 Also know</b><ul><li>Bahmani kingdom was founded by Alauddin Hasan Bahman Shah in 1347; capital Gulbarga, later Bidar.</li><li>After it broke up, five Deccan Sultanates arose: Bijapur, Golconda, Ahmadnagar, Berar and Bidar.</li><li>Gol Gumbaz (Bijapur) and Charminar (Golconda/Hyderabad) belong to these kingdoms.</li></ul></div>",
+     "ta": {
+      "text": "3000 கையெழுத்துப் படிகளைக் கொண்ட பெரிய நூலகமுடைய மஹ்மூத் கவானின் மதரஸா எங்குள்ளது?",
+      "options": [
+       "பீரார்",
+       "பீஜப்பூர்",
+       "பீதர்",
+       "அகமதுநகர்"
+      ],
+      "explanation": "பாமினி அரசின் பெரும் அமைச்சர் மஹ்மூத் கவான் தனது புகழ்பெற்ற மதரஸாவை <mark class=\"key\">பீதரில்</mark> (1472) கட்டினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பாமினி அரசு 1347-இல் அலாவுதீன் ஹசன் பாமன் ஷாவால் நிறுவப்பட்டது; தலைநகர் குல்பர்கா, பின்னர் பீதர்.</li><li>அது சிதைந்த பின் ஐந்து தக்காண சுல்தானியங்கள் தோன்றின: பீஜப்பூர், கோல்கொண்டா, அகமதுநகர், பீரார், பீதர்.</li><li>கோல் கும்பாஸ் (பீஜப்பூர்), சார்மினார் (கோல்கொண்டா/ஹைதராபாத்) இவ்வரசுகளைச் சேர்ந்தவை.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -416,7 +706,17 @@
       "Madras"
      ],
      "answer": 0,
-     "explanation": "'The Searchlight' was an English nationalist newspaper published from <mark class=\"key\">Patna</mark> (Bihar), started in 1918.<div class=\"pts\"><b>📚 Also know</b><ul><li>Other papers: Kesari &amp; Mahratta (Tilak) · Young India &amp; Harijan (Gandhi) · Amrita Bazar Patrika (Calcutta) · The Hindu &amp; Swadesamitran (Madras) · Leader (Allahabad).</li></ul></div>"
+     "explanation": "'The Searchlight' was an English nationalist newspaper published from <mark class=\"key\">Patna</mark> (Bihar), started in 1918.<div class=\"pts\"><b>📚 Also know</b><ul><li>Other papers: Kesari &amp; Mahratta (Tilak) · Young India &amp; Harijan (Gandhi) · Amrita Bazar Patrika (Calcutta) · The Hindu &amp; Swadesamitran (Madras) · Leader (Allahabad).</li></ul></div>",
+     "ta": {
+      "text": "மிக முக்கியமான, செல்வாக்குமிக்க செய்தித்தாளான 'தி சர்ச்லைட்' எங்கிருந்து வெளியிடப்பட்டது?",
+      "options": [
+       "பாட்னா",
+       "அலகாபாத்",
+       "மும்பை",
+       "சென்னை"
+      ],
+      "explanation": "'தி சர்ச்லைட்' 1918-இல் தொடங்கப்பட்டு <mark class=\"key\">பாட்னாவிலிருந்து</mark> (பீகார்) வெளியிடப்பட்ட ஆங்கில தேசிய இதழ்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பிற இதழ்கள்: கேசரி &amp; மராட்டா (திலகர்) · யங் இந்தியா &amp; ஹரிஜன் (காந்தி) · அமிர்த பஜார் பத்திரிகா (கல்கத்தா) · தி இந்து &amp; சுதேசமித்திரன் (சென்னை) · லீடர் (அலகாபாத்).</li></ul></div>"
+     }
     }
    ]
   }

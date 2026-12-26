@@ -29,7 +29,17 @@
       "51"
      ],
      "answer": 1,
-     "explanation": "All four are even → 2 is common. Halves: 204, 595, 867, 1445 — all multiples of 17 (17 × 12, 35, 51, 85).<br>HCF = 2 × 17 = <mark class=\"key\">34</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1190 = 2 × 5 × 7 × 17 has no 3, so 51 is out.</li></ul></div>"
+     "explanation": "All four are even → 2 is common. Halves: 204, 595, 867, 1445 — all multiples of 17 (17 × 12, 35, 51, 85).<br>HCF = 2 × 17 = <mark class=\"key\">34</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1190 = 2 × 5 × 7 × 17 has no 3, so 51 is out.</li></ul></div>",
+     "ta": {
+      "text": "408, 1190, 1734, 2890 ஆகியவற்றின் மீ.பொ.கா.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "நான்கும் இரட்டை எண்கள் → 2 பொதுக் காரணி. பாதிகள்: 204, 595, 867, 1445 — அனைத்தும் 17-இன் மடங்குகள் (17 × 12, 35, 51, 85).<br>மீ.பொ.கா. = 2 × 17 = <mark class=\"key\">34</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1190 = 2 × 5 × 7 × 17-இல் 3 இல்லை; எனவே 51 பொருந்தாது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "221"
      ],
      "answer": 0,
-     "explanation": "Sum of cubes = (sum of numbers)<sup>2</sup>. So 1 + 2 + … + k = √44100 = <mark class=\"key\">210</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Σn = n(n+1)/2 · Σn³ = [n(n+1)/2]<sup>2</sup> → here k = 20.</li></ul></div>"
+     "explanation": "Sum of cubes = (sum of numbers)<sup>2</sup>. So 1 + 2 + … + k = √44100 = <mark class=\"key\">210</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Σn = n(n+1)/2 · Σn³ = [n(n+1)/2]<sup>2</sup> → here k = 20.</li></ul></div>",
+     "ta": {
+      "text": "1³ + 2³ + 3³ + … + k³ = 44100 எனில், 1 + 2 + 3 + … + k-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "கனங்களின் கூடுதல் = (எண்களின் கூடுதல்)<sup>2</sup>. எனவே 1 + 2 + … + k = √44100 = <mark class=\"key\">210</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>Σn = n(n+1)/2 · Σn³ = [n(n+1)/2]<sup>2</sup> → இங்கு k = 20.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "35"
      ],
      "answer": 1,
-     "explanation": "n = (last − first)/d + 1 = (111 − 3)/3 + 1 = 36 + 1 = <mark class=\"key\">37</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Or simply: multiples of 3 up to 111 → 111/3 = 37.</li></ul></div>"
+     "explanation": "n = (last − first)/d + 1 = (111 − 3)/3 + 1 = 36 + 1 = <mark class=\"key\">37</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Or simply: multiples of 3 up to 111 → 111/3 = 37.</li></ul></div>",
+     "ta": {
+      "text": "3, 6, 9, 12, …, 111 என்ற கூட்டுத் தொடர்வரிசையில் உள்ள உறுப்புகளின் எண்ணிக்கையைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "n = (கடைசி − முதல்)/d + 1 = (111 − 3)/3 + 1 = 36 + 1 = <mark class=\"key\">37</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அல்லது எளிதாக: 111 வரையிலான 3-இன் மடங்குகள் → 111/3 = 37.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "38"
      ],
      "answer": 1,
-     "explanation": "n(n+1)/2 = 666 → n(n+1) = 1332 = 36 × 37 → n = <mark class=\"key\">36</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>n must be a positive count, so −37 is rejected.</li></ul></div>"
+     "explanation": "n(n+1)/2 = 666 → n(n+1) = 1332 = 36 × 37 → n = <mark class=\"key\">36</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>n must be a positive count, so −37 is rejected.</li></ul></div>",
+     "ta": {
+      "text": "1 + 2 + 3 + … + n = 666 எனில், n-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "n(n+1)/2 = 666 → n(n+1) = 1332 = 36 × 37 → n = <mark class=\"key\">36</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>n என்பது நேர்மறை எண்ணிக்கை; எனவே −37 ஏற்கப்படாது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "51 days"
      ],
      "answer": 2,
-     "explanation": "Let us count it step by step. 2004 is a leap year (2004 ÷ 4 = 501), so February has 29 days.<br>January 13 to 31 = 19 days · February = 29 days · March 1 to 6 = 6 days.<br>19 + 29 + 6 = <mark class=\"key\">54 days</mark><br><span class=\"tip\">💡 Tip: 'Between' two dates means we do not count the first and the last date.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Leap year: divisible by 4. A century year must be divisible by 400 (2000 is a leap year, 1900 is not).</li><li>31-day months: Jan, Mar, May, Jul, Aug, Oct, Dec · 30-day months: Apr, Jun, Sep, Nov.</li></ul></div>"
+     "explanation": "Let us count it step by step. 2004 is a leap year (2004 ÷ 4 = 501), so February has 29 days.<br>January 13 to 31 = 19 days · February = 29 days · March 1 to 6 = 6 days.<br>19 + 29 + 6 = <mark class=\"key\">54 days</mark><br><span class=\"tip\">💡 Tip: 'Between' two dates means we do not count the first and the last date.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Leap year: divisible by 4. A century year must be divisible by 400 (2000 is a leap year, 1900 is not).</li><li>31-day months: Jan, Mar, May, Jul, Aug, Oct, Dec · 30-day months: Apr, Jun, Sep, Nov.</li></ul></div>",
+     "ta": {
+      "text": "12 ஜனவரி 2004 மற்றும் 7 மார்ச் 2004 ஆகிய தேதிகளுக்கு இடையே உள்ள நாட்களின் எண்ணிக்கையைக் காண்க.",
+      "options": [
+       "52 நாட்கள்",
+       "53 நாட்கள்",
+       "54 நாட்கள்",
+       "51 நாட்கள்"
+      ],
+      "explanation": "படிப்படியாக எண்ணுவோம். 2004 ஒரு லீப் ஆண்டு (2004 ÷ 4 = 501), எனவே பிப்ரவரியில் 29 நாட்கள்.<br>ஜனவரி 13 முதல் 31 = 19 நாட்கள் · பிப்ரவரி = 29 நாட்கள் · மார்ச் 1 முதல் 6 = 6 நாட்கள்.<br>19 + 29 + 6 = <mark class=\"key\">54 நாட்கள்</mark><br><span class=\"tip\">💡 குறிப்பு: இரண்டு தேதிகளுக்கு 'இடையே' என்றால் முதல் தேதியையும் கடைசித் தேதியையும் எண்ணக் கூடாது.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>லீப் ஆண்டு: 4-ஆல் வகுபட வேண்டும். நூற்றாண்டு ஆண்டு 400-ஆல் வகுபட வேண்டும் (2000 லீப் ஆண்டு, 1900 அல்ல).</li><li>31 நாள் மாதங்கள்: ஜன, மார், மே, ஜூலை, ஆக, அக், டிச · 30 நாள் மாதங்கள்: ஏப், ஜூன், செப், நவ.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "5"
      ],
      "answer": 1,
-     "explanation": "Sum of n terms of a G.P. (r &gt; 1): S<sub>n</sub> = a(r<sup>n</sup> − 1)/(r − 1).<br>S<sub>6</sub> = a(4<sup>6</sup> − 1)/(4 − 1) = a(4096 − 1)/3 = 1365a.<br>1365a = 4095 → a = <mark class=\"key\">3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>G.P.: each term = previous term × r. n-th term t<sub>n</sub> = ar<sup>n−1</sup>.</li><li>Powers of 4 to remember: 4, 16, 64, 256, 1024, 4096.</li><li>If r &lt; 1, use S<sub>n</sub> = a(1 − r<sup>n</sup>)/(1 − r).</li></ul></div>"
+     "explanation": "Sum of n terms of a G.P. (r &gt; 1): S<sub>n</sub> = a(r<sup>n</sup> − 1)/(r − 1).<br>S<sub>6</sub> = a(4<sup>6</sup> − 1)/(4 − 1) = a(4096 − 1)/3 = 1365a.<br>1365a = 4095 → a = <mark class=\"key\">3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>G.P.: each term = previous term × r. n-th term t<sub>n</sub> = ar<sup>n−1</sup>.</li><li>Powers of 4 to remember: 4, 16, 64, 256, 1024, 4096.</li><li>If r &lt; 1, use S<sub>n</sub> = a(1 − r<sup>n</sup>)/(1 − r).</li></ul></div>",
+     "ta": {
+      "text": "S<sub>6</sub> = 4095 மற்றும் r = 4 எனக் கொண்ட பெருக்குத் தொடர்வரிசையின் முதல் உறுப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "பெருக்குத் தொடரின் n உறுப்புகளின் கூடுதல் (r &gt; 1): S<sub>n</sub> = a(r<sup>n</sup> − 1)/(r − 1).<br>S<sub>6</sub> = a(4<sup>6</sup> − 1)/(4 − 1) = a(4096 − 1)/3 = 1365a.<br>1365a = 4095 → a = <mark class=\"key\">3</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பெருக்குத் தொடர்: ஒவ்வொரு உறுப்பும் = முந்தைய உறுப்பு × r. n-ஆவது உறுப்பு t<sub>n</sub> = ar<sup>n−1</sup>.</li><li>நினைவில் கொள்ள வேண்டிய 4-இன் அடுக்குகள்: 4, 16, 64, 256, 1024, 4096.</li><li>r &lt; 1 எனில், S<sub>n</sub> = a(1 − r<sup>n</sup>)/(1 − r).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "5,52,190 cm³"
      ],
      "answer": 2,
-     "explanation": "First find the radius: 2πr = 484 → r = 484 × 7 / 44 = 77 cm.<br>Volume of cone = ⅓πr<sup>2</sup>h = ⅓ × 22/7 × 77 × 77 × 105<br>= 22 × 11 × 77 × 35 = <mark class=\"key\">6,52,190 cm³</mark><br><span class=\"tip\">💡 Tip: Cancel 7 with 77 and 3 with 105 first — the numbers become small and easy.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Cone: volume ⅓πr<sup>2</sup>h · curved surface πrl · slant height l = √(r<sup>2</sup> + h<sup>2</sup>).</li><li>A cone holds exactly ⅓ of a cylinder with the same base and height.</li></ul></div>"
+     "explanation": "First find the radius: 2πr = 484 → r = 484 × 7 / 44 = 77 cm.<br>Volume of cone = ⅓πr<sup>2</sup>h = ⅓ × 22/7 × 77 × 77 × 105<br>= 22 × 11 × 77 × 35 = <mark class=\"key\">6,52,190 cm³</mark><br><span class=\"tip\">💡 Tip: Cancel 7 with 77 and 3 with 105 first — the numbers become small and easy.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Cone: volume ⅓πr<sup>2</sup>h · curved surface πrl · slant height l = √(r<sup>2</sup> + h<sup>2</sup>).</li><li>A cone holds exactly ⅓ of a cylinder with the same base and height.</li></ul></div>",
+     "ta": {
+      "text": "கூம்பு வடிவ மரத்துண்டின் அடிப்பகுதியின் சுற்றளவு 484 செ.மீ. அதன் உயரம் 105 செ.மீ. எனில், அதன் கன அளவைக் காண்க. (π = 22/7)",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "முதலில் ஆரம்: 2πr = 484 → r = 484 × 7 / 44 = 77 செ.மீ.<br>கூம்பின் கன அளவு = ⅓πr<sup>2</sup>h = ⅓ × 22/7 × 77 × 77 × 105<br>= 22 × 11 × 77 × 35 = <mark class=\"key\">6,52,190 cm³</mark><br><span class=\"tip\">💡 குறிப்பு: முதலில் 7-ஐ 77-உடனும் 3-ஐ 105-உடனும் சுருக்குக — எண்கள் சிறியதாகி எளிதாகும்.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கூம்பு: கன அளவு ⅓πr<sup>2</sup>h · வளைபரப்பு πrl · சாய்வுயரம் l = √(r<sup>2</sup> + h<sup>2</sup>).</li><li>அதே அடிப்பகுதியும் உயரமும் கொண்ட உருளையின் கன அளவில் சரியாக ⅓ பங்கு கூம்பின் கன அளவு.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "4 : 9"
      ],
      "answer": 1,
-     "explanation": "V<sub>1</sub>/V<sub>2</sub> = (r<sub>1</sub><sup>2</sup>h<sub>1</sub>)/(r<sub>2</sub><sup>2</sup>h<sub>2</sub>) — the ⅓π cancels.<br>2/9 = (r<sub>1</sub><sup>2</sup>/r<sub>2</sub><sup>2</sup>) × (1/2) → r<sub>1</sub><sup>2</sup>/r<sub>2</sub><sup>2</sup> = 4/9 → r<sub>1</sub> : r<sub>2</sub> = <mark class=\"key\">2 : 3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Ratio questions on solids: write the formula for both, cancel the common constants, then compare.</li><li>If only radii change (same height), volume ratio = square of radius ratio.</li></ul></div>"
+     "explanation": "V<sub>1</sub>/V<sub>2</sub> = (r<sub>1</sub><sup>2</sup>h<sub>1</sub>)/(r<sub>2</sub><sup>2</sup>h<sub>2</sub>) — the ⅓π cancels.<br>2/9 = (r<sub>1</sub><sup>2</sup>/r<sub>2</sub><sup>2</sup>) × (1/2) → r<sub>1</sub><sup>2</sup>/r<sub>2</sub><sup>2</sup> = 4/9 → r<sub>1</sub> : r<sub>2</sub> = <mark class=\"key\">2 : 3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Ratio questions on solids: write the formula for both, cancel the common constants, then compare.</li><li>If only radii change (same height), volume ratio = square of radius ratio.</li></ul></div>",
+     "ta": {
+      "text": "இரண்டு கூம்புகளின் கன அளவுகளின் விகிதம் 2 : 9. முதல் கூம்பின் உயரம் இரண்டாவது கூம்பின் உயரத்தில் பாதி எனில், அவற்றின் ஆரங்களின் விகிதத்தைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "V<sub>1</sub>/V<sub>2</sub> = (r<sub>1</sub><sup>2</sup>h<sub>1</sub>)/(r<sub>2</sub><sup>2</sup>h<sub>2</sub>) — ⅓π சுருங்கிவிடும்.<br>2/9 = (r<sub>1</sub><sup>2</sup>/r<sub>2</sub><sup>2</sup>) × (1/2) → r<sub>1</sub><sup>2</sup>/r<sub>2</sub><sup>2</sup> = 4/9 → r<sub>1</sub> : r<sub>2</sub> = <mark class=\"key\">2 : 3</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>திண்மங்களின் விகிதக் கணக்குகள்: இரண்டுக்கும் சூத்திரம் எழுதி, பொது மாறிலிகளைச் சுருக்கி, ஒப்பிடுக.</li><li>ஆரம் மட்டும் மாறினால் (அதே உயரம்), கன அளவு விகிதம் = ஆர விகிதத்தின் வர்க்கம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "12.5%"
      ],
      "answer": 2,
-     "explanation": "Simple interest I = PNR/100.<br>From Balaji: 5000 × 2 × R/100 = 100R · From Charles: 3000 × 4 × R/100 = 120R.<br>100R + 120R = 2200 → 220R = 2200 → R = <mark class=\"key\">10%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Simple interest: I = PNR/100 · Amount A = P + I.</li><li>R = 100I/(PN) and N = 100I/(PR) — the same formula turned around.</li></ul></div>"
+     "explanation": "Simple interest I = PNR/100.<br>From Balaji: 5000 × 2 × R/100 = 100R · From Charles: 3000 × 4 × R/100 = 120R.<br>100R + 120R = 2200 → 220R = 2200 → R = <mark class=\"key\">10%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Simple interest: I = PNR/100 · Amount A = P + I.</li><li>R = 100I/(PN) and N = 100I/(PR) — the same formula turned around.</li></ul></div>",
+     "ta": {
+      "text": "அருண் ஒரே தனிவட்டி வீதத்தில் பாலாஜிக்கு ₹5,000-ஐ 2 ஆண்டுகளுக்கும், சார்லஸுக்கு ₹3,000-ஐ 4 ஆண்டுகளுக்கும் கடனாகக் கொடுத்தார். அவருக்கு மொத்தம் ₹2,200 வட்டியாகக் கிடைத்தது. வட்டி வீதத்தைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "தனிவட்டி I = PNR/100.<br>பாலாஜியிடமிருந்து: 5000 × 2 × R/100 = 100R · சார்லஸிடமிருந்து: 3000 × 4 × R/100 = 120R.<br>100R + 120R = 2200 → 220R = 2200 → R = <mark class=\"key\">10%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனிவட்டி: I = PNR/100 · தொகை A = P + I.</li><li>R = 100I/(PN), N = 100I/(PR) — அதே சூத்திரத்தின் மாற்று வடிவங்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "7⅓%"
      ],
      "answer": 1,
-     "explanation": "R = 100 × I / (P × N) = 100 × 750 / (4500 × 2) = 75000 / 9000 = 25/3 = <mark class=\"key\">8⅓%</mark><br><span class=\"tip\">💡 Tip: 1/3 = 33⅓%, 1/12 = 8⅓%, 1/8 = 12½%, 1/6 = 16⅔% — fractions like these appear often.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Simple interest is the same every year: here ₹375 per year.</li><li>Rate per year = interest of one year ÷ principal × 100 = 375 ÷ 4500 × 100.</li></ul></div>"
+     "explanation": "R = 100 × I / (P × N) = 100 × 750 / (4500 × 2) = 75000 / 9000 = 25/3 = <mark class=\"key\">8⅓%</mark><br><span class=\"tip\">💡 Tip: 1/3 = 33⅓%, 1/12 = 8⅓%, 1/8 = 12½%, 1/6 = 16⅔% — fractions like these appear often.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Simple interest is the same every year: here ₹375 per year.</li><li>Rate per year = interest of one year ÷ principal × 100 = 375 ÷ 4500 × 100.</li></ul></div>",
+     "ta": {
+      "text": "மனோகர் ₹4,500 என்ற தொகைக்கு 2 ஆண்டுகளுக்கு ₹750 வட்டி செலுத்துகிறார். தனிவட்டி வீதத்தைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "R = 100 × I / (P × N) = 100 × 750 / (4500 × 2) = 75000 / 9000 = 25/3 = <mark class=\"key\">8⅓%</mark><br><span class=\"tip\">💡 குறிப்பு: 1/3 = 33⅓%, 1/12 = 8⅓%, 1/8 = 12½%, 1/6 = 16⅔% — இத்தகைய பின்னங்கள் அடிக்கடி வரும்.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனிவட்டி ஒவ்வோர் ஆண்டும் ஒன்றே: இங்கு ஆண்டுக்கு ₹375.</li><li>ஆண்டு வீதம் = ஓராண்டு வட்டி ÷ அசல் × 100 = 375 ÷ 4500 × 100.</li></ul></div>"
+     }
     }
    ]
   },
@@ -164,7 +264,17 @@
       "13"
      ],
      "answer": 1,
-     "explanation": "Fibonacci: each term is the sum of the two terms before it: 1, 1, 2, 3, 5, 8, 13, …<br>7th term = 13, 6th term = 8 → difference = <mark class=\"key\">5</mark><br><span class=\"tip\">💡 Tip: The difference of two neighbouring Fibonacci terms is the term just before them (13 − 8 = 5, the 5th term).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Fibonacci numbers: 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144.</li></ul></div>"
+     "explanation": "Fibonacci: each term is the sum of the two terms before it: 1, 1, 2, 3, 5, 8, 13, …<br>7th term = 13, 6th term = 8 → difference = <mark class=\"key\">5</mark><br><span class=\"tip\">💡 Tip: The difference of two neighbouring Fibonacci terms is the term just before them (13 − 8 = 5, the 5th term).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Fibonacci numbers: 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144.</li></ul></div>",
+     "ta": {
+      "text": "ஃபிபோனச்சி தொடர்வரிசையின் 7-ஆவது உறுப்புக்கும் 6-ஆவது உறுப்புக்கும் உள்ள வித்தியாசம் என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஃபிபோனச்சி: ஒவ்வொரு உறுப்பும் முந்தைய இரண்டு உறுப்புகளின் கூடுதல்: 1, 1, 2, 3, 5, 8, 13, …<br>7-ஆவது உறுப்பு = 13, 6-ஆவது உறுப்பு = 8 → வித்தியாசம் = <mark class=\"key\">5</mark><br><span class=\"tip\">💡 குறிப்பு: அடுத்தடுத்த இரண்டு ஃபிபோனச்சி உறுப்புகளின் வித்தியாசம் அவற்றுக்கு முந்தைய உறுப்பே (13 − 8 = 5, 5-ஆவது உறுப்பு).</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஃபிபோனச்சி எண்கள்: 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -177,7 +287,17 @@
       "5"
      ],
      "answer": 2,
-     "explanation": "Count the vowels: RED → E (1) · BLUE → U, E (2) · VIOLET → I, O, E (3).<br>ORANGE → O, A, E → <mark class=\"key\">3</mark><br><span class=\"tip\">💡 Tip: When the number does not match the word length, check vowels, consonants or the position of letters.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Vowels: A, E, I, O, U — everything else is a consonant.</li></ul></div>"
+     "explanation": "Count the vowels: RED → E (1) · BLUE → U, E (2) · VIOLET → I, O, E (3).<br>ORANGE → O, A, E → <mark class=\"key\">3</mark><br><span class=\"tip\">💡 Tip: When the number does not match the word length, check vowels, consonants or the position of letters.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Vowels: A, E, I, O, U — everything else is a consonant.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு குறிப்பிட்ட குறியீட்டில் RED என்பது 1, BLUE என்பது 2, VIOLET என்பது 3 எனக் குறிக்கப்படுகிறது. அப்படியானால் ORANGE எவ்வாறு குறிக்கப்படும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "உயிரெழுத்துக்களை (vowels) எண்ணுக: RED → E (1) · BLUE → U, E (2) · VIOLET → I, O, E (3).<br>ORANGE → O, A, E → <mark class=\"key\">3</mark><br><span class=\"tip\">💡 குறிப்பு: எண் சொல்லின் நீளத்துடன் பொருந்தவில்லை எனில், உயிரெழுத்துக்கள், மெய்யெழுத்துக்கள் அல்லது எழுத்துக்களின் இடத்தைச் சோதிக்கவும்.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஆங்கில உயிரெழுத்துக்கள்: A, E, I, O, U — மற்றவை அனைத்தும் மெய்யெழுத்துக்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -190,7 +310,17 @@
       "D"
      ],
      "answer": 1,
-     "explanation": "A = (B + D)/2 → B + D = 2A. Also A + C = B + D = 2A → C = A.<br>A + B &gt; C + D → A + B &gt; A + D → B &gt; D.<br>Since B + D = 2A and B &gt; D, B is more than A and D is less than A. C equals A.<br>So the highest income is <mark class=\"key\">B</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>In such puzzles, turn each sentence into an equation and substitute step by step.</li></ul></div>"
+     "explanation": "A = (B + D)/2 → B + D = 2A. Also A + C = B + D = 2A → C = A.<br>A + B &gt; C + D → A + B &gt; A + D → B &gt; D.<br>Since B + D = 2A and B &gt; D, B is more than A and D is less than A. C equals A.<br>So the highest income is <mark class=\"key\">B</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>In such puzzles, turn each sentence into an equation and substitute step by step.</li></ul></div>",
+     "ta": {
+      "text": "A, B ஆகியோரின் வருமானங்களின் கூடுதல் C, D ஆகியோரின் வருமானங்களின் கூடுதலை விட அதிகம். A, C ஆகியோரின் வருமானங்களின் கூடுதல் B, D ஆகியோரின் கூடுதலுக்குச் சமம். A பெறுவது B, D ஆகியோரின் வருமானக் கூடுதலில் பாதி. அதிக வருமானம் பெறுபவர் யார்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "A = (B + D)/2 → B + D = 2A. மேலும் A + C = B + D = 2A → C = A.<br>A + B &gt; C + D → A + B &gt; A + D → B &gt; D.<br>B + D = 2A மற்றும் B &gt; D என்பதால் B, A-ஐ விட அதிகம்; D, A-ஐ விடக் குறைவு. C = A.<br>எனவே அதிக வருமானம் பெறுபவர் <mark class=\"key\">B</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இத்தகைய புதிர்களில் ஒவ்வொரு வாக்கியத்தையும் சமன்பாடாக மாற்றி, படிப்படியாகப் பிரதியிடுக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -203,7 +333,17 @@
       "4"
      ],
      "answer": 0,
-     "explanation": "Females: the man's wife (1) + the two sons' wives (2) + the daughters, 2 for each son (4).<br>1 + 2 + 4 = <mark class=\"key\">7</mark><br><span class=\"tip\">💡 Tip: Draw a small family tree — it prevents missing anyone.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>In blood-relation questions, use + for male and − for female, horizontal lines for couples and vertical lines for generations.</li></ul></div>"
+     "explanation": "Females: the man's wife (1) + the two sons' wives (2) + the daughters, 2 for each son (4).<br>1 + 2 + 4 = <mark class=\"key\">7</mark><br><span class=\"tip\">💡 Tip: Draw a small family tree — it prevents missing anyone.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>In blood-relation questions, use + for male and − for female, horizontal lines for couples and vertical lines for generations.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு குடும்பத்தில் ஒரு கணவன், அவரது மனைவி, அவர்களின் இரு மகன்கள், மகன்களின் மனைவியர் உள்ளனர். ஒவ்வொரு மகனின் குடும்பத்திலும் இரண்டு மகள்கள் உள்ளனர். அக்குடும்பத்தில் உள்ள பெண் உறுப்பினர்கள் எத்தனை பேர்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "பெண்கள்: கணவனின் மனைவி (1) + இரு மகன்களின் மனைவியர் (2) + ஒவ்வொரு மகனுக்கும் 2 மகள்கள் (4).<br>1 + 2 + 4 = <mark class=\"key\">7</mark><br><span class=\"tip\">💡 குறிப்பு: சிறிய குடும்ப மரம் வரைந்தால் யாரையும் விடமாட்டோம்.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>உறவுமுறைக் கணக்குகளில் ஆணுக்கு +, பெண்ணுக்கு −; கணவன்-மனைவிக்குக் கிடைக்கோடு, தலைமுறைகளுக்குச் செங்குத்துக்கோடு பயன்படுத்துக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -216,7 +356,17 @@
       "BEKG"
      ],
      "answer": 2,
-     "explanation": "H→I (+1), O→Q (+2), M→P (+3), E→I (+4).<br>A+1 = B, C+2 = E, I+3 = L, D+4 = H → <mark class=\"key\">BELH</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Coding patterns to try: same shift, increasing shift (+1, +2, +3…), opposite letters, reverse order.</li></ul></div>"
+     "explanation": "H→I (+1), O→Q (+2), M→P (+3), E→I (+4).<br>A+1 = B, C+2 = E, I+3 = L, D+4 = H → <mark class=\"key\">BELH</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Coding patterns to try: same shift, increasing shift (+1, +2, +3…), opposite letters, reverse order.</li></ul></div>",
+     "ta": {
+      "text": "HOME என்பது IQPI என எழுதப்பட்டால், ACID எவ்வாறு எழுதப்படும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "H→I (+1), O→Q (+2), M→P (+3), E→I (+4).<br>A+1 = B, C+2 = E, I+3 = L, D+4 = H → <mark class=\"key\">BELH</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முயல வேண்டிய குறியீட்டு அமைப்புகள்: ஒரே நகர்வு, அதிகரிக்கும் நகர்வு (+1, +2, +3…), எதிர் எழுத்துக்கள், தலைகீழ் வரிசை.</li></ul></div>"
+     }
     }
    ]
   },
@@ -234,7 +384,17 @@
       "The Law Minister"
      ],
      "answer": 2,
-     "explanation": "Article 124(1) lets <mark class=\"key\">Parliament</mark> change the number of Supreme Court judges by law (Supreme Court (Number of Judges) Act).<div class=\"pts\"><b>📚 Also know</b><ul><li>Original strength (1950): 8 (CJI + 7) · now 34 (CJI + 33), after the 2019 amendment.</li><li>Judges are appointed by the President (collegium system) and retire at 65; High Court judges at 62.</li></ul></div>"
+     "explanation": "Article 124(1) lets <mark class=\"key\">Parliament</mark> change the number of Supreme Court judges by law (Supreme Court (Number of Judges) Act).<div class=\"pts\"><b>📚 Also know</b><ul><li>Original strength (1950): 8 (CJI + 7) · now 34 (CJI + 33), after the 2019 amendment.</li><li>Judges are appointed by the President (collegium system) and retire at 65; High Court judges at 62.</li></ul></div>",
+     "ta": {
+      "text": "இந்திய உச்ச நீதிமன்ற நீதிபதிகளின் எண்ணிக்கையை அதிகரிக்கும் அதிகாரம் யாரிடம் உள்ளது?",
+      "options": [
+       "இந்தியக் குடியரசுத் தலைவர்",
+       "இந்தியத் தலைமை நீதிபதி",
+       "நாடாளுமன்றம்",
+       "சட்ட அமைச்சர்"
+      ],
+      "explanation": "சட்டப்பிரிவு 124(1), சட்டத்தின் மூலம் உச்ச நீதிமன்ற நீதிபதிகளின் எண்ணிக்கையை மாற்ற <mark class=\"key\">நாடாளுமன்றத்திற்கு</mark> அதிகாரம் அளிக்கிறது (உச்ச நீதிமன்ற (நீதிபதிகளின் எண்ணிக்கை) சட்டம்).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தொடக்க எண்ணிக்கை (1950): 8 (தலைமை நீதிபதி + 7) · தற்போது 34 (தலைமை நீதிபதி + 33), 2019 திருத்தத்திற்குப் பின்.</li><li>நீதிபதிகளைக் குடியரசுத் தலைவர் நியமிக்கிறார் (கொலீஜியம் முறை); ஓய்வு வயது 65; உயர் நீதிமன்ற நீதிபதிகளுக்கு 62.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -247,7 +407,17 @@
       "(1) and (3) are correct"
      ],
      "answer": 3,
-     "explanation": "The Union Constitution Committee and the States Committee were both chaired by Jawaharlal Nehru. So <mark class=\"key\">(1) and (3)</mark> are correct.<div class=\"pts\"><b>📚 Also know</b><ul><li>Drafting Committee — Dr. B.R. Ambedkar · Union Powers Committee — Nehru · Provincial Constitution Committee — Patel.</li><li>J.B. Kripalani chaired the Fundamental Rights sub-committee; H.C. Mookerjee was Vice-President of the Assembly.</li><li>Constituent Assembly's first meeting: 9 December 1946; temporary President: Sachchidananda Sinha.</li></ul></div>"
+     "explanation": "The Union Constitution Committee and the States Committee were both chaired by Jawaharlal Nehru. So <mark class=\"key\">(1) and (3)</mark> are correct.<div class=\"pts\"><b>📚 Also know</b><ul><li>Drafting Committee — Dr. B.R. Ambedkar · Union Powers Committee — Nehru · Provincial Constitution Committee — Patel.</li><li>J.B. Kripalani chaired the Fundamental Rights sub-committee; H.C. Mookerjee was Vice-President of the Assembly.</li><li>Constituent Assembly's first meeting: 9 December 1946; temporary President: Sachchidananda Sinha.</li></ul></div>",
+     "ta": {
+      "text": "அரசியலமைப்பு நிர்ணய சபைக் குழுக்கள் மற்றும் தலைவர்களின் சரியான பொருத்தங்களைத் தேர்ந்தெடுக்க:<br>(1) நடைமுறை விதிகள் குழு — டாக்டர் ராஜேந்திர பிரசாத்<br>(2) மத்திய அரசியலமைப்புக் குழு — ஜே.பி. கிருபளானி<br>(3) அடிப்படை உரிமைகள் ஆலோசனைக் குழு — வல்லபாய் படேல்<br>(4) மாநிலங்கள் குழு — எச்.சி. முகர்ஜி",
+      "options": [
+       "(1) மற்றும் (2) சரியானவை",
+       "(2) மற்றும் (3) சரியானவை",
+       "(2) மற்றும் (4) சரியானவை",
+       "(1) மற்றும் (3) சரியானவை"
+      ],
+      "explanation": "மத்திய அரசியலமைப்புக் குழு, மாநிலங்கள் குழு இரண்டிற்கும் ஜவஹர்லால் நேரு தலைவர். எனவே <mark class=\"key\">(1) மற்றும் (3)</mark> சரியானவை.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வரைவுக் குழு — டாக்டர் பி.ஆர். அம்பேத்கர் · மத்திய அதிகாரங்கள் குழு — நேரு · மாகாண அரசியலமைப்புக் குழு — படேல்.</li><li>ஜே.பி. கிருபளானி அடிப்படை உரிமைகள் துணைக்குழுவின் தலைவர்; எச்.சி. முகர்ஜி சபையின் துணைத் தலைவர்.</li><li>அரசியலமைப்பு நிர்ணய சபையின் முதல் கூட்டம்: 9 டிசம்பர் 1946; தற்காலிகத் தலைவர்: சச்சிதானந்த சின்ஹா.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -260,7 +430,17 @@
       "Odisha"
      ],
      "answer": 0,
-     "explanation": "Madhya Pradesh 29 · Karnataka 28 · Gujarat 26 · Odisha 21 → <mark class=\"key\">Madhya Pradesh</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Highest overall: Uttar Pradesh 80, Maharashtra 48, West Bengal 42, Bihar 40, Tamil Nadu 39.</li><li>Lok Sabha: 543 elected seats; maximum strength 550 (Article 81).</li></ul></div>"
+     "explanation": "Madhya Pradesh 29 · Karnataka 28 · Gujarat 26 · Odisha 21 → <mark class=\"key\">Madhya Pradesh</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Highest overall: Uttar Pradesh 80, Maharashtra 48, West Bengal 42, Bihar 40, Tamil Nadu 39.</li><li>Lok Sabha: 543 elected seats; maximum strength 550 (Article 81).</li></ul></div>",
+     "ta": {
+      "text": "பின்வருவனவற்றுள் மக்களவையில் அதிக இடங்களைக் கொண்ட மாநிலம் எது?",
+      "options": [
+       "மத்தியப் பிரதேசம்",
+       "குஜராத்",
+       "கர்நாடகா",
+       "ஒடிசா"
+      ],
+      "explanation": "மத்தியப் பிரதேசம் 29 · கர்நாடகா 28 · குஜராத் 26 · ஒடிசா 21 → <mark class=\"key\">மத்தியப் பிரதேசம்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஒட்டுமொத்தமாக அதிகம்: உத்தரப் பிரதேசம் 80, மகாராஷ்டிரா 48, மேற்கு வங்கம் 42, பீகார் 40, தமிழ்நாடு 39.</li><li>மக்களவை: 543 தேர்ந்தெடுக்கப்பட்ட இடங்கள்; அதிகபட்ச எண்ணிக்கை 550 (சட்டப்பிரிவு 81).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -273,7 +453,17 @@
       "Library Hall of Parliament"
      ],
      "answer": 2,
-     "explanation": "Joint sittings under Article 108 were held in the <mark class=\"key\">Central Hall</mark> of the old Parliament House and are presided over by the Speaker.<div class=\"pts\"><b>📚 Also know</b><ul><li>Only three joint sittings so far: Dowry Prohibition Bill (1961), Banking Service Commission Bill (1978), POTA (2002).</li><li>No joint sitting for a Money Bill or a Constitution Amendment Bill.</li></ul></div>"
+     "explanation": "Joint sittings under Article 108 were held in the <mark class=\"key\">Central Hall</mark> of the old Parliament House and are presided over by the Speaker.<div class=\"pts\"><b>📚 Also know</b><ul><li>Only three joint sittings so far: Dowry Prohibition Bill (1961), Banking Service Commission Bill (1978), POTA (2002).</li><li>No joint sitting for a Money Bill or a Constitution Amendment Bill.</li></ul></div>",
+     "ta": {
+      "text": "இந்திய நாடாளுமன்றத்தின் இரு அவைகளின் கூட்டுக் கூட்டங்கள் வழக்கமாக எங்கு நடைபெற்றன?",
+      "options": [
+       "மக்களவை",
+       "மாநிலங்களவை",
+       "நாடாளுமன்ற மைய மண்டபம்",
+       "நாடாளுமன்ற நூலக மண்டபம்"
+      ],
+      "explanation": "சட்டப்பிரிவு 108-இன் கீழான கூட்டுக் கூட்டங்கள் பழைய நாடாளுமன்றக் கட்டடத்தின் <mark class=\"key\">மைய மண்டபத்தில்</mark> நடைபெற்றன; மக்களவைத் தலைவர் தலைமை தாங்குவார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இதுவரை மூன்று கூட்டுக் கூட்டங்கள் மட்டுமே: வரதட்சணைத் தடை மசோதா (1961), வங்கிப் பணி ஆணைய மசோதா (1978), POTA (2002).</li><li>பண மசோதாவுக்கும் அரசியலமைப்புத் திருத்த மசோதாவுக்கும் கூட்டுக் கூட்டம் கிடையாது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -286,7 +476,17 @@
       "Article 59"
      ],
      "answer": 3,
-     "explanation": "<mark class=\"key\">Article 59</mark> lists the conditions of the President's office (not a member of any legislature, no office of profit, free official residence).<div class=\"pts\"><b>📚 Also know</b><ul><li>Art 56: term of office (5 years) · Art 57: re-election · Art 58: qualifications (35 years, eligible for Lok Sabha) · Art 61: impeachment.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Article 59</mark> lists the conditions of the President's office (not a member of any legislature, no office of profit, free official residence).<div class=\"pts\"><b>📚 Also know</b><ul><li>Art 56: term of office (5 years) · Art 57: re-election · Art 58: qualifications (35 years, eligible for Lok Sabha) · Art 61: impeachment.</li></ul></div>",
+     "ta": {
+      "text": "'குடியரசுத் தலைவர் நாடாளுமன்றத்தின் எந்த அவையிலோ, மாநிலச் சட்டமன்றத்தின் எந்த அவையிலோ உறுப்பினராக இருக்கக் கூடாது' — குடியரசுத் தலைவர் பதவிக்கான இந்நிபந்தனை எந்தச் சட்டப்பிரிவில் உள்ளது?",
+      "options": [
+       "சட்டப்பிரிவு 56",
+       "சட்டப்பிரிவு 57",
+       "சட்டப்பிரிவு 58",
+       "சட்டப்பிரிவு 59"
+      ],
+      "explanation": "<mark class=\"key\">சட்டப்பிரிவு 59</mark> குடியரசுத் தலைவர் பதவிக்கான நிபந்தனைகளைக் கூறுகிறது (எந்தச் சட்டமன்றத்திலும் உறுப்பினராக இருக்கக் கூடாது, ஆதாயம் தரும் பதவி கூடாது, இலவச அதிகாரப்பூர்வ இல்லம்).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பிரிவு 56: பதவிக்காலம் (5 ஆண்டுகள்) · பிரிவு 57: மறுதேர்வு · பிரிவு 58: தகுதிகள் (35 வயது, மக்களவைக்குத் தகுதி) · பிரிவு 61: பதவி நீக்கம் (impeachment).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -299,7 +499,17 @@
       "(ii) and (iii) only"
      ],
      "answer": 2,
-     "explanation": "In Golaknath (1967) the Court said prospective overruling applies only to constitutional matters and only the Supreme Court can use it; it works for the FUTURE, not retrospectively. So <mark class=\"key\">(i) and (ii)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Golaknath held that Parliament cannot amend Fundamental Rights; the 24th Amendment (1971) reversed it.</li><li>Kesavananda Bharati (1973) then gave the basic structure doctrine.</li></ul></div>"
+     "explanation": "In Golaknath (1967) the Court said prospective overruling applies only to constitutional matters and only the Supreme Court can use it; it works for the FUTURE, not retrospectively. So <mark class=\"key\">(i) and (ii)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Golaknath held that Parliament cannot amend Fundamental Rights; the 24th Amendment (1971) reversed it.</li><li>Kesavananda Bharati (1973) then gave the basic structure doctrine.</li></ul></div>",
+     "ta": {
+      "text": "'வருங்கால மீறல்' (prospective overruling) கோட்பாடு குறித்து உச்ச நீதிமன்றம் வகுத்த கருத்துகள் எவை?<br>(i) அரசியலமைப்பின் கீழ் எழும் விவகாரங்களில் மட்டுமே இதைப் பயன்படுத்த முடியும்.<br>(ii) உச்ச நீதிமன்றம் மட்டுமே இதைப் பயன்படுத்த முடியும்.<br>(iii) இது பழைய முன்தீர்ப்பை முன்தேதியிட்டு (retrospectively) மீறுகிறது.",
+      "options": [
+       "(i) மட்டும்",
+       "(i) மற்றும் (iii) மட்டும்",
+       "(i) மற்றும் (ii) மட்டும்",
+       "(ii) மற்றும் (iii) மட்டும்"
+      ],
+      "explanation": "கோலக்நாத் வழக்கில் (1967), வருங்கால மீறல் அரசியலமைப்பு விவகாரங்களுக்கு மட்டுமே பொருந்தும், உச்ச நீதிமன்றம் மட்டுமே இதைப் பயன்படுத்தலாம் என நீதிமன்றம் கூறியது; இது வருங்காலத்திற்கு மட்டுமே, முன்தேதியிட்டு அல்ல. எனவே <mark class=\"key\">(i) மற்றும் (ii)</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அடிப்படை உரிமைகளை நாடாளுமன்றம் திருத்த முடியாது எனக் கோலக்நாத் தீர்ப்பு கூறியது; 24-ஆவது திருத்தம் (1971) அதை மாற்றியது.</li><li>பின்னர் கேசவானந்த பாரதி வழக்கு (1973) அடிப்படைக் கட்டமைப்புக் கோட்பாட்டை வழங்கியது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -312,7 +522,17 @@
       "K.C. Wheare"
      ],
      "answer": 1,
-     "explanation": "This is a famous quote of <mark class=\"key\">Lord Acton</mark>, who also said 'Power tends to corrupt, and absolute power corrupts absolutely'.<div class=\"pts\"><b>📚 Also know</b><ul><li>K.C. Wheare called India 'quasi-federal'.</li><li>A.V. Dicey is known for the 'rule of law' concept.</li></ul></div>"
+     "explanation": "This is a famous quote of <mark class=\"key\">Lord Acton</mark>, who also said 'Power tends to corrupt, and absolute power corrupts absolutely'.<div class=\"pts\"><b>📚 Also know</b><ul><li>K.C. Wheare called India 'quasi-federal'.</li><li>A.V. Dicey is known for the 'rule of law' concept.</li></ul></div>",
+     "ta": {
+      "text": "'மக்களாட்சி மீதான அனைத்துக் கட்டுப்பாடுகளிலும், கூட்டாட்சியே மிகவும் பயனுள்ளதும் மிகவும் பொருத்தமானதும் ஆகும்…' — இதைக் கூறியவர் யார்?",
+      "options": [
+       "லார்ட் பிரைஸ்",
+       "லார்ட் ஆக்டன்",
+       "ஏ.வி. டைசி",
+       "கே.சி. வேர்"
+      ],
+      "explanation": "இது <mark class=\"key\">லார்ட் ஆக்டனின்</mark> புகழ்பெற்ற கூற்று; 'அதிகாரம் சீரழிக்கும், முழு அதிகாரம் முழுமையாகச் சீரழிக்கும்' என்றும் அவர் கூறினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கே.சி. வேர் இந்தியாவை 'அரைக் கூட்டாட்சி' (quasi-federal) என்றார்.</li><li>ஏ.வி. டைசி 'சட்டத்தின் ஆட்சி' (rule of law) கருத்துக்காக அறியப்படுகிறார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -325,7 +545,17 @@
       "(a)1 (b)4 (c)3 (d)2"
      ],
      "answer": 0,
-     "explanation": "243-D reservation · 243-E duration (5 years) · 243-J audit · 243-K State Election Commission (elections).<br>Answer: <mark class=\"key\">(a)3 (b)4 (c)1 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Part IX (Articles 243 to 243-O) was added by the 73rd Amendment (1992), in force from 24 April 1993; 11th Schedule has 29 subjects.</li><li>243-G powers · 243-H taxes · 243-I State Finance Commission.</li></ul></div>"
+     "explanation": "243-D reservation · 243-E duration (5 years) · 243-J audit · 243-K State Election Commission (elections).<br>Answer: <mark class=\"key\">(a)3 (b)4 (c)1 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Part IX (Articles 243 to 243-O) was added by the 73rd Amendment (1992), in force from 24 April 1993; 11th Schedule has 29 subjects.</li><li>243-G powers · 243-H taxes · 243-I State Finance Commission.</li></ul></div>",
+     "ta": {
+      "text": "ஊராட்சிகள் தொடர்பான சட்டப்பிரிவுகளைப் பொருத்துக:<br>(a) பிரிவு 243-D (b) பிரிவு 243-E (c) பிரிவு 243-J (d) பிரிவு 243-K<br>1. கணக்குத் தணிக்கை 2. தேர்தல்கள் 3. இட ஒதுக்கீடு 4. பதவிக்காலம்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "243-D இட ஒதுக்கீடு · 243-E பதவிக்காலம் (5 ஆண்டுகள்) · 243-J தணிக்கை · 243-K மாநிலத் தேர்தல் ஆணையம் (தேர்தல்கள்).<br>விடை: <mark class=\"key\">(a)3 (b)4 (c)1 (d)2</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பகுதி IX (பிரிவுகள் 243 முதல் 243-O) 73-ஆவது திருத்தத்தால் (1992) சேர்க்கப்பட்டது; 24 ஏப்ரல் 1993 முதல் நடைமுறை; 11-ஆவது அட்டவணையில் 29 துறைகள்.</li><li>243-G அதிகாரங்கள் · 243-H வரிகள் · 243-I மாநில நிதி ஆணையம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -338,7 +568,17 @@
       "(ii) and (iv) only"
      ],
      "answer": 0,
-     "explanation": "The Governor is appointed by the President (Art 155) and the Supreme Court (Hargovind Pant case, 1979) called the office independent, not subordinate to the Centre. The Governor is only the nominal head, and the Advocate General is part of the executive. So <mark class=\"key\">(i) and (ii)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Qualifications: citizen, 35 years · holds office during the pleasure of the President.</li><li>Advocate General: Article 165, appointed by the Governor.</li></ul></div>"
+     "explanation": "The Governor is appointed by the President (Art 155) and the Supreme Court (Hargovind Pant case, 1979) called the office independent, not subordinate to the Centre. The Governor is only the nominal head, and the Advocate General is part of the executive. So <mark class=\"key\">(i) and (ii)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Qualifications: citizen, 35 years · holds office during the pleasure of the President.</li><li>Advocate General: Article 165, appointed by the Governor.</li></ul></div>",
+     "ta": {
+      "text": "ஆளுநர் பற்றிய சரியான கூற்றுகளைத் தேர்ந்தெடுக்க:<br>(i) ஆளுநர் மக்களால் நேரடியாகவோ, ஒரு வாக்காளர் குழுவால் மறைமுகமாகவோ தேர்ந்தெடுக்கப்படுவதில்லை.<br>(ii) ஆளுநர் பதவி ஒரு சுதந்திரமான அரசியலமைப்புப் பதவி.<br>(iii) ஆளுநரே மாநில அரசின் உண்மையான தலைமை நிர்வாகி.<br>(iv) மாநில அட்வகேட் ஜெனரல் மாநில நீதித்துறையின் ஒரு பகுதி.",
+      "options": [
+       "(i) மற்றும் (ii) மட்டும்",
+       "(ii) மற்றும் (iii) மட்டும்",
+       "(i) மற்றும் (iii) மட்டும்",
+       "(ii) மற்றும் (iv) மட்டும்"
+      ],
+      "explanation": "ஆளுநர் குடியரசுத் தலைவரால் நியமிக்கப்படுகிறார் (பிரிவு 155); உச்ச நீதிமன்றம் (ஹர்கோவிந்த் பந்த் வழக்கு, 1979) இப்பதவி சுதந்திரமானது, மத்திய அரசுக்குக் கீழ்ப்பட்டதல்ல என்றது. ஆளுநர் பெயரளவுத் தலைவர் மட்டுமே; அட்வகேட் ஜெனரல் நிர்வாகத் துறையைச் சேர்ந்தவர். எனவே <mark class=\"key\">(i) மற்றும் (ii)</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தகுதிகள்: இந்தியக் குடிமகன், 35 வயது · குடியரசுத் தலைவரின் விருப்பம் உள்ளவரை பதவியில் இருப்பார்.</li><li>அட்வகேட் ஜெனரல்: பிரிவு 165, ஆளுநரால் நியமிக்கப்படுகிறார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -351,7 +591,17 @@
       "(ii) and (iii) only"
      ],
      "answer": 0,
-     "explanation": "Fundamental Rights restrict the State: any law that violates them is void (Article 13). They come from the Constitution itself, not from the judiciary. So <mark class=\"key\">(i) only</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Part III, Articles 12–35 · six Fundamental Rights now (Right to Property removed by the 44th Amendment, 1978).</li><li>Article 32 — 'heart and soul of the Constitution' (Ambedkar).</li></ul></div>"
+     "explanation": "Fundamental Rights restrict the State: any law that violates them is void (Article 13). They come from the Constitution itself, not from the judiciary. So <mark class=\"key\">(i) only</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Part III, Articles 12–35 · six Fundamental Rights now (Right to Property removed by the 44th Amendment, 1978).</li><li>Article 32 — 'heart and soul of the Constitution' (Ambedkar).</li></ul></div>",
+     "ta": {
+      "text": "இந்திய அரசியலமைப்பின் அடிப்படை உரிமைகள் பற்றி எது சரி?<br>(i) அவை நிர்வாகத் துறை மற்றும் சட்டமன்றத்தின் அதிகாரங்கள் மீதான வரம்புகளாகச் செயல்படுகின்றன.<br>(ii) அவை நிர்வாகத் துறைக்கும் சட்டமன்றத்துக்கும் அதிகாரங்களை வழங்குகின்றன.<br>(iii) அடிப்படை உரிமைகள் நீதித்துறையிலிருந்து தோன்றுகின்றன.",
+      "options": [
+       "(i) மட்டும்",
+       "(i) மற்றும் (iii) மட்டும்",
+       "(i) மற்றும் (ii) மட்டும்",
+       "(ii) மற்றும் (iii) மட்டும்"
+      ],
+      "explanation": "அடிப்படை உரிமைகள் அரசைக் கட்டுப்படுத்துகின்றன: அவற்றை மீறும் எந்தச் சட்டமும் செல்லாது (பிரிவு 13). அவை அரசியலமைப்பிலிருந்தே தோன்றுகின்றன, நீதித்துறையிலிருந்து அல்ல. எனவே <mark class=\"key\">(i) மட்டும்</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பகுதி III, பிரிவுகள் 12–35 · தற்போது ஆறு அடிப்படை உரிமைகள் (சொத்துரிமை 44-ஆவது திருத்தத்தால் (1978) நீக்கப்பட்டது).</li><li>பிரிவு 32 — 'அரசியலமைப்பின் இதயமும் ஆன்மாவும்' (அம்பேத்கர்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -364,7 +614,17 @@
       "Articles 36 to 51"
      ],
      "answer": 3,
-     "explanation": "Part IV, <mark class=\"key\">Articles 36 to 51</mark>, contains the Directive Principles. They are not enforceable by courts (Article 37) but are fundamental in governance.<div class=\"pts\"><b>📚 Also know</b><ul><li>Borrowed from the Irish Constitution.</li><li>Art 40 village panchayats · Art 44 uniform civil code · Art 48A environment · Art 50 separation of judiciary from executive.</li></ul></div>"
+     "explanation": "Part IV, <mark class=\"key\">Articles 36 to 51</mark>, contains the Directive Principles. They are not enforceable by courts (Article 37) but are fundamental in governance.<div class=\"pts\"><b>📚 Also know</b><ul><li>Borrowed from the Irish Constitution.</li><li>Art 40 village panchayats · Art 44 uniform civil code · Art 48A environment · Art 50 separation of judiciary from executive.</li></ul></div>",
+     "ta": {
+      "text": "அரசு நெறிமுறையுறுத்தும் கொள்கைகள் (DPSP) அரசியலமைப்பின் எந்தச் சட்டப்பிரிவுகளில் உள்ளன?",
+      "options": [
+       "பிரிவுகள் 51 முதல் 76",
+       "பிரிவுகள் 52 முதல் 55",
+       "பிரிவுகள் 38 முதல் 51",
+       "பிரிவுகள் 36 முதல் 51"
+      ],
+      "explanation": "பகுதி IV, <mark class=\"key\">பிரிவுகள் 36 முதல் 51</mark> வரை நெறிமுறையுறுத்தும் கொள்கைகள் உள்ளன. இவற்றை நீதிமன்றத்தில் வலியுறுத்த முடியாது (பிரிவு 37), ஆனால் ஆட்சி நிர்வாகத்திற்கு அடிப்படையானவை.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அயர்லாந்து அரசியலமைப்பிலிருந்து பெறப்பட்டவை.</li><li>பிரிவு 40 கிராம ஊராட்சிகள் · பிரிவு 44 பொது சிவில் சட்டம் · பிரிவு 48A சுற்றுச்சூழல் · பிரிவு 50 நீதித்துறையை நிர்வாகத்திலிருந்து பிரித்தல்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -377,7 +637,17 @@
       "88th Amendment"
      ],
      "answer": 0,
-     "explanation": "The <mark class=\"key\">42nd Amendment (1976)</mark>, called the 'mini-Constitution', added these three words.<div class=\"pts\"><b>📚 Also know</b><ul><li>It also added Fundamental Duties (Part IV-A, Article 51A) on the Swaran Singh Committee's recommendation.</li><li>44th Amendment (1978) removed the Right to Property from Fundamental Rights.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">42nd Amendment (1976)</mark>, called the 'mini-Constitution', added these three words.<div class=\"pts\"><b>📚 Also know</b><ul><li>It also added Fundamental Duties (Part IV-A, Article 51A) on the Swaran Singh Committee's recommendation.</li><li>44th Amendment (1978) removed the Right to Property from Fundamental Rights.</li></ul></div>",
+     "ta": {
+      "text": "'சமதர்மம்', 'மதச்சார்பின்மை', 'ஒருமைப்பாடு' ஆகிய சொற்கள் முகவுரையில் எந்தத் திருத்தத்தால் சேர்க்கப்பட்டன?",
+      "options": [
+       "42-ஆவது திருத்தம்",
+       "44-ஆவது திருத்தம்",
+       "105-ஆவது திருத்தம்",
+       "88-ஆவது திருத்தம்"
+      ],
+      "explanation": "'சிறு அரசியலமைப்பு' எனப்படும் <mark class=\"key\">42-ஆவது திருத்தம் (1976)</mark> இம்மூன்று சொற்களையும் சேர்த்தது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஸ்வரண் சிங் குழுவின் பரிந்துரைப்படி அடிப்படைக் கடமைகளையும் (பகுதி IV-A, பிரிவு 51A) அது சேர்த்தது.</li><li>44-ஆவது திருத்தம் (1978) சொத்துரிமையை அடிப்படை உரிமைகளிலிருந்து நீக்கியது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -390,7 +660,17 @@
       "Article 24"
      ],
      "answer": 3,
-     "explanation": "<mark class=\"key\">Article 24</mark> prohibits employing children below 14 years in factories, mines or hazardous work — part of the Right against Exploitation.<div class=\"pts\"><b>📚 Also know</b><ul><li>Article 23 prohibits human trafficking and forced labour (begar).</li><li>Child and Adolescent Labour (Prohibition and Regulation) Act — amended 2016.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Article 24</mark> prohibits employing children below 14 years in factories, mines or hazardous work — part of the Right against Exploitation.<div class=\"pts\"><b>📚 Also know</b><ul><li>Article 23 prohibits human trafficking and forced labour (begar).</li><li>Child and Adolescent Labour (Prohibition and Regulation) Act — amended 2016.</li></ul></div>",
+     "ta": {
+      "text": "தொழிற்சாலைகள், சுரங்கங்கள் அல்லது ஆபத்தான பணிகளில் குழந்தைகளை வேலைக்கு அமர்த்துவதைத் தடை செய்யும் சட்டப்பிரிவு எது?",
+      "options": [
+       "சட்டப்பிரிவு 14",
+       "சட்டப்பிரிவு 39",
+       "சட்டப்பிரிவு 20",
+       "சட்டப்பிரிவு 24"
+      ],
+      "explanation": "<mark class=\"key\">சட்டப்பிரிவு 24</mark> 14 வயதுக்குட்பட்ட குழந்தைகளைத் தொழிற்சாலைகள், சுரங்கங்கள், ஆபத்தான பணிகளில் அமர்த்துவதைத் தடை செய்கிறது — சுரண்டலுக்கு எதிரான உரிமையின் ஒரு பகுதி.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பிரிவு 23 மனிதக் கடத்தலையும் கட்டாய உழைப்பையும் (பேகார்) தடை செய்கிறது.</li><li>குழந்தை மற்றும் வளரிளம் பருவத் தொழிலாளர் (தடை மற்றும் ஒழுங்குமுறை) சட்டம் — 2016-இல் திருத்தப்பட்டது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -403,7 +683,17 @@
       "18 December 1994"
      ],
      "answer": 1,
-     "explanation": "It was adopted on <mark class=\"key\">18 December 1992</mark>; so 18 December is observed as Minorities Rights Day in India.<div class=\"pts\"><b>📚 Also know</b><ul><li>National Commission for Minorities: set up in 1992 (statutory).</li><li>Six notified minorities: Muslims, Christians, Sikhs, Buddhists, Parsis, Jains.</li><li>Articles 29 and 30 protect the cultural and educational rights of minorities.</li></ul></div>"
+     "explanation": "It was adopted on <mark class=\"key\">18 December 1992</mark>; so 18 December is observed as Minorities Rights Day in India.<div class=\"pts\"><b>📚 Also know</b><ul><li>National Commission for Minorities: set up in 1992 (statutory).</li><li>Six notified minorities: Muslims, Christians, Sikhs, Buddhists, Parsis, Jains.</li><li>Articles 29 and 30 protect the cultural and educational rights of minorities.</li></ul></div>",
+     "ta": {
+      "text": "தேசிய அல்லது இன, சமய, மொழிச் சிறுபான்மையினரின் உரிமைகள் குறித்த பிரகடனத்தை ஐ.நா. பொதுச் சபை எந்தத் தேதியில் ஏற்றுக்கொண்டது?",
+      "options": [
+       "18 டிசம்பர் 1991",
+       "18 டிசம்பர் 1992",
+       "18 டிசம்பர் 1993",
+       "18 டிசம்பர் 1994"
+      ],
+      "explanation": "இது <mark class=\"key\">18 டிசம்பர் 1992</mark> அன்று ஏற்கப்பட்டது; எனவே இந்தியாவில் டிசம்பர் 18 சிறுபான்மையினர் உரிமைகள் நாளாகக் கடைப்பிடிக்கப்படுகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தேசியச் சிறுபான்மையினர் ஆணையம்: 1992-இல் அமைக்கப்பட்டது (சட்டப்பூர்வ அமைப்பு).</li><li>அறிவிக்கப்பட்ட ஆறு சிறுபான்மையினர்: முஸ்லிம்கள், கிறித்தவர்கள், சீக்கியர்கள், பௌத்தர்கள், பார்சிகள், சமணர்கள்.</li><li>பிரிவுகள் 29, 30 சிறுபான்மையினரின் பண்பாட்டு மற்றும் கல்வி உரிமைகளைப் பாதுகாக்கின்றன.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -416,7 +706,17 @@
       "(ii) and (iii) only"
      ],
      "answer": 2,
-     "explanation": "The first woman Speaker was Meira Kumar (2009). <mark class=\"key\">(i) and (ii)</mark> are true.<div class=\"pts\"><b>📚 Also know</b><ul><li>Joint sitting — Article 108 · first Speaker: G.V. Mavalankar.</li><li>V.S. Ramadevi was the first woman Secretary-General of the Rajya Sabha and a Governor.</li></ul></div>"
+     "explanation": "The first woman Speaker was Meira Kumar (2009). <mark class=\"key\">(i) and (ii)</mark> are true.<div class=\"pts\"><b>📚 Also know</b><ul><li>Joint sitting — Article 108 · first Speaker: G.V. Mavalankar.</li><li>V.S. Ramadevi was the first woman Secretary-General of the Rajya Sabha and a Governor.</li></ul></div>",
+     "ta": {
+      "text": "மக்களவைத் தலைவர் (சபாநாயகர்) பற்றிய எந்தக் கூற்றுகள் சரியானவை?<br>(i) இப்பதவி ஐக்கிய இராச்சியத்தின் பொதுமக்கள் அவைத் தலைவர் பதவியை மாதிரியாகக் கொண்டது.<br>(ii) நாடாளுமன்ற இரு அவைகளின் கூட்டுக் கூட்டத்திற்கு மக்களவைத் தலைவர் தலைமை தாங்குவார்.<br>(iii) மக்களவையின் முதல் பெண் தலைவர் திருமதி ரமாதேவி.",
+      "options": [
+       "(i) மட்டும்",
+       "(i) மற்றும் (iii) மட்டும்",
+       "(i) மற்றும் (ii) மட்டும்",
+       "(ii) மற்றும் (iii) மட்டும்"
+      ],
+      "explanation": "மக்களவையின் முதல் பெண் தலைவர் மீரா குமார் (2009). <mark class=\"key\">(i) மற்றும் (ii)</mark> சரியானவை.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கூட்டுக் கூட்டம் — பிரிவு 108 · முதல் மக்களவைத் தலைவர்: ஜி.வி. மாவலங்கர்.</li><li>வி.எஸ். ரமாதேவி மாநிலங்களவையின் முதல் பெண் பொதுச் செயலாளர்; ஆளுநராகவும் இருந்தார்.</li></ul></div>"
+     }
     }
    ]
   }
