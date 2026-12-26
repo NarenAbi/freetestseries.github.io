@@ -30,7 +30,17 @@
       "III only"
      ],
      "answer": 2,
-     "explanation": "National Deworming Day began in 2015 and gives albendazole tablets to children of 1–19 years, twice a year (10 February and 10 August). So <mark class=\"key\">I and II</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Worms (soil-transmitted helminths) cause anaemia and poor growth.</li><li>Albendazole 400 mg is the tablet given (half for children 1–2 years).</li></ul></div>"
+     "explanation": "National Deworming Day began in 2015 and gives albendazole tablets to children of 1–19 years, twice a year (10 February and 10 August). So <mark class=\"key\">I and II</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Worms (soil-transmitted helminths) cause anaemia and poor growth.</li><li>Albendazole 400 mg is the tablet given (half for children 1–2 years).</li></ul></div>",
+     "ta": {
+      "text": "தேசியக் குடற்புழு நீக்க நாள் பற்றிய சரியான கூற்றுகளைத் தேர்ந்தெடுக்க:<br>I. அது 2015-இல் செயல்படுத்தப்பட்டது.<br>II. அது 1–19 வயதுக் குழந்தைகளை உள்ளடக்குகிறது.<br>III. குஜராத், ராஜஸ்தானில் அது ஆண்டுக்கு ஒருமுறை மட்டுமே நடத்தப்படுகிறது.",
+      "options": [
+       "I மட்டும்",
+       "II மட்டும்",
+       "I, II மட்டும்",
+       "III மட்டும்"
+      ],
+      "explanation": "தேசியக் குடற்புழு நீக்க நாள் 2015-இல் தொடங்கி, 1–19 வயதுக் குழந்தைகளுக்கு ஆண்டுக்கு இருமுறை (பிப்ரவரி 10, ஆகஸ்ட் 10) அல்பெண்டசோல் மாத்திரை வழங்குகிறது. எனவே <mark class=\"key\">I, II</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>புழுக்கள் (மண்வழிப் பரவும் ஹெல்மின்த்கள்) இரத்தசோகையையும் வளர்ச்சிக் குறைவையும் ஏற்படுத்துகின்றன.</li><li>வழங்கப்படும் மாத்திரை அல்பெண்டசோல் 400 மி.கி. (1–2 வயதுக் குழந்தைகளுக்குப் பாதி).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -43,7 +53,17 @@
       "Potassium chloride and aluminium sulphate"
      ],
      "answer": 1,
-     "explanation": "Potash alum is K₂SO₄·Al₂(SO₄)₃·24H₂O — <mark class=\"key\">potassium sulphate and aluminium sulphate</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Alum is used to purify water (it makes impurities settle — coagulation) and to stop bleeding after shaving.</li><li>Blue vitriol = copper sulphate · green vitriol = ferrous sulphate.</li></ul></div>"
+     "explanation": "Potash alum is K₂SO₄·Al₂(SO₄)₃·24H₂O — <mark class=\"key\">potassium sulphate and aluminium sulphate</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Alum is used to purify water (it makes impurities settle — coagulation) and to stop bleeding after shaving.</li><li>Blue vitriol = copper sulphate · green vitriol = ferrous sulphate.</li></ul></div>",
+     "ta": {
+      "text": "பொட்டாஷ் படிகாரம் எவற்றின் இரட்டை உப்பு?",
+      "options": [
+       "பொட்டாசியம் சல்பேட், காப்பர் சல்பேட்",
+       "பொட்டாசியம் சல்பேட், அலுமினியம் சல்பேட்",
+       "பொட்டாசியம் சல்பேட், பொட்டாசியம் குளோரைடு",
+       "பொட்டாசியம் குளோரைடு, அலுமினியம் சல்பேட்"
+      ],
+      "explanation": "பொட்டாஷ் படிகாரம் K₂SO₄·Al₂(SO₄)₃·24H₂O — <mark class=\"key\">பொட்டாசியம் சல்பேட், அலுமினியம் சல்பேட்</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>படிகாரம் நீரைத் தூய்மையாக்கவும் (மாசுகளைப் படியவைக்கிறது — திரிதல்), சவரம் செய்தபின் இரத்தம் நிற்கவும் பயன்படுகிறது.</li><li>நீல துத்தம் = காப்பர் சல்பேட் · பச்சை துத்தம் = ஃபெரஸ் சல்பேட்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -56,7 +76,17 @@
       "Avery and MacLeod"
      ],
      "answer": 2,
-     "explanation": "François <mark class=\"key\">Jacob and Jacques Monod</mark> proposed the lac operon model in E. coli (1961) — Nobel Prize 1965.<div class=\"pts\"><b>📚 Also know</b><ul><li>Watson and Crick — DNA double helix (1953) · Meselson and Stahl — semi-conservative replication of DNA.</li><li>Avery, MacLeod and McCarty proved DNA is the genetic material (1944).</li></ul></div>"
+     "explanation": "François <mark class=\"key\">Jacob and Jacques Monod</mark> proposed the lac operon model in E. coli (1961) — Nobel Prize 1965.<div class=\"pts\"><b>📚 Also know</b><ul><li>Watson and Crick — DNA double helix (1953) · Meselson and Stahl — semi-conservative replication of DNA.</li><li>Avery, MacLeod and McCarty proved DNA is the genetic material (1944).</li></ul></div>",
+     "ta": {
+      "text": "மரபணு ஒழுங்குபடுத்தலின் 'ஓபரான் மாதிரியை' முன்மொழிந்தவர்கள்",
+      "options": [
+       "மெசல்சன், ஸ்டால்",
+       "வாட்சன், கிரிக்",
+       "ஜேக்கப், மோனாட்",
+       "ஏவரி, மேக்லியோட்"
+      ],
+      "explanation": "பிரான்சுவா <mark class=\"key\">ஜேக்கப், ழாக் மோனாட்</mark> ஈ. கோலையில் லாக் ஓபரான் மாதிரியை (1961) முன்மொழிந்தனர் — நோபல் பரிசு 1965.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வாட்சன், கிரிக் — DNA இரட்டைச் சுருள் (1953) · மெசல்சன், ஸ்டால் — DNA-வின் பாதி பழமைபேண் இரட்டிப்பு.</li><li>ஏவரி, மேக்லியோட், மெக்கார்ட்டி DNA-வே மரபுப் பொருள் என நிரூபித்தனர் (1944).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -69,7 +99,17 @@
       "Crossing over"
      ],
      "answer": 0,
-     "explanation": "Random change of gene frequency in small populations is the <mark class=\"key\">Sewall Wright effect</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Founder effect is a special case of drift (a few individuals start a new population).</li><li>Gene flow — movement of genes by migration.</li></ul></div>"
+     "explanation": "Random change of gene frequency in small populations is the <mark class=\"key\">Sewall Wright effect</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Founder effect is a special case of drift (a few individuals start a new population).</li><li>Gene flow — movement of genes by migration.</li></ul></div>",
+     "ta": {
+      "text": "மரபணு நகர்வு (Genetic drift) எவ்வாறும் அழைக்கப்படுகிறது?",
+      "options": [
+       "சீவால் ரைட் விளைவு",
+       "நிறுவனர் கொள்கை",
+       "மரபணு ஓட்டம்",
+       "குறுக்கேற்றம்"
+      ],
+      "explanation": "சிறிய இனத்தொகைகளில் மரபணு அதிர்வெண்ணின் தற்செயல் மாற்றம் <mark class=\"key\">சீவால் ரைட் விளைவு</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நிறுவனர் விளைவு நகர்வின் ஒரு சிறப்பு வகை (சில உயிரினங்கள் புதிய இனத்தொகையைத் தொடங்குகின்றன).</li><li>மரபணு ஓட்டம் — இடப்பெயர்வால் மரபணுக்கள் நகர்தல்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -82,7 +122,17 @@
       "Strong acid"
      ],
      "answer": 1,
-     "explanation": "An antacid is a mild <mark class=\"key\">base</mark> such as magnesium hydroxide (milk of magnesia) or sodium bicarbonate; it neutralises extra hydrochloric acid in the stomach.<div class=\"pts\"><b>📚 Also know</b><ul><li>Acid + base → salt + water (neutralisation).</li><li>Our stomach makes HCl; pH of gastric juice is about 1.5–2.</li></ul></div>"
+     "explanation": "An antacid is a mild <mark class=\"key\">base</mark> such as magnesium hydroxide (milk of magnesia) or sodium bicarbonate; it neutralises extra hydrochloric acid in the stomach.<div class=\"pts\"><b>📚 Also know</b><ul><li>Acid + base → salt + water (neutralisation).</li><li>Our stomach makes HCl; pH of gastric juice is about 1.5–2.</li></ul></div>",
+     "ta": {
+      "text": "வயிற்று அமிலத்தன்மையைக் குறைக்கப் பயன்படும் அமில நீக்கியின் முக்கியப் பகுதிப்பொருள்",
+      "options": [
+       "அமிலம்",
+       "காரம்",
+       "நடுநிலைக் கரைசல்",
+       "வலிமையான அமிலம்"
+      ],
+      "explanation": "அமில நீக்கி மெக்னீசியம் ஹைட்ராக்சைடு (மில்க் ஆஃப் மெக்னீசியா) அல்லது சோடியம் பைகார்பனேட் போன்ற மென்மையான <mark class=\"key\">காரம்</mark>; இது வயிற்றிலுள்ள அதிகப்படியான ஹைட்ரோகுளோரிக் அமிலத்தை நடுநிலையாக்குகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அமிலம் + காரம் → உப்பு + நீர் (நடுநிலையாக்கல்).</li><li>நம் வயிறு HCl-ஐ உருவாக்குகிறது; இரைப்பை நீரின் pH சுமார் 1.5–2.</li></ul></div>"
+     }
     }
    ]
   },
@@ -100,7 +150,17 @@
       "Sivaganga"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">Sivakasi</mark> (Virudhunagar district) is famous for matches, fireworks and printing.<div class=\"pts\"><b>📚 Also know</b><ul><li>Its dry climate suits these industries.</li><li>Other TN towns: Tiruppur — knitwear · Namakkal — poultry (egg city) · Salem — steel and sago · Vellore/Ambur — leather.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Sivakasi</mark> (Virudhunagar district) is famous for matches, fireworks and printing.<div class=\"pts\"><b>📚 Also know</b><ul><li>Its dry climate suits these industries.</li><li>Other TN towns: Tiruppur — knitwear · Namakkal — poultry (egg city) · Salem — steel and sago · Vellore/Ambur — leather.</li></ul></div>",
+     "ta": {
+      "text": "இந்தியாவின் பாதுகாப்புத் தீப்பெட்டிகளில் சுமார் 90%-ஐ உற்பத்தி செய்வதால் ஜவஹர்லால் நேரு எந்தத் தமிழ்நாட்டு நகரை 'குட்டி ஜப்பான்' என்றார்?",
+      "options": [
+       "கரூர்",
+       "சிவகாசி",
+       "காஞ்சிபுரம்",
+       "சிவகங்கை"
+      ],
+      "explanation": "<mark class=\"key\">சிவகாசி</mark> (விருதுநகர் மாவட்டம்) தீப்பெட்டி, பட்டாசு, அச்சகத்துக்குப் புகழ்பெற்றது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அதன் வறண்ட காலநிலை இத்தொழில்களுக்கு ஏற்றது.</li><li>பிற தமிழ்நாட்டு நகரங்கள்: திருப்பூர் — பின்னலாடை · நாமக்கல் — கோழிப்பண்ணை (முட்டை நகரம்) · சேலம் — எஃகு, ஜவ்வரிசி · வேலூர்/ஆம்பூர் — தோல்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -113,7 +173,17 @@
       "Chennai port"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">Ennore (Kamarajar) Port</mark> was India's first corporatised major port (registered as a company in 1999).<div class=\"pts\"><b>📚 Also know</b><ul><li>It mainly handles coal and other bulk cargo.</li><li>Tuticorin port: V.O. Chidambaranar Port.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Ennore (Kamarajar) Port</mark> was India's first corporatised major port (registered as a company in 1999).<div class=\"pts\"><b>📚 Also know</b><ul><li>It mainly handles coal and other bulk cargo.</li><li>Tuticorin port: V.O. Chidambaranar Port.</li></ul></div>",
+     "ta": {
+      "text": "இந்தியாவின் 13 பெரிய துறைமுகங்களில் 12 அரசால் நடத்தப்படுகின்றன. கழக (நிறுவன) வடிவிலான ஒரே பெரிய துறைமுகம்",
+      "options": [
+       "தூத்துக்குடித் துறைமுகம்",
+       "போர்ட் பிளேர்",
+       "எண்ணூர் துறைமுகம்",
+       "சென்னைத் துறைமுகம்"
+      ],
+      "explanation": "<mark class=\"key\">எண்ணூர் (காமராஜர்) துறைமுகம்</mark> இந்தியாவின் முதல் நிறுவனமாக்கப்பட்ட பெரிய துறைமுகம் (1999-இல் நிறுவனமாகப் பதிவு செய்யப்பட்டது).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அது முதன்மையாக நிலக்கரி, பிற மொத்தச் சரக்குகளைக் கையாள்கிறது.</li><li>தூத்துக்குடித் துறைமுகம்: வ.உ. சிதம்பரனார் துறைமுகம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -126,7 +196,17 @@
       "(a)4 (b)2 (c)1 (d)3"
      ],
      "answer": 3,
-     "explanation": "Bum La — Arunachal (Tawang) · Khardung La — Ladakh · Nathu La — Sikkim (trade with Tibet) · Shipki La — Himachal (Sutlej enters India).<br>Answer: <mark class=\"key\">(a)4 (b)2 (c)1 (d)3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Zoji La links Srinagar and Leh.</li></ul></div>"
+     "explanation": "Bum La — Arunachal (Tawang) · Khardung La — Ladakh · Nathu La — Sikkim (trade with Tibet) · Shipki La — Himachal (Sutlej enters India).<br>Answer: <mark class=\"key\">(a)4 (b)2 (c)1 (d)3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Zoji La links Srinagar and Leh.</li></ul></div>",
+     "ta": {
+      "text": "கணவாய்களை அவற்றின் மாநிலங்கள்/ஒன்றியப் பிரதேசங்களுடன் பொருத்துக:<br>(a) பும் லா (b) கர்துங் லா (c) நாது லா (d) ஷிப்கி லா<br>1. சிக்கிம் 2. ஜம்மு-காஷ்மீர் (லடாக்) 3. இமாச்சலப் பிரதேசம் 4. அருணாச்சலப் பிரதேசம்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "பும் லா — அருணாச்சல் (தவாங்) · கர்துங் லா — லடாக் · நாது லா — சிக்கிம் (திபெத்துடன் வர்த்தகம்) · ஷிப்கி லா — இமாச்சல் (சட்லெஜ் இந்தியாவுக்குள் நுழைகிறது).<br>விடை: <mark class=\"key\">(a)4 (b)2 (c)1 (d)3</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சோஜி லா ஸ்ரீநகரையும் லேவையும் இணைக்கிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -139,7 +219,17 @@
       "Manipur"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">Myanmar</mark> lies east of Nagaland. Assam is to the west and north, Manipur to the south, Arunachal to the north-east.<div class=\"pts\"><b>📚 Also know</b><ul><li>Indian States bordering Myanmar: Arunachal, Nagaland, Manipur, Mizoram.</li><li>Hornbill Festival — Nagaland (December).</li></ul></div>"
+     "explanation": "<mark class=\"key\">Myanmar</mark> lies east of Nagaland. Assam is to the west and north, Manipur to the south, Arunachal to the north-east.<div class=\"pts\"><b>📚 Also know</b><ul><li>Indian States bordering Myanmar: Arunachal, Nagaland, Manipur, Mizoram.</li><li>Hornbill Festival — Nagaland (December).</li></ul></div>",
+     "ta": {
+      "text": "நாகாலாந்தின் கிழக்கு எல்லையாக அமைந்திருப்பது எது?",
+      "options": [
+       "அசாம்",
+       "மேற்கு வங்காளம்",
+       "மியான்மர்",
+       "மணிப்பூர்"
+      ],
+      "explanation": "நாகாலாந்துக்குக் கிழக்கே <mark class=\"key\">மியான்மர்</mark> உள்ளது. மேற்கிலும் வடக்கிலும் அசாம், தெற்கில் மணிப்பூர், வடகிழக்கில் அருணாச்சல்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மியான்மருடன் எல்லையுள்ள இந்திய மாநிலங்கள்: அருணாச்சல், நாகாலாந்து, மணிப்பூர், மிசோரம்.</li><li>ஹார்ன்பில் திருவிழா — நாகாலாந்து (டிசம்பர்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -152,7 +242,17 @@
       "Focus"
      ],
      "answer": 2,
-     "explanation": "The opening through which lava comes out is the <mark class=\"key\">vent</mark>; the bowl at the top is the crater.<div class=\"pts\"><b>📚 Also know</b><ul><li>Focus is the origin point of an earthquake; epicentre is directly above it.</li><li>India's only active volcano: Barren Island (Andaman).</li></ul></div>"
+     "explanation": "The opening through which lava comes out is the <mark class=\"key\">vent</mark>; the bowl at the top is the crater.<div class=\"pts\"><b>📚 Also know</b><ul><li>Focus is the origin point of an earthquake; epicentre is directly above it.</li><li>India's only active volcano: Barren Island (Andaman).</li></ul></div>",
+     "ta": {
+      "text": "எரிமலையின் வாய் எவ்வாறு அழைக்கப்படுகிறது?",
+      "options": [
+       "கூம்பு",
+       "குழாய்",
+       "துவாரம் (Vent)",
+       "மையம் (Focus)"
+      ],
+      "explanation": "எரிமலைக் குழம்பு வெளிவரும் திறப்பு <mark class=\"key\">துவாரம்</mark>; மேலுள்ள கிண்ணம் போன்ற பகுதி கிரேட்டர் (எரிமலை வாய்க்குழி).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>Focus என்பது நிலநடுக்கம் தோன்றும் இடம்; அதற்கு நேர் மேலே மையப்புள்ளி (epicentre).</li><li>இந்தியாவின் ஒரே செயல்படும் எரிமலை: பாரன் தீவு (அந்தமான்).</li></ul></div>"
+     }
     }
    ]
   },
@@ -170,7 +270,17 @@
       "2, 4, 3, 1"
      ],
      "answer": 2,
-     "explanation": "Wavell Plan (June 1945) → Simla Conference to discuss it (June–July 1945) → Cabinet Mission (1946) → Mountbatten Plan (3 June 1947).<br>Order: <mark class=\"key\">1, 4, 3, 2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Cabinet Mission: Pethick-Lawrence, Stafford Cripps, A.V. Alexander.</li></ul></div>"
+     "explanation": "Wavell Plan (June 1945) → Simla Conference to discuss it (June–July 1945) → Cabinet Mission (1946) → Mountbatten Plan (3 June 1947).<br>Order: <mark class=\"key\">1, 4, 3, 2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Cabinet Mission: Pethick-Lawrence, Stafford Cripps, A.V. Alexander.</li></ul></div>",
+     "ta": {
+      "text": "காலவரிசைப்படி அமைக்க:<br>1. வேவல் திட்டம் 2. மவுண்ட்பேட்டன் திட்டம் 3. அமைச்சரவைத் தூதுக்குழுத் திட்டம் 4. சிம்லா மாநாடு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "வேவல் திட்டம் (ஜூன் 1945) → அதை விவாதிக்க சிம்லா மாநாடு (ஜூன்–ஜூலை 1945) → அமைச்சரவைத் தூதுக்குழு (1946) → மவுண்ட்பேட்டன் திட்டம் (3 ஜூன் 1947).<br>வரிசை: <mark class=\"key\">1, 4, 3, 2</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அமைச்சரவைத் தூதுக்குழு: பெத்திக்-லாரன்ஸ், ஸ்டாஃபர்ட் கிரிப்ஸ், ஏ.வி. அலெக்சாண்டர்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -183,7 +293,17 @@
       "Maulana Abul Kalam Azad"
      ],
      "answer": 3,
-     "explanation": "<mark class=\"key\">Maulana Abul Kalam Azad</mark> wrote this autobiography (1959); 30 pages were released only in 1988.<div class=\"pts\"><b>📚 Also know</b><ul><li>Nehru — 'Discovery of India', 'Glimpses of World History' · Gandhi — 'My Experiments with Truth', 'Hind Swaraj'.</li><li>Azad edited the Urdu weekly 'Al-Hilal'.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Maulana Abul Kalam Azad</mark> wrote this autobiography (1959); 30 pages were released only in 1988.<div class=\"pts\"><b>📚 Also know</b><ul><li>Nehru — 'Discovery of India', 'Glimpses of World History' · Gandhi — 'My Experiments with Truth', 'Hind Swaraj'.</li><li>Azad edited the Urdu weekly 'Al-Hilal'.</li></ul></div>",
+     "ta": {
+      "text": "'India Wins Freedom' நூலை எழுதியவர் யார்?",
+      "options": [
+       "ஜவஹர்லால் நேரு",
+       "மகாத்மா காந்தி",
+       "பி.ஆர். அம்பேத்கர்",
+       "மௌலானா அபுல் கலாம் ஆசாத்"
+      ],
+      "explanation": "<mark class=\"key\">மௌலானா அபுல் கலாம் ஆசாத்</mark> இந்தத் தன்வரலாற்றை (1959) எழுதினார்; 30 பக்கங்கள் 1988-இல்தான் வெளியிடப்பட்டன.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நேரு — 'Discovery of India', 'Glimpses of World History' · காந்தி — 'சத்திய சோதனை', 'இந்திய சுயராஜ்யம்'.</li><li>ஆசாத் 'அல்-ஹிலால்' உருது வார இதழின் ஆசிரியர்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -196,7 +316,17 @@
       "Sanyasi rebellion"
      ],
      "answer": 2,
-     "explanation": "The <mark class=\"key\">Munda rebellion</mark> (1899–1900) under Birsa Munda was called 'Ulgulan' (the great tumult).<div class=\"pts\"><b>📚 Also know</b><ul><li>It led to the Chotanagpur Tenancy Act, 1908.</li><li>Santhal rebellion — 'Hul' (1855–56) · Sanyasi rebellion — Anandamath (Bankim Chandra).</li></ul></div>"
+     "explanation": "The <mark class=\"key\">Munda rebellion</mark> (1899–1900) under Birsa Munda was called 'Ulgulan' (the great tumult).<div class=\"pts\"><b>📚 Also know</b><ul><li>It led to the Chotanagpur Tenancy Act, 1908.</li><li>Santhal rebellion — 'Hul' (1855–56) · Sanyasi rebellion — Anandamath (Bankim Chandra).</li></ul></div>",
+     "ta": {
+      "text": "'உல்குலான்' என அழைக்கப்படும் பழங்குடியினர் கிளர்ச்சி எது?",
+      "options": [
+       "சந்தால் கிளர்ச்சி",
+       "கோல் எழுச்சி",
+       "முண்டா கிளர்ச்சி",
+       "சன்னியாசிக் கிளர்ச்சி"
+      ],
+      "explanation": "பிர்சா முண்டா தலைமையிலான <mark class=\"key\">முண்டா கிளர்ச்சி</mark> (1899–1900) 'உல்குலான்' (பெருங்கலகம்) என அழைக்கப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அது சோட்டாநாக்பூர் குத்தகைச் சட்டம், 1908-க்கு வழிவகுத்தது.</li><li>சந்தால் கிளர்ச்சி — 'ஹூல்' (1855–56) · சன்னியாசிக் கிளர்ச்சி — ஆனந்தமடம் (பங்கிம் சந்திரர்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -209,7 +339,17 @@
       "Humayun"
      ],
      "answer": 1,
-     "explanation": "Under <mark class=\"key\">Jahangir</mark> the English set up their factory at Surat (1613); Sir Thomas Roe came to his court (1615–19).<div class=\"pts\"><b>📚 Also know</b><ul><li>Captain William Hawkins visited Jahangir earlier (1608).</li><li>English East India Company: founded 1600 (charter of Queen Elizabeth I).</li></ul></div>"
+     "explanation": "Under <mark class=\"key\">Jahangir</mark> the English set up their factory at Surat (1613); Sir Thomas Roe came to his court (1615–19).<div class=\"pts\"><b>📚 Also know</b><ul><li>Captain William Hawkins visited Jahangir earlier (1608).</li><li>English East India Company: founded 1600 (charter of Queen Elizabeth I).</li></ul></div>",
+     "ta": {
+      "text": "எந்த முகலாயப் பேரரசர் ஆட்சியில் ஆங்கிலக் கிழக்கிந்திய நிறுவனம் சூரத்தில் தன் முதல் வணிகத் தலத்தை அமைக்க அனுமதி பெற்றது?",
+      "options": [
+       "அக்பர்",
+       "ஜஹாங்கீர்",
+       "ஷாஜகான்",
+       "ஹுமாயூன்"
+      ],
+      "explanation": "<mark class=\"key\">ஜஹாங்கீர்</mark> ஆட்சியில் ஆங்கிலேயர் சூரத்தில் வணிகத் தலத்தை (1613) அமைத்தனர்; சர் தாமஸ் ரோ அவரது அவைக்கு வந்தார் (1615–19).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கேப்டன் வில்லியம் ஹாக்கின்ஸ் அதற்கு முன் ஜஹாங்கீரைச் சந்தித்தார் (1608).</li><li>ஆங்கிலக் கிழக்கிந்திய நிறுவனம்: 1600-இல் நிறுவப்பட்டது (முதலாம் எலிசபெத் அரசியின் பட்டயம்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -222,7 +362,17 @@
       "Both (A) and (R) are true but (R) is not the correct explanation of (A)"
      ],
      "answer": 1,
-     "explanation": "Falling prices of farm exports hit Indian peasants hard, which is exactly how the Depression affected India: <mark class=\"key\">both true, (R) explains (A)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>The economic distress fed the Civil Disobedience Movement (1930).</li><li>The Great Depression began with the Wall Street crash, October 1929.</li></ul></div>"
+     "explanation": "Falling prices of farm exports hit Indian peasants hard, which is exactly how the Depression affected India: <mark class=\"key\">both true, (R) explains (A)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>The economic distress fed the Civil Disobedience Movement (1930).</li><li>The Great Depression began with the Wall Street crash, October 1929.</li></ul></div>",
+     "ta": {
+      "text": "கூற்று (A): 1929 இறுதியிலிருந்து ஏற்பட்ட உலகளாவிய பெருமந்தம் இந்தியாவைப் பாதித்தது.<br>காரணம் (R): விலைகளின், குறிப்பாக வேளாண் பொருள்களின் விலையின் மிகக் கடும் வீழ்ச்சி, ஏற்றுமதி சார்ந்த காலனியப் பொருளாதாரத்தில் பெரும் நெருக்கடியை ஏற்படுத்தியது.",
+      "options": [
+       "(A) சரி, (R) தவறு",
+       "(A), (R) இரண்டும் சரி; (R) என்பது (A)-க்குச் சரியான விளக்கம்",
+       "(A) தவறு, (R) சரி",
+       "(A), (R) இரண்டும் சரி; ஆனால் (R) என்பது (A)-க்குச் சரியான விளக்கம் அல்ல"
+      ],
+      "explanation": "வேளாண் ஏற்றுமதி விலை வீழ்ச்சி இந்திய விவசாயிகளைக் கடுமையாகத் தாக்கியது — பெருமந்தம் இந்தியாவைப் பாதித்தது இவ்வாறுதான்: <mark class=\"key\">இரண்டும் சரி; (R), (A)-ஐ விளக்குகிறது</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பொருளாதாரத் துயரம் சட்டமறுப்பு இயக்கத்துக்கு (1930) வலுச்சேர்த்தது.</li><li>பெருமந்தம் அக்டோபர் 1929 வால் ஸ்ட்ரீட் வீழ்ச்சியுடன் தொடங்கியது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -235,7 +385,17 @@
       "Nasiruddin Mahmud Shah Tughlaq"
      ],
      "answer": 3,
-     "explanation": "Timur sacked Delhi in 1398, during the reign of <mark class=\"key\">Nasiruddin Mahmud Shah Tughlaq</mark>, the last Tughlaq ruler.<div class=\"pts\"><b>📚 Also know</b><ul><li>After him came the Sayyid dynasty (Khizr Khan, 1414), then the Lodis.</li><li>Order of Delhi dynasties: Slave → Khalji → Tughlaq → Sayyid → Lodi.</li></ul></div>"
+     "explanation": "Timur sacked Delhi in 1398, during the reign of <mark class=\"key\">Nasiruddin Mahmud Shah Tughlaq</mark>, the last Tughlaq ruler.<div class=\"pts\"><b>📚 Also know</b><ul><li>After him came the Sayyid dynasty (Khizr Khan, 1414), then the Lodis.</li><li>Order of Delhi dynasties: Slave → Khalji → Tughlaq → Sayyid → Lodi.</li></ul></div>",
+     "ta": {
+      "text": "தைமூர் படையெடுப்பின்போது (1398) டெல்லி சுல்தான் யார்?",
+      "options": [
+       "தௌலத் கான் லோடி",
+       "கியாசுதீன் துக்ளக்",
+       "பெரோஸ் ஷா துக்ளக்",
+       "நாசிருதீன் மஹ்மூத் ஷா துக்ளக்"
+      ],
+      "explanation": "கடைசி துக்ளக் ஆட்சியாளர் <mark class=\"key\">நாசிருதீன் மஹ்மூத் ஷா துக்ளக்</mark> ஆட்சியில் 1398-இல் தைமூர் டெல்லியைச் சூறையாடினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவருக்குப் பின் சையது வம்சம் (கிஸ்ர் கான், 1414), பின் லோடிகள்.</li><li>டெல்லி வம்சங்களின் வரிசை: அடிமை → கில்ஜி → துக்ளக் → சையது → லோடி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -248,7 +408,17 @@
       "B.G. Tilak"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">Dr. B.R. Ambedkar</mark> asked what share the depressed classes would get in Swaraj.<div class=\"pts\"><b>📚 Also know</b><ul><li>Poona Pact (1932) between Gandhi and Ambedkar gave reserved seats in a joint electorate.</li><li>Ambedkar founded the Bahishkrit Hitakarini Sabha (1924).</li></ul></div>"
+     "explanation": "<mark class=\"key\">Dr. B.R. Ambedkar</mark> asked what share the depressed classes would get in Swaraj.<div class=\"pts\"><b>📚 Also know</b><ul><li>Poona Pact (1932) between Gandhi and Ambedkar gave reserved seats in a joint electorate.</li><li>Ambedkar founded the Bahishkrit Hitakarini Sabha (1924).</li></ul></div>",
+     "ta": {
+      "text": "'சுயராஜ்யத்தில் எனக்கு என்ன பங்கு என்று சொல்லுங்கள்' என்று கூறியவர் யார்?",
+      "options": [
+       "சர் சையது அகமது கான்",
+       "கோபால கிருஷ்ண கோகலே",
+       "பி.ஆர். அம்பேத்கர்",
+       "பா.க. திலகர்"
+      ],
+      "explanation": "சுயராஜ்யத்தில் ஒடுக்கப்பட்ட வகுப்பினருக்கு என்ன பங்கு கிடைக்கும் என <mark class=\"key\">டாக்டர் பி.ஆர். அம்பேத்கர்</mark> கேட்டார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>காந்தி–அம்பேத்கர் இடையேயான பூனா ஒப்பந்தம் (1932) கூட்டுத் தேர்தல் முறையில் ஒதுக்கீட்டு இடங்களை வழங்கியது.</li><li>அம்பேத்கர் பகிஷ்கிருத ஹிதகாரிணி சபையை (1924) நிறுவினார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -261,7 +431,17 @@
       "Ahmad Shah"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">Muhammad Shah ('Rangila')</mark> was defeated at Karnal (1739); Nadir Shah took the Peacock Throne and Kohinoor.<div class=\"pts\"><b>📚 Also know</b><ul><li>Ahmad Shah Abdali invaded several times later (Third Panipat 1761).</li></ul></div>"
+     "explanation": "<mark class=\"key\">Muhammad Shah ('Rangila')</mark> was defeated at Karnal (1739); Nadir Shah took the Peacock Throne and Kohinoor.<div class=\"pts\"><b>📚 Also know</b><ul><li>Ahmad Shah Abdali invaded several times later (Third Panipat 1761).</li></ul></div>",
+     "ta": {
+      "text": "1739-இல் பாரசீகத்தின் நாதிர் ஷா இந்தியா மீது படையெடுத்தபோது முகலாய ஆட்சியாளர் யார்?",
+      "options": [
+       "முதலாம் பகதூர் ஷா",
+       "ஃபரூக்சியார்",
+       "முகமது ஷா",
+       "அகமது ஷா"
+      ],
+      "explanation": "<mark class=\"key\">முகமது ஷா ('ரங்கீலா')</mark> கர்னாலில் (1739) தோற்கடிக்கப்பட்டார்; நாதிர் ஷா மயிலாசனத்தையும் கோஹினூரையும் கொண்டுசென்றார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பின்னர் அகமது ஷா அப்தாலி பலமுறை படையெடுத்தார் (மூன்றாம் பானிபட் 1761).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -274,7 +454,17 @@
       "Smaller unit of a province"
      ],
      "answer": 2,
-     "explanation": "Zarrab Khana was the <mark class=\"key\">mint</mark> where coins were made (Delhi Sultanate / Mughal period).<div class=\"pts\"><b>📚 Also know</b><ul><li>Akbar's coins: gold mohur, silver rupiya, copper dam.</li><li>Sher Shah introduced the silver rupiya.</li></ul></div>"
+     "explanation": "Zarrab Khana was the <mark class=\"key\">mint</mark> where coins were made (Delhi Sultanate / Mughal period).<div class=\"pts\"><b>📚 Also know</b><ul><li>Akbar's coins: gold mohur, silver rupiya, copper dam.</li><li>Sher Shah introduced the silver rupiya.</li></ul></div>",
+     "ta": {
+      "text": "'சர்ராப் கானா' என்ற சொல் குறிப்பது",
+      "options": [
+       "தலைமைச் செயலகம்",
+       "ஆலோசனை மன்றம்",
+       "நாணயச்சாலை",
+       "மாகாணத்தின் சிறு பிரிவு"
+      ],
+      "explanation": "சர்ராப் கானா என்பது நாணயங்கள் அச்சிடப்பட்ட <mark class=\"key\">நாணயச்சாலை</mark> (டெல்லி சுல்தானியம் / முகலாயர் காலம்).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அக்பரின் நாணயங்கள்: தங்க மொஹர், வெள்ளி ரூபியா, செம்பு தாம்.</li><li>வெள்ளி ரூபியாவை அறிமுகப்படுத்தியவர் ஷேர் ஷா.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -287,7 +477,17 @@
       "Lahore Conspiracy Case"
      ],
      "answer": 3,
-     "explanation": "He was hanged on 23 March 1931 with Rajguru and Sukhdev in the <mark class=\"key\">Lahore Conspiracy Case</mark> (Saunders' murder).<div class=\"pts\"><b>📚 Also know</b><ul><li>Bhagat Singh and B.K. Dutt threw bombs in the Central Legislative Assembly (1929).</li><li>23 March is Martyrs' Day (Shaheed Diwas).</li></ul></div>"
+     "explanation": "He was hanged on 23 March 1931 with Rajguru and Sukhdev in the <mark class=\"key\">Lahore Conspiracy Case</mark> (Saunders' murder).<div class=\"pts\"><b>📚 Also know</b><ul><li>Bhagat Singh and B.K. Dutt threw bombs in the Central Legislative Assembly (1929).</li><li>23 March is Martyrs' Day (Shaheed Diwas).</li></ul></div>",
+     "ta": {
+      "text": "பகத் சிங்குக்கு மரண தண்டனை விதிக்கப்பட்ட வழக்கு",
+      "options": [
+       "சார்லஸ் டெகார்ட்டைக் கொல்ல முயற்சி",
+       "HSRA-வுக்குத் தலைமை தாங்கியது",
+       "சோசலிசம், பொதுவுடைமையை ஆதரித்தது",
+       "லாகூர் சதி வழக்கு"
+      ],
+      "explanation": "<mark class=\"key\">லாகூர் சதி வழக்கில்</mark> (சாண்டர்ஸ் கொலை) ராஜகுரு, சுகதேவுடன் 23 மார்ச் 1931 அன்று அவர் தூக்கிலிடப்பட்டார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பகத் சிங், பி.கே. தத் மத்திய சட்டமன்றத்தில் குண்டு வீசினர் (1929).</li><li>மார்ச் 23 தியாகிகள் தினம் (ஷஹீத் திவஸ்).</li></ul></div>"
+     }
     }
    ]
   },
@@ -305,7 +505,17 @@
       "District judge"
      ],
      "answer": 1,
-     "explanation": "The CEC can be removed only like a <mark class=\"key\">Supreme Court judge</mark> (proved misbehaviour or incapacity).<div class=\"pts\"><b>📚 Also know</b><ul><li>Term: 6 years or age 65, whichever is earlier.</li></ul></div>"
+     "explanation": "The CEC can be removed only like a <mark class=\"key\">Supreme Court judge</mark> (proved misbehaviour or incapacity).<div class=\"pts\"><b>📚 Also know</b><ul><li>Term: 6 years or age 65, whichever is earlier.</li></ul></div>",
+     "ta": {
+      "text": "இந்தியத் தலைமைத் தேர்தல் ஆணையரின் தகுதிநிலை யாருக்குச் சமமானது?",
+      "options": [
+       "உயர் நீதிமன்ற நீதிபதி",
+       "உச்ச நீதிமன்ற நீதிபதி",
+       "அமைச்சரவை அமைச்சர்",
+       "மாவட்ட நீதிபதி"
+      ],
+      "explanation": "தலைமைத் தேர்தல் ஆணையரை <mark class=\"key\">உச்ச நீதிமன்ற நீதிபதியைப்</mark> போலவே (நிரூபிக்கப்பட்ட தவறான நடத்தை அல்லது இயலாமை) மட்டுமே நீக்க முடியும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பதவிக்காலம்: 6 ஆண்டுகள் அல்லது 65 வயது, இவற்றில் எது முந்தையதோ அது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -318,7 +528,17 @@
       "(A) is false but (R) is true"
      ],
      "answer": 0,
-     "explanation": "The Committee felt all-India services under central control weaken State autonomy. <mark class=\"key\">Both true, (R) explains (A)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>All-India Services: Article 312 · created by Rajya Sabha resolution and Parliament's law.</li></ul></div>"
+     "explanation": "The Committee felt all-India services under central control weaken State autonomy. <mark class=\"key\">Both true, (R) explains (A)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>All-India Services: Article 312 · created by Rajya Sabha resolution and Parliament's law.</li></ul></div>",
+     "ta": {
+      "text": "கூற்று (A): ராஜமன்னார் குழு IAS (மற்றும் IPS) பணிகளை ஒழிக்கப் பரிந்துரைத்தது.<br>காரணம் (R): IAS, IPS பணிகள் மாநில அளவில் கூட்டாட்சி, அமைச்சரவைப் பொறுப்புக் கொள்கைகளை மீறுகின்றன.",
+      "options": [
+       "(A), (R) இரண்டும் சரி; (R) என்பது (A)-க்குச் சரியான விளக்கம்",
+       "(A), (R) இரண்டும் சரி; ஆனால் (R) என்பது (A)-க்குச் சரியான விளக்கம் அல்ல",
+       "(A) சரி, ஆனால் (R) தவறு",
+       "(A) தவறு, ஆனால் (R) சரி"
+      ],
+      "explanation": "மத்தியக் கட்டுப்பாட்டிலுள்ள அகில இந்தியப் பணிகள் மாநில சுயாட்சியை வலுவிழக்கச் செய்வதாகக் குழு கருதியது. <mark class=\"key\">இரண்டும் சரி; (R), (A)-ஐ விளக்குகிறது</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அகில இந்தியப் பணிகள்: சட்டப்பிரிவு 312 · மாநிலங்களவைத் தீர்மானம், நாடாளுமன்றச் சட்டத்தால் உருவாக்கப்படுகின்றன.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -331,7 +551,17 @@
       "Dr. B.R. Ambedkar"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">Jayaprakash Narayan</mark> proposed partyless democracy based on village communities.<div class=\"pts\"><b>📚 Also know</b><ul><li>JP led the 'Total Revolution' movement (1974).</li><li>He received the Bharat Ratna posthumously (1999).</li></ul></div>"
+     "explanation": "<mark class=\"key\">Jayaprakash Narayan</mark> proposed partyless democracy based on village communities.<div class=\"pts\"><b>📚 Also know</b><ul><li>JP led the 'Total Revolution' movement (1974).</li><li>He received the Bharat Ratna posthumously (1999).</li></ul></div>",
+     "ta": {
+      "text": "'கட்சியற்ற ஜனநாயகம்' என்ற கருத்தை முன்வைத்தவர்",
+      "options": [
+       "மகாத்மா காந்தி",
+       "ஜெயப்பிரகாஷ் நாராயண்",
+       "அண்ணா ஹசாரே",
+       "டாக்டர் பி.ஆர். அம்பேத்கர்"
+      ],
+      "explanation": "<mark class=\"key\">ஜெயப்பிரகாஷ் நாராயண்</mark> கிராமச் சமூகங்களின் அடிப்படையிலான கட்சியற்ற ஜனநாயகத்தை முன்மொழிந்தார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>JP 'முழுப் புரட்சி' இயக்கத்துக்கு (1974) தலைமை தாங்கினார்.</li><li>அவருக்கு மறைவுக்குப் பின் பாரத ரத்னா (1999) வழங்கப்பட்டது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -344,7 +574,17 @@
       "Switzerland"
      ],
      "answer": 3,
-     "explanation": "<mark class=\"key\">Switzerland</mark> uses referendums and citizens' initiatives; some cantons hold open-air assemblies (Landsgemeinde).<div class=\"pts\"><b>📚 Also know</b><ul><li>India is a representative (indirect) democracy.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Switzerland</mark> uses referendums and citizens' initiatives; some cantons hold open-air assemblies (Landsgemeinde).<div class=\"pts\"><b>📚 Also know</b><ul><li>India is a representative (indirect) democracy.</li></ul></div>",
+     "ta": {
+      "text": "நேரடி ஜனநாயகம் உள்ள நாடு",
+      "options": [
+       "அமெரிக்கா",
+       "இந்தியா",
+       "போர்ச்சுகல்",
+       "சுவிட்சர்லாந்து"
+      ],
+      "explanation": "<mark class=\"key\">சுவிட்சர்லாந்து</mark> பொதுவாக்கெடுப்புகளையும் குடிமக்கள் முன்முயற்சிகளையும் பயன்படுத்துகிறது; சில கேண்டன்களில் திறந்தவெளி மக்கள் மன்றங்கள் (Landsgemeinde) நடைபெறுகின்றன.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இந்தியா ஒரு பிரதிநிதித்துவ (மறைமுக) ஜனநாயகம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -357,7 +597,17 @@
       "USA"
      ],
      "answer": 1,
-     "explanation": "Federal judges in <mark class=\"key\">Switzerland</mark> are elected by the Federal Assembly.<div class=\"pts\"><b>📚 Also know</b><ul><li>In the USA, federal judges are appointed by the President with Senate approval.</li><li>Some US State judges are elected by the people.</li></ul></div>"
+     "explanation": "Federal judges in <mark class=\"key\">Switzerland</mark> are elected by the Federal Assembly.<div class=\"pts\"><b>📚 Also know</b><ul><li>In the USA, federal judges are appointed by the President with Senate approval.</li><li>Some US State judges are elected by the people.</li></ul></div>",
+     "ta": {
+      "text": "நீதிபதிகள் சட்டமன்றத்தால் தேர்ந்தெடுக்கப்படும் நாடு எது?",
+      "options": [
+       "இங்கிலாந்து",
+       "சுவிட்சர்லாந்து",
+       "பிரான்ஸ்",
+       "அமெரிக்கா"
+      ],
+      "explanation": "<mark class=\"key\">சுவிட்சர்லாந்தில்</mark> கூட்டாட்சி நீதிபதிகள் கூட்டாட்சிப் பேரவையால் தேர்ந்தெடுக்கப்படுகின்றனர்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அமெரிக்காவில் கூட்டாட்சி நீதிபதிகள் செனட் ஒப்புதலுடன் அதிபரால் நியமிக்கப்படுகின்றனர்.</li><li>சில அமெரிக்க மாநில நீதிபதிகள் மக்களால் தேர்ந்தெடுக்கப்படுகின்றனர்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -370,7 +620,17 @@
       "Chief Justice of the High Court"
      ],
      "answer": 2,
-     "explanation": "The <mark class=\"key\">Governor</mark> appoints the SEC (Article 243K) to conduct local body elections.<div class=\"pts\"><b>📚 Also know</b><ul><li>The SEC can be removed only like a High Court judge.</li><li>Chief Election Commissioner (India) is appointed by the President.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">Governor</mark> appoints the SEC (Article 243K) to conduct local body elections.<div class=\"pts\"><b>📚 Also know</b><ul><li>The SEC can be removed only like a High Court judge.</li><li>Chief Election Commissioner (India) is appointed by the President.</li></ul></div>",
+     "ta": {
+      "text": "மாநிலத் தேர்தல் ஆணையரை நியமிப்பவர் யார்?",
+      "options": [
+       "முதலமைச்சர்",
+       "குடியரசுத் தலைவர்",
+       "ஆளுநர்",
+       "உயர் நீதிமன்றத் தலைமை நீதிபதி"
+      ],
+      "explanation": "உள்ளாட்சித் தேர்தல்களை நடத்த <mark class=\"key\">ஆளுநர்</mark> மாநிலத் தேர்தல் ஆணையரை நியமிக்கிறார் (சட்டப்பிரிவு 243K).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மாநிலத் தேர்தல் ஆணையரை உயர் நீதிமன்ற நீதிபதியைப் போலவே மட்டுமே நீக்க முடியும்.</li><li>இந்தியத் தலைமைத் தேர்தல் ஆணையர் குடியரசுத் தலைவரால் நியமிக்கப்படுகிறார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -383,7 +643,17 @@
       "District Collector"
      ],
      "answer": 3,
-     "explanation": "The <mark class=\"key\">District Collector</mark> heads the district administration (revenue, law and order, elections, disasters).<div class=\"pts\"><b>📚 Also know</b><ul><li>The post was created by Warren Hastings (1772).</li></ul></div>"
+     "explanation": "The <mark class=\"key\">District Collector</mark> heads the district administration (revenue, law and order, elections, disasters).<div class=\"pts\"><b>📚 Also know</b><ul><li>The post was created by Warren Hastings (1772).</li></ul></div>",
+     "ta": {
+      "text": "மாவட்டத்தில் மாநில அரசின் ஒரே பிரதிநிதி யார்?",
+      "options": [
+       "மாவட்ட ஊராட்சித் தலைவர்",
+       "மாவட்ட நாடாளுமன்ற உறுப்பினர்",
+       "கோட்ட ஆணையர்",
+       "மாவட்ட ஆட்சியர்"
+      ],
+      "explanation": "<mark class=\"key\">மாவட்ட ஆட்சியர்</mark> மாவட்ட நிர்வாகத்துக்குத் (வருவாய், சட்டம்-ஒழுங்கு, தேர்தல், பேரிடர்) தலைமை தாங்குகிறார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இப்பதவி வாரன் ஹேஸ்டிங்ஸால் (1772) உருவாக்கப்பட்டது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -396,7 +666,17 @@
       "Administrative law"
      ],
      "answer": 3,
-     "explanation": "<mark class=\"key\">Administrative law</mark> governs the powers of government agencies and protects citizens against their misuse.<div class=\"pts\"><b>📚 Also know</b><ul><li>Principles of natural justice: no one is a judge in their own cause; hear the other side.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Administrative law</mark> governs the powers of government agencies and protects citizens against their misuse.<div class=\"pts\"><b>📚 Also know</b><ul><li>Principles of natural justice: no one is a judge in their own cause; hear the other side.</li></ul></div>",
+     "ta": {
+      "text": "அரசின் வளர்ந்துவரும் சமூக-பொருளாதாரப் பணிகளின், நலவாழ்வு அரசுக் கருத்தின் விளைவாக உருவான சட்டப் பிரிவு எது?",
+      "options": [
+       "உரிமையியல் சட்டம்",
+       "குற்றவியல் சட்டம்",
+       "தனியார் சட்டம்",
+       "நிர்வாகச் சட்டம்"
+      ],
+      "explanation": "<mark class=\"key\">நிர்வாகச் சட்டம்</mark> அரசு முகமைகளின் அதிகாரங்களை ஒழுங்குபடுத்தி, அவற்றின் தவறான பயன்பாட்டிலிருந்து குடிமக்களைப் பாதுகாக்கிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இயற்கை நீதிக் கொள்கைகள்: எவரும் தன் வழக்கில் தானே நீதிபதியாக இருக்கக் கூடாது; மறு தரப்பையும் கேட்க வேண்டும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -409,7 +689,17 @@
       "Article 23"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">Article 17</mark> abolishes untouchability and forbids its practice in any form.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Protection of Civil Rights Act, 1955 (earlier the Untouchability Offences Act) punishes it.</li><li>Article 14 – equality before law; 15 – no discrimination; 16 – equal opportunity in public jobs; 18 – abolition of titles.</li><li>Articles 14–18 together form the Right to Equality.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Article 17</mark> abolishes untouchability and forbids its practice in any form.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Protection of Civil Rights Act, 1955 (earlier the Untouchability Offences Act) punishes it.</li><li>Article 14 – equality before law; 15 – no discrimination; 16 – equal opportunity in public jobs; 18 – abolition of titles.</li><li>Articles 14–18 together form the Right to Equality.</li></ul></div>",
+     "ta": {
+      "text": "தீண்டாமையை ஒழிக்கும் அரசமைப்புச் சட்டப்பிரிவு எது?",
+      "options": [
+       "சட்டப்பிரிவு 15",
+       "சட்டப்பிரிவு 14",
+       "சட்டப்பிரிவு 17",
+       "சட்டப்பிரிவு 23"
+      ],
+      "explanation": "<mark class=\"key\">சட்டப்பிரிவு 17</mark> தீண்டாமையை ஒழித்து, எந்த வடிவிலும் அதைக் கடைப்பிடிப்பதைத் தடை செய்கிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>குடியுரிமைப் பாதுகாப்புச் சட்டம், 1955 (முன்பு தீண்டாமைக் குற்றங்கள் சட்டம்) அதைத் தண்டிக்கிறது.</li><li>சட்டப்பிரிவு 14 – சட்டத்தின் முன் சமம்; 15 – பாகுபாடின்மை; 16 – அரசுப் பணியில் சம வாய்ப்பு; 18 – பட்டங்கள் ஒழிப்பு.</li><li>சட்டப்பிரிவுகள் 14–18 சேர்ந்து சமத்துவ உரிமையாகும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -422,7 +712,17 @@
       "Article 40"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">Article 44</mark> speaks of a Uniform Civil Code.<div class=\"pts\"><b>📚 Also know</b><ul><li>Article 40 — organise village panchayats.</li><li>Article 45 — early childhood care and education below 6 years.</li><li>Article 48 — organise agriculture and animal husbandry; Article 48A — protect environment, forests and wildlife.</li><li>Article 50 — separate the judiciary from the executive.</li><li>Article 51 — promote international peace and security.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Article 44</mark> speaks of a Uniform Civil Code.<div class=\"pts\"><b>📚 Also know</b><ul><li>Article 40 — organise village panchayats.</li><li>Article 45 — early childhood care and education below 6 years.</li><li>Article 48 — organise agriculture and animal husbandry; Article 48A — protect environment, forests and wildlife.</li><li>Article 50 — separate the judiciary from the executive.</li><li>Article 51 — promote international peace and security.</li></ul></div>",
+     "ta": {
+      "text": "அனைத்துக் குடிமக்களுக்கும் பொது உரிமையியல் சட்டத்தை உறுதி செய்யுமாறு அரசைக் கேட்கும் வழிகாட்டு நெறிமுறை எது?",
+      "options": [
+       "சட்டப்பிரிவு 50",
+       "சட்டப்பிரிவு 44",
+       "சட்டப்பிரிவு 48",
+       "சட்டப்பிரிவு 40"
+      ],
+      "explanation": "<mark class=\"key\">சட்டப்பிரிவு 44</mark> பொது உரிமையியல் சட்டம் பற்றிப் பேசுகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சட்டப்பிரிவு 40 — கிராம ஊராட்சிகளை அமைத்தல்.</li><li>சட்டப்பிரிவு 45 — 6 வயதுக்குட்பட்டோருக்கு இளம்பருவப் பராமரிப்பும் கல்வியும்.</li><li>சட்டப்பிரிவு 48 — வேளாண்மை, கால்நடை வளர்ப்பை ஒழுங்கமைத்தல்; சட்டப்பிரிவு 48A — சுற்றுச்சூழல், காடுகள், வனவிலங்குகளைப் பாதுகாத்தல்.</li><li>சட்டப்பிரிவு 50 — நீதித்துறையை நிர்வாகத்திலிருந்து பிரித்தல்.</li><li>சட்டப்பிரிவு 51 — பன்னாட்டு அமைதியையும் பாதுகாப்பையும் ஊக்குவித்தல்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -435,7 +735,17 @@
       "Laid down in Article 118"
      ],
      "answer": 0,
-     "explanation": "Zero Hour is <mark class=\"key\">an Indian innovation</mark> (from 1962) and is not mentioned in the Rules of Procedure.<div class=\"pts\"><b>📚 Also know</b><ul><li>It starts right after Question Hour, usually at 12 noon.</li><li>Question Hour is the first hour of a sitting.</li><li>Questions: starred (oral answer, supplementary allowed), unstarred (written answer), short-notice (less than 10 days' notice).</li></ul></div>"
+     "explanation": "Zero Hour is <mark class=\"key\">an Indian innovation</mark> (from 1962) and is not mentioned in the Rules of Procedure.<div class=\"pts\"><b>📚 Also know</b><ul><li>It starts right after Question Hour, usually at 12 noon.</li><li>Question Hour is the first hour of a sitting.</li><li>Questions: starred (oral answer, supplementary allowed), unstarred (written answer), short-notice (less than 10 days' notice).</li></ul></div>",
+     "ta": {
+      "text": "உறுப்பினர்கள் முன்னறிவிப்பின்றி அவசர விவகாரங்களை எழுப்பும் நாடாளுமன்ற நேரமான 'பூஜ்ய நேரம்' என்பது",
+      "options": [
+       "விதிகளில் குறிப்பிடப்படாத இந்தியக் கண்டுபிடிப்பு",
+       "பிரிட்டிஷ் நாடாளுமன்றத்திலிருந்து பெறப்பட்டது",
+       "ஒவ்வோர் அமர்வின் முதல் மணி நேரம்",
+       "சட்டப்பிரிவு 118-இல் வகுக்கப்பட்டது"
+      ],
+      "explanation": "பூஜ்ய நேரம் <mark class=\"key\">ஓர் இந்தியக் கண்டுபிடிப்பு</mark> (1962 முதல்); நடைமுறை விதிகளில் குறிப்பிடப்படவில்லை.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அது கேள்வி நேரத்துக்கு உடனடியாகப் பின், வழக்கமாக நண்பகல் 12 மணிக்குத் தொடங்குகிறது.</li><li>கேள்வி நேரம் அமர்வின் முதல் மணி நேரம்.</li><li>கேள்விகள்: நட்சத்திரக் குறியிட்டவை (வாய்மொழி விடை, துணைக் கேள்விகள் அனுமதி), நட்சத்திரக் குறியிடாதவை (எழுத்து விடை), குறுகிய அறிவிப்பு (10 நாட்களுக்குக் குறைவான அறிவிப்பு).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -448,7 +758,17 @@
       "48 hours"
      ],
      "answer": 3,
-     "explanation": "Such information must be given within <mark class=\"key\">48 hours</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Normal requests — 30 days; through an Assistant PIO — 35 days.</li><li>First appeal goes to a senior officer; second appeal to the Information Commission.</li><li>Tamil Nadu State Information Commission started in 2005.</li><li>The RTI Act came fully into force on 12 October 2005.</li></ul></div>"
+     "explanation": "Such information must be given within <mark class=\"key\">48 hours</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Normal requests — 30 days; through an Assistant PIO — 35 days.</li><li>First appeal goes to a senior officer; second appeal to the Information Commission.</li><li>Tamil Nadu State Information Commission started in 2005.</li><li>The RTI Act came fully into force on 12 October 2005.</li></ul></div>",
+     "ta": {
+      "text": "தகவல் அறியும் உரிமைச் சட்டம், 2005-இன் கீழ் ஒருவரின் உயிர் அல்லது சுதந்திரம் தொடர்பான தகவல் வழங்கப்பட வேண்டிய காலம்",
+      "options": [
+       "35 நாட்கள்",
+       "30 நாட்கள்",
+       "7 நாட்கள்",
+       "48 மணி நேரம்"
+      ],
+      "explanation": "அத்தகைய தகவல் <mark class=\"key\">48 மணி நேரத்துக்குள்</mark> வழங்கப்பட வேண்டும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சாதாரணக் கோரிக்கைகள் — 30 நாட்கள்; உதவிப் பொதுத் தகவல் அலுவலர் மூலம் — 35 நாட்கள்.</li><li>முதல் மேல்முறையீடு மூத்த அலுவலரிடம்; இரண்டாம் மேல்முறையீடு தகவல் ஆணையத்திடம்.</li><li>தமிழ்நாடு மாநிலத் தகவல் ஆணையம் 2005-இல் தொடங்கியது.</li><li>தகவல் அறியும் உரிமைச் சட்டம் 12 அக்டோபர் 2005 அன்று முழுமையாக நடைமுறைக்கு வந்தது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -461,7 +781,17 @@
       "103rd Amendment, 2019"
      ],
      "answer": 3,
-     "explanation": "The <mark class=\"key\">103rd Amendment (2019)</mark> added Articles 15(6) and 16(6) for up to 10% EWS reservation.<div class=\"pts\"><b>📚 Also know</b><ul><li>The 102nd Amendment gave constitutional status to the National Commission for Backward Classes (Article 338B).</li><li>The 93rd Amendment allowed reservation in private educational institutions (Article 15(5)).</li><li>The Supreme Court upheld EWS reservation in Janhit Abhiyan (2022).</li></ul></div>"
+     "explanation": "The <mark class=\"key\">103rd Amendment (2019)</mark> added Articles 15(6) and 16(6) for up to 10% EWS reservation.<div class=\"pts\"><b>📚 Also know</b><ul><li>The 102nd Amendment gave constitutional status to the National Commission for Backward Classes (Article 338B).</li><li>The 93rd Amendment allowed reservation in private educational institutions (Article 15(5)).</li><li>The Supreme Court upheld EWS reservation in Janhit Abhiyan (2022).</li></ul></div>",
+     "ta": {
+      "text": "பொருளாதாரத்தில் நலிந்த பிரிவினருக்கான (EWS) பத்து சதவீத இடஒதுக்கீட்டை அறிமுகப்படுத்தியது",
+      "options": [
+       "102-ஆவது திருத்தம், 2018",
+       "93-ஆவது திருத்தம், 2005",
+       "77-ஆவது திருத்தம், 1995",
+       "103-ஆவது திருத்தம், 2019"
+      ],
+      "explanation": "<mark class=\"key\">103-ஆவது திருத்தம் (2019)</mark> 10% வரையிலான EWS இடஒதுக்கீட்டுக்காகச் சட்டப்பிரிவுகள் 15(6), 16(6)-ஐச் சேர்த்தது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>102-ஆவது திருத்தம் தேசியப் பிற்படுத்தப்பட்டோர் ஆணையத்துக்கு அரசமைப்புத் தகுதி வழங்கியது (சட்டப்பிரிவு 338B).</li><li>93-ஆவது திருத்தம் தனியார் கல்வி நிறுவனங்களில் இடஒதுக்கீட்டை அனுமதித்தது (சட்டப்பிரிவு 15(5)).</li><li>ஜன்ஹித் அபியான் வழக்கில் (2022) உச்ச நீதிமன்றம் EWS இடஒதுக்கீட்டை உறுதி செய்தது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -474,7 +804,17 @@
       "Article 262"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">Article 263</mark> allows the President to set up an Inter-State Council; it was formed in 1990 on the Sarkaria Commission's advice.<div class=\"pts\"><b>📚 Also know</b><ul><li>Article 262 — disputes over inter-State river waters.</li><li>Article 249 — Parliament can make laws on a State List subject if the Rajya Sabha passes a resolution (two-thirds).</li><li>Zonal Councils were set up under the States Reorganisation Act, 1956.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Article 263</mark> allows the President to set up an Inter-State Council; it was formed in 1990 on the Sarkaria Commission's advice.<div class=\"pts\"><b>📚 Also know</b><ul><li>Article 262 — disputes over inter-State river waters.</li><li>Article 249 — Parliament can make laws on a State List subject if the Rajya Sabha passes a resolution (two-thirds).</li><li>Zonal Councils were set up under the States Reorganisation Act, 1956.</li></ul></div>",
+     "ta": {
+      "text": "மத்திய–மாநில ஒத்துழைப்பை மேம்படுத்தும் மாநிலங்களுக்கு இடையேயான மன்றம் வழங்கப்பட்டுள்ள சட்டப்பிரிவு",
+      "options": [
+       "சட்டப்பிரிவு 280",
+       "சட்டப்பிரிவு 249",
+       "சட்டப்பிரிவு 263",
+       "சட்டப்பிரிவு 262"
+      ],
+      "explanation": "<mark class=\"key\">சட்டப்பிரிவு 263</mark> மாநிலங்களுக்கு இடையேயான மன்றத்தை அமைக்கக் குடியரசுத் தலைவரை அனுமதிக்கிறது; சர்க்காரியா ஆணையத்தின் ஆலோசனைப்படி அது 1990-இல் அமைக்கப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சட்டப்பிரிவு 262 — மாநிலங்களுக்கு இடையேயான ஆற்றுநீர்த் தகராறுகள்.</li><li>சட்டப்பிரிவு 249 — மாநிலங்களவை (மூன்றில் இரண்டு பங்கு) தீர்மானம் நிறைவேற்றினால், மாநிலப் பட்டியல் பொருளில் நாடாளுமன்றம் சட்டம் இயற்றலாம்.</li><li>மண்டல மன்றங்கள் மாநில மறுசீரமைப்புச் சட்டம், 1956-இன் கீழ் அமைக்கப்பட்டன.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -487,7 +827,17 @@
       "Ninth Schedule"
      ],
      "answer": 1,
-     "explanation": "The <mark class=\"key\">Eighth Schedule</mark> now lists 22 languages; Tamil was one of the original 14.<div class=\"pts\"><b>📚 Also know</b><ul><li>Seventh Schedule — Union, State and Concurrent Lists.</li><li>Ninth Schedule — laws protected from court review (added by the 1st Amendment, 1951); Tamil Nadu's 69% reservation Act was placed here by the 76th Amendment, 1994.</li><li>Tenth Schedule — anti-defection.</li><li>The Constitution had 8 Schedules originally; it now has 12.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">Eighth Schedule</mark> now lists 22 languages; Tamil was one of the original 14.<div class=\"pts\"><b>📚 Also know</b><ul><li>Seventh Schedule — Union, State and Concurrent Lists.</li><li>Ninth Schedule — laws protected from court review (added by the 1st Amendment, 1951); Tamil Nadu's 69% reservation Act was placed here by the 76th Amendment, 1994.</li><li>Tenth Schedule — anti-defection.</li><li>The Constitution had 8 Schedules originally; it now has 12.</li></ul></div>",
+     "ta": {
+      "text": "ஆட்சிமொழிகளைப் பட்டியலிடும் அரசமைப்பு அட்டவணை எது?",
+      "options": [
+       "ஏழாவது அட்டவணை",
+       "எட்டாவது அட்டவணை",
+       "பத்தாவது அட்டவணை",
+       "ஒன்பதாவது அட்டவணை"
+      ],
+      "explanation": "<mark class=\"key\">எட்டாவது அட்டவணையில்</mark> தற்போது 22 மொழிகள் உள்ளன; தொடக்கத்திலிருந்த 14 மொழிகளில் தமிழும் ஒன்று.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஏழாவது அட்டவணை — ஒன்றிய, மாநில, பொதுப் பட்டியல்கள்.</li><li>ஒன்பதாவது அட்டவணை — நீதிமன்ற ஆய்விலிருந்து பாதுகாக்கப்பட்ட சட்டங்கள் (1-ஆவது திருத்தம், 1951-ஆல் சேர்க்கப்பட்டது); தமிழ்நாட்டின் 69% இடஒதுக்கீட்டுச் சட்டம் 76-ஆவது திருத்தம், 1994-ஆல் இங்கு சேர்க்கப்பட்டது.</li><li>பத்தாவது அட்டவணை — கட்சித்தாவல் தடை.</li><li>அரசமைப்பில் தொடக்கத்தில் 8 அட்டவணைகள் இருந்தன; இப்போது 12.</li></ul></div>"
+     }
     }
    ]
   },
@@ -505,7 +855,17 @@
       "Gandhian model"
      ],
      "answer": 0,
-     "explanation": "The First Plan followed the <mark class=\"key\">Harrod–Domar model</mark> and gave top priority to agriculture and irrigation.<div class=\"pts\"><b>📚 Also know</b><ul><li>Second Plan (1956–61) — Mahalanobis model, heavy industry.</li><li>Third Plan (1961–66) failed because of the 1962 and 1965 wars and drought.</li><li>Plan holiday — 1966–69 (three Annual Plans).</li><li>Rolling Plan — 1978–80 (Janata Government).</li><li>Twelfth Plan (2012–17) was the last Five-Year Plan.</li></ul></div>"
+     "explanation": "The First Plan followed the <mark class=\"key\">Harrod–Domar model</mark> and gave top priority to agriculture and irrigation.<div class=\"pts\"><b>📚 Also know</b><ul><li>Second Plan (1956–61) — Mahalanobis model, heavy industry.</li><li>Third Plan (1961–66) failed because of the 1962 and 1965 wars and drought.</li><li>Plan holiday — 1966–69 (three Annual Plans).</li><li>Rolling Plan — 1978–80 (Janata Government).</li><li>Twelfth Plan (2012–17) was the last Five-Year Plan.</li></ul></div>",
+     "ta": {
+      "text": "முதல் ஐந்தாண்டுத் திட்டம் (1951–56) எந்த மாதிரியின் அடிப்படையிலானது?",
+      "options": [
+       "ஹாரோட்–டோமர் மாதிரி",
+       "சுழல் திட்ட மாதிரி",
+       "மகலனோபிஸ் மாதிரி",
+       "காந்திய மாதிரி"
+      ],
+      "explanation": "முதல் திட்டம் <mark class=\"key\">ஹாரோட்–டோமர் மாதிரியைப்</mark> பின்பற்றி, வேளாண்மைக்கும் பாசனத்துக்கும் முதன்மை அளித்தது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இரண்டாம் திட்டம் (1956–61) — மகலனோபிஸ் மாதிரி, கனரகத் தொழில்.</li><li>மூன்றாம் திட்டம் (1961–66) 1962, 1965 போர்கள், வறட்சியால் தோல்வியடைந்தது.</li><li>திட்ட விடுமுறை — 1966–69 (மூன்று ஆண்டுத் திட்டங்கள்).</li><li>சுழல் திட்டம் — 1978–80 (ஜனதா அரசு).</li><li>பன்னிரண்டாம் திட்டம் (2012–17) கடைசி ஐந்தாண்டுத் திட்டம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -518,7 +878,17 @@
       "12"
      ],
      "answer": 0,
-     "explanation": "<mark class=\"key\">14</mark> banks, each with deposits above ₹50 crore, were nationalised in 1969 under Indira Gandhi.<div class=\"pts\"><b>📚 Also know</b><ul><li>Six more banks were nationalised on 15 April 1980.</li><li>The Imperial Bank of India became the State Bank of India in 1955.</li><li>Aims: take banking to villages, priority-sector lending and end the control of a few business houses.</li></ul></div>"
+     "explanation": "<mark class=\"key\">14</mark> banks, each with deposits above ₹50 crore, were nationalised in 1969 under Indira Gandhi.<div class=\"pts\"><b>📚 Also know</b><ul><li>Six more banks were nationalised on 15 April 1980.</li><li>The Imperial Bank of India became the State Bank of India in 1955.</li><li>Aims: take banking to villages, priority-sector lending and end the control of a few business houses.</li></ul></div>",
+     "ta": {
+      "text": "19 ஜூலை 1969 அன்று எத்தனை பெரிய வணிக வங்கிகள் நாட்டுடைமையாக்கப்பட்டன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இந்திரா காந்தியின் கீழ் 1969-இல் ₹50 கோடிக்கு மேல் வைப்புள்ள <mark class=\"key\">14</mark> வங்கிகள் நாட்டுடைமையாக்கப்பட்டன.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>15 ஏப்ரல் 1980 அன்று மேலும் ஆறு வங்கிகள் நாட்டுடைமையாக்கப்பட்டன.</li><li>இம்பீரியல் வங்கி 1955-இல் பாரத ஸ்டேட் வங்கியானது.</li><li>நோக்கங்கள்: கிராமங்களுக்கு வங்கிச் சேவை, முன்னுரிமைத் துறைக் கடன், சில வணிகக் குழுமங்களின் கட்டுப்பாட்டை ஒழித்தல்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -531,7 +901,17 @@
       "Corporation tax"
      ],
      "answer": 3,
-     "explanation": "<mark class=\"key\">Corporation tax</mark> is direct — the person who pays it bears it.<div class=\"pts\"><b>📚 Also know</b><ul><li>Income tax and corporation tax are the main direct taxes.</li><li>GST, customs and excise are indirect taxes — the burden passes to the consumer.</li><li>Direct taxes are generally progressive; indirect taxes are regressive.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Corporation tax</mark> is direct — the person who pays it bears it.<div class=\"pts\"><b>📚 Also know</b><ul><li>Income tax and corporation tax are the main direct taxes.</li><li>GST, customs and excise are indirect taxes — the burden passes to the consumer.</li><li>Direct taxes are generally progressive; indirect taxes are regressive.</li></ul></div>",
+     "ta": {
+      "text": "இவற்றுள் நேர்முக வரி எது?",
+      "options": [
+       "கலால் வரி",
+       "சுங்க வரி",
+       "சரக்கு மற்றும் சேவை வரி",
+       "நிறுவன வரி"
+      ],
+      "explanation": "<mark class=\"key\">நிறுவன வரி</mark> நேர்முக வரி — செலுத்துபவரே அதன் சுமையைத் தாங்குகிறார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வருமான வரியும் நிறுவன வரியும் முக்கிய நேர்முக வரிகள்.</li><li>GST, சுங்க வரி, கலால் வரி மறைமுக வரிகள் — சுமை நுகர்வோருக்குச் செல்கிறது.</li><li>நேர்முக வரிகள் பொதுவாக முற்போக்கானவை; மறைமுக வரிகள் பின்னோக்கானவை.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -544,7 +924,17 @@
       "₹12,000 a year in one instalment"
      ],
      "answer": 2,
-     "explanation": "PM-KISAN gives <mark class=\"key\">₹6,000 a year in three instalments of ₹2,000</mark> directly to bank accounts.<div class=\"pts\"><b>📚 Also know</b><ul><li>It was launched on 24 February 2019 at Gorakhpur.</li><li>It is a Central Sector scheme — fully funded by the Union Government.</li><li>Soil Health Card scheme — 2015; PM Fasal Bima Yojana (crop insurance) — 2016.</li></ul></div>"
+     "explanation": "PM-KISAN gives <mark class=\"key\">₹6,000 a year in three instalments of ₹2,000</mark> directly to bank accounts.<div class=\"pts\"><b>📚 Also know</b><ul><li>It was launched on 24 February 2019 at Gorakhpur.</li><li>It is a Central Sector scheme — fully funded by the Union Government.</li><li>Soil Health Card scheme — 2015; PM Fasal Bima Yojana (crop insurance) — 2016.</li></ul></div>",
+     "ta": {
+      "text": "PM-KISAN திட்டத்தின் கீழ் தகுதியுள்ள ஒவ்வொரு விவசாயக் குடும்பமும் பெறுவது",
+      "options": [
+       "மாதம் ₹500",
+       "இரு தவணைகளில் ஆண்டுக்கு ₹10,000",
+       "மூன்று தவணைகளில் ஆண்டுக்கு ₹6,000",
+       "ஒரே தவணையில் ஆண்டுக்கு ₹12,000"
+      ],
+      "explanation": "PM-KISAN <mark class=\"key\">₹2,000 வீதம் மூன்று தவணைகளில் ஆண்டுக்கு ₹6,000</mark> நேரடியாக வங்கிக் கணக்குகளுக்கு வழங்குகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இது 24 பிப்ரவரி 2019 அன்று கோரக்பூரில் தொடங்கப்பட்டது.</li><li>இது மத்தியத் துறைத் திட்டம் — முழுவதும் ஒன்றிய அரசு நிதியுதவி.</li><li>மண்வள அட்டைத் திட்டம் — 2015; பிரதம மந்திரி பயிர்க் காப்பீட்டுத் திட்டம் — 2016.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -557,7 +947,17 @@
       "Jawahar Rozgar Yojana"
      ],
      "answer": 1,
-     "explanation": "NRLM–Aajeevika replaced the <mark class=\"key\">Swarnajayanti Gram Swarozgar Yojana (SGSY, 1999)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>It works through women's Self-Help Groups and their federations.</li><li>In Tamil Nadu it is run by the Tamil Nadu State Rural Livelihood Mission ('Mahalir Thittam' works with SHGs).</li><li>SGSY itself (1999) merged IRDP, TRYSEM, DWCRA and other self-employment schemes.</li></ul></div>"
+     "explanation": "NRLM–Aajeevika replaced the <mark class=\"key\">Swarnajayanti Gram Swarozgar Yojana (SGSY, 1999)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>It works through women's Self-Help Groups and their federations.</li><li>In Tamil Nadu it is run by the Tamil Nadu State Rural Livelihood Mission ('Mahalir Thittam' works with SHGs).</li><li>SGSY itself (1999) merged IRDP, TRYSEM, DWCRA and other self-employment schemes.</li></ul></div>",
+     "ta": {
+      "text": "தேசிய ஊரக வாழ்வாதார இயக்கம் 'ஆஜீவிகா' (2011) எந்தத் திட்டத்துக்குப் பதிலாக வந்தது?",
+      "options": [
+       "வேலைக்கு உணவுத் திட்டம்",
+       "ஸ்வர்ணஜெயந்தி கிராம சுவரோஸ்கார் யோஜனா",
+       "இந்திரா ஆவாஸ் யோஜனா",
+       "ஜவஹர் ரோஸ்கார் யோஜனா"
+      ],
+      "explanation": "NRLM–ஆஜீவிகா <mark class=\"key\">ஸ்வர்ணஜெயந்தி கிராம சுவரோஸ்கார் யோஜனாவுக்குப் (SGSY, 1999)</mark> பதிலாக வந்தது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இது மகளிர் சுயஉதவிக் குழுக்கள், அவற்றின் கூட்டமைப்புகள் மூலம் செயல்படுகிறது.</li><li>தமிழ்நாட்டில் இது தமிழ்நாடு மாநில ஊரக வாழ்வாதார இயக்கத்தால் நடத்தப்படுகிறது ('மகளிர் திட்டம்' சுயஉதவிக் குழுக்களுடன் இணைந்து செயல்படுகிறது).</li><li>SGSY (1999) தானே IRDP, TRYSEM, DWCRA முதலிய சுயவேலைவாய்ப்புத் திட்டங்களை இணைத்தது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -570,7 +970,17 @@
       "Simon Kuznets"
      ],
      "answer": 1,
-     "explanation": "The HDI was designed by Pakistani economist <mark class=\"key\">Mahbub ul Haq</mark>, with ideas from Amartya Sen, for UNDP's first Human Development Report (1990).<div class=\"pts\"><b>📚 Also know</b><ul><li>Its three dimensions: a long and healthy life, knowledge, and a decent standard of living.</li><li>HDI ranges from 0 to 1; countries are grouped as very high, high, medium and low.</li><li>Morris D. Morris created the Physical Quality of Life Index (PQLI, 1979).</li><li>Simon Kuznets is linked with national income accounting.</li></ul></div>"
+     "explanation": "The HDI was designed by Pakistani economist <mark class=\"key\">Mahbub ul Haq</mark>, with ideas from Amartya Sen, for UNDP's first Human Development Report (1990).<div class=\"pts\"><b>📚 Also know</b><ul><li>Its three dimensions: a long and healthy life, knowledge, and a decent standard of living.</li><li>HDI ranges from 0 to 1; countries are grouped as very high, high, medium and low.</li><li>Morris D. Morris created the Physical Quality of Life Index (PQLI, 1979).</li><li>Simon Kuznets is linked with national income accounting.</li></ul></div>",
+     "ta": {
+      "text": "1990-இல் முதன்முதலில் வெளியிடப்பட்ட மனித வளர்ச்சிக் குறியீட்டை வடிவமைத்தவர் யார்?",
+      "options": [
+       "மோரிஸ் டி. மோரிஸ்",
+       "மஹ்பூப் உல் ஹக்",
+       "அமர்த்தியா சென்",
+       "சைமன் குஸ்நெட்ஸ்"
+      ],
+      "explanation": "UNDP-இன் முதல் மனித வளர்ச்சி அறிக்கைக்காக (1990) அமர்த்தியா சென்னின் கருத்துகளுடன் பாகிஸ்தானியப் பொருளியலாளர் <mark class=\"key\">மஹ்பூப் உல் ஹக்</mark> HDI-ஐ வடிவமைத்தார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அதன் மூன்று பரிமாணங்கள்: நீண்ட நலமான வாழ்வு, அறிவு, கண்ணியமான வாழ்க்கைத்தரம்.</li><li>HDI 0 முதல் 1 வரை; நாடுகள் மிக உயர், உயர், நடுத்தர, குறைந்த எனப் பிரிக்கப்படுகின்றன.</li><li>மோரிஸ் டி. மோரிஸ் வாழ்க்கைத்தரப் பருப்பொருள் குறியீட்டை (PQLI, 1979) உருவாக்கினார்.</li><li>சைமன் குஸ்நெட்ஸ் தேசிய வருமானக் கணக்கீட்டுடன் தொடர்புடையவர்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -583,7 +993,17 @@
       "Free medicines in ration shops"
      ],
      "answer": 0,
-     "explanation": "It brings <mark class=\"key\">doorstep care for diabetes, blood pressure and other non-communicable diseases</mark>, plus physiotherapy and palliative care.<div class=\"pts\"><b>📚 Also know</b><ul><li>It was launched on 5 August 2021 at Samanapalli village, Krishnagiri district.</li><li>'108' is the emergency ambulance service; '102' serves mothers and babies.</li><li>Dr. Muthulakshmi Reddy Maternity Benefit Scheme gives financial help to poor pregnant women.</li></ul></div>"
+     "explanation": "It brings <mark class=\"key\">doorstep care for diabetes, blood pressure and other non-communicable diseases</mark>, plus physiotherapy and palliative care.<div class=\"pts\"><b>📚 Also know</b><ul><li>It was launched on 5 August 2021 at Samanapalli village, Krishnagiri district.</li><li>'108' is the emergency ambulance service; '102' serves mothers and babies.</li><li>Dr. Muthulakshmi Reddy Maternity Benefit Scheme gives financial help to poor pregnant women.</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாடு அரசின் 'மக்களைத் தேடி மருத்துவம்' (2021) வழங்குவது",
+      "options": [
+       "தொற்றா நோய்களுக்கு மக்களின் வீட்டு வாசலில் மருத்துவ சேவை",
+       "விவசாயிகளுக்கு மருத்துவக் காப்பீடு",
+       "கர்ப்பிணிகளுக்கு இலவச அவசர ஊர்தி சேவை",
+       "நியாயவிலைக் கடைகளில் இலவச மருந்துகள்"
+      ],
+      "explanation": "இது <mark class=\"key\">நீரிழிவு, இரத்த அழுத்தம் போன்ற தொற்றா நோய்களுக்கு வீட்டு வாசலில் சிகிச்சையையும்</mark>, இயன்முறை மருத்துவம், நோய்த்தணிப்புப் பராமரிப்பையும் வழங்குகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இது 5 ஆகஸ்ட் 2021 அன்று கிருஷ்ணகிரி மாவட்டம் சாமனப்பள்ளி கிராமத்தில் தொடங்கப்பட்டது.</li><li>'108' அவசர ஊர்தி சேவை; '102' தாய்-சேய் நலச் சேவை.</li><li>டாக்டர் முத்துலட்சுமி ரெட்டி மகப்பேறு நிதியுதவித் திட்டம் ஏழைக் கர்ப்பிணிகளுக்கு நிதியுதவி வழங்குகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -596,7 +1016,17 @@
       "Renewable energy (wind and solar)"
      ],
      "answer": 3,
-     "explanation": "<mark class=\"key\">Renewable energy (wind and solar)</mark> now forms the largest share of Tamil Nadu's installed capacity.<div class=\"pts\"><b>📚 Also know</b><ul><li>Muppandal (Kanyakumari) is one of the biggest wind farm clusters in India.</li><li>Kamuthi (Ramanathapuram) has a 648 MW solar plant.</li><li>Thermal plants: Ennore, Mettur, Tuticorin, North Chennai; lignite at Neyveli.</li><li>Nuclear: Kudankulam (Tirunelveli) and Kalpakkam (Chengalpattu).</li></ul></div>"
+     "explanation": "<mark class=\"key\">Renewable energy (wind and solar)</mark> now forms the largest share of Tamil Nadu's installed capacity.<div class=\"pts\"><b>📚 Also know</b><ul><li>Muppandal (Kanyakumari) is one of the biggest wind farm clusters in India.</li><li>Kamuthi (Ramanathapuram) has a 648 MW solar plant.</li><li>Thermal plants: Ennore, Mettur, Tuticorin, North Chennai; lignite at Neyveli.</li><li>Nuclear: Kudankulam (Tirunelveli) and Kalpakkam (Chengalpattu).</li></ul></div>",
+     "ta": {
+      "text": "இன்று தமிழ்நாட்டின் நிறுவப்பட்ட மின் உற்பத்தித் திறனில் மிகப்பெரிய பங்கு வகிக்கும் ஆதாரம் எது?",
+      "options": [
+       "நீர்மின்சாரம்",
+       "இயற்கை எரிவாயு",
+       "அணுசக்தி",
+       "புதுப்பிக்கத்தக்க ஆற்றல் (காற்று, சூரிய ஒளி)"
+      ],
+      "explanation": "தமிழ்நாட்டின் நிறுவப்பட்ட திறனில் <mark class=\"key\">புதுப்பிக்கத்தக்க ஆற்றல் (காற்று, சூரிய ஒளி)</mark> இப்போது மிகப்பெரிய பங்கு வகிக்கிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முப்பந்தல் (கன்னியாகுமரி) இந்தியாவின் மிகப்பெரிய காற்றாலைத் தொகுப்புகளில் ஒன்று.</li><li>கமுதியில் (ராமநாதபுரம்) 648 MW சூரிய மின் நிலையம் உள்ளது.</li><li>அனல் மின் நிலையங்கள்: எண்ணூர், மேட்டூர், தூத்துக்குடி, வடசென்னை; நெய்வேலியில் பழுப்பு நிலக்கரி.</li><li>அணுமின்: கூடங்குளம் (திருநெல்வேலி), கல்பாக்கம் (செங்கல்பட்டு).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -609,7 +1039,17 @@
       "Number of workers only"
      ],
      "answer": 2,
-     "explanation": "Since 1 July 2020, MSMEs are classified by <mark class=\"key\">investment and turnover</mark> together.<div class=\"pts\"><b>📚 Also know</b><ul><li>Micro: investment up to ₹2.5 crore and turnover up to ₹10 crore (revised in 2025).</li><li>The MSMED Act was passed in 2006.</li><li>MSMEs are called the backbone of Tamil Nadu's industry; the State has one of the largest numbers of MSMEs.</li></ul></div>"
+     "explanation": "Since 1 July 2020, MSMEs are classified by <mark class=\"key\">investment and turnover</mark> together.<div class=\"pts\"><b>📚 Also know</b><ul><li>Micro: investment up to ₹2.5 crore and turnover up to ₹10 crore (revised in 2025).</li><li>The MSMED Act was passed in 2006.</li><li>MSMEs are called the backbone of Tamil Nadu's industry; the State has one of the largest numbers of MSMEs.</li></ul></div>",
+     "ta": {
+      "text": "குறு, சிறு, நடுத்தர நிறுவனங்கள் (2020 முதல்) எதன் அடிப்படையில் வகைப்படுத்தப்படுகின்றன?",
+      "options": [
+       "அலகின் நிலப்பரப்பு",
+       "பயன்படுத்திய மின்சாரம்",
+       "ஆலை, இயந்திரங்களில் முதலீடு மற்றும் ஆண்டு விற்றுமுதல்",
+       "தொழிலாளர் எண்ணிக்கை மட்டும்"
+      ],
+      "explanation": "1 ஜூலை 2020 முதல் MSME-கள் <mark class=\"key\">முதலீடு, விற்றுமுதல்</mark> இரண்டையும் சேர்த்து வகைப்படுத்தப்படுகின்றன.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>குறு: ₹2.5 கோடி வரை முதலீடு, ₹10 கோடி வரை விற்றுமுதல் (2025-இல் திருத்தப்பட்டது).</li><li>MSMED சட்டம் 2006-இல் நிறைவேற்றப்பட்டது.</li><li>MSME-கள் தமிழ்நாட்டுத் தொழில்துறையின் முதுகெலும்பு; மாநிலத்தில் அதிக எண்ணிக்கையிலான MSME-கள் உள்ளன.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -622,7 +1062,17 @@
       "J.A. Ambasankar"
      ],
      "answer": 2,
-     "explanation": "The first Tamil Nadu Backward Classes Commission (1969) was headed by <mark class=\"key\">A.N. Sattanathan</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>The second (1982) was headed by J.A. Ambasankar.</li><li>At the national level: Kaka Kalelkar (1953) and B.P. Mandal (1979).</li><li>The Mandal recommendations (27% OBC reservation) were implemented in 1990.</li></ul></div>"
+     "explanation": "The first Tamil Nadu Backward Classes Commission (1969) was headed by <mark class=\"key\">A.N. Sattanathan</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>The second (1982) was headed by J.A. Ambasankar.</li><li>At the national level: Kaka Kalelkar (1953) and B.P. Mandal (1979).</li><li>The Mandal recommendations (27% OBC reservation) were implemented in 1990.</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாட்டின் முதல் பிற்படுத்தப்பட்டோர் ஆணையத்தின் (1969) தலைவர்",
+      "options": [
+       "காகா காலேல்கர்",
+       "பி.பி. மண்டல்",
+       "ஏ.என். சட்டநாதன்",
+       "ஜே.ஏ. அம்பாசங்கர்"
+      ],
+      "explanation": "தமிழ்நாட்டின் முதல் பிற்படுத்தப்பட்டோர் ஆணையத்துக்கு (1969) <mark class=\"key\">ஏ.என். சட்டநாதன்</mark> தலைமை தாங்கினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இரண்டாவது ஆணையத்துக்கு (1982) ஜே.ஏ. அம்பாசங்கர் தலைமை தாங்கினார்.</li><li>தேசிய அளவில்: காகா காலேல்கர் (1953), பி.பி. மண்டல் (1979).</li><li>மண்டல் பரிந்துரைகள் (27% OBC இடஒதுக்கீடு) 1990-இல் செயல்படுத்தப்பட்டன.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -635,7 +1085,17 @@
       "As gold in its own vaults"
      ],
      "answer": 1,
-     "explanation": "CRR is kept <mark class=\"key\">as cash balance with the RBI</mark>; banks earn no interest on it.<div class=\"pts\"><b>📚 Also know</b><ul><li>SLR is kept by the bank itself in cash, gold or approved securities.</li><li>Raising CRR or SLR reduces the money banks can lend (tight money policy).</li><li>Open Market Operations — buying and selling government securities by the RBI.</li></ul></div>"
+     "explanation": "CRR is kept <mark class=\"key\">as cash balance with the RBI</mark>; banks earn no interest on it.<div class=\"pts\"><b>📚 Also know</b><ul><li>SLR is kept by the bank itself in cash, gold or approved securities.</li><li>Raising CRR or SLR reduces the money banks can lend (tight money policy).</li><li>Open Market Operations — buying and selling government securities by the RBI.</li></ul></div>",
+     "ta": {
+      "text": "ரொக்கக் கையிருப்பு விகிதம் (CRR) என்பது ஒரு வங்கி தன் வைப்புகளில் கட்டாயம் வைத்திருக்க வேண்டிய பங்கு",
+      "options": [
+       "விவசாயிகளுக்குக் கடனாக",
+       "ரிசர்வ் வங்கியிடம் ரொக்கமாக",
+       "அரசுப் பத்திரங்களில்",
+       "தன் பெட்டகத்தில் தங்கமாக"
+      ],
+      "explanation": "CRR <mark class=\"key\">ரிசர்வ் வங்கியிடம் ரொக்க இருப்பாக</mark> வைக்கப்படுகிறது; அதற்கு வங்கிகளுக்கு வட்டி கிடையாது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>SLR வங்கியிடமே ரொக்கம், தங்கம் அல்லது அங்கீகரிக்கப்பட்ட பத்திரங்களாக வைக்கப்படுகிறது.</li><li>CRR அல்லது SLR-ஐ உயர்த்தினால் வங்கிகள் கடன் தரக்கூடிய பணம் குறையும் (இறுக்கமான பணக் கொள்கை).</li><li>திறந்த சந்தை நடவடிக்கைகள் — ரிசர்வ் வங்கி அரசுப் பத்திரங்களை வாங்குதல், விற்றல்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -648,7 +1108,17 @@
       "Appropriation Bill"
      ],
      "answer": 0,
-     "explanation": "Article 112 calls the budget the <mark class=\"key\">Annual Financial Statement</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Since 2017 it is presented on 1 February.</li><li>Money is withdrawn from the Consolidated Fund of India only by an Appropriation Act (Article 114).</li><li>Vote on Account allows spending for part of the year before the full budget is passed.</li><li>The first budget of independent India was presented by R.K. Shanmukham Chetty (26 November 1947).</li></ul></div>"
+     "explanation": "Article 112 calls the budget the <mark class=\"key\">Annual Financial Statement</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Since 2017 it is presented on 1 February.</li><li>Money is withdrawn from the Consolidated Fund of India only by an Appropriation Act (Article 114).</li><li>Vote on Account allows spending for part of the year before the full budget is passed.</li><li>The first budget of independent India was presented by R.K. Shanmukham Chetty (26 November 1947).</li></ul></div>",
+     "ta": {
+      "text": "ஒன்றிய வரவுசெலவுத் திட்டம் சட்டப்பிரிவு 112-இன் கீழ் நாடாளுமன்றத்தில் எவ்வாறு தாக்கல் செய்யப்படுகிறது?",
+      "options": [
+       "ஆண்டு நிதிநிலை அறிக்கை",
+       "முன்கணக்கு வாக்கெடுப்பு",
+       "தொகுப்பு நிதி",
+       "நிதி ஒதுக்க மசோதா"
+      ],
+      "explanation": "சட்டப்பிரிவு 112 வரவுசெலவுத் திட்டத்தை <mark class=\"key\">ஆண்டு நிதிநிலை அறிக்கை</mark> என்கிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>2017 முதல் அது பிப்ரவரி 1 அன்று தாக்கல் செய்யப்படுகிறது.</li><li>இந்தியத் தொகுப்பு நிதியிலிருந்து நிதி ஒதுக்கச் சட்டத்தால் மட்டுமே பணம் எடுக்க முடியும் (சட்டப்பிரிவு 114).</li><li>முழு வரவுசெலவுத் திட்டம் நிறைவேறும் முன் ஆண்டின் ஒரு பகுதிக்குச் செலவிட முன்கணக்கு வாக்கெடுப்பு அனுமதிக்கிறது.</li><li>சுதந்திர இந்தியாவின் முதல் வரவுசெலவுத் திட்டத்தை ஆர்.கே. சண்முகம் செட்டி தாக்கல் செய்தார் (26 நவம்பர் 1947).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -661,7 +1131,17 @@
       "Oilseeds"
      ],
      "answer": 3,
-     "explanation": "Yellow Revolution = <mark class=\"key\">oilseeds</mark> (Technology Mission on Oilseeds, 1986, led by Sam Pitroda).<div class=\"pts\"><b>📚 Also know</b><ul><li>Blue — fish; Pink — onion / prawns; Silver — eggs; Golden — horticulture and honey; Brown — leather / cocoa; Grey — fertilisers; Round — potato.</li><li>Sweet Revolution — honey production.</li></ul></div>"
+     "explanation": "Yellow Revolution = <mark class=\"key\">oilseeds</mark> (Technology Mission on Oilseeds, 1986, led by Sam Pitroda).<div class=\"pts\"><b>📚 Also know</b><ul><li>Blue — fish; Pink — onion / prawns; Silver — eggs; Golden — horticulture and honey; Brown — leather / cocoa; Grey — fertilisers; Round — potato.</li><li>Sweet Revolution — honey production.</li></ul></div>",
+     "ta": {
+      "text": "இந்தியாவில் 'மஞ்சள் புரட்சி' எதனுடன் தொடர்புடையது?",
+      "options": [
+       "தேன்",
+       "முட்டை",
+       "மீன்",
+       "எண்ணெய் வித்துகள்"
+      ],
+      "explanation": "மஞ்சள் புரட்சி = <mark class=\"key\">எண்ணெய் வித்துகள்</mark> (எண்ணெய் வித்துகள் தொழில்நுட்ப இயக்கம், 1986, சாம் பிட்ரோடா தலைமையில்).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நீலம் — மீன்; இளஞ்சிவப்பு — வெங்காயம் / இறால்; வெள்ளி — முட்டை; பொன் — தோட்டக்கலை, தேன்; பழுப்பு — தோல் / கோகோ; சாம்பல் — உரங்கள்; வட்டம் — உருளைக்கிழங்கு.</li><li>இனிப்புப் புரட்சி — தேன் உற்பத்தி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -674,7 +1154,17 @@
       "Sir M. Visvesvaraya"
      ],
      "answer": 3,
-     "explanation": "<mark class=\"key\">Sir M. Visvesvaraya</mark> wrote 'Planned Economy for India' (1934) and is called the Father of Indian Planning.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Bombay Plan (1944) was prepared by industrialists; the Gandhian Plan by S.N. Agarwal; the People's Plan by M.N. Roy; the Sarvodaya Plan by Jayaprakash Narayan.</li><li>P.C. Mahalanobis designed the Second Plan model.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Sir M. Visvesvaraya</mark> wrote 'Planned Economy for India' (1934) and is called the Father of Indian Planning.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Bombay Plan (1944) was prepared by industrialists; the Gandhian Plan by S.N. Agarwal; the People's Plan by M.N. Roy; the Sarvodaya Plan by Jayaprakash Narayan.</li><li>P.C. Mahalanobis designed the Second Plan model.</li></ul></div>",
+     "ta": {
+      "text": "'இந்தியத் திட்டமிடலின் தந்தை' எனக் கருதப்படுபவர் யார்?",
+      "options": [
+       "ஜவஹர்லால் நேரு",
+       "தாதாபாய் நௌரோஜி",
+       "பி.சி. மகலனோபிஸ்",
+       "சர் எம். விஸ்வேஸ்வரய்யா"
+      ],
+      "explanation": "<mark class=\"key\">சர் எம். விஸ்வேஸ்வரய்யா</mark> 'Planned Economy for India' (1934) நூலை எழுதி, இந்தியத் திட்டமிடலின் தந்தை என அழைக்கப்படுகிறார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பம்பாய்த் திட்டம் (1944) தொழிலதிபர்களால்; காந்தியத் திட்டம் எஸ்.என். அகர்வாலால்; மக்கள் திட்டம் எம்.என். ராயால்; சர்வோதயத் திட்டம் ஜெயப்பிரகாஷ் நாராயணால் தயாரிக்கப்பட்டன.</li><li>பி.சி. மகலனோபிஸ் இரண்டாம் திட்ட மாதிரியை வடிவமைத்தார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -687,7 +1177,17 @@
       "Information technology"
      ],
      "answer": 2,
-     "explanation": "Disguised unemployment is common in <mark class=\"key\">agriculture</mark>: removing the extra workers does not reduce output.<div class=\"pts\"><b>📚 Also know</b><ul><li>Seasonal unemployment — no work in the off-season (also common in farming).</li><li>Structural unemployment — mismatch of skills and jobs, or change in technology.</li><li>Frictional unemployment — short gap while changing jobs.</li><li>Unemployment data comes from the Periodic Labour Force Survey (PLFS).</li></ul></div>"
+     "explanation": "Disguised unemployment is common in <mark class=\"key\">agriculture</mark>: removing the extra workers does not reduce output.<div class=\"pts\"><b>📚 Also know</b><ul><li>Seasonal unemployment — no work in the off-season (also common in farming).</li><li>Structural unemployment — mismatch of skills and jobs, or change in technology.</li><li>Frictional unemployment — short gap while changing jobs.</li><li>Unemployment data comes from the Periodic Labour Force Survey (PLFS).</li></ul></div>",
+     "ta": {
+      "text": "தேவைக்கு அதிகமானோர் ஒரு பண்ணையில் வேலை செய்யும் மறைமுக வேலையின்மை பெரும்பாலும் காணப்படுவது",
+      "options": [
+       "வங்கித் துறை",
+       "பெரிய தொழிற்சாலைகள்",
+       "வேளாண்மை",
+       "தகவல் தொழில்நுட்பம்"
+      ],
+      "explanation": "மறைமுக வேலையின்மை <mark class=\"key\">வேளாண்மையில்</mark> பொதுவானது: கூடுதல் தொழிலாளர்களை நீக்கினாலும் உற்பத்தி குறையாது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பருவகால வேலையின்மை — பருவம் அல்லாத காலத்தில் வேலையில்லை (வேளாண்மையிலும் பொதுவானது).</li><li>கட்டமைப்பு வேலையின்மை — திறனுக்கும் வேலைக்கும் பொருத்தமின்மை அல்லது தொழில்நுட்ப மாற்றம்.</li><li>உராய்வு வேலையின்மை — வேலை மாறும்போது ஏற்படும் குறுகிய இடைவெளி.</li><li>வேலையின்மைத் தரவு காலமுறைத் தொழிலாளர் கணக்கெடுப்பிலிருந்து (PLFS) கிடைக்கிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -700,7 +1200,17 @@
       "14"
      ],
      "answer": 1,
-     "explanation": "The Act recognises <mark class=\"key\">21</mark> types of disabilities (the 1995 Act had only 7).<div class=\"pts\"><b>📚 Also know</b><ul><li>It reserves 4% of government jobs and 5% of seats in higher education for persons with benchmark disabilities (40% or more).</li><li>Tamil Nadu gives a monthly maintenance allowance to persons with severe disabilities through its Department for the Welfare of Differently Abled Persons.</li><li>3 December — International Day of Persons with Disabilities.</li></ul></div>"
+     "explanation": "The Act recognises <mark class=\"key\">21</mark> types of disabilities (the 1995 Act had only 7).<div class=\"pts\"><b>📚 Also know</b><ul><li>It reserves 4% of government jobs and 5% of seats in higher education for persons with benchmark disabilities (40% or more).</li><li>Tamil Nadu gives a monthly maintenance allowance to persons with severe disabilities through its Department for the Welfare of Differently Abled Persons.</li><li>3 December — International Day of Persons with Disabilities.</li></ul></div>",
+     "ta": {
+      "text": "மாற்றுத்திறனாளிகள் உரிமைச் சட்டம், 2016 எத்தனை வகை மாற்றுத்திறன்களை அங்கீகரிக்கிறது?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "சட்டம் <mark class=\"key\">21</mark> வகை மாற்றுத்திறன்களை அங்கீகரிக்கிறது (1995 சட்டத்தில் 7 மட்டுமே).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அளவுகோல் மாற்றுத்திறன் (40% அல்லது அதற்கு மேல்) உடையோருக்கு அரசுப் பணிகளில் 4%, உயர்கல்வியில் 5% இடங்களை ஒதுக்குகிறது.</li><li>கடும் மாற்றுத்திறனாளிகளுக்குத் தமிழ்நாடு மாற்றுத்திறனாளிகள் நலத்துறை மூலம் மாதாந்திரப் பராமரிப்பு உதவித்தொகை வழங்குகிறது.</li><li>டிசம்பர் 3 — பன்னாட்டு மாற்றுத்திறனாளிகள் தினம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -713,7 +1223,17 @@
       "Tourism"
      ],
      "answer": 0,
-     "explanation": "Periyar Ninaivu Samathuvapurams promote <mark class=\"key\">social harmony</mark>: houses for families of all castes in one village with a common burial ground.<div class=\"pts\"><b>📚 Also know</b><ul><li>The first was opened at Melakottai (Madurai) in 1998.</li><li>Each Samathuvapuram has 100 houses: 40 for SCs, 25 for MBCs, 25 for BCs and 10 for others.</li><li>It reflects the ideals of Thanthai Periyar.</li></ul></div>"
+     "explanation": "Periyar Ninaivu Samathuvapurams promote <mark class=\"key\">social harmony</mark>: houses for families of all castes in one village with a common burial ground.<div class=\"pts\"><b>📚 Also know</b><ul><li>The first was opened at Melakottai (Madurai) in 1998.</li><li>Each Samathuvapuram has 100 houses: 40 for SCs, 25 for MBCs, 25 for BCs and 10 for others.</li><li>It reflects the ideals of Thanthai Periyar.</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாட்டில் 'சமத்துவபுரம்' கிராமங்கள் எதை ஊக்குவிக்க உருவாக்கப்பட்டன?",
+      "options": [
+       "சமூக நல்லிணக்கம் — அனைத்துச் சாதியினரும் சேர்ந்து வாழ்தல்",
+       "தொழிற்பேட்டைகள்",
+       "இயற்கை வேளாண்மை",
+       "சுற்றுலா"
+      ],
+      "explanation": "பெரியார் நினைவு சமத்துவபுரங்கள் <mark class=\"key\">சமூக நல்லிணக்கத்தை</mark> ஊக்குவிக்கின்றன: ஒரே கிராமத்தில் அனைத்துச் சாதிக் குடும்பங்களுக்கும் வீடுகள், பொது இடுகாடு.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதலாவது 1998-இல் மேலக்கோட்டையில் (மதுரை) திறக்கப்பட்டது.</li><li>ஒவ்வொரு சமத்துவபுரத்திலும் 100 வீடுகள்: SC-க்கு 40, MBC-க்கு 25, BC-க்கு 25, பிறருக்கு 10.</li><li>இது தந்தை பெரியாரின் கொள்கைகளைப் பிரதிபலிக்கிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -726,7 +1246,17 @@
       "1,000 population in a year"
      ],
      "answer": 0,
-     "explanation": "IMR = infant deaths (below 1 year) per <mark class=\"key\">1,000 live births</mark> in a year.<div class=\"pts\"><b>📚 Also know</b><ul><li>Maternal Mortality Ratio (MMR) = maternal deaths per 1,00,000 live births.</li><li>Crude Birth Rate and Crude Death Rate are per 1,000 population.</li><li>Kerala and Tamil Nadu have very low IMR and MMR compared with the national average.</li></ul></div>"
+     "explanation": "IMR = infant deaths (below 1 year) per <mark class=\"key\">1,000 live births</mark> in a year.<div class=\"pts\"><b>📚 Also know</b><ul><li>Maternal Mortality Ratio (MMR) = maternal deaths per 1,00,000 live births.</li><li>Crude Birth Rate and Crude Death Rate are per 1,000 population.</li><li>Kerala and Tamil Nadu have very low IMR and MMR compared with the national average.</li></ul></div>",
+     "ta": {
+      "text": "குழந்தை இறப்பு வீதம் (IMR) குறிப்பது, ஆண்டுக்கு",
+      "options": [
+       "1,000 உயிருடன் பிறப்புகளுக்கு",
+       "1,00,000 உயிருடன் பிறப்புகளுக்கு",
+       "100 உயிருடன் பிறப்புகளுக்கு",
+       "1,000 மக்கள்தொகைக்கு"
+      ],
+      "explanation": "IMR = ஓராண்டில் <mark class=\"key\">1,000 உயிருடன் பிறப்புகளுக்கு</mark> குழந்தை இறப்புகள் (1 வயதுக்குக் கீழ்).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மகப்பேறு இறப்பு விகிதம் (MMR) = 1,00,000 உயிருடன் பிறப்புகளுக்கு மகப்பேறு இறப்புகள்.</li><li>கச்சாப் பிறப்பு வீதமும் கச்சா இறப்பு வீதமும் 1,000 மக்கள்தொகைக்கு.</li><li>தேசியச் சராசரியுடன் ஒப்பிடுகையில் கேரளம், தமிழ்நாட்டில் IMR, MMR மிகக் குறைவு.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -739,7 +1269,17 @@
       "A public statement of services, time limits and grievance procedures of a department"
      ],
      "answer": 3,
-     "explanation": "A Citizens' Charter is <mark class=\"key\">a public statement of the services a department gives, standards, time limits and how to complain</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>The idea came from the United Kingdom (1991).</li><li>In India Citizens' Charters began in 1997.</li><li>It promotes transparency and accountability in public administration.</li></ul></div>"
+     "explanation": "A Citizens' Charter is <mark class=\"key\">a public statement of the services a department gives, standards, time limits and how to complain</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>The idea came from the United Kingdom (1991).</li><li>In India Citizens' Charters began in 1997.</li><li>It promotes transparency and accountability in public administration.</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாட்டின் பொதுச் சேவை உரிமை அணுகுமுறையில் 'குடிமக்கள் சாசனம்' என்பது",
+      "options": [
+       "அனைத்துச் சட்டமன்ற உறுப்பினர்களும் கையெழுத்திட்ட சாசனம்",
+       "தேர்தல் அறிக்கை",
+       "குடிமக்களின் அடிப்படை உரிமைகளின் பட்டியல்",
+       "ஒரு துறையின் சேவைகள், கால வரம்புகள், குறைதீர்ப்பு நடைமுறைகள் பற்றிய பொது அறிவிப்பு"
+      ],
+      "explanation": "குடிமக்கள் சாசனம் என்பது <mark class=\"key\">ஒரு துறை வழங்கும் சேவைகள், தரங்கள், கால வரம்புகள், புகார் அளிக்கும் முறை பற்றிய பொது அறிவிப்பு</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இக்கருத்து இங்கிலாந்திலிருந்து (1991) வந்தது.</li><li>இந்தியாவில் குடிமக்கள் சாசனங்கள் 1997-இல் தொடங்கின.</li><li>இது பொது நிர்வாகத்தில் வெளிப்படைத்தன்மையையும் பொறுப்புணர்வையும் ஊக்குவிக்கிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -752,7 +1292,17 @@
       "J.M. Keynes"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">Adam Smith</mark> wrote 'The Wealth of Nations' (1776) and is the Father of Economics.<div class=\"pts\"><b>📚 Also know</b><ul><li>Alfred Marshall gave the welfare definition; Lionel Robbins the scarcity definition.</li><li>J.M. Keynes — Father of Modern Macroeconomics ('General Theory', 1936).</li><li>Karl Marx — 'Das Kapital'.</li><li>Amartya Sen (Nobel 1998) — welfare economics and the capability approach.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Adam Smith</mark> wrote 'The Wealth of Nations' (1776) and is the Father of Economics.<div class=\"pts\"><b>📚 Also know</b><ul><li>Alfred Marshall gave the welfare definition; Lionel Robbins the scarcity definition.</li><li>J.M. Keynes — Father of Modern Macroeconomics ('General Theory', 1936).</li><li>Karl Marx — 'Das Kapital'.</li><li>Amartya Sen (Nobel 1998) — welfare economics and the capability approach.</li></ul></div>",
+     "ta": {
+      "text": "'பொருளியலின் தந்தை' என அழைக்கப்படுபவர் யார்?",
+      "options": [
+       "ஆல்ஃபிரட் மார்ஷல்",
+       "கார்ல் மார்க்ஸ்",
+       "ஆடம் ஸ்மித்",
+       "ஜே.எம். கெய்ன்ஸ்"
+      ],
+      "explanation": "<mark class=\"key\">ஆடம் ஸ்மித்</mark> 'The Wealth of Nations' (1776) நூலை எழுதினார்; அவரே பொருளியலின் தந்தை.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஆல்ஃபிரட் மார்ஷல் நலவரையறையையும், லயனல் ராபின்ஸ் பற்றாக்குறை வரையறையையும் வழங்கினர்.</li><li>ஜே.எம். கெய்ன்ஸ் — நவீனப் பேரியல் பொருளியலின் தந்தை ('General Theory', 1936).</li><li>கார்ல் மார்க்ஸ் — 'மூலதனம்' (Das Kapital).</li><li>அமர்த்தியா சென் (நோபல் 1998) — நலப் பொருளியல், திறன் அணுகுமுறை.</li></ul></div>"
+     }
     }
    ]
   },
@@ -770,7 +1320,17 @@
       "1300 kurals in 130 chapters"
      ],
      "answer": 1,
-     "explanation": "The Thirukkural has <mark class=\"key\">1330 kurals in 133 chapters</mark>, 10 kurals in each chapter.<div class=\"pts\"><b>📚 Also know</b><ul><li>Three parts: Aram (virtue) 38 chapters, Porul (wealth) 70 chapters, Inbam (love) 25 chapters.</li><li>Each kural is a two-line 'kural venba'.</li><li>It belongs to the Pathinenkilkanakku (18 minor works).</li><li>Other names: Ulaga Podhu Marai, Poyyamozhi, Deiva Nool, Muppal.</li></ul></div>"
+     "explanation": "The Thirukkural has <mark class=\"key\">1330 kurals in 133 chapters</mark>, 10 kurals in each chapter.<div class=\"pts\"><b>📚 Also know</b><ul><li>Three parts: Aram (virtue) 38 chapters, Porul (wealth) 70 chapters, Inbam (love) 25 chapters.</li><li>Each kural is a two-line 'kural venba'.</li><li>It belongs to the Pathinenkilkanakku (18 minor works).</li><li>Other names: Ulaga Podhu Marai, Poyyamozhi, Deiva Nool, Muppal.</li></ul></div>",
+     "ta": {
+      "text": "திருக்குறளில் எத்தனை குறள்கள், அதிகாரங்கள் உள்ளன?",
+      "options": [
+       "113 அதிகாரங்களில் 1330 குறள்கள்",
+       "133 அதிகாரங்களில் 1330 குறள்கள்",
+       "133 அதிகாரங்களில் 1033 குறள்கள்",
+       "130 அதிகாரங்களில் 1300 குறள்கள்"
+      ],
+      "explanation": "திருக்குறளில் <mark class=\"key\">133 அதிகாரங்களில் 1330 குறள்கள்</mark> உள்ளன; ஒவ்வோர் அதிகாரத்திலும் 10 குறள்கள்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மூன்று பால்கள்: அறம் 38 அதிகாரங்கள், பொருள் 70 அதிகாரங்கள், இன்பம் 25 அதிகாரங்கள்.</li><li>ஒவ்வொரு குறளும் இரண்டடி 'குறள் வெண்பா'.</li><li>இது பதினெண்கீழ்க்கணக்கு நூல்களில் ஒன்று.</li><li>பிற பெயர்கள்: உலகப் பொதுமறை, பொய்யாமொழி, தெய்வநூல், முப்பால்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -783,7 +1343,17 @@
       "A temple without a god"
      ],
      "answer": 1,
-     "explanation": "Kural 80 (chapter 'Anbudaimai') says that life is the path of love; for those without love, the body is <mark class=\"key\">only bones wrapped in skin</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>The chapter 'Anbudaimai' (possession of love) is in the Aram part.</li><li>Kural 72: the loveless keep everything for themselves; the loving give even their bones to others.</li><li>Valluvar treats love as the root of all virtue.</li></ul></div>"
+     "explanation": "Kural 80 (chapter 'Anbudaimai') says that life is the path of love; for those without love, the body is <mark class=\"key\">only bones wrapped in skin</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>The chapter 'Anbudaimai' (possession of love) is in the Aram part.</li><li>Kural 72: the loveless keep everything for themselves; the loving give even their bones to others.</li><li>Valluvar treats love as the root of all virtue.</li></ul></div>",
+     "ta": {
+      "text": "'அன்பின் வழியது உயிர்நிலை அஃதிலார்க்கு என்புதோல் போர்த்த உடம்பு' — அன்பில்லாத உடல் எது என வள்ளுவர் கூறுகிறார்?",
+      "options": [
+       "எண்ணெயில்லா விளக்கு",
+       "தோலால் போர்த்தப்பட்ட எலும்பு மட்டுமே",
+       "கனியில்லா மரம்",
+       "தெய்வமில்லாக் கோயில்"
+      ],
+      "explanation": "குறள் 80 (அன்புடைமை அதிகாரம்) கூறுவது: அன்பின் வழியில் இருப்பதே உயிருள்ள நிலை; அன்பில்லாதோரின் உடல் <mark class=\"key\">தோலால் போர்த்தப்பட்ட எலும்பு மட்டுமே</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>'அன்புடைமை' அதிகாரம் அறத்துப்பாலில் உள்ளது.</li><li>குறள் 72: அன்பிலார் எல்லாவற்றையும் தமக்கே வைத்துக்கொள்வர்; அன்புடையார் தம் எலும்பையும் பிறருக்கு அளிப்பர்.</li><li>அன்பையே அனைத்து அறத்துக்கும் வேராக வள்ளுவர் கருதுகிறார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -796,7 +1366,17 @@
       "Giving to relatives at festivals"
      ],
      "answer": 0,
-     "explanation": "Kural 221 (chapter 'Eekai') says real charity is <mark class=\"key\">giving to those in need</mark>; all other gifts are like loans expecting returns.<div class=\"pts\"><b>📚 Also know</b><ul><li>Kural 226: feeding the hungry poor is the best way to store wealth.</li><li>The seven great patrons (Kadai Ezhu Vallalgal) like Pari, Pegan and Kaari are praised for their giving.</li></ul></div>"
+     "explanation": "Kural 221 (chapter 'Eekai') says real charity is <mark class=\"key\">giving to those in need</mark>; all other gifts are like loans expecting returns.<div class=\"pts\"><b>📚 Also know</b><ul><li>Kural 226: feeding the hungry poor is the best way to store wealth.</li><li>The seven great patrons (Kadai Ezhu Vallalgal) like Pari, Pegan and Kaari are praised for their giving.</li></ul></div>",
+     "ta": {
+      "text": "'வறியார்க்கொன்று ஈவதே ஈகை' — வள்ளுவரின் கூற்றுப்படி உண்மையான ஈகை",
+      "options": [
+       "திருப்பித் தர இயலாத ஏழைகளுக்குக் கொடுத்தல்",
+       "அரசனுக்குக் கொடுத்தல்",
+       "உதவிக்குக் கைம்மாறாகக் கொடுத்தல்",
+       "விழாக்களில் உறவினர்களுக்குக் கொடுத்தல்"
+      ],
+      "explanation": "குறள் 221 (ஈகை அதிகாரம்) கூறுவது: <mark class=\"key\">வறியவர்க்குக் கொடுப்பதே</mark> உண்மையான ஈகை; மற்ற கொடைகள் எல்லாம் திருப்பிப் பெறும் எதிர்பார்ப்புடைய கடன் போன்றவை.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>குறள் 226: பசித்த ஏழைகளுக்கு உணவளிப்பதே செல்வத்தைச் சேமிக்கும் சிறந்த வழி.</li><li>பாரி, பேகன், காரி போன்ற கடையெழு வள்ளல்கள் கொடைக்காகப் போற்றப்படுகின்றனர்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -809,7 +1389,17 @@
       "A balance that stands straight and weighs equally"
      ],
      "answer": 3,
-     "explanation": "Kural 118 (chapter 'Naduvunilaimai' — impartiality) says the wise, like <mark class=\"key\">a balance that stands level and weighs truly</mark>, should not lean to one side.<div class=\"pts\"><b>📚 Also know</b><ul><li>Impartiality is the ornament of the wise.</li><li>Valluvar says wealth earned by partiality should be given up even if it brings gain.</li></ul></div>"
+     "explanation": "Kural 118 (chapter 'Naduvunilaimai' — impartiality) says the wise, like <mark class=\"key\">a balance that stands level and weighs truly</mark>, should not lean to one side.<div class=\"pts\"><b>📚 Also know</b><ul><li>Impartiality is the ornament of the wise.</li><li>Valluvar says wealth earned by partiality should be given up even if it brings gain.</li></ul></div>",
+     "ta": {
+      "text": "'சமன்செய்து சீர்தூக்குங் கோல்போல்' — நடுநிலையான சான்றோரை வள்ளுவர் எதனுடன் ஒப்பிடுகிறார்?",
+      "options": [
+       "அனைவர் மீதும் ஒளிரும் சூரியன்",
+       "அனைவருக்கும் நிழல் தரும் மரம்",
+       "சீராக ஓடும் ஆறு",
+       "நேராக நின்று சமமாக நிறுக்கும் துலாக்கோல்"
+      ],
+      "explanation": "குறள் 118 (நடுவுநிலைமை அதிகாரம்) கூறுவது: சான்றோர் <mark class=\"key\">சமமாக நின்று சரியாக நிறுக்கும் துலாக்கோல்போல்</mark> ஒருபக்கம் சாயக் கூடாது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நடுவுநிலைமையே சான்றோருக்கு அணிகலன்.</li><li>நடுநிலை தவறி ஈட்டும் செல்வம் ஆதாயம் தந்தாலும் கைவிடப்பட வேண்டும் என வள்ளுவர் கூறுகிறார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -822,7 +1412,17 @@
       "Panniru Thirumurai"
      ],
      "answer": 2,
-     "explanation": "Ettuthogai (8 anthologies) and Pathuppattu (10 idylls) form the <mark class=\"key\">Pathinenmelkanakku</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Ettuthogai includes Purananuru, Agananuru, Natrinai, Kurunthogai, Ainkurunuru, Kalithogai, Paripadal and Pathitruppathu.</li><li>Pathuppattu includes Thirumurugatruppadai, Maduraikanchi, Pattinappalai, Nedunalvadai, Kurinjippattu, etc.</li><li>Pathinenkilkanakku (18 minor works) includes Thirukkural, Naladiyar, Nanmanikkadigai, Inna Narpathu.</li></ul></div>"
+     "explanation": "Ettuthogai (8 anthologies) and Pathuppattu (10 idylls) form the <mark class=\"key\">Pathinenmelkanakku</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Ettuthogai includes Purananuru, Agananuru, Natrinai, Kurunthogai, Ainkurunuru, Kalithogai, Paripadal and Pathitruppathu.</li><li>Pathuppattu includes Thirumurugatruppadai, Maduraikanchi, Pattinappalai, Nedunalvadai, Kurinjippattu, etc.</li><li>Pathinenkilkanakku (18 minor works) includes Thirukkural, Naladiyar, Nanmanikkadigai, Inna Narpathu.</li></ul></div>",
+     "ta": {
+      "text": "'எட்டுத்தொகை', 'பத்துப்பாட்டு' சேர்ந்து எவ்வாறு அழைக்கப்படுகின்றன?",
+      "options": [
+       "பதினெண்கீழ்க்கணக்கு",
+       "நாலாயிர திவ்விய பிரபந்தம்",
+       "பதினெண்மேல்கணக்கு",
+       "பன்னிரு திருமுறை"
+      ],
+      "explanation": "எட்டுத்தொகை (8 தொகை நூல்கள்), பத்துப்பாட்டு (10 பாடல்கள்) சேர்ந்து <mark class=\"key\">பதினெண்மேல்கணக்கு</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எட்டுத்தொகை: புறநானூறு, அகநானூறு, நற்றிணை, குறுந்தொகை, ஐங்குறுநூறு, கலித்தொகை, பரிபாடல், பதிற்றுப்பத்து.</li><li>பத்துப்பாட்டு: திருமுருகாற்றுப்படை, மதுரைக்காஞ்சி, பட்டினப்பாலை, நெடுநல்வாடை, குறிஞ்சிப்பாட்டு முதலியன.</li><li>பதினெண்கீழ்க்கணக்கில் திருக்குறள், நாலடியார், நான்மணிக்கடிகை, இன்னா நாற்பது முதலியவை அடங்கும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -835,7 +1435,17 @@
       "Namakkal Kavignar"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">Bharathidasan</mark> (Kanaga Subburathinam) is Puratchi Kavignar and 'Pavendhar'.<div class=\"pts\"><b>📚 Also know</b><ul><li>His works: Pandiyan Parisu, Kudumba Vilakku, Azhagin Sirippu, Irunda Veedu.</li><li>He took his name out of admiration for Subramania Bharathi.</li><li>Namakkal V. Ramalingam Pillai — 'Gandhiya Kavignar'; Kannadasan — 'Kaviarasu'.</li><li>Bharathidasan's 'Pisiranthaiyar' won the Sahitya Akademi Award (posthumously, 1969).</li></ul></div>"
+     "explanation": "<mark class=\"key\">Bharathidasan</mark> (Kanaga Subburathinam) is Puratchi Kavignar and 'Pavendhar'.<div class=\"pts\"><b>📚 Also know</b><ul><li>His works: Pandiyan Parisu, Kudumba Vilakku, Azhagin Sirippu, Irunda Veedu.</li><li>He took his name out of admiration for Subramania Bharathi.</li><li>Namakkal V. Ramalingam Pillai — 'Gandhiya Kavignar'; Kannadasan — 'Kaviarasu'.</li><li>Bharathidasan's 'Pisiranthaiyar' won the Sahitya Akademi Award (posthumously, 1969).</li></ul></div>",
+     "ta": {
+      "text": "'புரட்சிக் கவிஞர்' என அழைக்கப்படுபவர் யார்?",
+      "options": [
+       "கண்ணதாசன்",
+       "சுப்பிரமணிய பாரதி",
+       "பாரதிதாசன்",
+       "நாமக்கல் கவிஞர்"
+      ],
+      "explanation": "<mark class=\"key\">பாரதிதாசன்</mark> (கனக சுப்புரத்தினம்) புரட்சிக் கவிஞர், 'பாவேந்தர்'.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவரது படைப்புகள்: பாண்டியன் பரிசு, குடும்ப விளக்கு, அழகின் சிரிப்பு, இருண்ட வீடு.</li><li>சுப்பிரமணிய பாரதி மீதான பற்றால் அவர் அப்பெயரைச் சூடினார்.</li><li>நாமக்கல் வெ. ராமலிங்கம் பிள்ளை — 'காந்தியக் கவிஞர்'; கண்ணதாசன் — 'கவியரசு'.</li><li>பாரதிதாசனின் 'பிசிராந்தையார்' சாகித்ய அகாதமி விருது பெற்றது (மறைவுக்குப் பின், 1969).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -848,7 +1458,17 @@
       "Thoothukudi"
      ],
      "answer": 1,
-     "explanation": "Arikamedu is near <mark class=\"key\">Puducherry</mark>; Wheeler excavated it in 1945.<div class=\"pts\"><b>📚 Also know</b><ul><li>Finds: Roman pottery (Arretine ware), amphorae, beads and glass.</li><li>Other Sangam ports: Puhar (Kaveripattinam), Korkai, Musiri (Muziris), Thondi.</li><li>Pattinappalai describes the busy port of Puhar.</li></ul></div>"
+     "explanation": "Arikamedu is near <mark class=\"key\">Puducherry</mark>; Wheeler excavated it in 1945.<div class=\"pts\"><b>📚 Also know</b><ul><li>Finds: Roman pottery (Arretine ware), amphorae, beads and glass.</li><li>Other Sangam ports: Puhar (Kaveripattinam), Korkai, Musiri (Muziris), Thondi.</li><li>Pattinappalai describes the busy port of Puhar.</li></ul></div>",
+     "ta": {
+      "text": "மார்டிமர் வீலரால் அகழ்வாய்வு செய்யப்பட்ட இந்திய–ரோமானிய வணிகத் துறைமுகமான அரிக்கமேடு எதன் அருகே உள்ளது?",
+      "options": [
+       "நாகப்பட்டினம்",
+       "புதுச்சேரி",
+       "கன்னியாகுமரி",
+       "தூத்துக்குடி"
+      ],
+      "explanation": "அரிக்கமேடு <mark class=\"key\">புதுச்சேரி</mark> அருகே உள்ளது; வீலர் அதை 1945-இல் அகழ்வாய்வு செய்தார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கண்டெடுப்புகள்: ரோமானிய மட்பாண்டங்கள் (அரிட்டைன்), மதுக் குடுவைகள், மணிகள், கண்ணாடி.</li><li>பிற சங்ககாலத் துறைமுகங்கள்: புகார் (காவிரிப்பூம்பட்டினம்), கொற்கை, முசிறி, தொண்டி.</li><li>பட்டினப்பாலை புகாரின் பரபரப்பான துறைமுகத்தை விவரிக்கிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -861,7 +1481,17 @@
       "Karikala"
      ],
      "answer": 0,
-     "explanation": "<mark class=\"key\">Vijayalaya</mark> founded the Imperial Chola line by capturing Thanjavur (about 850 CE).<div class=\"pts\"><b>📚 Also know</b><ul><li>Rajaraja I (985–1014) built the Brihadeeswara temple, completed in 1010 CE.</li><li>Rajendra I took the title 'Gangaikonda Chola', built Gangaikondacholapuram and sent a naval expedition to Srivijaya.</li><li>Karikala belongs to the Sangam Cholas (Kallanai).</li></ul></div>"
+     "explanation": "<mark class=\"key\">Vijayalaya</mark> founded the Imperial Chola line by capturing Thanjavur (about 850 CE).<div class=\"pts\"><b>📚 Also know</b><ul><li>Rajaraja I (985–1014) built the Brihadeeswara temple, completed in 1010 CE.</li><li>Rajendra I took the title 'Gangaikonda Chola', built Gangaikondacholapuram and sent a naval expedition to Srivijaya.</li><li>Karikala belongs to the Sangam Cholas (Kallanai).</li></ul></div>",
+     "ta": {
+      "text": "கி.பி. 850 வாக்கில் தஞ்சாவூரைக் கைப்பற்றிய பிற்காலச் (பேரரசுச்) சோழ வம்சத்தின் நிறுவனர்",
+      "options": [
+       "விஜயாலய சோழன்",
+       "முதலாம் ராஜராஜன்",
+       "முதலாம் ஆதித்யன்",
+       "கரிகாலன்"
+      ],
+      "explanation": "தஞ்சாவூரைக் கைப்பற்றி (கி.பி. 850 வாக்கில்) <mark class=\"key\">விஜயாலயன்</mark> பேரரசுச் சோழ மரபை நிறுவினான்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதலாம் ராஜராஜன் (985–1014) பிரகதீஸ்வரர் கோயிலைக் கட்டினான்; அது கி.பி. 1010-இல் நிறைவடைந்தது.</li><li>முதலாம் ராஜேந்திரன் 'கங்கைகொண்ட சோழன்' பட்டம் சூடி, கங்கைகொண்டசோழபுரத்தைக் கட்டி, ஸ்ரீவிஜயத்துக்குக் கடற்படையை அனுப்பினான்.</li><li>கரிகாலன் சங்ககாலச் சோழர்களைச் சேர்ந்தவன் (கல்லணை).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -874,7 +1504,17 @@
       "Serfoji II"
      ],
      "answer": 3,
-     "explanation": "<mark class=\"key\">Serfoji II</mark> (1798–1832) enriched the Saraswathi Mahal Library, one of the oldest libraries in Asia.<div class=\"pts\"><b>📚 Also know</b><ul><li>It was started by the Thanjavur Nayaks and expanded by the Marathas.</li><li>Ekoji (Venkoji), half-brother of Shivaji, founded Maratha rule at Thanjavur (1676).</li><li>Serfoji II set up one of the first printing presses in Tamil Nadu using Devanagari.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Serfoji II</mark> (1798–1832) enriched the Saraswathi Mahal Library, one of the oldest libraries in Asia.<div class=\"pts\"><b>📚 Also know</b><ul><li>It was started by the Thanjavur Nayaks and expanded by the Marathas.</li><li>Ekoji (Venkoji), half-brother of Shivaji, founded Maratha rule at Thanjavur (1676).</li><li>Serfoji II set up one of the first printing presses in Tamil Nadu using Devanagari.</li></ul></div>",
+     "ta": {
+      "text": "தஞ்சாவூரின் புகழ்பெற்ற சரஸ்வதி மகால் நூலகத்தை மேம்படுத்திய மராட்டிய மன்னர்",
+      "options": [
+       "ஏகோஜி (வெங்கோஜி)",
+       "ஷாஹாஜி",
+       "பிரதாப் சிங்",
+       "இரண்டாம் சரபோஜி"
+      ],
+      "explanation": "<mark class=\"key\">இரண்டாம் சரபோஜி</mark> (1798–1832) ஆசியாவின் மிகப் பழமையான நூலகங்களில் ஒன்றான சரஸ்வதி மகால் நூலகத்தை வளப்படுத்தினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இது தஞ்சாவூர் நாயக்கர்களால் தொடங்கப்பட்டு மராட்டியர்களால் விரிவுபடுத்தப்பட்டது.</li><li>சிவாஜியின் ஒன்றுவிட்ட சகோதரர் ஏகோஜி (வெங்கோஜி) தஞ்சாவூரில் மராட்டிய ஆட்சியை நிறுவினார் (1676).</li><li>இரண்டாம் சரபோஜி தேவநாகரியைப் பயன்படுத்தித் தமிழ்நாட்டின் முதல் அச்சகங்களில் ஒன்றை அமைத்தார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -887,7 +1527,17 @@
       "Kodi Kaatha Kumaran"
      ],
      "answer": 3,
-     "explanation": "Tiruppur Kumaran is <mark class=\"key\">Kodi Kaatha Kumaran</mark> (Kumaran who protected the flag); he died after a police lathi charge on 11 January 1932 during the Civil Disobedience Movement.<div class=\"pts\"><b>📚 Also know</b><ul><li>Kappalottiya Thamizhan — V.O. Chidambaram Pillai.</li><li>Thamizh Thendral — Thiru. Vi. Kalyanasundaram.</li><li>Subramania Siva worked with VOC in the Tirunelveli uprising (1908).</li></ul></div>"
+     "explanation": "Tiruppur Kumaran is <mark class=\"key\">Kodi Kaatha Kumaran</mark> (Kumaran who protected the flag); he died after a police lathi charge on 11 January 1932 during the Civil Disobedience Movement.<div class=\"pts\"><b>📚 Also know</b><ul><li>Kappalottiya Thamizhan — V.O. Chidambaram Pillai.</li><li>Thamizh Thendral — Thiru. Vi. Kalyanasundaram.</li><li>Subramania Siva worked with VOC in the Tirunelveli uprising (1908).</li></ul></div>",
+     "ta": {
+      "text": "1932-இல் தேசியக் கொடியைப் பிடித்தபடியே உயிர்நீத்த திருப்பூர் குமரன் எவ்வாறு நினைவுகூரப்படுகிறார்?",
+      "options": [
+       "சிவகங்கைச் சிங்கம்",
+       "கப்பலோட்டிய தமிழன்",
+       "தமிழ்த் தென்றல்",
+       "கொடி காத்த குமரன்"
+      ],
+      "explanation": "திருப்பூர் குமரன் <mark class=\"key\">கொடி காத்த குமரன்</mark>; சட்டமறுப்பு இயக்கத்தின்போது 11 ஜனவரி 1932 அன்று காவல்துறை தடியடிக்குப் பின் உயிர்நீத்தார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கப்பலோட்டிய தமிழன் — வ.உ. சிதம்பரம் பிள்ளை.</li><li>தமிழ்த் தென்றல் — திரு.வி. கல்யாணசுந்தரனார்.</li><li>சுப்பிரமணிய சிவா திருநெல்வேலி எழுச்சியில் (1908) வ.உ.சி.யுடன் பணியாற்றினார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -900,7 +1550,17 @@
       "The age of temples"
      ],
      "answer": 2,
-     "explanation": "The Kalabhra period (about 3rd–6th century CE) is called <mark class=\"key\">the dark age</mark> because few records survive.<div class=\"pts\"><b>📚 Also know</b><ul><li>Jainism and Buddhism flourished; many of the Pathinenkilkanakku works belong to this period.</li><li>The Pallavas (Simhavishnu) and the Pandyas (Kadungon) ended Kalabhra rule.</li><li>The Velvikudi copper plates mention the Kalabhra rule.</li></ul></div>"
+     "explanation": "The Kalabhra period (about 3rd–6th century CE) is called <mark class=\"key\">the dark age</mark> because few records survive.<div class=\"pts\"><b>📚 Also know</b><ul><li>Jainism and Buddhism flourished; many of the Pathinenkilkanakku works belong to this period.</li><li>The Pallavas (Simhavishnu) and the Pandyas (Kadungon) ended Kalabhra rule.</li><li>The Velvikudi copper plates mention the Kalabhra rule.</li></ul></div>",
+     "ta": {
+      "text": "சங்ககாலத்துக்குப் பின் களப்பிரர் தமிழகத்தை ஆண்ட காலம் பொதுவாக எவ்வாறு அழைக்கப்படுகிறது?",
+      "options": [
+       "நாயக்கர் காலம்",
+       "பொற்காலம்",
+       "இருண்ட காலம்",
+       "கோயில்களின் காலம்"
+      ],
+      "explanation": "மிகக் குறைந்த பதிவுகளே கிடைப்பதால் களப்பிரர் காலம் (சுமார் கி.பி. 3–6-ஆம் நூற்றாண்டு) <mark class=\"key\">இருண்ட காலம்</mark> என அழைக்கப்படுகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சமணமும் பௌத்தமும் செழித்தன; பதினெண்கீழ்க்கணக்கு நூல்களில் பல இக்காலத்தவை.</li><li>பல்லவர்களும் (சிம்மவிஷ்ணு) பாண்டியர்களும் (கடுங்கோன்) களப்பிரர் ஆட்சியை முடித்தனர்.</li><li>வேள்விக்குடிச் செப்பேடுகள் களப்பிரர் ஆட்சியைக் குறிப்பிடுகின்றன.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -913,7 +1573,17 @@
       "Thayumanavar"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">Arunagirinathar</mark> (15th century, Thiruvannamalai) composed Thiruppugazh.<div class=\"pts\"><b>📚 Also know</b><ul><li>Kumaraguruparar wrote 'Meenakshi Ammai Pillai Tamil' and 'Neethi Neri Vilakkam'.</li><li>Thayumanavar is known for mystic songs; Pattinathar for songs of renunciation.</li><li>Kandhar Anubhuthi and Kandhar Alangaram are also by Arunagirinathar.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Arunagirinathar</mark> (15th century, Thiruvannamalai) composed Thiruppugazh.<div class=\"pts\"><b>📚 Also know</b><ul><li>Kumaraguruparar wrote 'Meenakshi Ammai Pillai Tamil' and 'Neethi Neri Vilakkam'.</li><li>Thayumanavar is known for mystic songs; Pattinathar for songs of renunciation.</li><li>Kandhar Anubhuthi and Kandhar Alangaram are also by Arunagirinathar.</li></ul></div>",
+     "ta": {
+      "text": "முருகப்பெருமான் மீதான தாளச் செறிவுள்ள 'திருப்புகழ்' பாடல்களை இயற்றியவர்",
+      "options": [
+       "குமரகுருபரர்",
+       "அருணகிரிநாதர்",
+       "பட்டினத்தார்",
+       "தாயுமானவர்"
+      ],
+      "explanation": "<mark class=\"key\">அருணகிரிநாதர்</mark> (15-ஆம் நூற்றாண்டு, திருவண்ணாமலை) திருப்புகழை இயற்றினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>குமரகுருபரர் 'மீனாட்சியம்மை பிள்ளைத்தமிழ்', 'நீதிநெறி விளக்கம்' ஆகியவற்றை எழுதினார்.</li><li>தாயுமானவர் ஞானப் பாடல்களுக்கும், பட்டினத்தார் துறவுப் பாடல்களுக்கும் புகழ்பெற்றவர்கள்.</li><li>கந்தர் அனுபூதி, கந்தர் அலங்காரம் ஆகியவையும் அருணகிரிநாதரின் படைப்புகள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -926,7 +1596,17 @@
       "1911"
      ],
      "answer": 0,
-     "explanation": "VOC registered the Swadeshi Steam Navigation Company in <mark class=\"key\">1906</mark> at Thoothukudi; its ships were 'S.S. Gallia' and 'S.S. Lawoe'.<div class=\"pts\"><b>📚 Also know</b><ul><li>He led the Coral Mill strike (1908) at Thoothukudi.</li><li>He was sentenced to two life terms and made to pull the oil press (chekku) in Coimbatore jail — 'Chekkizhuththa Chemmal'.</li><li>He translated parts of Tholkappiyam and wrote 'Meyyaram'.</li></ul></div>"
+     "explanation": "VOC registered the Swadeshi Steam Navigation Company in <mark class=\"key\">1906</mark> at Thoothukudi; its ships were 'S.S. Gallia' and 'S.S. Lawoe'.<div class=\"pts\"><b>📚 Also know</b><ul><li>He led the Coral Mill strike (1908) at Thoothukudi.</li><li>He was sentenced to two life terms and made to pull the oil press (chekku) in Coimbatore jail — 'Chekkizhuththa Chemmal'.</li><li>He translated parts of Tholkappiyam and wrote 'Meyyaram'.</li></ul></div>",
+     "ta": {
+      "text": "வ.உ. சிதம்பரம் பிள்ளை சுதேசி நீராவிக் கப்பல் நிறுவனத்தைத் தொடங்கிய ஆண்டு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "வ.உ.சி. <mark class=\"key\">1906</mark>-இல் தூத்துக்குடியில் சுதேசி நீராவிக் கப்பல் நிறுவனத்தைப் பதிவு செய்தார்; அதன் கப்பல்கள் 'எஸ்.எஸ். காலியா', 'எஸ்.எஸ். லாவோ'.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவர் தூத்துக்குடி கோரல் மில் வேலைநிறுத்தத்துக்கு (1908) தலைமை தாங்கினார்.</li><li>அவருக்கு இரண்டு ஆயுள் தண்டனைகள் விதிக்கப்பட்டு, கோயம்புத்தூர் சிறையில் செக்கிழுக்க வைக்கப்பட்டார் — 'செக்கிழுத்த செம்மல்'.</li><li>அவர் தொல்காப்பியத்தின் பகுதிகளுக்கு உரை எழுதி, 'மெய்யறம்' நூலை எழுதினார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -939,7 +1619,17 @@
       "Temple entry for women"
      ],
      "answer": 0,
-     "explanation": "It demanded <mark class=\"key\">the right of the oppressed castes to walk on the streets around the Vaikom temple</mark> (Travancore).<div class=\"pts\"><b>📚 Also know</b><ul><li>Periyar was jailed twice; his wife Nagammai also took part.</li><li>Thiru. Vi. Ka gave him the title 'Vaikom Veerar'.</li><li>The movement ended with partial success in 1925.</li></ul></div>"
+     "explanation": "It demanded <mark class=\"key\">the right of the oppressed castes to walk on the streets around the Vaikom temple</mark> (Travancore).<div class=\"pts\"><b>📚 Also know</b><ul><li>Periyar was jailed twice; his wife Nagammai also took part.</li><li>Thiru. Vi. Ka gave him the title 'Vaikom Veerar'.</li><li>The movement ended with partial success in 1925.</li></ul></div>",
+     "ta": {
+      "text": "பெரியார் பங்கேற்று 'வைக்கம் வீரர்' என அழைக்கப்பட்ட வைக்கம் சத்தியாகிரகம் (1924) எதற்காக நடந்தது?",
+      "options": [
+       "வைக்கம் கோயிலைச் சுற்றியுள்ள தெருக்களில் ஒடுக்கப்பட்ட சாதியினர் நடக்கும் உரிமைக்காக",
+       "தேவதாசி முறை ஒழிப்புக்காக",
+       "அரசுப் பணிகளில் இடஒதுக்கீட்டுக்காக",
+       "பெண்களின் கோயில் நுழைவுக்காக"
+      ],
+      "explanation": "அது <mark class=\"key\">வைக்கம் கோயிலைச் சுற்றியுள்ள தெருக்களில் ஒடுக்கப்பட்ட சாதியினர் நடக்கும் உரிமையைக்</mark> கோரியது (திருவிதாங்கூர்).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பெரியார் இருமுறை சிறை சென்றார்; அவரது மனைவி நாகம்மையும் பங்கேற்றார்.</li><li>திரு.வி.க. அவருக்கு 'வைக்கம் வீரர்' பட்டம் வழங்கினார்.</li><li>இயக்கம் 1925-இல் பகுதி வெற்றியுடன் முடிந்தது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -952,7 +1642,17 @@
       "Perarignar Anna"
      ],
      "answer": 3,
-     "explanation": "Annadurai is <mark class=\"key\">Perarignar Anna</mark> (great scholar).<div class=\"pts\"><b>📚 Also know</b><ul><li>Kalaignar — M. Karunanidhi; Puratchi Thalaivar — M.G. Ramachandran; Perunthalaivar — K. Kamaraj.</li><li>Anna's journals: 'Dravida Nadu', 'Kanchi', 'Home Land'.</li><li>He became Chief Minister in 1967 and died on 3 February 1969.</li><li>His famous slogan: 'Kadamai, Kanniyam, Kattuppaadu' (duty, dignity, discipline).</li></ul></div>"
+     "explanation": "Annadurai is <mark class=\"key\">Perarignar Anna</mark> (great scholar).<div class=\"pts\"><b>📚 Also know</b><ul><li>Kalaignar — M. Karunanidhi; Puratchi Thalaivar — M.G. Ramachandran; Perunthalaivar — K. Kamaraj.</li><li>Anna's journals: 'Dravida Nadu', 'Kanchi', 'Home Land'.</li><li>He became Chief Minister in 1967 and died on 3 February 1969.</li><li>His famous slogan: 'Kadamai, Kanniyam, Kattuppaadu' (duty, dignity, discipline).</li></ul></div>",
+     "ta": {
+      "text": "சி.என். அண்ணாதுரை மக்களால் எவ்வாறு அழைக்கப்படுகிறார்?",
+      "options": [
+       "பெருந்தலைவர்",
+       "கலைஞர்",
+       "புரட்சித் தலைவர்",
+       "பேரறிஞர் அண்ணா"
+      ],
+      "explanation": "அண்ணாதுரை <mark class=\"key\">பேரறிஞர் அண்ணா</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கலைஞர் — மு. கருணாநிதி; புரட்சித் தலைவர் — எம்.ஜி. ராமச்சந்திரன்; பெருந்தலைவர் — கே. காமராஜர்.</li><li>அண்ணாவின் இதழ்கள்: 'திராவிட நாடு', 'காஞ்சி', 'ஹோம் லேண்ட்'.</li><li>அவர் 1967-இல் முதலமைச்சராகி, 3 பிப்ரவரி 1969 அன்று மறைந்தார்.</li><li>அவரது புகழ்பெற்ற முழக்கம்: 'கடமை, கண்ணியம், கட்டுப்பாடு'.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -965,7 +1665,17 @@
       "Untouchability in schools"
      ],
      "answer": 2,
-     "explanation": "Moovalur Ramamirtham Ammaiyar fought against <mark class=\"key\">the Devadasi system</mark> and worked closely with the Self-Respect Movement.<div class=\"pts\"><b>📚 Also know</b><ul><li>Her novel 'Dasigal Mosavalai' exposed the system.</li><li>The Madras Devadasi (Prevention of Dedication) Act was passed in 1947.</li><li>Dr. Muthulakshmi Reddy raised the demand to end the system in the Madras Legislative Council in the late 1920s.</li></ul></div>"
+     "explanation": "Moovalur Ramamirtham Ammaiyar fought against <mark class=\"key\">the Devadasi system</mark> and worked closely with the Self-Respect Movement.<div class=\"pts\"><b>📚 Also know</b><ul><li>Her novel 'Dasigal Mosavalai' exposed the system.</li><li>The Madras Devadasi (Prevention of Dedication) Act was passed in 1947.</li><li>Dr. Muthulakshmi Reddy raised the demand to end the system in the Madras Legislative Council in the late 1920s.</li></ul></div>",
+     "ta": {
+      "text": "மூவலூர் ராமாமிர்தம் அம்மையார் எதற்கு எதிரான போராட்டத்துக்காக நினைவுகூரப்படுகிறார்?",
+      "options": [
+       "குழந்தைத் தொழிலாளர் முறை",
+       "மதுக்கடைகள்",
+       "தேவதாசி முறை",
+       "பள்ளிகளில் தீண்டாமை"
+      ],
+      "explanation": "மூவலூர் ராமாமிர்தம் அம்மையார் <mark class=\"key\">தேவதாசி முறைக்கு</mark> எதிராகப் போராடி, சுயமரியாதை இயக்கத்துடன் நெருக்கமாகப் பணியாற்றினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவரது 'தாசிகள் மோசவலை' நாவல் இம்முறையை அம்பலப்படுத்தியது.</li><li>சென்னை தேவதாசி (அர்ப்பணிப்புத் தடுப்பு) சட்டம் 1947-இல் நிறைவேற்றப்பட்டது.</li><li>1920-களின் இறுதியில் சென்னைச் சட்டமன்ற மேலவையில் இம்முறையை ஒழிக்கும் கோரிக்கையை டாக்டர் முத்துலட்சுமி ரெட்டி எழுப்பினார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -978,7 +1688,17 @@
       "Tamil Nadu Toilers' Party"
      ],
      "answer": 1,
-     "explanation": "Rajaji founded the <mark class=\"key\">Swatantra Party</mark> in 1959, favouring free enterprise.<div class=\"pts\"><b>📚 Also know</b><ul><li>He was the last Governor-General of India and the first Indian to hold that post.</li><li>He was Premier of Madras (1937–39) and Chief Minister (1952–54); he introduced prohibition in Salem (1937).</li><li>He received the first Bharat Ratna in 1954 (with S. Radhakrishnan and C.V. Raman).</li></ul></div>"
+     "explanation": "Rajaji founded the <mark class=\"key\">Swatantra Party</mark> in 1959, favouring free enterprise.<div class=\"pts\"><b>📚 Also know</b><ul><li>He was the last Governor-General of India and the first Indian to hold that post.</li><li>He was Premier of Madras (1937–39) and Chief Minister (1952–54); he introduced prohibition in Salem (1937).</li><li>He received the first Bharat Ratna in 1954 (with S. Radhakrishnan and C.V. Raman).</li></ul></div>",
+     "ta": {
+      "text": "'உரிமம்-அனுமதி ஆட்சியை' எதிர்க்க ராஜாஜி 1959-இல் தொடங்கிய கட்சி எது?",
+      "options": [
+       "பிரஜா சோசலிசக் கட்சி",
+       "சுதந்திரா கட்சி",
+       "பாரதிய ஜன சங்கம்",
+       "தமிழ்நாடு உழைப்பாளர் கட்சி"
+      ],
+      "explanation": "தனியார் தொழில் சுதந்திரத்தை ஆதரித்து ராஜாஜி 1959-இல் <mark class=\"key\">சுதந்திரா கட்சியை</mark> நிறுவினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவர் இந்தியாவின் கடைசி கவர்னர் ஜெனரல்; அப்பதவி வகித்த முதல் இந்தியர்.</li><li>அவர் சென்னை மாகாணப் பிரதமர் (1937–39), முதலமைச்சர் (1952–54); சேலத்தில் மதுவிலக்கை அறிமுகப்படுத்தினார் (1937).</li><li>அவர் 1954-இல் முதல் பாரத ரத்னா பெற்றார் (எஸ். ராதாகிருஷ்ணன், சி.வி. ராமனுடன்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -991,7 +1711,17 @@
       "Madurai"
      ],
      "answer": 1,
-     "explanation": "All three were born at <mark class=\"key\">Thiruvarur</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Tyagaraja Aradhana is held every year at Thiruvaiyaru, where Tyagaraja lived.</li><li>The 'Tamil Isai Moovar' (Tamil music trinity) are Muthu Thandavar, Arunachala Kavirayar and Marimuthu Pillai.</li><li>Abraham Pandithar wrote 'Karunamirtha Sagaram' on Tamil music.</li></ul></div>"
+     "explanation": "All three were born at <mark class=\"key\">Thiruvarur</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Tyagaraja Aradhana is held every year at Thiruvaiyaru, where Tyagaraja lived.</li><li>The 'Tamil Isai Moovar' (Tamil music trinity) are Muthu Thandavar, Arunachala Kavirayar and Marimuthu Pillai.</li><li>Abraham Pandithar wrote 'Karunamirtha Sagaram' on Tamil music.</li></ul></div>",
+     "ta": {
+      "text": "'கர்நாடக இசை மும்மூர்த்திகள்' — தியாகராஜர், முத்துசுவாமி தீட்சிதர், சியாமா சாஸ்திரி — மூவரும் பிறந்த ஊர்",
+      "options": [
+       "காஞ்சிபுரம்",
+       "திருவாரூர்",
+       "திருவையாறு",
+       "மதுரை"
+      ],
+      "explanation": "மூவரும் <mark class=\"key\">திருவாரூரில்</mark> பிறந்தனர்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தியாகராஜர் வாழ்ந்த திருவையாற்றில் ஆண்டுதோறும் தியாகராஜ ஆராதனை நடைபெறுகிறது.</li><li>'தமிழிசை மூவர்': முத்துத்தாண்டவர், அருணாசலக் கவிராயர், மாரிமுத்தாப் பிள்ளை.</li><li>ஆபிரகாம் பண்டிதர் தமிழிசை பற்றிக் 'கருணாமிர்த சாகரம்' எழுதினார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -1004,7 +1734,17 @@
       "The Justice Party"
      ],
      "answer": 0,
-     "explanation": "They show <mark class=\"key\">early political awakening</mark> in the 19th century.<div class=\"pts\"><b>📚 Also know</b><ul><li>Madras Native Association — 1852 (Gazulu Lakshminarasu Chetty).</li><li>'The Hindu' — 1878 (G. Subramania Iyer, M. Veeraraghavachariar and others).</li><li>Madras Mahajana Sabha — 1884.</li><li>These groups demanded more Indians in administration and lower taxes.</li></ul></div>"
+     "explanation": "They show <mark class=\"key\">early political awakening</mark> in the 19th century.<div class=\"pts\"><b>📚 Also know</b><ul><li>Madras Native Association — 1852 (Gazulu Lakshminarasu Chetty).</li><li>'The Hindu' — 1878 (G. Subramania Iyer, M. Veeraraghavachariar and others).</li><li>Madras Mahajana Sabha — 1884.</li><li>These groups demanded more Indians in administration and lower taxes.</li></ul></div>",
+     "ta": {
+      "text": "சென்னை சுதேசிச் சங்கம், சென்னை மகாஜன சபை, 'தி இந்து' நாளிதழ் ஆகியவை எதன் வளர்ச்சியைக் காட்டுகின்றன?",
+      "options": [
+       "சென்னை மாகாணத்தில் தொடக்ககால அரசியல் விழிப்புணர்வு",
+       "சுயமரியாதை இயக்கம்",
+       "பொதுவுடைமை இயக்கம்",
+       "நீதிக்கட்சி"
+      ],
+      "explanation": "அவை 19-ஆம் நூற்றாண்டின் <mark class=\"key\">தொடக்ககால அரசியல் விழிப்புணர்வைக்</mark> காட்டுகின்றன.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சென்னை சுதேசிச் சங்கம் — 1852 (கஜுலு லட்சுமிநரசு செட்டி).</li><li>'தி இந்து' — 1878 (ஜி. சுப்பிரமணிய ஐயர், எம். வீரராகவாச்சாரியார் முதலானோர்).</li><li>சென்னை மகாஜன சபை — 1884.</li><li>இவ்வமைப்புகள் நிர்வாகத்தில் அதிக இந்தியர்களையும் குறைந்த வரிகளையும் கோரின.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -1017,7 +1757,17 @@
       "Marshal A. Nesamony"
      ],
      "answer": 3,
-     "explanation": "<mark class=\"key\">Marshal A. Nesamony</mark> led the Travancore Tamil Nadu Congress movement to join the Tamil-speaking areas of Travancore with Tamil Nadu.<div class=\"pts\"><b>📚 Also know</b><ul><li>Kanyakumari (Agastheeswaram, Thovalai, Kalkulam, Vilavancode taluks) and Shenkottai joined Madras State on 1 November 1956 under the States Reorganisation Act.</li><li>1 November is now celebrated as 'Tamil Nadu Day' (from 2019; in 2021 it was moved to 18 July, the day the Assembly resolved in 1967 to adopt the name 'Tamil Nadu').</li><li>Ma. Po. Sivagnanam ('Silambu Selvar') fought to keep Tiruttani in Tamil Nadu.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Marshal A. Nesamony</mark> led the Travancore Tamil Nadu Congress movement to join the Tamil-speaking areas of Travancore with Tamil Nadu.<div class=\"pts\"><b>📚 Also know</b><ul><li>Kanyakumari (Agastheeswaram, Thovalai, Kalkulam, Vilavancode taluks) and Shenkottai joined Madras State on 1 November 1956 under the States Reorganisation Act.</li><li>1 November is now celebrated as 'Tamil Nadu Day' (from 2019; in 2021 it was moved to 18 July, the day the Assembly resolved in 1967 to adopt the name 'Tamil Nadu').</li><li>Ma. Po. Sivagnanam ('Silambu Selvar') fought to keep Tiruttani in Tamil Nadu.</li></ul></div>",
+     "ta": {
+      "text": "கன்னியாகுமரி மாவட்டம் 1 நவம்பர் 1956 அன்று தமிழ்நாட்டுடன் (அப்போது சென்னை மாநிலம்) இணைந்தது முதன்மையாக யாருடைய தலைமையிலான போராட்டத்தால்?",
+      "options": [
+       "ம.பொ. சிவஞானம்",
+       "சி.என். அண்ணாதுரை",
+       "கே. காமராஜர்",
+       "மார்ஷல் ஏ. நேசமணி"
+      ],
+      "explanation": "திருவிதாங்கூரின் தமிழ் பேசும் பகுதிகளைத் தமிழ்நாட்டுடன் இணைக்கும் திருவிதாங்கூர் தமிழ்நாடு காங்கிரஸ் இயக்கத்துக்கு <mark class=\"key\">மார்ஷல் ஏ. நேசமணி</mark> தலைமை தாங்கினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மாநில மறுசீரமைப்புச் சட்டத்தின் கீழ் கன்னியாகுமரி (அகஸ்தீஸ்வரம், தோவாளை, கல்குளம், விளவங்கோடு வட்டங்கள்), செங்கோட்டை ஆகியவை 1 நவம்பர் 1956 அன்று சென்னை மாநிலத்துடன் இணைந்தன.</li><li>நவம்பர் 1 'தமிழ்நாடு நாள்' எனக் கொண்டாடப்பட்டது (2019 முதல்); 2021-இல் அது ஜூலை 18-க்கு மாற்றப்பட்டது — 'தமிழ்நாடு' என்ற பெயரை ஏற்கச் சட்டமன்றம் 1967-இல் தீர்மானித்த நாள்.</li><li>ம.பொ. சிவஞானம் ('சிலம்புச் செல்வர்') திருத்தணியைத் தமிழ்நாட்டில் தக்கவைக்கப் போராடினார்.</li></ul></div>"
+     }
     }
    ]
   },
@@ -1035,7 +1785,17 @@
       "94"
      ],
      "answer": 1,
-     "explanation": "a² − b² = (a + b)(a − b) → answer = a + b = <mark class=\"key\">200</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>a³ − b³ = (a − b)(a² + ab + b²) · a³ + b³ = (a + b)(a² − ab + b²).</li><li>BODMAS: Brackets, Orders, Division, Multiplication, Addition, Subtraction.</li></ul></div>"
+     "explanation": "a² − b² = (a + b)(a − b) → answer = a + b = <mark class=\"key\">200</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>a³ − b³ = (a − b)(a² + ab + b²) · a³ + b³ = (a + b)(a² − ab + b²).</li><li>BODMAS: Brackets, Orders, Division, Multiplication, Addition, Subtraction.</li></ul></div>",
+     "ta": {
+      "text": "சுருக்குக: (123 × 123 − 77 × 77) ÷ (123 − 77)",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "a² − b² = (a + b)(a − b) → விடை = a + b = <mark class=\"key\">200</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>a³ − b³ = (a − b)(a² + ab + b²) · a³ + b³ = (a + b)(a² − ab + b²).</li><li>BODMAS: அடைப்புக்குறி, அடுக்கு, வகுத்தல், பெருக்கல், கூட்டல், கழித்தல்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -1048,7 +1808,17 @@
       "8,000"
      ],
      "answer": 0,
-     "explanation": "Winner 70%, loser 30% → margin = 40% of total = 2,400 → total = 2,400 × 100 ÷ 40 = <mark class=\"key\">6,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li></ul></div>"
+     "explanation": "Winner 70%, loser 30% → margin = 40% of total = 2,400 → total = 2,400 × 100 ÷ 40 = <mark class=\"key\">6,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li></ul></div>",
+     "ta": {
+      "text": "இரு வேட்பாளர்களுக்கு இடையேயான தேர்தலில், ஒருவர் செல்லத்தக்க வாக்குகளில் 30% பெற்று 2,400 வாக்குகளில் தோற்றார். மொத்தச் செல்லத்தக்க வாக்குகளைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "வென்றவர் 70%, தோற்றவர் 30% → வித்தியாசம் = மொத்தத்தின் 40% = 2,400 → மொத்தம் = 2,400 × 100 ÷ 40 = <mark class=\"key\">6,000</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இலாப%, நட்ட% எப்போதும் அடக்கவிலையின் மீது; தள்ளுபடி எப்போதும் குறித்த விலையின் மீது.</li><li>அடுத்தடுத்த a%, b% மாற்றங்கள் → நிகர மாற்றம் = a + b + ab/100 (குறைவுக்கு − பயன்படுத்துக).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -1061,7 +1831,17 @@
       "20% profit"
      ],
      "answer": 0,
-     "explanation": "Profit = ₹90 on cost ₹600 → 90/600 × 100 = <mark class=\"key\">15% profit</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li></ul></div>"
+     "explanation": "Profit = ₹90 on cost ₹600 → 90/600 × 100 = <mark class=\"key\">15% profit</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li></ul></div>",
+     "ta": {
+      "text": "₹600-க்கு வாங்கிய ஒரு பொருள் ₹690-க்கு விற்கப்படுகிறது. இலாப சதவீதத்தைக் காண்க.",
+      "options": [
+       "15% இலாபம்",
+       "13 1/23% இலாபம்",
+       "15% நட்டம்",
+       "20% இலாபம்"
+      ],
+      "explanation": "அடக்கவிலை ₹600-இல் இலாபம் ₹90 → 90/600 × 100 = <mark class=\"key\">15% இலாபம்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>விலை r% உயர்ந்தால் → செலவு மாறாமல் இருக்கப் பயன்பாட்டை r/(100 + r) × 100% குறைக்கவும்.</li><li>இலாப%, நட்ட% எப்போதும் அடக்கவிலையின் மீது; தள்ளுபடி எப்போதும் குறித்த விலையின் மீது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -1074,7 +1854,17 @@
       "9"
      ],
      "answer": 3,
-     "explanation": "Use differences: 282 − 201 = 81 and 516 − 282 = 234 → HCF(81, 234) = <mark class=\"key\">9</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li><li>'Greatest number that divides…' → HCF · 'least number divisible by…' → LCM.</li></ul></div>"
+     "explanation": "Use differences: 282 − 201 = 81 and 516 − 282 = 234 → HCF(81, 234) = <mark class=\"key\">9</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li><li>'Greatest number that divides…' → HCF · 'least number divisible by…' → LCM.</li></ul></div>",
+     "ta": {
+      "text": "201, 282, 516 ஆகியவற்றை வகுக்கும்போது ஒவ்வொரு முறையும் ஒரே மீதி தரும் மிகப்பெரிய எண்ணைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "வித்தியாசங்களைப் பயன்படுத்துக: 282 − 201 = 81, 516 − 282 = 234 → மீ.பொ.கா.(81, 234) = <mark class=\"key\">9</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பின்னங்களின் மீ.பொ.கா. = தொகுதிகளின் மீ.பொ.கா. ÷ பகுதிகளின் மீ.சி.ம.; பின்னங்களின் மீ.சி.ம. = தொகுதிகளின் மீ.சி.ம. ÷ பகுதிகளின் மீ.பொ.கா.</li><li>'வகுக்கும் மிகப்பெரிய எண்…' → மீ.பொ.கா. · 'வகுபடும் மிகச்சிறிய எண்…' → மீ.சி.ம.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -1087,7 +1877,17 @@
       "40"
      ],
      "answer": 2,
-     "explanation": "Largest tile side = HCF = 500 cm → tiles = (2000 × 2500) ÷ (500 × 500) = 4 × 5 = <mark class=\"key\">20</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Greatest number that divides…' → HCF · 'least number divisible by…' → LCM.</li><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li></ul></div>"
+     "explanation": "Largest tile side = HCF = 500 cm → tiles = (2000 × 2500) ÷ (500 × 500) = 4 × 5 = <mark class=\"key\">20</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Greatest number that divides…' → HCF · 'least number divisible by…' → LCM.</li><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li></ul></div>",
+     "ta": {
+      "text": "2,000 செ.மீ. × 2,500 செ.மீ. அளவுள்ள தரையில் பதிக்கத் தேவையான சம அளவுச் சதுர ஓடுகளின் குறைந்தபட்ச எண்ணிக்கை என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மிகப்பெரிய ஓட்டின் பக்கம் = மீ.பொ.கா. = 500 செ.மீ. → ஓடுகள் = (2000 × 2500) ÷ (500 × 500) = 4 × 5 = <mark class=\"key\">20</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>'வகுக்கும் மிகப்பெரிய எண்…' → மீ.பொ.கா. · 'வகுபடும் மிகச்சிறிய எண்…' → மீ.சி.ம.</li><li>இரு எண்களின் பெருக்கற்பலன் = மீ.பொ.கா. × மீ.சி.ம. (இரண்டு எண்களுக்கு மட்டும்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -1100,7 +1900,17 @@
       "216"
      ],
      "answer": 1,
-     "explanation": "Mean proportional = √(48 × 243) = √11664 = <mark class=\"key\">108</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li><li>If a : b = c : d, then ad = bc (product of extremes = product of means).</li></ul></div>"
+     "explanation": "Mean proportional = √(48 × 243) = √11664 = <mark class=\"key\">108</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li><li>If a : b = c : d, then ad = bc (product of extremes = product of means).</li></ul></div>",
+     "ta": {
+      "text": "48, 243-இன் இடை விகிதசமத்தைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இடை விகிதசமம் = √(48 × 243) = √11664 = <mark class=\"key\">108</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>a, b-இன் இடை விகிதசமம் = √(ab) · a, b, c-இன் நான்காம் விகிதசமம் = bc/a.</li><li>a : b = c : d எனில், ad = bc (கடைசி உறுப்புகளின் பெருக்கற்பலன் = நடு உறுப்புகளின் பெருக்கற்பலன்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -1113,7 +1923,17 @@
       "15"
      ],
      "answer": 1,
-     "explanation": "Let them be 3k and 4k: 6(3k + 6) = 5(4k + 6) → k = 3 → smaller = <mark class=\"key\">9</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li><li>a : b and b : c → make the common term equal: multiply to get a·c : b·c : b·d.</li></ul></div>"
+     "explanation": "Let them be 3k and 4k: 6(3k + 6) = 5(4k + 6) → k = 3 → smaller = <mark class=\"key\">9</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li><li>a : b and b : c → make the common term equal: multiply to get a·c : b·c : b·d.</li></ul></div>",
+     "ta": {
+      "text": "இரு எண்கள் 3 : 4 என்ற விகிதத்தில் உள்ளன. ஒவ்வொன்றுடனும் 6 கூட்டினால், விகிதம் 5 : 6 ஆகிறது. சிறிய எண்ணைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அவை 3k, 4k என்க: 6(3k + 6) = 5(4k + 6) → k = 3 → சிறிய எண் = <mark class=\"key\">9</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>N-ஐ p : q : r என்ற விகிதத்தில் பிரிக்க, ஒவ்வொரு பங்கும் = N × பங்கு ÷ (p + q + r).</li><li>a : b, b : c → பொது உறுப்பைச் சமமாக்குக: பெருக்கி a·c : b·c : b·d பெறுக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -1126,7 +1946,17 @@
       "6%"
      ],
      "answer": 0,
-     "explanation": "R = 100 × SI/(P × T) = 100 × 1,200/(12,000 × 2) = <mark class=\"key\">5%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For SI the interest is the same every year; for CI it grows every year.</li><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li></ul></div>"
+     "explanation": "R = 100 × SI/(P × T) = 100 × 1,200/(12,000 × 2) = <mark class=\"key\">5%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For SI the interest is the same every year; for CI it grows every year.</li><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு என்ன வீதத்தில் ₹12,000, 2 ஆண்டுகளில் ₹1,200 தனிவட்டி தரும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "R = 100 × தனிவட்டி/(P × T) = 100 × 1,200/(12,000 × 2) = <mark class=\"key\">5%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனிவட்டியில் ஒவ்வோர் ஆண்டும் வட்டி ஒன்றே; கூட்டுவட்டியில் அது ஒவ்வோர் ஆண்டும் கூடும்.</li><li>தனிவட்டியில் T ஆண்டுகளில் ஒரு தொகை n மடங்கானால் → R = 100(n − 1)/T.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -1139,7 +1969,17 @@
       "4%"
      ],
      "answer": 3,
-     "explanation": "One year's interest = (₹7,440 − ₹6,720)/3 = ₹240; sum = ₹6,720 − 3 × 240 = ₹6,000 → R = 240/6,000 × 100 = <mark class=\"key\">4%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For SI the interest is the same every year; for CI it grows every year.</li><li>SI = PRT/100 · Amount = P + SI.</li></ul></div>"
+     "explanation": "One year's interest = (₹7,440 − ₹6,720)/3 = ₹240; sum = ₹6,720 − 3 × 240 = ₹6,000 → R = 240/6,000 × 100 = <mark class=\"key\">4%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For SI the interest is the same every year; for CI it grows every year.</li><li>SI = PRT/100 · Amount = P + SI.</li></ul></div>",
+     "ta": {
+      "text": "தனிவட்டியில் ஒரு தொகை 3 ஆண்டுகளில் ₹6,720 ஆகவும், 6 ஆண்டுகளில் ₹7,440 ஆகவும் ஆகிறது. வட்டி வீதத்தைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஓராண்டு வட்டி = (₹7,440 − ₹6,720)/3 = ₹240; அசல் = ₹6,720 − 3 × 240 = ₹6,000 → R = 240/6,000 × 100 = <mark class=\"key\">4%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனிவட்டியில் ஒவ்வோர் ஆண்டும் வட்டி ஒன்றே; கூட்டுவட்டியில் அது ஒவ்வோர் ஆண்டும் கூடும்.</li><li>தனிவட்டி = PRT/100 · தொகை = P + தனிவட்டி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -1152,7 +1992,17 @@
       "₹1,500"
      ],
      "answer": 2,
-     "explanation": "Amount = 5,000 × (110/100)<sup>3</sup> = ₹6,655 → CI = ₹6,655 − ₹5,000 = <mark class=\"key\">₹1,655</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Half-yearly compounding: take R/2 per period and 2n periods.</li><li>For 2 years: CI − SI = P(R/100)² · for 3 years: P(R/100)²(3 + R/100).</li></ul></div>"
+     "explanation": "Amount = 5,000 × (110/100)<sup>3</sup> = ₹6,655 → CI = ₹6,655 − ₹5,000 = <mark class=\"key\">₹1,655</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Half-yearly compounding: take R/2 per period and 2n periods.</li><li>For 2 years: CI − SI = P(R/100)² · for 3 years: P(R/100)²(3 + R/100).</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு ஒருமுறை கூட்டப்படும் 10% வீதத்தில் ₹5,000-க்கு 3 ஆண்டுகளுக்கான கூட்டுவட்டியைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "தொகை = 5,000 × (110/100)<sup>3</sup> = ₹6,655 → கூட்டுவட்டி = ₹6,655 − ₹5,000 = <mark class=\"key\">₹1,655</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அரையாண்டுக் கூட்டுவட்டி: ஒரு காலத்துக்கு R/2, மொத்தம் 2n காலங்கள்.</li><li>2 ஆண்டுகளுக்கு: கூட்டுவட்டி − தனிவட்டி = P(R/100)² · 3 ஆண்டுகளுக்கு: P(R/100)²(3 + R/100).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -1165,7 +2015,17 @@
       "7 years"
      ],
      "answer": 2,
-     "explanation": "9 = 3<sup>2</sup>, so it takes 2 × 4 = <mark class=\"key\">8 years</mark><br><span class=\"tip\">💡 Tip: Under CI the multiplying factor goes up as a power, not by addition.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>10% for 2 years → 21% total · 10% for 3 years → 33.1% total.</li><li>Amount = P(1 + R/100)ⁿ · CI = Amount − P.</li></ul></div>"
+     "explanation": "9 = 3<sup>2</sup>, so it takes 2 × 4 = <mark class=\"key\">8 years</mark><br><span class=\"tip\">💡 Tip: Under CI the multiplying factor goes up as a power, not by addition.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>10% for 2 years → 21% total · 10% for 3 years → 33.1% total.</li><li>Amount = P(1 + R/100)ⁿ · CI = Amount − P.</li></ul></div>",
+     "ta": {
+      "text": "கூட்டுவட்டியில் ஒரு தொகை 4 ஆண்டுகளில் 3 மடங்காகிறது. எத்தனை ஆண்டுகளில் அது 9 மடங்காகும்?",
+      "options": [
+       "12 ஆண்டுகள்",
+       "32 ஆண்டுகள்",
+       "8 ஆண்டுகள்",
+       "7 ஆண்டுகள்"
+      ],
+      "explanation": "9 = 3<sup>2</sup>, எனவே 2 × 4 = <mark class=\"key\">8 ஆண்டுகள்</mark><br><span class=\"tip\">💡 குறிப்பு: கூட்டுவட்டியில் பெருக்கும் காரணி கூட்டலாக அல்ல, அடுக்காக உயரும்.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>10% வீதத்தில் 2 ஆண்டுகள் → மொத்தம் 21% · 3 ஆண்டுகள் → மொத்தம் 33.1%.</li><li>தொகை = P(1 + R/100)ⁿ · கூட்டுவட்டி = தொகை − P.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -1178,7 +2038,17 @@
       "64 cm"
      ],
      "answer": 1,
-     "explanation": "Diagonals bisect at right angles → side = √(9² + 12²) = 15 cm → perimeter = 4 × 15 = <mark class=\"key\">60 cm</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Rectangle: area lb, perimeter 2(l + b), diagonal √(l² + b²).</li><li>Circle: area πr², circumference 2πr · semicircle perimeter = πr + 2r.</li></ul></div>"
+     "explanation": "Diagonals bisect at right angles → side = √(9² + 12²) = 15 cm → perimeter = 4 × 15 = <mark class=\"key\">60 cm</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Rectangle: area lb, perimeter 2(l + b), diagonal √(l² + b²).</li><li>Circle: area πr², circumference 2πr · semicircle perimeter = πr + 2r.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு சாய்சதுரத்தின் மூலைவிட்டங்கள் 18 செ.மீ., 24 செ.மீ. அதன் சுற்றளவைக் காண்க.",
+      "options": [
+       "216 செ.மீ.",
+       "60 செ.மீ.",
+       "84 செ.மீ.",
+       "64 செ.மீ."
+      ],
+      "explanation": "மூலைவிட்டங்கள் செங்குத்தாக இருசமவெட்டுகின்றன → பக்கம் = √(9² + 12²) = 15 செ.மீ. → சுற்றளவு = 4 × 15 = <mark class=\"key\">60 செ.மீ.</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>செவ்வகம்: பரப்பளவு lb, சுற்றளவு 2(l + b), மூலைவிட்டம் √(l² + b²).</li><li>வட்டம்: பரப்பளவு πr², சுற்றளவு 2πr · அரைவட்டச் சுற்றளவு = πr + 2r.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -1191,7 +2061,17 @@
       "54"
      ],
      "answer": 0,
-     "explanation": "(9 ÷ 3)³ = 3³ = <mark class=\"key\">27</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Cube: V = a³, TSA = 6a² · cuboid: V = lbh, TSA = 2(lb + bh + hl).</li><li>Sphere: V = ⁴⁄₃πr³, SA = 4πr² · hemisphere TSA = 3πr².</li></ul></div>"
+     "explanation": "(9 ÷ 3)³ = 3³ = <mark class=\"key\">27</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Cube: V = a³, TSA = 6a² · cuboid: V = lbh, TSA = 2(lb + bh + hl).</li><li>Sphere: V = ⁴⁄₃πr³, SA = 4πr² · hemisphere TSA = 3πr².</li></ul></div>",
+     "ta": {
+      "text": "9 செ.மீ. பக்கமுள்ள கனசதுரத்திலிருந்து 3 செ.மீ. பக்கமுள்ள எத்தனை கனசதுரங்களை வெட்டலாம்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "(9 ÷ 3)³ = 3³ = <mark class=\"key\">27</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கனசதுரம்: V = a³, மொ.பு.ப. = 6a² · கனச்செவ்வகம்: V = lbh, மொ.பு.ப. = 2(lb + bh + hl).</li><li>கோளம்: V = ⁴⁄₃πr³, புறப்பரப்பு = 4πr² · அரைக்கோள மொ.பு.ப. = 3πr².</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -1204,7 +2084,17 @@
       "4 days"
      ],
      "answer": 3,
-     "explanation": "Together = ab/(a + b) = 6 × 12/18 = <mark class=\"key\">4 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>If A takes a days, A does 1/a of the work in one day.</li><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (men × days × hours ÷ work).</li></ul></div>"
+     "explanation": "Together = ab/(a + b) = 6 × 12/18 = <mark class=\"key\">4 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>If A takes a days, A does 1/a of the work in one day.</li><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (men × days × hours ÷ work).</li></ul></div>",
+     "ta": {
+      "text": "A ஒரு வேலையை 6 நாட்களிலும் B 12 நாட்களிலும் முடிப்பர். இருவரும் சேர்ந்து வேலை செய்தால் எவ்வளவு காலம் ஆகும்?",
+      "options": [
+       "9 நாட்கள்",
+       "3 நாட்கள்",
+       "6 நாட்கள்",
+       "4 நாட்கள்"
+      ],
+      "explanation": "சேர்ந்து = ab/(a + b) = 6 × 12/18 = <mark class=\"key\">4 நாட்கள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>A ஒரு வேலையை a நாட்களில் முடித்தால், ஒரு நாளில் வேலையின் 1/a பங்கைச் செய்வார்.</li><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (ஆட்கள் × நாட்கள் × மணிகள் ÷ வேலை).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -1217,7 +2107,17 @@
       "44 days"
      ],
      "answer": 3,
-     "explanation": "In 4 days they finish 4(1/20 + 1/60) = 4/15. Left = 11/15 → B needs 11/15 × 60 = <mark class=\"key\">44 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A and B together: ab/(a + b) days.</li><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (men × days × hours ÷ work).</li></ul></div>"
+     "explanation": "In 4 days they finish 4(1/20 + 1/60) = 4/15. Left = 11/15 → B needs 11/15 × 60 = <mark class=\"key\">44 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A and B together: ab/(a + b) days.</li><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (men × days × hours ÷ work).</li></ul></div>",
+     "ta": {
+      "text": "A, B ஒரு வேலையை முறையே 20, 60 நாட்களில் செய்வர். இருவரும் 4 நாட்கள் சேர்ந்து வேலை செய்த பின் A விலகுகிறார். மீதி வேலையை B இன்னும் எத்தனை நாட்களில் முடிப்பார்?",
+      "options": [
+       "43 நாட்கள்",
+       "48 நாட்கள்",
+       "46 நாட்கள்",
+       "44 நாட்கள்"
+      ],
+      "explanation": "4 நாட்களில் முடித்தது 4(1/20 + 1/60) = 4/15. மீதி = 11/15 → B-க்குத் தேவை 11/15 × 60 = <mark class=\"key\">44 நாட்கள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>A, B இருவரும் சேர்ந்து: ab/(a + b) நாட்கள்.</li><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (ஆட்கள் × நாட்கள் × மணிகள் ÷ வேலை).</li></ul></div>"
+     }
     }
    ]
   },
@@ -1235,7 +2135,17 @@
       "973"
      ],
      "answer": 2,
-     "explanation": "Pattern: × 3 each time → <mark class=\"key\">972</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check differences first; if they grow, check the differences of the differences.</li><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li></ul></div>"
+     "explanation": "Pattern: × 3 each time → <mark class=\"key\">972</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check differences first; if they grow, check the differences of the differences.</li><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li></ul></div>",
+     "ta": {
+      "text": "அடுத்த உறுப்பைக் காண்க: 4, 12, 36, 108, 324, ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: ஒவ்வொரு முறையும் × 3 → <mark class=\"key\">972</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதலில் வித்தியாசங்களைப் பாருங்கள்; அவை கூடினால், வித்தியாசங்களின் வித்தியாசங்களைப் பாருங்கள்.</li><li>×, வர்க்கங்கள் (n²), கனங்கள் (n³), n² ± 1, அல்லது மாறி மாறி வரும் இரு தொடர்களைத் தேடுக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -1248,7 +2158,17 @@
       "31"
      ],
      "answer": 1,
-     "explanation": "Pattern: add 4 each time → <mark class=\"key\">30</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li></ul></div>"
+     "explanation": "Pattern: add 4 each time → <mark class=\"key\">30</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li></ul></div>",
+     "ta": {
+      "text": "அடுத்த உறுப்பைக் காண்க: 10, 14, 18, 22, 26, ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: ஒவ்வொரு முறையும் 4 கூட்டுக → <mark class=\"key\">30</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1–20 வரையிலான வர்க்கங்களும் 1–12 வரையிலான கனங்களும் தொடர் வினாக்களில் நேரத்தை மிச்சப்படுத்தும்.</li><li>×, வர்க்கங்கள் (n²), கனங்கள் (n³), n² ± 1, அல்லது மாறி மாறி வரும் இரு தொடர்களைத் தேடுக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -1261,7 +2181,17 @@
       "QUS"
      ],
      "answer": 1,
-     "explanation": "Inside a group letters go +2; each group starts 4 letters after the previous one → <mark class=\"key\">QSU</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li><li>In letter series, find the gap between letters inside a group and between groups.</li></ul></div>"
+     "explanation": "Inside a group letters go +2; each group starts 4 letters after the previous one → <mark class=\"key\">QSU</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li><li>In letter series, find the gap between letters inside a group and between groups.</li></ul></div>",
+     "ta": {
+      "text": "விடுபட்ட குழுவைக் காண்க: ACE, EGI, IKM, MOQ, ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "குழுவுக்குள் எழுத்துகள் +2; ஒவ்வொரு குழுவும் முந்தைய குழுவை விட 4 எழுத்துகள் தள்ளித் தொடங்குகிறது → <mark class=\"key\">QSU</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எதிர் எழுத்துகளின் கூடுதல் 27: A–Z, B–Y, C–X, M–N.</li><li>எழுத்துத் தொடரில், குழுவுக்குள்ளும் குழுக்களுக்கு இடையேயும் உள்ள இடைவெளியைக் கண்டறிக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -1274,7 +2204,17 @@
       "BKNTC"
      ],
      "answer": 0,
-     "explanation": "Each letter moves +1 (W → X) → CLOUD becomes <mark class=\"key\">DMPVE</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Common codes: shift +k / −k, opposite letter (27 − n), reverse order, position sum.</li><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li></ul></div>"
+     "explanation": "Each letter moves +1 (W → X) → CLOUD becomes <mark class=\"key\">DMPVE</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Common codes: shift +k / −k, opposite letter (27 − n), reverse order, position sum.</li><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு குறியீட்டில் WINDOW என்பது XJOEPX என எழுதப்படுகிறது. அதே குறியீட்டில் CLOUD எவ்வாறு எழுதப்படும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஒவ்வோர் எழுத்தும் +1 நகர்கிறது (W → X) → CLOUD என்பது <mark class=\"key\">DMPVE</mark> ஆகும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பொதுவான குறியீடுகள்: +k / −k நகர்வு, எதிர் எழுத்து (27 − n), தலைகீழ் வரிசை, இடங்களின் கூடுதல்.</li><li>எதிர் எழுத்துகளின் கூடுதல் 27: A–Z, B–Y, C–X, M–N.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -1287,7 +2227,17 @@
       "100"
      ],
      "answer": 3,
-     "explanation": "Rule: n → n². So 10 → <mark class=\"key\">100</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li><li>Check differences first; if they grow, check the differences of the differences.</li></ul></div>"
+     "explanation": "Rule: n → n². So 10 → <mark class=\"key\">100</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li><li>Check differences first; if they grow, check the differences of the differences.</li></ul></div>",
+     "ta": {
+      "text": "6 : 36 :: 10 : ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "விதி: n → n². எனவே 10 → <mark class=\"key\">100</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>×, வர்க்கங்கள் (n²), கனங்கள் (n³), n² ± 1, அல்லது மாறி மாறி வரும் இரு தொடர்களைத் தேடுக.</li><li>முதலில் வித்தியாசங்களைப் பாருங்கள்; அவை கூடினால், வித்தியாசங்களின் வித்தியாசங்களைப் பாருங்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -1300,7 +2250,17 @@
       "37"
      ],
      "answer": 2,
-     "explanation": "All the others are prime numbers; <mark class=\"key\">33</mark> is not.<div class=\"pts\"><b>📚 Also know</b><ul><li>Test simple properties first: even/odd, prime, square, cube, multiple of a number.</li><li>For letter groups, find the gap pattern inside each group.</li></ul></div>"
+     "explanation": "All the others are prime numbers; <mark class=\"key\">33</mark> is not.<div class=\"pts\"><b>📚 Also know</b><ul><li>Test simple properties first: even/odd, prime, square, cube, multiple of a number.</li><li>For letter groups, find the gap pattern inside each group.</li></ul></div>",
+     "ta": {
+      "text": "பொருந்தாததைக் கண்டறிக: 33, 43, 37, 97, 61",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மற்றவை அனைத்தும் பகா எண்கள்; <mark class=\"key\">33</mark> அல்ல.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதலில் எளிய பண்புகளைச் சோதிக்க: இரட்டை/ஒற்றை, பகா எண், வர்க்கம், கனம், ஓர் எண்ணின் மடங்கு.</li><li>எழுத்துக் குழுக்களுக்கு, ஒவ்வொரு குழுவுக்குள்ளும் இடைவெளி அமைப்பைக் கண்டறிக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -1313,7 +2273,17 @@
       "49"
      ],
      "answer": 2,
-     "explanation": "Replace the symbols: 20 + 8 ÷ 4 × 16 → BODMAS → <mark class=\"key\">52</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>BODMAS: Brackets, Orders, Division, Multiplication, Addition, Subtraction.</li><li>Replace every symbol first, then apply BODMAS.</li></ul></div>"
+     "explanation": "Replace the symbols: 20 + 8 ÷ 4 × 16 → BODMAS → <mark class=\"key\">52</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>BODMAS: Brackets, Orders, Division, Multiplication, Addition, Subtraction.</li><li>Replace every symbol first, then apply BODMAS.</li></ul></div>",
+     "ta": {
+      "text": "'+' என்பது ×, '−' என்பது +, '×' என்பது ÷ எனில், 20 − 8 × 4 + 16-இன் மதிப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "குறிகளை மாற்ற: 20 + 8 ÷ 4 × 16 → BODMAS → <mark class=\"key\">52</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>BODMAS: அடைப்புக்குறி, அடுக்கு, வகுத்தல், பெருக்கல், கூட்டல், கழித்தல்.</li><li>முதலில் எல்லாக் குறிகளையும் மாற்றி, பின் BODMAS-ஐப் பயன்படுத்துக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -1326,7 +2296,17 @@
       "6"
      ],
      "answer": 2,
-     "explanation": "For a cube cut into n × n × n (n = 3): two faces painted = 12(n − 2) = <mark class=\"key\">12</mark> (one on the middle of each edge).<div class=\"pts\"><b>📚 Also know</b><ul><li>Three faces painted = 8 (the corners, always).</li><li>One face painted = 6(n − 2)² = 6.</li><li>No face painted = (n − 2)³ = 1 (the centre cube).</li><li>Check: 8 + 12 + 6 + 1 = 27.</li></ul></div>"
+     "explanation": "For a cube cut into n × n × n (n = 3): two faces painted = 12(n − 2) = <mark class=\"key\">12</mark> (one on the middle of each edge).<div class=\"pts\"><b>📚 Also know</b><ul><li>Three faces painted = 8 (the corners, always).</li><li>One face painted = 6(n − 2)² = 6.</li><li>No face painted = (n − 2)³ = 1 (the centre cube).</li><li>Check: 8 + 12 + 6 + 1 = 27.</li></ul></div>",
+     "ta": {
+      "text": "எல்லா முகங்களிலும் சிவப்பு வண்ணம் பூசப்பட்ட ஒரு கனசதுரம் 27 சம சிறு கனசதுரங்களாக வெட்டப்படுகிறது. சரியாக இரண்டு முகங்களில் வண்ணமுள்ள சிறு கனசதுரங்கள் எத்தனை?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "n × n × n ஆக வெட்டப்பட்ட கனசதுரத்துக்கு (n = 3): இரு முகங்களில் வண்ணம் = 12(n − 2) = <mark class=\"key\">12</mark> (ஒவ்வொரு விளிம்பின் நடுவிலும் ஒன்று).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மூன்று முகங்களில் வண்ணம் = 8 (மூலைகள், எப்போதும்).</li><li>ஒரு முகத்தில் வண்ணம் = 6(n − 2)² = 6.</li><li>வண்ணமே இல்லாதவை = (n − 2)³ = 1 (நடுக் கனசதுரம்).</li><li>சரிபார்ப்பு: 8 + 12 + 6 + 1 = 27.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -1339,7 +2319,17 @@
       "Aunt"
      ],
      "answer": 1,
-     "explanation": "Murugan and Revathi are both children of Gopal and Meena, so Revathi is Murugan's sister. → <mark class=\"key\">Sister</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Draw a small family tree: + for male, − for female, = for couple.</li><li>'Only son of my father' = me (if I am male) · 'my mother's only daughter' = me (if I am female) or my sister.</li></ul></div>"
+     "explanation": "Murugan and Revathi are both children of Gopal and Meena, so Revathi is Murugan's sister. → <mark class=\"key\">Sister</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Draw a small family tree: + for male, − for female, = for couple.</li><li>'Only son of my father' = me (if I am male) · 'my mother's only daughter' = me (if I am female) or my sister.</li></ul></div>",
+     "ta": {
+      "text": "முருகன் கோபாலின் மகன். மீனா கோபாலின் மனைவி. ரேவதி மீனாவின் மகள். ரேவதிக்கும் முருகனுக்கும் உள்ள உறவு என்ன?",
+      "options": [
+       "ஒன்றுவிட்ட உறவினர்",
+       "சகோதரி",
+       "தாய்",
+       "அத்தை"
+      ],
+      "explanation": "முருகனும் ரேவதியும் கோபால்–மீனாவின் பிள்ளைகள்; எனவே ரேவதி முருகனின் சகோதரி. → <mark class=\"key\">சகோதரி</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சிறிய குடும்ப மரம் வரைக: ஆணுக்கு +, பெண்ணுக்கு −, தம்பதிக்கு =.</li><li>'என் தந்தையின் ஒரே மகன்' = நான் (நான் ஆணாக இருந்தால்) · 'என் தாயின் ஒரே மகள்' = நான் (நான் பெண்ணாக இருந்தால்) அல்லது என் சகோதரி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -1352,7 +2342,17 @@
       "31"
      ],
      "answer": 0,
-     "explanation": "Total = 21 + 10 − 1 = <mark class=\"key\">30</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Total = position from top + position from bottom − 1.</li><li>Letter positions from the right = 27 − position from the left.</li></ul></div>"
+     "explanation": "Total = 21 + 10 − 1 = <mark class=\"key\">30</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Total = position from top + position from bottom − 1.</li><li>Letter positions from the right = 27 − position from the left.</li></ul></div>",
+     "ta": {
+      "text": "மாணவர் வரிசையில் மீனா முன்னிருந்து 21-ஆவதாகவும் பின்னிருந்து 10-ஆவதாகவும் உள்ளார். வரிசையில் எத்தனை மாணவர்கள் உள்ளனர்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மொத்தம் = 21 + 10 − 1 = <mark class=\"key\">30</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மொத்தம் = மேலிருந்து இடம் + கீழிருந்து இடம் − 1.</li><li>வலமிருந்து இடம் = 27 − இடமிருந்து இடம்.</li></ul></div>"
+     }
     }
    ]
   }
