@@ -29,7 +29,17 @@
       "no profit, no loss"
      ],
      "answer": 0,
-     "explanation": "Take CP = 100 → MP = 150 → SP = 150 × 80/100 = 120 → <mark class=\"key\">20% profit</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li></ul></div>"
+     "explanation": "Take CP = 100 → MP = 150 → SP = 150 × 80/100 = 120 → <mark class=\"key\">20% profit</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு வணிகர் தன் பொருட்களுக்கு அடக்கவிலையைவிட 50% அதிகமாக விலை குறித்து 20% தள்ளுபடி தருகிறார். அவரது இலாப சதவீதம்",
+      "options": [
+       "20% இலாபம்",
+       "30% இலாபம்",
+       "22% இலாபம்",
+       "இலாபமும் இல்லை, நட்டமும் இல்லை"
+      ],
+      "explanation": "அ.வி. = 100 என்க → குறித்த விலை = 150 → வி.வி. = 150 × 80/100 = 120 → <mark class=\"key\">20% இலாபம்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>y-இன் x% = x-இன் y% (எ.கா. 50-இன் 8% = 8-இன் 50% = 4).</li><li>விலை r% உயர்ந்தால் → செலவு மாறாமல் இருக்கப் பயன்பாட்டை r/(100 + r) × 100% குறைக்கவும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "15 : 13"
      ],
      "answer": 3,
-     "explanation": "Put x = 1 and y = 3: (3 + 12) : (4 + 9) = 15 : 13 = <mark class=\"key\">15 : 13</mark><br><span class=\"tip\">💡 Tip: For a ratio question, any pair in the given ratio works — take the simplest.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>a : b and b : c → make the common term equal: multiply to get a·c : b·c : b·d.</li><li>If a : b = c : d, then ad = bc (product of extremes = product of means).</li></ul></div>"
+     "explanation": "Put x = 1 and y = 3: (3 + 12) : (4 + 9) = 15 : 13 = <mark class=\"key\">15 : 13</mark><br><span class=\"tip\">💡 Tip: For a ratio question, any pair in the given ratio works — take the simplest.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>a : b and b : c → make the common term equal: multiply to get a·c : b·c : b·d.</li><li>If a : b = c : d, then ad = bc (product of extremes = product of means).</li></ul></div>",
+     "ta": {
+      "text": "x : y = 1 : 3 எனில், (3x + 4y) : (4x + 3y)-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "x = 1, y = 3 எனப் பிரதியிட: (3 + 12) : (4 + 9) = 15 : 13 = <mark class=\"key\">15 : 13</mark><br><span class=\"tip\">💡 குறிப்பு: விகித வினாவில், கொடுக்கப்பட்ட விகிதத்திலுள்ள எந்த இணையும் பொருந்தும் — மிக எளியதை எடுக்க.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>a : b, b : c → பொது உறுப்பைச் சமமாக்குக: பெருக்கி a·c : b·c : b·d பெறுக.</li><li>a : b = c : d எனில், ad = bc (கடைசி உறுப்புகளின் பெருக்கற்பலன் = நடு உறுப்புகளின் பெருக்கற்பலன்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "400 cm"
      ],
      "answer": 3,
-     "explanation": "Side = HCF(2000, 2400) = <mark class=\"key\">400 cm</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Greatest number that divides…' → HCF · 'least number divisible by…' → LCM.</li><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li></ul></div>"
+     "explanation": "Side = HCF(2000, 2400) = <mark class=\"key\">400 cm</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Greatest number that divides…' → HCF · 'least number divisible by…' → LCM.</li><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li></ul></div>",
+     "ta": {
+      "text": "ஓர் அறையின் நீளம் 2,000 செ.மீ., அகலம் 2,400 செ.மீ. தரையில் சரியாகப் பொருந்தும் மிகப்பெரிய சதுர ஓடு (பக்கம்) எது?",
+      "options": [
+       "200 செ.மீ.",
+       "800 செ.மீ.",
+       "410 செ.மீ.",
+       "400 செ.மீ."
+      ],
+      "explanation": "பக்கம் = மீ.பொ.கா.(2000, 2400) = <mark class=\"key\">400 செ.மீ.</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>'வகுக்கும் மிகப்பெரிய எண்…' → மீ.பொ.கா. · 'வகுபடும் மிகச்சிறிய எண்…' → மீ.சி.ம.</li><li>பின்னங்களின் மீ.பொ.கா. = தொகுதிகளின் மீ.பொ.கா. ÷ பகுதிகளின் மீ.சி.ம.; பின்னங்களின் மீ.சி.ம. = தொகுதிகளின் மீ.சி.ம. ÷ பகுதிகளின் மீ.பொ.கா.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "38⅓%"
      ],
      "answer": 2,
-     "explanation": "Take B = 100 → A = 150. B is less by 50 on 150 → 50/150 × 100 = <mark class=\"key\">33⅓%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li></ul></div>"
+     "explanation": "Take B = 100 → A = 150. B is less by 50 on 150 → 50/150 × 100 = <mark class=\"key\">33⅓%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li></ul></div>",
+     "ta": {
+      "text": "A-இன் சம்பளம் B-இன் சம்பளத்தைவிட 50% அதிகம். B-இன் சம்பளம் A-இன் சம்பளத்தைவிட எத்தனை சதவீதம் குறைவு?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "B = 100 என்க → A = 150. B 150-இல் 50 குறைவு → 50/150 × 100 = <mark class=\"key\">33⅓%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>விலை r% உயர்ந்தால் → செலவு மாறாமல் இருக்கப் பயன்பாட்டை r/(100 + r) × 100% குறைக்கவும்.</li><li>இலாப%, நட்ட% எப்போதும் அடக்கவிலையின் மீது; தள்ளுபடி எப்போதும் குறித்த விலையின் மீது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "₹6,600"
      ],
      "answer": 1,
-     "explanation": "Interest for 2 years = ₹7,200 − ₹6,600 = ₹600 → one year = ₹300 → 2 years = ₹600 → sum = ₹6,600 − ₹600 = <mark class=\"key\">₹6,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li><li>For SI the interest is the same every year; for CI it grows every year.</li></ul></div>"
+     "explanation": "Interest for 2 years = ₹7,200 − ₹6,600 = ₹600 → one year = ₹300 → 2 years = ₹600 → sum = ₹6,600 − ₹600 = <mark class=\"key\">₹6,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li><li>For SI the interest is the same every year; for CI it grows every year.</li></ul></div>",
+     "ta": {
+      "text": "தனிவட்டியில் ஒரு தொகை 2 ஆண்டுகளில் ₹6,600 ஆகவும், 4 ஆண்டுகளில் ₹7,200 ஆகவும் ஆகிறது. அசலைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "2 ஆண்டு வட்டி = ₹7,200 − ₹6,600 = ₹600 → ஓராண்டு = ₹300 → 2 ஆண்டுகள் = ₹600 → அசல் = ₹6,600 − ₹600 = <mark class=\"key\">₹6,000</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனிவட்டியில் T ஆண்டுகளில் ஒரு தொகை n மடங்கானால் → R = 100(n − 1)/T.</li><li>தனிவட்டியில் ஒவ்வோர் ஆண்டும் வட்டி ஒன்றே; கூட்டுவட்டியில் அது ஒவ்வோர் ஆண்டும் கூடும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "₹9,000"
      ],
      "answer": 0,
-     "explanation": "P = 100 × SI/(RT) = 100 × 4,000/(12½ × 4) = <mark class=\"key\">₹8,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>SI = PRT/100 · Amount = P + SI.</li><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li></ul></div>"
+     "explanation": "P = 100 × SI/(RT) = 100 × 4,000/(12½ × 4) = <mark class=\"key\">₹8,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>SI = PRT/100 · Amount = P + SI.</li><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு 12½% வீதத்தில் 4 ஆண்டுகளில் ₹4,000 தனிவட்டி தரும் அசல் எது?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "P = 100 × தனிவட்டி/(RT) = 100 × 4,000/(12½ × 4) = <mark class=\"key\">₹8,000</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனிவட்டி = PRT/100 · தொகை = P + தனிவட்டி.</li><li>தனிவட்டியில் T ஆண்டுகளில் ஒரு தொகை n மடங்கானால் → R = 100(n − 1)/T.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "5,000"
      ],
      "answer": 1,
-     "explanation": "Winner 65%, loser 35% → margin = 30% of total = 1,200 → total = 1,200 × 100 ÷ 30 = <mark class=\"key\">4,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li></ul></div>"
+     "explanation": "Winner 65%, loser 35% → margin = 30% of total = 1,200 → total = 1,200 × 100 ÷ 30 = <mark class=\"key\">4,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li></ul></div>",
+     "ta": {
+      "text": "இரு வேட்பாளர்களுக்கு இடையேயான தேர்தலில், ஒருவர் செல்லத்தக்க வாக்குகளில் 35% பெற்று 1,200 வாக்குகளில் தோற்றார். மொத்தச் செல்லத்தக்க வாக்குகளைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "வென்றவர் 65%, தோற்றவர் 35% → வித்தியாசம் = மொத்தத்தின் 30% = 1,200 → மொத்தம் = 1,200 × 100 ÷ 30 = <mark class=\"key\">4,000</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>விலை r% உயர்ந்தால் → செலவு மாறாமல் இருக்கப் பயன்பாட்டை r/(100 + r) × 100% குறைக்கவும்.</li><li>இலாப%, நட்ட% எப்போதும் அடக்கவிலையின் மீது; தள்ளுபடி எப்போதும் குறித்த விலையின் மீது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "20% profit"
      ],
      "answer": 0,
-     "explanation": "Profit = ₹375 on cost ₹2,500 → 375/2500 × 100 = <mark class=\"key\">15% profit</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li></ul></div>"
+     "explanation": "Profit = ₹375 on cost ₹2,500 → 375/2500 × 100 = <mark class=\"key\">15% profit</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li></ul></div>",
+     "ta": {
+      "text": "₹2,500-க்கு வாங்கிய ஒரு பொருள் ₹2,875-க்கு விற்கப்படுகிறது. இலாப சதவீதத்தைக் காண்க.",
+      "options": [
+       "15% இலாபம்",
+       "15% நட்டம்",
+       "13 1/23% இலாபம்",
+       "20% இலாபம்"
+      ],
+      "explanation": "அடக்கவிலை ₹2,500-இல் இலாபம் ₹375 → 375/2500 × 100 = <mark class=\"key\">15% இலாபம்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>விலை r% உயர்ந்தால் → செலவு மாறாமல் இருக்கப் பயன்பாட்டை r/(100 + r) × 100% குறைக்கவும்.</li><li>இலாப%, நட்ட% எப்போதும் அடக்கவிலையின் மீது; தள்ளுபடி எப்போதும் குறித்த விலையின் மீது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "4/9"
      ],
      "answer": 0,
-     "explanation": "LCM = LCM(2, 4) ÷ HCF(3, 9) = 4/3 = <mark class=\"key\">4/3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Greatest number that divides…' → HCF · 'least number divisible by…' → LCM.</li><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li></ul></div>"
+     "explanation": "LCM = LCM(2, 4) ÷ HCF(3, 9) = 4/3 = <mark class=\"key\">4/3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Greatest number that divides…' → HCF · 'least number divisible by…' → LCM.</li><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li></ul></div>",
+     "ta": {
+      "text": "2/3, 4/9 ஆகியவற்றின் மீ.சி.ம.-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மீ.சி.ம. = மீ.சி.ம.(2, 4) ÷ மீ.பொ.கா.(3, 9) = 4/3 = <mark class=\"key\">4/3</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>'வகுக்கும் மிகப்பெரிய எண்…' → மீ.பொ.கா. · 'வகுபடும் மிகச்சிறிய எண்…' → மீ.சி.ம.</li><li>பின்னங்களின் மீ.பொ.கா. = தொகுதிகளின் மீ.பொ.கா. ÷ பகுதிகளின் மீ.சி.ம.; பின்னங்களின் மீ.சி.ம. = தொகுதிகளின் மீ.சி.ம. ÷ பகுதிகளின் மீ.பொ.கா.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "₹2,050"
      ],
      "answer": 3,
-     "explanation": "Half-yearly: rate 5% for 2 periods → 20,000 × (105/100)² = ₹22,050 → CI = <mark class=\"key\">₹2,050</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For 2 years: CI − SI = P(R/100)² · for 3 years: P(R/100)²(3 + R/100).</li><li>10% for 2 years → 21% total · 10% for 3 years → 33.1% total.</li></ul></div>"
+     "explanation": "Half-yearly: rate 5% for 2 periods → 20,000 × (105/100)² = ₹22,050 → CI = <mark class=\"key\">₹2,050</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For 2 years: CI − SI = P(R/100)² · for 3 years: P(R/100)²(3 + R/100).</li><li>10% for 2 years → 21% total · 10% for 3 years → 33.1% total.</li></ul></div>",
+     "ta": {
+      "text": "அரையாண்டுக்கு ஒருமுறை கூட்டப்படும் ஆண்டுக்கு 10% வீதத்தில் ₹20,000-க்கு 1 ஆண்டுக்கான கூட்டுவட்டியைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அரையாண்டு: 2 காலங்களுக்கு 5% → 20,000 × (105/100)² = ₹22,050 → கூட்டுவட்டி = <mark class=\"key\">₹2,050</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>2 ஆண்டுகளுக்கு: கூட்டுவட்டி − தனிவட்டி = P(R/100)² · 3 ஆண்டுகளுக்கு: P(R/100)²(3 + R/100).</li><li>10% 2 ஆண்டுகளுக்கு → மொத்தம் 21% · 10% 3 ஆண்டுகளுக்கு → மொத்தம் 33.1%.</li></ul></div>"
+     }
     }
    ]
   },
@@ -164,7 +264,17 @@
       "51"
      ],
      "answer": 0,
-     "explanation": "Replace the symbols: 11 × 6 ÷ 3 + 32 → BODMAS → <mark class=\"key\">54</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Replace every symbol first, then apply BODMAS.</li><li>BODMAS: Brackets, Orders, Division, Multiplication, Addition, Subtraction.</li></ul></div>"
+     "explanation": "Replace the symbols: 11 × 6 ÷ 3 + 32 → BODMAS → <mark class=\"key\">54</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Replace every symbol first, then apply BODMAS.</li><li>BODMAS: Brackets, Orders, Division, Multiplication, Addition, Subtraction.</li></ul></div>",
+     "ta": {
+      "text": "'+' என்பது ×, '−' என்பது +, '×' என்பது ÷ எனில், 11 + 6 × 3 − 32-இன் மதிப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "குறிகளை மாற்ற: 11 × 6 ÷ 3 + 32 → BODMAS → <mark class=\"key\">54</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதலில் எல்லாக் குறிகளையும் மாற்றி, பின் BODMAS-ஐப் பயன்படுத்துக.</li><li>BODMAS: அடைப்புக்குறி, அடுக்கு, வகுத்தல், பெருக்கல், கூட்டல், கழித்தல்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -177,7 +287,17 @@
       "40"
      ],
      "answer": 0,
-     "explanation": "Pattern: differences grow by 2 (2, 4, 6, 8, 10) → <mark class=\"key\">38</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li><li>Check differences first; if they grow, check the differences of the differences.</li></ul></div>"
+     "explanation": "Pattern: differences grow by 2 (2, 4, 6, 8, 10) → <mark class=\"key\">38</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li><li>Check differences first; if they grow, check the differences of the differences.</li></ul></div>",
+     "ta": {
+      "text": "அடுத்த உறுப்பைக் காண்க: 8, 10, 14, 20, 28, ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: வித்தியாசங்கள் 2 கூடுகின்றன (2, 4, 6, 8, 10) → <mark class=\"key\">38</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>×, வர்க்கங்கள் (n²), கனங்கள் (n³), n² ± 1, அல்லது மாறி மாறி வரும் இரு தொடர்களைத் தேடுக.</li><li>முதலில் வித்தியாசங்களைப் பாருங்கள்; அவை கூடினால், வித்தியாசங்களின் வித்தியாசங்களைப் பாருங்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -190,7 +310,17 @@
       "729"
      ],
      "answer": 0,
-     "explanation": "All the others are perfect cubes; <mark class=\"key\">100</mark> is not.<div class=\"pts\"><b>📚 Also know</b><ul><li>For letter groups, find the gap pattern inside each group.</li><li>Test simple properties first: even/odd, prime, square, cube, multiple of a number.</li></ul></div>"
+     "explanation": "All the others are perfect cubes; <mark class=\"key\">100</mark> is not.<div class=\"pts\"><b>📚 Also know</b><ul><li>For letter groups, find the gap pattern inside each group.</li><li>Test simple properties first: even/odd, prime, square, cube, multiple of a number.</li></ul></div>",
+     "ta": {
+      "text": "பொருந்தாததைக் கண்டறிக: 100, 216, 8, 729, 1000",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மற்றவை அனைத்தும் முழுக் கனங்கள்; <mark class=\"key\">100</mark> கனம் அல்ல.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எழுத்துக் குழுக்களுக்கு, ஒவ்வொரு குழுவுக்குள்ளும் இடைவெளி அமைப்பைக் கண்டறிக.</li><li>முதலில் எளிய பண்புகளைச் சோதிக்க: இரட்டை/ஒற்றை, பகா எண், வர்க்கம், கனம், ஓர் எண்ணின் மடங்கு.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -203,7 +333,17 @@
       "GZYOV"
      ],
      "answer": 3,
-     "explanation": "Each letter is replaced by its opposite (A↔Z, B↔Y…; positions add to 27) → <mark class=\"key\">GZYOV</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li><li>Common codes: shift +k / −k, opposite letter (27 − n), reverse order, position sum.</li></ul></div>"
+     "explanation": "Each letter is replaced by its opposite (A↔Z, B↔Y…; positions add to 27) → <mark class=\"key\">GZYOV</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li><li>Common codes: shift +k / −k, opposite letter (27 − n), reverse order, position sum.</li></ul></div>",
+     "ta": {
+      "text": "SCHOOL என்பது HXSLLO எனக் குறியிடப்பட்டால், TABLE எவ்வாறு குறியிடப்படும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஒவ்வோர் எழுத்தும் அதன் எதிர் எழுத்தால் மாற்றப்படுகிறது (A↔Z, B↔Y…; இடங்களின் கூடுதல் 27) → <mark class=\"key\">GZYOV</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எதிர் எழுத்துகளின் கூடுதல் 27: A–Z, B–Y, C–X, M–N.</li><li>பொதுவான குறியீடுகள்: +k / −k நகர்வு, எதிர் எழுத்து (27 − n), தலைகீழ் வரிசை, இட எண் கூடுதல்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -216,7 +356,17 @@
       "Uncle"
      ],
      "answer": 0,
-     "explanation": "Kumar's son is Ravi's father, so Kumar is Ravi's grandfather. → <mark class=\"key\">Grandfather</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Only son of my father' = me (if I am male) · 'my mother's only daughter' = me (if I am female) or my sister.</li><li>Draw a small family tree: + for male, − for female, = for couple.</li></ul></div>"
+     "explanation": "Kumar's son is Ravi's father, so Kumar is Ravi's grandfather. → <mark class=\"key\">Grandfather</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Only son of my father' = me (if I am male) · 'my mother's only daughter' = me (if I am female) or my sister.</li><li>Draw a small family tree: + for male, − for female, = for couple.</li></ul></div>",
+     "ta": {
+      "text": "ரவியின் தந்தை குமாரின் மகன். குமாருக்கும் ரவிக்கும் உள்ள உறவு என்ன?",
+      "options": [
+       "தாத்தா",
+       "சகோதரர்",
+       "தந்தை",
+       "மாமா / சித்தப்பா"
+      ],
+      "explanation": "குமாரின் மகன் ரவியின் தந்தை; எனவே குமார் ரவியின் தாத்தா. → <mark class=\"key\">தாத்தா</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>'என் தந்தையின் ஒரே மகன்' = நான் (நான் ஆணாக இருந்தால்) · 'என் தாயின் ஒரே மகள்' = நான் (நான் பெண்ணாக இருந்தால்) அல்லது என் சகோதரி.</li><li>சிறிய குடும்ப மரம் வரைக: ஆணுக்கு +, பெண்ணுக்கு −, தம்பதிக்கு =.</li></ul></div>"
+     }
     }
    ]
   },
@@ -234,7 +384,17 @@
       "(3) only"
      ],
      "answer": 3,
-     "explanation": "The Official Secrets Act was passed in 1923. So <mark class=\"key\">(3) only</mark> is wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Freedom of Information Act (2002) was replaced by the RTI Act (2005).</li></ul></div>"
+     "explanation": "The Official Secrets Act was passed in 1923. So <mark class=\"key\">(3) only</mark> is wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Freedom of Information Act (2002) was replaced by the RTI Act (2005).</li></ul></div>",
+     "ta": {
+      "text": "தவறாகப் பொருத்தப்பட்டது எது?<br>(1) தகவல் அறியும் உரிமைச் சட்டம் — 2005<br>(2) தகவல் சுதந்திரச் சட்டம் — 2002<br>(3) அலுவல் இரகசியச் சட்டம் — 1920",
+      "options": [
+       "(1), (2) மட்டும்",
+       "(1), (3) மட்டும்",
+       "(1) மட்டும்",
+       "(3) மட்டும்"
+      ],
+      "explanation": "அலுவல் இரகசியச் சட்டம் 1923-இல் இயற்றப்பட்டது. எனவே <mark class=\"key\">(3) மட்டும்</mark> தவறு.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தகவல் சுதந்திரச் சட்டம் (2002) தகவல் அறியும் உரிமைச் சட்டத்தால் (2005) மாற்றப்பட்டது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -247,7 +407,17 @@
       "1, 3, 4, 2"
      ],
      "answer": 2,
-     "explanation": "R. Venkataraman (1987) → Shankar Dayal Sharma (1992) → K.R. Narayanan (1997) → A.P.J. Abdul Kalam (2002).<br>Order: <mark class=\"key\">4, 3, 1, 2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>R. Venkataraman was from Tamil Nadu (Rajamadam, Thanjavur).</li><li>K.R. Narayanan — first Dalit President.</li></ul></div>"
+     "explanation": "R. Venkataraman (1987) → Shankar Dayal Sharma (1992) → K.R. Narayanan (1997) → A.P.J. Abdul Kalam (2002).<br>Order: <mark class=\"key\">4, 3, 1, 2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>R. Venkataraman was from Tamil Nadu (Rajamadam, Thanjavur).</li><li>K.R. Narayanan — first Dalit President.</li></ul></div>",
+     "ta": {
+      "text": "இந்தியக் குடியரசுத் தலைவர்களைக் கால வரிசைப்படி அமைக்க:<br>1. கே.ஆர். நாராயணன் 2. டாக்டர் ஏ.பி.ஜே. அப்துல் கலாம் 3. டாக்டர் சங்கர் தயாள் சர்மா 4. ஆர். வெங்கட்ராமன்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஆர். வெங்கட்ராமன் (1987) → சங்கர் தயாள் சர்மா (1992) → கே.ஆர். நாராயணன் (1997) → ஏ.பி.ஜே. அப்துல் கலாம் (2002).<br>வரிசை: <mark class=\"key\">4, 3, 1, 2</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஆர். வெங்கட்ராமன் தமிழ்நாட்டைச் சேர்ந்தவர் (இராஜாமடம், தஞ்சாவூர்).</li><li>கே.ஆர். நாராயணன் — முதல் தலித் குடியரசுத் தலைவர்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -260,7 +430,17 @@
       "Herbert Spencer"
      ],
      "answer": 0,
-     "explanation": "<mark class=\"key\">Ernest Barker</mark> described parties as 'bridges' or 'conduits' between society and the State.<div class=\"pts\"><b>📚 Also know</b><ul><li>In India, a party is recognised by the Election Commission as a national or State party (Election Symbols Order, 1968).</li><li>Anti-defection law: Tenth Schedule, added by the 52nd Amendment (1985).</li></ul></div>"
+     "explanation": "<mark class=\"key\">Ernest Barker</mark> described parties as 'bridges' or 'conduits' between society and the State.<div class=\"pts\"><b>📚 Also know</b><ul><li>In India, a party is recognised by the Election Commission as a national or State party (Election Symbols Order, 1968).</li><li>Anti-defection law: Tenth Schedule, added by the 52nd Amendment (1985).</li></ul></div>",
+     "ta": {
+      "text": "அரசியல் கட்சிகளை வாக்காளர்களுக்கும் அரசுக்கும் இடையே சமூகச் சிந்தனையைக் கொண்டுசெல்லும் 'கால்வாய்கள்' என ஒப்பிட்டவர் யார்?",
+      "options": [
+       "எர்னஸ்ட் பார்க்கர்",
+       "சர் தாமஸ் மோர்",
+       "டி.எச். கிரீன்",
+       "ஹெர்பர்ட் ஸ்பென்சர்"
+      ],
+      "explanation": "<mark class=\"key\">எர்னஸ்ட் பார்க்கர்</mark> கட்சிகளைச் சமூகத்துக்கும் அரசுக்கும் இடையேயான 'பாலங்கள்' அல்லது 'கால்வாய்கள்' என வர்ணித்தார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இந்தியாவில் தேர்தல் ஆணையம் ஒரு கட்சியைத் தேசிய அல்லது மாநிலக் கட்சியாக அங்கீகரிக்கிறது (தேர்தல் சின்னங்கள் ஆணை, 1968).</li><li>கட்சித் தாவல் தடைச் சட்டம்: 10-ஆவது அட்டவணை, 52-ஆவது திருத்தத்தால் (1985) சேர்க்கப்பட்டது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -273,7 +453,17 @@
       "The President"
      ],
      "answer": 0,
-     "explanation": "<mark class=\"key\">The Supreme Court</mark> interprets the Constitution and protects Fundamental Rights through judicial review and writs (Article 32).<div class=\"pts\"><b>📚 Also know</b><ul><li>Five writs: habeas corpus, mandamus, prohibition, certiorari, quo warranto.</li><li>High Courts issue writs under Article 226 (wider scope than Article 32).</li></ul></div>"
+     "explanation": "<mark class=\"key\">The Supreme Court</mark> interprets the Constitution and protects Fundamental Rights through judicial review and writs (Article 32).<div class=\"pts\"><b>📚 Also know</b><ul><li>Five writs: habeas corpus, mandamus, prohibition, certiorari, quo warranto.</li><li>High Courts issue writs under Article 226 (wider scope than Article 32).</li></ul></div>",
+     "ta": {
+      "text": "இந்திய அரசமைப்பின் பாதுகாவலர்",
+      "options": [
+       "உச்ச நீதிமன்றம்",
+       "அரசமைப்பு நிர்ணய சபை",
+       "நாடாளுமன்றம்",
+       "குடியரசுத் தலைவர்"
+      ],
+      "explanation": "<mark class=\"key\">உச்ச நீதிமன்றம்</mark> அரசமைப்பை விளக்குகிறது; நீதிப்புனராய்வு, நீதிப்பேராணைகள் (சட்டப்பிரிவு 32) மூலம் அடிப்படை உரிமைகளைப் பாதுகாக்கிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஐந்து நீதிப்பேராணைகள்: ஆட்கொணர்வு, கட்டளையுறுத்தும், தடையுறுத்தும், நெறிமுறை உணர்த்தும், தகுதி முறை வினவும் நீதிப்பேராணைகள்.</li><li>உயர் நீதிமன்றங்கள் சட்டப்பிரிவு 226-இன் கீழ் நீதிப்பேராணைகளை வழங்குகின்றன (சட்டப்பிரிவு 32-ஐவிட விரிவானது).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -286,7 +476,17 @@
       "Nelson Mandela"
      ],
      "answer": 0,
-     "explanation": "<mark class=\"key\">Ernest Barker</mark> called the Preamble the 'key-note' of the Constitution.<div class=\"pts\"><b>📚 Also know</b><ul><li>K.M. Munshi called it the 'horoscope' of our sovereign democratic republic; Thakurdas Bhargava called it the 'soul'.</li><li>The Preamble is based on Nehru's Objectives Resolution (13 December 1946).</li></ul></div>"
+     "explanation": "<mark class=\"key\">Ernest Barker</mark> called the Preamble the 'key-note' of the Constitution.<div class=\"pts\"><b>📚 Also know</b><ul><li>K.M. Munshi called it the 'horoscope' of our sovereign democratic republic; Thakurdas Bhargava called it the 'soul'.</li><li>The Preamble is based on Nehru's Objectives Resolution (13 December 1946).</li></ul></div>",
+     "ta": {
+      "text": "இந்திய அரசமைப்பின் முகவுரையை 'அரசமைப்பின் திறவுகோல் (key-note)' என வர்ணித்தவர் யார்?",
+      "options": [
+       "எர்னஸ்ட் பார்க்கர்",
+       "ஜவஹர்லால் நேரு",
+       "டாக்டர் பி.ஆர். அம்பேத்கர்",
+       "நெல்சன் மண்டேலா"
+      ],
+      "explanation": "<mark class=\"key\">எர்னஸ்ட் பார்க்கர்</mark> முகவுரையை அரசமைப்பின் 'திறவுகோல்' என்றார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கே.எம். முன்ஷி அதை நமது இறையாண்மை கொண்ட மக்களாட்சிக் குடியரசின் 'ஜாதகம்' என்றார்; தாக்கூர்தாஸ் பார்கவா 'ஆன்மா' என்றார்.</li><li>முகவுரை நேருவின் குறிக்கோள் தீர்மானத்தை (13 டிசம்பர் 1946) அடிப்படையாகக் கொண்டது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -299,7 +499,17 @@
       "63rd Amendment"
      ],
      "answer": 1,
-     "explanation": "The <mark class=\"key\">73rd Amendment (1992)</mark> made regular elections to Panchayats every 5 years mandatory; the 74th did the same for urban bodies.<div class=\"pts\"><b>📚 Also know</b><ul><li>1/3 of seats reserved for women (Tamil Nadu and many States give 50%).</li><li>National Panchayati Raj Day: 24 April.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">73rd Amendment (1992)</mark> made regular elections to Panchayats every 5 years mandatory; the 74th did the same for urban bodies.<div class=\"pts\"><b>📚 Also know</b><ul><li>1/3 of seats reserved for women (Tamil Nadu and many States give 50%).</li><li>National Panchayati Raj Day: 24 April.</li></ul></div>",
+     "ta": {
+      "text": "உள்ளாட்சி அமைப்புகளுக்கான தேர்தல்கள் எந்தத் திருத்தத்தால் கட்டாயமாக்கப்பட்டன?",
+      "options": [
+       "72-ஆவது திருத்தம்",
+       "73-ஆவது திருத்தம்",
+       "64-ஆவது திருத்தம்",
+       "63-ஆவது திருத்தம்"
+      ],
+      "explanation": "<mark class=\"key\">73-ஆவது திருத்தம் (1992)</mark> ஐந்தாண்டுக்கு ஒருமுறை பஞ்சாயத்துத் தேர்தல்களைக் கட்டாயமாக்கியது; 74-ஆவது நகர்ப்புற அமைப்புகளுக்கும் அதையே செய்தது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பெண்களுக்கு 1/3 இடங்கள் ஒதுக்கீடு (தமிழ்நாடு உள்ளிட்ட பல மாநிலங்கள் 50% வழங்குகின்றன).</li><li>தேசிய பஞ்சாயத்து ராஜ் தினம்: ஏப்ரல் 24.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -312,7 +522,17 @@
       "The Anglo-Indian community"
      ],
      "answer": 2,
-     "explanation": "The <mark class=\"key\">First Backward Classes Commission</mark> (1953) was headed by Kaka Kalelkar.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Second (1979) was the Mandal Commission — 27% OBC reservation, upheld in the Indra Sawhney case (1992).</li><li>The National Commission for Backward Classes got constitutional status (Article 338B) by the 102nd Amendment (2018).</li></ul></div>"
+     "explanation": "The <mark class=\"key\">First Backward Classes Commission</mark> (1953) was headed by Kaka Kalelkar.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Second (1979) was the Mandal Commission — 27% OBC reservation, upheld in the Indra Sawhney case (1992).</li><li>The National Commission for Backward Classes got constitutional status (Article 338B) by the 102nd Amendment (2018).</li></ul></div>",
+     "ta": {
+      "text": "காகா கலேல்கர் ஆணையம் தொடர்புடையது",
+      "options": [
+       "தேசியப் பட்டியல் சாதியினர் ஆணையம்",
+       "தேசியப் பட்டியல் பழங்குடியினர் ஆணையம்",
+       "பிற்படுத்தப்பட்டோர் ஆணையம்",
+       "ஆங்கிலோ-இந்தியச் சமூகம்"
+      ],
+      "explanation": "<mark class=\"key\">முதல் பிற்படுத்தப்பட்டோர் ஆணையம்</mark> (1953) காகா கலேல்கர் தலைமையில் அமைந்தது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இரண்டாவது (1979) மண்டல் ஆணையம் — 27% பிற்படுத்தப்பட்டோர் இட ஒதுக்கீடு; இந்திரா சாஹ்னி வழக்கில் (1992) உறுதி செய்யப்பட்டது.</li><li>தேசியப் பிற்படுத்தப்பட்டோர் ஆணையம் 102-ஆவது திருத்தத்தால் (2018) அரசமைப்பு அந்தஸ்து (சட்டப்பிரிவு 338B) பெற்றது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -325,7 +545,17 @@
       "Article 342"
      ],
      "answer": 0,
-     "explanation": "<mark class=\"key\">Article 46</mark> is a Directive Principle asking the State to promote their educational and economic interests and protect them from injustice.<div class=\"pts\"><b>📚 Also know</b><ul><li>Article 341 / 342: President specifies SCs / STs · Article 330 / 332: reserved seats in Lok Sabha / Assemblies.</li><li>Article 17 abolishes untouchability.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Article 46</mark> is a Directive Principle asking the State to promote their educational and economic interests and protect them from injustice.<div class=\"pts\"><b>📚 Also know</b><ul><li>Article 341 / 342: President specifies SCs / STs · Article 330 / 332: reserved seats in Lok Sabha / Assemblies.</li><li>Article 17 abolishes untouchability.</li></ul></div>",
+     "ta": {
+      "text": "பட்டியல் சாதியினர், பட்டியல் பழங்குடியினர் மற்றும் பிற நலிந்த பிரிவினரின் கல்வி, பொருளாதார நலன்களை மேம்படுத்தும் சட்டப்பிரிவு எது?",
+      "options": [
+       "சட்டப்பிரிவு 46",
+       "சட்டப்பிரிவு 15",
+       "சட்டப்பிரிவு 334",
+       "சட்டப்பிரிவு 342"
+      ],
+      "explanation": "<mark class=\"key\">சட்டப்பிரிவு 46</mark> — அவர்களது கல்வி, பொருளாதார நலன்களை மேம்படுத்தி அநீதியிலிருந்து காக்குமாறு அரசைக் கோரும் நெறிமுறைக் கோட்பாடு.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சட்டப்பிரிவு 341 / 342: குடியரசுத் தலைவர் பட்டியல் சாதி / பழங்குடியினரைக் குறிப்பிடுகிறார் · சட்டப்பிரிவு 330 / 332: மக்களவை / சட்டமன்றங்களில் ஒதுக்கீட்டு இடங்கள்.</li><li>சட்டப்பிரிவு 17 தீண்டாமையை ஒழிக்கிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -338,7 +568,17 @@
       "Constitutional law"
      ],
      "answer": 2,
-     "explanation": "Equality before law is part of A.V. Dicey's <mark class=\"key\">Rule of Law</mark> (British concept) — Article 14.<div class=\"pts\"><b>📚 Also know</b><ul><li>Equal protection of laws — from the US Constitution.</li><li>Rule of law is part of the basic structure (Indira Gandhi v. Raj Narain, 1975).</li></ul></div>"
+     "explanation": "Equality before law is part of A.V. Dicey's <mark class=\"key\">Rule of Law</mark> (British concept) — Article 14.<div class=\"pts\"><b>📚 Also know</b><ul><li>Equal protection of laws — from the US Constitution.</li><li>Rule of law is part of the basic structure (Indira Gandhi v. Raj Narain, 1975).</li></ul></div>",
+     "ta": {
+      "text": "'சட்டத்தின் முன் அனைவரும் சமம்' என்ற கருத்து எதன் கூறு?",
+      "options": [
+       "நிர்வாகச் சட்டம்",
+       "சர்வதேசச் சட்டம்",
+       "சட்டத்தின் ஆட்சி",
+       "அரசமைப்புச் சட்டம்"
+      ],
+      "explanation": "சட்டத்தின் முன் சமத்துவம் என்பது ஏ.வி. டைசியின் <mark class=\"key\">சட்டத்தின் ஆட்சியின்</mark> (பிரிட்டிஷ் கருத்து) ஒரு பகுதி — சட்டப்பிரிவு 14.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சட்டங்களின் சமப் பாதுகாப்பு — அமெரிக்க அரசமைப்பிலிருந்து பெறப்பட்டது.</li><li>சட்டத்தின் ஆட்சி அடிப்படைக் கட்டமைப்பின் ஒரு பகுதி (இந்திரா காந்தி எதிர் ராஜ் நாராயண், 1975).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -351,7 +591,17 @@
       "1, 2, 3 and 4"
      ],
      "answer": 3,
-     "explanation": "All four limit Parliament — <mark class=\"key\">1, 2, 3 and 4</mark>. Unlike the British Parliament, India's Parliament is not sovereign.<div class=\"pts\"><b>📚 Also know</b><ul><li>Basic structure doctrine (Kesavananda, 1973) also limits amendments.</li></ul></div>"
+     "explanation": "All four limit Parliament — <mark class=\"key\">1, 2, 3 and 4</mark>. Unlike the British Parliament, India's Parliament is not sovereign.<div class=\"pts\"><b>📚 Also know</b><ul><li>Basic structure doctrine (Kesavananda, 1973) also limits amendments.</li></ul></div>",
+     "ta": {
+      "text": "இவற்றுள் இந்திய நாடாளுமன்றத்தின் இறையாண்மைக்கான வரம்புகள் எவை?<br>1. அடிப்படை உரிமைகள் 2. நீதிப்புனராய்வு 3. கூட்டாட்சி முறை 4. எழுதப்பட்ட அரசமைப்பு",
+      "options": [
+       "1, 3, 4",
+       "1, 2, 3",
+       "1, 2",
+       "1, 2, 3, 4"
+      ],
+      "explanation": "நான்கும் நாடாளுமன்றத்தைக் கட்டுப்படுத்துகின்றன — <mark class=\"key\">1, 2, 3, 4</mark>. பிரிட்டிஷ் நாடாளுமன்றம் போலன்றி, இந்திய நாடாளுமன்றம் இறையாண்மை கொண்டதல்ல.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அடிப்படைக் கட்டமைப்புக் கோட்பாடும் (கேசவானந்தா, 1973) திருத்தங்களைக் கட்டுப்படுத்துகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -364,7 +614,17 @@
       "K.C. Wheare"
      ],
      "answer": 0,
-     "explanation": "<mark class=\"key\">Granville Austin</mark> called it 'co-operative federalism'.<div class=\"pts\"><b>📚 Also know</b><ul><li>K.C. Wheare: 'quasi-federal' · Ivor Jennings: 'federation with a strong centralising tendency'.</li><li>Austin also called it 'a social document'.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Granville Austin</mark> called it 'co-operative federalism'.<div class=\"pts\"><b>📚 Also know</b><ul><li>K.C. Wheare: 'quasi-federal' · Ivor Jennings: 'federation with a strong centralising tendency'.</li><li>Austin also called it 'a social document'.</li></ul></div>",
+     "ta": {
+      "text": "இந்திய அரசமைப்பைக் 'கூட்டுறவுக் கூட்டாட்சி' என வர்ணித்தவர் யார்?",
+      "options": [
+       "கிரான்வில் ஆஸ்டின்",
+       "டாக்டர் பி.ஆர். அம்பேத்கர்",
+       "ஜவஹர்லால் நேரு",
+       "கே.சி. வியர்"
+      ],
+      "explanation": "<mark class=\"key\">கிரான்வில் ஆஸ்டின்</mark> அதைக் 'கூட்டுறவுக் கூட்டாட்சி' என்றார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கே.சி. வியர்: 'அரைக் கூட்டாட்சி' · ஐவர் ஜென்னிங்ஸ்: 'வலுவான மையப்படுத்தும் போக்குடைய கூட்டாட்சி'.</li><li>ஆஸ்டின் அதை 'ஒரு சமூக ஆவணம்' எனவும் அழைத்தார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -377,7 +637,17 @@
       "Minerva Mills v. Union of India"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">Kesavananda Bharati (1973)</mark>, decided by a 13-judge bench (7 : 6), gave the basic structure doctrine.<div class=\"pts\"><b>📚 Also know</b><ul><li>Golaknath (1967): Parliament cannot amend Fundamental Rights.</li><li>Minerva Mills (1980): limited amending power is itself part of the basic structure.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Kesavananda Bharati (1973)</mark>, decided by a 13-judge bench (7 : 6), gave the basic structure doctrine.<div class=\"pts\"><b>📚 Also know</b><ul><li>Golaknath (1967): Parliament cannot amend Fundamental Rights.</li><li>Minerva Mills (1980): limited amending power is itself part of the basic structure.</li></ul></div>",
+     "ta": {
+      "text": "அரசமைப்பின் அடிப்படைக் கட்டமைப்பை நாடாளுமன்றம் மாற்ற முடியாது எனத் தீர்ப்பளித்த வழக்கு எது?",
+      "options": [
+       "சங்கரி பிரசாத் எதிர் இந்திய ஒன்றியம்",
+       "கோலக்நாத் எதிர் பஞ்சாப் மாநிலம்",
+       "கேசவானந்த பாரதி எதிர் கேரள மாநிலம்",
+       "மினர்வா மில்ஸ் எதிர் இந்திய ஒன்றியம்"
+      ],
+      "explanation": "13 நீதிபதிகள் அமர்வால் (7 : 6) தீர்ப்பளிக்கப்பட்ட <mark class=\"key\">கேசவானந்த பாரதி (1973)</mark> வழக்கு அடிப்படைக் கட்டமைப்புக் கோட்பாட்டை வழங்கியது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கோலக்நாத் (1967): நாடாளுமன்றம் அடிப்படை உரிமைகளைத் திருத்த முடியாது.</li><li>மினர்வா மில்ஸ் (1980): வரம்புக்குட்பட்ட திருத்த அதிகாரமே அடிப்படைக் கட்டமைப்பின் ஒரு பகுதி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -390,7 +660,17 @@
       "A.B. Vajpayee"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">Manmohan Singh</mark> won the 2008 confidence vote (Indo-US nuclear deal).<div class=\"pts\"><b>📚 Also know</b><ul><li>V.P. Singh (1990), Deve Gowda (1997) and Vajpayee (1999, by one vote) lost confidence votes.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Manmohan Singh</mark> won the 2008 confidence vote (Indo-US nuclear deal).<div class=\"pts\"><b>📚 Also know</b><ul><li>V.P. Singh (1990), Deve Gowda (1997) and Vajpayee (1999, by one vote) lost confidence votes.</li></ul></div>",
+     "ta": {
+      "text": "நம்பிக்கை வாக்கெடுப்பில் தோற்றதால் பதவி விலகாத பிரதமர் யார்?",
+      "options": [
+       "எச்.டி. தேவகவுடா",
+       "வி.பி. சிங்",
+       "மன்மோகன் சிங்",
+       "ஏ.பி. வாஜ்பாய்"
+      ],
+      "explanation": "<mark class=\"key\">மன்மோகன் சிங்</mark> 2008 நம்பிக்கை வாக்கெடுப்பில் (இந்திய–அமெரிக்க அணுசக்தி ஒப்பந்தம்) வென்றார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வி.பி. சிங் (1990), தேவகவுடா (1997), வாஜ்பாய் (1999, ஒரு வாக்கில்) நம்பிக்கை வாக்கெடுப்பில் தோற்றனர்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -403,7 +683,17 @@
       "I and III only"
      ],
      "answer": 0,
-     "explanation": "It deleted Art 19(1)(f) and Art 31; property became a legal (constitutional) right under <mark class=\"key\">Article 300A</mark> → I only.<div class=\"pts\"><b>📚 Also know</b><ul><li>The 44th Amendment also replaced 'internal disturbance' with 'armed rebellion' for emergencies.</li></ul></div>"
+     "explanation": "It deleted Art 19(1)(f) and Art 31; property became a legal (constitutional) right under <mark class=\"key\">Article 300A</mark> → I only.<div class=\"pts\"><b>📚 Also know</b><ul><li>The 44th Amendment also replaced 'internal disturbance' with 'armed rebellion' for emergencies.</li></ul></div>",
+     "ta": {
+      "text": "44-ஆவது திருத்தச் சட்டம் (1978) சொத்துரிமையை எதிலிருந்து எதற்கு மாற்றியது?<br>I. அடிப்படை உரிமையிலிருந்து சட்ட உரிமைக்கு<br>II. சட்ட உரிமையிலிருந்து அடிப்படை உரிமைக்கு<br>III. அடிப்படை உரிமையிலிருந்து அடிப்படைக் கூறுக்கு",
+      "options": [
+       "I மட்டும்",
+       "II மட்டும்",
+       "III மட்டும்",
+       "I, III மட்டும்"
+      ],
+      "explanation": "இது சட்டப்பிரிவு 19(1)(f), 31 ஆகியவற்றை நீக்கியது; சொத்துரிமை <mark class=\"key\">சட்டப்பிரிவு 300A</mark>-இன் கீழ் சட்ட (அரசமைப்பு) உரிமையானது → I மட்டும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>44-ஆவது திருத்தம் அவசரநிலைக்கான 'உள்நாட்டுக் குழப்பம்' என்பதை 'ஆயுதக் கிளர்ச்சி' என மாற்றியது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -416,7 +706,17 @@
       "France"
      ],
      "answer": 1,
-     "explanation": "It comes from the Latin 'res publica' (public affair) of ancient <mark class=\"key\">Rome</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>In a republic the head of State is elected (India's President), not hereditary.</li></ul></div>"
+     "explanation": "It comes from the Latin 'res publica' (public affair) of ancient <mark class=\"key\">Rome</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>In a republic the head of State is elected (India's President), not hereditary.</li></ul></div>",
+     "ta": {
+      "text": "'குடியரசு' என்ற சொல் முதலில் பயன்படுத்தப்பட்ட இடம்",
+      "options": [
+       "கிரீஸ்",
+       "ரோம்",
+       "ஜெர்மனி",
+       "பிரான்ஸ்"
+      ],
+      "explanation": "இது பண்டைய <mark class=\"key\">ரோமின்</mark> இலத்தீன் சொல்லான 'res publica' (பொது விவகாரம்) என்பதிலிருந்து வந்தது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>குடியரசில் நாட்டின் தலைவர் தேர்ந்தெடுக்கப்படுகிறார் (இந்தியக் குடியரசுத் தலைவர்), பரம்பரையாக அல்ல.</li></ul></div>"
+     }
     }
    ]
   }

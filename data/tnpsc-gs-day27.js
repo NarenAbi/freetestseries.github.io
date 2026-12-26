@@ -29,7 +29,17 @@
       "6 years"
      ],
      "answer": 2,
-     "explanation": "Let the ages be 2k and 3k: (2k + 12)/(3k + 12) = 5/6 → 6(2k + 12) = 5(3k + 12) → k = 4.<br>Arun = 2 × 4 = <mark class=\"key\">8 years</mark><br><span class=\"tip\">💡 Tip: Check — 8 and 12 now; after 12 years 20 and 24, which is 5 : 6 ✓</span><div class=\"pts\"><b>📚 Also know</b><ul><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li></ul></div>"
+     "explanation": "Let the ages be 2k and 3k: (2k + 12)/(3k + 12) = 5/6 → 6(2k + 12) = 5(3k + 12) → k = 4.<br>Arun = 2 × 4 = <mark class=\"key\">8 years</mark><br><span class=\"tip\">💡 Tip: Check — 8 and 12 now; after 12 years 20 and 24, which is 5 : 6 ✓</span><div class=\"pts\"><b>📚 Also know</b><ul><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li></ul></div>",
+     "ta": {
+      "text": "அருண், பாலா ஆகியோரின் தற்போதைய வயதுகள் 2 : 3 என்ற விகிதத்தில் உள்ளன. 12 ஆண்டுகளுக்குப் பின் இவ்விகிதம் 5 : 6 ஆக இருக்கும். அருணின் தற்போதைய வயது என்ன?",
+      "options": [
+       "20 ஆண்டுகள்",
+       "12 ஆண்டுகள்",
+       "8 ஆண்டுகள்",
+       "6 ஆண்டுகள்"
+      ],
+      "explanation": "வயதுகள் 2k, 3k என்க: (2k + 12)/(3k + 12) = 5/6 → 6(2k + 12) = 5(3k + 12) → k = 4.<br>அருண் = 2 × 4 = <mark class=\"key\">8 ஆண்டுகள்</mark><br><span class=\"tip\">💡 குறிப்பு: சரிபார்ப்பு — இப்போது 8, 12; 12 ஆண்டுகளுக்குப் பின் 20, 24 — இது 5 : 6 ✓</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>N-ஐ p : q : r என்ற விகிதத்தில் பிரிக்க, ஒவ்வொரு பங்கும் = N × பங்கு ÷ (p + q + r).</li><li>a, b-இன் இடை விகிதசமம் = √(ab) · a, b, c-க்கு நான்காம் விகிதசமம் = bc/a.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "33"
      ],
      "answer": 3,
-     "explanation": "8 + 15 + 10 = <mark class=\"key\">33</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares to remember: 11² = 121, 12² = 144, 13² = 169, 14² = 196, 15² = 225.</li><li>√(a + b) is NOT √a + √b.</li></ul></div>"
+     "explanation": "8 + 15 + 10 = <mark class=\"key\">33</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares to remember: 11² = 121, 12² = 144, 13² = 169, 14² = 196, 15² = 225.</li><li>√(a + b) is NOT √a + √b.</li></ul></div>",
+     "ta": {
+      "text": "√64 + √225 + √100-இன் மதிப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "8 + 15 + 10 = <mark class=\"key\">33</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நினைவில் கொள்ள வேண்டிய வர்க்கங்கள்: 11² = 121, 12² = 144, 13² = 169, 14² = 196, 15² = 225.</li><li>√(a + b) என்பது √a + √b அல்ல.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "a decrease of 2½%"
      ],
      "answer": 1,
-     "explanation": "Net = 25 − 25 − (25 × 25)/100 = −6¼ → a <mark class=\"key\">decrease of 6¼%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li></ul></div>"
+     "explanation": "Net = 25 − 25 − (25 × 25)/100 = −6¼ → a <mark class=\"key\">decrease of 6¼%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li></ul></div>",
+     "ta": {
+      "text": "ஓர் எண் முதலில் 25% கூட்டப்பட்டுப் பின் 25% குறைக்கப்படுகிறது. நிகர மாற்றம்",
+      "options": [
+       "6¼% உயர்வு",
+       "6¼% குறைவு",
+       "மாற்றமில்லை",
+       "2½% குறைவு"
+      ],
+      "explanation": "நிகர மாற்றம் = 25 − 25 − (25 × 25)/100 = −6¼ → <mark class=\"key\">6¼% குறைவு</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அடுத்தடுத்த a%, b% மாற்றங்கள் → நிகர மாற்றம் = a + b + ab/100 (குறைவுக்கு − பயன்படுத்துக).</li><li>இலாப%, நட்ட% எப்போதும் அடக்கவிலையின் மீது; தள்ளுபடி எப்போதும் குறித்த விலையின் மீது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "60"
      ],
      "answer": 3,
-     "explanation": "Other = HCF × LCM ÷ given number = 15 × 180 ÷ 45 = <mark class=\"key\">60</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li></ul></div>"
+     "explanation": "Other = HCF × LCM ÷ given number = 15 × 180 ÷ 45 = <mark class=\"key\">60</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li></ul></div>",
+     "ta": {
+      "text": "இரு எண்களின் மீ.பொ.கா. 15, மீ.சி.ம. 180. ஓர் எண் 45 எனில், மற்றொன்றைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மற்றொன்று = மீ.பொ.கா. × மீ.சி.ம. ÷ கொடுக்கப்பட்ட எண் = 15 × 180 ÷ 45 = <mark class=\"key\">60</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பின்னங்களின் மீ.பொ.கா. = தொகுதிகளின் மீ.பொ.கா. ÷ பகுதிகளின் மீ.சி.ம.; பின்னங்களின் மீ.சி.ம. = தொகுதிகளின் மீ.சி.ம. ÷ பகுதிகளின் மீ.பொ.கா.</li><li>இரு எண்களின் பெருக்கற்பலன் = மீ.பொ.கா. × மீ.சி.ம. (இரண்டு எண்களுக்கு மட்டும்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "20 cm²"
      ],
      "answer": 1,
-     "explanation": "Area = ½ × d² = ½ × 100 = <mark class=\"key\">50 cm²</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Rhombus area = ½ d₁d₂ · square area = ½ (diagonal)².</li><li>Rectangle: area lb, perimeter 2(l + b), diagonal √(l² + b²).</li></ul></div>"
+     "explanation": "Area = ½ × d² = ½ × 100 = <mark class=\"key\">50 cm²</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Rhombus area = ½ d₁d₂ · square area = ½ (diagonal)².</li><li>Rectangle: area lb, perimeter 2(l + b), diagonal √(l² + b²).</li></ul></div>",
+     "ta": {
+      "text": "ஒரு சதுரத்தின் மூலைவிட்டம் 10 செ.மீ. அதன் பரப்பளவைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "பரப்பளவு = ½ × d² = ½ × 100 = <mark class=\"key\">50 செ.மீ.²</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சாய்சதுரப் பரப்பு = ½ d₁d₂ · சதுரப் பரப்பு = ½ (மூலைவிட்டம்)².</li><li>செவ்வகம்: பரப்பளவு lb, சுற்றளவு 2(l + b), மூலைவிட்டம் √(l² + b²).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "10 years"
      ],
      "answer": 1,
-     "explanation": "SI = ₹5,000 → T = 100 × SI/(PR) = 100 × 5,000/(8,000 × 12½) = <mark class=\"key\">5 years</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>SI = PRT/100 · Amount = P + SI.</li><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li></ul></div>"
+     "explanation": "SI = ₹5,000 → T = 100 × SI/(PR) = 100 × 5,000/(8,000 × 12½) = <mark class=\"key\">5 years</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>SI = PRT/100 · Amount = P + SI.</li><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு 12½% தனிவட்டியில் ₹8,000 எத்தனை ஆண்டுகளில் ₹13,000 ஆகும்?",
+      "options": [
+       "6 ஆண்டுகள்",
+       "5 ஆண்டுகள்",
+       "7 ஆண்டுகள்",
+       "10 ஆண்டுகள்"
+      ],
+      "explanation": "தனிவட்டி = ₹5,000 → T = 100 × தனிவட்டி/(PR) = 100 × 5,000/(8,000 × 12½) = <mark class=\"key\">5 ஆண்டுகள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனிவட்டி = PRT/100 · தொகை = P + தனிவட்டி.</li><li>தனிவட்டியில் T ஆண்டுகளில் ஒரு தொகை n மடங்கானால் → R = 100(n − 1)/T.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "66"
      ],
      "answer": 0,
-     "explanation": "a<sub>n</sub> = a + (n − 1)d = 2 + 21 × 3 = <mark class=\"key\">65</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1 + 2 + … + n = n(n + 1)/2 · sum of first n odd numbers = n².</li><li>Number of terms = (last − first)/d + 1.</li></ul></div>"
+     "explanation": "a<sub>n</sub> = a + (n − 1)d = 2 + 21 × 3 = <mark class=\"key\">65</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1 + 2 + … + n = n(n + 1)/2 · sum of first n odd numbers = n².</li><li>Number of terms = (last − first)/d + 1.</li></ul></div>",
+     "ta": {
+      "text": "2, 5, 8, … என்ற கூட்டுத்தொடரின் 22-ஆவது உறுப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "a<sub>n</sub> = a + (n − 1)d = 2 + 21 × 3 = <mark class=\"key\">65</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1 + 2 + … + n = n(n + 1)/2 · முதல் n ஒற்றை எண்களின் கூடுதல் = n².</li><li>உறுப்புகளின் எண்ணிக்கை = (கடைசி − முதல்)/d + 1.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "128"
      ],
      "answer": 2,
-     "explanation": "(48 ÷ 12)³ = 4³ = <mark class=\"key\">64</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Cube: V = a³, TSA = 6a² · cuboid: V = lbh, TSA = 2(lb + bh + hl).</li><li>Sphere: V = ⁴⁄₃πr³, SA = 4πr² · hemisphere TSA = 3πr².</li></ul></div>"
+     "explanation": "(48 ÷ 12)³ = 4³ = <mark class=\"key\">64</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Cube: V = a³, TSA = 6a² · cuboid: V = lbh, TSA = 2(lb + bh + hl).</li><li>Sphere: V = ⁴⁄₃πr³, SA = 4πr² · hemisphere TSA = 3πr².</li></ul></div>",
+     "ta": {
+      "text": "48 செ.மீ. பக்கமுள்ள கனசதுரத்திலிருந்து 12 செ.மீ. பக்கமுள்ள எத்தனை கனசதுரங்களை வெட்டலாம்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "(48 ÷ 12)³ = 4³ = <mark class=\"key\">64</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கனசதுரம்: V = a³, மொ.பு.ப. = 6a² · கனச்செவ்வகம்: V = lbh, மொ.பு.ப. = 2(lb + bh + hl).</li><li>கோளம்: V = ⁴⁄₃πr³, புறப்பரப்பு = 4πr² · அரைக்கோள மொ.பு.ப. = 3πr².</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "800"
      ],
      "answer": 3,
-     "explanation": "Pass mark = 297 + 23 = 320 = 40% of maximum → maximum = 320 × 100 ÷ 40 = <mark class=\"key\">800</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li></ul></div>"
+     "explanation": "Pass mark = 297 + 23 = 320 = 40% of maximum → maximum = 320 × 100 ÷ 40 = <mark class=\"key\">800</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li></ul></div>",
+     "ta": {
+      "text": "தேர்ச்சி பெற ஒரு மாணவர் 40% மதிப்பெண் பெற வேண்டும். அவர் 297 மதிப்பெண் பெற்று 23 மதிப்பெண்களில் தோல்வியடைகிறார். மொத்த மதிப்பெண் என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "தேர்ச்சி மதிப்பெண் = 297 + 23 = 320 = மொத்தத்தின் 40% → மொத்தம் = 320 × 100 ÷ 40 = <mark class=\"key\">800</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இலாப%, நட்ட% எப்போதும் அடக்கவிலையின் மீது; தள்ளுபடி எப்போதும் குறித்த விலையின் மீது.</li><li>y-இன் x% = x-இன் y% (எ.கா. 50-இன் 8% = 8-இன் 50% = 4).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "₹1,265"
      ],
      "answer": 1,
-     "explanation": "₹1,500 × 90/100 = ₹1,350, then × 90/100 = <mark class=\"key\">₹1,215</mark><br><span class=\"tip\">💡 Tip: Successive discounts are NOT added — 10% + 10% gives less than 20%.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li></ul></div>"
+     "explanation": "₹1,500 × 90/100 = ₹1,350, then × 90/100 = <mark class=\"key\">₹1,215</mark><br><span class=\"tip\">💡 Tip: Successive discounts are NOT added — 10% + 10% gives less than 20%.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li></ul></div>",
+     "ta": {
+      "text": "ஒரு மிக்சியின் குறித்த விலை ₹1,500. அடுத்தடுத்து 10%, 10% தள்ளுபடிகள் வழங்கப்படுகின்றன. விற்பனை விலையைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "₹1,500 × 90/100 = ₹1,350; பின் × 90/100 = <mark class=\"key\">₹1,215</mark><br><span class=\"tip\">💡 குறிப்பு: அடுத்தடுத்த தள்ளுபடிகளைக் கூட்டக் கூடாது — 10% + 10% என்பது 20%-ஐவிடக் குறைவு.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>விலை r% உயர்ந்தால் → செலவு மாறாமல் இருக்கப் பயன்பாட்டை r/(100 + r) × 100% குறைக்கவும்.</li><li>அடுத்தடுத்த a%, b% மாற்றங்கள் → நிகர மாற்றம் = a + b + ab/100 (குறைவுக்கு − பயன்படுத்துக).</li></ul></div>"
+     }
     }
    ]
   },
@@ -164,7 +264,17 @@
       "Q"
      ],
      "answer": 2,
-     "explanation": "Each letter moves +3 (3, 6, 9, 12, 15, 18) → <mark class=\"key\">R</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Letter positions: A1 E5 J10 O15 T20 Z26 — remember 'EJOTY' (5, 10, 15, 20, 25).</li><li>In letter series, find the gap between letters inside a group and between groups.</li></ul></div>"
+     "explanation": "Each letter moves +3 (3, 6, 9, 12, 15, 18) → <mark class=\"key\">R</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Letter positions: A1 E5 J10 O15 T20 Z26 — remember 'EJOTY' (5, 10, 15, 20, 25).</li><li>In letter series, find the gap between letters inside a group and between groups.</li></ul></div>",
+     "ta": {
+      "text": "அடுத்த எழுத்தைக் காண்க: C, F, I, L, O, ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஒவ்வோர் எழுத்தும் +3 நகர்கிறது (3, 6, 9, 12, 15, 18) → <mark class=\"key\">R</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எழுத்து இடங்கள்: A1 E5 J10 O15 T20 Z26 — 'EJOTY' (5, 10, 15, 20, 25) என நினைவில் கொள்க.</li><li>எழுத்துத் தொடர்களில், குழுவுக்குள்ளும் குழுக்களுக்கு இடையிலும் உள்ள இடைவெளியைக் கண்டறிக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -177,7 +287,17 @@
       "ZPGBEC"
      ],
      "answer": 2,
-     "explanation": "Each letter moves +2 (S → U) → BRIDGE becomes <mark class=\"key\">DTKFIG</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Common codes: shift +k / −k, opposite letter (27 − n), reverse order, position sum.</li><li>Write the position numbers of both words and compare letter by letter.</li></ul></div>"
+     "explanation": "Each letter moves +2 (S → U) → BRIDGE becomes <mark class=\"key\">DTKFIG</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Common codes: shift +k / −k, opposite letter (27 − n), reverse order, position sum.</li><li>Write the position numbers of both words and compare letter by letter.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு குறியீட்டில் STONE என்பது UVQPG என எழுதப்படுகிறது. அதே குறியீட்டில் BRIDGE எவ்வாறு எழுதப்படும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஒவ்வோர் எழுத்தும் +2 நகர்கிறது (S → U) → BRIDGE என்பது <mark class=\"key\">DTKFIG</mark> ஆகும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பொதுவான குறியீடுகள்: +k / −k நகர்வு, எதிர் எழுத்து (27 − n), தலைகீழ் வரிசை, இட எண் கூடுதல்.</li><li>இரு சொற்களின் இட எண்களையும் எழுதி, எழுத்து எழுத்தாக ஒப்பிடுக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -190,7 +310,17 @@
       "729"
      ],
      "answer": 3,
-     "explanation": "Pattern: × 3 each time → <mark class=\"key\">729</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li></ul></div>"
+     "explanation": "Pattern: × 3 each time → <mark class=\"key\">729</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li></ul></div>",
+     "ta": {
+      "text": "அடுத்த உறுப்பைக் காண்க: 3, 9, 27, 81, 243, ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: ஒவ்வொரு முறையும் × 3 → <mark class=\"key\">729</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>×, வர்க்கங்கள் (n²), கனங்கள் (n³), n² ± 1, அல்லது மாறி மாறி வரும் இரு தொடர்களைத் தேடுக.</li><li>1–20 வரையிலான வர்க்கங்களும் 1–12 வரையிலான கனங்களும் தொடர் வினாக்களில் நேரத்தை மிச்சப்படுத்தும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -203,7 +333,17 @@
       "35°"
      ],
      "answer": 3,
-     "explanation": "Angle = |30H − 5.5M| = |90 − 55| = <mark class=\"key\">35°</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Odd days: normal year 1, leap year 2 · 7 days later is the same weekday.</li><li>Leap year: divisible by 4; century years must be divisible by 400.</li></ul></div>"
+     "explanation": "Angle = |30H − 5.5M| = |90 − 55| = <mark class=\"key\">35°</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Odd days: normal year 1, leap year 2 · 7 days later is the same weekday.</li><li>Leap year: divisible by 4; century years must be divisible by 400.</li></ul></div>",
+     "ta": {
+      "text": "3:10 மணிக்குக் கடிகாரத்தின் மணி முள்ளுக்கும் நிமிட முள்ளுக்கும் இடையேயான சிறிய கோணத்தைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "கோணம் = |30H − 5.5M| = |90 − 55| = <mark class=\"key\">35°</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மிகை நாட்கள்: சாதாரண ஆண்டு 1, லீப் ஆண்டு 2 · 7 நாட்களுக்குப் பின் அதே கிழமை.</li><li>லீப் ஆண்டு: 4-ஆல் வகுபடும்; நூற்றாண்டு ஆண்டுகள் 400-ஆல் வகுபட வேண்டும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -216,7 +356,17 @@
       "72"
      ],
      "answer": 2,
-     "explanation": "Rule: a + b means (a + b) × (a − b). Check: 39, 11 ✓ → 9 + 8 = <mark class=\"key\">17</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Try common rules: a × b ± a, a² + b², a × b + (a + b), (a + b) × (a − b).</li><li>The rule must work for EVERY given example before you use it.</li></ul></div>"
+     "explanation": "Rule: a + b means (a + b) × (a − b). Check: 39, 11 ✓ → 9 + 8 = <mark class=\"key\">17</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Try common rules: a × b ± a, a² + b², a × b + (a + b), (a + b) × (a − b).</li><li>The rule must work for EVERY given example before you use it.</li></ul></div>",
+     "ta": {
+      "text": "8 + 5 = 39, 6 + 5 = 11 எனில், 9 + 8 = ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "விதி: a + b என்பது (a + b) × (a − b). சரிபார்ப்பு: 39, 11 ✓ → 9 + 8 = <mark class=\"key\">17</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பொதுவான விதிகளை முயல்க: a × b ± a, a² + b², a × b + (a + b), (a + b) × (a − b).</li><li>விதியைப் பயன்படுத்தும் முன் அது கொடுக்கப்பட்ட ஒவ்வோர் எடுத்துக்காட்டுக்கும் பொருந்த வேண்டும்.</li></ul></div>"
+     }
     }
    ]
   },
@@ -234,7 +384,17 @@
       "Land tenure system"
      ],
      "answer": 1,
-     "explanation": "In the <mark class=\"key\">Mahalwari system</mark> (Holt Mackenzie, 1822; North-West Provinces, Punjab) revenue was fixed on the whole village (mahal).<div class=\"pts\"><b>📚 Also know</b><ul><li>Zamindari (Permanent Settlement, Cornwallis, 1793) · Ryotwari (Munro and Read, Madras).</li></ul></div>"
+     "explanation": "In the <mark class=\"key\">Mahalwari system</mark> (Holt Mackenzie, 1822; North-West Provinces, Punjab) revenue was fixed on the whole village (mahal).<div class=\"pts\"><b>📚 Also know</b><ul><li>Zamindari (Permanent Settlement, Cornwallis, 1793) · Ryotwari (Munro and Read, Madras).</li></ul></div>",
+     "ta": {
+      "text": "எந்த முறையில் நில உடைமை ஒரு கூட்டு அமைப்பிடம் (கிராமச் சமூகம்) இருந்தது?",
+      "options": [
+       "ஜமீன்தாரி முறை",
+       "மகல்வாரி முறை",
+       "இரயத்துவாரி முறை",
+       "நில உடைமை முறை"
+      ],
+      "explanation": "<mark class=\"key\">மகல்வாரி முறையில்</mark> (ஹோல்ட் மெக்கன்சி, 1822; வடமேற்கு மாகாணங்கள், பஞ்சாப்) வருவாய் முழுக் கிராமத்தின் (மகல்) மீதும் நிர்ணயிக்கப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஜமீன்தாரி (நிலையான நிலவரித் திட்டம், காரன்வாலிஸ், 1793) · இரயத்துவாரி (மன்றோ, ரீட், சென்னை).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -247,7 +407,17 @@
       "Both (A) and (R) are true but (R) is not the correct explanation of (A)"
      ],
      "answer": 1,
-     "explanation": "Kumarappa's 'Economy of Permanence' stressed living in harmony with nature, so Guha called him the Green Gandhian. <mark class=\"key\">Both true, (R) explains (A)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>J.C. Kumarappa (from Thanjavur) — Gandhian economist, village industries.</li></ul></div>"
+     "explanation": "Kumarappa's 'Economy of Permanence' stressed living in harmony with nature, so Guha called him the Green Gandhian. <mark class=\"key\">Both true, (R) explains (A)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>J.C. Kumarappa (from Thanjavur) — Gandhian economist, village industries.</li></ul></div>",
+     "ta": {
+      "text": "கூற்று (A): ராமச்சந்திர குஹா ஜே.சி. குமரப்பாவை 'பசுமைக் காந்தியவாதி' என்கிறார்.<br>காரணம் (R): குமரப்பா இந்தியாவில் நவீனச் சுற்றுச்சூழல் சிந்தனையின் நிறுவனர்களில் ஒருவர்.",
+      "options": [
+       "(A) சரி, (R) தவறு",
+       "(A), (R) இரண்டும் சரி; (R) என்பது (A)-க்குச் சரியான விளக்கம்",
+       "(A) தவறு, (R) சரி",
+       "(A), (R) இரண்டும் சரி; ஆனால் (R) என்பது (A)-க்குச் சரியான விளக்கம் அல்ல"
+      ],
+      "explanation": "குமரப்பாவின் 'நிலைத்த பொருளாதாரம்' (Economy of Permanence) இயற்கையுடன் இயைந்து வாழ்வதை வலியுறுத்தியது; எனவே குஹா அவரைப் பசுமைக் காந்தியவாதி என்றார். <mark class=\"key\">இரண்டும் சரி; (R), (A)-ஐ விளக்குகிறது</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஜே.சி. குமரப்பா (தஞ்சாவூர்) — காந்தியப் பொருளியலாளர், கிராமத் தொழில்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -260,7 +430,17 @@
       "Inequality"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">Dualism</mark> (J.H. Boeke) — modern and traditional sectors existing side by side.<div class=\"pts\"><b>📚 Also know</b><ul><li>Lewis model: surplus labour moves from the traditional to the modern sector.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Dualism</mark> (J.H. Boeke) — modern and traditional sectors existing side by side.<div class=\"pts\"><b>📚 Also know</b><ul><li>Lewis model: surplus labour moves from the traditional to the modern sector.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு பொருளாதாரத்தில் இரு வேறுபட்ட அம்சங்கள் (எ.கா. நவீன, மரபுத் துறைகள்) இணைந்திருப்பதைக் குறிக்கும் சொல்",
+      "options": [
+       "தொழில்நுட்பம்",
+       "சார்புநிலை",
+       "இரட்டைத்தன்மை (Dualism)",
+       "ஏற்றத்தாழ்வு"
+      ],
+      "explanation": "<mark class=\"key\">இரட்டைத்தன்மை</mark> (ஜே.எச். போக்கே) — நவீன, மரபுத் துறைகள் அருகருகே இருத்தல்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>லூயிஸ் மாதிரி: உபரி உழைப்பு மரபுத் துறையிலிருந்து நவீனத் துறைக்கு நகர்கிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -273,7 +453,17 @@
       "Both (A) and (R) are true but (R) is not the correct explanation of (A)"
      ],
      "answer": 1,
-     "explanation": "Small, fragmented holdings and low motivation/resources keep yields low. <mark class=\"key\">(R) explains (A)</mark> (as per the official key).<div class=\"pts\"><b>📚 Also know</b><ul><li>Other causes: dependence on monsoon, low use of inputs.</li></ul></div>"
+     "explanation": "Small, fragmented holdings and low motivation/resources keep yields low. <mark class=\"key\">(R) explains (A)</mark> (as per the official key).<div class=\"pts\"><b>📚 Also know</b><ul><li>Other causes: dependence on monsoon, low use of inputs.</li></ul></div>",
+     "ta": {
+      "text": "கூற்று (A): இந்தியாவில் நிலத்தின் உற்பத்தித்திறன் குறைவு.<br>காரணம் (R): சிறு விவசாயிகள் அதிகம் உற்பத்தி செய்ய ஊக்கம் பெறுவதில்லை.",
+      "options": [
+       "(A) சரி, (R) தவறு",
+       "(A), (R) இரண்டும் சரி; (R) என்பது (A)-க்குச் சரியான விளக்கம்",
+       "(A) தவறு, (R) சரி",
+       "(A), (R) இரண்டும் சரி; ஆனால் (R) என்பது (A)-க்குச் சரியான விளக்கம் அல்ல"
+      ],
+      "explanation": "சிறிய, துண்டாடப்பட்ட நிலங்களும் குறைந்த ஊக்கம்/வளங்களும் மகசூலைக் குறைவாக வைக்கின்றன. <mark class=\"key\">(R), (A)-ஐ விளக்குகிறது</mark> (அதிகாரப்பூர்வ விடைக்குறிப்பின்படி).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பிற காரணங்கள்: பருவமழையைச் சார்ந்திருத்தல், இடுபொருட்களின் குறைந்த பயன்பாடு.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -286,7 +476,17 @@
       "Pump City — Coimbatore"
      ],
      "answer": 1,
-     "explanation": "Karur is the 'Home Textile City'. Erode is known as 'Loom City' / turmeric city. So <mark class=\"key\">Home Textile City — Erode</mark> is wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tiruppur — knitwear (Dollar City) · Coimbatore — Manchester of South India.</li></ul></div>"
+     "explanation": "Karur is the 'Home Textile City'. Erode is known as 'Loom City' / turmeric city. So <mark class=\"key\">Home Textile City — Erode</mark> is wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tiruppur — knitwear (Dollar City) · Coimbatore — Manchester of South India.</li></ul></div>",
+     "ta": {
+      "text": "இவற்றுள் தவறாகப் பொருத்தப்பட்டது எது?",
+      "options": [
+       "தமிழ்நாட்டின் நுழைவாயில் — தூத்துக்குடி",
+       "வீட்டு ஜவுளி நகரம் — ஈரோடு",
+       "எஃகு நகரம் — சேலம்",
+       "பம்ப் நகரம் — கோயம்புத்தூர்"
+      ],
+      "explanation": "கரூரே 'வீட்டு ஜவுளி நகரம்'. ஈரோடு 'தறி நகரம்' / மஞ்சள் நகரம் எனப்படுகிறது. எனவே <mark class=\"key\">வீட்டு ஜவுளி நகரம் — ஈரோடு</mark> தவறு.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>திருப்பூர் — பின்னலாடை (டாலர் நகரம்) · கோயம்புத்தூர் — தென்னிந்தியாவின் மான்செஸ்டர்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -299,7 +499,17 @@
       "1950"
      ],
      "answer": 2,
-     "explanation": "The Madras Estates (Abolition and Conversion into Ryotwari) Act, <mark class=\"key\">1948</mark>, was the first such law.<div class=\"pts\"><b>📚 Also know</b><ul><li>Zamindari was abolished in most States by the mid-1950s.</li><li>Land ceilings were the second stage of reforms.</li></ul></div>"
+     "explanation": "The Madras Estates (Abolition and Conversion into Ryotwari) Act, <mark class=\"key\">1948</mark>, was the first such law.<div class=\"pts\"><b>📚 Also know</b><ul><li>Zamindari was abolished in most States by the mid-1950s.</li><li>Land ceilings were the second stage of reforms.</li></ul></div>",
+     "ta": {
+      "text": "நிலச் சீர்திருத்தத்தின் ஒரு பகுதியாக, இடைத்தரகர்களை (ஜமீன்தாரி) ஒழிப்பது உண்மையில் முதன்முதலில் தொடங்கிய ஆண்டு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "சென்னை எஸ்டேட்டுகள் (ஒழிப்பு மற்றும் இரயத்துவாரியாக மாற்றுதல்) சட்டம், <mark class=\"key\">1948</mark> இத்தகைய முதல் சட்டம்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1950-களின் நடுப்பகுதிக்குள் பெரும்பாலான மாநிலங்களில் ஜமீன்தாரி ஒழிக்கப்பட்டது.</li><li>நில உச்சவரம்பு சீர்திருத்தங்களின் இரண்டாம் கட்டம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -312,7 +522,17 @@
       "K. Brahmananda Reddy"
      ],
      "answer": 0,
-     "explanation": "<mark class=\"key\">Pranab Mukherjee</mark> never headed a Finance Commission. Mahavir Tyagi — 5th, Brahmananda Reddy — 6th, C. Rangarajan — 12th (7th: J.M. Shelat).<div class=\"pts\"><b>📚 Also know</b><ul><li>Finance Commission: Article 280 · first chairman K.C. Neogy.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Pranab Mukherjee</mark> never headed a Finance Commission. Mahavir Tyagi — 5th, Brahmananda Reddy — 6th, C. Rangarajan — 12th (7th: J.M. Shelat).<div class=\"pts\"><b>📚 Also know</b><ul><li>Finance Commission: Article 280 · first chairman K.C. Neogy.</li></ul></div>",
+     "ta": {
+      "text": "இந்திய நிதி ஆணையத்தின் தலைவராக ஒருபோதும் இருந்திராதவர் யார்?",
+      "options": [
+       "பிரணாப் முகர்ஜி",
+       "மகாவீர் தியாகி",
+       "சி. ரங்கராஜன்",
+       "கே. பிரம்மானந்த ரெட்டி"
+      ],
+      "explanation": "<mark class=\"key\">பிரணாப் முகர்ஜி</mark> நிதி ஆணையத்திற்குத் தலைமை தாங்கியதில்லை. மகாவீர் தியாகி — 5-ஆவது, பிரம்மானந்த ரெட்டி — 6-ஆவது, சி. ரங்கராஜன் — 12-ஆவது (7-ஆவது: ஜே.எம். ஷெலாத்).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நிதி ஆணையம்: சட்டப்பிரிவு 280 · முதல் தலைவர் கே.சி. நியோகி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -325,7 +545,17 @@
       "A.K. Chanda"
      ],
      "answer": 2,
-     "explanation": "Dr. <mark class=\"key\">Y.V. Reddy</mark> (former RBI Governor); it raised the States' share of central taxes to 42%.<div class=\"pts\"><b>📚 Also know</b><ul><li>15th FC: N.K. Singh (41%) · 16th FC: Arvind Panagariya.</li><li>K.C. Pant — 10th · A.M. Khusro — 11th · A.K. Chanda — 3rd.</li></ul></div>"
+     "explanation": "Dr. <mark class=\"key\">Y.V. Reddy</mark> (former RBI Governor); it raised the States' share of central taxes to 42%.<div class=\"pts\"><b>📚 Also know</b><ul><li>15th FC: N.K. Singh (41%) · 16th FC: Arvind Panagariya.</li><li>K.C. Pant — 10th · A.M. Khusro — 11th · A.K. Chanda — 3rd.</li></ul></div>",
+     "ta": {
+      "text": "14-ஆவது நிதி ஆணையத்தின் தலைவர் யார்?",
+      "options": [
+       "கே.சி. பந்த்",
+       "ஏ.எம். குஸ்ரோ",
+       "ஒய்.வி. ரெட்டி",
+       "ஏ.கே. சந்தா"
+      ],
+      "explanation": "டாக்டர் <mark class=\"key\">ஒய்.வி. ரெட்டி</mark> (முன்னாள் ரிசர்வ் வங்கி ஆளுநர்); இது மத்திய வரிகளில் மாநிலங்களின் பங்கை 42% ஆக உயர்த்தியது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>15-ஆவது நிதி ஆணையம்: என்.கே. சிங் (41%) · 16-ஆவது: அரவிந்த் பனகாரியா.</li><li>கே.சி. பந்த் — 10-ஆவது · ஏ.எம். குஸ்ரோ — 11-ஆவது · ஏ.கே. சந்தா — 3-ஆவது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -338,7 +568,17 @@
       "(a)3 (b)4 (c)1 (d)2"
      ],
      "answer": 1,
-     "explanation": "Basic — cement · capital — machinery · consumer — cars · intermediate — plywood → <mark class=\"key\">(a)4 (b)3 (c)1 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>The Index of Industrial Production (IIP) is also grouped by use-based categories.</li></ul></div>"
+     "explanation": "Basic — cement · capital — machinery · consumer — cars · intermediate — plywood → <mark class=\"key\">(a)4 (b)3 (c)1 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>The Index of Industrial Production (IIP) is also grouped by use-based categories.</li></ul></div>",
+     "ta": {
+      "text": "பண்டங்களைப் பொருத்துக:<br>(a) அடிப்படைப் பண்டங்கள் (b) மூலதனப் பண்டங்கள் (c) நுகர்வுப் பண்டங்கள் (d) இடைநிலைப் பண்டங்கள்<br>1. கார்கள் 2. ஒட்டுப்பலகை 3. இயந்திரங்கள் 4. சிமெண்ட்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அடிப்படை — சிமெண்ட் · மூலதனம் — இயந்திரங்கள் · நுகர்வு — கார்கள் · இடைநிலை — ஒட்டுப்பலகை → <mark class=\"key\">(a)4 (b)3 (c)1 (d)2</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தொழில் உற்பத்திக் குறியீடும் (IIP) பயன்பாட்டு அடிப்படையிலான வகைகளாகப் பிரிக்கப்படுகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -351,7 +591,17 @@
       "Crowther"
      ],
      "answer": 3,
-     "explanation": "Geoffrey <mark class=\"key\">Crowther</mark>: 'Money is one of the most fundamental of all man's inventions…'<div class=\"pts\"><b>📚 Also know</b><ul><li>Functions of money: medium of exchange, measure of value, store of value, standard of deferred payment.</li></ul></div>"
+     "explanation": "Geoffrey <mark class=\"key\">Crowther</mark>: 'Money is one of the most fundamental of all man's inventions…'<div class=\"pts\"><b>📚 Also know</b><ul><li>Functions of money: medium of exchange, measure of value, store of value, standard of deferred payment.</li></ul></div>",
+     "ta": {
+      "text": "மனிதனின் சமூக வாழ்வில் மற்ற அனைத்திற்கும் அடிப்படையான கண்டுபிடிப்பு பணம் எனக் கூறியவர் யார்?",
+      "options": [
+       "செலிக்மன்",
+       "டால்டன்",
+       "ஃபிஷர்",
+       "குரோதர்"
+      ],
+      "explanation": "ஜெஃப்ரி <mark class=\"key\">குரோதர்</mark>: 'பணம் மனிதனின் மிக அடிப்படையான கண்டுபிடிப்புகளில் ஒன்று…'<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பணத்தின் பணிகள்: பரிமாற்றக் கருவி, மதிப்பின் அளவுகோல், மதிப்பின் சேமிப்பு, தவணைச் செலுத்துகைக்கான அளவுகோல்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -364,7 +614,17 @@
       "Ninth"
      ],
      "answer": 3,
-     "explanation": "<mark class=\"key\">Ninth Plan (1997–2002)</mark> — 'Growth with Social Justice and Equality'.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tenth — reduce poverty, double per-capita income · Eleventh — 'faster and more inclusive growth' · Twelfth — 'faster, more inclusive and sustainable growth'.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Ninth Plan (1997–2002)</mark> — 'Growth with Social Justice and Equality'.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tenth — reduce poverty, double per-capita income · Eleventh — 'faster and more inclusive growth' · Twelfth — 'faster, more inclusive and sustainable growth'.</li></ul></div>",
+     "ta": {
+      "text": "______ ஐந்தாண்டுத் திட்டம் 'சமூகநீதியும் சமத்துவமும் கொண்ட வளர்ச்சி' என்பதில் கவனம் செலுத்தியது.",
+      "options": [
+       "ஆறாவது",
+       "ஏழாவது",
+       "எட்டாவது",
+       "ஒன்பதாவது"
+      ],
+      "explanation": "<mark class=\"key\">ஒன்பதாவது திட்டம் (1997–2002)</mark> — 'சமூகநீதியும் சமத்துவமும் கொண்ட வளர்ச்சி'.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பத்தாவது — வறுமைக் குறைப்பு, தலா வருமானத்தை இருமடங்காக்குதல் · பதினொன்றாவது — 'விரைவான, அதிக உள்ளடக்கிய வளர்ச்சி' · பன்னிரண்டாவது — 'விரைவான, அதிக உள்ளடக்கிய, நிலையான வளர்ச்சி'.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -377,7 +637,17 @@
       "1894"
      ],
      "answer": 1,
-     "explanation": "The Bank of England was founded in <mark class=\"key\">1694</mark>; it was nationalised in 1946.<div class=\"pts\"><b>📚 Also know</b><ul><li>RBI: 1935, nationalised 1949 · Sveriges Riksbank (1668) is the oldest central bank.</li></ul></div>"
+     "explanation": "The Bank of England was founded in <mark class=\"key\">1694</mark>; it was nationalised in 1946.<div class=\"pts\"><b>📚 Also know</b><ul><li>RBI: 1935, nationalised 1949 · Sveriges Riksbank (1668) is the oldest central bank.</li></ul></div>",
+     "ta": {
+      "text": "இங்கிலாந்து வங்கி அமைக்கப்பட்ட ஆண்டு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இங்கிலாந்து வங்கி <mark class=\"key\">1694</mark>-இல் நிறுவப்பட்டது; 1946-இல் தேசியமயமாக்கப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ரிசர்வ் வங்கி: 1935, 1949-இல் தேசியமயம் · ஸ்வெரிஜஸ் ரிக்ஸ்பேங்க் (1668) மிகப் பழமையான மைய வங்கி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -390,7 +660,17 @@
       "2006"
      ],
      "answer": 3,
-     "explanation": "Passed in 2005, it came into force on 2 February <mark class=\"key\">2006</mark> (first in 200 districts, from Anantapur, AP).<div class=\"pts\"><b>📚 Also know</b><ul><li>It guarantees 100 days of wage work a year to every rural household; one-third of workers must be women.</li></ul></div>"
+     "explanation": "Passed in 2005, it came into force on 2 February <mark class=\"key\">2006</mark> (first in 200 districts, from Anantapur, AP).<div class=\"pts\"><b>📚 Also know</b><ul><li>It guarantees 100 days of wage work a year to every rural household; one-third of workers must be women.</li></ul></div>",
+     "ta": {
+      "text": "மகாத்மா காந்தி தேசிய ஊரக வேலை உறுதிச் சட்டம் நடைமுறைக்கு வந்த ஆண்டு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "2005-இல் இயற்றப்பட்ட இச்சட்டம் 2 பிப்ரவரி <mark class=\"key\">2006</mark> அன்று நடைமுறைக்கு வந்தது (முதலில் 200 மாவட்டங்களில், ஆந்திராவின் அனந்தபூரிலிருந்து).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஒவ்வோர் ஊரகக் குடும்பத்துக்கும் ஆண்டுக்கு 100 நாள் கூலி வேலையை இது உறுதி செய்கிறது; பணியாளர்களில் மூன்றில் ஒரு பங்கு பெண்களாக இருக்க வேண்டும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -403,7 +683,17 @@
       "Low density of population"
      ],
      "answer": 1,
-     "explanation": "India is a developing economy marked by <mark class=\"key\">unequal distribution of income and wealth</mark>, along with poverty and unemployment.<div class=\"pts\"><b>📚 Also know</b><ul><li>Inequality is measured by the Gini coefficient and the Lorenz curve.</li></ul></div>"
+     "explanation": "India is a developing economy marked by <mark class=\"key\">unequal distribution of income and wealth</mark>, along with poverty and unemployment.<div class=\"pts\"><b>📚 Also know</b><ul><li>Inequality is measured by the Gini coefficient and the Lorenz curve.</li></ul></div>",
+     "ta": {
+      "text": "இந்தியப் பொருளாதாரத்தின் அடிப்படைப் பண்பு எது?",
+      "options": [
+       "சராசரி இந்தியரின் உயர்ந்த வாழ்க்கைத் தரம்",
+       "வருமானம், செல்வத்தின் சமமற்ற பகிர்வு",
+       "மூலதனத்தில் தன்னிறைவு",
+       "குறைந்த மக்கள்தொகை அடர்த்தி"
+      ],
+      "explanation": "இந்தியா, வறுமை மற்றும் வேலையின்மையுடன் <mark class=\"key\">வருமானம், செல்வத்தின் சமமற்ற பகிர்வைக்</mark> கொண்ட வளரும் பொருளாதாரம்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஏற்றத்தாழ்வு கினி குணகம், லாரன்ஸ் வளைவரை மூலம் அளக்கப்படுகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -416,7 +706,17 @@
       "Government of India"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">Commercial banks</mark> create credit — deposits become loans, which return as new deposits.<div class=\"pts\"><b>📚 Also know</b><ul><li>Credit multiplier = 1/CRR (higher CRR → less credit).</li><li>The RBI controls credit; it is the 'banker's bank'.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Commercial banks</mark> create credit — deposits become loans, which return as new deposits.<div class=\"pts\"><b>📚 Also know</b><ul><li>Credit multiplier = 1/CRR (higher CRR → less credit).</li><li>The RBI controls credit; it is the 'banker's bank'.</li></ul></div>",
+     "ta": {
+      "text": "கடன் உருவாக்கம் யாருடைய பணி?",
+      "options": [
+       "இந்திய ரிசர்வ் வங்கி",
+       "வணிக வங்கிகள்",
+       "இந்திய நாணய ஆணையம்",
+       "இந்திய அரசு"
+      ],
+      "explanation": "<mark class=\"key\">வணிக வங்கிகள்</mark> கடனை உருவாக்குகின்றன — வைப்புகள் கடன்களாகி, மீண்டும் புதிய வைப்புகளாகத் திரும்புகின்றன.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கடன் பெருக்கி = 1/CRR (CRR அதிகமானால் → கடன் குறையும்).</li><li>ரிசர்வ் வங்கி கடனைக் கட்டுப்படுத்துகிறது; அது 'வங்கிகளின் வங்கி'.</li></ul></div>"
+     }
     }
    ]
   }
