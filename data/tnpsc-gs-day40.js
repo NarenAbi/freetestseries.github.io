@@ -29,7 +29,17 @@
       "20%"
      ],
      "answer": 0,
-     "explanation": "Gain = (20 − 16)/16 × 100 = <mark class=\"key\">25%</mark><br><span class=\"tip\">💡 Tip: Divide by the number SOLD (16), not the number bought.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li></ul></div>"
+     "explanation": "Gain = (20 − 16)/16 × 100 = <mark class=\"key\">25%</mark><br><span class=\"tip\">💡 Tip: Divide by the number SOLD (16), not the number bought.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li></ul></div>",
+     "ta": {
+      "text": "20 பேனாக்களின் அடக்கவிலை 16 பேனாக்களின் விற்பனைவிலைக்குச் சமம். இலாப சதவீதம்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இலாபம் = (20 − 16)/16 × 100 = <mark class=\"key\">25%</mark><br><span class=\"tip\">💡 குறிப்பு: வாங்கிய எண்ணிக்கையால் அல்ல, விற்ற எண்ணிக்கையால் (16) வகுக்கவும்.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அடுத்தடுத்த a%, b% மாற்றங்கள் → நிகர மாற்றம் = a + b + ab/100 (குறைவுக்கு − பயன்படுத்துக).</li><li>y-இன் x% = x-இன் y% (எ.கா. 50-இன் 8% = 8-இன் 50% = 4).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "200 cm"
      ],
      "answer": 1,
-     "explanation": "Side = HCF(800, 1200) = <mark class=\"key\">400 cm</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF always divides the LCM; two consecutive numbers always have HCF 1.</li><li>'Greatest number that divides…' → HCF · 'least number divisible by…' → LCM.</li></ul></div>"
+     "explanation": "Side = HCF(800, 1200) = <mark class=\"key\">400 cm</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF always divides the LCM; two consecutive numbers always have HCF 1.</li><li>'Greatest number that divides…' → HCF · 'least number divisible by…' → LCM.</li></ul></div>",
+     "ta": {
+      "text": "ஓர் அறையின் நீளம் 800 செ.மீ., அகலம் 1,200 செ.மீ. தரையில் சரியாகப் பொருந்தும் மிகப்பெரிய சதுர ஓடு (பக்கம்) எது?",
+      "options": [
+       "410 செ.மீ.",
+       "400 செ.மீ.",
+       "800 செ.மீ.",
+       "200 செ.மீ."
+      ],
+      "explanation": "பக்கம் = மீ.பொ.கா.(800, 1200) = <mark class=\"key\">400 செ.மீ.</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மீ.பொ.கா. எப்போதும் மீ.சி.ம.-ஐ வகுக்கும்; அடுத்தடுத்த இரு எண்களின் மீ.பொ.கா. எப்போதும் 1.</li><li>'வகுக்கும் மிகப்பெரிய எண்…' → மீ.பொ.கா. · 'வகுபடும் மிகச்சிறிய எண்…' → மீ.சி.ம.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "8%"
      ],
      "answer": 0,
-     "explanation": "One year's interest = (₹5,120 − ₹4,640)/3 = ₹160; sum = ₹4,640 − 4 × 160 = ₹4,000 → R = 160/4,000 × 100 = <mark class=\"key\">4%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>SI = PRT/100 · Amount = P + SI.</li><li>For SI the interest is the same every year; for CI it grows every year.</li></ul></div>"
+     "explanation": "One year's interest = (₹5,120 − ₹4,640)/3 = ₹160; sum = ₹4,640 − 4 × 160 = ₹4,000 → R = 160/4,000 × 100 = <mark class=\"key\">4%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>SI = PRT/100 · Amount = P + SI.</li><li>For SI the interest is the same every year; for CI it grows every year.</li></ul></div>",
+     "ta": {
+      "text": "தனிவட்டியில் ஒரு தொகை 4 ஆண்டுகளில் ₹4,640 ஆகவும், 7 ஆண்டுகளில் ₹5,120 ஆகவும் ஆகிறது. வட்டி வீதத்தைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஓராண்டு வட்டி = (₹5,120 − ₹4,640)/3 = ₹160; அசல் = ₹4,640 − 4 × 160 = ₹4,000 → R = 160/4,000 × 100 = <mark class=\"key\">4%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனிவட்டி = PRT/100 · தொகை = P + தனிவட்டி.</li><li>தனிவட்டியில் ஒவ்வோர் ஆண்டும் வட்டி ஒன்றே; கூட்டுவட்டியில் அது ஒவ்வோர் ஆண்டும் கூடும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "11%"
      ],
      "answer": 0,
-     "explanation": "R = 100 × SI/(P × T) = 100 × 1,250/(2,500 × 5) = <mark class=\"key\">10%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li><li>For SI the interest is the same every year; for CI it grows every year.</li></ul></div>"
+     "explanation": "R = 100 × SI/(P × T) = 100 × 1,250/(2,500 × 5) = <mark class=\"key\">10%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li><li>For SI the interest is the same every year; for CI it grows every year.</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு என்ன வீதத்தில் ₹2,500, 5 ஆண்டுகளில் ₹1,250 தனிவட்டி தரும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "R = 100 × தனிவட்டி/(P × T) = 100 × 1,250/(2,500 × 5) = <mark class=\"key\">10%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனிவட்டியில் T ஆண்டுகளில் ஒரு தொகை n மடங்கானால் → R = 100(n − 1)/T.</li><li>தனிவட்டியில் ஒவ்வோர் ஆண்டும் வட்டி ஒன்றே; கூட்டுவட்டியில் அது ஒவ்வோர் ஆண்டும் கூடும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "4,000"
      ],
      "answer": 1,
-     "explanation": "Winner 60%, loser 40% → margin = 20% of total = 1,000 → total = 1,000 × 100 ÷ 20 = <mark class=\"key\">5,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li></ul></div>"
+     "explanation": "Winner 60%, loser 40% → margin = 20% of total = 1,000 → total = 1,000 × 100 ÷ 20 = <mark class=\"key\">5,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li></ul></div>",
+     "ta": {
+      "text": "இரு வேட்பாளர்களுக்கு இடையேயான தேர்தலில், ஒருவர் செல்லத்தக்க வாக்குகளில் 40% பெற்று 1,000 வாக்குகளில் தோற்றார். மொத்தச் செல்லத்தக்க வாக்குகளைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "வென்றவர் 60%, தோற்றவர் 40% → வித்தியாசம் = மொத்தத்தின் 20% = 1,000 → மொத்தம் = 1,000 × 100 ÷ 20 = <mark class=\"key\">5,000</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இலாப%, நட்ட% எப்போதும் அடக்கவிலையின் மீது; தள்ளுபடி எப்போதும் குறித்த விலையின் மீது.</li><li>விலை r% உயர்ந்தால் → செலவு மாறாமல் இருக்கப் பயன்பாட்டை r/(100 + r) × 100% குறைக்கவும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "528 m"
      ],
      "answer": 0,
-     "explanation": "One revolution = circumference = 2 × 22/7 × 42 = 264 cm → 100 × 264 = 26,400 cm = <mark class=\"key\">264 m</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Rhombus area = ½ d₁d₂ · square area = ½ (diagonal)².</li><li>Side up by x% → area up by (2x + x²/100)%.</li></ul></div>"
+     "explanation": "One revolution = circumference = 2 × 22/7 × 42 = 264 cm → 100 × 264 = 26,400 cm = <mark class=\"key\">264 m</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Rhombus area = ½ d₁d₂ · square area = ½ (diagonal)².</li><li>Side up by x% → area up by (2x + x²/100)%.</li></ul></div>",
+     "ta": {
+      "text": "42 செ.மீ. ஆரமுள்ள ஒரு சக்கரம் 100 சுற்றுகள் சுற்றுகிறது. அது எவ்வளவு தொலைவு செல்லும்? (π = 22/7)",
+      "options": [
+       "264 மீ.",
+       "286 மீ.",
+       "132 மீ.",
+       "528 மீ."
+      ],
+      "explanation": "ஒரு சுற்று = சுற்றளவு = 2 × 22/7 × 42 = 264 செ.மீ. → 100 × 264 = 26,400 செ.மீ. = <mark class=\"key\">264 மீ.</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சாய்சதுரப் பரப்பு = ½ d₁d₂ · சதுரப் பரப்பு = ½ (மூலைவிட்டம்)².</li><li>பக்கம் x% கூடினால் → பரப்பளவு (2x + x²/100)% கூடும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "10% loss"
      ],
      "answer": 0,
-     "explanation": "Loss = ₹60 on cost ₹1,200 → 60/1200 × 100 = <mark class=\"key\">5% loss</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li></ul></div>"
+     "explanation": "Loss = ₹60 on cost ₹1,200 → 60/1200 × 100 = <mark class=\"key\">5% loss</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li></ul></div>",
+     "ta": {
+      "text": "₹1,200-க்கு வாங்கிய ஒரு பொருள் ₹1,140-க்கு விற்கப்படுகிறது. நட்ட சதவீதத்தைக் காண்க.",
+      "options": [
+       "5% நட்டம்",
+       "5 5/19% நட்டம்",
+       "5% இலாபம்",
+       "10% நட்டம்"
+      ],
+      "explanation": "அடக்கவிலை ₹1,200-இல் நட்டம் ₹60 → 60/1200 × 100 = <mark class=\"key\">5% நட்டம்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>y-இன் x% = x-இன் y% (எ.கா. 50-இன் 8% = 8-இன் 50% = 4).</li><li>அடுத்தடுத்த a%, b% மாற்றங்கள் → நிகர மாற்றம் = a + b + ab/100 (குறைவுக்கு − பயன்படுத்துக).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "770 cm³"
      ],
      "answer": 3,
-     "explanation": "V = ⅓πr²h = ⅓ × 22/7 × 7² × 15 = <mark class=\"key\">770 cm³</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Cylinder: V = πr²h, CSA = 2πrh · cone: V = ⅓πr²h, CSA = πrl.</li><li>1 m³ = 1000 litres · 1 litre = 1000 cm³.</li></ul></div>"
+     "explanation": "V = ⅓πr²h = ⅓ × 22/7 × 7² × 15 = <mark class=\"key\">770 cm³</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Cylinder: V = πr²h, CSA = 2πrh · cone: V = ⅓πr²h, CSA = πrl.</li><li>1 m³ = 1000 litres · 1 litre = 1000 cm³.</li></ul></div>",
+     "ta": {
+      "text": "7 செ.மீ. ஆரமும் 15 செ.மீ. உயரமும் உள்ள கூம்பின் கனஅளவைக் காண்க. (π = 22/7)",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "V = ⅓πr²h = ⅓ × 22/7 × 7² × 15 = <mark class=\"key\">770 செ.மீ.³</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>உருளை: V = πr²h, வளைபரப்பு = 2πrh · கூம்பு: V = ⅓πr²h, வளைபரப்பு = πrl.</li><li>1 மீ.³ = 1000 லிட்டர் · 1 லிட்டர் = 1000 செ.மீ.³.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "35"
      ],
      "answer": 3,
-     "explanation": "a<sub>n</sub> = a + (n − 1)d = 7 + 14 × 2 = <mark class=\"key\">35</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1² + 2² + … + n² = n(n + 1)(2n + 1)/6 · 1³ + … + n³ = [n(n + 1)/2]².</li><li>1 + 2 + … + n = n(n + 1)/2 · sum of first n odd numbers = n².</li></ul></div>"
+     "explanation": "a<sub>n</sub> = a + (n − 1)d = 7 + 14 × 2 = <mark class=\"key\">35</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1² + 2² + … + n² = n(n + 1)(2n + 1)/6 · 1³ + … + n³ = [n(n + 1)/2]².</li><li>1 + 2 + … + n = n(n + 1)/2 · sum of first n odd numbers = n².</li></ul></div>",
+     "ta": {
+      "text": "7, 9, 11, … என்ற கூட்டுத்தொடரின் 15-ஆவது உறுப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "a<sub>n</sub> = a + (n − 1)d = 7 + 14 × 2 = <mark class=\"key\">35</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1² + 2² + … + n² = n(n + 1)(2n + 1)/6 · 1³ + … + n³ = [n(n + 1)/2]².</li><li>1 + 2 + … + n = n(n + 1)/2 · முதல் n ஒற்றை எண்களின் கூடுதல் = n².</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "176 m²"
      ],
      "answer": 2,
-     "explanation": "Outer = 24 × 19 = 456 m², lawn = 300 m² → path = <mark class=\"key\">156 m²</mark><br><span class=\"tip\">💡 Tip: Outside path area = 2w(l + b) + 4w².</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Rectangle: area lb, perimeter 2(l + b), diagonal √(l² + b²).</li><li>Rhombus area = ½ d₁d₂ · square area = ½ (diagonal)².</li></ul></div>"
+     "explanation": "Outer = 24 × 19 = 456 m², lawn = 300 m² → path = <mark class=\"key\">156 m²</mark><br><span class=\"tip\">💡 Tip: Outside path area = 2w(l + b) + 4w².</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Rectangle: area lb, perimeter 2(l + b), diagonal √(l² + b²).</li><li>Rhombus area = ½ d₁d₂ · square area = ½ (diagonal)².</li></ul></div>",
+     "ta": {
+      "text": "20 மீ. × 15 மீ. அளவுள்ள செவ்வக வடிவப் புல்வெளியைச் சுற்றி வெளிப்புறமாக 2 மீ. அகலமுள்ள பாதை உள்ளது. பாதையின் பரப்பளவைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "வெளிப்பரப்பு = 24 × 19 = 456 மீ.², புல்வெளி = 300 மீ.² → பாதை = <mark class=\"key\">156 மீ.²</mark><br><span class=\"tip\">💡 குறிப்பு: வெளிப்புறப் பாதையின் பரப்பு = 2w(l + b) + 4w².</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>செவ்வகம்: பரப்பளவு lb, சுற்றளவு 2(l + b), மூலைவிட்டம் √(l² + b²).</li><li>சாய்சதுரப் பரப்பு = ½ d₁d₂ · சதுரப் பரப்பு = ½ (மூலைவிட்டம்)².</li></ul></div>"
+     }
     }
    ]
   },
@@ -164,7 +264,17 @@
       "42"
      ],
      "answer": 2,
-     "explanation": "Replace the symbols: 20 + 5 × 7 − 10 → BODMAS → <mark class=\"key\">45</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>BODMAS: Brackets, Orders, Division, Multiplication, Addition, Subtraction.</li><li>Replace every symbol first, then apply BODMAS.</li></ul></div>"
+     "explanation": "Replace the symbols: 20 + 5 × 7 − 10 → BODMAS → <mark class=\"key\">45</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>BODMAS: Brackets, Orders, Division, Multiplication, Addition, Subtraction.</li><li>Replace every symbol first, then apply BODMAS.</li></ul></div>",
+     "ta": {
+      "text": "'−' என்பது ×, '×' என்பது −, '÷' என்பது + எனில், 20 ÷ 5 − 7 × 10-இன் மதிப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "குறிகளை மாற்ற: 20 + 5 × 7 − 10 → BODMAS → <mark class=\"key\">45</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>BODMAS: அடைப்புக்குறி, அடுக்கு, வகுத்தல், பெருக்கல், கூட்டல், கழித்தல்.</li><li>முதலில் எல்லாக் குறிகளையும் மாற்றி, பின் BODMAS-ஐப் பயன்படுத்துக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -177,7 +287,17 @@
       "EC"
      ],
      "answer": 0,
-     "explanation": "Each letter moves +2 → AC becomes <mark class=\"key\">CE</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Letter positions: A1 E5 J10 O15 T20 Z26 — remember 'EJOTY' (5, 10, 15, 20, 25).</li><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li></ul></div>"
+     "explanation": "Each letter moves +2 → AC becomes <mark class=\"key\">CE</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Letter positions: A1 E5 J10 O15 T20 Z26 — remember 'EJOTY' (5, 10, 15, 20, 25).</li><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li></ul></div>",
+     "ta": {
+      "text": "GJ : IL :: AC : ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஒவ்வோர் எழுத்தும் +2 நகர்கிறது → AC என்பது <mark class=\"key\">CE</mark> ஆகும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எழுத்து இடங்கள்: A1 E5 J10 O15 T20 Z26 — 'EJOTY' (5, 10, 15, 20, 25) என நினைவில் கொள்க.</li><li>எதிர் எழுத்துகளின் கூடுதல் 27: A–Z, B–Y, C–X, M–N.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -190,7 +310,17 @@
       "57"
      ],
      "answer": 1,
-     "explanation": "Pattern: add 9 each time → <mark class=\"key\">56</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li><li>Check differences first; if they grow, check the differences of the differences.</li></ul></div>"
+     "explanation": "Pattern: add 9 each time → <mark class=\"key\">56</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li><li>Check differences first; if they grow, check the differences of the differences.</li></ul></div>",
+     "ta": {
+      "text": "அடுத்த உறுப்பைக் காண்க: 11, 20, 29, 38, 47, ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: ஒவ்வொரு முறையும் 9 கூட்டுக → <mark class=\"key\">56</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1–20 வரையிலான வர்க்கங்களும் 1–12 வரையிலான கனங்களும் தொடர் வினாக்களில் நேரத்தை மிச்சப்படுத்தும்.</li><li>முதலில் வித்தியாசங்களைப் பாருங்கள்; அவை கூடினால், வித்தியாசங்களின் வித்தியாசங்களைப் பாருங்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -203,7 +333,17 @@
       "Nephew"
      ],
      "answer": 3,
-     "explanation": "The only son of Meena's mother is Meena's brother; his son is Meena's nephew. → <mark class=\"key\">Nephew</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Only son of my father' = me (if I am male) · 'my mother's only daughter' = me (if I am female) or my sister.</li><li>Draw a small family tree: + for male, − for female, = for couple.</li></ul></div>"
+     "explanation": "The only son of Meena's mother is Meena's brother; his son is Meena's nephew. → <mark class=\"key\">Nephew</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Only son of my father' = me (if I am male) · 'my mother's only daughter' = me (if I am female) or my sister.</li><li>Draw a small family tree: + for male, − for female, = for couple.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு சிறுவனைச் சுட்டிக்காட்டி மீனா, 'இவன் என் தாயின் ஒரே மகனின் மகன்' என்றார். அந்தச் சிறுவனுக்கும் மீனாவுக்கும் உள்ள உறவு என்ன?",
+      "options": [
+       "ஒன்றுவிட்ட உறவினர்",
+       "மகன்",
+       "சகோதரர்",
+       "சகோதரரின் மகன் (மருமகன்)"
+      ],
+      "explanation": "மீனாவின் தாயின் ஒரே மகன் மீனாவின் சகோதரர்; அவரது மகன் மீனாவுக்கு மருமகன். → <mark class=\"key\">சகோதரரின் மகன் (மருமகன்)</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>'என் தந்தையின் ஒரே மகன்' = நான் (நான் ஆணாக இருந்தால்) · 'என் தாயின் ஒரே மகள்' = நான் (நான் பெண்ணாக இருந்தால்) அல்லது என் சகோதரி.</li><li>சிறிய குடும்ப மரம் வரைக: ஆணுக்கு +, பெண்ணுக்கு −, தம்பதிக்கு =.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -216,7 +356,17 @@
       "17 km"
      ],
      "answer": 1,
-     "explanation": "The two walks are at right angles → distance = √(5² + 12²) = <mark class=\"key\">13 km</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Pythagorean triples (3-4-5, 6-8-10, 5-12-13) give the shortest distance quickly.</li><li>Directions: N up, S down, E right, W left — draw it.</li></ul></div>"
+     "explanation": "The two walks are at right angles → distance = √(5² + 12²) = <mark class=\"key\">13 km</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Pythagorean triples (3-4-5, 6-8-10, 5-12-13) give the shortest distance quickly.</li><li>Directions: N up, S down, E right, W left — draw it.</li></ul></div>",
+     "ta": {
+      "text": "விஜய் 5 கி.மீ. தெற்கே நடந்து, பின் 12 கி.மீ. கிழக்கே நடக்கிறார். தொடக்கப் புள்ளியிலிருந்து விஜய் எவ்வளவு தொலைவில் உள்ளார்?",
+      "options": [
+       "7 கி.மீ.",
+       "13 கி.மீ.",
+       "14 கி.மீ.",
+       "17 கி.மீ."
+      ],
+      "explanation": "இரு நடைகளும் செங்கோணத்தில் உள்ளன → தொலைவு = √(5² + 12²) = <mark class=\"key\">13 கி.மீ.</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பிதாகரஸ் மூவெண்கள் (3-4-5, 6-8-10, 5-12-13) குறுகிய தொலைவை விரைவாகத் தரும்.</li><li>திசைகள்: வடக்கு மேலே, தெற்கு கீழே, கிழக்கு வலது, மேற்கு இடது — படம் வரைக.</li></ul></div>"
+     }
     }
    ]
   },
@@ -234,7 +384,17 @@
       "Free treatment for road accident victims in the first 48 hours"
      ],
      "answer": 3,
-     "explanation": "It gives <mark class=\"key\">free emergency treatment for the first 48 hours</mark> to road accident victims in listed hospitals (2021).<div class=\"pts\"><b>📚 Also know</b><ul><li>'Makkalai Thedi Maruthuvam' — health care at the doorstep.</li><li>CM's Comprehensive Health Insurance Scheme covers costly treatments.</li></ul></div>"
+     "explanation": "It gives <mark class=\"key\">free emergency treatment for the first 48 hours</mark> to road accident victims in listed hospitals (2021).<div class=\"pts\"><b>📚 Also know</b><ul><li>'Makkalai Thedi Maruthuvam' — health care at the doorstep.</li><li>CM's Comprehensive Health Insurance Scheme covers costly treatments.</li></ul></div>",
+     "ta": {
+      "text": "'இன்னுயிர் காப்போம் – நம்மைக் காக்கும் 48' வழங்குவது",
+      "options": [
+       "48 நாள் கூலி வேலைவாய்ப்பு",
+       "ஒவ்வொரு மாவட்டத்திலும் 48 இலவச மருத்துவ முகாம்கள்",
+       "48 வகைப் பயிர்களுக்குக் காப்பீடு",
+       "சாலை விபத்தில் பாதிக்கப்பட்டோருக்கு முதல் 48 மணி நேரத்தில் இலவச சிகிச்சை"
+      ],
+      "explanation": "பட்டியலிடப்பட்ட மருத்துவமனைகளில் சாலை விபத்தில் பாதிக்கப்பட்டோருக்கு <mark class=\"key\">முதல் 48 மணி நேர இலவச அவசர சிகிச்சையை</mark> இது வழங்குகிறது (2021).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>'மக்களைத் தேடி மருத்துவம்' — வீட்டு வாசலில் மருத்துவ சேவை.</li><li>முதலமைச்சரின் விரிவான மருத்துவக் காப்பீட்டுத் திட்டம் அதிக செலவுள்ள சிகிச்சைகளை உள்ளடக்குகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -247,7 +407,17 @@
       "Coding for higher secondary students"
      ],
      "answer": 2,
-     "explanation": "Ennum Ezhuthum (2022) aims to ensure every child of <mark class=\"key\">classes 1–3</mark> can read and do basic maths.<div class=\"pts\"><b>📚 Also know</b><ul><li>Same goal as the national NIPUN Bharat mission.</li><li>Tamil Nadu has one of the highest Gross Enrolment Ratios in higher education among major States.</li></ul></div>"
+     "explanation": "Ennum Ezhuthum (2022) aims to ensure every child of <mark class=\"key\">classes 1–3</mark> can read and do basic maths.<div class=\"pts\"><b>📚 Also know</b><ul><li>Same goal as the national NIPUN Bharat mission.</li><li>Tamil Nadu has one of the highest Gross Enrolment Ratios in higher education among major States.</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாட்டுப் பள்ளிகளில் 'எண்ணும் எழுத்தும்' கவனம் செலுத்துவது",
+      "options": [
+       "விளையாட்டுப் பயிற்சி",
+       "கல்லூரியில் வேலைவாய்ப்பு வழிகாட்டல்",
+       "1 முதல் 3 வகுப்புகளுக்கு அடிப்படை வாசிப்பும் எண்கணிதமும்",
+       "மேல்நிலை மாணவர்களுக்குக் கணினி நிரலாக்கம்"
+      ],
+      "explanation": "எண்ணும் எழுத்தும் (2022) <mark class=\"key\">1–3 வகுப்புகளின்</mark> ஒவ்வொரு குழந்தையும் படிக்கவும் அடிப்படைக் கணிதம் செய்யவும் முடிவதை உறுதி செய்ய இலக்கு வைத்துள்ளது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தேசிய NIPUN பாரத் இயக்கத்தின் அதே நோக்கம்.</li><li>பெரிய மாநிலங்களுள் உயர்கல்வியில் அதிக மொத்தச் சேர்க்கை விகிதம் கொண்ட மாநிலங்களில் தமிழ்நாடும் ஒன்று.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -260,7 +430,17 @@
       "Build hostels for working women"
      ],
      "answer": 1,
-     "explanation": "It aims to build <mark class=\"key\">concrete houses for families living in huts</mark> in villages (target: 8 lakh houses by 2030).<div class=\"pts\"><b>📚 Also know</b><ul><li>Earlier: Kalaignar Veettu Vasathi Thittam (2010) and the Chief Minister's Solar Powered Green House Scheme (2011).</li><li>Central scheme: PM Awas Yojana (Gramin).</li></ul></div>"
+     "explanation": "It aims to build <mark class=\"key\">concrete houses for families living in huts</mark> in villages (target: 8 lakh houses by 2030).<div class=\"pts\"><b>📚 Also know</b><ul><li>Earlier: Kalaignar Veettu Vasathi Thittam (2010) and the Chief Minister's Solar Powered Green House Scheme (2011).</li><li>Central scheme: PM Awas Yojana (Gramin).</li></ul></div>",
+     "ta": {
+      "text": "'கலைஞர் கனவு இல்லம்' திட்டத்தின் (2024) நோக்கம்",
+      "options": [
+       "மாணவர்களுக்கு இலவச மடிக்கணினி வழங்குதல்",
+       "கிராமப்புறங்களில் குடிசைகளுக்குப் பதிலாகக் கான்கிரீட் வீடுகள் கட்டுதல்",
+       "குழாய் எரிவாயு வழங்குதல்",
+       "பணிபுரியும் பெண்களுக்கு விடுதிகள் கட்டுதல்"
+      ],
+      "explanation": "கிராமங்களில் <mark class=\"key\">குடிசைகளில் வாழும் குடும்பங்களுக்குக் கான்கிரீட் வீடுகள்</mark> கட்டுவது இதன் நோக்கம் (இலக்கு: 2030-க்குள் 8 லட்சம் வீடுகள்).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முன்பு: கலைஞர் வீட்டு வசதித் திட்டம் (2010), முதலமைச்சரின் சூரிய ஒளி பசுமை வீடு திட்டம் (2011).</li><li>மத்தியத் திட்டம்: பிரதம மந்திரி ஆவாஸ் யோஜனா (கிராமின்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -273,7 +453,17 @@
       "Hold Assembly sessions in districts"
      ],
      "answer": 0,
-     "explanation": "Petitions were collected from people across Tamil Nadu with a promise to <mark class=\"key\">solve them within 100 days</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>It led to the 'Mudhalvarin Mugavari' department for grievances.</li><li>CM Helpline number: 1100.</li></ul></div>"
+     "explanation": "Petitions were collected from people across Tamil Nadu with a promise to <mark class=\"key\">solve them within 100 days</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>It led to the 'Mudhalvarin Mugavari' department for grievances.</li><li>CM Helpline number: 1100.</li></ul></div>",
+     "ta": {
+      "text": "'உங்கள் தொகுதியில் முதலமைச்சர்' (2021) என்பது",
+      "options": [
+       "மக்களின் மனுக்களைப் பெற்று 100 நாட்களுக்குள் தீர்க்கும் திட்டம்",
+       "சட்டமன்ற உறுப்பினர்களுக்கு மடிக்கணினி வழங்குதல்",
+       "கிராம விளையாட்டுப் போட்டிகள் நடத்துதல்",
+       "மாவட்டங்களில் சட்டமன்றக் கூட்டங்கள் நடத்துதல்"
+      ],
+      "explanation": "தமிழ்நாடு முழுவதும் மக்களிடமிருந்து மனுக்கள் பெறப்பட்டு, <mark class=\"key\">100 நாட்களுக்குள் தீர்க்கப்படும்</mark> என்ற உறுதி அளிக்கப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இது குறைதீர்ப்புக்கான 'முதல்வரின் முகவரி' துறைக்கு வழிவகுத்தது.</li><li>முதல்வர் உதவி மைய எண்: 1100.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -286,7 +476,17 @@
       "Tamil Nadu Slum Clearance Board"
      ],
      "answer": 3,
-     "explanation": "The <mark class=\"key\">Tamil Nadu Slum Clearance Board</mark> (1970, India's first such board) was renamed in 2021.<div class=\"pts\"><b>📚 Also know</b><ul><li>TWAD Board — drinking water · CMDA — planning of the Chennai region · TNHB — housing.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">Tamil Nadu Slum Clearance Board</mark> (1970, India's first such board) was renamed in 2021.<div class=\"pts\"><b>📚 Also know</b><ul><li>TWAD Board — drinking water · CMDA — planning of the Chennai region · TNHB — housing.</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாடு நகர்ப்புற வாழ்விட மேம்பாட்டு வாரியம் முன்பு எவ்வாறு அழைக்கப்பட்டது?",
+      "options": [
+       "தமிழ்நாடு வீட்டுவசதி வாரியம்",
+       "சென்னை பெருநகர வளர்ச்சிக் குழுமம்",
+       "தமிழ்நாடு குடிநீர் வடிகால் வாரியம்",
+       "தமிழ்நாடு குடிசைப் பகுதி மாற்று வாரியம்"
+      ],
+      "explanation": "<mark class=\"key\">தமிழ்நாடு குடிசைப் பகுதி மாற்று வாரியம்</mark> (1970, இந்தியாவின் முதல் இத்தகைய வாரியம்) 2021-இல் பெயர் மாற்றப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>TWAD வாரியம் — குடிநீர் · CMDA — சென்னைப் பகுதித் திட்டமிடல் · TNHB — வீட்டுவசதி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -299,7 +499,17 @@
       "Gujarat"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">Tamil Nadu</mark> has the most factories and the most factory workers in India.<div class=\"pts\"><b>📚 Also know</b><ul><li>Industrial hubs: Chennai (automobiles, electronics), Coimbatore (textiles, pumps), Tiruppur (knitwear), Hosur (vehicles).</li><li>SIPCOT (1971) develops industrial parks · TIDCO (1965) promotes large industries.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Tamil Nadu</mark> has the most factories and the most factory workers in India.<div class=\"pts\"><b>📚 Also know</b><ul><li>Industrial hubs: Chennai (automobiles, electronics), Coimbatore (textiles, pumps), Tiruppur (knitwear), Hosur (vehicles).</li><li>SIPCOT (1971) develops industrial parks · TIDCO (1965) promotes large industries.</li></ul></div>",
+     "ta": {
+      "text": "தொழிற்சாலைகளின் ஆண்டாய்வின்படி, இந்தியாவில் அதிகத் தொழிற்சாலைகள் உள்ள மாநிலம் எது?",
+      "options": [
+       "மகாராஷ்டிரா",
+       "உத்தரப் பிரதேசம்",
+       "தமிழ்நாடு",
+       "குஜராத்"
+      ],
+      "explanation": "இந்தியாவில் அதிகத் தொழிற்சாலைகளும் அதிகத் தொழிற்சாலைத் தொழிலாளர்களும் <mark class=\"key\">தமிழ்நாட்டில்</mark> உள்ளனர்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தொழில் மையங்கள்: சென்னை (வாகனங்கள், மின்னணுவியல்), கோயம்புத்தூர் (ஜவுளி, பம்புகள்), திருப்பூர் (பின்னலாடை), ஓசூர் (வாகனங்கள்).</li><li>SIPCOT (1971) தொழிற்பூங்காக்களை உருவாக்குகிறது · TIDCO (1965) பெரிய தொழில்களை ஊக்குவிக்கிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -312,7 +522,17 @@
       "TNPL"
      ],
      "answer": 1,
-     "explanation": "TIDEL Park was promoted by TIDCO and <mark class=\"key\">ELCOT</mark> (Electronics Corporation of Tamil Nadu).<div class=\"pts\"><b>📚 Also know</b><ul><li>The IT corridor on Old Mahabalipuram Road (OMR) is called Rajiv Gandhi Salai.</li><li>Tamil Nadu is among India's top software exporters.</li></ul></div>"
+     "explanation": "TIDEL Park was promoted by TIDCO and <mark class=\"key\">ELCOT</mark> (Electronics Corporation of Tamil Nadu).<div class=\"pts\"><b>📚 Also know</b><ul><li>The IT corridor on Old Mahabalipuram Road (OMR) is called Rajiv Gandhi Salai.</li><li>Tamil Nadu is among India's top software exporters.</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாட்டின் முதல் தகவல் தொழில்நுட்பப் பூங்காவான டைடல் பார்க் (சென்னை, 2000) TIDCO மற்றும் எந்த நிறுவனத்தால் இணைந்து அமைக்கப்பட்டது?",
+      "options": [
+       "SIPCOT",
+       "ELCOT",
+       "TANSI",
+       "TNPL"
+      ],
+      "explanation": "டைடல் பார்க் TIDCO, <mark class=\"key\">ELCOT</mark> (தமிழ்நாடு மின்னணுக் கழகம்) ஆகியவற்றால் ஊக்குவிக்கப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பழைய மகாபலிபுரம் சாலையிலுள்ள (OMR) தகவல் தொழில்நுட்ப வழித்தடம் ராஜீவ் காந்தி சாலை என அழைக்கப்படுகிறது.</li><li>இந்தியாவின் முன்னணி மென்பொருள் ஏற்றுமதி மாநிலங்களுள் தமிழ்நாடும் ஒன்று.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -325,7 +545,17 @@
       "Career counselling app"
      ],
      "answer": 0,
-     "explanation": "Guidance Tamil Nadu helps investors set up industries — the State's <mark class=\"key\">investment promotion agency</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Nadu holds Global Investors Meets to attract industries.</li><li>Single-window portal: TN Single Window for clearances.</li></ul></div>"
+     "explanation": "Guidance Tamil Nadu helps investors set up industries — the State's <mark class=\"key\">investment promotion agency</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Nadu holds Global Investors Meets to attract industries.</li><li>Single-window portal: TN Single Window for clearances.</li></ul></div>",
+     "ta": {
+      "text": "'வழிகாட்டி தமிழ்நாடு' (Guidance Tamil Nadu) என்பது மாநிலத்தின்",
+      "options": [
+       "முதலீடுகளை ஈர்த்து எளிதாக்கும் முதன்மை முகமை",
+       "சுற்றுலா வழிகாட்டிச் சேவை",
+       "வேளாண் விரிவாக்கச் சேவை",
+       "வேலைவாய்ப்பு ஆலோசனைச் செயலி"
+      ],
+      "explanation": "வழிகாட்டி தமிழ்நாடு முதலீட்டாளர்கள் தொழில் தொடங்க உதவுகிறது — மாநிலத்தின் <mark class=\"key\">முதலீட்டு ஊக்குவிப்பு முகமை</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தொழில்களை ஈர்க்கத் தமிழ்நாடு உலக முதலீட்டாளர்கள் மாநாடுகளை நடத்துகிறது.</li><li>ஒற்றைச் சாளர இணையதளம்: அனுமதிகளுக்கான TN Single Window.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -338,7 +568,17 @@
       "Stamp duty"
      ],
      "answer": 3,
-     "explanation": "<mark class=\"key\">Stamp duty</mark> (and electricity duty, alcohol for drinking, petroleum crude, etc.) stays outside GST.<div class=\"pts\"><b>📚 Also know</b><ul><li>GST came into effect on 1 July 2017 (101st Amendment).</li><li>Tip: GST replaced many indirect taxes — VAT, service tax, central excise, entry tax.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Stamp duty</mark> (and electricity duty, alcohol for drinking, petroleum crude, etc.) stays outside GST.<div class=\"pts\"><b>📚 Also know</b><ul><li>GST came into effect on 1 July 2017 (101st Amendment).</li><li>Tip: GST replaced many indirect taxes — VAT, service tax, central excise, entry tax.</li></ul></div>",
+     "ta": {
+      "text": "GST-இல் இணைக்கப்படாத வரி எது?",
+      "options": [
+       "மதிப்புக்கூட்டு வரி (VAT)",
+       "சேவை வரி",
+       "மத்திய கலால் வரி",
+       "முத்திரைத் தீர்வை"
+      ],
+      "explanation": "<mark class=\"key\">முத்திரைத் தீர்வை</mark> (மின்சார வரி, குடிப்பதற்கான மதுபானம், கச்சா பெட்ரோலியம் முதலியவையும்) GST-க்கு வெளியே உள்ளது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>GST 1 ஜூலை 2017 முதல் நடைமுறைக்கு வந்தது (101-ஆவது திருத்தம்).</li><li>குறிப்பு: GST பல மறைமுக வரிகளுக்குப் பதிலாக வந்தது — மதிப்புக்கூட்டு வரி, சேவை வரி, மத்திய கலால் வரி, நுழைவு வரி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -351,7 +591,17 @@
       "108"
      ],
      "answer": 2,
-     "explanation": "CM Helpline: <mark class=\"key\">1100</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>108 — ambulance · 181 — women's helpline · 1098 — Childline · 104 — health information.</li></ul></div>"
+     "explanation": "CM Helpline: <mark class=\"key\">1100</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>108 — ambulance · 181 — women's helpline · 1098 — Childline · 104 — health information.</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாட்டில் முதல்வர் உதவி மையத்தைத் தொடர்புகொள்ளும் கட்டணமில்லா எண்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "முதல்வர் உதவி மையம்: <mark class=\"key\">1100</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>108 — அவசர ஊர்தி · 181 — மகளிர் உதவி எண் · 1098 — குழந்தைகள் உதவி எண் · 104 — மருத்துவத் தகவல்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -364,7 +614,17 @@
       "1991"
      ],
      "answer": 1,
-     "explanation": "The Lead Bank Scheme began in <mark class=\"key\">1969</mark> (on the Gadgil Study Group and Nariman Committee reports).<div class=\"pts\"><b>📚 Also know</b><ul><li>Same year: 14 major banks were nationalised (19 July 1969).</li><li>Regional Rural Banks were started in 1975.</li></ul></div>"
+     "explanation": "The Lead Bank Scheme began in <mark class=\"key\">1969</mark> (on the Gadgil Study Group and Nariman Committee reports).<div class=\"pts\"><b>📚 Also know</b><ul><li>Same year: 14 major banks were nationalised (19 July 1969).</li><li>Regional Rural Banks were started in 1975.</li></ul></div>",
+     "ta": {
+      "text": "ஒவ்வொரு மாவட்டத்திலும் ஒரு வங்கி கடன் திட்டமிடலுக்குத் தலைமை தாங்கும் முன்னோடி வங்கித் திட்டம் அறிமுகப்படுத்தப்பட்ட ஆண்டு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "முன்னோடி வங்கித் திட்டம் <mark class=\"key\">1969</mark>-இல் தொடங்கியது (காட்கில் ஆய்வுக் குழு, நரிமன் குழு அறிக்கைகளின் அடிப்படையில்).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அதே ஆண்டு: 14 பெரிய வங்கிகள் நாட்டுடைமையாக்கப்பட்டன (19 ஜூலை 1969).</li><li>வட்டார ஊரக வங்கிகள் 1975-இல் தொடங்கப்பட்டன.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -377,7 +637,17 @@
       "1969"
      ],
      "answer": 0,
-     "explanation": "RRBs started on 2 October <mark class=\"key\">1975</mark> (Narasimham Working Group) to give credit to small farmers, artisans and labourers.<div class=\"pts\"><b>📚 Also know</b><ul><li>An RRB is owned by the Centre (50%), the sponsor bank (35%) and the State (15%).</li><li>Tamil Nadu Grama Bank is the RRB in Tamil Nadu.</li></ul></div>"
+     "explanation": "RRBs started on 2 October <mark class=\"key\">1975</mark> (Narasimham Working Group) to give credit to small farmers, artisans and labourers.<div class=\"pts\"><b>📚 Also know</b><ul><li>An RRB is owned by the Centre (50%), the sponsor bank (35%) and the State (15%).</li><li>Tamil Nadu Grama Bank is the RRB in Tamil Nadu.</li></ul></div>",
+     "ta": {
+      "text": "வட்டார ஊரக வங்கிகள் (RRB) அமைக்கப்பட்ட ஆண்டு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "சிறு விவசாயிகள், கைவினைஞர்கள், தொழிலாளர்களுக்குக் கடன் வழங்க வட்டார ஊரக வங்கிகள் 2 அக்டோபர் <mark class=\"key\">1975</mark> அன்று தொடங்கப்பட்டன (நரசிம்மம் செயற்குழு).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வட்டார ஊரக வங்கியின் உரிமை: மத்திய அரசு (50%), ஆதரவு வங்கி (35%), மாநில அரசு (15%).</li><li>தமிழ்நாடு கிராம வங்கி தமிழ்நாட்டிலுள்ள வட்டார ஊரக வங்கி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -390,7 +660,17 @@
       "50%"
      ],
      "answer": 3,
-     "explanation": "Centre <mark class=\"key\">50%</mark>, sponsor bank 35%, State government 15%.<div class=\"pts\"><b>📚 Also know</b><ul><li>RRBs are regulated by RBI and supervised by NABARD.</li></ul></div>"
+     "explanation": "Centre <mark class=\"key\">50%</mark>, sponsor bank 35%, State government 15%.<div class=\"pts\"><b>📚 Also know</b><ul><li>RRBs are regulated by RBI and supervised by NABARD.</li></ul></div>",
+     "ta": {
+      "text": "வட்டார ஊரக வங்கியில் மத்திய அரசின் உரிமைப் பங்கு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மத்திய அரசு <mark class=\"key\">50%</mark>, ஆதரவு வங்கி 35%, மாநில அரசு 15%.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வட்டார ஊரக வங்கிகள் ரிசர்வ் வங்கியால் ஒழுங்குபடுத்தப்பட்டு NABARD-ஆல் மேற்பார்வையிடப்படுகின்றன.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -403,7 +683,17 @@
       "SEBI"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">NABARD</mark> (1982) supervises RRBs and rural co-operative banks and refinances rural credit.<div class=\"pts\"><b>📚 Also know</b><ul><li>SEBI — stock markets · IRDAI — insurance · PFRDA — pensions.</li></ul></div>"
+     "explanation": "<mark class=\"key\">NABARD</mark> (1982) supervises RRBs and rural co-operative banks and refinances rural credit.<div class=\"pts\"><b>📚 Also know</b><ul><li>SEBI — stock markets · IRDAI — insurance · PFRDA — pensions.</li></ul></div>",
+     "ta": {
+      "text": "இந்தியாவில் கூட்டுறவு வங்கிகளையும் வட்டார ஊரக வங்கிகளையும் மேற்பார்வையிடும் அமைப்பு எது?",
+      "options": [
+       "IRDAI",
+       "SIDBI",
+       "NABARD",
+       "SEBI"
+      ],
+      "explanation": "<mark class=\"key\">NABARD</mark> (1982) வட்டார ஊரக வங்கிகளையும் ஊரகக் கூட்டுறவு வங்கிகளையும் மேற்பார்வையிட்டு, ஊரகக் கடனுக்கு மறுநிதி அளிக்கிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>SEBI — பங்குச் சந்தைகள் · IRDAI — காப்பீடு · PFRDA — ஓய்வூதியம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -416,7 +706,17 @@
       "Customs duty"
      ],
      "answer": 1,
-     "explanation": "Taxes on <mark class=\"key\">agricultural income and land revenue</mark> are in the State List.<div class=\"pts\"><b>📚 Also know</b><ul><li>Income tax, corporation tax and customs are Union taxes.</li><li>Tamil Nadu's biggest own revenue: State GST, then taxes on liquor (TASMAC), stamp duty and vehicles.</li></ul></div>"
+     "explanation": "Taxes on <mark class=\"key\">agricultural income and land revenue</mark> are in the State List.<div class=\"pts\"><b>📚 Also know</b><ul><li>Income tax, corporation tax and customs are Union taxes.</li><li>Tamil Nadu's biggest own revenue: State GST, then taxes on liquor (TASMAC), stamp duty and vehicles.</li></ul></div>",
+     "ta": {
+      "text": "மாநில அரசுகளால் மட்டுமே விதிக்கப்படும் வரி எது?",
+      "options": [
+       "வருமான வரி",
+       "வேளாண் நிலம் மற்றும் அதன் வருமானம் மீதான வரி",
+       "நிறுவன வரி",
+       "சுங்க வரி"
+      ],
+      "explanation": "<mark class=\"key\">வேளாண் வருமானம், நில வருவாய்</mark> மீதான வரிகள் மாநிலப் பட்டியலில் உள்ளன.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வருமான வரி, நிறுவன வரி, சுங்க வரி ஆகியவை ஒன்றிய வரிகள்.</li><li>தமிழ்நாட்டின் மிகப்பெரிய சொந்த வருவாய்: மாநில GST, அடுத்து மதுபானம் (டாஸ்மாக்), முத்திரைத் தீர்வை, வாகனங்கள் மீதான வரிகள்.</li></ul></div>"
+     }
     }
    ]
   }

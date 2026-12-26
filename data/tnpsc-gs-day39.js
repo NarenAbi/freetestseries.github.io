@@ -29,7 +29,17 @@
       "22½ days"
      ],
      "answer": 2,
-     "explanation": "Together = ab/(a + b) = 15 × 30/45 = <mark class=\"key\">10 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Wages are shared in the ratio of work done (efficiency × days).</li><li>If A takes a days, A does 1/a of the work in one day.</li></ul></div>"
+     "explanation": "Together = ab/(a + b) = 15 × 30/45 = <mark class=\"key\">10 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Wages are shared in the ratio of work done (efficiency × days).</li><li>If A takes a days, A does 1/a of the work in one day.</li></ul></div>",
+     "ta": {
+      "text": "பிரியா ஒரு வேலையை 15 நாட்களிலும் மீனா 30 நாட்களிலும் முடிப்பர். இருவரும் சேர்ந்து வேலை செய்தால் எவ்வளவு காலம் ஆகும்?",
+      "options": [
+       "15 நாட்கள்",
+       "12 நாட்கள்",
+       "10 நாட்கள்",
+       "22½ நாட்கள்"
+      ],
+      "explanation": "சேர்ந்து = ab/(a + b) = 15 × 30/45 = <mark class=\"key\">10 நாட்கள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கூலி செய்த வேலையின் விகிதத்தில் (திறன் × நாட்கள்) பகிரப்படும்.</li><li>A ஒரு வேலையை a நாட்களில் முடித்தால், ஒரு நாளில் வேலையின் 1/a பங்கைச் செய்வார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "10 hours"
      ],
      "answer": 1,
-     "explanation": "Net per hour = 1/10 + 1/20 − 1/40 = 1/8 → time = <mark class=\"key\">8 hours</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Wages are shared in the ratio of work done (efficiency × days).</li><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (men × days × hours ÷ work).</li></ul></div>"
+     "explanation": "Net per hour = 1/10 + 1/20 − 1/40 = 1/8 → time = <mark class=\"key\">8 hours</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Wages are shared in the ratio of work done (efficiency × days).</li><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (men × days × hours ÷ work).</li></ul></div>",
+     "ta": {
+      "text": "A, B குழாய்கள் ஒரு தொட்டியை முறையே 10, 20 மணி நேரத்தில் நிரப்பும்; C குழாய் அதை 40 மணி நேரத்தில் காலி செய்யும். மூன்றும் ஒரே நேரத்தில் திறக்கப்பட்டால், தொட்டி எத்தனை மணி நேரத்தில் நிரம்பும்?",
+      "options": [
+       "16 மணி நேரம்",
+       "8 மணி நேரம்",
+       "6⅔ மணி நேரம்",
+       "10 மணி நேரம்"
+      ],
+      "explanation": "ஒரு மணி நேர நிகர நிரப்பல் = 1/10 + 1/20 − 1/40 = 1/8 → நேரம் = <mark class=\"key\">8 மணி நேரம்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கூலி செய்த வேலையின் விகிதத்தில் (திறன் × நாட்கள்) பகிரப்படும்.</li><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (ஆட்கள் × நாட்கள் × மணிகள் ÷ வேலை).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "9"
      ],
      "answer": 1,
-     "explanation": "Number = (15/5)³ = 3³ = <mark class=\"key\">27</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Cube: V = a³, TSA = 6a² · cuboid: V = lbh, TSA = 2(lb + bh + hl).</li><li>1 m³ = 1000 litres · 1 litre = 1000 cm³.</li></ul></div>"
+     "explanation": "Number = (15/5)³ = 3³ = <mark class=\"key\">27</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Cube: V = a³, TSA = 6a² · cuboid: V = lbh, TSA = 2(lb + bh + hl).</li><li>1 m³ = 1000 litres · 1 litre = 1000 cm³.</li></ul></div>",
+     "ta": {
+      "text": "15 செ.மீ. ஆரமுள்ள ஓர் உலோகக் கோளம் உருக்கப்பட்டு 5 செ.மீ. ஆரமுள்ள சிறு கோளங்களாக வார்க்கப்படுகிறது. எத்தனை சிறு கோளங்கள் கிடைக்கும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "எண்ணிக்கை = (15/5)³ = 3³ = <mark class=\"key\">27</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கனசதுரம்: V = a³, மொ.பு.ப. = 6a² · கனச்செவ்வகம்: V = lbh, மொ.பு.ப. = 2(lb + bh + hl).</li><li>1 மீ.³ = 1000 லிட்டர் · 1 லிட்டர் = 1000 செ.மீ.³.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "₹11,648"
      ],
      "answer": 3,
-     "explanation": "Amount = 16,000 × (120/100)<sup>3</sup> = ₹27,648 → CI = ₹27,648 − ₹16,000 = <mark class=\"key\">₹11,648</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For 2 years: CI − SI = P(R/100)² · for 3 years: P(R/100)²(3 + R/100).</li><li>Half-yearly compounding: take R/2 per period and 2n periods.</li></ul></div>"
+     "explanation": "Amount = 16,000 × (120/100)<sup>3</sup> = ₹27,648 → CI = ₹27,648 − ₹16,000 = <mark class=\"key\">₹11,648</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For 2 years: CI − SI = P(R/100)² · for 3 years: P(R/100)²(3 + R/100).</li><li>Half-yearly compounding: take R/2 per period and 2n periods.</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு ஒருமுறை கூட்டப்படும் 20% வீதத்தில் ₹16,000-க்கு 3 ஆண்டுகளுக்கான கூட்டுவட்டியைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "தொகை = 16,000 × (120/100)<sup>3</sup> = ₹27,648 → கூட்டுவட்டி = ₹27,648 − ₹16,000 = <mark class=\"key\">₹11,648</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>2 ஆண்டுகளுக்கு: கூட்டுவட்டி − தனிவட்டி = P(R/100)² · 3 ஆண்டுகளுக்கு: P(R/100)²(3 + R/100).</li><li>அரையாண்டுக் கூட்டுவட்டி: ஒரு காலத்துக்கு R/2, மொத்தம் 2n காலங்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "169"
      ],
      "answer": 2,
-     "explanation": "Pass mark = 61 + 11 = 72 = 36% of maximum → maximum = 72 × 100 ÷ 36 = <mark class=\"key\">200</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li></ul></div>"
+     "explanation": "Pass mark = 61 + 11 = 72 = 36% of maximum → maximum = 72 × 100 ÷ 36 = <mark class=\"key\">200</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li></ul></div>",
+     "ta": {
+      "text": "தேர்ச்சி பெற ஒரு மாணவருக்கு 36% மதிப்பெண் தேவை. அவர் 61 மதிப்பெண் பெற்று 11 மதிப்பெண்களில் தோல்வியடைகிறார். அதிகபட்ச மதிப்பெண் என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "தேர்ச்சி மதிப்பெண் = 61 + 11 = 72 = அதிகபட்சத்தின் 36% → அதிகபட்சம் = 72 × 100 ÷ 36 = <mark class=\"key\">200</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>y-இன் x% = x-இன் y% (எ.கா. 50-இன் 8% = 8-இன் 50% = 4).</li><li>அடுத்தடுத்த a%, b% மாற்றங்கள் → நிகர மாற்றம் = a + b + ab/100 (குறைவுக்கு − பயன்படுத்துக).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "8 days"
      ],
      "answer": 1,
-     "explanation": "B's one day = 1/12 − 1/20 = 1/30 → B alone = <mark class=\"key\">30 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Wages are shared in the ratio of work done (efficiency × days).</li><li>A and B together: ab/(a + b) days.</li></ul></div>"
+     "explanation": "B's one day = 1/12 − 1/20 = 1/30 → B alone = <mark class=\"key\">30 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Wages are shared in the ratio of work done (efficiency × days).</li><li>A and B together: ab/(a + b) days.</li></ul></div>",
+     "ta": {
+      "text": "A, B இருவரும் சேர்ந்து ஒரு வேலையை 12 நாட்களில் செய்வர். A தனியாக அதை 20 நாட்களில் செய்வார். B தனியாக அதை எத்தனை நாட்களில் செய்வார்?",
+      "options": [
+       "32 நாட்கள்",
+       "30 நாட்கள்",
+       "50 நாட்கள்",
+       "8 நாட்கள்"
+      ],
+      "explanation": "B-இன் ஒரு நாள் வேலை = 1/12 − 1/20 = 1/30 → B தனியாக = <mark class=\"key\">30 நாட்கள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கூலி செய்த வேலையின் விகிதத்தில் (திறன் × நாட்கள்) பகிரப்படும்.</li><li>A, B இருவரும் சேர்ந்து: ab/(a + b) நாட்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "72"
      ],
      "answer": 2,
-     "explanation": "LCM(8, 12, 18) = 72 → required = 72 + 1 = <mark class=\"key\">73</mark><br><span class=\"tip\">💡 Tip: Same remainder in each case → LCM + remainder.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF always divides the LCM; two consecutive numbers always have HCF 1.</li><li>'Greatest number that divides…' → HCF · 'least number divisible by…' → LCM.</li></ul></div>"
+     "explanation": "LCM(8, 12, 18) = 72 → required = 72 + 1 = <mark class=\"key\">73</mark><br><span class=\"tip\">💡 Tip: Same remainder in each case → LCM + remainder.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF always divides the LCM; two consecutive numbers always have HCF 1.</li><li>'Greatest number that divides…' → HCF · 'least number divisible by…' → LCM.</li></ul></div>",
+     "ta": {
+      "text": "8, 12, 18 ஆகியவற்றால் வகுக்கும்போது ஒவ்வொரு முறையும் மீதி 1 தரும் மிகச்சிறிய எண்ணைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மீ.சி.ம.(8, 12, 18) = 72 → தேவையான எண் = 72 + 1 = <mark class=\"key\">73</mark><br><span class=\"tip\">💡 குறிப்பு: ஒவ்வொரு முறையும் ஒரே மீதி → மீ.சி.ம. + மீதி.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மீ.பொ.கா. எப்போதும் மீ.சி.ம.-ஐ வகுக்கும்; அடுத்தடுத்த இரு எண்களின் மீ.பொ.கா. எப்போதும் 1.</li><li>'வகுக்கும் மிகப்பெரிய எண்…' → மீ.பொ.கா. · 'வகுபடும் மிகச்சிறிய எண்…' → மீ.சி.ம.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "14 days"
      ],
      "answer": 0,
-     "explanation": "M₁D₁ = M₂D₂ → 24 × 10 = 15 × D → D = <mark class=\"key\">16 days</mark><br><span class=\"tip\">💡 Tip: More men → fewer days (inverse proportion).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>A and B together: ab/(a + b) days.</li><li>If A takes a days, A does 1/a of the work in one day.</li></ul></div>"
+     "explanation": "M₁D₁ = M₂D₂ → 24 × 10 = 15 × D → D = <mark class=\"key\">16 days</mark><br><span class=\"tip\">💡 Tip: More men → fewer days (inverse proportion).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>A and B together: ab/(a + b) days.</li><li>If A takes a days, A does 1/a of the work in one day.</li></ul></div>",
+     "ta": {
+      "text": "24 ஆண்கள் ஒரு சுவரை 10 நாட்களில் கட்டுவர். அதே சுவரைக் கட்ட 15 ஆண்களுக்கு எத்தனை நாட்கள் ஆகும்?",
+      "options": [
+       "16 நாட்கள்",
+       "18 நாட்கள்",
+       "19 நாட்கள்",
+       "14 நாட்கள்"
+      ],
+      "explanation": "M₁D₁ = M₂D₂ → 24 × 10 = 15 × D → D = <mark class=\"key\">16 நாட்கள்</mark><br><span class=\"tip\">💡 குறிப்பு: அதிக ஆட்கள் → குறைந்த நாட்கள் (எதிர் விகிதம்).</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>A, B இருவரும் சேர்ந்து: ab/(a + b) நாட்கள்.</li><li>A ஒரு வேலையை a நாட்களில் முடித்தால், ஒரு நாளில் வேலையின் 1/a பங்கைச் செய்வார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "2:00 p.m."
      ],
      "answer": 2,
-     "explanation": "LCM(9, 12, 15) = 180 minutes → 8:00 a.m. + 180 min = <mark class=\"key\">11:00 a.m.</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF always divides the LCM; two consecutive numbers always have HCF 1.</li><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li></ul></div>"
+     "explanation": "LCM(9, 12, 15) = 180 minutes → 8:00 a.m. + 180 min = <mark class=\"key\">11:00 a.m.</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF always divides the LCM; two consecutive numbers always have HCF 1.</li><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li></ul></div>",
+     "ta": {
+      "text": "மூன்று போக்குவரத்து விளக்குகள் முறையே 9, 12, 15 நிமிடங்களுக்கு ஒருமுறை மாறுகின்றன. காலை 8:00 மணிக்கு அவை ஒன்றாக மாறுகின்றன. மீண்டும் எப்போது ஒன்றாக மாறும்?",
+      "options": [
+       "காலை 8:36",
+       "காலை 9:30",
+       "காலை 11:00",
+       "மதியம் 2:00"
+      ],
+      "explanation": "மீ.சி.ம.(9, 12, 15) = 180 நிமிடங்கள் → காலை 8:00 + 180 நிமிடம் = <mark class=\"key\">காலை 11:00</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மீ.பொ.கா. எப்போதும் மீ.சி.ம.-ஐ வகுக்கும்; அடுத்தடுத்த இரு எண்களின் மீ.பொ.கா. எப்போதும் 1.</li><li>இரு எண்களின் பெருக்கற்பலன் = மீ.பொ.கா. × மீ.சி.ம. (இரண்டு எண்களுக்கு மட்டும்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "31 : 17"
      ],
      "answer": 2,
-     "explanation": "Put x = 4 and y = 5: (20 + 10) : (12 + 5) = 30 : 17 = <mark class=\"key\">30 : 17</mark><br><span class=\"tip\">💡 Tip: For a ratio question, any pair in the given ratio works — take the simplest.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>If a : b = c : d, then ad = bc (product of extremes = product of means).</li><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li></ul></div>"
+     "explanation": "Put x = 4 and y = 5: (20 + 10) : (12 + 5) = 30 : 17 = <mark class=\"key\">30 : 17</mark><br><span class=\"tip\">💡 Tip: For a ratio question, any pair in the given ratio works — take the simplest.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>If a : b = c : d, then ad = bc (product of extremes = product of means).</li><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li></ul></div>",
+     "ta": {
+      "text": "x : y = 4 : 5 எனில், (5x + 2y) : (3x + y)-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "x = 4, y = 5 எனப் பிரதியிட: (20 + 10) : (12 + 5) = 30 : 17 = <mark class=\"key\">30 : 17</mark><br><span class=\"tip\">💡 குறிப்பு: விகித வினாவில், கொடுக்கப்பட்ட விகிதத்திலுள்ள எந்த இணையும் பொருந்தும் — மிக எளியதை எடுக்க.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>a : b = c : d எனில், ad = bc (கடைசி உறுப்புகளின் பெருக்கற்பலன் = நடு உறுப்புகளின் பெருக்கற்பலன்).</li><li>N-ஐ p : q : r என்ற விகிதத்தில் பிரிக்க, ஒவ்வொரு பங்கும் = N × பங்கு ÷ (p + q + r).</li></ul></div>"
+     }
     }
    ]
   },
@@ -164,7 +264,17 @@
       "51"
      ],
      "answer": 1,
-     "explanation": "Pattern: n² + 1 (n = 2, 3, …) → <mark class=\"key\">50</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li></ul></div>"
+     "explanation": "Pattern: n² + 1 (n = 2, 3, …) → <mark class=\"key\">50</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li></ul></div>",
+     "ta": {
+      "text": "அடுத்த உறுப்பைக் காண்க: 5, 10, 17, 26, 37, ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: n² + 1 (n = 2, 3, …) → <mark class=\"key\">50</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1–20 வரையிலான வர்க்கங்களும் 1–12 வரையிலான கனங்களும் தொடர் வினாக்களில் நேரத்தை மிச்சப்படுத்தும்.</li><li>×, வர்க்கங்கள் (n²), கனங்கள் (n³), n² ± 1, அல்லது மாறி மாறி வரும் இரு தொடர்களைத் தேடுக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -177,7 +287,17 @@
       "Q"
      ],
      "answer": 3,
-     "explanation": "Each letter moves +3 (2, 5, 8, 11, 14, 17) → <mark class=\"key\">Q</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>In letter series, find the gap between letters inside a group and between groups.</li><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li></ul></div>"
+     "explanation": "Each letter moves +3 (2, 5, 8, 11, 14, 17) → <mark class=\"key\">Q</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>In letter series, find the gap between letters inside a group and between groups.</li><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li></ul></div>",
+     "ta": {
+      "text": "அடுத்த எழுத்தைக் காண்க: B, E, H, K, N, ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஒவ்வோர் எழுத்தும் +3 நகர்கிறது (2, 5, 8, 11, 14, 17) → <mark class=\"key\">Q</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எழுத்துத் தொடரில், குழுவுக்குள்ளும் குழுக்களுக்கு இடையேயும் உள்ள இடைவெளியைக் கண்டறிக.</li><li>எதிர் எழுத்துகளின் கூடுதல் 27: A–Z, B–Y, C–X, M–N.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -190,7 +310,17 @@
       "33"
      ],
      "answer": 2,
-     "explanation": "All the others are multiples of 11; <mark class=\"key\">58</mark> is not.<div class=\"pts\"><b>📚 Also know</b><ul><li>For letter groups, find the gap pattern inside each group.</li><li>Test simple properties first: even/odd, prime, square, cube, multiple of a number.</li></ul></div>"
+     "explanation": "All the others are multiples of 11; <mark class=\"key\">58</mark> is not.<div class=\"pts\"><b>📚 Also know</b><ul><li>For letter groups, find the gap pattern inside each group.</li><li>Test simple properties first: even/odd, prime, square, cube, multiple of a number.</li></ul></div>",
+     "ta": {
+      "text": "பொருந்தாததைக் கண்டறிக: 58, 33, 110, 66, 55",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மற்றவை அனைத்தும் 11-இன் மடங்குகள்; <mark class=\"key\">58</mark> அல்ல.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எழுத்துக் குழுக்களுக்கு, ஒவ்வொரு குழுவுக்குள்ளும் இடைவெளி அமைப்பைக் கண்டறிக.</li><li>முதலில் எளிய பண்புகளைச் சோதிக்க: இரட்டை/ஒற்றை, பகா எண், வர்க்கம், கனம், ஓர் எண்ணின் மடங்கு.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -203,7 +333,17 @@
       "18"
      ],
      "answer": 3,
-     "explanation": "Pattern: each term = sum of the two before it → <mark class=\"key\">18</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li></ul></div>"
+     "explanation": "Pattern: each term = sum of the two before it → <mark class=\"key\">18</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li></ul></div>",
+     "ta": {
+      "text": "அடுத்த உறுப்பைக் காண்க: 1, 3, 4, 7, 11, ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: ஒவ்வோர் உறுப்பும் = அதற்கு முந்தைய இரு உறுப்புகளின் கூடுதல் → <mark class=\"key\">18</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>×, வர்க்கங்கள் (n²), கனங்கள் (n³), n² ± 1, அல்லது மாறி மாறி வரும் இரு தொடர்களைத் தேடுக.</li><li>1–20 வரையிலான வர்க்கங்களும் 1–12 வரையிலான கனங்களும் தொடர் வினாக்களில் நேரத்தை மிச்சப்படுத்தும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -216,7 +356,17 @@
       "13-2-14-17"
      ],
      "answer": 0,
-     "explanation": "Each letter is written as its position number → <mark class=\"key\">12-1-13-16</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Write the position numbers of both words and compare letter by letter.</li><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li></ul></div>"
+     "explanation": "Each letter is written as its position number → <mark class=\"key\">12-1-13-16</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Write the position numbers of both words and compare letter by letter.</li><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li></ul></div>",
+     "ta": {
+      "text": "BOAT என்பது 2-15-1-20 என எழுதப்பட்டால், LAMP எவ்வாறு எழுதப்படும்? (A = 1, B = 2, …)",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஒவ்வோர் எழுத்தும் அதன் இட எண்ணாக எழுதப்படுகிறது → <mark class=\"key\">12-1-13-16</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இரு சொற்களின் இட எண்களையும் எழுதி, எழுத்துக்கு எழுத்து ஒப்பிடுக.</li><li>எதிர் எழுத்துகளின் கூடுதல் 27: A–Z, B–Y, C–X, M–N.</li></ul></div>"
+     }
     }
    ]
   },
@@ -234,7 +384,17 @@
       "Mugdha Sinha"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">Anna Rajam Malhotra</mark> (1951 batch, Madras cadre) — she served under C. Rajagopalachari.<div class=\"pts\"><b>📚 Also know</b><ul><li>First woman IPS: Kiran Bedi (1972).</li></ul></div>"
+     "explanation": "<mark class=\"key\">Anna Rajam Malhotra</mark> (1951 batch, Madras cadre) — she served under C. Rajagopalachari.<div class=\"pts\"><b>📚 Also know</b><ul><li>First woman IPS: Kiran Bedi (1972).</li></ul></div>",
+     "ta": {
+      "text": "இந்தியாவின் முதல் பெண் இ.ஆ.ப. (IAS) அதிகாரி யார்?",
+      "options": [
+       "அருணா சுந்தரராஜன்",
+       "அன்னா ராஜம் மல்ஹோத்ரா",
+       "சாந்தா ஷீலா நாயர்",
+       "முக்தா சின்ஹா"
+      ],
+      "explanation": "<mark class=\"key\">அன்னா ராஜம் மல்ஹோத்ரா</mark> (1951 தொகுதி, சென்னை மாநிலப் பிரிவு) — அவர் சி. ராஜகோபாலாச்சாரியின் கீழ் பணியாற்றினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதல் பெண் இ.கா.ப. (IPS): கிரண் பேடி (1972).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -247,7 +407,17 @@
       "23 September 2001"
      ],
      "answer": 1,
-     "explanation": "O. Panneerselvam first became CM on <mark class=\"key\">21 September 2001</mark>, when the Supreme Court disqualified J. Jayalalithaa; he held office till March 2002.<div class=\"pts\"><b>📚 Also know</b><ul><li>He was CM again in 2014–15 and 2016–17.</li><li>First woman CM of Tamil Nadu: V.N. Janaki (1988).</li></ul></div>"
+     "explanation": "O. Panneerselvam first became CM on <mark class=\"key\">21 September 2001</mark>, when the Supreme Court disqualified J. Jayalalithaa; he held office till March 2002.<div class=\"pts\"><b>📚 Also know</b><ul><li>He was CM again in 2014–15 and 2016–17.</li><li>First woman CM of Tamil Nadu: V.N. Janaki (1988).</li></ul></div>",
+     "ta": {
+      "text": "ஓ. பன்னீர்செல்வம் முதன்முதலில் தமிழ்நாட்டு முதலமைச்சராகப் பொறுப்பேற்ற நாள்",
+      "options": [
+       "21 ஆகஸ்ட் 2001",
+       "21 செப்டம்பர் 2001",
+       "21 அக்டோபர் 2001",
+       "23 செப்டம்பர் 2001"
+      ],
+      "explanation": "உச்ச நீதிமன்றம் ஜெ. ஜெயலலிதாவைத் தகுதிநீக்கம் செய்தபோது, ஓ. பன்னீர்செல்வம் <mark class=\"key\">21 செப்டம்பர் 2001</mark> அன்று முதன்முதலில் முதலமைச்சரானார்; மார்ச் 2002 வரை பதவியில் இருந்தார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவர் 2014–15, 2016–17 ஆண்டுகளிலும் முதலமைச்சராக இருந்தார்.</li><li>தமிழ்நாட்டின் முதல் பெண் முதலமைச்சர்: வி.என். ஜானகி (1988).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -260,7 +430,17 @@
       "Manram"
      ],
      "answer": 0,
-     "explanation": "Avai, Naalavai and Manram are Tamil terms for the royal court/assembly. <mark class=\"key\">Sabha</mark> was the term for Brahmin village assemblies of later times (e.g. Uttaramerur).<div class=\"pts\"><b>📚 Also know</b><ul><li>Ur — general village assembly in the Chola period.</li></ul></div>"
+     "explanation": "Avai, Naalavai and Manram are Tamil terms for the royal court/assembly. <mark class=\"key\">Sabha</mark> was the term for Brahmin village assemblies of later times (e.g. Uttaramerur).<div class=\"pts\"><b>📚 Also know</b><ul><li>Ur — general village assembly in the Chola period.</li></ul></div>",
+     "ta": {
+      "text": "இவற்றுள் சங்ககால மன்னரின் அவை/மன்றத்தைக் குறிக்காத சொல் எது?",
+      "options": [
+       "சபை",
+       "அவை",
+       "நாளவை",
+       "மன்றம்"
+      ],
+      "explanation": "அவை, நாளவை, மன்றம் ஆகியவை அரச அவையைக் குறிக்கும் தமிழ்ச் சொற்கள். <mark class=\"key\">சபை</mark> என்பது பிற்காலப் பிராமணக் கிராம சபைகளைக் குறித்தது (எ.கா. உத்தரமேரூர்).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஊர் — சோழர் காலப் பொதுக் கிராம சபை.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -273,7 +453,17 @@
       "Swarajya"
      ],
      "answer": 3,
-     "explanation": "Periyar ran Kudi Arasu (1925), Puratchi (1933), Pagutharivu and Viduthalai. <mark class=\"key\">Swarajya</mark> was Rajaji's (and earlier T. Prakasam's) paper.<div class=\"pts\"><b>📚 Also know</b><ul><li>Revolt — Periyar's English weekly.</li></ul></div>"
+     "explanation": "Periyar ran Kudi Arasu (1925), Puratchi (1933), Pagutharivu and Viduthalai. <mark class=\"key\">Swarajya</mark> was Rajaji's (and earlier T. Prakasam's) paper.<div class=\"pts\"><b>📚 Also know</b><ul><li>Revolt — Periyar's English weekly.</li></ul></div>",
+     "ta": {
+      "text": "பெரியார் ஈ.வெ.ரா. தொடங்காத இதழ் எது?",
+      "options": [
+       "குடி அரசு",
+       "புரட்சி",
+       "விடுதலை",
+       "சுயராஜ்யா"
+      ],
+      "explanation": "பெரியார் குடி அரசு (1925), புரட்சி (1933), பகுத்தறிவு, விடுதலை ஆகியவற்றை நடத்தினார். <mark class=\"key\">சுயராஜ்யா</mark> ராஜாஜியின் (அதற்கு முன் டி. பிரகாசத்தின்) இதழ்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ரிவோல்ட் (Revolt) — பெரியாரின் ஆங்கில வார இதழ்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -286,7 +476,17 @@
       "(iii) right"
      ],
      "answer": 2,
-     "explanation": "Only <mark class=\"key\">(ii)</mark> is right. 'The Tamils Eighteen Hundred Years Ago' was by V. Kanakasabhai; the SILF was formed in 1916; 'Justice' was an English paper.<div class=\"pts\"><b>📚 Also know</b><ul><li>Madras Dravidian Association (1912) — C. Natesa Mudaliar.</li><li>Justice Party's Tamil paper: Dravidan.</li></ul></div>"
+     "explanation": "Only <mark class=\"key\">(ii)</mark> is right. 'The Tamils Eighteen Hundred Years Ago' was by V. Kanakasabhai; the SILF was formed in 1916; 'Justice' was an English paper.<div class=\"pts\"><b>📚 Also know</b><ul><li>Madras Dravidian Association (1912) — C. Natesa Mudaliar.</li><li>Justice Party's Tamil paper: Dravidan.</li></ul></div>",
+     "ta": {
+      "text": "சரியான கூற்றைக் கண்டறிக:<br>(i) சி.வை. தாமோதரம் பிள்ளை 'The Tamils Eighteen Hundred Years Ago' எழுதினார்.<br>(ii) சென்னை திராவிடர் சங்கம் 1912-இல் தொடங்கப்பட்டது.<br>(iii) தென்னிந்திய நலவுரிமைச் சங்கம் 1917-இல் உருவானது.<br>(iv) 'ஜஸ்டிஸ்' என்ற தமிழ்ச் செய்தித்தாள் நீதிக்கட்சியை ஆதரித்தது.",
+      "options": [
+       "(i), (iii) சரி",
+       "(iv) சரி",
+       "(ii) சரி",
+       "(iii) சரி"
+      ],
+      "explanation": "<mark class=\"key\">(ii)</mark> மட்டுமே சரி. 'The Tamils Eighteen Hundred Years Ago' வி. கனகசபையால் எழுதப்பட்டது; தென்னிந்திய நலவுரிமைச் சங்கம் 1916-இல் உருவானது; 'ஜஸ்டிஸ்' ஓர் ஆங்கில இதழ்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சென்னை திராவிடர் சங்கம் (1912) — சி. நடேச முதலியார்.</li><li>நீதிக்கட்சியின் தமிழ் இதழ்: திராவிடன்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -299,7 +499,17 @@
       "Madras"
      ],
      "answer": 3,
-     "explanation": "<mark class=\"key\">Madras</mark> Corporation (1688) is India's oldest municipal body (second oldest in the world after London).<div class=\"pts\"><b>📚 Also know</b><ul><li>Ripon Building is the Chennai Corporation's headquarters.</li><li>Bombay and Calcutta corporations followed in 1726.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Madras</mark> Corporation (1688) is India's oldest municipal body (second oldest in the world after London).<div class=\"pts\"><b>📚 Also know</b><ul><li>Ripon Building is the Chennai Corporation's headquarters.</li><li>Bombay and Calcutta corporations followed in 1726.</li></ul></div>",
+     "ta": {
+      "text": "இந்தியாவின் முதல் மாநகராட்சி அமைந்த நகரம் எது?",
+      "options": [
+       "டெல்லி",
+       "கல்கத்தா",
+       "பம்பாய்",
+       "சென்னை"
+      ],
+      "explanation": "<mark class=\"key\">சென்னை</mark> மாநகராட்சி (1688) இந்தியாவின் மிகப் பழமையான நகராட்சி அமைப்பு (லண்டனுக்கு அடுத்து உலகின் இரண்டாவது பழமையானது).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ரிப்பன் கட்டடம் சென்னை மாநகராட்சியின் தலைமையகம்.</li><li>பம்பாய், கல்கத்தா மாநகராட்சிகள் 1726-இல் தொடர்ந்தன.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -312,7 +522,17 @@
       "Muthuswami Dikshitar"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">Abraham Pandithar</mark> of Thanjavur (1917) wrote it on ancient Tamil music and srutis.<div class=\"pts\"><b>📚 Also know</b><ul><li>Vipulananda Adigal wrote 'Yazh Nool' on the ancient yazh.</li><li>Thyagaraja, Dikshitar and Syama Sastri form the Carnatic music Trinity.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Abraham Pandithar</mark> of Thanjavur (1917) wrote it on ancient Tamil music and srutis.<div class=\"pts\"><b>📚 Also know</b><ul><li>Vipulananda Adigal wrote 'Yazh Nool' on the ancient yazh.</li><li>Thyagaraja, Dikshitar and Syama Sastri form the Carnatic music Trinity.</li></ul></div>",
+     "ta": {
+      "text": "தமிழிசை நூலான 'கருணாமிர்த சாகரம்' எழுதியவர் யார்?",
+      "options": [
+       "விபுலானந்த அடிகள்",
+       "ஆபிரகாம் பண்டிதர்",
+       "தியாகராஜர்",
+       "முத்துசுவாமி தீட்சிதர்"
+      ],
+      "explanation": "தஞ்சாவூர் <mark class=\"key\">ஆபிரகாம் பண்டிதர்</mark> (1917) பண்டைய தமிழிசை, சுருதிகள் பற்றி இதை எழுதினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>விபுலானந்த அடிகள் பண்டைய யாழ் பற்றி 'யாழ் நூல்' எழுதினார்.</li><li>தியாகராஜர், தீட்சிதர், சியாமா சாஸ்திரி — கர்நாடக இசையின் மும்மூர்த்திகள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -325,7 +545,17 @@
       "Palar (Vellore district)"
      ],
      "answer": 2,
-     "explanation": "Keezhadi is on the <mark class=\"key\">Vaigai, in Sivaganga district</mark>; it shows brick buildings, Tamil-Brahmi letters and a literate urban society.<div class=\"pts\"><b>📚 Also know</b><ul><li>Adichanallur (Thoothukudi) — urn burials on the Thamirabarani.</li><li>Kodumanal (Erode) — Sangam-age industrial site on the Noyyal.</li></ul></div>"
+     "explanation": "Keezhadi is on the <mark class=\"key\">Vaigai, in Sivaganga district</mark>; it shows brick buildings, Tamil-Brahmi letters and a literate urban society.<div class=\"pts\"><b>📚 Also know</b><ul><li>Adichanallur (Thoothukudi) — urn burials on the Thamirabarani.</li><li>Kodumanal (Erode) — Sangam-age industrial site on the Noyyal.</li></ul></div>",
+     "ta": {
+      "text": "சங்ககால நகர்ப்புறக் குடியிருப்பைக் காட்டும் கீழடி அகழ்வாய்வுத் தளம் அமைந்துள்ள ஆற்றங்கரை",
+      "options": [
+       "காவிரி (தஞ்சாவூர் மாவட்டம்)",
+       "தாமிரபரணி (தூத்துக்குடி மாவட்டம்)",
+       "வைகை (சிவகங்கை மாவட்டம்)",
+       "பாலாறு (வேலூர் மாவட்டம்)"
+      ],
+      "explanation": "கீழடி <mark class=\"key\">சிவகங்கை மாவட்டத்தில் வைகைக் கரையில்</mark> உள்ளது; செங்கல் கட்டடங்கள், தமிழ்-பிராமி எழுத்துகள், எழுத்தறிவுள்ள நகர்ச் சமூகத்தை அது காட்டுகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஆதிச்சநல்லூர் (தூத்துக்குடி) — தாமிரபரணிக் கரையில் முதுமக்கள் தாழிகள்.</li><li>கொடுமணல் (ஈரோடு) — நொய்யல் கரையிலுள்ள சங்ககாலத் தொழில் மையம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -338,7 +568,17 @@
       "Madurai"
      ],
      "answer": 1,
-     "explanation": "Adichanallur is in <mark class=\"key\">Thoothukudi</mark> district on the Thamirabarani — first excavated by Alexander Rea (1899–1905).<div class=\"pts\"><b>📚 Also know</b><ul><li>Urn burial is a sign of the Megalithic/Iron Age culture.</li><li>Sivakalai (Thoothukudi) also gave important Iron Age dates.</li></ul></div>"
+     "explanation": "Adichanallur is in <mark class=\"key\">Thoothukudi</mark> district on the Thamirabarani — first excavated by Alexander Rea (1899–1905).<div class=\"pts\"><b>📚 Also know</b><ul><li>Urn burial is a sign of the Megalithic/Iron Age culture.</li><li>Sivakalai (Thoothukudi) also gave important Iron Age dates.</li></ul></div>",
+     "ta": {
+      "text": "முதுமக்கள் தாழிகளுக்குப் புகழ்பெற்ற ஆதிச்சநல்லூர் எந்த மாவட்டத்தில் உள்ளது?",
+      "options": [
+       "திருச்சிராப்பள்ளி",
+       "தூத்துக்குடி",
+       "காஞ்சிபுரம்",
+       "மதுரை"
+      ],
+      "explanation": "ஆதிச்சநல்லூர் தாமிரபரணிக் கரையில் <mark class=\"key\">தூத்துக்குடி</mark> மாவட்டத்தில் உள்ளது — முதலில் அலெக்சாண்டர் ரீயால் (1899–1905) அகழ்வாய்வு செய்யப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தாழிப் புதைப்பு பெருங்கற்கால/இரும்புக்காலப் பண்பாட்டின் அடையாளம்.</li><li>சிவகளை (தூத்துக்குடி) முக்கியமான இரும்புக்காலக் காலக்கணிப்புகளையும் தந்தது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -351,7 +591,17 @@
       "Palar"
      ],
      "answer": 0,
-     "explanation": "Kodumanal (Erode district) lies on the <mark class=\"key\">Noyyal</mark> and is mentioned in Pathitrupathu as 'Kodumanam'.<div class=\"pts\"><b>📚 Also know</b><ul><li>Arikamedu (near Puducherry) — Indo-Roman trade port.</li></ul></div>"
+     "explanation": "Kodumanal (Erode district) lies on the <mark class=\"key\">Noyyal</mark> and is mentioned in Pathitrupathu as 'Kodumanam'.<div class=\"pts\"><b>📚 Also know</b><ul><li>Arikamedu (near Puducherry) — Indo-Roman trade port.</li></ul></div>",
+     "ta": {
+      "text": "மணிகள், இரும்பு, வணிகத்தின் சங்ககால மையமான கொடுமணல் எந்த ஆற்றங்கரையில் உள்ளது?",
+      "options": [
+       "நொய்யல்",
+       "வைகை",
+       "தாமிரபரணி",
+       "பாலாறு"
+      ],
+      "explanation": "கொடுமணல் (ஈரோடு மாவட்டம்) <mark class=\"key\">நொய்யல்</mark> கரையில் உள்ளது; பதிற்றுப்பத்தில் 'கொடுமணம்' எனக் குறிப்பிடப்படுகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அரிக்கமேடு (புதுச்சேரி அருகே) — இந்திய–ரோமானிய வணிகத் துறைமுகம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -364,7 +614,17 @@
       "The oldest available Tamil grammar"
      ],
      "answer": 3,
-     "explanation": "Tholkappiyam by Tholkappiyar is the <mark class=\"key\">oldest available Tamil grammar</mark>, in three parts: Ezhuthu (letters), Sol (words) and Porul (subject matter).<div class=\"pts\"><b>📚 Also know</b><ul><li>Porul describes Agam (love) and Puram (war, public life) — the themes of Sangam poetry.</li></ul></div>"
+     "explanation": "Tholkappiyam by Tholkappiyar is the <mark class=\"key\">oldest available Tamil grammar</mark>, in three parts: Ezhuthu (letters), Sol (words) and Porul (subject matter).<div class=\"pts\"><b>📚 Also know</b><ul><li>Porul describes Agam (love) and Puram (war, public life) — the themes of Sangam poetry.</li></ul></div>",
+     "ta": {
+      "text": "'தொல்காப்பியம்' என்பது",
+      "options": [
+       "ஒரு பௌத்தக் காப்பியம்",
+       "ஒரு சோழர் கல்வெட்டு",
+       "ஒரு சங்க அகத்திணைத் தொகுப்பு",
+       "கிடைக்கப்பெற்றுள்ள மிகப் பழமையான தமிழ் இலக்கணம்"
+      ],
+      "explanation": "தொல்காப்பியரின் தொல்காப்பியம் <mark class=\"key\">கிடைக்கப்பெற்றுள்ள மிகப் பழமையான தமிழ் இலக்கணம்</mark>; எழுத்து, சொல், பொருள் என மூன்று அதிகாரங்கள் கொண்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பொருளதிகாரம் அகம் (காதல்), புறம் (போர், பொது வாழ்வு) ஆகியவற்றை விவரிக்கிறது — சங்கப் பாடல்களின் கருப்பொருள்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -377,7 +637,17 @@
       "Korkai, Puhar and Madurai"
      ],
      "answer": 2,
-     "explanation": "The First Sangam at <mark class=\"key\">Then Madurai</mark>, the Second at <mark class=\"key\">Kapadapuram</mark> and the Third at <mark class=\"key\">Madurai</mark>, under Pandya patronage.<div class=\"pts\"><b>📚 Also know</b><ul><li>Most surviving Sangam works (Ettuthogai, Pathupattu) belong to the Third Sangam.</li></ul></div>"
+     "explanation": "The First Sangam at <mark class=\"key\">Then Madurai</mark>, the Second at <mark class=\"key\">Kapadapuram</mark> and the Third at <mark class=\"key\">Madurai</mark>, under Pandya patronage.<div class=\"pts\"><b>📚 Also know</b><ul><li>Most surviving Sangam works (Ettuthogai, Pathupattu) belong to the Third Sangam.</li></ul></div>",
+     "ta": {
+      "text": "மரபுப்படி மூன்று தமிழ்ச் சங்கங்கள் நடைபெற்ற இடங்கள்",
+      "options": [
+       "உறையூர், வஞ்சி, மதுரை",
+       "காஞ்சி, தஞ்சாவூர், மதுரை",
+       "தென்மதுரை, கபாடபுரம், மதுரை",
+       "கொற்கை, புகார், மதுரை"
+      ],
+      "explanation": "பாண்டியர் ஆதரவில் முதல் சங்கம் <mark class=\"key\">தென்மதுரையிலும்</mark>, இரண்டாம் சங்கம் <mark class=\"key\">கபாடபுரத்திலும்</mark>, மூன்றாம் சங்கம் <mark class=\"key\">மதுரையிலும்</mark> நடைபெற்றன.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கிடைக்கும் சங்க நூல்களில் பெரும்பாலானவை (எட்டுத்தொகை, பத்துப்பாட்டு) மூன்றாம் சங்கத்தைச் சேர்ந்தவை.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -390,7 +660,17 @@
       "Vanji"
      ],
      "answer": 1,
-     "explanation": "Early Chola capital: <mark class=\"key\">Uraiyur</mark> (port: Puhar/Kaveripoompattinam).<div class=\"pts\"><b>📚 Also know</b><ul><li>Cheras — Vanji (ports Musiri, Thondi) · Pandyas — Madurai (port Korkai).</li><li>Emblems: Chola tiger, Chera bow, Pandya fish.</li></ul></div>"
+     "explanation": "Early Chola capital: <mark class=\"key\">Uraiyur</mark> (port: Puhar/Kaveripoompattinam).<div class=\"pts\"><b>📚 Also know</b><ul><li>Cheras — Vanji (ports Musiri, Thondi) · Pandyas — Madurai (port Korkai).</li><li>Emblems: Chola tiger, Chera bow, Pandya fish.</li></ul></div>",
+     "ta": {
+      "text": "முற்காலச் சோழர்களின் தலைநகர் எது?",
+      "options": [
+       "மதுரை",
+       "உறையூர்",
+       "கொற்கை",
+       "வஞ்சி"
+      ],
+      "explanation": "முற்காலச் சோழர் தலைநகர்: <mark class=\"key\">உறையூர்</mark> (துறைமுகம்: புகார்/காவிரிப்பூம்பட்டினம்).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சேரர் — வஞ்சி (துறைமுகங்கள் முசிறி, தொண்டி) · பாண்டியர் — மதுரை (துறைமுகம் கொற்கை).</li><li>சின்னங்கள்: சோழர் புலி, சேரர் வில், பாண்டியர் மீன்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -403,7 +683,17 @@
       "Pallavas"
      ],
      "answer": 0,
-     "explanation": "Muziris was the great port of the <mark class=\"key\">Cheras</mark> on the west coast; Roman gold coins and wine jars show this trade.<div class=\"pts\"><b>📚 Also know</b><ul><li>Sangam exports: pepper, pearls, ivory, fine cotton cloth, beads.</li></ul></div>"
+     "explanation": "Muziris was the great port of the <mark class=\"key\">Cheras</mark> on the west coast; Roman gold coins and wine jars show this trade.<div class=\"pts\"><b>📚 Also know</b><ul><li>Sangam exports: pepper, pearls, ivory, fine cotton cloth, beads.</li></ul></div>",
+     "ta": {
+      "text": "சங்ககால ரோமானிய வணிகத்தின் முக்கியத் துறைமுகமான முசிறி யாருக்குச் சொந்தமானது?",
+      "options": [
+       "சேரர்",
+       "சோழர்",
+       "பாண்டியர்",
+       "பல்லவர்"
+      ],
+      "explanation": "முசிறி மேற்குக் கடற்கரையிலுள்ள <mark class=\"key\">சேரர்களின்</mark> பெரும் துறைமுகம்; ரோமானியத் தங்க நாணயங்களும் மதுக் குடுவைகளும் இந்த வணிகத்தைக் காட்டுகின்றன.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சங்ககால ஏற்றுமதிகள்: மிளகு, முத்து, தந்தம், மெல்லிய பருத்தித் துணி, மணிகள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -416,7 +706,17 @@
       "Karikala Chola"
      ],
      "answer": 3,
-     "explanation": "<mark class=\"key\">Karikala Chola</mark> (Sangam age) built the Kallanai — one of the oldest water-regulating structures in the world still in use.<div class=\"pts\"><b>📚 Also know</b><ul><li>Pattinappalai praises Karikala and his port Puhar.</li><li>Sir Arthur Cotton strengthened the anicut in the 19th century.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Karikala Chola</mark> (Sangam age) built the Kallanai — one of the oldest water-regulating structures in the world still in use.<div class=\"pts\"><b>📚 Also know</b><ul><li>Pattinappalai praises Karikala and his port Puhar.</li><li>Sir Arthur Cotton strengthened the anicut in the 19th century.</li></ul></div>",
+     "ta": {
+      "text": "காவிரியின் குறுக்கே கல்லணையைக் கட்டியவர்",
+      "options": [
+       "முதலாம் இராஜேந்திர சோழன்",
+       "நெடுஞ்செழியன்",
+       "முதலாம் இராஜராஜ சோழன்",
+       "கரிகால சோழன்"
+      ],
+      "explanation": "<mark class=\"key\">கரிகால சோழன்</mark> (சங்ககாலம்) கல்லணையைக் கட்டினான் — இன்றும் பயன்பாட்டிலுள்ள உலகின் மிகப் பழமையான நீர் ஒழுங்குபடுத்தும் அமைப்புகளுள் ஒன்று.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பட்டினப்பாலை கரிகாலனையும் அவனது துறைமுகமான புகாரையும் போற்றுகிறது.</li><li>19-ஆம் நூற்றாண்டில் சர் ஆர்தர் காட்டன் அணையை வலுப்படுத்தினார்.</li></ul></div>"
+     }
     }
    ]
   }
