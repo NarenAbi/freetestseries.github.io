@@ -2373,3 +2373,19 @@ a.gsa:hover .gsa-aura { opacity: 1; animation: plasma 2.2s ease-in-out infinite;
 @media (max-width: 1080px) { .nav-links { display: none; } .nav-tabs ~ .nav-cta { margin-left: auto; } }
 @media (max-width: 480px) { .nav-tabs ~ .nav-cta { display: none; } }
 .nav-cta { white-space: nowrap; }
+
+/* ===== Bilingual General Studies tests: English first, Tamil below (as in the TNPSC papers) ===== */
+.ta, [lang="ta"] { font-family: "Noto Sans Tamil", "Latha", "Nirmala UI", "Inter", sans-serif; }
+.q-text .ta, .opt-text .ta { display: block; }
+.q-text .ta { margin-top: .55rem; padding-top: .55rem; border-top: 1px dashed rgba(127, 140, 190, .35); line-height: 1.75; font-size: .97em; }
+.opt-text .ta { margin-top: .15rem; font-size: .92em; opacity: .9; line-height: 1.6; }
+.explanation.ta { margin-top: .6rem; line-height: 1.8; border-left-color: #ff9f6b; }
+body.lang-en .ta { display: none !important; }
+body.lang-ta .en { display: none !important; }
+body.lang-ta .q-text .ta { margin-top: 0; padding-top: 0; border-top: 0; }
+body.lang-ta .opt-text .ta { margin-top: 0; font-size: 1em; opacity: 1; }
+body.lang-ta .explanation.ta { margin-top: 0; }
+.lang-switch { display: inline-flex; gap: 3px; padding: 3px; border-radius: 99px; background: rgba(127, 140, 190, .14); border: 1px solid rgba(127, 140, 190, .28); margin: 0 0 .8rem; }
+.lang-switch button { border: 0; background: none; color: inherit; font: 600 .78rem "Inter", "Noto Sans Tamil", sans-serif; padding: .3rem .75rem; border-radius: 99px; cursor: pointer; opacity: .75; }
+.lang-switch button.on { background: linear-gradient(135deg, #12c2a4, #2f6bff); color: #fff; opacity: 1; box-shadow: 0 3px 10px rgba(47, 84, 235, .35); }
+.ta-inline { display: block; margin-top: .25rem; font-family: "Noto Sans Tamil", sans-serif; }

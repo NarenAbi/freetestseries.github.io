@@ -61,6 +61,31 @@
   function optsOf(q) {
     return q.type === "mcq" && test.answerNotKnown ? q.options.concat(["Answer not known"]) : q.options;
   }
+  // Tamil (General Studies): q.ta = { text, options, explanation }. English stays first, Tamil follows — as in the TNPSC papers.
+  function taOpts(q) {
+    if (!q.ta) return [];
+    const o = (q.ta.options || []).slice();
+    return q.type === "mcq" && test.answerNotKnown ? o.concat(["விடை தெரியவில்லை"]) : o;
+  }
+  function bi(en, ta) { return ta ? `<span class="en">${en}</span><span class="ta" lang="ta">${ta}</span>` : en; }
+  const hasTa = () => (test.sections || []).some((s) => s.questions.some((q) => q.ta));
+  function langMode() { try { return localStorage.getItem("ets:lang") || "both"; } catch (e) { return "both"; } }
+  function applyLang(m) {
+    document.body.classList.remove("lang-both", "lang-en", "lang-ta");
+    if (hasTa()) document.body.classList.add("lang-" + m);
+    document.querySelectorAll(".lang-switch button").forEach((b) => b.classList.toggle("on", b.dataset.lang === m));
+  }
+  function langSwitch() {
+    if (!hasTa()) return "";
+    const m = langMode();
+    return `<div class="lang-switch" role="group" aria-label="Question language">${[["both", "English + தமிழ்"], ["en", "English"], ["ta", "தமிழ்"]]
+      .map(([k, l]) => `<button type="button" data-lang="${k}" class="${m === k ? "on" : ""}">${l}</button>`).join("")}</div>`;
+  }
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest(".lang-switch button"); if (!b) return;
+    try { localStorage.setItem("ets:lang", b.dataset.lang); } catch (x) {}
+    applyLang(b.dataset.lang);
+  });
   function isNotKnown(q, r) {
     return q.type === "mcq" && !!test.answerNotKnown && r === q.options.length;
   }
@@ -124,6 +149,7 @@
         <h3>Instructions</h3>
         <ul class="instructions">
           ${test.instructions.map((i) => `<li>${esc(i)}</li>`).join("")}
+          ${hasTa() ? `<li><b>English + தமிழ்:</b> every question, option and solution is given in English and in Tamil, as in the TNPSC paper. Use the language switch above each question to see English only, Tamil only, or both. <span lang="ta" class="ta-inline">ஒவ்வொரு வினாவும், விடைத் தெரிவுகளும், விளக்கமும் ஆங்கிலம் மற்றும் தமிழில் தரப்பட்டுள்ளன.</span></li>` : ""}
           <li>Use the question palette to jump to any question. Colours show your status:</li>
         </ul>
         <div class="legend static">${legendHtml()}</div>
@@ -231,22 +257,24 @@
       <span class="badge ${neg ? "bad" : ""}">${neg ? "−" + neg : "No negative"}</span>`;
 
     const r = state.responses[i];
-    let body = `<div class="q-text">${q.text}</div>${figHtml(q)}`;
+    let body = `${langSwitch()}<div class="q-text">${bi(q.text, q.ta && q.ta.text)}</div>${figHtml(q)}`;
     if (q.type === "nat") {
       body += `<label class="nat"><span>Your answer:</span>
         <input id="nat-input" type="text" inputmode="decimal" autocomplete="off" placeholder="Enter a number" value="${r != null ? esc(r) : ""}"></label>
         <p class="muted small">Numbers only (e.g. 5.54 or -2).</p>`;
     } else {
       const multi = q.type === "msq";
+      const tao = taOpts(q);
       body += `<div class="options">${optsOf(q).map((opt, oi) => {
         const checked = multi ? Array.isArray(r) && r.includes(oi) : r === oi;
         return `<label class="option ${checked ? "selected" : ""}">
           <input type="${multi ? "checkbox" : "radio"}" name="opt" value="${oi}" ${checked ? "checked" : ""}>
-          <span class="opt-letter">${LETTERS[oi]}</span><span class="opt-text">${opt}</span></label>`;
+          <span class="opt-letter">${LETTERS[oi]}</span><span class="opt-text">${bi(opt, tao[oi])}</span></label>`;
       }).join("")}</div>`;
       if (multi) body += `<p class="muted small">Select ALL correct options.</p>`;
     }
     $("q-body").innerHTML = body;
+    applyLang(langMode());
     const card = $("q-card");
     card.classList.remove("enter");
     void card.offsetWidth;
@@ -473,6 +501,7 @@
         <h1>Solutions</h1>
         <button class="btn ghost" id="btn-back-result">← Back to result</button>
       </div>
+      ${langSwitch()}
       <div class="filters">${["all", "correct", "wrong", "skipped"].map((f) =>
         `<button class="chip ${f === filter ? "active" : ""}" data-f="${f}">${f[0].toUpperCase() + f.slice(1)} (${counts[f]})</button>`).join("")}</div>
       ${list.map((it) => {
@@ -481,10 +510,11 @@
         if (q.type !== "nat") {
           const correctSet = Array.isArray(q.answer) ? q.answer : [q.answer];
           const mine = it.r === undefined ? [] : Array.isArray(it.r) ? it.r : [it.r];
+          const tao = taOpts(q);
           opts = `<div class="options">${optsOf(q).map((o, oi) => {
             const isC = correctSet.includes(oi), isMine = mine.includes(oi);
             return `<div class="option static ${isC ? "is-correct" : isMine ? "is-wrong" : ""}">
-              <span class="opt-letter">${LETTERS[oi]}</span><span class="opt-text">${o}</span>
+              <span class="opt-letter">${LETTERS[oi]}</span><span class="opt-text">${bi(o, tao[oi])}</span>
               ${isMine ? `<span class="your">Your answer</span>` : ""}</div>`;
           }).join("")}</div>`;
         } else {
@@ -500,14 +530,16 @@
                   ${it.verdict === "correct" ? "Correct" : it.verdict === "wrong" ? "Wrong" : isNotKnown(q, it.r) ? "Not known" : "Skipped"} · ${it.marks > 0 ? "+" : ""}${+it.marks.toFixed(2)}</span>
               </span>
             </div>
-            <div class="q-text">${q.text}</div>
+            <div class="q-text">${bi(q.text, q.ta && q.ta.text)}</div>
             ${figHtml(q)}
             ${opts}
             <p><b>Correct answer:</b> ${fmtAns(q, q.answer)}</p>
-            ${q.explanation ? `<div class="explanation"><b>Explanation:</b> ${q.explanation}</div>` : ""}
+            ${q.explanation ? `<div class="explanation en"><b>Explanation:</b> ${q.explanation}</div>` : ""}
+            ${q.ta && q.ta.explanation ? `<div class="explanation ta" lang="ta"><b>விளக்கம்:</b> ${q.ta.explanation}</div>` : ""}
           </article>`;
       }).join("") || `<p class="muted">No questions here.</p>`}`;
     show("view-solutions");
+    applyLang(langMode());
     $("btn-back-result").onclick = () => show("view-result");
     $("view-solutions").querySelectorAll("[data-f]").forEach((b) => { b.onclick = () => renderSolutions(res, b.dataset.f); });
   }

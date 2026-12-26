@@ -29,7 +29,17 @@
       "9 days"
      ],
      "answer": 3,
-     "explanation": "3 men = 9 boys, so 1 man = 3 boys.<br>5 men + 6 boys = 15 + 6 = 21 boys.<br>9 boys take 21 days → total work = 9 × 21 = 189 boy-days.<br>21 boys take 189 ÷ 21 = <mark class=\"key\">9 days</mark><br><span class=\"tip\">💡 Tip: Change everyone into one unit (boys here) — then it is simple division.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Work = persons × days (M₁D₁ = M₂D₂). With hours too: M₁D₁H₁ = M₂D₂H₂.</li></ul></div>"
+     "explanation": "3 men = 9 boys, so 1 man = 3 boys.<br>5 men + 6 boys = 15 + 6 = 21 boys.<br>9 boys take 21 days → total work = 9 × 21 = 189 boy-days.<br>21 boys take 189 ÷ 21 = <mark class=\"key\">9 days</mark><br><span class=\"tip\">💡 Tip: Change everyone into one unit (boys here) — then it is simple division.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Work = persons × days (M₁D₁ = M₂D₂). With hours too: M₁D₁H₁ = M₂D₂H₂.</li></ul></div>",
+     "ta": {
+      "text": "3 ஆண்கள் அல்லது 9 சிறுவர்கள் ஒரு வேலையை 21 நாட்களில் முடிப்பர் எனில், 5 ஆண்களும் 6 சிறுவர்களும் சேர்ந்து அதே வேலையை எத்தனை நாட்களில் முடிப்பர்?",
+      "options": [
+       "8 நாட்கள்",
+       "12 நாட்கள்",
+       "14 நாட்கள்",
+       "9 நாட்கள்"
+      ],
+      "explanation": "3 ஆண்கள் = 9 சிறுவர்கள், எனவே 1 ஆண் = 3 சிறுவர்கள்.<br>5 ஆண்கள் + 6 சிறுவர்கள் = 15 + 6 = 21 சிறுவர்கள்.<br>9 சிறுவர்கள் 21 நாட்கள் → மொத்த வேலை = 9 × 21 = 189 சிறுவர்-நாட்கள்.<br>21 சிறுவர்கள் எடுக்கும் நாட்கள் = 189 ÷ 21 = <mark class=\"key\">9 நாட்கள்</mark><br><span class=\"tip\">💡 குறிப்பு: அனைவரையும் ஒரே அலகாக (இங்கு சிறுவர்கள்) மாற்றினால் இது ஒரு எளிய வகுத்தல் மட்டுமே.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வேலை = நபர்கள் × நாட்கள் (M₁D₁ = M₂D₂). மணி நேரமும் இருந்தால்: M₁D₁H₁ = M₂D₂H₂.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "38.53 sq. cm"
      ],
      "answer": 1,
-     "explanation": "Area = ½ × (sum of parallel sides) × height = ½ × (7 + 6) × 5.9 = 6.5 × 5.9 = <mark class=\"key\">38.35 sq. cm</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Rectangle lb · triangle ½bh · parallelogram bh · rhombus ½d₁d₂ · trapezium ½(a + b)h.</li></ul></div>"
+     "explanation": "Area = ½ × (sum of parallel sides) × height = ½ × (7 + 6) × 5.9 = 6.5 × 5.9 = <mark class=\"key\">38.35 sq. cm</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Rectangle lb · triangle ½bh · parallelogram bh · rhombus ½d₁d₂ · trapezium ½(a + b)h.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு சரிவகத்தின் உயரம் 5.9 செ.மீ., அதன் இணைப் பக்கங்கள் 7 செ.மீ. மற்றும் 6 செ.மீ. எனில், அதன் பரப்பளவைக் காண்க.",
+      "options": [
+       "37.35 ச.செ.மீ.",
+       "38.35 ச.செ.மீ.",
+       "35.38 ச.செ.மீ.",
+       "38.53 ச.செ.மீ."
+      ],
+      "explanation": "பரப்பளவு = ½ × (இணைப் பக்கங்களின் கூடுதல்) × உயரம் = ½ × (7 + 6) × 5.9 = 6.5 × 5.9 = <mark class=\"key\">38.35 ச.செ.மீ.</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>செவ்வகம் lb · முக்கோணம் ½bh · இணைகரம் bh · சாய்சதுரம் ½d₁d₂ · சரிவகம் ½(a + b)h.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "1 year"
      ],
      "answer": 1,
-     "explanation": "Half-yearly rate = 10/2 = 5%. ₹6,600 × 1.05 = ₹6,930 — exactly one half-year.<br>So the time is <mark class=\"key\">6 months</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Half-yearly: rate ÷ 2, number of periods × 2 · quarterly: rate ÷ 4, periods × 4.</li><li>A = P(1 + r/100)<sup>n</sup>.</li></ul></div>"
+     "explanation": "Half-yearly rate = 10/2 = 5%. ₹6,600 × 1.05 = ₹6,930 — exactly one half-year.<br>So the time is <mark class=\"key\">6 months</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Half-yearly: rate ÷ 2, number of periods × 2 · quarterly: rate ÷ 4, periods × 4.</li><li>A = P(1 + r/100)<sup>n</sup>.</li></ul></div>",
+     "ta": {
+      "text": "அரையாண்டுக்கு ஒருமுறை வட்டி கணக்கிடப்பட்டால், ஆண்டுக்கு 10% வட்டி வீதத்தில் ₹6,600 எவ்வளவு காலத்தில் ₹6,930 ஆகும்?",
+      "options": [
+       "3 மாதங்கள்",
+       "6 மாதங்கள்",
+       "9 மாதங்கள்",
+       "1 ஆண்டு"
+      ],
+      "explanation": "அரையாண்டு வட்டி வீதம் = 10/2 = 5%. ₹6,600 × 1.05 = ₹6,930 — சரியாக ஓர் அரையாண்டு.<br>எனவே காலம் <mark class=\"key\">6 மாதங்கள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அரையாண்டு: வீதம் ÷ 2, காலங்களின் எண்ணிக்கை × 2 · காலாண்டு: வீதம் ÷ 4, காலங்கள் × 4.</li><li>A = P(1 + r/100)<sup>n</sup>.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "₹20,500"
      ],
      "answer": 1,
-     "explanation": "SI = PNR/100 = 45,000 × 5 × 10 / 100 = <mark class=\"key\">₹22,500</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Simple interest: the same interest every year (10% of 45,000 = 4,500 per year × 5).</li><li>Amount = P + SI.</li></ul></div>"
+     "explanation": "SI = PNR/100 = 45,000 × 5 × 10 / 100 = <mark class=\"key\">₹22,500</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Simple interest: the same interest every year (10% of 45,000 = 4,500 per year × 5).</li><li>Amount = P + SI.</li></ul></div>",
+     "ta": {
+      "text": "₹45,000-க்கு ஆண்டுக்கு 10% வட்டி வீதத்தில் 5 ஆண்டுகளுக்கான தனிவட்டியைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "தனிவட்டி = PNR/100 = 45,000 × 5 × 10 / 100 = <mark class=\"key\">₹22,500</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனிவட்டியில் ஒவ்வோர் ஆண்டும் ஒரே வட்டி (45,000-இல் 10% = ஆண்டுக்கு 4,500 × 5).</li><li>தொகை = அசல் + தனிவட்டி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "10 : 5"
      ],
      "answer": 0,
-     "explanation": "Divide both terms by their HCF 5: 20 : 15 = <mark class=\"key\">4 : 3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A ratio does not change when both terms are multiplied or divided by the same non-zero number.</li></ul></div>"
+     "explanation": "Divide both terms by their HCF 5: 20 : 15 = <mark class=\"key\">4 : 3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A ratio does not change when both terms are multiplied or divided by the same non-zero number.</li></ul></div>",
+     "ta": {
+      "text": "20 : 15 என்ற விகிதத்திற்குச் சமமானது",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இரு உறுப்புகளையும் அவற்றின் மீ.பொ.கா. 5-ஆல் வகுக்க: 20 : 15 = <mark class=\"key\">4 : 3</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இரு உறுப்புகளையும் ஒரே பூச்சியமற்ற எண்ணால் பெருக்கினாலும் வகுத்தாலும் விகிதம் மாறாது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "7 : 9"
      ],
      "answer": 0,
-     "explanation": "18 = 2 × 3², 30 = 2 × 3 × 5. HCF = 6, LCM = 2 × 3² × 5 = 90.<br>HCF : LCM = 6 : 90 = <mark class=\"key\">1 : 15</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF × LCM = product of the two numbers (6 × 90 = 540 = 18 × 30).</li></ul></div>"
+     "explanation": "18 = 2 × 3², 30 = 2 × 3 × 5. HCF = 6, LCM = 2 × 3² × 5 = 90.<br>HCF : LCM = 6 : 90 = <mark class=\"key\">1 : 15</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF × LCM = product of the two numbers (6 × 90 = 540 = 18 × 30).</li></ul></div>",
+     "ta": {
+      "text": "18 மற்றும் 30 ஆகிய எண்களின் மீ.பொ.கா. மற்றும் மீ.சி.ம. ஆகியவற்றின் விகிதத்தைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "18 = 2 × 3², 30 = 2 × 3 × 5. மீ.பொ.கா. = 6, மீ.சி.ம. = 2 × 3² × 5 = 90.<br>மீ.பொ.கா. : மீ.சி.ம. = 6 : 90 = <mark class=\"key\">1 : 15</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மீ.பொ.கா. × மீ.சி.ம. = இரு எண்களின் பெருக்கற்பலன் (6 × 90 = 540 = 18 × 30).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "30 and 45"
      ],
      "answer": 3,
-     "explanation": "Numbers are 2k and 3k; their HCF is k = 15.<br>So the numbers are 30 and 45 → <mark class=\"key\">30 and 45</mark> (in the order 2 : 3).<div class=\"pts\"><b>📚 Also know</b><ul><li>If numbers are in ratio a : b (co-prime) with HCF h, they are ah and bh, and LCM = abh.</li></ul></div>"
+     "explanation": "Numbers are 2k and 3k; their HCF is k = 15.<br>So the numbers are 30 and 45 → <mark class=\"key\">30 and 45</mark> (in the order 2 : 3).<div class=\"pts\"><b>📚 Also know</b><ul><li>If numbers are in ratio a : b (co-prime) with HCF h, they are ah and bh, and LCM = abh.</li></ul></div>",
+     "ta": {
+      "text": "இரு எண்களின் விகிதம் 2 : 3. அவற்றின் மீ.பொ.கா. 15 எனில், அந்த எண்களைக் காண்க.",
+      "options": [
+       "30 மற்றும் 15",
+       "15 மற்றும் 30",
+       "45 மற்றும் 30",
+       "30 மற்றும் 45"
+      ],
+      "explanation": "எண்கள் 2k மற்றும் 3k; அவற்றின் மீ.பொ.கா. k = 15.<br>எனவே எண்கள் 30 மற்றும் 45 → <mark class=\"key\">30 மற்றும் 45</mark> (2 : 3 என்ற வரிசையில்).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எண்கள் a : b (சார்பகா எண்கள்) விகிதத்திலும் மீ.பொ.கா. h ஆகவும் இருந்தால், அவை ah மற்றும் bh; மீ.சி.ம. = abh.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "1550"
      ],
      "answer": 2,
-     "explanation": "80% − 60% = 20% of the number = 1200 → the number = 6000.<br>25% of 6000 = <mark class=\"key\">1500</mark><br><span class=\"tip\">💡 Tip: 25% is 20% + 5% = 1200 + 300 — no need to find the number at all!</span><div class=\"pts\"><b>📚 Also know</b><ul><li>10% = ÷10 · 5% = half of 10% · 25% = ÷4 · 50% = ÷2.</li></ul></div>"
+     "explanation": "80% − 60% = 20% of the number = 1200 → the number = 6000.<br>25% of 6000 = <mark class=\"key\">1500</mark><br><span class=\"tip\">💡 Tip: 25% is 20% + 5% = 1200 + 300 — no need to find the number at all!</span><div class=\"pts\"><b>📚 Also know</b><ul><li>10% = ÷10 · 5% = half of 10% · 25% = ÷4 · 50% = ÷2.</li></ul></div>",
+     "ta": {
+      "text": "ஓர் எண்ணின் 80%-க்கும் அதே எண்ணின் 60%-க்கும் உள்ள வேறுபாடு 1200 எனில், அந்த எண்ணின் 25%-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "80% − 60% = எண்ணின் 20% = 1200 → எண் = 6000.<br>6000-இன் 25% = <mark class=\"key\">1500</mark><br><span class=\"tip\">💡 குறிப்பு: 25% = 20% + 5% = 1200 + 300 — எண்ணைக் கண்டுபிடிக்கவே தேவையில்லை!</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>10% = ÷10 · 5% = 10%-இன் பாதி · 25% = ÷4 · 50% = ÷2.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "₹900"
      ],
      "answer": 2,
-     "explanation": "Share ∝ days × daily wage: A = 6 × 5 = 30, B = 4 × 6 = 24, C = 9 × 4 = 36. Total = 90.<br>A's share = 30/90 × 1800 = <mark class=\"key\">₹600</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Same idea in partnership: profit share ∝ capital × time.</li></ul></div>"
+     "explanation": "Share ∝ days × daily wage: A = 6 × 5 = 30, B = 4 × 6 = 24, C = 9 × 4 = 36. Total = 90.<br>A's share = 30/90 × 1800 = <mark class=\"key\">₹600</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Same idea in partnership: profit share ∝ capital × time.</li></ul></div>",
+     "ta": {
+      "text": "A, B, C ஆகியோர் ஒரு வேலையை ₹1,800-க்கு முடித்தனர். A 6 நாட்களும், B 4 நாட்களும், C 9 நாட்களும் வேலை செய்தனர். அவர்களின் தினக்கூலி 5 : 6 : 4 என்ற விகிதத்தில் இருந்தால், A பெறும் தொகை எவ்வளவு?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "பங்கு ∝ நாட்கள் × தினக்கூலி: A = 6 × 5 = 30, B = 4 × 6 = 24, C = 9 × 4 = 36. மொத்தம் = 90.<br>A-வின் பங்கு = 30/90 × 1800 = <mark class=\"key\">₹600</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கூட்டுத் தொழிலிலும் இதே முறை: இலாபப் பங்கு ∝ முதலீடு × காலம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "21 cm"
      ],
      "answer": 3,
-     "explanation": "⅓ × 22/7 × r² × 24 = 11,088 → (22/7) × r² × 8 = 11,088 → r² = 11,088 × 7 / 176 = 441.<br>r = <mark class=\"key\">21 cm</mark><br><span class=\"tip\">💡 Tip: Squares of 7-multiples (49, 196, 441, 784) appear again and again with π = 22/7.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Cone: V = ⅓πr²h · cylinder: V = πr²h · sphere: V = (4/3)πr³.</li></ul></div>"
+     "explanation": "⅓ × 22/7 × r² × 24 = 11,088 → (22/7) × r² × 8 = 11,088 → r² = 11,088 × 7 / 176 = 441.<br>r = <mark class=\"key\">21 cm</mark><br><span class=\"tip\">💡 Tip: Squares of 7-multiples (49, 196, 441, 784) appear again and again with π = 22/7.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Cone: V = ⅓πr²h · cylinder: V = πr²h · sphere: V = (4/3)πr³.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு திண்ம நேர் வட்டக் கூம்பின் கன அளவு 11,088 செ.மீ³. அதன் உயரம் 24 செ.மீ. எனில், அதன் ஆரத்தைக் காண்க.",
+      "options": [
+       "23 செ.மீ.",
+       "20 செ.மீ.",
+       "22 செ.மீ.",
+       "21 செ.மீ."
+      ],
+      "explanation": "⅓ × 22/7 × r² × 24 = 11,088 → (22/7) × r² × 8 = 11,088 → r² = 11,088 × 7 / 176 = 441.<br>r = <mark class=\"key\">21 செ.மீ.</mark><br><span class=\"tip\">💡 குறிப்பு: π = 22/7 உள்ள கணக்குகளில் 7-இன் மடங்குகளின் வர்க்கங்கள் (49, 196, 441, 784) மீண்டும் மீண்டும் வரும்.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கூம்பு: V = ⅓πr²h · உருளை: V = πr²h · கோளம்: V = (4/3)πr³.</li></ul></div>"
+     }
     }
    ]
   },
@@ -164,7 +264,17 @@
       "68"
      ],
      "answer": 1,
-     "explanation": "The pattern is × 3, ÷ 2, × 3, ÷ 2 …<br>8 × 3 = 24, 24 ÷ 2 = 12, 12 × 3 = 36, 36 ÷ 2 = 18, 18 × 3 = 54, 54 ÷ 2 = <mark class=\"key\">27</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>When numbers go up and down, look for two alternating operations.</li></ul></div>"
+     "explanation": "The pattern is × 3, ÷ 2, × 3, ÷ 2 …<br>8 × 3 = 24, 24 ÷ 2 = 12, 12 × 3 = 36, 36 ÷ 2 = 18, 18 × 3 = 54, 54 ÷ 2 = <mark class=\"key\">27</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>When numbers go up and down, look for two alternating operations.</li></ul></div>",
+     "ta": {
+      "text": "விடுபட்ட எண்ணைக் காண்க: 8, 24, 12, 36, 18, 54, ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: × 3, ÷ 2, × 3, ÷ 2 …<br>8 × 3 = 24, 24 ÷ 2 = 12, 12 × 3 = 36, 36 ÷ 2 = 18, 18 × 3 = 54, 54 ÷ 2 = <mark class=\"key\">27</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எண்கள் ஏறி இறங்கினால், மாறி மாறி வரும் இரண்டு செயல்களைத் தேடுக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -177,7 +287,17 @@
       "1377"
      ],
      "answer": 3,
-     "explanation": "Each term × 3 plus a power of 3: 5 × 3 + 9 = 24, 24 × 3 + 27 = 99, 99 × 3 + 81 = 378.<br>Next: 378 × 3 + 243 = 1134 + 243 = <mark class=\"key\">1377</mark><br><span class=\"tip\">💡 Tip: When terms grow about 3–4 times, try '× n + something' and check whether the 'something' itself follows a pattern.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Powers of 3: 3, 9, 27, 81, 243, 729.</li></ul></div>"
+     "explanation": "Each term × 3 plus a power of 3: 5 × 3 + 9 = 24, 24 × 3 + 27 = 99, 99 × 3 + 81 = 378.<br>Next: 378 × 3 + 243 = 1134 + 243 = <mark class=\"key\">1377</mark><br><span class=\"tip\">💡 Tip: When terms grow about 3–4 times, try '× n + something' and check whether the 'something' itself follows a pattern.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Powers of 3: 3, 9, 27, 81, 243, 729.</li></ul></div>",
+     "ta": {
+      "text": "5, 24, 99, 378, ? என்ற தொடரின் அடுத்த உறுப்பு எது?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஒவ்வொரு உறுப்பும் × 3 உடன் 3-இன் அடுக்கு: 5 × 3 + 9 = 24, 24 × 3 + 27 = 99, 99 × 3 + 81 = 378.<br>அடுத்தது: 378 × 3 + 243 = 1134 + 243 = <mark class=\"key\">1377</mark><br><span class=\"tip\">💡 குறிப்பு: உறுப்புகள் ஏறக்குறைய 3–4 மடங்கு வளர்ந்தால் '× n + ஏதோ ஒன்று' என முயன்று, அந்த 'ஏதோ ஒன்று' ஒரு அமைப்பைப் பின்பற்றுகிறதா எனப் பார்க்கவும்.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>3-இன் அடுக்குகள்: 3, 9, 27, 81, 243, 729.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -190,7 +310,17 @@
       "ONP"
      ],
      "answer": 2,
-     "explanation": "Each group is three letters in reverse order, and the first letter jumps by 2: K, M, O, Q, S, U.<br>So after ONM comes <mark class=\"key\">QPO</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Remember positions: E-5, J-10, O-15, T-20, Y-25 ('EJOTY').</li></ul></div>"
+     "explanation": "Each group is three letters in reverse order, and the first letter jumps by 2: K, M, O, Q, S, U.<br>So after ONM comes <mark class=\"key\">QPO</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Remember positions: E-5, J-10, O-15, T-20, Y-25 ('EJOTY').</li></ul></div>",
+     "ta": {
+      "text": "தொடரில் விடுபட்ட எழுத்துக்களைக் காண்க: KJI, MLK, ONM, ?, SRQ, UTS",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஒவ்வொரு குழுவும் தலைகீழ் வரிசையில் உள்ள மூன்று எழுத்துக்கள்; முதல் எழுத்து 2 இடங்கள் தாவுகிறது: K, M, O, Q, S, U.<br>எனவே ONM-க்கு அடுத்து <mark class=\"key\">QPO</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இடங்களை நினைவில் கொள்க: E-5, J-10, O-15, T-20, Y-25 ('EJOTY').</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -203,7 +333,17 @@
       "GIL"
      ],
      "answer": 0,
-     "explanation": "Inside each group the letters skip one (A_C_E). The first letters A, G, M, S jump by 6.<br>So the missing group starts with G: <mark class=\"key\">GIK</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check the gap inside a group and the gap between groups separately.</li></ul></div>"
+     "explanation": "Inside each group the letters skip one (A_C_E). The first letters A, G, M, S jump by 6.<br>So the missing group starts with G: <mark class=\"key\">GIK</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check the gap inside a group and the gap between groups separately.</li></ul></div>",
+     "ta": {
+      "text": "விடுபட்ட குழுவைக் காண்க: ACE, ?, MOQ, SUW",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஒவ்வொரு குழுவிலும் எழுத்துக்கள் ஒன்று விட்டு ஒன்று (A_C_E). முதல் எழுத்துக்கள் A, G, M, S — 6 இடங்கள் தாவுகின்றன.<br>எனவே விடுபட்ட குழு G-யில் தொடங்கும்: <mark class=\"key\">GIK</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>குழுவுக்குள் உள்ள இடைவெளியையும் குழுக்களுக்கு இடையிலான இடைவெளியையும் தனித்தனியாகப் பார்க்கவும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -216,7 +356,17 @@
       "1"
      ],
      "answer": 0,
-     "explanation": "Tuesday and Thursday → <mark class=\"key\">2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Read simple questions slowly — they are easy marks.</li></ul></div>"
+     "explanation": "Tuesday and Thursday → <mark class=\"key\">2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Read simple questions slowly — they are easy marks.</li></ul></div>",
+     "ta": {
+      "text": "வாரத்தின் எத்தனை நாட்களின் பெயர்கள் (ஆங்கிலத்தில்) 'T' என்ற எழுத்தில் தொடங்குகின்றன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "Tuesday (செவ்வாய்) மற்றும் Thursday (வியாழன்) → <mark class=\"key\">2</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எளிய வினாக்களை நிதானமாகப் படிக்கவும் — அவை எளிதில் பெறக்கூடிய மதிப்பெண்கள்.</li></ul></div>"
+     }
     }
    ]
   },
@@ -234,7 +384,17 @@
       "(i) and (iii) only"
      ],
      "answer": 1,
-     "explanation": "The drain took India's wealth to Britain, causing poverty, famines and stagnation, while the tax burden on Indians actually INCREASED. So <mark class=\"key\">(i) and (ii)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Dadabhai Naoroji explained the drain theory in 'Poverty and Un-British Rule in India' (1901).</li><li>R.C. Dutt wrote 'Economic History of India'.</li><li>Naoroji is called the 'Grand Old Man of India'.</li></ul></div>"
+     "explanation": "The drain took India's wealth to Britain, causing poverty, famines and stagnation, while the tax burden on Indians actually INCREASED. So <mark class=\"key\">(i) and (ii)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Dadabhai Naoroji explained the drain theory in 'Poverty and Un-British Rule in India' (1901).</li><li>R.C. Dutt wrote 'Economic History of India'.</li><li>Naoroji is called the 'Grand Old Man of India'.</li></ul></div>",
+     "ta": {
+      "text": "ஆங்கிலேயரின் 'செல்வச் சுரண்டல்' (Drain of Wealth) இந்தியாவை எவ்வாறு பாதித்தது?<br>(i) வறுமையும் பஞ்சமும்<br>(ii) தேக்கமடைந்த பொருளாதார வளர்ச்சி<br>(iii) குறைந்த வரிச்சுமை",
+      "options": [
+       "(i) மட்டும்",
+       "(i) மற்றும் (ii) மட்டும்",
+       "(ii) மட்டும்",
+       "(i) மற்றும் (iii) மட்டும்"
+      ],
+      "explanation": "செல்வச் சுரண்டல் இந்தியாவின் செல்வத்தை பிரிட்டனுக்குக் கொண்டு சென்றது; இதனால் வறுமை, பஞ்சம், தேக்கம் ஏற்பட்டன. இந்தியர்கள் மீதான வரிச்சுமை உண்மையில் அதிகரித்தது. எனவே <mark class=\"key\">(i) மற்றும் (ii)</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தாதாபாய் நௌரோஜி 'Poverty and Un-British Rule in India' (1901) என்ற நூலில் செல்வச் சுரண்டல் கோட்பாட்டை விளக்கினார்.</li><li>ஆர்.சி. தத் 'Economic History of India' என்ற நூலை எழுதினார்.</li><li>நௌரோஜி 'இந்தியாவின் முதுபெரும் மனிதர்' (Grand Old Man of India) என அழைக்கப்படுகிறார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -247,7 +407,17 @@
       "(3), (4), (1), (2)"
      ],
      "answer": 1,
-     "explanation": "Family Planning 1952 (India was the first country to start one) → Filaria Control 1955 → Malaria Eradication 1958 → Smallpox Eradication 1962.<br>Order: <mark class=\"key\">(3), (2), (1), (4)</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>India was declared smallpox-free in 1977 · polio-free in 2014.</li><li>National Rural Health Mission: 2005 · Ayushman Bharat: 2018.</li></ul></div>"
+     "explanation": "Family Planning 1952 (India was the first country to start one) → Filaria Control 1955 → Malaria Eradication 1958 → Smallpox Eradication 1962.<br>Order: <mark class=\"key\">(3), (2), (1), (4)</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>India was declared smallpox-free in 1977 · polio-free in 2014.</li><li>National Rural Health Mission: 2005 · Ayushman Bharat: 2018.</li></ul></div>",
+     "ta": {
+      "text": "பின்வரும் சுகாதாரத் திட்டங்களைக் காலவரிசைப்படி வரிசைப்படுத்துக:<br>(1) தேசிய மலேரியா ஒழிப்புத் திட்டம்<br>(2) தேசிய யானைக்கால் நோய் கட்டுப்பாட்டுத் திட்டம்<br>(3) தேசிய குடும்பநலத் திட்டம்<br>(4) தேசிய பெரியம்மை ஒழிப்புத் திட்டம்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "குடும்பநலத் திட்டம் 1952 (இத்தகைய திட்டத்தைத் தொடங்கிய முதல் நாடு இந்தியா) → யானைக்கால் நோய் கட்டுப்பாடு 1955 → மலேரியா ஒழிப்பு 1958 → பெரியம்மை ஒழிப்பு 1962.<br>வரிசை: <mark class=\"key\">(3), (2), (1), (4)</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இந்தியா 1977-இல் பெரியம்மை இல்லாத நாடாகவும், 2014-இல் போலியோ இல்லாத நாடாகவும் அறிவிக்கப்பட்டது.</li><li>தேசிய ஊரக சுகாதார இயக்கம்: 2005 · ஆயுஷ்மான் பாரத்: 2018.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -260,7 +430,17 @@
       "2022"
      ],
      "answer": 1,
-     "explanation": "The New Economic Policy of <mark class=\"key\">1991</mark> (PM P.V. Narasimha Rao, Finance Minister Dr. Manmohan Singh) brought in LPG reforms during a balance-of-payments crisis.<div class=\"pts\"><b>📚 Also know</b><ul><li>Industrial licensing was largely abolished; foreign investment was invited.</li><li>India joined the WTO on 1 January 1995.</li></ul></div>"
+     "explanation": "The New Economic Policy of <mark class=\"key\">1991</mark> (PM P.V. Narasimha Rao, Finance Minister Dr. Manmohan Singh) brought in LPG reforms during a balance-of-payments crisis.<div class=\"pts\"><b>📚 Also know</b><ul><li>Industrial licensing was largely abolished; foreign investment was invited.</li><li>India joined the WTO on 1 January 1995.</li></ul></div>",
+     "ta": {
+      "text": "தாராளமயம், தனியார்மயம், உலகமயம் (LPG) என்ற மாதிரி இந்தியாவில் எந்த ஆண்டு அறிமுகப்படுத்தப்பட்டது?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "<mark class=\"key\">1991</mark> புதிய பொருளாதாரக் கொள்கை (பிரதமர் பி.வி. நரசிம்மராவ், நிதியமைச்சர் டாக்டர் மன்மோகன் சிங்) அந்நியச் செலாவணி நெருக்கடியின்போது LPG சீர்திருத்தங்களைக் கொண்டு வந்தது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தொழில் உரிமமுறை பெருமளவு நீக்கப்பட்டது; அந்நிய முதலீடு வரவேற்கப்பட்டது.</li><li>இந்தியா 1 ஜனவரி 1995-இல் உலக வர்த்தக அமைப்பில் (WTO) இணைந்தது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -273,7 +453,17 @@
       "It is a Central Government scheme"
      ],
      "answer": 1,
-     "explanation": "SGRY (2001) gave wage employment and food security to all rural poor — not only to women. So <mark class=\"key\">'exclusively to women'</mark> is wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>SGRY merged the Employment Assurance Scheme and Jawahar Gram Samriddhi Yojana; it was later merged into NREGA (2006).</li><li>MGNREGA guarantees 100 days of wage employment per rural household per year.</li></ul></div>"
+     "explanation": "SGRY (2001) gave wage employment and food security to all rural poor — not only to women. So <mark class=\"key\">'exclusively to women'</mark> is wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>SGRY merged the Employment Assurance Scheme and Jawahar Gram Samriddhi Yojana; it was later merged into NREGA (2006).</li><li>MGNREGA guarantees 100 days of wage employment per rural household per year.</li></ul></div>",
+     "ta": {
+      "text": "சம்பூர்ண கிராமீன் ரோஜ்கார் யோஜனா (SGRY) பற்றிய எந்தக் கூற்று சரியானது அல்ல?",
+      "options": [
+       "இது 2001-இல் தொடங்கப்பட்டது",
+       "இது பெண்களுக்கு மட்டுமே வேலைவாய்ப்பு வழங்குகிறது",
+       "இது ஊரக மக்களுக்குக் கூலி வேலைவாய்ப்பு வழங்குகிறது",
+       "இது ஒரு மத்திய அரசுத் திட்டம்"
+      ],
+      "explanation": "SGRY (2001) அனைத்து ஊரக ஏழைகளுக்கும் கூலி வேலையும் உணவுப் பாதுகாப்பும் வழங்கியது — பெண்களுக்கு மட்டும் அல்ல. எனவே <mark class=\"key\">'பெண்களுக்கு மட்டுமே'</mark> என்பது தவறு.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>SGRY, வேலை உறுதித் திட்டம் மற்றும் ஜவஹர் கிராம் சம்ரிதி யோஜனா ஆகியவற்றை இணைத்தது; பின்னர் NREGA-வுடன் (2006) இணைக்கப்பட்டது.</li><li>MGNREGA ஒவ்வொரு ஊரகக் குடும்பத்திற்கும் ஆண்டுக்கு 100 நாள் கூலி வேலையை உறுதி செய்கிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -286,7 +476,17 @@
       "National Academy of Agricultural Sciences (NAAS)"
      ],
      "answer": 1,
-     "explanation": "The <mark class=\"key\">CACP</mark> (set up in 1965) recommends MSP; the Cabinet Committee on Economic Affairs approves it.<div class=\"pts\"><b>📚 Also know</b><ul><li>MSP is announced for 22 crops (plus FRP for sugarcane).</li><li>Food Corporation of India (1965) procures and stores food grains.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">CACP</mark> (set up in 1965) recommends MSP; the Cabinet Committee on Economic Affairs approves it.<div class=\"pts\"><b>📚 Also know</b><ul><li>MSP is announced for 22 crops (plus FRP for sugarcane).</li><li>Food Corporation of India (1965) procures and stores food grains.</li></ul></div>",
+     "ta": {
+      "text": "குறைந்தபட்ச ஆதரவு விலை (MSP) எந்த அமைப்பால் பரிந்துரைக்கப்படுகிறது?",
+      "options": [
+       "தேசிய உணவுப் பாதுகாப்புச் சட்டம் (NFSA)",
+       "வேளாண் செலவுகள் மற்றும் விலைகளுக்கான ஆணையம் (CACP)",
+       "வேளாண் உள்கட்டமைப்பு நிதி (AIF)",
+       "தேசிய வேளாண் அறிவியல் கழகம் (NAAS)"
+      ],
+      "explanation": "<mark class=\"key\">CACP</mark> (1965-இல் அமைக்கப்பட்டது) MSP-ஐப் பரிந்துரைக்கிறது; பொருளாதார விவகாரங்களுக்கான அமைச்சரவைக் குழு அதை அங்கீகரிக்கிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>22 பயிர்களுக்கு MSP அறிவிக்கப்படுகிறது (கரும்புக்கு FRP).</li><li>இந்திய உணவுக் கழகம் (1965) உணவு தானியங்களைக் கொள்முதல் செய்து சேமிக்கிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -299,7 +499,17 @@
       "(4), (3), (2), (1)"
      ],
      "answer": 2,
-     "explanation": "PQLI by Morris D. Morris (1979) → HDI by UNDP (1990) → MDGs (2000, 8 goals, target 2015) → SDGs (2015, 17 goals, target 2030).<br>Order: <mark class=\"key\">(1), (3), (2), (4)</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>PQLI uses literacy, infant mortality and life expectancy · HDI uses health, education and income (Mahbub ul Haq, Amartya Sen).</li></ul></div>"
+     "explanation": "PQLI by Morris D. Morris (1979) → HDI by UNDP (1990) → MDGs (2000, 8 goals, target 2015) → SDGs (2015, 17 goals, target 2030).<br>Order: <mark class=\"key\">(1), (3), (2), (4)</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>PQLI uses literacy, infant mortality and life expectancy · HDI uses health, education and income (Mahbub ul Haq, Amartya Sen).</li></ul></div>",
+     "ta": {
+      "text": "பின்வருவனவற்றைக் காலவரிசைப்படி வரிசைப்படுத்துக:<br>(1) PQLI — வாழ்க்கைத் தரத்தின் பருநிலைக் குறியீடு<br>(2) MDGs — புத்தாயிரம் ஆண்டு வளர்ச்சி இலக்குகள்<br>(3) HDI — மனித மேம்பாட்டுக் குறியீடு<br>(4) SDGs — நிலையான வளர்ச்சி இலக்குகள்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "PQLI — மோரிஸ் டி. மோரிஸ் (1979) → HDI — UNDP (1990) → MDGs (2000, 8 இலக்குகள், இலக்கு ஆண்டு 2015) → SDGs (2015, 17 இலக்குகள், இலக்கு ஆண்டு 2030).<br>வரிசை: <mark class=\"key\">(1), (3), (2), (4)</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>PQLI எழுத்தறிவு, சிசு இறப்பு, ஆயுட்காலம் ஆகியவற்றைப் பயன்படுத்துகிறது · HDI சுகாதாரம், கல்வி, வருமானம் ஆகியவற்றைப் பயன்படுத்துகிறது (மஹ்பூப்-உல்-ஹக், அமர்த்தியா சென்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -312,7 +522,17 @@
       "(a)1 (b)4 (c)3 (d)2"
      ],
      "answer": 2,
-     "explanation": "4th — P.V. Rajamannar (a Tamil Nadu jurist) · 6th — K. Brahmananda Reddy · 9th — N.K.P. Salve · 12th — C. Rangarajan.<br>Answer: <mark class=\"key\">(a)3 (b)4 (c)1 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1st — K.C. Neogy · 14th — Y.V. Reddy · 15th — N.K. Singh · 16th — Arvind Panagariya.</li><li>Finance Commission: Article 280, every 5 years.</li><li>P.V. Rajamannar also chaired Tamil Nadu's Centre–State Relations Inquiry Committee (1969).</li></ul></div>"
+     "explanation": "4th — P.V. Rajamannar (a Tamil Nadu jurist) · 6th — K. Brahmananda Reddy · 9th — N.K.P. Salve · 12th — C. Rangarajan.<br>Answer: <mark class=\"key\">(a)3 (b)4 (c)1 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1st — K.C. Neogy · 14th — Y.V. Reddy · 15th — N.K. Singh · 16th — Arvind Panagariya.</li><li>Finance Commission: Article 280, every 5 years.</li><li>P.V. Rajamannar also chaired Tamil Nadu's Centre–State Relations Inquiry Committee (1969).</li></ul></div>",
+     "ta": {
+      "text": "நிதி ஆணையங்களை அவற்றின் தலைவர்களுடன் பொருத்துக:<br>(a) நான்காவது (b) ஆறாவது (c) ஒன்பதாவது (d) பன்னிரண்டாவது<br>1. என்.கே.பி. சால்வே 2. சி. ரங்கராஜன் 3. பி.வி. ராஜமன்னார் 4. கே. பிரம்மானந்த ரெட்டி",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "4-வது — பி.வி. ராஜமன்னார் (தமிழ்நாட்டைச் சேர்ந்த நீதிபதி) · 6-வது — கே. பிரம்மானந்த ரெட்டி · 9-வது — என்.கே.பி. சால்வே · 12-வது — சி. ரங்கராஜன்.<br>விடை: <mark class=\"key\">(a)3 (b)4 (c)1 (d)2</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1-வது — கே.சி. நியோகி · 14-வது — ஒய்.வி. ரெட்டி · 15-வது — என்.கே. சிங் · 16-வது — அரவிந்த் பனகாரியா.</li><li>நிதி ஆணையம்: சட்டப்பிரிவு 280, ஐந்து ஆண்டுகளுக்கு ஒருமுறை.</li><li>பி.வி. ராஜமன்னார் தமிழ்நாட்டின் மத்திய–மாநில உறவுகள் ஆய்வுக் குழுவுக்கும் (1969) தலைமை தாங்கினார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -325,7 +545,17 @@
       "4"
      ],
      "answer": 1,
-     "explanation": "Kerala and Uttarakhand shared the top spot (79); Tamil Nadu came <mark class=\"key\">2nd</mark> with 78.<div class=\"pts\"><b>📚 Also know</b><ul><li>The SDG India Index is published by NITI Aayog (first in 2018).</li><li>India's overall score rose to 71 in 2023–24.</li></ul></div>"
+     "explanation": "Kerala and Uttarakhand shared the top spot (79); Tamil Nadu came <mark class=\"key\">2nd</mark> with 78.<div class=\"pts\"><b>📚 Also know</b><ul><li>The SDG India Index is published by NITI Aayog (first in 2018).</li><li>India's overall score rose to 71 in 2023–24.</li></ul></div>",
+     "ta": {
+      "text": "SDG இந்தியக் குறியீடு 2023–24-இன்படி, தமிழ்நாடு இந்தியாவில் ______ இடத்தில் உள்ளது.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "கேரளாவும் உத்தராகண்டும் முதலிடத்தைப் பகிர்ந்து கொண்டன (79); தமிழ்நாடு 78 புள்ளிகளுடன் <mark class=\"key\">2-ஆம் இடம்</mark> பெற்றது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>SDG இந்தியக் குறியீட்டை நிதி ஆயோக் வெளியிடுகிறது (முதன்முதலில் 2018-இல்).</li><li>2023–24-இல் இந்தியாவின் ஒட்டுமொத்த மதிப்பெண் 71 ஆக உயர்ந்தது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -338,7 +568,17 @@
       "(3) and (4) are correct"
      ],
      "answer": 2,
-     "explanation": "P.V. Rajamannar headed the 4th FC (5th: Mahavir Tyagi); A.M. Khusro the 11th (12th: C. Rangarajan). <mark class=\"key\">(1) and (3)</mark> are right.<div class=\"pts\"><b>📚 Also know</b><ul><li>14th: Y.V. Reddy · 15th: N.K. Singh · 16th: Arvind Panagariya.</li></ul></div>"
+     "explanation": "P.V. Rajamannar headed the 4th FC (5th: Mahavir Tyagi); A.M. Khusro the 11th (12th: C. Rangarajan). <mark class=\"key\">(1) and (3)</mark> are right.<div class=\"pts\"><b>📚 Also know</b><ul><li>14th: Y.V. Reddy · 15th: N.K. Singh · 16th: Arvind Panagariya.</li></ul></div>",
+     "ta": {
+      "text": "நிதி ஆணையத் தலைவர்களின் சரியான பொருத்தங்களைத் தேர்ந்தெடுக்க:<br>(1) முதலாவது — கே.சி. நியோகி<br>(2) ஐந்தாவது — பி.வி. ராஜமன்னார்<br>(3) பத்தாவது — கே.சி. பந்த்<br>(4) பன்னிரண்டாவது — ஏ.எம். குஸ்ரோ",
+      "options": [
+       "(1) மற்றும் (4) சரியானவை",
+       "(2) மற்றும் (3) சரியானவை",
+       "(1) மற்றும் (3) சரியானவை",
+       "(3) மற்றும் (4) சரியானவை"
+      ],
+      "explanation": "பி.வி. ராஜமன்னார் 4-வது நிதி ஆணையத்தின் தலைவர் (5-வது: மகாவீர் தியாகி); ஏ.எம். குஸ்ரோ 11-வது ஆணையத்தின் தலைவர் (12-வது: சி. ரங்கராஜன்). <mark class=\"key\">(1) மற்றும் (3)</mark> சரியானவை.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>14-வது: ஒய்.வி. ரெட்டி · 15-வது: என்.கே. சிங் · 16-வது: அரவிந்த் பனகாரியா.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -351,7 +591,17 @@
       "Creation of employment opportunities"
      ],
      "answer": 0,
-     "explanation": "When the government spends more than it earns and covers the gap by borrowing or printing new money, it is deficit financing. In India it was used mainly for <mark class=\"key\">economic development</mark> — to fund the Five-Year Plans.<div class=\"pts\"><b>📚 Also know</b><ul><li>Too much deficit financing leads to inflation.</li><li>Fiscal deficit = total expenditure − (revenue receipts + non-debt capital receipts).</li><li>Revenue deficit = revenue expenditure − revenue receipts · Primary deficit = fiscal deficit − interest payments.</li></ul></div>"
+     "explanation": "When the government spends more than it earns and covers the gap by borrowing or printing new money, it is deficit financing. In India it was used mainly for <mark class=\"key\">economic development</mark> — to fund the Five-Year Plans.<div class=\"pts\"><b>📚 Also know</b><ul><li>Too much deficit financing leads to inflation.</li><li>Fiscal deficit = total expenditure − (revenue receipts + non-debt capital receipts).</li><li>Revenue deficit = revenue expenditure − revenue receipts · Primary deficit = fiscal deficit − interest payments.</li></ul></div>",
+     "ta": {
+      "text": "பற்றாக்குறை நிதியாக்கத்தின் முக்கிய நோக்கம்",
+      "options": [
+       "பொருளாதார வளர்ச்சி",
+       "பொருளாதார நிலைத்தன்மை",
+       "பொருளாதாரச் சமத்துவம்",
+       "வேலைவாய்ப்புகளை உருவாக்குதல்"
+      ],
+      "explanation": "அரசு தனது வருவாயை விட அதிகமாகச் செலவு செய்து, அந்த இடைவெளியைக் கடன் வாங்கியோ புதிய பணத்தை அச்சிட்டோ ஈடுசெய்வது பற்றாக்குறை நிதியாக்கம். இந்தியாவில் இது முக்கியமாக <mark class=\"key\">பொருளாதார வளர்ச்சிக்காக</mark> — ஐந்தாண்டுத் திட்டங்களுக்கு நிதியளிக்கப் — பயன்படுத்தப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அளவுக்கு மீறிய பற்றாக்குறை நிதியாக்கம் பணவீக்கத்திற்கு வழிவகுக்கும்.</li><li>நிதிப் பற்றாக்குறை = மொத்தச் செலவு − (வருவாய் வரவுகள் + கடன் அல்லாத மூலதன வரவுகள்).</li><li>வருவாய்ப் பற்றாக்குறை = வருவாய்ச் செலவு − வருவாய் வரவுகள் · முதன்மைப் பற்றாக்குறை = நிதிப் பற்றாக்குறை − வட்டிச் செலுத்துகைகள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -364,7 +614,17 @@
       "All the above"
      ],
      "answer": 0,
-     "explanation": "When technology or the structure of the economy changes and old skills are no longer needed, it is <mark class=\"key\">structural unemployment</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Seasonal: work only in some seasons (agriculture) · Disguised: more people working than needed, extra workers add nothing (marginal productivity zero) — common in Indian farms.</li><li>Frictional: short gap while changing jobs · Cyclical: due to recession.</li><li>Unemployment data in India is collected by the NSO through the Periodic Labour Force Survey (PLFS).</li></ul></div>"
+     "explanation": "When technology or the structure of the economy changes and old skills are no longer needed, it is <mark class=\"key\">structural unemployment</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Seasonal: work only in some seasons (agriculture) · Disguised: more people working than needed, extra workers add nothing (marginal productivity zero) — common in Indian farms.</li><li>Frictional: short gap while changing jobs · Cyclical: due to recession.</li><li>Unemployment data in India is collected by the NSO through the Periodic Labour Force Survey (PLFS).</li></ul></div>",
+     "ta": {
+      "text": "தொழிற்சாலைகளில் தானியங்கிமயமாக்கலின் (automation) காரணமாக ஏற்படும் வேலையின்மை எவ்வாறு அழைக்கப்படுகிறது?",
+      "options": [
+       "அமைப்புசார் வேலையின்மை",
+       "பருவகால வேலையின்மை",
+       "மறைமுக வேலையின்மை",
+       "மேற்கூறிய அனைத்தும்"
+      ],
+      "explanation": "தொழில்நுட்பம் அல்லது பொருளாதாரக் கட்டமைப்பு மாறி, பழைய திறன்கள் தேவைப்படாமல் போகும்போது ஏற்படுவது <mark class=\"key\">அமைப்புசார் வேலையின்மை</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பருவகால வேலையின்மை: சில பருவங்களில் மட்டுமே வேலை (வேளாண்மை) · மறைமுக வேலையின்மை: தேவைக்கு அதிகமானோர் வேலை செய்தல், கூடுதல் பணியாளர்களால் உற்பத்தி கூடாது (இறுதிநிலை உற்பத்தித்திறன் பூச்சியம்) — இந்திய வேளாண்மையில் பொதுவானது.</li><li>உராய்வு வேலையின்மை: வேலை மாறும்போது ஏற்படும் குறுகிய இடைவெளி · சுழற்சி வேலையின்மை: பொருளாதார மந்தநிலையால் ஏற்படுவது.</li><li>இந்தியாவில் வேலையின்மைத் தரவுகளை NSO, காலமுறை தொழிலாளர் சக்தி ஆய்வு (PLFS) மூலம் சேகரிக்கிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -377,7 +637,17 @@
       "3, 1, 2, 4"
      ],
      "answer": 3,
-     "explanation": "The budget first shows revenue receipts, then capital receipts, adds them to get total receipts, and then shows total expenditure: <mark class=\"key\">3, 1, 2, 4</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Revenue receipts: tax (income tax, GST, customs) and non-tax (dividends, fees) — they do not create a liability.</li><li>Capital receipts: borrowings, recovery of loans, disinvestment.</li><li>Article 112: Annual Financial Statement (budget) · Article 265: no tax without authority of law.</li></ul></div>"
+     "explanation": "The budget first shows revenue receipts, then capital receipts, adds them to get total receipts, and then shows total expenditure: <mark class=\"key\">3, 1, 2, 4</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Revenue receipts: tax (income tax, GST, customs) and non-tax (dividends, fees) — they do not create a liability.</li><li>Capital receipts: borrowings, recovery of loans, disinvestment.</li><li>Article 112: Annual Financial Statement (budget) · Article 265: no tax without authority of law.</li></ul></div>",
+     "ta": {
+      "text": "இந்திய அரசின் வரவு-செலவுத் திட்டத்தில் (பட்ஜெட்) பின்வருவன இடம்பெறும் வரிசையில் அவற்றை வரிசைப்படுத்துக:<br>1. மூலதன வரவுகள் 2. மொத்த வரவுகள் 3. வருவாய் வரவுகள் 4. மொத்தச் செலவு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "பட்ஜெட்டில் முதலில் வருவாய் வரவுகள், பின்னர் மூலதன வரவுகள், இரண்டையும் கூட்டி மொத்த வரவுகள், அதன் பின் மொத்தச் செலவு காட்டப்படுகின்றன: <mark class=\"key\">3, 1, 2, 4</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வருவாய் வரவுகள்: வரி வருவாய் (வருமான வரி, GST, சுங்க வரி) மற்றும் வரியல்லா வருவாய் (பங்காதாயம், கட்டணங்கள்) — இவை கடன் பொறுப்பை உருவாக்குவதில்லை.</li><li>மூலதன வரவுகள்: கடன்கள், கடன் திருப்பி வசூல், பங்கு விற்பனை (disinvestment).</li><li>சட்டப்பிரிவு 112: ஆண்டு நிதிநிலை அறிக்கை (பட்ஜெட்) · சட்டப்பிரிவு 265: சட்ட அதிகாரமின்றி வரி விதிக்கக் கூடாது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -390,7 +660,17 @@
       "C.N. Vakil and P.R. Brahmananda"
      ],
      "answer": 3,
-     "explanation": "The wage-goods model was given by <mark class=\"key\">C.N. Vakil and P.R. Brahmananda</mark> (1956). It argued that the shortage of wage goods (food and basic consumer items) limits growth, so these must be produced first.<div class=\"pts\"><b>📚 Also know</b><ul><li>Mahalanobis model (heavy industry first) was the basis of the Second Five-Year Plan.</li><li>Harrod–Domar model was the basis of the First Five-Year Plan (focus on agriculture).</li></ul></div>"
+     "explanation": "The wage-goods model was given by <mark class=\"key\">C.N. Vakil and P.R. Brahmananda</mark> (1956). It argued that the shortage of wage goods (food and basic consumer items) limits growth, so these must be produced first.<div class=\"pts\"><b>📚 Also know</b><ul><li>Mahalanobis model (heavy industry first) was the basis of the Second Five-Year Plan.</li><li>Harrod–Domar model was the basis of the First Five-Year Plan (focus on agriculture).</li></ul></div>",
+     "ta": {
+      "text": "பின்வருபவர்களுள் 'கூலிப் பொருட்கள்' (wage-goods) வளர்ச்சி உத்தியை முன்வைத்தவர் யார்?",
+      "options": [
+       "ஹாரட்–டோமர்",
+       "பி.சி. மஹலநோபிஸ்",
+       "ஜவஹர்லால் நேரு",
+       "சி.என். வகீல் மற்றும் பி.ஆர். பிரம்மானந்தா"
+      ],
+      "explanation": "கூலிப் பொருட்கள் மாதிரியை <mark class=\"key\">சி.என். வகீல் மற்றும் பி.ஆர். பிரம்மானந்தா</mark> (1956) வழங்கினர். கூலிப் பொருட்களின் (உணவு மற்றும் அடிப்படை நுகர்வுப் பொருட்கள்) பற்றாக்குறை வளர்ச்சியைக் கட்டுப்படுத்துவதால், அவற்றையே முதலில் உற்பத்தி செய்ய வேண்டும் என்று அது வாதிட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மஹலநோபிஸ் மாதிரி (கனரகத் தொழில் முதலில்) இரண்டாம் ஐந்தாண்டுத் திட்டத்தின் அடிப்படை.</li><li>ஹாரட்–டோமர் மாதிரி முதல் ஐந்தாண்டுத் திட்டத்தின் அடிப்படை (வேளாண்மைக்கு முக்கியத்துவம்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -403,7 +683,17 @@
       "Fertiliser subsidy"
      ],
      "answer": 1,
-     "explanation": "ICRISAT — International Crops Research Institute for the Semi-Arid Tropics, at Patancheru near Hyderabad — works on <mark class=\"key\">dry land farming</mark> crops like sorghum, millets, chickpea, pigeon pea and groundnut.<div class=\"pts\"><b>📚 Also know</b><ul><li>It is a CGIAR institute, set up in 1972.</li><li>Rainfed (dry) land covers about half of India's cultivated area.</li></ul></div>"
+     "explanation": "ICRISAT — International Crops Research Institute for the Semi-Arid Tropics, at Patancheru near Hyderabad — works on <mark class=\"key\">dry land farming</mark> crops like sorghum, millets, chickpea, pigeon pea and groundnut.<div class=\"pts\"><b>📚 Also know</b><ul><li>It is a CGIAR institute, set up in 1972.</li><li>Rainfed (dry) land covers about half of India's cultivated area.</li></ul></div>",
+     "ta": {
+      "text": "ICRISAT தொடர்புடையது",
+      "options": [
+       "நில உச்சவரம்பு",
+       "வறண்ட நில வேளாண்மை",
+       "கால்நடை",
+       "உர மானியம்"
+      ],
+      "explanation": "ICRISAT — பகுதி வறண்ட வெப்பமண்டலப் பகுதிகளுக்கான பன்னாட்டுப் பயிர் ஆராய்ச்சி நிறுவனம், ஹைதராபாத் அருகே பட்டான்செருவில் உள்ளது — சோளம், சிறுதானியங்கள், கொண்டைக்கடலை, துவரை, நிலக்கடலை போன்ற <mark class=\"key\">வறண்ட நில வேளாண்மை</mark> பயிர்களில் பணியாற்றுகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இது 1972-இல் அமைக்கப்பட்ட CGIAR நிறுவனம்.</li><li>மானாவாரி (வறண்ட) நிலம் இந்தியாவின் சாகுபடிப் பரப்பில் ஏறக்குறைய பாதி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -416,7 +706,17 @@
       "None of the above"
      ],
      "answer": 2,
-     "explanation": "Commercialisation means farmers grow crops mainly for <mark class=\"key\">sale in the market</mark>, not for their own family's food.<div class=\"pts\"><b>📚 Also know</b><ul><li>Under British rule farmers were pushed to grow cash crops like indigo, cotton, jute and tea.</li><li>Subsistence farming = growing food mainly for the family.</li></ul></div>"
+     "explanation": "Commercialisation means farmers grow crops mainly for <mark class=\"key\">sale in the market</mark>, not for their own family's food.<div class=\"pts\"><b>📚 Also know</b><ul><li>Under British rule farmers were pushed to grow cash crops like indigo, cotton, jute and tea.</li><li>Subsistence farming = growing food mainly for the family.</li></ul></div>",
+     "ta": {
+      "text": "'வேளாண்மை வணிகமயமாக்கல்' என ஏன் அழைக்கப்படுகிறது?",
+      "options": [
+       "குடும்ப நுகர்வுக்காக",
+       "பகுதியளவு குடும்ப நுகர்வுக்காக",
+       "சந்தையில் விற்பனைக்காக",
+       "மேற்கூறிய எதுவுமில்லை"
+      ],
+      "explanation": "வணிகமயமாக்கல் என்பது விவசாயிகள் தங்கள் குடும்ப உணவுக்காக அல்லாமல், முக்கியமாக <mark class=\"key\">சந்தையில் விற்பனைக்காக</mark> பயிர் செய்வதாகும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஆங்கிலேயர் ஆட்சியில் விவசாயிகள் அவுரி, பருத்தி, சணல், தேயிலை போன்ற பணப்பயிர்களைப் பயிரிடக் கட்டாயப்படுத்தப்பட்டனர்.</li><li>வாழ்வாதார வேளாண்மை = முக்கியமாகக் குடும்பத்திற்காக உணவு உற்பத்தி செய்தல்.</li></ul></div>"
+     }
     }
    ]
   }
