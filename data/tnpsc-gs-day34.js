@@ -29,7 +29,17 @@
       "40"
      ],
      "answer": 1,
-     "explanation": "Largest tile side = HCF = 450 cm → tiles = (1800 × 2250) ÷ (450 × 450) = 4 × 5 = <mark class=\"key\">20</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li></ul></div>"
+     "explanation": "Largest tile side = HCF = 450 cm → tiles = (1800 × 2250) ÷ (450 × 450) = 4 × 5 = <mark class=\"key\">20</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li></ul></div>",
+     "ta": {
+      "text": "1,800 செ.மீ. × 2,250 செ.மீ. அளவுள்ள தரையில் பதிக்கத் தேவையான சம அளவுள்ள சதுர ஓடுகளின் குறைந்தபட்ச எண்ணிக்கை என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மிகப்பெரிய ஓட்டின் பக்கம் = மீ.பொ.கா. = 450 செ.மீ. → ஓடுகள் = (1800 × 2250) ÷ (450 × 450) = 4 × 5 = <mark class=\"key\">20</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இரு எண்களின் பெருக்கற்பலன் = மீ.பொ.கா. × மீ.சி.ம. (இரண்டு எண்களுக்கு மட்டும்).</li><li>பின்னங்களின் மீ.பொ.கா. = தொகுதிகளின் மீ.பொ.கா. ÷ பகுதிகளின் மீ.சி.ம.; பின்னங்களின் மீ.சி.ம. = தொகுதிகளின் மீ.சி.ம. ÷ பகுதிகளின் மீ.பொ.கா.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "748 cm²"
      ],
      "answer": 1,
-     "explanation": "CSA = 2πrh = 2 × 22/7 × 7 × 10 = <mark class=\"key\">440 cm²</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Sphere: V = ⁴⁄₃πr³, SA = 4πr² · hemisphere TSA = 3πr².</li><li>Cube: V = a³, TSA = 6a² · cuboid: V = lbh, TSA = 2(lb + bh + hl).</li></ul></div>"
+     "explanation": "CSA = 2πrh = 2 × 22/7 × 7 × 10 = <mark class=\"key\">440 cm²</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Sphere: V = ⁴⁄₃πr³, SA = 4πr² · hemisphere TSA = 3πr².</li><li>Cube: V = a³, TSA = 6a² · cuboid: V = lbh, TSA = 2(lb + bh + hl).</li></ul></div>",
+     "ta": {
+      "text": "7 செ.மீ. ஆரமும் 10 செ.மீ. உயரமும் உள்ள உருளையின் வளைபரப்பைக் காண்க. (π = 22/7)",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "வளைபரப்பு = 2πrh = 2 × 22/7 × 7 × 10 = <mark class=\"key\">440 செ.மீ.²</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கோளம்: V = ⁴⁄₃πr³, புறப்பரப்பு = 4πr² · அரைக்கோள மொ.பு.ப. = 3πr².</li><li>கனசதுரம்: V = a³, மொ.பு.ப. = 6a² · கனச்செவ்வகம்: V = lbh, மொ.பு.ப. = 2(lb + bh + hl).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "12 days"
      ],
      "answer": 3,
-     "explanation": "Together = ab/(a + b) = 20 × 30/50 = <mark class=\"key\">12 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A and B together: ab/(a + b) days.</li><li>Wages are shared in the ratio of work done (efficiency × days).</li></ul></div>"
+     "explanation": "Together = ab/(a + b) = 20 × 30/50 = <mark class=\"key\">12 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A and B together: ab/(a + b) days.</li><li>Wages are shared in the ratio of work done (efficiency × days).</li></ul></div>",
+     "ta": {
+      "text": "ரவி ஒரு வேலையை 20 நாட்களிலும் குமார் 30 நாட்களிலும் முடிப்பர். இருவரும் சேர்ந்து வேலை செய்தால் எவ்வளவு காலம் ஆகும்?",
+      "options": [
+       "10 நாட்கள்",
+       "14 நாட்கள்",
+       "25 நாட்கள்",
+       "12 நாட்கள்"
+      ],
+      "explanation": "சேர்ந்து = ab/(a + b) = 20 × 30/50 = <mark class=\"key\">12 நாட்கள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>A, B இருவரும் சேர்ந்து: ab/(a + b) நாட்கள்.</li><li>கூலி செய்த வேலையின் விகிதத்தில் (திறன் × நாட்கள்) பகிரப்படும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "10 hours"
      ],
      "answer": 3,
-     "explanation": "Net per hour = 1/12 + 1/15 − 1/20 = 1/10 → time = <mark class=\"key\">10 hours</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Wages are shared in the ratio of work done (efficiency × days).</li><li>A and B together: ab/(a + b) days.</li></ul></div>"
+     "explanation": "Net per hour = 1/12 + 1/15 − 1/20 = 1/10 → time = <mark class=\"key\">10 hours</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Wages are shared in the ratio of work done (efficiency × days).</li><li>A and B together: ab/(a + b) days.</li></ul></div>",
+     "ta": {
+      "text": "A, B குழாய்கள் ஒரு தொட்டியை முறையே 12, 15 மணி நேரத்தில் நிரப்பும்; C குழாய் அதை 20 மணி நேரத்தில் காலி செய்யும். மூன்றும் ஒரே நேரத்தில் திறக்கப்பட்டால், தொட்டி எத்தனை மணி நேரத்தில் நிரம்பும்?",
+      "options": [
+       "20 மணி நேரம்",
+       "6⅔ மணி நேரம்",
+       "12 மணி நேரம்",
+       "10 மணி நேரம்"
+      ],
+      "explanation": "ஒரு மணி நேர நிகர நிரப்பல் = 1/12 + 1/15 − 1/20 = 1/10 → நேரம் = <mark class=\"key\">10 மணி நேரம்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கூலி செய்த வேலையின் விகிதத்தில் (திறன் × நாட்கள்) பகிரப்படும்.</li><li>A, B இருவரும் சேர்ந்து: ab/(a + b) நாட்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "₹10,800"
      ],
      "answer": 0,
-     "explanation": "Amount = 10,000 × (1 + 4/100)<sup>2</sup> = <mark class=\"key\">₹10,816</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For 2 years: CI − SI = P(R/100)² · for 3 years: P(R/100)²(3 + R/100).</li><li>10% for 2 years → 21% total · 10% for 3 years → 33.1% total.</li></ul></div>"
+     "explanation": "Amount = 10,000 × (1 + 4/100)<sup>2</sup> = <mark class=\"key\">₹10,816</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For 2 years: CI − SI = P(R/100)² · for 3 years: P(R/100)²(3 + R/100).</li><li>10% for 2 years → 21% total · 10% for 3 years → 33.1% total.</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு 4% கூட்டுவட்டியில் ₹10,000, 2 ஆண்டுகளில் எவ்வளவு தொகையாகும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "தொகை = 10,000 × (1 + 4/100)<sup>2</sup> = <mark class=\"key\">₹10,816</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>2 ஆண்டுகளுக்கு: கூட்டுவட்டி − தனிவட்டி = P(R/100)² · 3 ஆண்டுகளுக்கு: P(R/100)²(3 + R/100).</li><li>10% 2 ஆண்டுகளுக்கு → மொத்தம் 21% · 10% 3 ஆண்டுகளுக்கு → மொத்தம் 33.1%.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "9,000"
      ],
      "answer": 0,
-     "explanation": "Winner 60%, loser 40% → margin = 20% of total = 1,600 → total = 1,600 × 100 ÷ 20 = <mark class=\"key\">8,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li></ul></div>"
+     "explanation": "Winner 60%, loser 40% → margin = 20% of total = 1,600 → total = 1,600 × 100 ÷ 20 = <mark class=\"key\">8,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li><li>Successive changes a% and b% → net change = a + b + ab/100 (use − for a decrease).</li></ul></div>",
+     "ta": {
+      "text": "இரு வேட்பாளர்களுக்கு இடையேயான தேர்தலில், ஒருவர் செல்லத்தக்க வாக்குகளில் 40% பெற்று 1,600 வாக்குகளில் தோற்றார். மொத்தச் செல்லத்தக்க வாக்குகளைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "வென்றவர் 60%, தோற்றவர் 40% → வித்தியாசம் = மொத்தத்தின் 20% = 1,600 → மொத்தம் = 1,600 × 100 ÷ 20 = <mark class=\"key\">8,000</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>விலை r% உயர்ந்தால் → செலவு மாறாமல் இருக்கப் பயன்பாட்டை r/(100 + r) × 100% குறைக்கவும்.</li><li>அடுத்தடுத்த a%, b% மாற்றங்கள் → நிகர மாற்றம் = a + b + ab/100 (குறைவுக்கு − பயன்படுத்துக).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "12% profit"
      ],
      "answer": 3,
-     "explanation": "Profit = ₹60 on cost ₹500 → 60/500 × 100 = <mark class=\"key\">12% profit</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li></ul></div>"
+     "explanation": "Profit = ₹60 on cost ₹500 → 60/500 × 100 = <mark class=\"key\">12% profit</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li></ul></div>",
+     "ta": {
+      "text": "₹500-க்கு வாங்கிய ஒரு பொருள் ₹560-க்கு விற்கப்படுகிறது. இலாப சதவீதத்தைக் காண்க.",
+      "options": [
+       "12% நட்டம்",
+       "10 5/7% இலாபம்",
+       "17% இலாபம்",
+       "12% இலாபம்"
+      ],
+      "explanation": "அடக்கவிலை ₹500-இல் இலாபம் ₹60 → 60/500 × 100 = <mark class=\"key\">12% இலாபம்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>y-இன் x% = x-இன் y% (எ.கா. 50-இன் 8% = 8-இன் 50% = 4).</li><li>விலை r% உயர்ந்தால் → செலவு மாறாமல் இருக்கப் பயன்பாட்டை r/(100 + r) × 100% குறைக்கவும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "72"
      ],
      "answer": 0,
-     "explanation": "Other = HCF × LCM ÷ given number = 18 × 360 ÷ 72 = <mark class=\"key\">90</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF always divides the LCM; two consecutive numbers always have HCF 1.</li><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li></ul></div>"
+     "explanation": "Other = HCF × LCM ÷ given number = 18 × 360 ÷ 72 = <mark class=\"key\">90</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF always divides the LCM; two consecutive numbers always have HCF 1.</li><li>Product of two numbers = HCF × LCM (only for TWO numbers).</li></ul></div>",
+     "ta": {
+      "text": "இரு எண்களின் மீ.பொ.கா. 18, மீ.சி.ம. 360. ஓர் எண் 72 எனில், மற்றொன்றைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மற்றொன்று = மீ.பொ.கா. × மீ.சி.ம. ÷ கொடுக்கப்பட்ட எண் = 18 × 360 ÷ 72 = <mark class=\"key\">90</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மீ.பொ.கா. எப்போதும் மீ.சி.ம.-ஐ வகுக்கும்; அடுத்தடுத்த இரு எண்களின் மீ.பொ.கா. எப்போதும் 1.</li><li>இரு எண்களின் பெருக்கற்பலன் = மீ.பொ.கா. × மீ.சி.ம. (இரண்டு எண்களுக்கு மட்டும்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "34"
      ],
      "answer": 0,
-     "explanation": "n = (last − first)/d + 1 = (133 − 9)/4 + 1 = <mark class=\"key\">32</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>nth term of an AP = a + (n − 1)d · sum = n/2 [2a + (n − 1)d] = n/2 (first + last).</li><li>1 + 2 + … + n = n(n + 1)/2 · sum of first n odd numbers = n².</li></ul></div>"
+     "explanation": "n = (last − first)/d + 1 = (133 − 9)/4 + 1 = <mark class=\"key\">32</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>nth term of an AP = a + (n − 1)d · sum = n/2 [2a + (n − 1)d] = n/2 (first + last).</li><li>1 + 2 + … + n = n(n + 1)/2 · sum of first n odd numbers = n².</li></ul></div>",
+     "ta": {
+      "text": "9, 13, 17, …, 133 என்ற கூட்டுத்தொடரில் எத்தனை உறுப்புகள் உள்ளன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "n = (கடைசி − முதல்)/d + 1 = (133 − 9)/4 + 1 = <mark class=\"key\">32</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கூட்டுத்தொடரின் n-ஆவது உறுப்பு = a + (n − 1)d · கூடுதல் = n/2 [2a + (n − 1)d] = n/2 (முதல் + கடைசி).</li><li>1 + 2 + … + n = n(n + 1)/2 · முதல் n ஒற்றை எண்களின் கூடுதல் = n².</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "212 m²"
      ],
      "answer": 1,
-     "explanation": "Outer = 29 × 24 = 696 m², lawn = 500 m² → path = <mark class=\"key\">196 m²</mark><br><span class=\"tip\">💡 Tip: Outside path area = 2w(l + b) + 4w².</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Rectangle: area lb, perimeter 2(l + b), diagonal √(l² + b²).</li><li>Side up by x% → area up by (2x + x²/100)%.</li></ul></div>"
+     "explanation": "Outer = 29 × 24 = 696 m², lawn = 500 m² → path = <mark class=\"key\">196 m²</mark><br><span class=\"tip\">💡 Tip: Outside path area = 2w(l + b) + 4w².</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Rectangle: area lb, perimeter 2(l + b), diagonal √(l² + b²).</li><li>Side up by x% → area up by (2x + x²/100)%.</li></ul></div>",
+     "ta": {
+      "text": "25 மீ. × 20 மீ. அளவுள்ள செவ்வக வடிவப் புல்வெளியைச் சுற்றி வெளிப்புறமாக 2 மீ. அகலமுள்ள பாதை உள்ளது. பாதையின் பரப்பளவைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "வெளிப்பரப்பு = 29 × 24 = 696 மீ.², புல்வெளி = 500 மீ.² → பாதை = <mark class=\"key\">196 மீ.²</mark><br><span class=\"tip\">💡 குறிப்பு: வெளிப்புறப் பாதையின் பரப்பு = 2w(l + b) + 4w².</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>செவ்வகம்: பரப்பளவு lb, சுற்றளவு 2(l + b), மூலைவிட்டம் √(l² + b²).</li><li>பக்கம் x% கூடினால் → பரப்பளவு (2x + x²/100)% கூடும்.</li></ul></div>"
+     }
     }
    ]
   },
@@ -164,7 +264,17 @@
       "33"
      ],
      "answer": 0,
-     "explanation": "Pattern: add 7 each time → <mark class=\"key\">32</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li><li>Check differences first; if they grow, check the differences of the differences.</li></ul></div>"
+     "explanation": "Pattern: add 7 each time → <mark class=\"key\">32</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li><li>Check differences first; if they grow, check the differences of the differences.</li></ul></div>",
+     "ta": {
+      "text": "விடுபட்ட உறுப்பைக் காண்க: 11, 18, 25, ?, 39, 46",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: ஒவ்வொரு முறையும் 7 கூட்டுக → <mark class=\"key\">32</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1–20 வரையிலான வர்க்கங்களும் 1–12 வரையிலான கனங்களும் தொடர் வினாக்களில் நேரத்தை மிச்சப்படுத்தும்.</li><li>முதலில் வித்தியாசங்களைப் பாருங்கள்; அவை கூடினால், வித்தியாசங்களின் வித்தியாசங்களைப் பாருங்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -177,7 +287,17 @@
       "80"
      ],
      "answer": 2,
-     "explanation": "Replace the symbols: 23 + 6 ÷ 4 × 40 → BODMAS → <mark class=\"key\">83</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>BODMAS: Brackets, Orders, Division, Multiplication, Addition, Subtraction.</li><li>Replace every symbol first, then apply BODMAS.</li></ul></div>"
+     "explanation": "Replace the symbols: 23 + 6 ÷ 4 × 40 → BODMAS → <mark class=\"key\">83</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>BODMAS: Brackets, Orders, Division, Multiplication, Addition, Subtraction.</li><li>Replace every symbol first, then apply BODMAS.</li></ul></div>",
+     "ta": {
+      "text": "'+' என்பது ×, '−' என்பது +, '×' என்பது ÷ எனில், 23 − 6 × 4 + 40-இன் மதிப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "குறிகளை மாற்ற: 23 + 6 ÷ 4 × 40 → BODMAS → <mark class=\"key\">83</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>BODMAS: அடைப்புக்குறி, அடுக்கு, வகுத்தல், பெருக்கல், கூட்டல், கழித்தல்.</li><li>முதலில் எல்லாக் குறிகளையும் மாற்றி, பின் BODMAS-ஐப் பயன்படுத்துக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -190,7 +310,17 @@
       "JKM"
      ],
      "answer": 2,
-     "explanation": "Inside a group letters go +2; each group starts 3 letters after the previous one → <mark class=\"key\">IKM</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li><li>Letter positions: A1 E5 J10 O15 T20 Z26 — remember 'EJOTY' (5, 10, 15, 20, 25).</li></ul></div>"
+     "explanation": "Inside a group letters go +2; each group starts 3 letters after the previous one → <mark class=\"key\">IKM</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li><li>Letter positions: A1 E5 J10 O15 T20 Z26 — remember 'EJOTY' (5, 10, 15, 20, 25).</li></ul></div>",
+     "ta": {
+      "text": "விடுபட்ட குழுவைக் காண்க: CEG, FHJ, ?, LNP, OQS",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "குழுவுக்குள் எழுத்துகள் +2 ஆகச் செல்கின்றன; ஒவ்வொரு குழுவும் முந்தையதிலிருந்து 3 எழுத்துகள் தள்ளித் தொடங்குகிறது → <mark class=\"key\">IKM</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எதிர் எழுத்துகளின் கூடுதல் 27: A–Z, B–Y, C–X, M–N.</li><li>எழுத்து இடங்கள்: A1 E5 J10 O15 T20 Z26 — 'EJOTY' (5, 10, 15, 20, 25) என நினைவில் கொள்க.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -203,7 +333,17 @@
       "NUMKL"
      ],
      "answer": 0,
-     "explanation": "Each letter is replaced by its opposite (A↔Z, B↔Y…; positions add to 27) → <mark class=\"key\">OVNLM</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Common codes: shift +k / −k, opposite letter (27 − n), reverse order, position sum.</li><li>Write the position numbers of both words and compare letter by letter.</li></ul></div>"
+     "explanation": "Each letter is replaced by its opposite (A↔Z, B↔Y…; positions add to 27) → <mark class=\"key\">OVNLM</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Common codes: shift +k / −k, opposite letter (27 − n), reverse order, position sum.</li><li>Write the position numbers of both words and compare letter by letter.</li></ul></div>",
+     "ta": {
+      "text": "ORANGE என்பது LIZMTV எனக் குறியிடப்பட்டால், LEMON எவ்வாறு குறியிடப்படும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஒவ்வோர் எழுத்தும் அதன் எதிர் எழுத்தால் மாற்றப்படுகிறது (A↔Z, B↔Y…; இடங்களின் கூடுதல் 27) → <mark class=\"key\">OVNLM</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பொதுவான குறியீடுகள்: +k / −k நகர்வு, எதிர் எழுத்து (27 − n), தலைகீழ் வரிசை, இட எண் கூடுதல்.</li><li>இரு சொற்களின் இட எண்களையும் எழுதி, எழுத்துக்கு எழுத்து ஒப்பிடுக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -216,7 +356,17 @@
       "68"
      ],
      "answer": 2,
-     "explanation": "Pattern: n² + 3 (n = 3, 4, …) → <mark class=\"key\">67</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li></ul></div>"
+     "explanation": "Pattern: n² + 3 (n = 3, 4, …) → <mark class=\"key\">67</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li></ul></div>",
+     "ta": {
+      "text": "அடுத்த உறுப்பைக் காண்க: 12, 19, 28, 39, 52, ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: n² + 3 (n = 3, 4, …) → <mark class=\"key\">67</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1–20 வரையிலான வர்க்கங்களும் 1–12 வரையிலான கனங்களும் தொடர் வினாக்களில் நேரத்தை மிச்சப்படுத்தும்.</li><li>×, வர்க்கங்கள் (n²), கனங்கள் (n³), n² ± 1, அல்லது மாறி மாறி வரும் இரு தொடர்களைத் தேடுக.</li></ul></div>"
+     }
     }
    ]
   },
@@ -234,7 +384,17 @@
       "Intergovernmental Panel on Climate Change"
      ],
      "answer": 0,
-     "explanation": "The <mark class=\"key\">IUCN</mark> (HQ Gland, Switzerland; founded 1948) publishes the Red List / Red Data Book of threatened species.<div class=\"pts\"><b>📚 Also know</b><ul><li>Categories: Extinct, Extinct in the Wild, Critically Endangered, Endangered, Vulnerable, Near Threatened, Least Concern.</li><li>Pink pages — critically endangered species.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">IUCN</mark> (HQ Gland, Switzerland; founded 1948) publishes the Red List / Red Data Book of threatened species.<div class=\"pts\"><b>📚 Also know</b><ul><li>Categories: Extinct, Extinct in the Wild, Critically Endangered, Endangered, Vulnerable, Near Threatened, Least Concern.</li><li>Pink pages — critically endangered species.</li></ul></div>",
+     "ta": {
+      "text": "சிவப்புத் தரவு நூலை (Red Data Book) வெளியிடுவது",
+      "options": [
+       "பன்னாட்டு இயற்கைப் பாதுகாப்புச் சங்கம் (IUCN)",
+       "இந்தியத் தாவரவியல் ஆய்வு நிறுவனம்",
+       "இந்திய விலங்கியல் ஆய்வு நிறுவனம்",
+       "காலநிலை மாற்றத்துக்கான அரசுகளுக்கிடையேயான குழு"
+      ],
+      "explanation": "<mark class=\"key\">IUCN</mark> (தலைமையகம் கிளாண்ட், சுவிட்சர்லாந்து; 1948-இல் நிறுவப்பட்டது) அச்சுறுத்தலுக்குள்ளான உயிரினங்களின் சிவப்புப் பட்டியல் / சிவப்புத் தரவு நூலை வெளியிடுகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வகைகள்: அழிந்தவை, காடுகளில் அழிந்தவை, மிக அருகிவரும், அருகிவரும், பாதிக்கப்படக்கூடிய, அச்சுறுத்தலை நெருங்கிய, குறைந்த கவலை.</li><li>இளஞ்சிவப்புப் பக்கங்கள் — மிக அருகிவரும் உயிரினங்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -247,7 +407,17 @@
       "Both [A] and [R] are true; [R] is not the correct explanation of [A]"
      ],
      "answer": 3,
-     "explanation": "Both statements are true, but [R] speaks of lessons from biographies in general, not why the history of science shows scientific development. <mark class=\"key\">Both true, [R] not the explanation</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tip: In A–R questions, first check each statement alone, then ask 'does R give the reason for A?'</li></ul></div>"
+     "explanation": "Both statements are true, but [R] speaks of lessons from biographies in general, not why the history of science shows scientific development. <mark class=\"key\">Both true, [R] not the explanation</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tip: In A–R questions, first check each statement alone, then ask 'does R give the reason for A?'</li></ul></div>",
+     "ta": {
+      "text": "கூற்று [A]: அறிவியல் வரலாற்றைக் கற்பதன் மூலம் அறிவியல் வளர்ச்சியைப் பற்றி அறிகிறோம்.<br>காரணம் [R]: கடந்த காலத்தைச் சேர்ந்த ஒருவரின் வாழ்க்கையைப் படிக்கும்போது, எதைச் செய்ய வேண்டும், எதைச் செய்யக்கூடாது என்ற கருத்துகளைப் பெறுகிறோம்.",
+      "options": [
+       "[A] சரி, ஆனால் [R] தவறு",
+       "[A], [R] இரண்டும் சரி; [R] என்பது சரியான விளக்கம்",
+       "[A] தவறு, ஆனால் [R] சரி",
+       "[A], [R] இரண்டும் சரி; ஆனால் [R] என்பது [A]-க்குச் சரியான விளக்கம் அல்ல"
+      ],
+      "explanation": "இரு கூற்றுகளும் சரி; ஆனால் [R] பொதுவாக வாழ்க்கை வரலாறுகளிலிருந்து பெறும் பாடங்களைப் பற்றிப் பேசுகிறது; அறிவியல் வரலாறு ஏன் அறிவியல் வளர்ச்சியைக் காட்டுகிறது என்பதை விளக்கவில்லை. <mark class=\"key\">இரண்டும் சரி; [R] விளக்கம் அல்ல</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>குறிப்பு: கூற்று–காரண வினாக்களில், முதலில் ஒவ்வொரு கூற்றையும் தனியாகச் சோதித்து, பின் 'R, A-க்குக் காரணம் தருகிறதா?' எனக் கேளுங்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -260,7 +430,17 @@
       "Diplotene"
      ],
      "answer": 2,
-     "explanation": "Crossing over (exchange between non-sister chromatids) happens in <mark class=\"key\">pachytene</mark>, helped by the enzyme recombinase.<div class=\"pts\"><b>📚 Also know</b><ul><li>Order: Leptotene → Zygotene (synapsis) → Pachytene (crossing over) → Diplotene (chiasmata seen) → Diakinesis.</li><li>Crossing over creates genetic variation.</li></ul></div>"
+     "explanation": "Crossing over (exchange between non-sister chromatids) happens in <mark class=\"key\">pachytene</mark>, helped by the enzyme recombinase.<div class=\"pts\"><b>📚 Also know</b><ul><li>Order: Leptotene → Zygotene (synapsis) → Pachytene (crossing over) → Diplotene (chiasmata seen) → Diakinesis.</li><li>Crossing over creates genetic variation.</li></ul></div>",
+     "ta": {
+      "text": "குன்றல் பகுப்பின் முதல் புரோஃபேஸின் எந்த உட்பிரிவில் குறுக்கேற்றம் (crossing over) நடைபெறுகிறது?",
+      "options": [
+       "லெப்டோடீன்",
+       "சைகோடீன்",
+       "பாக்கிடீன்",
+       "டிப்ளோடீன்"
+      ],
+      "explanation": "குறுக்கேற்றம் (சகோதரியல்லாத குரோமேட்டிட்களுக்கு இடையேயான பரிமாற்றம்) <mark class=\"key\">பாக்கிடீனில்</mark> ரீகாம்பினேஸ் நொதியின் உதவியுடன் நடைபெறுகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வரிசை: லெப்டோடீன் → சைகோடீன் (இணைதல்) → பாக்கிடீன் (குறுக்கேற்றம்) → டிப்ளோடீன் (கயாஸ்மாக்கள் தெரியும்) → டயாகைனசிஸ்.</li><li>குறுக்கேற்றம் மரபியல் வேறுபாடுகளை உருவாக்குகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -273,7 +453,17 @@
       "Whooping cough"
      ],
      "answer": 3,
-     "explanation": "Bordetella pertussis causes <mark class=\"key\">whooping cough</mark> (pertussis).<div class=\"pts\"><b>📚 Also know</b><ul><li>The DPT vaccine protects against Diphtheria, Pertussis and Tetanus.</li><li>Diphtheria — Corynebacterium diphtheriae.</li></ul></div>"
+     "explanation": "Bordetella pertussis causes <mark class=\"key\">whooping cough</mark> (pertussis).<div class=\"pts\"><b>📚 Also know</b><ul><li>The DPT vaccine protects against Diphtheria, Pertussis and Tetanus.</li><li>Diphtheria — Corynebacterium diphtheriae.</li></ul></div>",
+     "ta": {
+      "text": "போர்டெடெல்லா பெர்டுசிஸ் என்ற பாக்டீரியம் குழந்தைகளுக்கு ______ நோயை உண்டாக்குகிறது.",
+      "options": [
+       "தொண்டை அடைப்பான் (டிப்தீரியா)",
+       "தொண்டைப் புண்",
+       "நிமோனியா",
+       "கக்குவான் இருமல்"
+      ],
+      "explanation": "போர்டெடெல்லா பெர்டுசிஸ் <mark class=\"key\">கக்குவான் இருமலை</mark> (பெர்டுசிஸ்) உண்டாக்குகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>DPT தடுப்பூசி டிப்தீரியா, பெர்டுசிஸ், டெட்டனஸ் ஆகியவற்றிலிருந்து பாதுகாக்கிறது.</li><li>டிப்தீரியா — கோரினிபாக்டீரியம் டிப்தீரியே.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -286,7 +476,17 @@
       "76.8%, 22.3% and 1.2%"
      ],
      "answer": 1,
-     "explanation": "Air ≈ <mark class=\"key\">78% nitrogen, 21% oxygen and 1%</mark> other gases (argon about 0.93%, CO₂ about 0.04%).<div class=\"pts\"><b>📚 Also know</b><ul><li>Argon is the most abundant noble gas in air.</li><li>The ozone layer is in the stratosphere.</li></ul></div>"
+     "explanation": "Air ≈ <mark class=\"key\">78% nitrogen, 21% oxygen and 1%</mark> other gases (argon about 0.93%, CO₂ about 0.04%).<div class=\"pts\"><b>📚 Also know</b><ul><li>Argon is the most abundant noble gas in air.</li><li>The ozone layer is in the stratosphere.</li></ul></div>",
+     "ta": {
+      "text": "காற்று நைட்ரஜன், ஆக்ஸிஜன் மற்றும் பிற வாயுக்களின் (ஆர்கான், CO₂ முதலியன) கலவை. அவற்றின் கனஅளவு விகிதம் ஏறக்குறைய",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "காற்று ≈ <mark class=\"key\">78% நைட்ரஜன், 21% ஆக்ஸிஜன், 1%</mark> பிற வாயுக்கள் (ஆர்கான் சுமார் 0.93%, CO₂ சுமார் 0.04%).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>காற்றில் அதிகம் உள்ள மந்த வாயு ஆர்கான்.</li><li>ஓசோன் படலம் அடுக்குமண்டலத்தில் (stratosphere) உள்ளது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -299,7 +499,17 @@
       "Sunlight, sulphur dioxide, water, chlorophyll"
      ],
      "answer": 2,
-     "explanation": "Plants need <mark class=\"key\">water, carbon dioxide, sunlight and chlorophyll</mark> to make glucose; oxygen is released.<div class=\"pts\"><b>📚 Also know</b><ul><li>6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (in light, with chlorophyll).</li><li>It takes place in chloroplasts; CO₂ enters through stomata.</li></ul></div>"
+     "explanation": "Plants need <mark class=\"key\">water, carbon dioxide, sunlight and chlorophyll</mark> to make glucose; oxygen is released.<div class=\"pts\"><b>📚 Also know</b><ul><li>6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (in light, with chlorophyll).</li><li>It takes place in chloroplasts; CO₂ enters through stomata.</li></ul></div>",
+     "ta": {
+      "text": "ஒளிச்சேர்க்கைக்குத் தேவையான காரணிகள் எவை?",
+      "options": [
+       "சூரிய ஒளி, சாந்தோஃபில், கார்பன் டைஆக்சைடு, நீர்",
+       "கார்பன் டைஆக்சைடு, நீர், சூரிய ஒளி, வெப்பம்",
+       "நீர், கார்பன் டைஆக்சைடு, சூரிய ஒளி, பச்சையம்",
+       "சூரிய ஒளி, சல்பர் டைஆக்சைடு, நீர், பச்சையம்"
+      ],
+      "explanation": "குளுக்கோஸ் தயாரிக்கத் தாவரங்களுக்கு <mark class=\"key\">நீர், கார்பன் டைஆக்சைடு, சூரிய ஒளி, பச்சையம்</mark> தேவை; ஆக்ஸிஜன் வெளியிடப்படுகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (ஒளியில், பச்சையத்தின் உதவியுடன்).</li><li>இது பசுங்கணிகங்களில் நடைபெறுகிறது; CO₂ இலைத்துளைகள் வழியே நுழைகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -312,7 +522,17 @@
       "f-block"
      ],
      "answer": 1,
-     "explanation": "The <mark class=\"key\">p-block</mark> (groups 13–18) has metals (Al, Sn, Pb), metalloids (B, Si, As) and non-metals (C, N, O, halogens, noble gases).<div class=\"pts\"><b>📚 Also know</b><ul><li>s-block: alkali and alkaline earth metals · d-block: transition metals · f-block: lanthanides and actinides.</li><li>Modern periodic law (Moseley): properties depend on atomic number.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">p-block</mark> (groups 13–18) has metals (Al, Sn, Pb), metalloids (B, Si, As) and non-metals (C, N, O, halogens, noble gases).<div class=\"pts\"><b>📚 Also know</b><ul><li>s-block: alkali and alkaline earth metals · d-block: transition metals · f-block: lanthanides and actinides.</li><li>Modern periodic law (Moseley): properties depend on atomic number.</li></ul></div>",
+     "ta": {
+      "text": "ஆவர்த்த அட்டவணையில் மூன்று வகைத் தனிமங்களையும் (உலோகங்கள், அலோகங்கள், உலோகப்போலிகள்) கொண்ட ஒரே தொகுதி எது?",
+      "options": [
+       "s-தொகுதி",
+       "p-தொகுதி",
+       "d-தொகுதி",
+       "f-தொகுதி"
+      ],
+      "explanation": "<mark class=\"key\">p-தொகுதியில்</mark> (தொகுதிகள் 13–18) உலோகங்கள் (Al, Sn, Pb), உலோகப்போலிகள் (B, Si, As), அலோகங்கள் (C, N, O, ஹாலஜன்கள், மந்த வாயுக்கள்) உள்ளன.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>s-தொகுதி: கார, காரமண் உலோகங்கள் · d-தொகுதி: இடைநிலைத் தனிமங்கள் · f-தொகுதி: லாந்தனைடுகள், ஆக்டினைடுகள்.</li><li>நவீன ஆவர்த்த விதி (மோஸ்லே): பண்புகள் அணு எண்ணைச் சார்ந்தவை.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -325,7 +545,17 @@
       "(a)4 (b)2 (c)3 (d)1"
      ],
      "answer": 0,
-     "explanation": "Na-24 traces blood flow (heart) · I-131 treats goitre/thyroid · Fe-59 diagnoses anaemia · P-32 treats skin diseases (and some blood disorders).<br>Answer: <mark class=\"key\">(a)3 (b)4 (c)2 (d)1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Cobalt-60 is used in cancer radiotherapy · C-14 for carbon dating of fossils.</li></ul></div>"
+     "explanation": "Na-24 traces blood flow (heart) · I-131 treats goitre/thyroid · Fe-59 diagnoses anaemia · P-32 treats skin diseases (and some blood disorders).<br>Answer: <mark class=\"key\">(a)3 (b)4 (c)2 (d)1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Cobalt-60 is used in cancer radiotherapy · C-14 for carbon dating of fossils.</li></ul></div>",
+     "ta": {
+      "text": "கதிரியக்க ஐசோடோப்புகளை அவற்றின் மருத்துவப் பயன்பாட்டுடன் பொருத்துக:<br>(a) சோடியம்-24 (b) அயோடின்-131 (c) இரும்பு-59 (d) பாஸ்பரஸ்-32<br>1. தோல் நோய்கள் 2. இரத்தசோகையைக் கண்டறிதல் 3. இதயத்தின் செயல்பாட்டை (இரத்த ஓட்டம்) சோதித்தல் 4. முன்கழுத்துக் கழலையைக் குணப்படுத்துதல்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "Na-24 இரத்த ஓட்டத்தைக் (இதயம்) கண்டறிகிறது · I-131 முன்கழுத்துக் கழலை/தைராய்டுக்குச் சிகிச்சை · Fe-59 இரத்தசோகையைக் கண்டறிகிறது · P-32 தோல் நோய்களுக்கு (சில இரத்தக் கோளாறுகளுக்கும்) சிகிச்சை.<br>விடை: <mark class=\"key\">(a)3 (b)4 (c)2 (d)1</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கோபால்ட்-60 புற்றுநோய்க் கதிர்வீச்சு சிகிச்சையில் பயன்படுகிறது · C-14 புதைபடிவங்களின் கார்பன் காலக்கணிப்புக்கு.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -338,7 +568,17 @@
       "Decomposition"
      ],
      "answer": 0,
-     "explanation": "Plants take in CO₂ for <mark class=\"key\">photosynthesis</mark> and fix it into sugar; respiration and decomposition release CO₂ back.<div class=\"pts\"><b>📚 Also know</b><ul><li>This is the main entry point of carbon into the food chain (carbon cycle).</li><li>Forests and oceans are major carbon sinks.</li></ul></div>"
+     "explanation": "Plants take in CO₂ for <mark class=\"key\">photosynthesis</mark> and fix it into sugar; respiration and decomposition release CO₂ back.<div class=\"pts\"><b>📚 Also know</b><ul><li>This is the main entry point of carbon into the food chain (carbon cycle).</li><li>Forests and oceans are major carbon sinks.</li></ul></div>",
+     "ta": {
+      "text": "வளிமண்டலக் கார்பன் டைஆக்சைடு தாவரங்களுக்குள் நுழையும் செயல்முறை",
+      "options": [
+       "ஒளிச்சேர்க்கை",
+       "தன்மயமாக்கல்",
+       "சுவாசம்",
+       "சிதைவு"
+      ],
+      "explanation": "தாவரங்கள் <mark class=\"key\">ஒளிச்சேர்க்கைக்காக</mark> CO₂-ஐ எடுத்துச் சர்க்கரையாக நிலைநிறுத்துகின்றன; சுவாசமும் சிதைவும் CO₂-ஐ மீண்டும் வெளியிடுகின்றன.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>உணவுச் சங்கிலியில் கார்பன் நுழையும் முக்கிய வழி இதுவே (கார்பன் சுழற்சி).</li><li>காடுகளும் பெருங்கடல்களும் முக்கியக் கார்பன் தேக்கங்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -351,7 +591,17 @@
       "2 and 4"
      ],
      "answer": 2,
-     "explanation": "NCPCR is the National COMMISSION for Protection of Child Rights, and ELISA is Enzyme-Linked IMMUNOsorbent Assay. So <mark class=\"key\">1 and 3</mark> are wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>ELISA is a test used to detect HIV and other infections.</li><li>NIDDM is Type 2 diabetes; Type 1 is insulin-dependent (IDDM).</li></ul></div>"
+     "explanation": "NCPCR is the National COMMISSION for Protection of Child Rights, and ELISA is Enzyme-Linked IMMUNOsorbent Assay. So <mark class=\"key\">1 and 3</mark> are wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>ELISA is a test used to detect HIV and other infections.</li><li>NIDDM is Type 2 diabetes; Type 1 is insulin-dependent (IDDM).</li></ul></div>",
+     "ta": {
+      "text": "பின்வருவனவற்றுள் தவறாக விரிவாக்கப்பட்டவை எவை?<br>1. NCPCR — National Cooperation for Protection of Child Rights<br>2. NIDDM — Non-Insulin Dependent Diabetes Mellitus<br>3. ELISA — Enzyme Linked Insulin Sorbent Assay<br>4. NACO — National AIDS Control Organisation",
+      "options": [
+       "2, 3",
+       "1, 4",
+       "1, 3",
+       "2, 4"
+      ],
+      "explanation": "NCPCR என்பது National COMMISSION for Protection of Child Rights (தேசியக் குழந்தை உரிமைகள் பாதுகாப்பு ஆணையம்); ELISA என்பது Enzyme-Linked IMMUNOsorbent Assay. எனவே <mark class=\"key\">1, 3</mark> தவறு.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ELISA என்பது HIV மற்றும் பிற தொற்றுகளைக் கண்டறியப் பயன்படும் சோதனை.</li><li>NIDDM என்பது வகை 2 நீரிழிவு; வகை 1 இன்சுலின் சார்ந்தது (IDDM).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -364,7 +614,17 @@
       "[A] is true but [R] is false"
      ],
      "answer": 3,
-     "explanation": "Gymnosperms have NO ovary, so their seeds are naked. <mark class=\"key\">[A] is true but [R] is false</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Examples: Cycas, Pinus, Gnetum, Ginkgo · Angiosperms have seeds enclosed in fruits.</li><li>Sequoia (gymnosperm) is among the tallest trees.</li></ul></div>"
+     "explanation": "Gymnosperms have NO ovary, so their seeds are naked. <mark class=\"key\">[A] is true but [R] is false</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Examples: Cycas, Pinus, Gnetum, Ginkgo · Angiosperms have seeds enclosed in fruits.</li><li>Sequoia (gymnosperm) is among the tallest trees.</li></ul></div>",
+     "ta": {
+      "text": "கூற்று [A]: ஜிம்னோஸ்பெர்ம்கள் திறந்த விதைத் தாவரங்கள்.<br>காரணம் [R]: ஜிம்னோஸ்பெர்ம்களில் சூல்கள் சூலகத்தால் மூடப்பட்டுள்ளன.",
+      "options": [
+       "[A], [R] இரண்டும் சரி",
+       "[A], [R] இரண்டும் தவறு",
+       "[A] தவறு, [R] சரி",
+       "[A] சரி, ஆனால் [R] தவறு"
+      ],
+      "explanation": "ஜிம்னோஸ்பெர்ம்களுக்குச் சூலகம் இல்லை; எனவே அவற்றின் விதைகள் திறந்தவை. <mark class=\"key\">[A] சரி, ஆனால் [R] தவறு</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எடுத்துக்காட்டுகள்: சைகஸ், பைனஸ், நீட்டம், ஜின்கோ · ஆஞ்சியோஸ்பெர்ம்களின் விதைகள் கனிகளுக்குள் மூடப்பட்டுள்ளன.</li><li>சீக்வோயா (ஜிம்னோஸ்பெர்ம்) மிக உயரமான மரங்களுள் ஒன்று.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -377,7 +637,17 @@
       "Copper alone"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">Silver and copper</mark> are the best conductors; silver is the best, copper is used widely because it is cheaper.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tungsten has a very high melting point — used in bulb filaments.</li><li>Lead and mercury are poor conductors among metals.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Silver and copper</mark> are the best conductors; silver is the best, copper is used widely because it is cheaper.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tungsten has a very high melting point — used in bulb filaments.</li><li>Lead and mercury are poor conductors among metals.</li></ul></div>",
+     "ta": {
+      "text": "வெப்பத்தையும் மின்சாரத்தையும் சிறப்பாகக் கடத்தும் உலோகங்கள் எவை?",
+      "options": [
+       "தாமிரம், டங்ஸ்டன்",
+       "தாமிரம், வெள்ளி",
+       "வெள்ளி, டங்ஸ்டன்",
+       "தாமிரம் மட்டும்"
+      ],
+      "explanation": "<mark class=\"key\">வெள்ளியும் தாமிரமும்</mark> சிறந்த கடத்திகள்; வெள்ளி மிகச் சிறந்தது; விலை குறைவு என்பதால் தாமிரம் பரவலாகப் பயன்படுகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>டங்ஸ்டனுக்கு மிக உயர்ந்த உருகுநிலை உண்டு — மின்விளக்கு இழைகளில் பயன்படுகிறது.</li><li>உலோகங்களுள் காரீயமும் பாதரசமும் குறைந்த கடத்திகள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -390,7 +660,17 @@
       "Archimedes"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">Ptolemy</mark> (2nd century CE) placed the Earth at the centre; Copernicus later gave the heliocentric (Sun-centred) model.<div class=\"pts\"><b>📚 Also know</b><ul><li>Kepler gave the laws of planetary motion · Galileo observed Jupiter's moons with a telescope.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Ptolemy</mark> (2nd century CE) placed the Earth at the centre; Copernicus later gave the heliocentric (Sun-centred) model.<div class=\"pts\"><b>📚 Also know</b><ul><li>Kepler gave the laws of planetary motion · Galileo observed Jupiter's moons with a telescope.</li></ul></div>",
+     "ta": {
+      "text": "புவி மைய (பூமியை மையமாகக் கொண்ட) அண்ட மாதிரியை முன்மொழிந்தவர் யார்?",
+      "options": [
+       "டைக்கோ பிராகே",
+       "நிக்கோலஸ் கோப்பர்நிக்கஸ்",
+       "தாலமி",
+       "ஆர்க்கிமிடிஸ்"
+      ],
+      "explanation": "<mark class=\"key\">தாலமி</mark> (கி.பி. 2-ஆம் நூற்றாண்டு) பூமியை மையத்தில் வைத்தார்; பின்னர் கோப்பர்நிக்கஸ் சூரிய மைய மாதிரியை வழங்கினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கெப்ளர் கோள்களின் இயக்க விதிகளை வழங்கினார் · கலிலியோ தொலைநோக்கியால் வியாழனின் நிலவுகளைக் கண்டார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -403,7 +683,17 @@
       "Random motion"
      ],
      "answer": 2,
-     "explanation": "To-and-fro motion about a mean position is <mark class=\"key\">oscillatory motion</mark> — e.g. a simple pendulum, a swing.<div class=\"pts\"><b>📚 Also know</b><ul><li>Periodic motion repeats after equal intervals; all oscillatory motions are periodic, but not all periodic motions are oscillatory.</li><li>Time period of a pendulum T = 2π√(l/g).</li></ul></div>"
+     "explanation": "To-and-fro motion about a mean position is <mark class=\"key\">oscillatory motion</mark> — e.g. a simple pendulum, a swing.<div class=\"pts\"><b>📚 Also know</b><ul><li>Periodic motion repeats after equal intervals; all oscillatory motions are periodic, but not all periodic motions are oscillatory.</li><li>Time period of a pendulum T = 2π√(l/g).</li></ul></div>",
+     "ta": {
+      "text": "ஒரு பொருள் ஒரு புள்ளியைச் சுற்றிச் சீரான இடைவெளிகளில் முன்னும் பின்னும் மீண்டும் மீண்டும் இயங்குவது",
+      "options": [
+       "நேர்கோட்டு இயக்கம்",
+       "வட்ட இயக்கம்",
+       "அலைவு இயக்கம்",
+       "ஒழுங்கற்ற இயக்கம்"
+      ],
+      "explanation": "சராசரி நிலையைச் சுற்றி முன்னும் பின்னும் நிகழும் இயக்கம் <mark class=\"key\">அலைவு இயக்கம்</mark> — எ.கா. தனி ஊசல், ஊஞ்சல்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சீரான இடைவெளிகளில் மீண்டும் நிகழும் இயக்கம் கால ஒழுங்கு இயக்கம்; அனைத்து அலைவு இயக்கங்களும் கால ஒழுங்கானவை, ஆனால் அனைத்துக் கால ஒழுங்கு இயக்கங்களும் அலைவு இயக்கங்கள் அல்ல.</li><li>ஊசலின் அலைவுநேரம் T = 2π√(l/g).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -416,7 +706,17 @@
       "HAMSAT"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">INSAT-1B</mark> (1983) was the first successful INSAT satellite; INSAT-1A (1982) failed early.<div class=\"pts\"><b>📚 Also know</b><ul><li>EDUSAT (2004) was India's first satellite only for education.</li><li>India's first satellite: Aryabhata (1975).</li></ul></div>"
+     "explanation": "<mark class=\"key\">INSAT-1B</mark> (1983) was the first successful INSAT satellite; INSAT-1A (1982) failed early.<div class=\"pts\"><b>📚 Also know</b><ul><li>EDUSAT (2004) was India's first satellite only for education.</li><li>India's first satellite: Aryabhata (1975).</li></ul></div>",
+     "ta": {
+      "text": "சுற்றுப்பாதையில் வெற்றிகரமாகச் செயல்பட்ட முதல் INSAT தகவல் தொடர்புச் செயற்கைக்கோள் எது?",
+      "options": [
+       "EDUSAT",
+       "INSAT-1B",
+       "GSAT",
+       "HAMSAT"
+      ],
+      "explanation": "<mark class=\"key\">INSAT-1B</mark> (1983) முதல் வெற்றிகரமான INSAT செயற்கைக்கோள்; INSAT-1A (1982) விரைவிலேயே செயலிழந்தது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>EDUSAT (2004) கல்விக்காக மட்டுமான இந்தியாவின் முதல் செயற்கைக்கோள்.</li><li>இந்தியாவின் முதல் செயற்கைக்கோள்: ஆரியபட்டா (1975).</li></ul></div>"
+     }
     }
    ]
   }

@@ -29,7 +29,17 @@
       "36"
      ],
      "answer": 1,
-     "explanation": "n = (last − first)/d + 1 = (179 − 14)/5 + 1 = <mark class=\"key\">34</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1² + 2² + … + n² = n(n + 1)(2n + 1)/6 · 1³ + … + n³ = [n(n + 1)/2]².</li><li>nth term of an AP = a + (n − 1)d · sum = n/2 [2a + (n − 1)d] = n/2 (first + last).</li></ul></div>"
+     "explanation": "n = (last − first)/d + 1 = (179 − 14)/5 + 1 = <mark class=\"key\">34</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1² + 2² + … + n² = n(n + 1)(2n + 1)/6 · 1³ + … + n³ = [n(n + 1)/2]².</li><li>nth term of an AP = a + (n − 1)d · sum = n/2 [2a + (n − 1)d] = n/2 (first + last).</li></ul></div>",
+     "ta": {
+      "text": "14, 19, 24, …, 179 என்ற கூட்டுத்தொடரில் எத்தனை உறுப்புகள் உள்ளன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "n = (கடைசி − முதல்)/d + 1 = (179 − 14)/5 + 1 = <mark class=\"key\">34</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1² + 2² + … + n² = n(n + 1)(2n + 1)/6 · 1³ + … + n³ = [n(n + 1)/2]².</li><li>கூட்டுத்தொடரின் n-ஆவது உறுப்பு = a + (n − 1)d · கூடுதல் = n/2 [2a + (n − 1)d] = n/2 (முதல் + கடைசி).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "216 cm³"
      ],
      "answer": 2,
-     "explanation": "6a² = 150 → a² = 25 → a = 5 cm → volume = 5³ = <mark class=\"key\">125 cm³</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1 m³ = 1000 litres · 1 litre = 1000 cm³.</li><li>Cube: V = a³, TSA = 6a² · cuboid: V = lbh, TSA = 2(lb + bh + hl).</li></ul></div>"
+     "explanation": "6a² = 150 → a² = 25 → a = 5 cm → volume = 5³ = <mark class=\"key\">125 cm³</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1 m³ = 1000 litres · 1 litre = 1000 cm³.</li><li>Cube: V = a³, TSA = 6a² · cuboid: V = lbh, TSA = 2(lb + bh + hl).</li></ul></div>",
+     "ta": {
+      "text": "ஒரு கனசதுரத்தின் மொத்தப் புறப்பரப்பு 150 செ.மீ.². அதன் கனஅளவைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "6a² = 150 → a² = 25 → a = 5 செ.மீ. → கனஅளவு = 5³ = <mark class=\"key\">125 செ.மீ.³</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1 மீ.³ = 1000 லிட்டர் · 1 லிட்டர் = 1000 செ.மீ.³.</li><li>கனசதுரம்: V = a³, மொ.பு.ப. = 6a² · கனச்செவ்வகம்: V = lbh, மொ.பு.ப. = 2(lb + bh + hl).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "22 days"
      ],
      "answer": 2,
-     "explanation": "M₁D₁ = M₂D₂ → 15 × 16 = 12 × D → D = <mark class=\"key\">20 days</mark><br><span class=\"tip\">💡 Tip: More men → fewer days (inverse proportion).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (men × days × hours ÷ work).</li><li>If A takes a days, A does 1/a of the work in one day.</li></ul></div>"
+     "explanation": "M₁D₁ = M₂D₂ → 15 × 16 = 12 × D → D = <mark class=\"key\">20 days</mark><br><span class=\"tip\">💡 Tip: More men → fewer days (inverse proportion).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (men × days × hours ÷ work).</li><li>If A takes a days, A does 1/a of the work in one day.</li></ul></div>",
+     "ta": {
+      "text": "15 ஆண்கள் ஒரு சுவரை 16 நாட்களில் கட்டுவர். அதே சுவரைக் கட்ட 12 ஆண்களுக்கு எத்தனை நாட்கள் ஆகும்?",
+      "options": [
+       "23 நாட்கள்",
+       "18 நாட்கள்",
+       "20 நாட்கள்",
+       "22 நாட்கள்"
+      ],
+      "explanation": "M₁D₁ = M₂D₂ → 15 × 16 = 12 × D → D = <mark class=\"key\">20 நாட்கள்</mark><br><span class=\"tip\">💡 குறிப்பு: அதிக ஆட்கள் → குறைந்த நாட்கள் (எதிர் விகிதம்).</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (ஆட்கள் × நாட்கள் × மணிகள் ÷ வேலை).</li><li>A ஒரு வேலையை a நாட்களில் முடித்தால், ஒரு நாளில் வேலையின் 1/a பங்கைச் செய்வார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "28"
      ],
      "answer": 3,
-     "explanation": "a : b = c : x → x = bc/a = 24 × 7 ÷ 6 = <mark class=\"key\">28</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>If a : b = c : d, then ad = bc (product of extremes = product of means).</li><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li></ul></div>"
+     "explanation": "a : b = c : x → x = bc/a = 24 × 7 ÷ 6 = <mark class=\"key\">28</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>If a : b = c : d, then ad = bc (product of extremes = product of means).</li><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li></ul></div>",
+     "ta": {
+      "text": "6, 24, 7 ஆகியவற்றுக்கு நான்காம் விகிதசமத்தைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "a : b = c : x → x = bc/a = 24 × 7 ÷ 6 = <mark class=\"key\">28</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>a : b = c : d எனில், ad = bc (கடைசி உறுப்புகளின் பெருக்கற்பலன் = நடு உறுப்புகளின் பெருக்கற்பலன்).</li><li>N-ஐ p : q : r என்ற விகிதத்தில் பிரிக்க, ஒவ்வொரு பங்கும் = N × பங்கு ÷ (p + q + r).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "380"
      ],
      "answer": 1,
-     "explanation": "Pass mark = 152 + 8 = 160 = 40% of maximum → maximum = 160 × 100 ÷ 40 = <mark class=\"key\">400</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li></ul></div>"
+     "explanation": "Pass mark = 152 + 8 = 160 = 40% of maximum → maximum = 160 × 100 ÷ 40 = <mark class=\"key\">400</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li></ul></div>",
+     "ta": {
+      "text": "தேர்ச்சி பெற ஒரு மாணவருக்கு 40% மதிப்பெண் தேவை. அவர் 152 மதிப்பெண் பெற்று 8 மதிப்பெண்களில் தோல்வியடைகிறார். அதிகபட்ச மதிப்பெண் என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "தேர்ச்சி மதிப்பெண் = 152 + 8 = 160 = அதிகபட்சத்தின் 40% → அதிகபட்சம் = 160 × 100 ÷ 40 = <mark class=\"key\">400</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இலாப%, நட்ட% எப்போதும் அடக்கவிலையின் மீது; தள்ளுபடி எப்போதும் குறித்த விலையின் மீது.</li><li>y-இன் x% = x-இன் y% (எ.கா. 50-இன் 8% = 8-இன் 50% = 4).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "20%"
      ],
      "answer": 0,
-     "explanation": "Net = 10 + 10 + (10 × 10)/100 = <mark class=\"key\">21%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li></ul></div>"
+     "explanation": "Net = 10 + 10 + (10 × 10)/100 = <mark class=\"key\">21%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li></ul></div>",
+     "ta": {
+      "text": "ஓர் அலுவலரின் சம்பளம் முதல் ஆண்டில் 10%, இரண்டாம் ஆண்டில் 10% உயர்கிறது. இரு ஆண்டுகளில் மொத்த உயர்வு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "நிகரம் = 10 + 10 + (10 × 10)/100 = <mark class=\"key\">21%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>y-இன் x% = x-இன் y% (எ.கா. 50-இன் 8% = 8-இன் 50% = 4).</li><li>விலை r% உயர்ந்தால் → செலவு மாறாமல் இருக்கப் பயன்பாட்டை r/(100 + r) × 100% குறைக்கவும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "₹6,000"
      ],
      "answer": 2,
-     "explanation": "SI = PRT/100 = 15,000 × 10 × 2/100 = <mark class=\"key\">₹3,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li><li>SI = PRT/100 · Amount = P + SI.</li></ul></div>"
+     "explanation": "SI = PRT/100 = 15,000 × 10 × 2/100 = <mark class=\"key\">₹3,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li><li>SI = PRT/100 · Amount = P + SI.</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு 10% வீதத்தில் ₹15,000-க்கு 2 ஆண்டுகளுக்கான தனிவட்டியைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "தனிவட்டி = PRT/100 = 15,000 × 10 × 2/100 = <mark class=\"key\">₹3,000</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனிவட்டியில் T ஆண்டுகளில் ஒரு தொகை n மடங்கானால் → R = 100(n − 1)/T.</li><li>தனிவட்டி = PRT/100 · தொகை = P + தனிவட்டி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "50%"
      ],
      "answer": 2,
-     "explanation": "Reduction = r/(100 + r) × 100 = 50/150 × 100 = <mark class=\"key\">33⅓%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li></ul></div>"
+     "explanation": "Reduction = r/(100 + r) × 100 = 50/150 × 100 = <mark class=\"key\">33⅓%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li></ul></div>",
+     "ta": {
+      "text": "அரிசியின் விலை 50% உயர்கிறது. செலவு மாறாமல் இருக்க ஒரு குடும்பம் தன் பயன்பாட்டை எத்தனை சதவீதம் குறைக்க வேண்டும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "குறைப்பு = r/(100 + r) × 100 = 50/150 × 100 = <mark class=\"key\">33⅓%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>விலை r% உயர்ந்தால் → செலவு மாறாமல் இருக்கப் பயன்பாட்டை r/(100 + r) × 100% குறைக்கவும்.</li><li>இலாப%, நட்ட% எப்போதும் அடக்கவிலையின் மீது; தள்ளுபடி எப்போதும் குறித்த விலையின் மீது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "31"
      ],
      "answer": 3,
-     "explanation": "6 + 12 + 13 = <mark class=\"key\">31</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares to remember: 11² = 121, 12² = 144, 13² = 169, 14² = 196, 15² = 225.</li><li>√(a + b) is NOT √a + √b.</li></ul></div>"
+     "explanation": "6 + 12 + 13 = <mark class=\"key\">31</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares to remember: 11² = 121, 12² = 144, 13² = 169, 14² = 196, 15² = 225.</li><li>√(a + b) is NOT √a + √b.</li></ul></div>",
+     "ta": {
+      "text": "√36 + √144 + √169-இன் மதிப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "6 + 12 + 13 = <mark class=\"key\">31</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நினைவில் கொள்ள வேண்டிய வர்க்கங்கள்: 11² = 121, 12² = 144, 13² = 169, 14² = 196, 15² = 225.</li><li>√(a + b) என்பது √a + √b அல்ல.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "24 days"
      ],
      "answer": 1,
-     "explanation": "Efficiency A : B = 2 : 1 → together 3 units/day. Work = 3 × 12 = 36 units → A alone = 36 ÷ 2 = <mark class=\"key\">18 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Wages are shared in the ratio of work done (efficiency × days).</li><li>A and B together: ab/(a + b) days.</li></ul></div>"
+     "explanation": "Efficiency A : B = 2 : 1 → together 3 units/day. Work = 3 × 12 = 36 units → A alone = 36 ÷ 2 = <mark class=\"key\">18 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Wages are shared in the ratio of work done (efficiency × days).</li><li>A and B together: ab/(a + b) days.</li></ul></div>",
+     "ta": {
+      "text": "A என்பவர் B-ஐவிட இருமடங்கு திறமையானவர். இருவரும் சேர்ந்து ஒரு வேலையை 12 நாட்களில் முடிப்பர். A தனியாக எவ்வளவு காலம் எடுப்பார்?",
+      "options": [
+       "36 நாட்கள்",
+       "18 நாட்கள்",
+       "30 நாட்கள்",
+       "24 நாட்கள்"
+      ],
+      "explanation": "திறன் A : B = 2 : 1 → சேர்ந்து நாளொன்றுக்கு 3 அலகுகள். வேலை = 3 × 12 = 36 அலகுகள் → A தனியாக = 36 ÷ 2 = <mark class=\"key\">18 நாட்கள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கூலி செய்த வேலையின் விகிதத்தில் (திறன் × நாட்கள்) பகிரப்படும்.</li><li>A, B இருவரும் சேர்ந்து: ab/(a + b) நாட்கள்.</li></ul></div>"
+     }
     }
    ]
   },
@@ -164,7 +264,17 @@
       "31"
      ],
      "answer": 2,
-     "explanation": "Pattern: differences grow by 2 (2, 4, 6, 8, 10) → <mark class=\"key\">32</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li><li>Check differences first; if they grow, check the differences of the differences.</li></ul></div>"
+     "explanation": "Pattern: differences grow by 2 (2, 4, 6, 8, 10) → <mark class=\"key\">32</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li><li>Check differences first; if they grow, check the differences of the differences.</li></ul></div>",
+     "ta": {
+      "text": "அடுத்த உறுப்பைக் காண்க: 2, 4, 8, 14, 22, ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: வித்தியாசங்கள் 2 கூடுகின்றன (2, 4, 6, 8, 10) → <mark class=\"key\">32</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1–20 வரையிலான வர்க்கங்களும் 1–12 வரையிலான கனங்களும் தொடர் வினாக்களில் நேரத்தை மிச்சப்படுத்தும்.</li><li>முதலில் வித்தியாசங்களைப் பாருங்கள்; அவை கூடினால், வித்தியாசங்களின் வித்தியாசங்களைப் பாருங்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -177,7 +287,17 @@
       "20"
      ],
      "answer": 1,
-     "explanation": "Total = 11 + 8 − 1 = <mark class=\"key\">18</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Total = position from top + position from bottom − 1.</li><li>Letter positions from the right = 27 − position from the left.</li></ul></div>"
+     "explanation": "Total = 11 + 8 − 1 = <mark class=\"key\">18</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Total = position from top + position from bottom − 1.</li><li>Letter positions from the right = 27 − position from the left.</li></ul></div>",
+     "ta": {
+      "text": "மாணவர்களின் ஒரு வரிசையில் மீனா முன்னிருந்து 11-ஆவதாகவும் பின்னிருந்து 8-ஆவதாகவும் உள்ளார். வரிசையில் எத்தனை மாணவர்கள் உள்ளனர்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மொத்தம் = 11 + 8 − 1 = <mark class=\"key\">18</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மொத்தம் = மேலிருந்து இடம் + கீழிருந்து இடம் − 1.</li><li>வலமிருந்து எழுத்தின் இடம் = 27 − இடமிருந்து இடம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -190,7 +310,17 @@
       "IHAJ"
      ],
      "answer": 1,
-     "explanation": "Each letter is paired with its opposite letter (A↔Z, B↔Y …) → <mark class=\"key\">HGZI</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Common codes: shift +k / −k, opposite letter (27 − n), reverse order, position sum.</li><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li></ul></div>"
+     "explanation": "Each letter is paired with its opposite letter (A↔Z, B↔Y …) → <mark class=\"key\">HGZI</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Common codes: shift +k / −k, opposite letter (27 − n), reverse order, position sum.</li><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li></ul></div>",
+     "ta": {
+      "text": "STONE : HGLMV :: STAR : ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஒவ்வோர் எழுத்தும் அதன் எதிர் எழுத்துடன் இணைக்கப்படுகிறது (A↔Z, B↔Y …) → <mark class=\"key\">HGZI</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பொதுவான குறியீடுகள்: +k / −k நகர்வு, எதிர் எழுத்து (27 − n), தலைகீழ் வரிசை, இட எண் கூடுதல்.</li><li>எதிர் எழுத்துகளின் கூடுதல் 27: A–Z, B–Y, C–X, M–N.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -203,7 +333,17 @@
       "49"
      ],
      "answer": 2,
-     "explanation": "All the others are multiples of 7; <mark class=\"key\">29</mark> is not.<div class=\"pts\"><b>📚 Also know</b><ul><li>For letter groups, find the gap pattern inside each group.</li><li>Test simple properties first: even/odd, prime, square, cube, multiple of a number.</li></ul></div>"
+     "explanation": "All the others are multiples of 7; <mark class=\"key\">29</mark> is not.<div class=\"pts\"><b>📚 Also know</b><ul><li>For letter groups, find the gap pattern inside each group.</li><li>Test simple properties first: even/odd, prime, square, cube, multiple of a number.</li></ul></div>",
+     "ta": {
+      "text": "பொருந்தாததைக் கண்டறிக: 21, 29, 49, 77, 42",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மற்றவை அனைத்தும் 7-இன் மடங்குகள்; <mark class=\"key\">29</mark> அல்ல.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எழுத்துக் குழுக்களுக்கு, ஒவ்வொரு குழுவுக்குள்ளும் இடைவெளி அமைப்பைக் கண்டறிக.</li><li>முதலில் எளிய பண்புகளைச் சோதிக்க: இரட்டை/ஒற்றை, பகா எண், வர்க்கம், கனம், ஓர் எண்ணின் மடங்கு.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -216,7 +356,17 @@
       "Sister"
      ],
      "answer": 2,
-     "explanation": "B is C's daughter, A is B's brother → A is C's son; D is C's wife → D is A's mother. → <mark class=\"key\">Mother</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Draw a small family tree: + for male, − for female, = for couple.</li><li>'Only son of my father' = me (if I am male) · 'my mother's only daughter' = me (if I am female) or my sister.</li></ul></div>"
+     "explanation": "B is C's daughter, A is B's brother → A is C's son; D is C's wife → D is A's mother. → <mark class=\"key\">Mother</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Draw a small family tree: + for male, − for female, = for couple.</li><li>'Only son of my father' = me (if I am male) · 'my mother's only daughter' = me (if I am female) or my sister.</li></ul></div>",
+     "ta": {
+      "text": "A என்பவர் B-இன் சகோதரர். B என்பவர் C-இன் மகள். C என்பவர் D-இன் கணவர். D-க்கும் A-க்கும் உள்ள உறவு என்ன?",
+      "options": [
+       "பாட்டி",
+       "அத்தை",
+       "தாய்",
+       "சகோதரி"
+      ],
+      "explanation": "B, C-இன் மகள்; A, B-இன் சகோதரர் → A, C-இன் மகன்; D, C-இன் மனைவி → D, A-இன் தாய். → <mark class=\"key\">தாய்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சிறிய குடும்ப மரம் வரைக: ஆணுக்கு +, பெண்ணுக்கு −, தம்பதிக்கு =.</li><li>'என் தந்தையின் ஒரே மகன்' = நான் (நான் ஆணாக இருந்தால்) · 'என் தாயின் ஒரே மகள்' = நான் (நான் பெண்ணாக இருந்தால்) அல்லது என் சகோதரி.</li></ul></div>"
+     }
     }
    ]
   },
@@ -234,7 +384,17 @@
       "Kodaikanal"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">Hyderabad</mark> won the World Green City Award 2022 (AIPH) and also the 'Living Green for Economic Recovery' award, for its Haritha Haram greening programme.<div class=\"pts\"><b>📚 Also know</b><ul><li>Haritha Haram is Telangana's tree-planting mission.</li><li>Swachh Survekshan ranks Indian cities on cleanliness (Indore has topped many years).</li></ul></div>"
+     "explanation": "<mark class=\"key\">Hyderabad</mark> won the World Green City Award 2022 (AIPH) and also the 'Living Green for Economic Recovery' award, for its Haritha Haram greening programme.<div class=\"pts\"><b>📚 Also know</b><ul><li>Haritha Haram is Telangana's tree-planting mission.</li><li>Swachh Survekshan ranks Indian cities on cleanliness (Indore has topped many years).</li></ul></div>",
+     "ta": {
+      "text": "உலக பசுமை நகர விருது 2022 பெற்ற இந்திய நகரம் எது?",
+      "options": [
+       "பெங்களூரு",
+       "கொச்சி",
+       "ஹைதராபாத்",
+       "கொடைக்கானல்"
+      ],
+      "explanation": "<mark class=\"key\">ஹைதராபாத்</mark> தனது ஹரிதா ஹாரம் பசுமைத் திட்டத்துக்காக உலக பசுமை நகர விருது 2022 (AIPH), 'பொருளாதார மீட்சிக்கான பசுமை வாழ்வு' விருது இரண்டையும் வென்றது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஹரிதா ஹாரம் தெலங்கானாவின் மரம் நடும் இயக்கம்.</li><li>ஸ்வச் சர்வேக்‌ஷன் இந்திய நகரங்களைத் தூய்மை அடிப்படையில் தரவரிசைப்படுத்துகிறது (இந்தூர் பல ஆண்டுகள் முதலிடம்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -247,7 +407,17 @@
       "Sivaganga"
      ],
      "answer": 2,
-     "explanation": "Kovilpatti is in <mark class=\"key\">Thoothukudi</mark> district; its groundnut candy got the GI tag in 2020. It uses local groundnut and jaggery with Thamirabarani water.<div class=\"pts\"><b>📚 Also know</b><ul><li>Other TN GI tags: Madurai Malli, Kanchipuram silk, Palani Panchamirtham, Srivilliputhur Palkova, Thanjavur Veena.</li><li>Tamil Nadu has among the highest number of GI tags in India.</li></ul></div>"
+     "explanation": "Kovilpatti is in <mark class=\"key\">Thoothukudi</mark> district; its groundnut candy got the GI tag in 2020. It uses local groundnut and jaggery with Thamirabarani water.<div class=\"pts\"><b>📚 Also know</b><ul><li>Other TN GI tags: Madurai Malli, Kanchipuram silk, Palani Panchamirtham, Srivilliputhur Palkova, Thanjavur Veena.</li><li>Tamil Nadu has among the highest number of GI tags in India.</li></ul></div>",
+     "ta": {
+      "text": "புவிசார் குறியீடு (GI) பெற்ற புகழ்பெற்ற 'கோவில்பட்டி கடலை மிட்டாய்' தமிழ்நாட்டின் எந்த மாவட்டத்தில் தயாரிக்கப்படுகிறது?",
+      "options": [
+       "சேலம்",
+       "தென்காசி",
+       "தூத்துக்குடி",
+       "சிவகங்கை"
+      ],
+      "explanation": "கோவில்பட்டி <mark class=\"key\">தூத்துக்குடி</mark> மாவட்டத்தில் உள்ளது; அதன் கடலை மிட்டாய் 2020-இல் புவிசார் குறியீடு பெற்றது. இது உள்ளூர் நிலக்கடலை, வெல்லம், தாமிரபரணி நீர் கொண்டு தயாரிக்கப்படுகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பிற தமிழ்நாட்டுப் புவிசார் குறியீடுகள்: மதுரை மல்லி, காஞ்சிபுரம் பட்டு, பழனி பஞ்சாமிர்தம், ஸ்ரீவில்லிபுத்தூர் பால்கோவா, தஞ்சாவூர் வீணை.</li><li>இந்தியாவில் அதிக புவிசார் குறியீடுகள் பெற்ற மாநிலங்களுள் தமிழ்நாடும் ஒன்று.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -260,7 +430,17 @@
       "(a)1 (b)4 (c)3 (d)2"
      ],
      "answer": 1,
-     "explanation": "Sambhar — Rajasthan · Pulicat — AP &amp; TN · Chilika — Odisha · Vembanad — Kerala.<br>Answer: <mark class=\"key\">(a)3 (b)4 (c)1 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Chilika is India's largest brackish-water lagoon (Irrawaddy dolphins) · Pulicat is the second largest; Sriharikota lies by it.</li><li>Vembanad is India's longest lake; the Nehru Trophy boat race is held there.</li></ul></div>"
+     "explanation": "Sambhar — Rajasthan · Pulicat — AP &amp; TN · Chilika — Odisha · Vembanad — Kerala.<br>Answer: <mark class=\"key\">(a)3 (b)4 (c)1 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Chilika is India's largest brackish-water lagoon (Irrawaddy dolphins) · Pulicat is the second largest; Sriharikota lies by it.</li><li>Vembanad is India's longest lake; the Nehru Trophy boat race is held there.</li></ul></div>",
+     "ta": {
+      "text": "ஏரிகளை அவற்றின் மாநிலங்களுடன் பொருத்துக:<br>(a) சாம்பார் (b) பழவேற்காடு (c) சில்கா (d) வேம்பநாடு<br>1. ஒடிசா 2. கேரளா 3. ராஜஸ்தான் 4. ஆந்திரா மற்றும் தமிழ்நாடு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "சாம்பார் — ராஜஸ்தான் · பழவேற்காடு — ஆந்திரா &amp; தமிழ்நாடு · சில்கா — ஒடிசா · வேம்பநாடு — கேரளா.<br>விடை: <mark class=\"key\">(a)3 (b)4 (c)1 (d)2</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சில்கா இந்தியாவின் மிகப்பெரிய உவர்நீர்க் காயல் (ஐராவதி டால்பின்கள்) · பழவேற்காடு இரண்டாவது பெரியது; ஸ்ரீஹரிகோட்டா அதன் அருகே உள்ளது.</li><li>வேம்பநாடு இந்தியாவின் மிக நீளமான ஏரி; நேரு கோப்பைப் படகுப் போட்டி அங்கு நடைபெறுகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -273,7 +453,17 @@
       "Kosi Project"
      ],
      "answer": 0,
-     "explanation": "The <mark class=\"key\">Chambal Valley Project</mark> (Gandhi Sagar, Rana Pratap Sagar and Jawahar Sagar dams, Kota barrage) is shared by MP and Rajasthan.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tungabhadra — Karnataka &amp; Andhra Pradesh · Kosi — Bihar &amp; Nepal · Indira Gandhi Canal — Rajasthan (from Harike barrage, Punjab).</li><li>The Chambal is famous for gharials (National Chambal Sanctuary).</li></ul></div>"
+     "explanation": "The <mark class=\"key\">Chambal Valley Project</mark> (Gandhi Sagar, Rana Pratap Sagar and Jawahar Sagar dams, Kota barrage) is shared by MP and Rajasthan.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tungabhadra — Karnataka &amp; Andhra Pradesh · Kosi — Bihar &amp; Nepal · Indira Gandhi Canal — Rajasthan (from Harike barrage, Punjab).</li><li>The Chambal is famous for gharials (National Chambal Sanctuary).</li></ul></div>",
+     "ta": {
+      "text": "மத்தியப் பிரதேசம், ராஜஸ்தான் ஆகியவை பயன்பெறும் திட்டம்",
+      "options": [
+       "சம்பல் பள்ளத்தாக்குத் திட்டம்",
+       "துங்கபத்ரா திட்டம்",
+       "இந்திரா காந்தி கால்வாய்த் திட்டம்",
+       "கோசி திட்டம்"
+      ],
+      "explanation": "<mark class=\"key\">சம்பல் பள்ளத்தாக்குத் திட்டம்</mark> (காந்தி சாகர், ராணா பிரதாப் சாகர், ஜவஹர் சாகர் அணைகள், கோட்டா தடுப்பணை) மத்தியப் பிரதேசம், ராஜஸ்தான் ஆகியவற்றால் பகிரப்படுகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>துங்கபத்ரா — கர்நாடகா &amp; ஆந்திரா · கோசி — பீகார் &amp; நேபாளம் · இந்திரா காந்தி கால்வாய் — ராஜஸ்தான் (பஞ்சாபின் ஹரிகே தடுப்பணையிலிருந்து).</li><li>சம்பல் கரியால் முதலைகளுக்குப் புகழ்பெற்றது (தேசிய சம்பல் சரணாலயம்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -286,7 +476,17 @@
       "Uttarakhand"
      ],
      "answer": 0,
-     "explanation": "Gir in <mark class=\"key\">Gujarat</mark> is the only natural home of the Asiatic lion.<div class=\"pts\"><b>📚 Also know</b><ul><li>Jim Corbett (Uttarakhand) — India's first national park (1936) · Kaziranga (Assam) — one-horned rhino.</li><li>Tamil Nadu national parks: Guindy, Mudumalai, Mukurthi, Anamalai (Indira Gandhi), Gulf of Mannar Marine.</li></ul></div>"
+     "explanation": "Gir in <mark class=\"key\">Gujarat</mark> is the only natural home of the Asiatic lion.<div class=\"pts\"><b>📚 Also know</b><ul><li>Jim Corbett (Uttarakhand) — India's first national park (1936) · Kaziranga (Assam) — one-horned rhino.</li><li>Tamil Nadu national parks: Guindy, Mudumalai, Mukurthi, Anamalai (Indira Gandhi), Gulf of Mannar Marine.</li></ul></div>",
+     "ta": {
+      "text": "கிர் தேசியப் பூங்கா அமைந்துள்ள மாநிலம்",
+      "options": [
+       "குஜராத்",
+       "கர்நாடகா",
+       "கேரளா",
+       "உத்தரகாண்ட்"
+      ],
+      "explanation": "<mark class=\"key\">குஜராத்திலுள்ள</mark> கிர், ஆசியச் சிங்கத்தின் ஒரே இயற்கை வாழிடம்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஜிம் கார்பெட் (உத்தரகாண்ட்) — இந்தியாவின் முதல் தேசியப் பூங்கா (1936) · காசிரங்கா (அசாம்) — ஒற்றைக் கொம்பு காண்டாமிருகம்.</li><li>தமிழ்நாட்டுத் தேசியப் பூங்காக்கள்: கிண்டி, முதுமலை, முக்குருத்தி, ஆனைமலை (இந்திரா காந்தி), மன்னார் வளைகுடா கடல்சார் பூங்கா.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -299,7 +499,17 @@
       "Sikkim"
      ],
      "answer": 3,
-     "explanation": "<mark class=\"key\">Sikkim</mark> has the smallest population (about 6.1 lakh in 2011).<div class=\"pts\"><b>📚 Also know</b><ul><li>Most populous: Uttar Pradesh · largest by area: Rajasthan · smallest by area: Goa.</li><li>Sikkim was the first fully organic State of India (2016).</li></ul></div>"
+     "explanation": "<mark class=\"key\">Sikkim</mark> has the smallest population (about 6.1 lakh in 2011).<div class=\"pts\"><b>📚 Also know</b><ul><li>Most populous: Uttar Pradesh · largest by area: Rajasthan · smallest by area: Goa.</li><li>Sikkim was the first fully organic State of India (2016).</li></ul></div>",
+     "ta": {
+      "text": "இந்தியாவின் மிகக் குறைந்த மக்கள்தொகை கொண்ட மாநிலம் எது?",
+      "options": [
+       "ராஜஸ்தான்",
+       "ஜார்க்கண்ட்",
+       "தெலங்கானா",
+       "சிக்கிம்"
+      ],
+      "explanation": "<mark class=\"key\">சிக்கிம்</mark> மிகக் குறைந்த மக்கள்தொகை கொண்டது (2011-இல் சுமார் 6.1 லட்சம்).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அதிக மக்கள்தொகை: உத்தரப் பிரதேசம் · பரப்பில் பெரியது: ராஜஸ்தான் · பரப்பில் சிறியது: கோவா.</li><li>சிக்கிம் இந்தியாவின் முதல் முழு இயற்கை வேளாண் மாநிலம் (2016).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -312,7 +522,17 @@
       "Western Railway — Mumbai"
      ],
      "answer": 0,
-     "explanation": "Central Railway's headquarters is Mumbai (CSMT); Chennai is the headquarters of Southern Railway. So <mark class=\"key\">'Central Railway — Chennai'</mark> is wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>Indian Railways has 17 zones (plus the new South Coast zone, Visakhapatnam).</li><li>Integral Coach Factory, Perambur (Chennai) builds coaches including Vande Bharat trains.</li></ul></div>"
+     "explanation": "Central Railway's headquarters is Mumbai (CSMT); Chennai is the headquarters of Southern Railway. So <mark class=\"key\">'Central Railway — Chennai'</mark> is wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>Indian Railways has 17 zones (plus the new South Coast zone, Visakhapatnam).</li><li>Integral Coach Factory, Perambur (Chennai) builds coaches including Vande Bharat trains.</li></ul></div>",
+     "ta": {
+      "text": "தலைமையகத்துடன் தவறாகப் பொருத்தப்பட்ட இரயில்வே மண்டலம் எது?",
+      "options": [
+       "மத்திய இரயில்வே — சென்னை",
+       "கிழக்கு இரயில்வே — கொல்கத்தா",
+       "வடக்கு இரயில்வே — புது டெல்லி",
+       "மேற்கு இரயில்வே — மும்பை"
+      ],
+      "explanation": "மத்திய இரயில்வேயின் தலைமையகம் மும்பை (CSMT); சென்னை தெற்கு இரயில்வேயின் தலைமையகம். எனவே <mark class=\"key\">'மத்திய இரயில்வே — சென்னை'</mark> தவறு.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இந்திய இரயில்வேயில் 17 மண்டலங்கள் உள்ளன (புதிய தெற்குக் கடற்கரை மண்டலம், விசாகப்பட்டினம் கூடுதலாக).</li><li>பெரம்பூர் (சென்னை) ஒருங்கிணைந்த பெட்டித் தொழிற்சாலை வந்தே பாரத் உள்ளிட்ட பெட்டிகளைத் தயாரிக்கிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -325,7 +545,17 @@
       "Five"
      ],
      "answer": 2,
-     "explanation": "Tamil Nadu is divided into <mark class=\"key\">seven</mark> agro-climatic zones.<div class=\"pts\"><b>📚 Also know</b><ul><li>They are North Eastern, North Western, Western, Cauvery Delta, Southern, High Rainfall and Hilly zones.</li><li>India has 15 agro-climatic regions (Planning Commission).</li></ul></div>"
+     "explanation": "Tamil Nadu is divided into <mark class=\"key\">seven</mark> agro-climatic zones.<div class=\"pts\"><b>📚 Also know</b><ul><li>They are North Eastern, North Western, Western, Cauvery Delta, Southern, High Rainfall and Hilly zones.</li><li>India has 15 agro-climatic regions (Planning Commission).</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாட்டில் எத்தனை வேளாண்-காலநிலை மண்டலங்கள் உள்ளன?",
+      "options": [
+       "மூன்று",
+       "நான்கு",
+       "ஏழு",
+       "ஐந்து"
+      ],
+      "explanation": "தமிழ்நாடு <mark class=\"key\">ஏழு</mark> வேளாண்-காலநிலை மண்டலங்களாகப் பிரிக்கப்பட்டுள்ளது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவை வடகிழக்கு, வடமேற்கு, மேற்கு, காவிரி டெல்டா, தெற்கு, அதிக மழைப்பொழிவு, மலைப்பகுதி மண்டலங்கள்.</li><li>இந்தியாவில் 15 வேளாண்-காலநிலை மண்டலங்கள் உள்ளன (திட்டக் குழு).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -338,7 +568,17 @@
       "1974"
      ],
      "answer": 2,
-     "explanation": "The Wildlife (Protection) Act was passed in <mark class=\"key\">1972</mark>; it set up sanctuaries and national parks and listed protected animals in schedules.<div class=\"pts\"><b>📚 Also know</b><ul><li>Project Tiger: 1973 · Water Act: 1974 · Forest Conservation Act: 1980 · Environment Protection Act: 1986 (after Bhopal).</li><li>Biological Diversity Act: 2002.</li></ul></div>"
+     "explanation": "The Wildlife (Protection) Act was passed in <mark class=\"key\">1972</mark>; it set up sanctuaries and national parks and listed protected animals in schedules.<div class=\"pts\"><b>📚 Also know</b><ul><li>Project Tiger: 1973 · Water Act: 1974 · Forest Conservation Act: 1980 · Environment Protection Act: 1986 (after Bhopal).</li><li>Biological Diversity Act: 2002.</li></ul></div>",
+     "ta": {
+      "text": "வனவிலங்கு (பாதுகாப்பு) சட்டம் இயற்றப்பட்ட ஆண்டு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "வனவிலங்கு (பாதுகாப்பு) சட்டம் <mark class=\"key\">1972</mark>-இல் இயற்றப்பட்டது; அது சரணாலயங்கள், தேசியப் பூங்காக்களை அமைத்து, பாதுகாக்கப்பட்ட விலங்குகளை அட்டவணைகளில் பட்டியலிட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>புலிகள் திட்டம்: 1973 · நீர்ச் சட்டம்: 1974 · வனப் பாதுகாப்புச் சட்டம்: 1980 · சுற்றுச்சூழல் பாதுகாப்புச் சட்டம்: 1986 (போபாலுக்குப் பின்).</li><li>உயிரியல் பன்மைச் சட்டம்: 2002.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -351,7 +591,17 @@
       "Salem"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">The Nilgiris</mark> has the highest sex ratio (1041 females per 1000 males), followed by Thanjavur and Nagapattinam.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Nadu's sex ratio in 2011: 996 (India 943).</li><li>Lowest in TN: Dharmapuri (946).</li></ul></div>"
+     "explanation": "<mark class=\"key\">The Nilgiris</mark> has the highest sex ratio (1041 females per 1000 males), followed by Thanjavur and Nagapattinam.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Nadu's sex ratio in 2011: 996 (India 943).</li><li>Lowest in TN: Dharmapuri (946).</li></ul></div>",
+     "ta": {
+      "text": "2011 மக்கள்தொகைக் கணக்கெடுப்பின்படி, அதிக பாலின விகிதம் கொண்ட தமிழ்நாட்டு மாவட்டம் எது?",
+      "options": [
+       "தருமபுரி",
+       "சென்னை",
+       "நீலகிரி",
+       "சேலம்"
+      ],
+      "explanation": "<mark class=\"key\">நீலகிரி</mark> அதிக பாலின விகிதம் (1000 ஆண்களுக்கு 1041 பெண்கள்) கொண்டது; அடுத்து தஞ்சாவூர், நாகப்பட்டினம்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>2011-இல் தமிழ்நாட்டின் பாலின விகிதம்: 996 (இந்தியா 943).</li><li>தமிழ்நாட்டில் மிகக் குறைவு: தருமபுரி (946).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -364,7 +614,17 @@
       "Coconut"
      ],
      "answer": 0,
-     "explanation": "<mark class=\"key\">Paddy</mark> (rice) is the main crop of Tamil Nadu; the Cauvery delta (Thanjavur, Thiruvarur, Nagapattinam) is the 'rice bowl of Tamil Nadu'.<div class=\"pts\"><b>📚 Also know</b><ul><li>Three paddy seasons: Kuruvai, Samba (main) and Thaladi.</li><li>Tamil Nadu leads in productivity of several crops (e.g. maize, groundnut yields).</li></ul></div>"
+     "explanation": "<mark class=\"key\">Paddy</mark> (rice) is the main crop of Tamil Nadu; the Cauvery delta (Thanjavur, Thiruvarur, Nagapattinam) is the 'rice bowl of Tamil Nadu'.<div class=\"pts\"><b>📚 Also know</b><ul><li>Three paddy seasons: Kuruvai, Samba (main) and Thaladi.</li><li>Tamil Nadu leads in productivity of several crops (e.g. maize, groundnut yields).</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாட்டில் அதிகப் பரப்பளவில் பயிரிடப்படும் பயிர் எது?",
+      "options": [
+       "நெல்",
+       "கரும்பு",
+       "நிலக்கடலை",
+       "தென்னை"
+      ],
+      "explanation": "<mark class=\"key\">நெல்</mark> தமிழ்நாட்டின் முக்கியப் பயிர்; காவிரி டெல்டா (தஞ்சாவூர், திருவாரூர், நாகப்பட்டினம்) 'தமிழ்நாட்டின் நெற்களஞ்சியம்'.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மூன்று நெல் பருவங்கள்: குறுவை, சம்பா (முதன்மை), தாளடி.</li><li>பல பயிர்களின் உற்பத்தித்திறனில் தமிழ்நாடு முன்னிலை வகிக்கிறது (எ.கா. மக்காச்சோளம், நிலக்கடலை விளைச்சல்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -377,7 +637,17 @@
       "Satpura National Park"
      ],
      "answer": 0,
-     "explanation": "They were released in <mark class=\"key\">Kuno National Park</mark>, Madhya Pradesh, under Project Cheetah — the world's first inter-continental large carnivore relocation.<div class=\"pts\"><b>📚 Also know</b><ul><li>More cheetahs came from South Africa in 2023; Gandhi Sagar sanctuary is the second site.</li><li>The cheetah is the fastest land animal (about 100–120 km/h).</li></ul></div>"
+     "explanation": "They were released in <mark class=\"key\">Kuno National Park</mark>, Madhya Pradesh, under Project Cheetah — the world's first inter-continental large carnivore relocation.<div class=\"pts\"><b>📚 Also know</b><ul><li>More cheetahs came from South Africa in 2023; Gandhi Sagar sanctuary is the second site.</li><li>The cheetah is the fastest land animal (about 100–120 km/h).</li></ul></div>",
+     "ta": {
+      "text": "17 செப்டம்பர் 2022 அன்று பிரதமர் நமீபியாவிலிருந்து கொண்டுவரப்பட்ட எட்டுச் சிவிங்கிப் புலிகளை (இந்தியாவில் 1952-இல் அழிந்துவிட்டன) விடுவித்த இடம்",
+      "options": [
+       "குனோ தேசியப் பூங்கா",
+       "மாதவ் தேசியப் பூங்கா",
+       "வன் விஹார் தேசியப் பூங்கா",
+       "சத்புரா தேசியப் பூங்கா"
+      ],
+      "explanation": "சிவிங்கிப் புலித் திட்டத்தின் கீழ் அவை மத்தியப் பிரதேசத்தின் <mark class=\"key\">குனோ தேசியப் பூங்காவில்</mark> விடுவிக்கப்பட்டன — உலகின் முதல் கண்டம் விட்டுக் கண்டம் பெரிய ஊனுண்ணி இடமாற்றம்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>2023-இல் தென்னாப்பிரிக்காவிலிருந்து மேலும் சிவிங்கிப் புலிகள் வந்தன; காந்தி சாகர் சரணாலயம் இரண்டாவது இடம்.</li><li>சிவிங்கிப் புலி நிலத்தில் மிக வேகமான விலங்கு (மணிக்கு சுமார் 100–120 கி.மீ.).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -390,7 +660,17 @@
       "Chennai – Puducherry"
      ],
      "answer": 0,
-     "explanation": "NW-1 runs on the Ganga–Bhagirathi–Hooghly from <mark class=\"key\">Prayagraj to Haldia</mark> (1620 km) — India's longest waterway.<div class=\"pts\"><b>📚 Also know</b><ul><li>NW-2: Brahmaputra (Dhubri–Sadiya) · NW-3: West Coast Canal (Kerala) · NW-4: Krishna–Godavari with Buckingham Canal.</li><li>Inland Waterways Authority of India: 1986.</li></ul></div>"
+     "explanation": "NW-1 runs on the Ganga–Bhagirathi–Hooghly from <mark class=\"key\">Prayagraj to Haldia</mark> (1620 km) — India's longest waterway.<div class=\"pts\"><b>📚 Also know</b><ul><li>NW-2: Brahmaputra (Dhubri–Sadiya) · NW-3: West Coast Canal (Kerala) · NW-4: Krishna–Godavari with Buckingham Canal.</li><li>Inland Waterways Authority of India: 1986.</li></ul></div>",
+     "ta": {
+      "text": "தேசிய நீர்வழி 1 (NW-1) இணைப்பது",
+      "options": [
+       "அலகாபாத் (பிரயாக்ராஜ்) – ஹால்டியா",
+       "துப்ரி – சதியா",
+       "முக்தியாலா – விஜயவாடா",
+       "சென்னை – புதுச்சேரி"
+      ],
+      "explanation": "NW-1 கங்கை–பாகீரதி–ஹூக்ளி வழியாக <mark class=\"key\">பிரயாக்ராஜ் முதல் ஹால்டியா</mark> வரை (1620 கி.மீ.) செல்கிறது — இந்தியாவின் மிக நீளமான நீர்வழி.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>NW-2: பிரம்மபுத்திரா (துப்ரி–சதியா) · NW-3: மேற்குக் கடற்கரைக் கால்வாய் (கேரளா) · NW-4: கிருஷ்ணா–கோதாவரி, பக்கிங்காம் கால்வாயுடன்.</li><li>இந்திய உள்நாட்டு நீர்வழி ஆணையம்: 1986.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -403,7 +683,17 @@
       "Tree lands"
      ],
      "answer": 0,
-     "explanation": "Forests kept mainly for soil, water and climate protection are <mark class=\"key\">protected forests</mark>, where cutting and grazing are controlled.<div class=\"pts\"><b>📚 Also know</b><ul><li>Legal classes in India: reserved forests (about half), protected forests (about one-third) and unclassed forests.</li><li>India State of Forest Report (ISFR) is published every two years by the Forest Survey of India, Dehradun.</li></ul></div>"
+     "explanation": "Forests kept mainly for soil, water and climate protection are <mark class=\"key\">protected forests</mark>, where cutting and grazing are controlled.<div class=\"pts\"><b>📚 Also know</b><ul><li>Legal classes in India: reserved forests (about half), protected forests (about one-third) and unclassed forests.</li><li>India State of Forest Report (ISFR) is published every two years by the Forest Survey of India, Dehradun.</li></ul></div>",
+     "ta": {
+      "text": "இயற்பியல், காலநிலைத் தேவைகளுக்கு (மண், நீர், காலநிலைப் பாதுகாப்பு) இன்றியமையாத காடுகள் எவ்வாறு வகைப்படுத்தப்படுகின்றன?",
+      "options": [
+       "பாதுகாக்கப்பட்ட காடுகள்",
+       "தேசியக் காடுகள்",
+       "கிராமக் காடுகள்",
+       "மர நிலங்கள்"
+      ],
+      "explanation": "முதன்மையாக மண், நீர், காலநிலைப் பாதுகாப்புக்காக வைக்கப்படும் காடுகள் <mark class=\"key\">பாதுகாக்கப்பட்ட காடுகள்</mark>; அங்கு மரம் வெட்டுதலும் மேய்ச்சலும் கட்டுப்படுத்தப்படுகின்றன.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இந்தியாவில் சட்டப்பூர்வ வகைகள்: காப்புக் காடுகள் (சுமார் பாதி), பாதுகாக்கப்பட்ட காடுகள் (சுமார் மூன்றில் ஒரு பங்கு), வகைப்படுத்தப்படாத காடுகள்.</li><li>இந்திய வன நிலை அறிக்கை (ISFR) டேராடூன் இந்திய வன ஆய்வு நிறுவனத்தால் இரு ஆண்டுகளுக்கு ஒருமுறை வெளியிடப்படுகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -416,7 +706,17 @@
       "1860 cubic metres"
      ],
      "answer": 0,
-     "explanation": "Per capita water availability fell to <mark class=\"key\">1545 cubic metres</mark> in 2011 (1816 m³ in 2001).<div class=\"pts\"><b>📚 Also know</b><ul><li>Below 1700 m³ per person per year is called 'water-stressed'; below 1000 m³ is 'water-scarce'.</li><li>Jal Shakti Ministry was formed in 2019; Jal Jeevan Mission aims at tap water for every rural home.</li></ul></div>"
+     "explanation": "Per capita water availability fell to <mark class=\"key\">1545 cubic metres</mark> in 2011 (1816 m³ in 2001).<div class=\"pts\"><b>📚 Also know</b><ul><li>Below 1700 m³ per person per year is called 'water-stressed'; below 1000 m³ is 'water-scarce'.</li><li>Jal Shakti Ministry was formed in 2019; Jal Jeevan Mission aims at tap water for every rural home.</li></ul></div>",
+     "ta": {
+      "text": "2011-இல் இந்தியாவில் தலா நீர் இருப்பு எவ்வளவு?",
+      "options": [
+       "1545 கன மீட்டர்",
+       "1515 கன மீட்டர்",
+       "1673 கன மீட்டர்",
+       "1860 கன மீட்டர்"
+      ],
+      "explanation": "தலா நீர் இருப்பு 2011-இல் <mark class=\"key\">1545 கன மீட்டராகக்</mark> குறைந்தது (2001-இல் 1816 கன மீ.).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஆண்டுக்கு ஒருவருக்கு 1700 கன மீ.-க்குக் கீழ் 'நீர் அழுத்தம்'; 1000 கன மீ.-க்குக் கீழ் 'நீர்ப் பற்றாக்குறை'.</li><li>ஜல் சக்தி அமைச்சகம் 2019-இல் உருவானது; ஜல் ஜீவன் இயக்கம் ஒவ்வொரு கிராம வீட்டுக்கும் குழாய் நீர் வழங்க இலக்கு வைத்துள்ளது.</li></ul></div>"
+     }
     }
    ]
   }
