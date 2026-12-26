@@ -29,7 +29,17 @@
       "13 m"
      ],
      "answer": 0,
-     "explanation": "Sides 3x, 2x: perimeter 10x, area 6x². 10x/6x² = 5/9 → 90x = 30x² → x = 3 → breadth = <mark class=\"key\">6 m</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: 9 × 6 rectangle → 30 : 54 = 5 : 9 ✓</li></ul></div>"
+     "explanation": "Sides 3x, 2x: perimeter 10x, area 6x². 10x/6x² = 5/9 → 90x = 30x² → x = 3 → breadth = <mark class=\"key\">6 m</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: 9 × 6 rectangle → 30 : 54 = 5 : 9 ✓</li></ul></div>",
+     "ta": {
+      "text": "ஒரு செவ்வகத்தின் நீளமும் அகலமும் 3 : 2 என்ற விகிதத்தில் உள்ளன; அதன் சுற்றளவு : பரப்பளவு = 5 : 9. அகலத்தைக் காண்க.",
+      "options": [
+       "6 மீ.",
+       "8 மீ.",
+       "9 மீ.",
+       "13 மீ."
+      ],
+      "explanation": "பக்கங்கள் 3x, 2x: சுற்றளவு 10x, பரப்பளவு 6x². 10x/6x² = 5/9 → 90x = 30x² → x = 3 → அகலம் = <mark class=\"key\">6 மீ.</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சரிபார்ப்பு: 9 × 6 செவ்வகம் → 30 : 54 = 5 : 9 ✓</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "280.875"
      ],
      "answer": 3,
-     "explanation": "Divide left to right: 8988 ÷ 8 = 1123.5 → ÷ 4 = <mark class=\"key\">280.875</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Same as 8988 ÷ 32.</li></ul></div>"
+     "explanation": "Divide left to right: 8988 ÷ 8 = 1123.5 → ÷ 4 = <mark class=\"key\">280.875</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Same as 8988 ÷ 32.</li></ul></div>",
+     "ta": {
+      "text": "சுருக்குக: 8988 ÷ 8 ÷ 4",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இடமிருந்து வலமாக வகுக்க: 8988 ÷ 8 = 1123.5 → ÷ 4 = <mark class=\"key\">280.875</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இது 8988 ÷ 32-க்குச் சமம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "1 : 2"
      ],
      "answer": 2,
-     "explanation": "Make B equal: A : B = 6 : 8, B : C = 8 : 9 → A : C = 6 : 9 = <mark class=\"key\">2 : 3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Or A/C = (A/B) × (B/C) = 3/4 × 8/9 = 2/3.</li></ul></div>"
+     "explanation": "Make B equal: A : B = 6 : 8, B : C = 8 : 9 → A : C = 6 : 9 = <mark class=\"key\">2 : 3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Or A/C = (A/B) × (B/C) = 3/4 × 8/9 = 2/3.</li></ul></div>",
+     "ta": {
+      "text": "A : B = 3 : 4, B : C = 8 : 9 எனில், A : C-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "B-ஐச் சமமாக்குக: A : B = 6 : 8, B : C = 8 : 9 → A : C = 6 : 9 = <mark class=\"key\">2 : 3</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அல்லது A/C = (A/B) × (B/C) = 3/4 × 8/9 = 2/3.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "₹96,000"
      ],
      "answer": 1,
-     "explanation": "20 years = 4 doubling periods → 12,000 × 2⁴ = 12,000 × 16 = <mark class=\"key\">₹1,92,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Under CI, money that doubles in n years becomes 2<sup>k</sup> times in kn years.</li></ul></div>"
+     "explanation": "20 years = 4 doubling periods → 12,000 × 2⁴ = 12,000 × 16 = <mark class=\"key\">₹1,92,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Under CI, money that doubles in n years becomes 2<sup>k</sup> times in kn years.</li></ul></div>",
+     "ta": {
+      "text": "கூட்டுவட்டியில் வைப்பீடு செய்யப்பட்ட ₹12,000 5 ஆண்டுகளில் இருமடங்காகிறது. 20 ஆண்டுகளுக்குப் பின் அது எவ்வளவு ஆகும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "20 ஆண்டுகள் = 4 இருமடங்குக் காலங்கள் → 12,000 × 2⁴ = 12,000 × 16 = <mark class=\"key\">₹1,92,000</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கூட்டுவட்டியில் n ஆண்டுகளில் இருமடங்காகும் தொகை, kn ஆண்டுகளில் 2<sup>k</sup> மடங்காகும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "105 cm³"
      ],
      "answer": 2,
-     "explanation": "V = a³ = 5³ = <mark class=\"key\">125 cm³</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Total surface area of a cube = 6a² = 150 cm².</li></ul></div>"
+     "explanation": "V = a³ = 5³ = <mark class=\"key\">125 cm³</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Total surface area of a cube = 6a² = 150 cm².</li></ul></div>",
+     "ta": {
+      "text": "5 செ.மீ. பக்கமுள்ள கனசதுரத்தின் கனஅளவைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "V = a³ = 5³ = <mark class=\"key\">125 cm³</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கனசதுரத்தின் மொத்தப் புறப்பரப்பு = 6a² = 150 cm².</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "₹110"
      ],
      "answer": 0,
-     "explanation": "For 2 years, CI − SI = P(R/100)² = 9000 × 1/100 = <mark class=\"key\">₹90</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For 3 years: P(R/100)² (3 + R/100).</li></ul></div>"
+     "explanation": "For 2 years, CI − SI = P(R/100)² = 9000 × 1/100 = <mark class=\"key\">₹90</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For 3 years: P(R/100)² (3 + R/100).</li></ul></div>",
+     "ta": {
+      "text": "₹9,000-க்கு ஆண்டுக்கு 10% வீதத்தில் 2 ஆண்டுகளுக்கான கூட்டுவட்டிக்கும் தனிவட்டிக்கும் உள்ள வித்தியாசத்தைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "2 ஆண்டுகளுக்கு, கூட்டுவட்டி − தனிவட்டி = P(R/100)² = 9000 × 1/100 = <mark class=\"key\">₹90</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>3 ஆண்டுகளுக்கு: P(R/100)² (3 + R/100).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "12 : 18 : 5"
      ],
      "answer": 3,
-     "explanation": "Make B = 18 in both: A : B = 12 : 18; B : C = 18 : 5 → <mark class=\"key\">12 : 18 : 5</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Multiply the first ratio by 3 so the B values match.</li></ul></div>"
+     "explanation": "Make B = 18 in both: A : B = 12 : 18; B : C = 18 : 5 → <mark class=\"key\">12 : 18 : 5</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Multiply the first ratio by 3 so the B values match.</li></ul></div>",
+     "ta": {
+      "text": "A : B = 4 : 6, B : C = 18 : 5 எனில், A : B : C-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இரண்டிலும் B = 18 ஆக்குக: A : B = 12 : 18; B : C = 18 : 5 → <mark class=\"key\">12 : 18 : 5</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>B மதிப்புகள் சமமாக, முதல் விகிதத்தை 3-ஆல் பெருக்குக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "123999"
      ],
      "answer": 1,
-     "explanation": "123 × 999 + 123 × 1 = 123 × 1000 = <mark class=\"key\">1,23,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Take the common factor out before multiplying.</li></ul></div>"
+     "explanation": "123 × 999 + 123 × 1 = 123 × 1000 = <mark class=\"key\">1,23,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Take the common factor out before multiplying.</li></ul></div>",
+     "ta": {
+      "text": "123 × 999 + 123-இன் மதிப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "123 × 999 + 123 × 1 = 123 × 1000 = <mark class=\"key\">1,23,000</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பெருக்கும் முன் பொதுக் காரணியை வெளியே எடுக்கவும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "27 : 125"
      ],
      "answer": 3,
-     "explanation": "Area ∝ r² → r ratio 3 : 5 → volume ∝ r³ → <mark class=\"key\">27 : 125</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Area ratio → square-root → radius ratio → cube → volume ratio.</li></ul></div>"
+     "explanation": "Area ∝ r² → r ratio 3 : 5 → volume ∝ r³ → <mark class=\"key\">27 : 125</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Area ratio → square-root → radius ratio → cube → volume ratio.</li></ul></div>",
+     "ta": {
+      "text": "இரு கோளங்களின் புறப்பரப்புகள் 9 : 25 என்ற விகிதத்தில் உள்ளன. அவற்றின் கனஅளவுகளின் விகிதம்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "பரப்பு ∝ r² → ஆர விகிதம் 3 : 5 → கனஅளவு ∝ r³ → <mark class=\"key\">27 : 125</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பரப்பு விகிதம் → வர்க்கமூலம் → ஆர விகிதம் → கனம் → கனஅளவு விகிதம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "42"
      ],
      "answer": 0,
-     "explanation": "5 parts = 30 → 1 part = 6 → girls = 6 × 6 = <mark class=\"key\">36</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Total students = 11 parts = 66.</li></ul></div>"
+     "explanation": "5 parts = 30 → 1 part = 6 → girls = 6 × 6 = <mark class=\"key\">36</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Total students = 11 parts = 66.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு வகுப்பில் மாணவர்களுக்கும் மாணவிகளுக்கும் உள்ள விகிதம் 5 : 6. 30 மாணவர்கள் இருந்தால், எத்தனை மாணவிகள் உள்ளனர்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "5 பங்குகள் = 30 → 1 பங்கு = 6 → மாணவிகள் = 6 × 6 = <mark class=\"key\">36</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மொத்த மாணவர்கள் = 11 பங்குகள் = 66.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -159,7 +259,17 @@
       "375"
      ],
      "answer": 1,
-     "explanation": "Total lines = 300 × 32 = 9600 → 9600 ÷ 24 = <mark class=\"key\">400 pages</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Fewer lines per page → more pages (inverse proportion).</li></ul></div>"
+     "explanation": "Total lines = 300 × 32 = 9600 → 9600 ÷ 24 = <mark class=\"key\">400 pages</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Fewer lines per page → more pages (inverse proportion).</li></ul></div>",
+     "ta": {
+      "text": "ஒரு புத்தகத்தில் 300 பக்கங்கள், ஒவ்வொரு பக்கத்திலும் 32 வரிகள் உள்ளன. ஒவ்வொரு பக்கத்திலும் 24 வரிகள் இருந்தால், அதில் எத்தனை பக்கங்கள் இருக்கும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மொத்த வரிகள் = 300 × 32 = 9600 → 9600 ÷ 24 = <mark class=\"key\">400 பக்கங்கள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பக்கத்திற்குக் குறைந்த வரிகள் → அதிகப் பக்கங்கள் (எதிர் விகிதம்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -172,7 +282,17 @@
       "55"
      ],
      "answer": 1,
-     "explanation": "? = 45 × 35 / 63 = 45 × 5/9 = <mark class=\"key\">25</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>35 : 63 = 5 : 9, and 25 : 45 = 5 : 9 ✓</li></ul></div>"
+     "explanation": "? = 45 × 35 / 63 = 45 × 5/9 = <mark class=\"key\">25</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>35 : 63 = 5 : 9, and 25 : 45 = 5 : 9 ✓</li></ul></div>",
+     "ta": {
+      "text": "விடுபட்ட உறுப்பைக் காண்க: ? : 45 = 35 : 63",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "? = 45 × 35 / 63 = 45 × 5/9 = <mark class=\"key\">25</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>35 : 63 = 5 : 9; 25 : 45 = 5 : 9 ✓</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -185,7 +305,17 @@
       "326"
      ],
      "answer": 1,
-     "explanation": "x + (x+2) + (x+4) + (x+6) = 4x + 12 = 1284 → x = <mark class=\"key\">318</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Or: average = 321, so the numbers are 318, 320, 322, 324.</li></ul></div>"
+     "explanation": "x + (x+2) + (x+4) + (x+6) = 4x + 12 = 1284 → x = <mark class=\"key\">318</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Or: average = 321, so the numbers are 318, 320, 322, 324.</li></ul></div>",
+     "ta": {
+      "text": "அடுத்தடுத்த நான்கு இரட்டை மிகை முழுக்களின் கூடுதல் 1284. மிகச்சிறிய எண்ணைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "x + (x+2) + (x+4) + (x+6) = 4x + 12 = 1284 → x = <mark class=\"key\">318</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அல்லது: சராசரி = 321; எனவே எண்கள் 318, 320, 322, 324.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -198,7 +328,17 @@
       "19395"
      ],
      "answer": 1,
-     "explanation": "= 7(1 + 2 + … + 70) = 7 × 70 × 71/2 = 7 × 2485 = <mark class=\"key\">17,395</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>490 = 7 × 70, so there are 70 terms.</li></ul></div>"
+     "explanation": "= 7(1 + 2 + … + 70) = 7 × 70 × 71/2 = 7 × 2485 = <mark class=\"key\">17,395</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>490 = 7 × 70, so there are 70 terms.</li></ul></div>",
+     "ta": {
+      "text": "7 + 14 + 21 + … + 490-இன் கூடுதலைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "= 7(1 + 2 + … + 70) = 7 × 70 × 71/2 = 7 × 2485 = <mark class=\"key\">17,395</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>490 = 7 × 70; எனவே 70 உறுப்புகள் உள்ளன.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -211,7 +351,17 @@
       "9636"
      ],
      "answer": 2,
-     "explanation": "LCM(12, 18, 21, 28) = 2² × 3² × 7 = 252. 9999 ÷ 252 = 39 rem 171 → 9999 − 171 = <mark class=\"key\">9828</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Greatest n-digit number divisible by k = largest n-digit number − remainder.</li></ul></div>"
+     "explanation": "LCM(12, 18, 21, 28) = 2² × 3² × 7 = 252. 9999 ÷ 252 = 39 rem 171 → 9999 − 171 = <mark class=\"key\">9828</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Greatest n-digit number divisible by k = largest n-digit number − remainder.</li></ul></div>",
+     "ta": {
+      "text": "12, 18, 21, 28 ஆகிய ஒவ்வொன்றாலும் வகுபடும் மிகப்பெரிய நான்கிலக்க எண்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மீ.சி.ம.(12, 18, 21, 28) = 2² × 3² × 7 = 252. 9999 ÷ 252 = 39, மீதி 171 → 9999 − 171 = <mark class=\"key\">9828</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>k-ஆல் வகுபடும் மிகப்பெரிய n இலக்க எண் = மிகப்பெரிய n இலக்க எண் − மீதி.</li></ul></div>"
+     }
     }
    ]
   },
@@ -229,7 +379,17 @@
       "1330"
      ],
      "answer": 1,
-     "explanation": "Arathuppal has 38 adhikarams × 10 = <mark class=\"key\">380</mark> kurals.<div class=\"pts\"><b>📚 Also know</b><ul><li>Porutpal: 70 adhikarams (700 kurals) · Kamathuppal (Inbathuppal): 25 adhikarams (250 kurals).</li><li>Total: 133 adhikarams, 1330 kurals.</li></ul></div>"
+     "explanation": "Arathuppal has 38 adhikarams × 10 = <mark class=\"key\">380</mark> kurals.<div class=\"pts\"><b>📚 Also know</b><ul><li>Porutpal: 70 adhikarams (700 kurals) · Kamathuppal (Inbathuppal): 25 adhikarams (250 kurals).</li><li>Total: 133 adhikarams, 1330 kurals.</li></ul></div>",
+     "ta": {
+      "text": "அறத்துப்பாலில் எத்தனை குறள்கள் உள்ளன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அறத்துப்பாலில் 38 அதிகாரங்கள் × 10 = <mark class=\"key\">380</mark> குறள்கள்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பொருட்பால்: 70 அதிகாரங்கள் (700 குறள்கள்) · காமத்துப்பால் (இன்பத்துப்பால்): 25 அதிகாரங்கள் (250 குறள்கள்).</li><li>மொத்தம்: 133 அதிகாரங்கள், 1330 குறள்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -242,7 +402,17 @@
       "(2) and (4)"
      ],
      "answer": 1,
-     "explanation": "Poigai: 'Vaiyam thagaliyaa, vaarkadale neyyaaga' — the Earth is the lamp, the ocean is the ghee. Bhootham: 'Anbe thagaliyaa, aarvame neyyaaga' — love is the lamp. So <mark class=\"key\">(1) and (3)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>The first three Azhwars (Mudhal Azhwars): Poigai, Bhootham, Pey.</li><li>Nalayira Divya Prabandham was compiled by Nathamuni.</li></ul></div>"
+     "explanation": "Poigai: 'Vaiyam thagaliyaa, vaarkadale neyyaaga' — the Earth is the lamp, the ocean is the ghee. Bhootham: 'Anbe thagaliyaa, aarvame neyyaaga' — love is the lamp. So <mark class=\"key\">(1) and (3)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>The first three Azhwars (Mudhal Azhwars): Poigai, Bhootham, Pey.</li><li>Nalayira Divya Prabandham was compiled by Nathamuni.</li></ul></div>",
+     "ta": {
+      "text": "பொய்கையாழ்வாரும் பூதத்தாழ்வாரும் தம் பாடல்களில் அகல் விளக்காக எவற்றைக் குறிப்பிடுகின்றனர்?<br>(1) பொய்கையாழ்வார் — வையம் (பூமி)<br>(2) பொய்கையாழ்வார் — ஒளிரும் கடல்<br>(3) பூதத்தாழ்வார் — அன்பு<br>(4) பூதத்தாழ்வார் — வெண்சங்கு",
+      "options": [
+       "(1), (2) மற்றும் (3)",
+       "(1) மற்றும் (3)",
+       "(3) மற்றும் (4)",
+       "(2) மற்றும் (4)"
+      ],
+      "explanation": "பொய்கை: 'வையம் தகளியா வார்கடலே நெய்யாக' — பூமியே அகல், கடலே நெய். பூதம்: 'அன்பே தகளியா ஆர்வமே நெய்யாக' — அன்பே அகல். எனவே <mark class=\"key\">(1) மற்றும் (3)</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதலாழ்வார்கள் மூவர்: பொய்கை, பூதம், பேய்.</li><li>நாலாயிரத் திவ்வியப் பிரபந்தத்தைத் தொகுத்தவர் நாதமுனி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -255,7 +425,17 @@
       "Pattinappalai"
      ],
      "answer": 1,
-     "explanation": "In <mark class=\"key\">Kurinjippattu</mark> (Kapilar) the thozhi reveals the heroine's love to the foster mother — 'aratthodu nirral'. It lists 99 flowers.<div class=\"pts\"><b>📚 Also know</b><ul><li>Mullaippattu — Nappoothanar · Nedunalvadai — Nakkeerar · Pattinappalai — Kadiyalur Uruthirankannanar.</li><li>All four belong to Pathuppattu.</li></ul></div>"
+     "explanation": "In <mark class=\"key\">Kurinjippattu</mark> (Kapilar) the thozhi reveals the heroine's love to the foster mother — 'aratthodu nirral'. It lists 99 flowers.<div class=\"pts\"><b>📚 Also know</b><ul><li>Mullaippattu — Nappoothanar · Nedunalvadai — Nakkeerar · Pattinappalai — Kadiyalur Uruthirankannanar.</li><li>All four belong to Pathuppattu.</li></ul></div>",
+     "ta": {
+      "text": "தோழி 'அறத்தொடு நிற்றல்' பற்றி விவரிக்கும் சங்க நூல் எது?",
+      "options": [
+       "முல்லைப்பாட்டு",
+       "குறிஞ்சிப்பாட்டு",
+       "நெடுநல்வாடை",
+       "பட்டினப்பாலை"
+      ],
+      "explanation": "<mark class=\"key\">குறிஞ்சிப்பாட்டில்</mark> (கபிலர்) தோழி தலைவியின் காதலைச் செவிலித்தாயிடம் வெளிப்படுத்துகிறாள் — 'அறத்தொடு நிற்றல்'. இதில் 99 மலர்கள் பட்டியலிடப்பட்டுள்ளன.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முல்லைப்பாட்டு — நப்பூதனார் · நெடுநல்வாடை — நக்கீரர் · பட்டினப்பாலை — கடியலூர் உருத்திரங்கண்ணனார்.</li><li>நான்கும் பத்துப்பாட்டைச் சேர்ந்தவை.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -268,7 +448,17 @@
       "(3), (2), (1), (4)"
      ],
      "answer": 1,
-     "explanation": "Parantaka I (907–955) → Rajendra II (1052–1064) → Virarajendra (1063–1070) → Vikrama Chola (1118–1135).<br>Order: <mark class=\"key\">(1), (2), (4), (3)</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Parantaka I's Uttaramerur inscriptions describe village elections (kudavolai).</li></ul></div>"
+     "explanation": "Parantaka I (907–955) → Rajendra II (1052–1064) → Virarajendra (1063–1070) → Vikrama Chola (1118–1135).<br>Order: <mark class=\"key\">(1), (2), (4), (3)</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Parantaka I's Uttaramerur inscriptions describe village elections (kudavolai).</li></ul></div>",
+     "ta": {
+      "text": "இச்சோழ மன்னர்களைக் காலவரிசைப்படி அமைக்க:<br>(1) முதலாம் பராந்தகன் (2) இரண்டாம் இராஜேந்திரன் (3) விக்கிரம சோழன் (4) வீரராஜேந்திரன்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "முதலாம் பராந்தகன் (907–955) → இரண்டாம் இராஜேந்திரன் (1052–1064) → வீரராஜேந்திரன் (1063–1070) → விக்கிரம சோழன் (1118–1135).<br>வரிசை: <mark class=\"key\">(1), (2), (4), (3)</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதலாம் பராந்தகனின் உத்திரமேரூர் கல்வெட்டுகள் கிராமத் தேர்தல்களை (குடவோலை) விவரிக்கின்றன.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -281,7 +471,17 @@
       "1963"
      ],
      "answer": 1,
-     "explanation": "Under C.N. Annadurai the name changed to Tamil Nadu on 14 January <mark class=\"key\">1969</mark> (Act passed in 1968).<div class=\"pts\"><b>📚 Also know</b><ul><li>1 November is observed as Tamil Nadu Day (formation, 1956); 18 July (day of the resolution, 1967) is also observed.</li><li>Sankaralinganar fasted to death (1956) demanding the name change.</li></ul></div>"
+     "explanation": "Under C.N. Annadurai the name changed to Tamil Nadu on 14 January <mark class=\"key\">1969</mark> (Act passed in 1968).<div class=\"pts\"><b>📚 Also know</b><ul><li>1 November is observed as Tamil Nadu Day (formation, 1956); 18 July (day of the resolution, 1967) is also observed.</li><li>Sankaralinganar fasted to death (1956) demanding the name change.</li></ul></div>",
+     "ta": {
+      "text": "சென்னை மாநிலம் எந்த ஆண்டு தமிழ்நாடு எனப் பெயர் மாற்றம் செய்யப்பட்டது?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "சி.என். அண்ணாதுரை காலத்தில் 14 ஜனவரி <mark class=\"key\">1969</mark> அன்று தமிழ்நாடு எனப் பெயர் மாற்றம் நடைமுறைக்கு வந்தது (சட்டம் 1968-இல் நிறைவேற்றப்பட்டது).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நவம்பர் 1 தமிழ்நாடு நாளாகக் (உருவாக்கம், 1956) கடைப்பிடிக்கப்படுகிறது; ஜூலை 18 (தீர்மானம் நிறைவேறிய நாள், 1967)-உம் கடைப்பிடிக்கப்படுகிறது.</li><li>பெயர் மாற்றம் கோரி சங்கரலிங்கனார் உண்ணாவிரதமிருந்து உயிர் நீத்தார் (1956).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -294,7 +494,17 @@
       "1935, Tiruppur"
      ],
      "answer": 0,
-     "explanation": "Periyar became President of the TNCC at the <mark class=\"key\">Thiruvannamalai</mark> conference in <mark class=\"key\">1924</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>He left the Congress in 1925 (Kanchipuram conference) over communal representation.</li><li>Same year he led the Vaikom Satyagraha — 'Vaikom Veerar'.</li></ul></div>"
+     "explanation": "Periyar became President of the TNCC at the <mark class=\"key\">Thiruvannamalai</mark> conference in <mark class=\"key\">1924</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>He left the Congress in 1925 (Kanchipuram conference) over communal representation.</li><li>Same year he led the Vaikom Satyagraha — 'Vaikom Veerar'.</li></ul></div>",
+     "ta": {
+      "text": "பெரியார் எப்போது, எங்கு தமிழ்நாடு காங்கிரஸ் கமிட்டித் தலைவராகத் தேர்ந்தெடுக்கப்பட்டார்?",
+      "options": [
+       "1924, திருவண்ணாமலை",
+       "1938, வேலூர்",
+       "1937, காஞ்சிபுரம்",
+       "1935, திருப்பூர்"
+      ],
+      "explanation": "<mark class=\"key\">1924</mark>-இல் <mark class=\"key\">திருவண்ணாமலை</mark> மாநாட்டில் பெரியார் தமிழ்நாடு காங்கிரஸ் கமிட்டித் தலைவரானார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வகுப்புவாரிப் பிரதிநிதித்துவம் தொடர்பாக 1925-இல் (காஞ்சிபுரம் மாநாடு) காங்கிரஸிலிருந்து வெளியேறினார்.</li><li>அதே ஆண்டு வைக்கம் சத்தியாகிரகத்தை நடத்தினார் — 'வைக்கம் வீரர்'.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -307,7 +517,17 @@
       "To survey the condition of the non-Brahmin community"
      ],
      "answer": 1,
-     "explanation": "The <mark class=\"key\">South Indian People's Association</mark> ran newspapers: Justice (English), Dravidan (Tamil) and Andhra Prakasika (Telugu). The political body was the South Indian Liberal Federation (Justice Party).<div class=\"pts\"><b>📚 Also know</b><ul><li>The 'Non-Brahmin Manifesto' was issued on 20 December 1916.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">South Indian People's Association</mark> ran newspapers: Justice (English), Dravidan (Tamil) and Andhra Prakasika (Telugu). The political body was the South Indian Liberal Federation (Justice Party).<div class=\"pts\"><b>📚 Also know</b><ul><li>The 'Non-Brahmin Manifesto' was issued on 20 December 1916.</li></ul></div>",
+     "ta": {
+      "text": "தென்னிந்திய மக்கள் சங்கம் (1916) தோற்றுவிக்கப்பட்டதன் முக்கிய நோக்கம்",
+      "options": [
+       "பிராமணரல்லாத மாணவர்களுக்கு விடுதி வழங்குதல்",
+       "பிராமணரல்லாதோரின் குறைகளை வெளிப்படுத்த ஆங்கிலம், தெலுங்கு, தமிழ் நாளிதழ்களை வெளியிடுதல்",
+       "பிராமணரல்லாதோரின் அரசியல் நலன்களை மேம்படுத்துதல்",
+       "பிராமணரல்லாத சமூகத்தின் நிலையை ஆய்வு செய்தல்"
+      ],
+      "explanation": "<mark class=\"key\">தென்னிந்திய மக்கள் சங்கம்</mark> நாளிதழ்களை நடத்தியது: ஜஸ்டிஸ் (ஆங்கிலம்), திராவிடன் (தமிழ்), ஆந்திரப் பிரகாசிகா (தெலுங்கு). அரசியல் அமைப்பு தென்னிந்திய நலஉரிமைச் சங்கம் (நீதிக்கட்சி).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>'பிராமணரல்லாதோர் அறிக்கை' 20 டிசம்பர் 1916 அன்று வெளியிடப்பட்டது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -320,7 +540,17 @@
       "(3) and (4) are incorrect"
      ],
      "answer": 2,
-     "explanation": "Natesa Mudaliar founded the Madras United League (later Madras Dravidian Association, 1912), while Rettaimalai Srinivasan founded the Adi Dravida Mahajana Sabha (1893 as Parayar Mahajana Sabha). <mark class=\"key\">(2) and (3)</mark> are swapped.<div class=\"pts\"><b>📚 Also know</b><ul><li>Rettaimalai Srinivasan attended the Round Table Conferences with Ambedkar.</li></ul></div>"
+     "explanation": "Natesa Mudaliar founded the Madras United League (later Madras Dravidian Association, 1912), while Rettaimalai Srinivasan founded the Adi Dravida Mahajana Sabha (1893 as Parayar Mahajana Sabha). <mark class=\"key\">(2) and (3)</mark> are swapped.<div class=\"pts\"><b>📚 Also know</b><ul><li>Rettaimalai Srinivasan attended the Round Table Conferences with Ambedkar.</li></ul></div>",
+     "ta": {
+      "text": "தவறாகப் பொருத்தப்பட்டவை எவை?<br>(1) அயோத்திதாசர் — இந்திய பௌத்தர் (சாக்கிய பௌத்த சங்கம்)<br>(2) டாக்டர் சி. நடேச முதலியார் — ஆதி திராவிட மகாஜன சபை<br>(3) இரட்டைமலை சீனிவாசன் — சென்னை ஐக்கியக் கழகம் (Madras United League)<br>(4) வரதராஜுலு நாயுடு — சென்னை மாகாணச் சங்கம்",
+      "options": [
+       "(1) மற்றும் (3) தவறு",
+       "(2) மற்றும் (4) தவறு",
+       "(2) மற்றும் (3) தவறு",
+       "(3) மற்றும் (4) தவறு"
+      ],
+      "explanation": "நடேச முதலியார் சென்னை ஐக்கியக் கழகத்தைத் (பின்னர் சென்னை திராவிடர் சங்கம், 1912) தோற்றுவித்தார்; இரட்டைமலை சீனிவாசன் ஆதி திராவிட மகாஜன சபையைத் (1893-இல் பறையர் மகாஜன சபையாக) தோற்றுவித்தார். <mark class=\"key\">(2) மற்றும் (3)</mark> இடம் மாறியுள்ளன.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இரட்டைமலை சீனிவாசன் அம்பேத்கருடன் வட்டமேசை மாநாடுகளில் கலந்துகொண்டார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -333,7 +563,17 @@
       "Both [A] and [R] are true but [R] is not the correct explanation of [A]"
      ],
      "answer": 1,
-     "explanation": "K. Kamaraj started free midday meals in schools in 1956 so that poor children would come to and stay in school. <mark class=\"key\">Both true, (R) explains (A)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>M.G.R. expanded it as the Nutritious Noon Meal Scheme (1982) · eggs added in 1989.</li><li>Tamil Nadu began the Chief Minister's Breakfast Scheme in 2022.</li></ul></div>"
+     "explanation": "K. Kamaraj started free midday meals in schools in 1956 so that poor children would come to and stay in school. <mark class=\"key\">Both true, (R) explains (A)</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>M.G.R. expanded it as the Nutritious Noon Meal Scheme (1982) · eggs added in 1989.</li><li>Tamil Nadu began the Chief Minister's Breakfast Scheme in 2022.</li></ul></div>",
+     "ta": {
+      "text": "கூற்று [A]: 1956-இல் பள்ளிகளில் மதிய உணவுத் திட்டம் அறிமுகப்படுத்தப்பட்டது.<br>காரணம் [R]: பள்ளி இடைநிற்றலைக் குறைப்பதே அதன் நோக்கம்.",
+      "options": [
+       "[A] சரி, [R] தவறு",
+       "[A], [R] இரண்டும் சரி; [R] என்பது [A]-க்குச் சரியான விளக்கம்",
+       "[A] தவறு, [R] சரி",
+       "[A], [R] இரண்டும் சரி; [R] என்பது [A]-க்குச் சரியான விளக்கம் அல்ல"
+      ],
+      "explanation": "ஏழைக் குழந்தைகள் பள்ளிக்கு வந்து தொடர்ந்து படிக்க வேண்டும் என்பதற்காக 1956-இல் கே. காமராஜர் பள்ளிகளில் இலவச மதிய உணவைத் தொடங்கினார். <mark class=\"key\">இரண்டும் சரி; [R], [A]-ஐ விளக்குகிறது</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எம்.ஜி.ஆர். அதைச் சத்துணவுத் திட்டமாக விரிவுபடுத்தினார் (1982) · 1989-இல் முட்டை சேர்க்கப்பட்டது.</li><li>தமிழ்நாடு 2022-இல் முதலமைச்சரின் காலை உணவுத் திட்டத்தைத் தொடங்கியது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -346,7 +586,17 @@
       "Kalaimamani"
      ],
      "answer": 2,
-     "explanation": "K. Kamaraj received the <mark class=\"key\">Bharat Ratna</mark> in 1976, a year after his death (2 October 1975).<div class=\"pts\"><b>📚 Also know</b><ul><li>He was CM of Madras State 1954–63 and introduced the Kamaraj Plan (1963).</li><li>Called the 'Kingmaker' for choosing Lal Bahadur Shastri and Indira Gandhi as PM.</li></ul></div>"
+     "explanation": "K. Kamaraj received the <mark class=\"key\">Bharat Ratna</mark> in 1976, a year after his death (2 October 1975).<div class=\"pts\"><b>📚 Also know</b><ul><li>He was CM of Madras State 1954–63 and introduced the Kamaraj Plan (1963).</li><li>Called the 'Kingmaker' for choosing Lal Bahadur Shastri and Indira Gandhi as PM.</li></ul></div>",
+     "ta": {
+      "text": "1976-இல் காமராஜருக்கு மறைவுக்குப் பின் வழங்கப்பட்டது",
+      "options": [
+       "தமிழ்ச் செம்மல்",
+       "கிங் மேக்கர் பட்டம்",
+       "பாரத ரத்னா",
+       "கலைமாமணி"
+      ],
+      "explanation": "கே. காமராஜர் மறைந்து (2 அக்டோபர் 1975) ஓராண்டுக்குப் பின், 1976-இல் <mark class=\"key\">பாரத ரத்னா</mark> பெற்றார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவர் 1954–63-இல் சென்னை மாநில முதலமைச்சராக இருந்து, காமராஜர் திட்டத்தை (1963) அறிமுகப்படுத்தினார்.</li><li>லால் பகதூர் சாஸ்திரியையும் இந்திரா காந்தியையும் பிரதமராகத் தேர்ந்தெடுத்ததால் 'கிங்மேக்கர்' எனப்பட்டார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -359,7 +609,17 @@
       "The defeated"
      ],
      "answer": 2,
-     "explanation": "Kural 326: 'Kollaamai merkondu ozhuguvaan vaazhnaal mel sellaadhu uyirunnum kootru' — death does not approach <mark class=\"key\">the one who never kills</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>This is in the adhikaram 'Kollaamai' (non-killing).</li><li>Valluvar calls non-killing the foremost virtue (Kural 321).</li></ul></div>"
+     "explanation": "Kural 326: 'Kollaamai merkondu ozhuguvaan vaazhnaal mel sellaadhu uyirunnum kootru' — death does not approach <mark class=\"key\">the one who never kills</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>This is in the adhikaram 'Kollaamai' (non-killing).</li><li>Valluvar calls non-killing the foremost virtue (Kural 321).</li></ul></div>",
+     "ta": {
+      "text": "வள்ளுவரின் கூற்றுப்படி, யாருடைய உயிரைக் கவரக் கூற்றுவனும் (எமன்) தயங்குவான்?",
+      "options": [
+       "கல்லாதவர்",
+       "தீயவர்",
+       "ஒருபோதும் கொல்லாதவர்",
+       "தோற்றவர்"
+      ],
+      "explanation": "'கொல்லாமை மேற்கொண் டொழுகுவான் வாழ்நாள்மேல் செல்லாது உயிருண்ணுங் கூற்று' — குறள் 326: <mark class=\"key\">கொல்லாமையைக் கடைப்பிடிப்பவனின்</mark> வாழ்நாளின் மீது உயிருண்ணும் கூற்றுவன் செல்லமாட்டான்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இது 'கொல்லாமை' அதிகாரத்தில் உள்ளது.</li><li>வள்ளுவர் கொல்லாமையை அறங்களில் தலையாயது என்கிறார் (குறள் 321).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -372,7 +632,17 @@
       "Good relatives"
      ],
      "answer": 1,
-     "explanation": "Kural 60: 'Mangalam enba manaimaatchi matru adhan nankalam nanmakkat peru' — a good wife is the blessing of home, and <mark class=\"key\">good children</mark> are its ornaments.<div class=\"pts\"><b>📚 Also know</b><ul><li>This is the last Kural of 'Vaazhkai Thunai Nalam'.</li><li>The next adhikaram is 'Pudhalvaraip Peruthal' (begetting children).</li></ul></div>"
+     "explanation": "Kural 60: 'Mangalam enba manaimaatchi matru adhan nankalam nanmakkat peru' — a good wife is the blessing of home, and <mark class=\"key\">good children</mark> are its ornaments.<div class=\"pts\"><b>📚 Also know</b><ul><li>This is the last Kural of 'Vaazhkai Thunai Nalam'.</li><li>The next adhikaram is 'Pudhalvaraip Peruthal' (begetting children).</li></ul></div>",
+     "ta": {
+      "text": "வள்ளுவரின் கூற்றுப்படி, நல்ல குடும்பத்திற்கு அணிகலன்கள் யார்?",
+      "options": [
+       "நல்ல பெற்றோர்",
+       "நல்ல மக்கள் (குழந்தைகள்)",
+       "நல்ல நண்பர்கள்",
+       "நல்ல உறவினர்கள்"
+      ],
+      "explanation": "'மங்கலம் என்ப மனைமாட்சி மற்றதன் நன்கலம் நன்மக்கட் பேறு' — குறள் 60: மனைவியின் நற்பண்பே இல்லத்தின் மங்கலம்; <mark class=\"key\">நல்ல மக்களைப்</mark> பெறுவதே அதன் அணிகலன்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இது 'வாழ்க்கைத் துணைநலம்' அதிகாரத்தின் கடைசிக் குறள்.</li><li>அடுத்த அதிகாரம் 'புதல்வரைப் பெறுதல்'.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -385,7 +655,17 @@
       "Riches"
      ],
      "answer": 3,
-     "explanation": "Kural 757: 'Arulennum anbeen kuzhavi porulennum selvach seviliyaal undu' — grace, the child of love, is nursed by the foster mother called <mark class=\"key\">wealth</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>This is in the adhikaram 'Porul Seyalvagai' (Porutpal).</li><li>Valluvar says honest wealth brings both virtue (aram) and pleasure (inbam).</li></ul></div>"
+     "explanation": "Kural 757: 'Arulennum anbeen kuzhavi porulennum selvach seviliyaal undu' — grace, the child of love, is nursed by the foster mother called <mark class=\"key\">wealth</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>This is in the adhikaram 'Porul Seyalvagai' (Porutpal).</li><li>Valluvar says honest wealth brings both virtue (aram) and pleasure (inbam).</li></ul></div>",
+     "ta": {
+      "text": "வள்ளுவரின் கூற்றுப்படி, 'அருள்' என்ற குழந்தையை வளர்க்கும் செவிலித்தாய் எது?",
+      "options": [
+       "பணிவு",
+       "பொறுமை",
+       "பெருமை",
+       "செல்வம்"
+      ],
+      "explanation": "'அருளென்னும் அன்பீன் குழவி பொருளென்னும் செல்வச் செவிலியால் உண்டு' — குறள் 757: அன்பு பெற்ற குழந்தையாகிய அருள், பொருள் என்னும் <mark class=\"key\">செல்வச்</mark> செவிலியால் வளர்கிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இது பொருட்பாலின் 'பொருள்செயல்வகை' அதிகாரத்தில் உள்ளது.</li><li>நேர்மையாக ஈட்டிய பொருள் அறத்தையும் இன்பத்தையும் தரும் என்கிறார் வள்ளுவர்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -398,7 +678,17 @@
       "Excellence"
      ],
      "answer": 2,
-     "explanation": "Kural 352: 'Irul neengi inbam payakkum marul neengi maasaru kaatchi yavarkku' — for those with clear, pure vision free from delusion, darkness leaves and <mark class=\"key\">bliss</mark> comes.<div class=\"pts\"><b>📚 Also know</b><ul><li>This is in the adhikaram 'Meyyunarthal' (knowing the truth).</li></ul></div>"
+     "explanation": "Kural 352: 'Irul neengi inbam payakkum marul neengi maasaru kaatchi yavarkku' — for those with clear, pure vision free from delusion, darkness leaves and <mark class=\"key\">bliss</mark> comes.<div class=\"pts\"><b>📚 Also know</b><ul><li>This is in the adhikaram 'Meyyunarthal' (knowing the truth).</li></ul></div>",
+     "ta": {
+      "text": "வள்ளுவரின் கூற்றுப்படி, மயக்கம் நீங்கிய தெளிந்த அறிவுடையோர்க்கு எது கிட்டும்?",
+      "options": [
+       "துன்பம்",
+       "ஆசை",
+       "இன்பம்",
+       "மேன்மை"
+      ],
+      "explanation": "'இருள்நீங்கி இன்பம் பயக்கும் மருள்நீங்கி மாசறு காட்சி யவர்க்கு' — குறள் 352: மயக்கம் நீங்கிய குற்றமற்ற அறிவுடையோர்க்கு, அறியாமை இருள் நீங்கி <mark class=\"key\">இன்பம்</mark> கிட்டும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இது 'மெய்யுணர்தல்' அதிகாரத்தில் உள்ளது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -411,7 +701,17 @@
       "Sekkizhar"
      ],
      "answer": 0,
-     "explanation": "<mark class=\"key\">Nathamuni</mark> (10th century) collected the 4000 hymns of the twelve Azhwars.<div class=\"pts\"><b>📚 Also know</b><ul><li>Nambiyandar Nambi compiled the Saiva Thirumurai (first 11).</li><li>Sekkizhar wrote the Periya Puranam (12th Thirumurai) under Kulottunga II.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Nathamuni</mark> (10th century) collected the 4000 hymns of the twelve Azhwars.<div class=\"pts\"><b>📚 Also know</b><ul><li>Nambiyandar Nambi compiled the Saiva Thirumurai (first 11).</li><li>Sekkizhar wrote the Periya Puranam (12th Thirumurai) under Kulottunga II.</li></ul></div>",
+     "ta": {
+      "text": "நாலாயிரத் திவ்வியப் பிரபந்தத்தைத் தொகுத்தவர்",
+      "options": [
+       "நாதமுனி",
+       "நம்மாழ்வார்",
+       "சுந்தரர்",
+       "சேக்கிழார்"
+      ],
+      "explanation": "<mark class=\"key\">நாதமுனி</mark> (10-ஆம் நூற்றாண்டு) பன்னிரு ஆழ்வார்களின் 4000 பாசுரங்களைத் தொகுத்தார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நம்பியாண்டார் நம்பி சைவத் திருமுறைகளைத் (முதல் 11) தொகுத்தார்.</li><li>சேக்கிழார் இரண்டாம் குலோத்துங்கன் காலத்தில் பெரியபுராணத்தை (12-ஆவது திருமுறை) இயற்றினார்.</li></ul></div>"
+     }
     }
    ]
   }

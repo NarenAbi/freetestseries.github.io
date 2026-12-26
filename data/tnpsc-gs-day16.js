@@ -29,7 +29,17 @@
       "160"
      ],
      "answer": 3,
-     "explanation": "One person makes 168 ÷ (3 × 14) = 4 shawls a day → 8 × 5 × 4 = <mark class=\"key\">160</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Work ∝ persons × days (M₁D₁/W₁ = M₂D₂/W₂).</li></ul></div>"
+     "explanation": "One person makes 168 ÷ (3 × 14) = 4 shawls a day → 8 × 5 × 4 = <mark class=\"key\">160</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Work ∝ persons × days (M₁D₁/W₁ = M₂D₂/W₂).</li></ul></div>",
+     "ta": {
+      "text": "3 பேர் 14 நாட்களில் 168 சால்வைகள் நெய்வர் எனில், 8 பேர் 5 நாட்களில் எத்தனை சால்வைகள் நெய்வர்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஒருவர் நாளொன்றுக்கு 168 ÷ (3 × 14) = 4 சால்வைகள் நெய்வார் → 8 × 5 × 4 = <mark class=\"key\">160</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வேலை ∝ ஆட்கள் × நாட்கள் (M₁D₁/W₁ = M₂D₂/W₂).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "134"
      ],
      "answer": 1,
-     "explanation": "HCF + 12·HCF = 403 → HCF = 31, LCM = 372. Other = HCF × LCM ÷ 93 = 31 × 372 ÷ 93 = <mark class=\"key\">124</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of two numbers = HCF × LCM.</li></ul></div>"
+     "explanation": "HCF + 12·HCF = 403 → HCF = 31, LCM = 372. Other = HCF × LCM ÷ 93 = 31 × 372 ÷ 93 = <mark class=\"key\">124</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Product of two numbers = HCF × LCM.</li></ul></div>",
+     "ta": {
+      "text": "இரு எண்களின் மீ.சி.ம. அவற்றின் மீ.பொ.கா.-இன் 12 மடங்கு. மீ.பொ.கா., மீ.சி.ம. ஆகியவற்றின் கூடுதல் 403. ஓர் எண் 93 எனில், மற்றொன்றைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மீ.பொ.கா. + 12·மீ.பொ.கா. = 403 → மீ.பொ.கா. = 31, மீ.சி.ம. = 372. மற்றொன்று = மீ.பொ.கா. × மீ.சி.ம. ÷ 93 = 31 × 372 ÷ 93 = <mark class=\"key\">124</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இரு எண்களின் பெருக்கற்பலன் = மீ.பொ.கா. × மீ.சி.ம.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "60"
      ],
      "answer": 0,
-     "explanation": "x − 0.16x = 42 → 0.84x = 42 → x = <mark class=\"key\">50</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: 16% of 50 = 8, and 50 − 8 = 42 ✓</li></ul></div>"
+     "explanation": "x − 0.16x = 42 → 0.84x = 42 → x = <mark class=\"key\">50</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check: 16% of 50 = 8, and 50 − 8 = 42 ✓</li></ul></div>",
+     "ta": {
+      "text": "தனது 16%-ஐவிட 42 அதிகமாக உள்ள எண்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "x − 0.16x = 42 → 0.84x = 42 → x = <mark class=\"key\">50</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சரிபார்ப்பு: 50-இன் 16% = 8; 50 − 8 = 42 ✓</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "1/6"
      ],
      "answer": 0,
-     "explanation": "Favourable: 4, 5, 6 → 3 of 6 outcomes → <mark class=\"key\">1/2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Probability = favourable outcomes ÷ total outcomes.</li></ul></div>"
+     "explanation": "Favourable: 4, 5, 6 → 3 of 6 outcomes → <mark class=\"key\">1/2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Probability = favourable outcomes ÷ total outcomes.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு பகடையை உருட்டும்போது 3-ஐவிடப் பெரிய எண் கிடைப்பதற்கான நிகழ்தகவு என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "சாதகமானவை: 4, 5, 6 → 6-இல் 3 விளைவுகள் → <mark class=\"key\">1/2</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நிகழ்தகவு = சாதகமான விளைவுகள் ÷ மொத்த விளைவுகள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "72 m²"
      ],
      "answer": 0,
-     "explanation": "6² + 8² = 10², so it is right-angled → area = ½ × 6 × 8 = <mark class=\"key\">24 m²</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Spot Pythagorean triples (3-4-5, 6-8-10, 5-12-13) to skip Heron's formula.</li></ul></div>"
+     "explanation": "6² + 8² = 10², so it is right-angled → area = ½ × 6 × 8 = <mark class=\"key\">24 m²</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Spot Pythagorean triples (3-4-5, 6-8-10, 5-12-13) to skip Heron's formula.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு முக்கோணத்தின் பக்கங்கள் 8 மீ., 10 மீ., 6 மீ. அதன் பரப்பளவு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "6² + 8² = 10²; எனவே அது செங்கோண முக்கோணம் → பரப்பளவு = ½ × 6 × 8 = <mark class=\"key\">24 m²</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பிதாகரஸ் மூவெண்களைக் (3-4-5, 6-8-10, 5-12-13) கண்டறிந்தால் ஹீரோன் சூத்திரம் தேவையில்லை.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "194481"
      ],
      "answer": 3,
-     "explanation": "176400 × 1.05 = 185220 → × 1.05 = <mark class=\"key\">1,94,481</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Compound growth: P(1 + r/100)ⁿ — 5% for 2 years is a 10.25% total increase.</li></ul></div>"
+     "explanation": "176400 × 1.05 = 185220 → × 1.05 = <mark class=\"key\">1,94,481</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Compound growth: P(1 + r/100)ⁿ — 5% for 2 years is a 10.25% total increase.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு நகரத்தின் மக்கள்தொகை 1,76,400. அது ஒவ்வோர் ஆண்டும் 5% அதிகரிக்கிறது. 2 ஆண்டுகளுக்குப் பின் அது எவ்வளவு இருக்கும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "176400 × 1.05 = 185220 → × 1.05 = <mark class=\"key\">1,94,481</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கூட்டு வளர்ச்சி: P(1 + r/100)ⁿ — 2 ஆண்டுகளுக்கு 5% என்பது மொத்தம் 10.25% அதிகரிப்பு.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "16"
      ],
      "answer": 2,
-     "explanation": "Sum of exterior angles = 360° → 360 ÷ 24 = <mark class=\"key\">15 sides</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Interior angle = 180° − exterior angle = 156°.</li></ul></div>"
+     "explanation": "Sum of exterior angles = 360° → 360 ÷ 24 = <mark class=\"key\">15 sides</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Interior angle = 180° − exterior angle = 156°.</li></ul></div>",
+     "ta": {
+      "text": "ஓர் ஒழுங்குப் பலகோணத்தின் ஒவ்வொரு வெளிக்கோணமும் 24°. அதற்கு எத்தனை பக்கங்கள்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "வெளிக்கோணங்களின் கூடுதல் = 360° → 360 ÷ 24 = <mark class=\"key\">15 பக்கங்கள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>உட்கோணம் = 180° − வெளிக்கோணம் = 156°.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "1260"
      ],
      "answer": 0,
-     "explanation": "= 2²·3³·5⁵, 2³·3²·5²·7, 2⁴·3⁴·5·7²·11 → lowest common powers: 2²·3²·5 = <mark class=\"key\">180</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF takes the LOWEST power of each COMMON prime.</li></ul></div>"
+     "explanation": "= 2²·3³·5⁵, 2³·3²·5²·7, 2⁴·3⁴·5·7²·11 → lowest common powers: 2²·3²·5 = <mark class=\"key\">180</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF takes the LOWEST power of each COMMON prime.</li></ul></div>",
+     "ta": {
+      "text": "4 × 27 × 3125, 8 × 9 × 25 × 7, 16 × 81 × 5 × 11 × 49 ஆகியவற்றின் மீ.பொ.கா.-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "= 2²·3³·5⁵, 2³·3²·5²·7, 2⁴·3⁴·5·7²·11 → மிகக்குறைந்த பொது அடுக்குகள்: 2²·3²·5 = <mark class=\"key\">180</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மீ.பொ.கா. ஒவ்வொரு பொதுப் பகா எண்ணின் மிகக்குறைந்த அடுக்கை எடுக்கும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "₹44, ₹176"
      ],
      "answer": 3,
-     "explanation": "Discount = 20% of 220 = ₹44 → SP = 220 − 44 = <mark class=\"key\">₹176</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Discount is always on the marked (list) price.</li></ul></div>"
+     "explanation": "Discount = 20% of 220 = ₹44 → SP = 220 − 44 = <mark class=\"key\">₹176</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Discount is always on the marked (list) price.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு சட்டையின் (frock) பட்டியல் விலை ₹220. 20% தள்ளுபடி அறிவிக்கப்படுகிறது. தள்ளுபடியும் விற்பனை விலையும் என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "தள்ளுபடி = 220-இன் 20% = ₹44 → விற்பனை விலை = 220 − 44 = <mark class=\"key\">₹176</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தள்ளுபடி எப்போதும் குறித்த (பட்டியல்) விலையின் மீதே.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "5 : 4"
      ],
      "answer": 0,
-     "explanation": "5(12m + 16b) = 4(13m + 24b) → 60m + 80b = 52m + 96b → 8m = 16b → m : b = <mark class=\"key\">2 : 1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Equate total work done in both cases.</li></ul></div>"
+     "explanation": "5(12m + 16b) = 4(13m + 24b) → 60m + 80b = 52m + 96b → 8m = 16b → m : b = <mark class=\"key\">2 : 1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Equate total work done in both cases.</li></ul></div>",
+     "ta": {
+      "text": "12 ஆண்களும் 16 சிறுவர்களும் ஒரு வேலையை 5 நாட்களில் செய்வர்; 13 ஆண்களும் 24 சிறுவர்களும் அதை 4 நாட்களில் செய்வர். ஓர் ஆணின் ஒருநாள் வேலைக்கும் ஒரு சிறுவனின் ஒருநாள் வேலைக்கும் உள்ள விகிதம்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "5(12m + 16b) = 4(13m + 24b) → 60m + 80b = 52m + 96b → 8m = 16b → m : b = <mark class=\"key\">2 : 1</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இரு நிலைகளிலும் செய்த மொத்த வேலையைச் சமப்படுத்துக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -159,7 +259,17 @@
       "36"
      ],
      "answer": 0,
-     "explanation": "Numbers: HCF(9, 18, 27) = 9. No letter is common to all three terms → HCF = <mark class=\"key\">9</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A variable enters the HCF only if it appears in every term.</li></ul></div>"
+     "explanation": "Numbers: HCF(9, 18, 27) = 9. No letter is common to all three terms → HCF = <mark class=\"key\">9</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A variable enters the HCF only if it appears in every term.</li></ul></div>",
+     "ta": {
+      "text": "9b², 18b²c², 27c²a² ஆகியவற்றின் மீ.பொ.கா.-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "எண்கள்: மீ.பொ.கா.(9, 18, 27) = 9. மூன்று உறுப்புகளிலும் பொதுவான எழுத்து இல்லை → மீ.பொ.கா. = <mark class=\"key\">9</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஒரு மாறி எல்லா உறுப்புகளிலும் இருந்தால் மட்டுமே மீ.பொ.கா.-இல் சேரும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -172,7 +282,17 @@
       "22%"
      ],
      "answer": 1,
-     "explanation": "Interest = 3P in 24 years → R = 300 ÷ 24 = <mark class=\"key\">12.5%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Becomes n times' → interest = (n − 1)P.</li></ul></div>"
+     "explanation": "Interest = 3P in 24 years → R = 300 ÷ 24 = <mark class=\"key\">12.5%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>'Becomes n times' → interest = (n − 1)P.</li></ul></div>",
+     "ta": {
+      "text": "தனிவட்டியில் ஒரு தொகை 24 ஆண்டுகளில் தன்னைப் போல் நான்கு மடங்காகிறது. வட்டி வீதம்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "24 ஆண்டுகளில் வட்டி = 3P → R = 300 ÷ 24 = <mark class=\"key\">12.5%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>'n மடங்காகிறது' → வட்டி = (n − 1)P.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -185,7 +305,17 @@
       "₹4,672"
      ],
      "answer": 0,
-     "explanation": "Circumference = 2 × 22/7 × 63 = 396 m → 396 × 12 = <mark class=\"key\">₹4,752</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Fencing uses perimeter; flooring/painting uses area.</li></ul></div>"
+     "explanation": "Circumference = 2 × 22/7 × 63 = 396 m → 396 × 12 = <mark class=\"key\">₹4,752</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Fencing uses perimeter; flooring/painting uses area.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு வட்டப் பூங்காவின் ஆரம் 63 மீ. மீட்டருக்கு ₹12 வீதம் அதற்கு வேலி அமைக்கும் செலவைக் காண்க. (π = 22/7)",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "சுற்றளவு = 2 × 22/7 × 63 = 396 மீ. → 396 × 12 = <mark class=\"key\">₹4,752</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வேலிக்குச் சுற்றளவு; தரை/வண்ணப்பூச்சுக்குப் பரப்பளவு.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -198,7 +328,17 @@
       "1020"
      ],
      "answer": 1,
-     "explanation": "121 = 11² → m = 11, n = 2 → 10³ = <mark class=\"key\">1000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Write the number as a prime power first.</li></ul></div>"
+     "explanation": "121 = 11² → m = 11, n = 2 → 10³ = <mark class=\"key\">1000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Write the number as a prime power first.</li></ul></div>",
+     "ta": {
+      "text": "m, n முழு எண்கள்; mⁿ = 121 எனில், (m − 1)ⁿ⁺¹-ஐக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "121 = 11² → m = 11, n = 2 → 10³ = <mark class=\"key\">1000</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதலில் எண்ணைப் பகா எண்ணின் அடுக்காக எழுதுக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -211,7 +351,17 @@
       "20 days"
      ],
      "answer": 0,
-     "explanation": "Let it take T days: Arun works T days, Deepa T − 5 → T/30 + (T − 5)/20 = 1 → 2T + 3T − 15 = 60 → T = <mark class=\"key\">15</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Write each person's share of work and set the total to 1.</li></ul></div>"
+     "explanation": "Let it take T days: Arun works T days, Deepa T − 5 → T/30 + (T − 5)/20 = 1 → 2T + 3T − 15 = 60 → T = <mark class=\"key\">15</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Write each person's share of work and set the total to 1.</li></ul></div>",
+     "ta": {
+      "text": "தீபாவும் அருணும் ஒரு வேலையை முறையே 20, 30 நாட்களில் செய்வர். இருவரும் சேர்ந்து வேலை செய்கின்றனர்; ஆனால் வேலை முடிய 5 நாட்களுக்கு முன் தீபா விலகுகிறார். வேலை எத்தனை நாட்களில் முடியும்?",
+      "options": [
+       "15 நாட்கள்",
+       "18 நாட்கள்",
+       "12 நாட்கள்",
+       "20 நாட்கள்"
+      ],
+      "explanation": "T நாட்கள் ஆகும் என்க: அருண் T நாட்கள், தீபா T − 5 நாட்கள் → T/30 + (T − 5)/20 = 1 → 2T + 3T − 15 = 60 → T = <mark class=\"key\">15</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஒவ்வொருவரின் வேலைப் பங்கையும் எழுதி, மொத்தத்தை 1-க்குச் சமப்படுத்துக.</li></ul></div>"
+     }
     }
    ]
   },
@@ -229,7 +379,17 @@
       "2015"
      ],
      "answer": 1,
-     "explanation": "The NFSA, <mark class=\"key\">2013</mark> covers up to 75% of the rural and 50% of the urban population with subsidised grain (5 kg per person per month).<div class=\"pts\"><b>📚 Also know</b><ul><li>Antyodaya families get 35 kg per family.</li><li>Tamil Nadu follows a Universal PDS.</li></ul></div>"
+     "explanation": "The NFSA, <mark class=\"key\">2013</mark> covers up to 75% of the rural and 50% of the urban population with subsidised grain (5 kg per person per month).<div class=\"pts\"><b>📚 Also know</b><ul><li>Antyodaya families get 35 kg per family.</li><li>Tamil Nadu follows a Universal PDS.</li></ul></div>",
+     "ta": {
+      "text": "தேசிய உணவுப் பாதுகாப்புச் சட்டம் அறிமுகப்படுத்தப்பட்ட ஆண்டு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "NFSA, <mark class=\"key\">2013</mark> ஊரக மக்கள்தொகையில் 75% வரையும் நகர்ப்புற மக்கள்தொகையில் 50% வரையும் மானிய விலைத் தானியங்களை (மாதம் ஒருவருக்கு 5 கி.கி.) வழங்குகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அந்தியோதயா குடும்பங்களுக்குக் குடும்பத்திற்கு 35 கி.கி.</li><li>தமிழ்நாடு அனைவருக்குமான பொது விநியோகத் திட்டத்தைப் பின்பற்றுகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -242,7 +402,17 @@
       "The environment"
      ],
      "answer": 3,
-     "explanation": "Sustainable development means meeting present needs without harming future generations — it must protect <mark class=\"key\">the environment</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Definition from the Brundtland Report 'Our Common Future' (1987).</li><li>17 SDGs adopted by the UN in 2015 (target 2030).</li></ul></div>"
+     "explanation": "Sustainable development means meeting present needs without harming future generations — it must protect <mark class=\"key\">the environment</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Definition from the Brundtland Report 'Our Common Future' (1987).</li><li>17 SDGs adopted by the UN in 2015 (target 2030).</li></ul></div>",
+     "ta": {
+      "text": "பொருளாதார வளர்ச்சி எதனுடன் இணக்கமாகப் பின்பற்றப்பட்டால் மட்டுமே நிலையானதாக இருக்கும்?",
+      "options": [
+       "ஆற்றல்",
+       "வேளாண்மை",
+       "வேலைவாய்ப்பு",
+       "சுற்றுச்சூழல்"
+      ],
+      "explanation": "நிலையான வளர்ச்சி என்பது எதிர்காலத் தலைமுறைக்குத் தீங்கின்றி இன்றைய தேவைகளைப் பூர்த்தி செய்வது — அது <mark class=\"key\">சுற்றுச்சூழலைப்</mark> பாதுகாக்க வேண்டும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வரையறை: பிரண்ட்லேண்ட் அறிக்கை 'நமது பொது எதிர்காலம்' (1987).</li><li>17 நிலையான வளர்ச்சி இலக்குகள் 2015-இல் ஐ.நா.-வால் ஏற்கப்பட்டன (இலக்கு 2030).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -255,7 +425,17 @@
       "All of the above"
      ],
      "answer": 1,
-     "explanation": "IPR 1956 aimed at a <mark class=\"key\">socialistic pattern of society</mark> — it reserved 17 industries (Schedule A) for the State.<div class=\"pts\"><b>📚 Also know</b><ul><li>It is called the 'Economic Constitution of India'.</li><li>First industrial policy: 1948 · New Industrial Policy (LPG): 1991.</li></ul></div>"
+     "explanation": "IPR 1956 aimed at a <mark class=\"key\">socialistic pattern of society</mark> — it reserved 17 industries (Schedule A) for the State.<div class=\"pts\"><b>📚 Also know</b><ul><li>It is called the 'Economic Constitution of India'.</li><li>First industrial policy: 1948 · New Industrial Policy (LPG): 1991.</li></ul></div>",
+     "ta": {
+      "text": "1956 தொழில் கொள்கைத் தீர்மானம் எந்த நோக்கத்தை அடைய ஏற்கப்பட்டது?",
+      "options": [
+       "முதலாளித்துவம்",
+       "சமதர்மம் (சமதர்ம சமுதாய அமைப்பு)",
+       "கலப்புப் பொருளாதாரம்",
+       "மேற்கூறிய அனைத்தும்"
+      ],
+      "explanation": "1956 தொழில் கொள்கைத் தீர்மானம் <mark class=\"key\">சமதர்ம சமுதாய அமைப்பை</mark> நோக்கமாகக் கொண்டது — 17 தொழில்களை (அட்டவணை A) அரசுக்கு ஒதுக்கியது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இது 'இந்தியாவின் பொருளாதார அரசியலமைப்பு' எனப்படுகிறது.</li><li>முதல் தொழில் கொள்கை: 1948 · புதிய தொழில் கொள்கை (LPG): 1991.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -268,7 +448,17 @@
       "None of these"
      ],
      "answer": 2,
-     "explanation": "Rangarajan Committee (2014): <mark class=\"key\">₹32 per day in villages and ₹47 in towns</mark> (poverty 29.5% in 2011–12).<div class=\"pts\"><b>📚 Also know</b><ul><li>Tendulkar Committee: ₹27 rural, ₹33 urban (21.9%).</li><li>Lakdawala, Alagh and Tendulkar committees came earlier.</li></ul></div>"
+     "explanation": "Rangarajan Committee (2014): <mark class=\"key\">₹32 per day in villages and ₹47 in towns</mark> (poverty 29.5% in 2011–12).<div class=\"pts\"><b>📚 Also know</b><ul><li>Tendulkar Committee: ₹27 rural, ₹33 urban (21.9%).</li><li>Lakdawala, Alagh and Tendulkar committees came earlier.</li></ul></div>",
+     "ta": {
+      "text": "சி. ரங்கராஜன் குழு நிர்ணயித்த வறுமைக் கோடு",
+      "options": [
+       "நாளொன்றுக்கு ஊரகம் ₹25, நகர்ப்புறம் ₹50",
+       "நாளொன்றுக்கு ஊரகம் ₹30, நகர்ப்புறம் ₹60",
+       "நாளொன்றுக்கு ஊரகம் ₹32, நகர்ப்புறம் ₹47",
+       "இவற்றில் எதுவுமில்லை"
+      ],
+      "explanation": "ரங்கராஜன் குழு (2014): <mark class=\"key\">கிராமங்களில் நாளொன்றுக்கு ₹32, நகரங்களில் ₹47</mark> (2011–12-இல் வறுமை 29.5%).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>டெண்டுல்கர் குழு: ஊரகம் ₹27, நகர்ப்புறம் ₹33 (21.9%).</li><li>லக்டாவாலா, அலாக், டெண்டுல்கர் குழுக்கள் முன்னர் அமைந்தவை.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -281,7 +471,17 @@
       "North East India"
      ],
      "answer": 3,
-     "explanation": "Hydrocarbon Vision 2030 (2016) is for <mark class=\"key\">North East India</mark> — to double oil and gas output and boost jobs there.<div class=\"pts\"><b>📚 Also know</b><ul><li>Digboi (Assam) — India's oldest oil refinery (1901).</li><li>Assam has many oil fields (Digboi, Naharkatia).</li></ul></div>"
+     "explanation": "Hydrocarbon Vision 2030 (2016) is for <mark class=\"key\">North East India</mark> — to double oil and gas output and boost jobs there.<div class=\"pts\"><b>📚 Also know</b><ul><li>Digboi (Assam) — India's oldest oil refinery (1901).</li><li>Assam has many oil fields (Digboi, Naharkatia).</li></ul></div>",
+     "ta": {
+      "text": "'ஹைட்ரோகார்பன் தொலைநோக்கு 2030' எதனுடன் தொடர்புடையது?",
+      "options": [
+       "மத்தியப் பிரதேசம்",
+       "மகாராஷ்டிரா",
+       "தென்னிந்தியா",
+       "வடகிழக்கு இந்தியா"
+      ],
+      "explanation": "ஹைட்ரோகார்பன் தொலைநோக்கு 2030 (2016) <mark class=\"key\">வடகிழக்கு இந்தியாவுக்கானது</mark> — அங்கு எண்ணெய், எரிவாயு உற்பத்தியை இருமடங்காக்கி வேலைவாய்ப்பைப் பெருக்க.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>திக்பாய் (அசாம்) — இந்தியாவின் மிகப் பழமையான எண்ணெய் சுத்திகரிப்பு ஆலை (1901).</li><li>அசாமில் பல எண்ணெய் வயல்கள் உள்ளன (திக்பாய், நஹர்கட்டியா).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -294,7 +494,17 @@
       "10 years"
      ],
      "answer": 1,
-     "explanation": "ICDS (1975) serves children up to <mark class=\"key\">6 years</mark>, pregnant women and nursing mothers through Anganwadi centres.<div class=\"pts\"><b>📚 Also know</b><ul><li>Services: supplementary nutrition, immunisation, health check-ups, pre-school education.</li><li>Now part of Mission Saksham Anganwadi &amp; Poshan 2.0.</li></ul></div>"
+     "explanation": "ICDS (1975) serves children up to <mark class=\"key\">6 years</mark>, pregnant women and nursing mothers through Anganwadi centres.<div class=\"pts\"><b>📚 Also know</b><ul><li>Services: supplementary nutrition, immunisation, health check-ups, pre-school education.</li><li>Now part of Mission Saksham Anganwadi &amp; Poshan 2.0.</li></ul></div>",
+     "ta": {
+      "text": "ஒருங்கிணைந்த குழந்தை வளர்ச்சிச் சேவைகள் (ICDS) எந்த வயது வரையிலான குழந்தைகளை இலக்காகக் கொண்டது?",
+      "options": [
+       "5 ஆண்டுகள்",
+       "6 ஆண்டுகள்",
+       "7 ஆண்டுகள்",
+       "10 ஆண்டுகள்"
+      ],
+      "explanation": "ICDS (1975) அங்கன்வாடி மையங்கள் மூலம் <mark class=\"key\">6 வயது</mark> வரையிலான குழந்தைகள், கர்ப்பிணிப் பெண்கள், பாலூட்டும் தாய்மார்களுக்குச் சேவை செய்கிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சேவைகள்: துணை ஊட்டச்சத்து, நோய்த்தடுப்பு, சுகாதாரப் பரிசோதனை, முன்பருவக் கல்வி.</li><li>தற்போது மிஷன் சக்ஷம் அங்கன்வாடி &amp; போஷன் 2.0-இன் பகுதி.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -307,7 +517,17 @@
       "2 and 3"
      ],
      "answer": 1,
-     "explanation": "NBCFDC is a Finance and Development CORPORATION, and NCBC is the National COMMISSION for Backward Classes (constitutional status under Article 338B, 102nd Amendment, 2018). So <mark class=\"key\">1 and 3</mark> are wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>27% OBC reservation in central jobs (Mandal).</li></ul></div>"
+     "explanation": "NBCFDC is a Finance and Development CORPORATION, and NCBC is the National COMMISSION for Backward Classes (constitutional status under Article 338B, 102nd Amendment, 2018). So <mark class=\"key\">1 and 3</mark> are wrong.<div class=\"pts\"><b>📚 Also know</b><ul><li>27% OBC reservation in central jobs (Mandal).</li></ul></div>",
+     "ta": {
+      "text": "தவறாக விரிவாக்கப்பட்டவை எவை?<br>1. NBCFDC — தேசியப் பிற்படுத்தப்பட்டோர் நிதி மற்றும் வளர்ச்சி மன்றம் (Council)<br>2. OBCs — இதர பிற்படுத்தப்பட்ட வகுப்பினர்<br>3. NCBC — தேசியப் பிற்படுத்தப்பட்டோர் குழு (Committee)<br>4. SCDC — பட்டியல் சாதியினர் வளர்ச்சிக் கழகம்",
+      "options": [
+       "1 மற்றும் 2",
+       "1 மற்றும் 3",
+       "3 மற்றும் 4",
+       "2 மற்றும் 3"
+      ],
+      "explanation": "NBCFDC என்பது நிதி மற்றும் வளர்ச்சிக் கழகம் (Corporation); NCBC என்பது தேசியப் பிற்படுத்தப்பட்டோர் ஆணையம் (Commission) — பிரிவு 338B-இன் கீழ் அரசியலமைப்பு அந்தஸ்து (102-ஆவது திருத்தம், 2018). எனவே <mark class=\"key\">1 மற்றும் 3</mark> தவறு.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மத்திய அரசுப் பணிகளில் இதர பிற்படுத்தப்பட்டோருக்கு 27% இட ஒதுக்கீடு (மண்டல்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -320,7 +540,17 @@
       "3, 4, 1, 2"
      ],
      "answer": 0,
-     "explanation": "Mid-day meal (Kamarajar, 1956) → TINP (1980, World Bank aid) → Muthulakshmi Reddy Maternity Benefit (1987) → Cradle Baby Scheme (1992).<br>Order: <mark class=\"key\">2, 4, 3, 1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>The maternity benefit is now ₹18,000 (Dr. Muthulakshmi Reddy Maternity Benefit Scheme).</li></ul></div>"
+     "explanation": "Mid-day meal (Kamarajar, 1956) → TINP (1980, World Bank aid) → Muthulakshmi Reddy Maternity Benefit (1987) → Cradle Baby Scheme (1992).<br>Order: <mark class=\"key\">2, 4, 3, 1</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>The maternity benefit is now ₹18,000 (Dr. Muthulakshmi Reddy Maternity Benefit Scheme).</li></ul></div>",
+     "ta": {
+      "text": "இத்திட்டங்களைக் காலவரிசைப்படி அமைக்க:<br>1. தொட்டில் குழந்தைத் திட்டம்<br>2. தமிழ்நாடு மதிய உணவுத் திட்டம்<br>3. டாக்டர் முத்துலட்சுமி ரெட்டி மகப்பேறு உதவித் திட்டம்<br>4. தமிழ்நாடு ஒருங்கிணைந்த ஊட்டச்சத்துத் திட்டம்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மதிய உணவு (காமராஜர், 1956) → TINP (1980, உலக வங்கி உதவி) → முத்துலட்சுமி ரெட்டி மகப்பேறு உதவி (1987) → தொட்டில் குழந்தைத் திட்டம் (1992).<br>வரிசை: <mark class=\"key\">2, 4, 3, 1</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மகப்பேறு உதவி தற்போது ₹18,000 (டாக்டர் முத்துலட்சுமி ரெட்டி மகப்பேறு உதவித் திட்டம்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -333,7 +563,17 @@
       "(i), (ii) and (iii)"
      ],
      "answer": 3,
-     "explanation": "All three are true — <mark class=\"key\">(i), (ii) and (iii)</mark>. The project improved district hospitals, emergency care (108 ambulances) and disease control.<div class=\"pts\"><b>📚 Also know</b><ul><li>TN Health Systems Reform Programme is its newer phase (2019).</li><li>Tamil Nadu has a very low maternal and infant mortality rate.</li></ul></div>"
+     "explanation": "All three are true — <mark class=\"key\">(i), (ii) and (iii)</mark>. The project improved district hospitals, emergency care (108 ambulances) and disease control.<div class=\"pts\"><b>📚 Also know</b><ul><li>TN Health Systems Reform Programme is its newer phase (2019).</li><li>Tamil Nadu has a very low maternal and infant mortality rate.</li></ul></div>",
+     "ta": {
+      "text": "சரியானவை எவை?<br>(i) 2005-இல் உலக வங்கி தமிழ்நாடு சுகாதார அமைப்புத் திட்டத்திற்கு ஒப்புதல் அளித்தது.<br>(ii) திட்டத்தின் மொத்தச் செலவு ₹597.15 கோடி.<br>(iii) உலக வங்கியின் பங்கேற்பு மிகவும் பயனுள்ளதாக இருந்தது.",
+      "options": [
+       "(i) மற்றும் (ii) மட்டும்",
+       "(i) மற்றும் (iii) மட்டும்",
+       "(i) மட்டும்",
+       "(i), (ii) மற்றும் (iii)"
+      ],
+      "explanation": "மூன்றும் சரி — <mark class=\"key\">(i), (ii) மற்றும் (iii)</mark>. இத்திட்டம் மாவட்ட மருத்துவமனைகள், அவசர சிகிச்சை (108 அவசர ஊர்தி), நோய்க் கட்டுப்பாடு ஆகியவற்றை மேம்படுத்தியது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தமிழ்நாடு சுகாதார அமைப்புச் சீர்திருத்தத் திட்டம் அதன் புதிய கட்டம் (2019).</li><li>தமிழ்நாட்டில் தாய் சேய் இறப்பு விகிதம் மிகக் குறைவு.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -346,7 +586,17 @@
       "Boys only"
      ],
      "answer": 2,
-     "explanation": "The Moovalur Ramamirtham Ammaiyar Higher Education Assurance Scheme ('Pudhumai Penn') gives ₹1,000 a month to <mark class=\"key\">girls</mark> who studied classes 6–12 in government schools and join higher studies.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Puthalvan (2024) gives the same help to boys.</li></ul></div>"
+     "explanation": "The Moovalur Ramamirtham Ammaiyar Higher Education Assurance Scheme ('Pudhumai Penn') gives ₹1,000 a month to <mark class=\"key\">girls</mark> who studied classes 6–12 in government schools and join higher studies.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Puthalvan (2024) gives the same help to boys.</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாடு உயர்கல்வி உறுதித் திட்டம் (2022) யாருக்கு நிதியுதவி வழங்குகிறது?",
+      "options": [
+       "மாணவிகளுக்கும் பெற்றோருக்கும்",
+       "மாணவர்களுக்கும் பெற்றோருக்கும்",
+       "மாணவிகளுக்கு மட்டும்",
+       "மாணவர்களுக்கு மட்டும்"
+      ],
+      "explanation": "மூவலூர் இராமாமிர்தம் அம்மையார் உயர்கல்வி உறுதித் திட்டம் ('புதுமைப் பெண்') அரசுப் பள்ளிகளில் 6–12 வகுப்பு படித்து உயர்கல்வியில் சேரும் <mark class=\"key\">மாணவிகளுக்கு</mark> மாதம் ₹1,000 வழங்குகிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தமிழ்ப் புதல்வன் (2024) மாணவர்களுக்கு அதே உதவியை வழங்குகிறது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -359,7 +609,17 @@
       "3 and 4 are correct"
      ],
      "answer": 1,
-     "explanation": "NFDB is the National FISHERIES Development Board (Hyderabad), and ICAR is the Indian Council of AGRICULTURAL Research. So <mark class=\"key\">1 and 4</mark> are right.<div class=\"pts\"><b>📚 Also know</b><ul><li>NDDB (Anand, 1965) — Operation Flood, Dr. Verghese Kurien (father of the White Revolution).</li></ul></div>"
+     "explanation": "NFDB is the National FISHERIES Development Board (Hyderabad), and ICAR is the Indian Council of AGRICULTURAL Research. So <mark class=\"key\">1 and 4</mark> are right.<div class=\"pts\"><b>📚 Also know</b><ul><li>NDDB (Anand, 1965) — Operation Flood, Dr. Verghese Kurien (father of the White Revolution).</li></ul></div>",
+     "ta": {
+      "text": "சரியாகப் பொருத்தப்பட்டவை எவை?<br>1. தேசியப் பால்வள மேம்பாட்டு வாரியம் — NDDB<br>2. தேசிய உணவு மேம்பாட்டு வாரியம் — NFDB<br>3. இந்தியக் கலை ஆராய்ச்சிக் கழகம் — ICAR<br>4. தமிழ்நாடு மின்சார வாரியம் — TNEB",
+      "options": [
+       "1 மற்றும் 3 சரி",
+       "1 மற்றும் 4 சரி",
+       "2 மற்றும் 4 சரி",
+       "3 மற்றும் 4 சரி"
+      ],
+      "explanation": "NFDB என்பது தேசிய மீன்வள மேம்பாட்டு வாரியம் (ஹைதராபாத்); ICAR என்பது இந்திய வேளாண் ஆராய்ச்சிக் கழகம். எனவே <mark class=\"key\">1 மற்றும் 4</mark> சரி.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>NDDB (ஆனந்த், 1965) — ஆபரேஷன் ஃபிளட், டாக்டர் வர்கீஸ் குரியன் (வெண்மைப் புரட்சியின் தந்தை).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -372,7 +632,17 @@
       "1985"
      ],
      "answer": 0,
-     "explanation": "<mark class=\"key\">NABARD</mark> (National Bank for Agriculture and Rural Development) was set up on 12 July 1982 on the recommendation of the Shivaraman Committee (CRAFICARD).<div class=\"pts\"><b>📚 Also know</b><ul><li>It is the apex body for rural credit and refinances cooperative and regional rural banks.</li><li>Regional Rural Banks: 1975 · Kisan Credit Card: 1998.</li></ul></div>"
+     "explanation": "<mark class=\"key\">NABARD</mark> (National Bank for Agriculture and Rural Development) was set up on 12 July 1982 on the recommendation of the Shivaraman Committee (CRAFICARD).<div class=\"pts\"><b>📚 Also know</b><ul><li>It is the apex body for rural credit and refinances cooperative and regional rural banks.</li><li>Regional Rural Banks: 1975 · Kisan Credit Card: 1998.</li></ul></div>",
+     "ta": {
+      "text": "நபார்டு (NABARD) அமைக்கப்பட்ட ஆண்டு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "<mark class=\"key\">நபார்டு</mark> (தேசிய வேளாண்மை மற்றும் ஊரக வளர்ச்சி வங்கி) சிவராமன் குழுவின் (CRAFICARD) பரிந்துரையின்பேரில் 12 ஜூலை 1982 அன்று அமைக்கப்பட்டது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இது ஊரகக் கடனுக்கான உச்ச அமைப்பு; கூட்டுறவு, மண்டல ஊரக வங்கிகளுக்கு மறுநிதியளிக்கிறது.</li><li>மண்டல ஊரக வங்கிகள்: 1975 · கிசான் கடன் அட்டை: 1998.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -385,7 +655,17 @@
       "Ashok Lahiri"
      ],
      "answer": 1,
-     "explanation": "The 15th Finance Commission (award period 2021–26) was chaired by <mark class=\"key\">N.K. Singh</mark>; it recommended 41% share of central taxes for the States.<div class=\"pts\"><b>📚 Also know</b><ul><li>14th FC — Y.V. Reddy (42%) · 16th FC — Arvind Panagariya (2026–31).</li></ul></div>"
+     "explanation": "The 15th Finance Commission (award period 2021–26) was chaired by <mark class=\"key\">N.K. Singh</mark>; it recommended 41% share of central taxes for the States.<div class=\"pts\"><b>📚 Also know</b><ul><li>14th FC — Y.V. Reddy (42%) · 16th FC — Arvind Panagariya (2026–31).</li></ul></div>",
+     "ta": {
+      "text": "பதினைந்தாவது நிதி ஆணையத்தின் தலைவர் யார்?",
+      "options": [
+       "ரமேஷ் சந்த்",
+       "என்.கே. சிங்",
+       "ஒய்.வி. ரெட்டி",
+       "அசோக் லஹிரி"
+      ],
+      "explanation": "15-ஆவது நிதி ஆணையம் (பரிந்துரைக் காலம் 2021–26) <mark class=\"key\">என்.கே. சிங்</mark> தலைமையில் அமைந்தது; மத்திய வரிகளில் மாநிலங்களுக்கு 41% பங்கைப் பரிந்துரைத்தது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>14-ஆவது நிதி ஆணையம் — ஒய்.வி. ரெட்டி (42%) · 16-ஆவது — அரவிந்த் பனகாரியா (2026–31).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -398,7 +678,17 @@
       "Dutt Committee"
      ],
      "answer": 3,
-     "explanation": "The <mark class=\"key\">Dutt Committee</mark> (Industrial Licensing Policy Inquiry Committee, 1967–69, headed by S. Dutt) studied how licensing worked; it led to the MRTP Act (1969).<div class=\"pts\"><b>📚 Also know</b><ul><li>Hazari Report (1967) first pointed out problems in licensing.</li><li>Narasimham Committees (1991, 1998) — banking sector reforms.</li></ul></div>"
+     "explanation": "The <mark class=\"key\">Dutt Committee</mark> (Industrial Licensing Policy Inquiry Committee, 1967–69, headed by S. Dutt) studied how licensing worked; it led to the MRTP Act (1969).<div class=\"pts\"><b>📚 Also know</b><ul><li>Hazari Report (1967) first pointed out problems in licensing.</li><li>Narasimham Committees (1991, 1998) — banking sector reforms.</li></ul></div>",
+     "ta": {
+      "text": "இந்தியாவில் தொழில் உரிமக் கொள்கையின் செயல்பாட்டை மறுஆய்வு செய்த குழு",
+      "options": [
+       "விஸ்வேஸ்வரய்யா குழு",
+       "நரசிம்மம் குழு",
+       "ஹசாரி குழு",
+       "தத் குழு"
+      ],
+      "explanation": "<mark class=\"key\">தத் குழு</mark> (தொழில் உரிமக் கொள்கை விசாரணைக் குழு, 1967–69, எஸ். தத் தலைமையில்) உரிம முறையின் செயல்பாட்டை ஆய்வு செய்தது; அது MRTP சட்டத்திற்கு (1969) வழிவகுத்தது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஹசாரி அறிக்கை (1967) உரிம முறையின் குறைபாடுகளை முதலில் சுட்டிக்காட்டியது.</li><li>நரசிம்மம் குழுக்கள் (1991, 1998) — வங்கித் துறைச் சீர்திருத்தங்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -411,7 +701,17 @@
       "(a)4 (b)3 (c)2 (d)1"
      ],
      "answer": 0,
-     "explanation": "MGNREGA reduces poverty by giving work · Mid-day meals build human development · Old age pension is social assistance · Indira Awas (rural housing) meets a minimum need.<br>Answer: <mark class=\"key\">(a)4 (b)1 (c)3 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Nadu started the noon meal scheme widely in 1982 (M.G.R.); K. Kamaraj began school meals in 1956.</li><li>Indira Awas Yojana became Pradhan Mantri Awas Yojana–Gramin (2016).</li></ul></div>"
+     "explanation": "MGNREGA reduces poverty by giving work · Mid-day meals build human development · Old age pension is social assistance · Indira Awas (rural housing) meets a minimum need.<br>Answer: <mark class=\"key\">(a)4 (b)1 (c)3 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Tamil Nadu started the noon meal scheme widely in 1982 (M.G.R.); K. Kamaraj began school meals in 1956.</li><li>Indira Awas Yojana became Pradhan Mantri Awas Yojana–Gramin (2016).</li></ul></div>",
+     "ta": {
+      "text": "திட்டங்களை அவற்றின் வகையுடன் பொருத்துக:<br>(a) வறுமைக் குறைப்புத் திட்டம் (b) மனித வள மேம்பாட்டுத் திட்டம் (c) சமூக உதவித் திட்டம் (d) குறைந்தபட்சத் தேவைகள் திட்டம்<br>1. மதிய உணவு 2. இந்திரா ஆவாஸ் யோஜனா 3. தேசிய முதியோர் ஓய்வூதியம் 4. MGNREGA",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "MGNREGA வேலை வழங்கி வறுமையைக் குறைக்கிறது · மதிய உணவு மனித வளத்தை மேம்படுத்துகிறது · முதியோர் ஓய்வூதியம் சமூக உதவி · இந்திரா ஆவாஸ் (ஊரக வீட்டுவசதி) ஒரு குறைந்தபட்சத் தேவையைப் பூர்த்தி செய்கிறது.<br>விடை: <mark class=\"key\">(a)4 (b)1 (c)3 (d)2</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தமிழ்நாடு 1982-இல் (எம்.ஜி.ஆர்.) சத்துணவுத் திட்டத்தை விரிவாகத் தொடங்கியது; கே. காமராஜர் 1956-இல் பள்ளி உணவைத் தொடங்கினார்.</li><li>இந்திரா ஆவாஸ் யோஜனா பிரதமரின் ஆவாஸ் யோஜனா–கிராமின் (2016) ஆனது.</li></ul></div>"
+     }
     }
    ]
   }
