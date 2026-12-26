@@ -29,7 +29,17 @@
       "37"
      ],
      "answer": 3,
-     "explanation": "a<sub>n</sub> = a + (n − 1)d = 9 + 14 × 2 = <mark class=\"key\">37</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1 + 2 + … + n = n(n + 1)/2 · sum of first n odd numbers = n².</li><li>Number of terms = (last − first)/d + 1.</li></ul></div>"
+     "explanation": "a<sub>n</sub> = a + (n − 1)d = 9 + 14 × 2 = <mark class=\"key\">37</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1 + 2 + … + n = n(n + 1)/2 · sum of first n odd numbers = n².</li><li>Number of terms = (last − first)/d + 1.</li></ul></div>",
+     "ta": {
+      "text": "9, 11, 13, … என்ற கூட்டுத்தொடரின் 15-ஆவது உறுப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "a<sub>n</sub> = a + (n − 1)d = 9 + 14 × 2 = <mark class=\"key\">37</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1 + 2 + … + n = n(n + 1)/2 · முதல் n ஒற்றை எண்களின் கூடுதல் = n².</li><li>உறுப்புகளின் எண்ணிக்கை = (கடைசி − முதல்)/d + 1.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "416 m²"
      ],
      "answer": 2,
-     "explanation": "Outer = 34 × 24 = 816 m², lawn = 600 m² → path = <mark class=\"key\">216 m²</mark><br><span class=\"tip\">💡 Tip: Outside path area = 2w(l + b) + 4w².</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Rhombus area = ½ d₁d₂ · square area = ½ (diagonal)².</li><li>Side up by x% → area up by (2x + x²/100)%.</li></ul></div>"
+     "explanation": "Outer = 34 × 24 = 816 m², lawn = 600 m² → path = <mark class=\"key\">216 m²</mark><br><span class=\"tip\">💡 Tip: Outside path area = 2w(l + b) + 4w².</span><div class=\"pts\"><b>📚 Also know</b><ul><li>Rhombus area = ½ d₁d₂ · square area = ½ (diagonal)².</li><li>Side up by x% → area up by (2x + x²/100)%.</li></ul></div>",
+     "ta": {
+      "text": "30 மீ. × 20 மீ. அளவுள்ள செவ்வக வடிவப் புல்வெளியைச் சுற்றி வெளிப்புறமாக 2 மீ. அகலமுள்ள பாதை உள்ளது. பாதையின் பரப்பளவைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "வெளிப்பரப்பு = 34 × 24 = 816 மீ.², புல்வெளி = 600 மீ.² → பாதை = <mark class=\"key\">216 மீ.²</mark><br><span class=\"tip\">💡 குறிப்பு: வெளிப்புறப் பாதையின் பரப்பு = 2w(l + b) + 4w².</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சாய்சதுரப் பரப்பு = ½ d₁d₂ · சதுரப் பரப்பு = ½ (மூலைவிட்டம்)².</li><li>பக்கம் x% கூடினால் → பரப்பளவு (2x + x²/100)% கூடும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "21 m"
      ],
      "answer": 0,
-     "explanation": "Diagonal = √(12² + 9²) = √225 = <mark class=\"key\">15 m</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Side up by x% → area up by (2x + x²/100)%.</li><li>Rectangle: area lb, perimeter 2(l + b), diagonal √(l² + b²).</li></ul></div>"
+     "explanation": "Diagonal = √(12² + 9²) = √225 = <mark class=\"key\">15 m</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Side up by x% → area up by (2x + x²/100)%.</li><li>Rectangle: area lb, perimeter 2(l + b), diagonal √(l² + b²).</li></ul></div>",
+     "ta": {
+      "text": "ஒரு செவ்வகத்தின் நீளம் 12 மீ., அகலம் 9 மீ. அதன் மூலைவிட்டத்தைக் காண்க.",
+      "options": [
+       "15 மீ.",
+       "16 மீ.",
+       "14 மீ.",
+       "21 மீ."
+      ],
+      "explanation": "மூலைவிட்டம் = √(12² + 9²) = √225 = <mark class=\"key\">15 மீ.</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பக்கம் x% கூடினால் → பரப்பளவு (2x + x²/100)% கூடும்.</li><li>செவ்வகம்: பரப்பளவு lb, சுற்றளவு 2(l + b), மூலைவிட்டம் √(l² + b²).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "₹2,200"
      ],
      "answer": 0,
-     "explanation": "Total parts = 5 + 6 + 9 = 20 → one part = ₹4,000 ÷ 20 = ₹200.<br>A's share = 5 × ₹200 = <mark class=\"key\">₹1,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li><li>a : b and b : c → make the common term equal: multiply to get a·c : b·c : b·d.</li></ul></div>"
+     "explanation": "Total parts = 5 + 6 + 9 = 20 → one part = ₹4,000 ÷ 20 = ₹200.<br>A's share = 5 × ₹200 = <mark class=\"key\">₹1,000</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li><li>a : b and b : c → make the common term equal: multiply to get a·c : b·c : b·d.</li></ul></div>",
+     "ta": {
+      "text": "₹4,000-ஐ A, B, C இடையே 5 : 6 : 9 என்ற விகிதத்தில் பிரிக்கவும். A-இன் பங்கு என்ன?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மொத்தப் பங்குகள் = 5 + 6 + 9 = 20 → ஒரு பங்கு = ₹4,000 ÷ 20 = ₹200.<br>A-இன் பங்கு = 5 × ₹200 = <mark class=\"key\">₹1,000</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>N-ஐ p : q : r என்ற விகிதத்தில் பிரிக்க, ஒவ்வொரு பங்கும் = N × பங்கு ÷ (p + q + r).</li><li>a : b, b : c → பொது உறுப்பைச் சமமாக்குக: பெருக்கி a·c : b·c : b·d பெறுக.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "385"
      ],
      "answer": 2,
-     "explanation": "(a + b)² − (a − b)² = 4ab = 4 × 12 × 8 = <mark class=\"key\">384</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>a² − b² = (a + b)(a − b) · (a + b)² − (a − b)² = 4ab.</li><li>BODMAS: Brackets, Orders, Division, Multiplication, Addition, Subtraction.</li></ul></div>"
+     "explanation": "(a + b)² − (a − b)² = 4ab = 4 × 12 × 8 = <mark class=\"key\">384</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>a² − b² = (a + b)(a − b) · (a + b)² − (a − b)² = 4ab.</li><li>BODMAS: Brackets, Orders, Division, Multiplication, Addition, Subtraction.</li></ul></div>",
+     "ta": {
+      "text": "சுருக்குக: (12 + 8)² − (12 − 8)²",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "(a + b)² − (a − b)² = 4ab = 4 × 12 × 8 = <mark class=\"key\">384</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>a² − b² = (a + b)(a − b) · (a + b)² − (a − b)² = 4ab.</li><li>BODMAS: அடைப்புக்குறி, அடுக்கு, வகுத்தல், பெருக்கல், கூட்டல், கழித்தல்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "22"
      ],
      "answer": 0,
-     "explanation": "Mean proportional = √(9 × 49) = √441 = <mark class=\"key\">21</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li></ul></div>"
+     "explanation": "Mean proportional = √(9 × 49) = √441 = <mark class=\"key\">21</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>To divide N in the ratio p : q : r, each share = N × part ÷ (p + q + r).</li><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li></ul></div>",
+     "ta": {
+      "text": "9, 49 ஆகியவற்றின் இடை விகிதசமத்தைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "இடை விகிதசமம் = √(9 × 49) = √441 = <mark class=\"key\">21</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>N-ஐ p : q : r என்ற விகிதத்தில் பிரிக்க, ஒவ்வொரு பங்கும் = N × பங்கு ÷ (p + q + r).</li><li>a, b-இன் இடை விகிதசமம் = √(ab) · a, b, c-க்கு நான்காம் விகிதசமம் = bc/a.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "30"
      ],
      "answer": 3,
-     "explanation": "Let them be 6k and 7k: 9(6k + 10) = 8(7k + 10) → k = 5 → smaller = <mark class=\"key\">30</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>a : b and b : c → make the common term equal: multiply to get a·c : b·c : b·d.</li><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li></ul></div>"
+     "explanation": "Let them be 6k and 7k: 9(6k + 10) = 8(7k + 10) → k = 5 → smaller = <mark class=\"key\">30</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>a : b and b : c → make the common term equal: multiply to get a·c : b·c : b·d.</li><li>Mean proportional of a and b = √(ab) · fourth proportional to a, b, c = bc/a.</li></ul></div>",
+     "ta": {
+      "text": "இரு எண்கள் 6 : 7 என்ற விகிதத்தில் உள்ளன. ஒவ்வொன்றுடனும் 10 கூட்டினால், விகிதம் 8 : 9 ஆகிறது. சிறிய எண்ணைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "எண்கள் 6k, 7k என்க: 9(6k + 10) = 8(7k + 10) → k = 5 → சிறிய எண் = <mark class=\"key\">30</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>a : b, b : c → பொது உறுப்பைச் சமமாக்குக: பெருக்கி a·c : b·c : b·d பெறுக.</li><li>a, b-இன் இடை விகிதசமம் = √(ab) · a, b, c-க்கு நான்காம் விகிதசமம் = bc/a.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "150 days"
      ],
      "answer": 0,
-     "explanation": "M₁D₁ = M₂D₂ → 8 × 30 = 40 × D → D = <mark class=\"key\">6 days</mark><br><span class=\"tip\">💡 Tip: More men → fewer days (inverse proportion).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (men × days × hours ÷ work).</li><li>If A takes a days, A does 1/a of the work in one day.</li></ul></div>"
+     "explanation": "M₁D₁ = M₂D₂ → 8 × 30 = 40 × D → D = <mark class=\"key\">6 days</mark><br><span class=\"tip\">💡 Tip: More men → fewer days (inverse proportion).</span><div class=\"pts\"><b>📚 Also know</b><ul><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (men × days × hours ÷ work).</li><li>If A takes a days, A does 1/a of the work in one day.</li></ul></div>",
+     "ta": {
+      "text": "8 ஆண்கள் ஒரு சுவரை 30 நாட்களில் கட்டுவர். அதே சுவரைக் கட்ட 40 ஆண்களுக்கு எத்தனை நாட்கள் ஆகும்?",
+      "options": [
+       "6 நாட்கள்",
+       "8 நாட்கள்",
+       "4 நாட்கள்",
+       "150 நாட்கள்"
+      ],
+      "explanation": "M₁D₁ = M₂D₂ → 8 × 30 = 40 × D → D = <mark class=\"key\">6 நாட்கள்</mark><br><span class=\"tip\">💡 குறிப்பு: அதிக ஆட்கள் → குறைந்த நாட்கள் (எதிர் விகிதம்).</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (ஆட்கள் × நாட்கள் × மணிகள் ÷ வேலை).</li><li>A ஒரு வேலையை a நாட்களில் முடித்தால், ஒரு நாளில் வேலையின் 1/a பங்கைச் செய்வார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "770 cm³"
      ],
      "answer": 2,
-     "explanation": "V = πr²h = 22/7 × 3½² × 10 = <mark class=\"key\">385 cm³</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1 m³ = 1000 litres · 1 litre = 1000 cm³.</li><li>Sphere: V = ⁴⁄₃πr³, SA = 4πr² · hemisphere TSA = 3πr².</li></ul></div>"
+     "explanation": "V = πr²h = 22/7 × 3½² × 10 = <mark class=\"key\">385 cm³</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>1 m³ = 1000 litres · 1 litre = 1000 cm³.</li><li>Sphere: V = ⁴⁄₃πr³, SA = 4πr² · hemisphere TSA = 3πr².</li></ul></div>",
+     "ta": {
+      "text": "3½ செ.மீ. ஆரமும் 10 செ.மீ. உயரமும் உள்ள உருளையின் கனஅளவைக் காண்க. (π = 22/7)",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "V = πr²h = 22/7 × 3½² × 10 = <mark class=\"key\">385 செ.மீ.³</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1 மீ.³ = 1000 லிட்டர் · 1 லிட்டர் = 1000 செ.மீ.³.</li><li>கோளம்: V = ⁴⁄₃πr³, புறப்பரப்பு = 4πr² · அரைக்கோள மொ.பு.ப. = 3πr².</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "30%"
      ],
      "answer": 0,
-     "explanation": "15/60 × 100 = <mark class=\"key\">25%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li></ul></div>"
+     "explanation": "15/60 × 100 = <mark class=\"key\">25%</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li><li>Price up by r% → cut use by r/(100 + r) × 100% to keep spending the same.</li></ul></div>",
+     "ta": {
+      "text": "60-இல் 15 என்பது எத்தனை சதவீதம்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "15/60 × 100 = <mark class=\"key\">25%</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>இலாப%, நட்ட% எப்போதும் அடக்கவிலையின் மீது; தள்ளுபடி எப்போதும் குறித்த விலையின் மீது.</li><li>விலை r% உயர்ந்தால் → செலவு மாறாமல் இருக்கப் பயன்பாட்டை r/(100 + r) × 100% குறைக்கவும்.</li></ul></div>"
+     }
     }
    ]
   },
@@ -164,7 +264,17 @@
       "130"
      ],
      "answer": 2,
-     "explanation": "Pattern: × 2 each time → <mark class=\"key\">128</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check differences first; if they grow, check the differences of the differences.</li><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li></ul></div>"
+     "explanation": "Pattern: × 2 each time → <mark class=\"key\">128</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Check differences first; if they grow, check the differences of the differences.</li><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li></ul></div>",
+     "ta": {
+      "text": "அடுத்த உறுப்பைக் காண்க: 4, 8, 16, 32, 64, ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: ஒவ்வொரு முறையும் × 2 → <mark class=\"key\">128</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதலில் வித்தியாசங்களைப் பாருங்கள்; அவை கூடினால், வித்தியாசங்களின் வித்தியாசங்களைப் பாருங்கள்.</li><li>1–20 வரையிலான வர்க்கங்களும் 1–12 வரையிலான கனங்களும் தொடர் வினாக்களில் நேரத்தை மிச்சப்படுத்தும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -177,7 +287,17 @@
       "15 km"
      ],
      "answer": 3,
-     "explanation": "The two walks are at right angles → distance = √(9² + 12²) = <mark class=\"key\">15 km</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Directions: N up, S down, E right, W left — draw it.</li><li>Pythagorean triples (3-4-5, 6-8-10, 5-12-13) give the shortest distance quickly.</li></ul></div>"
+     "explanation": "The two walks are at right angles → distance = √(9² + 12²) = <mark class=\"key\">15 km</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Directions: N up, S down, E right, W left — draw it.</li><li>Pythagorean triples (3-4-5, 6-8-10, 5-12-13) give the shortest distance quickly.</li></ul></div>",
+     "ta": {
+      "text": "கோபால் 9 கி.மீ. தெற்கே நடந்து, பின் 12 கி.மீ. கிழக்கே நடக்கிறார். தொடக்கப் புள்ளியிலிருந்து கோபால் எவ்வளவு தொலைவில் உள்ளார்?",
+      "options": [
+       "21 கி.மீ.",
+       "3 கி.மீ.",
+       "16 கி.மீ.",
+       "15 கி.மீ."
+      ],
+      "explanation": "இரு நடைகளும் செங்கோணத்தில் உள்ளன → தொலைவு = √(9² + 12²) = <mark class=\"key\">15 கி.மீ.</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>திசைகள்: வடக்கு மேலே, தெற்கு கீழே, கிழக்கு வலது, மேற்கு இடது — படம் வரைக.</li><li>பிதாகரஸ் மூவெண்கள் (3-4-5, 6-8-10, 5-12-13) குறுகிய தொலைவை விரைவாகத் தரும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -190,7 +310,17 @@
       "QRT"
      ],
      "answer": 0,
-     "explanation": "Inside a group letters go +1; each group starts 5 letters after the previous one → <mark class=\"key\">QRS</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li><li>Letter positions: A1 E5 J10 O15 T20 Z26 — remember 'EJOTY' (5, 10, 15, 20, 25).</li></ul></div>"
+     "explanation": "Inside a group letters go +1; each group starts 5 letters after the previous one → <mark class=\"key\">QRS</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li><li>Letter positions: A1 E5 J10 O15 T20 Z26 — remember 'EJOTY' (5, 10, 15, 20, 25).</li></ul></div>",
+     "ta": {
+      "text": "விடுபட்ட குழுவைக் காண்க: BCD, GHI, LMN, ?, VWX",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "குழுவுக்குள் எழுத்துகள் +1 ஆகச் செல்கின்றன; ஒவ்வொரு குழுவும் முந்தையதிலிருந்து 5 எழுத்துகள் தள்ளித் தொடங்குகிறது → <mark class=\"key\">QRS</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எதிர் எழுத்துகளின் கூடுதல் 27: A–Z, B–Y, C–X, M–N.</li><li>எழுத்து இடங்கள்: A1 E5 J10 O15 T20 Z26 — 'EJOTY' (5, 10, 15, 20, 25) என நினைவில் கொள்க.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -203,7 +333,17 @@
       "27"
      ],
      "answer": 0,
-     "explanation": "Total = 7 + 20 − 1 = <mark class=\"key\">26</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Total = position from top + position from bottom − 1.</li><li>Letter positions from the right = 27 − position from the left.</li></ul></div>"
+     "explanation": "Total = 7 + 20 − 1 = <mark class=\"key\">26</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Total = position from top + position from bottom − 1.</li><li>Letter positions from the right = 27 − position from the left.</li></ul></div>",
+     "ta": {
+      "text": "மாணவர்களின் ஒரு வரிசையில் கோபால் முன்னிருந்து 7-ஆவதாகவும் பின்னிருந்து 20-ஆவதாகவும் உள்ளார். வரிசையில் எத்தனை மாணவர்கள் உள்ளனர்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மொத்தம் = 7 + 20 − 1 = <mark class=\"key\">26</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மொத்தம் = மேலிருந்து இடம் + கீழிருந்து இடம் − 1.</li><li>வலமிருந்து எழுத்தின் இடம் = 27 − இடமிருந்து இடம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -216,7 +356,17 @@
       "12"
      ],
      "answer": 1,
-     "explanation": "Pattern: add 6 each time → <mark class=\"key\">10</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li></ul></div>"
+     "explanation": "Pattern: add 6 each time → <mark class=\"key\">10</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li></ul></div>",
+     "ta": {
+      "text": "விடுபட்ட உறுப்பைக் காண்க: 4, ?, 16, 22, 28, 34",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: ஒவ்வொரு முறையும் 6 கூட்டுக → <mark class=\"key\">10</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>×, வர்க்கங்கள் (n²), கனங்கள் (n³), n² ± 1, அல்லது மாறி மாறி வரும் இரு தொடர்களைத் தேடுக.</li><li>1–20 வரையிலான வர்க்கங்களும் 1–12 வரையிலான கனங்களும் தொடர் வினாக்களில் நேரத்தை மிச்சப்படுத்தும்.</li></ul></div>"
+     }
     }
    ]
   },
@@ -234,7 +384,17 @@
       "Choudhry Rahmat Ali"
      ],
      "answer": 3,
-     "explanation": "<mark class=\"key\">Choudhry Rahmat Ali</mark>, a Cambridge student, coined it in his pamphlet 'Now or Never' (1933).<div class=\"pts\"><b>📚 Also know</b><ul><li>Letters: P (Punjab), A (Afghania/NWFP), K (Kashmir), S (Sindh), 'stan' (Baluchistan).</li><li>Pakistan Resolution: Lahore, 1940.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Choudhry Rahmat Ali</mark>, a Cambridge student, coined it in his pamphlet 'Now or Never' (1933).<div class=\"pts\"><b>📚 Also know</b><ul><li>Letters: P (Punjab), A (Afghania/NWFP), K (Kashmir), S (Sindh), 'stan' (Baluchistan).</li><li>Pakistan Resolution: Lahore, 1940.</li></ul></div>",
+     "ta": {
+      "text": "'பாகிஸ்தான்' என்ற சொல்லை உருவாக்கியவர்",
+      "options": [
+       "முகமது அலி",
+       "சையது அகமது கான்",
+       "எம்.ஏ. ஜின்னா",
+       "சௌத்ரி ரஹ்மத் அலி"
+      ],
+      "explanation": "கேம்பிரிட்ஜ் மாணவரான <mark class=\"key\">சௌத்ரி ரஹ்மத் அலி</mark> தனது 'இப்போது அல்லது எப்போதும் இல்லை' (Now or Never, 1933) என்ற சிறுபிரசுரத்தில் இதை உருவாக்கினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எழுத்துகள்: P (பஞ்சாப்), A (ஆப்கானியா/வடமேற்கு எல்லை மாகாணம்), K (காஷ்மீர்), S (சிந்து), 'stan' (பலுசிஸ்தான்).</li><li>பாகிஸ்தான் தீர்மானம்: லாகூர், 1940.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -247,7 +407,17 @@
       "Both [A] and [R] are true, but [R] is not the correct explanation of [A]"
      ],
      "answer": 1,
-     "explanation": "The resolution was passed at Gowalia Tank, Bombay on 8 August 1942, hence 'August Kranti'. <mark class=\"key\">Both true, [R] explains [A]</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Gandhi's call: 'Do or Die' · Aruna Asaf Ali hoisted the flag at Gowalia Tank.</li><li>Usha Mehta ran the secret Congress Radio.</li></ul></div>"
+     "explanation": "The resolution was passed at Gowalia Tank, Bombay on 8 August 1942, hence 'August Kranti'. <mark class=\"key\">Both true, [R] explains [A]</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Gandhi's call: 'Do or Die' · Aruna Asaf Ali hoisted the flag at Gowalia Tank.</li><li>Usha Mehta ran the secret Congress Radio.</li></ul></div>",
+     "ta": {
+      "text": "கூற்று [A]: வெள்ளையனே வெளியேறு இயக்கம் ஆகஸ்ட் புரட்சி எனவும் அழைக்கப்படுகிறது.<br>காரணம் [R]: அகில இந்தியக் காங்கிரஸ் குழு 8 ஆகஸ்ட் 1942 அன்று பம்பாயில் வெள்ளையனே வெளியேறு தீர்மானத்தை நிறைவேற்றியது.",
+      "options": [
+       "[A] சரி, ஆனால் [R] தவறு",
+       "[A], [R] இரண்டும் சரி; [R] என்பது [A]-க்குச் சரியான விளக்கம்",
+       "[A] தவறு, [R] சரி",
+       "[A], [R] இரண்டும் சரி; ஆனால் [R] என்பது [A]-க்குச் சரியான விளக்கம் அல்ல"
+      ],
+      "explanation": "தீர்மானம் 8 ஆகஸ்ட் 1942 அன்று பம்பாய் கோவாலியா டேங்கில் நிறைவேற்றப்பட்டது; எனவே 'ஆகஸ்ட் கிராந்தி'. <mark class=\"key\">இரண்டும் சரி; [R], [A]-ஐ விளக்குகிறது</mark>.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>காந்தியின் அழைப்பு: 'செய் அல்லது செத்து மடி' · அருணா ஆசப் அலி கோவாலியா டேங்கில் கொடியேற்றினார்.</li><li>உஷா மேத்தா இரகசியக் காங்கிரஸ் வானொலியை நடத்தினார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -260,7 +430,17 @@
       "(ii) and (iii) only"
      ],
      "answer": 0,
-     "explanation": "Nehru wrote 'An Autobiography' (1936), 'Glimpses of World History' (letters to Indira) and 'The Discovery of India'. <mark class=\"key\">'My India My Nation' (i)</mark> is not his.<div class=\"pts\"><b>📚 Also know</b><ul><li>'The Discovery of India' was written in Ahmednagar Fort jail (1944).</li></ul></div>"
+     "explanation": "Nehru wrote 'An Autobiography' (1936), 'Glimpses of World History' (letters to Indira) and 'The Discovery of India'. <mark class=\"key\">'My India My Nation' (i)</mark> is not his.<div class=\"pts\"><b>📚 Also know</b><ul><li>'The Discovery of India' was written in Ahmednagar Fort jail (1944).</li></ul></div>",
+     "ta": {
+      "text": "பின்வருவனவற்றுள் ஜவஹர்லால் நேருவின் படைப்பு அல்லாதது எது?<br>(i) My India My Nation<br>(ii) An Autobiography (சுயசரிதை)<br>(iii) Glimpses of World History (உலக வரலாற்றின் காட்சிகள்)",
+      "options": [
+       "(i) மட்டும்",
+       "(ii) மட்டும்",
+       "(iii) மட்டும்",
+       "(ii), (iii) மட்டும்"
+      ],
+      "explanation": "நேரு 'சுயசரிதை' (1936), 'உலக வரலாற்றின் காட்சிகள்' (இந்திராவுக்கு எழுதிய கடிதங்கள்), 'இந்தியாவைக் கண்டுணர்தல்' ஆகியவற்றை எழுதினார். <mark class=\"key\">'My India My Nation' (i)</mark> அவருடையதல்ல.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>'இந்தியாவைக் கண்டுணர்தல்' அகமதுநகர் கோட்டைச் சிறையில் (1944) எழுதப்பட்டது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -273,7 +453,17 @@
       "Quit India Movement"
      ],
      "answer": 0,
-     "explanation": "Nana Saheb, adopted son of Peshwa Baji Rao II, led the <mark class=\"key\">Revolt of 1857</mark> at Kanpur; he was angry at the stopping of his pension under the Doctrine of Lapse.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tantia Tope was his general · Delhi — Bahadur Shah Zafar &amp; Bakht Khan · Lucknow — Begum Hazrat Mahal · Jhansi — Rani Lakshmibai.</li></ul></div>"
+     "explanation": "Nana Saheb, adopted son of Peshwa Baji Rao II, led the <mark class=\"key\">Revolt of 1857</mark> at Kanpur; he was angry at the stopping of his pension under the Doctrine of Lapse.<div class=\"pts\"><b>📚 Also know</b><ul><li>Tantia Tope was his general · Delhi — Bahadur Shah Zafar &amp; Bakht Khan · Lucknow — Begum Hazrat Mahal · Jhansi — Rani Lakshmibai.</li></ul></div>",
+     "ta": {
+      "text": "நானா சாகிப் என அறியப்படும் கோவிந்த் தோண்டு பந்த் எதன் முன்னணித் தலைவர்?",
+      "options": [
+       "1857 பெருங்கிளர்ச்சி",
+       "ரௌலட் சட்ட எதிர்ப்பு",
+       "சௌரி சௌரா நிகழ்வு",
+       "வெள்ளையனே வெளியேறு இயக்கம்"
+      ],
+      "explanation": "பேஷ்வா இரண்டாம் பாஜிராவின் வளர்ப்பு மகனான நானா சாகிப் கான்பூரில் <mark class=\"key\">1857 பெருங்கிளர்ச்சிக்குத்</mark> தலைமை தாங்கினார்; வாரிசு இழப்புக் கொள்கையின் கீழ் அவரது ஓய்வூதியம் நிறுத்தப்பட்டதால் கோபமடைந்திருந்தார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தாந்தியா தோபே அவரது தளபதி · டெல்லி — பகதூர் ஷா ஜாபர், பக்த் கான் · லக்னோ — பேகம் ஹஸரத் மஹால் · ஜான்சி — ராணி லட்சுமிபாய்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -286,7 +476,17 @@
       "1-(b), 2-(c), 3-(d), 4-(a)"
      ],
      "answer": 0,
-     "explanation": "Ajit Singh — Bharat Mata (Punjab) · Siraj-ud-din Ahmad — Zamindar (Lahore) · Brahmabandhab — Sandhya (Bengali) · Aurobindo — Bande Mataram.<br>Answer: <mark class=\"key\">1-(d), 2-(a), 3-(b), 4-(c)</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Ajit Singh was Bhagat Singh's uncle; he led the 'Pagri Sambhal Jatta' movement (1907).</li></ul></div>"
+     "explanation": "Ajit Singh — Bharat Mata (Punjab) · Siraj-ud-din Ahmad — Zamindar (Lahore) · Brahmabandhab — Sandhya (Bengali) · Aurobindo — Bande Mataram.<br>Answer: <mark class=\"key\">1-(d), 2-(a), 3-(b), 4-(c)</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Ajit Singh was Bhagat Singh's uncle; he led the 'Pagri Sambhal Jatta' movement (1907).</li></ul></div>",
+     "ta": {
+      "text": "ஆசிரியர்களை அவர்களது இதழ்களுடன் பொருத்துக:<br>1. அஜித் சிங் 2. சிராஜுதீன் அகமது 3. பிரம்மபந்தப் உபாத்யாய் 4. அரவிந்த கோஷ்<br>(a) ஜமீன்தார் (b) சந்தியா (c) வந்தே மாதரம் (d) பாரத மாதா",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அஜித் சிங் — பாரத மாதா (பஞ்சாப்) · சிராஜுதீன் அகமது — ஜமீன்தார் (லாகூர்) · பிரம்மபந்தப் — சந்தியா (வங்காளம்) · அரவிந்தர் — வந்தே மாதரம்.<br>விடை: <mark class=\"key\">1-(d), 2-(a), 3-(b), 4-(c)</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அஜித் சிங் பகத் சிங்கின் சித்தப்பா; 'பக்ரி சம்பால் ஜட்டா' இயக்கத்தை (1907) நடத்தினார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -299,7 +499,17 @@
       "1666"
      ],
      "answer": 0,
-     "explanation": "In the war of succession among Shah Jahan's sons, Aurangzeb defeated Jaswant Singh (on Dara's side) at Dharmat in <mark class=\"key\">1658</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Then came Samugarh (1658, Dara defeated) and Deorai (1659).</li><li>Aurangzeb crowned himself in 1658 as 'Alamgir'.</li></ul></div>"
+     "explanation": "In the war of succession among Shah Jahan's sons, Aurangzeb defeated Jaswant Singh (on Dara's side) at Dharmat in <mark class=\"key\">1658</mark>.<div class=\"pts\"><b>📚 Also know</b><ul><li>Then came Samugarh (1658, Dara defeated) and Deorai (1659).</li><li>Aurangzeb crowned himself in 1658 as 'Alamgir'.</li></ul></div>",
+     "ta": {
+      "text": "ராஜா ஜஸ்வந்த் சிங்குக்கும் ஔரங்கசீப்புக்கும் இடையே தர்மத் போர் நடைபெற்ற ஆண்டு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஷாஜகானின் மகன்களுக்கு இடையேயான வாரிசுரிமைப் போரில், ஔரங்கசீப் <mark class=\"key\">1658</mark>-இல் தர்மத்தில் (தாராவின் தரப்பிலிருந்த) ஜஸ்வந்த் சிங்கைத் தோற்கடித்தார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பின்னர் சாமுகர் (1658, தாரா தோல்வி), தேவ்ராய் (1659) போர்கள் நடந்தன.</li><li>ஔரங்கசீப் 1658-இல் 'ஆலம்கீர்' எனத் தன்னை முடிசூட்டிக்கொண்டார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -312,7 +522,17 @@
       "Sayyid dynasty"
      ],
      "answer": 1,
-     "explanation": "The Deccan Sultanates crushed the <mark class=\"key\">Vijayanagar Empire</mark> at Talikota (Rakshasi–Tangadi); Hampi was destroyed. Ruler: Sadashiva Raya, regent Aliya Rama Raya (killed).<div class=\"pts\"><b>📚 Also know</b><ul><li>The Aravidu dynasty continued from Penukonda and Chandragiri.</li><li>Hampi is a UNESCO World Heritage Site.</li></ul></div>"
+     "explanation": "The Deccan Sultanates crushed the <mark class=\"key\">Vijayanagar Empire</mark> at Talikota (Rakshasi–Tangadi); Hampi was destroyed. Ruler: Sadashiva Raya, regent Aliya Rama Raya (killed).<div class=\"pts\"><b>📚 Also know</b><ul><li>The Aravidu dynasty continued from Penukonda and Chandragiri.</li><li>Hampi is a UNESCO World Heritage Site.</li></ul></div>",
+     "ta": {
+      "text": "தலைக்கோட்டைப் போருக்குப் (1565) பின் உண்மையில் முடிவுக்கு வந்த ஆட்சி எது?",
+      "options": [
+       "லோடி வம்சம்",
+       "விஜயநகரப் பேரரசு",
+       "பாண்டியப் பேரரசு",
+       "சையது வம்சம்"
+      ],
+      "explanation": "தக்காண சுல்தானியங்கள் தலைக்கோட்டையில் (ராக்‌ஷசி–தங்கடி) <mark class=\"key\">விஜயநகரப் பேரரசை</mark> நசுக்கின; ஹம்பி அழிக்கப்பட்டது. ஆட்சியாளர்: சதாசிவ ராயர், பகராளர் அளிய ராம ராயர் (கொல்லப்பட்டார்).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அரவீடு வம்சம் பெனுகொண்டா, சந்திரகிரியிலிருந்து தொடர்ந்தது.</li><li>ஹம்பி யுனெஸ்கோ உலகப் பாரம்பரியச் சின்னம்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -325,7 +545,17 @@
       "Brahmagupta"
      ],
      "answer": 0,
-     "explanation": "<mark class=\"key\">Aryabhata</mark> (Aryabhatiya, 499 CE) explained eclipses scientifically and said the Earth rotates on its axis.<div class=\"pts\"><b>📚 Also know</b><ul><li>Varahamihira — 'Brihat Samhita', 'Pancha Siddhantika' · Panini — 'Ashtadhyayi' (Sanskrit grammar).</li><li>India's first satellite was named Aryabhata (1975).</li></ul></div>"
+     "explanation": "<mark class=\"key\">Aryabhata</mark> (Aryabhatiya, 499 CE) explained eclipses scientifically and said the Earth rotates on its axis.<div class=\"pts\"><b>📚 Also know</b><ul><li>Varahamihira — 'Brihat Samhita', 'Pancha Siddhantika' · Panini — 'Ashtadhyayi' (Sanskrit grammar).</li><li>India's first satellite was named Aryabhata (1975).</li></ul></div>",
+     "ta": {
+      "text": "பூமியின் நிழல் நிலவின் மீது விழுவதால் சந்திர கிரகணம் ஏற்படுகிறது எனக் கூறியவர் யார்?",
+      "options": [
+       "ஆரியபட்டர்",
+       "வராகமிகிரர்",
+       "பாணினி",
+       "பிரம்மகுப்தர்"
+      ],
+      "explanation": "<mark class=\"key\">ஆரியபட்டர்</mark> (ஆரியபட்டீயம், கி.பி. 499) கிரகணங்களை அறிவியல்பூர்வமாக விளக்கினார்; பூமி தன் அச்சில் சுழல்கிறது என்றும் கூறினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>வராகமிகிரர் — 'பிருகத் சம்ஹிதை', 'பஞ்ச சித்தாந்திகா' · பாணினி — 'அஷ்டாத்யாயி' (சமஸ்கிருத இலக்கணம்).</li><li>இந்தியாவின் முதல் செயற்கைக்கோளுக்கு ஆரியபட்டா எனப் பெயரிடப்பட்டது (1975).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -338,7 +568,17 @@
       "(1) and (3) only"
      ],
      "answer": 2,
-     "explanation": "Gandhi returned on 9 January 1915 (now Pravasi Bharatiya Divas). <mark class=\"key\">(2) and (3)</mark> are true; Bose called him Father of the Nation in a radio address from Singapore (1944).<div class=\"pts\"><b>📚 Also know</b><ul><li>Gandhi's political guru: Gopal Krishna Gokhale.</li></ul></div>"
+     "explanation": "Gandhi returned on 9 January 1915 (now Pravasi Bharatiya Divas). <mark class=\"key\">(2) and (3)</mark> are true; Bose called him Father of the Nation in a radio address from Singapore (1944).<div class=\"pts\"><b>📚 Also know</b><ul><li>Gandhi's political guru: Gopal Krishna Gokhale.</li></ul></div>",
+     "ta": {
+      "text": "மகாத்மா காந்தி பற்றிய கூற்றுகளில் சரியானவை எவை?<br>(1) அவர் 1920-இல் தென்னாப்பிரிக்காவிலிருந்து இந்தியா திரும்பினார்.<br>(2) இரவீந்திரநாத் தாகூர் அவரை முதலில் 'மகாத்மா' என அழைத்தார்.<br>(3) சுபாஷ் சந்திர போஸ் அவரை முதலில் 'தேசத்தந்தை' என அழைத்தார்.",
+      "options": [
+       "(1) மட்டும்",
+       "(1), (2) மட்டும்",
+       "(2), (3) மட்டும்",
+       "(1), (3) மட்டும்"
+      ],
+      "explanation": "காந்தி 9 ஜனவரி 1915 அன்று திரும்பினார் (தற்போது பிரவாசி பாரதிய திவஸ்). <mark class=\"key\">(2), (3)</mark> சரி; சிங்கப்பூரிலிருந்து ஆற்றிய வானொலி உரையில் (1944) போஸ் அவரைத் தேசத்தந்தை என்றார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>காந்தியின் அரசியல் குரு: கோபால கிருஷ்ண கோகலே.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -351,7 +591,17 @@
       "(a)3 (b)1 (c)4 (d)2"
      ],
      "answer": 1,
-     "explanation": "Strabo — geographer of the Roman period · Abbé J.A. Dubois — French missionary ('Hindu Manners, Customs and Ceremonies') · Megasthenes — Greek, wrote Indica · Fa-Hien — Chinese pilgrim (Chandragupta II).<br>Answer: <mark class=\"key\">(a)2 (b)4 (c)1 (d)3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Hiuen Tsang visited during Harsha's reign.</li></ul></div>"
+     "explanation": "Strabo — geographer of the Roman period · Abbé J.A. Dubois — French missionary ('Hindu Manners, Customs and Ceremonies') · Megasthenes — Greek, wrote Indica · Fa-Hien — Chinese pilgrim (Chandragupta II).<br>Answer: <mark class=\"key\">(a)2 (b)4 (c)1 (d)3</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Hiuen Tsang visited during Harsha's reign.</li></ul></div>",
+     "ta": {
+      "text": "நபர்களை அவர்களைப் பற்றிய விவரத்துடன் பொருத்துக:<br>(a) ஸ்ட்ராபோ (b) ஜே.ஏ. துபே (c) மெகஸ்தனிஸ் (d) பாஹியான்<br>1. கிரேக்க வரலாற்றாசிரியர் (தூதர்) 2. ரோமானியக் காலப் புவியியலாளர் 3. சீனப் பயணி 4. பிரெஞ்சு சமயப் பரப்பாளர்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஸ்ட்ராபோ — ரோமானியக் காலப் புவியியலாளர் · அபே ஜே.ஏ. துபே — பிரெஞ்சு சமயப் பரப்பாளர் ('இந்துப் பழக்கவழக்கங்களும் சடங்குகளும்') · மெகஸ்தனிஸ் — கிரேக்கர், 'இண்டிகா' எழுதியவர் · பாஹியான் — சீனப் பயணி (இரண்டாம் சந்திரகுப்தர் காலம்).<br>விடை: <mark class=\"key\">(a)2 (b)4 (c)1 (d)3</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>யுவான் சுவாங் ஹர்ஷரின் ஆட்சிக் காலத்தில் வருகை தந்தார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -364,7 +614,17 @@
       "Maulana Abul Kalam Azad"
      ],
      "answer": 3,
-     "explanation": "National Education Day (11 November) marks the birthday of <mark class=\"key\">Maulana Abul Kalam Azad</mark>, India's first Education Minister.<div class=\"pts\"><b>📚 Also know</b><ul><li>He started the IITs, UGC (1953) and Sahitya, Lalit Kala and Sangeet Natak Akademis.</li><li>Teachers' Day (5 September) — S. Radhakrishnan · Kamaraj's birthday (15 July) is Education Development Day in Tamil Nadu.</li></ul></div>"
+     "explanation": "National Education Day (11 November) marks the birthday of <mark class=\"key\">Maulana Abul Kalam Azad</mark>, India's first Education Minister.<div class=\"pts\"><b>📚 Also know</b><ul><li>He started the IITs, UGC (1953) and Sahitya, Lalit Kala and Sangeet Natak Akademis.</li><li>Teachers' Day (5 September) — S. Radhakrishnan · Kamaraj's birthday (15 July) is Education Development Day in Tamil Nadu.</li></ul></div>",
+     "ta": {
+      "text": "தேசியக் கல்வி தினம் யாருடைய பிறந்தநாளை நினைவுகூர்கிறது?",
+      "options": [
+       "கே. காமராசர்",
+       "ராஜேந்திர பிரசாத்",
+       "வல்லபாய் படேல்",
+       "மௌலானா அபுல் கலாம் ஆசாத்"
+      ],
+      "explanation": "தேசியக் கல்வி தினம் (நவம்பர் 11) இந்தியாவின் முதல் கல்வி அமைச்சரான <mark class=\"key\">மௌலானா அபுல் கலாம் ஆசாத்தின்</mark> பிறந்தநாள்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவர் IIT-கள், UGC (1953), சாகித்ய, லலித கலா, சங்கீத நாடக அகாதெமிகளைத் தொடங்கினார்.</li><li>ஆசிரியர் தினம் (செப்டம்பர் 5) — எஸ். ராதாகிருஷ்ணன் · காமராசரின் பிறந்தநாள் (ஜூலை 15) தமிழ்நாட்டில் கல்வி வளர்ச்சி நாள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -377,7 +637,17 @@
       "March 1888"
      ],
      "answer": 0,
-     "explanation": "After the Theosophical Society convention at Adyar in <mark class=\"key\">December 1884</mark>, leaders discussed forming a national organisation — the INC was born a year later (December 1885).<div class=\"pts\"><b>📚 Also know</b><ul><li>The Theosophical Society headquarters moved to Adyar, Chennai, in 1882.</li><li>Annie Besant started the Home Rule League from Adyar (1916).</li></ul></div>"
+     "explanation": "After the Theosophical Society convention at Adyar in <mark class=\"key\">December 1884</mark>, leaders discussed forming a national organisation — the INC was born a year later (December 1885).<div class=\"pts\"><b>📚 Also know</b><ul><li>The Theosophical Society headquarters moved to Adyar, Chennai, in 1882.</li><li>Annie Besant started the Home Rule League from Adyar (1916).</li></ul></div>",
+     "ta": {
+      "text": "அகில இந்திய அமைப்பு குறித்து விவாதிக்கப்பட்ட, சென்னை (அடையாறு) பிரம்மஞான சபைக் கூட்டத்தில் ஏ.ஓ. ஹியூம் பங்கேற்ற நாள்",
+      "options": [
+       "டிசம்பர் 1884",
+       "அக்டோபர் 1885",
+       "நவம்பர் 1887",
+       "மார்ச் 1888"
+      ],
+      "explanation": "<mark class=\"key\">டிசம்பர் 1884</mark>-இல் அடையாறில் நடந்த பிரம்மஞான சபை மாநாட்டுக்குப் பின், தலைவர்கள் ஒரு தேசிய அமைப்பை உருவாக்குவது பற்றி விவாதித்தனர் — ஓராண்டு கழித்து (டிசம்பர் 1885) இந்திய தேசிய காங்கிரஸ் பிறந்தது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பிரம்மஞான சபையின் தலைமையகம் 1882-இல் சென்னை அடையாறுக்கு மாற்றப்பட்டது.</li><li>அன்னி பெசன்ட் அடையாறிலிருந்து தன்னாட்சி இயக்கத்தைத் (1916) தொடங்கினார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -390,7 +660,17 @@
       "Bhagat Singh"
      ],
      "answer": 3,
-     "explanation": "<mark class=\"key\">Bhagat Singh</mark> wrote this essay in Lahore jail in 1930.<div class=\"pts\"><b>📚 Also know</b><ul><li>Periyar translated it into Tamil (published by P. Jeevanandham, 1934).</li><li>Bhagat Singh's slogan: 'Inquilab Zindabad'.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Bhagat Singh</mark> wrote this essay in Lahore jail in 1930.<div class=\"pts\"><b>📚 Also know</b><ul><li>Periyar translated it into Tamil (published by P. Jeevanandham, 1934).</li><li>Bhagat Singh's slogan: 'Inquilab Zindabad'.</li></ul></div>",
+     "ta": {
+      "text": "'நான் ஏன் நாத்திகன் ஆனேன்' என்ற நூலை எழுதியவர்",
+      "options": [
+       "அரவிந்தர்",
+       "வி.டி. சாவர்க்கர்",
+       "கிஷன் சிங்",
+       "பகத் சிங்"
+      ],
+      "explanation": "<mark class=\"key\">பகத் சிங்</mark> 1930-இல் லாகூர் சிறையில் இக்கட்டுரையை எழுதினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பெரியார் அதைத் தமிழில் மொழிபெயர்த்தார் (ப. ஜீவானந்தம் வெளியிட்டார், 1934).</li><li>பகத் சிங்கின் முழக்கம்: 'இன்குலாப் ஜிந்தாபாத்'.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -403,7 +683,17 @@
       "Calcutta riots"
      ],
      "answer": 2,
-     "explanation": "Tagore gave up his knighthood in protest against the <mark class=\"key\">Jallianwala Bagh massacre</mark> (1919).<div class=\"pts\"><b>📚 Also know</b><ul><li>Tagore won the Nobel Prize for Literature (1913) for 'Gitanjali' and wrote the national anthems of India and Bangladesh.</li><li>He founded Santiniketan / Visva-Bharati.</li></ul></div>"
+     "explanation": "Tagore gave up his knighthood in protest against the <mark class=\"key\">Jallianwala Bagh massacre</mark> (1919).<div class=\"pts\"><b>📚 Also know</b><ul><li>Tagore won the Nobel Prize for Literature (1913) for 'Gitanjali' and wrote the national anthems of India and Bangladesh.</li><li>He founded Santiniketan / Visva-Bharati.</li></ul></div>",
+     "ta": {
+      "text": "இரவீந்திரநாத் தாகூர் தமது 'சர்' (Knighthood) பட்டத்தைத் துறந்தது எதற்குப் பின் உடனடியாக?",
+      "options": [
+       "சௌரி சௌரா நிகழ்வு",
+       "மாப்ளா கிளர்ச்சி",
+       "ஜாலியன்வாலா பாக் படுகொலை",
+       "கல்கத்தா கலவரம்"
+      ],
+      "explanation": "<mark class=\"key\">ஜாலியன்வாலா பாக் படுகொலையை</mark> (1919) எதிர்த்துத் தாகூர் தமது 'சர்' பட்டத்தைத் துறந்தார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தாகூர் 'கீதாஞ்சலி'க்காக இலக்கிய நோபல் பரிசு (1913) பெற்றார்; இந்தியா, வங்கதேசத்தின் தேசிய கீதங்களை எழுதினார்.</li><li>அவர் சாந்திநிகேதன் / விஸ்வபாரதியை நிறுவினார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -416,7 +706,17 @@
       "Sir John Marshall"
      ],
      "answer": 1,
-     "explanation": "<mark class=\"key\">Charles Masson</mark> first described the ruins of Harappa in 1826.<div class=\"pts\"><b>📚 Also know</b><ul><li>Alexander Cunningham (first Director-General of ASI) visited later; Daya Ram Sahni excavated it in 1921 under Sir John Marshall.</li><li>Indus civilisation is also called the Harappan civilisation after its first excavated site.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Charles Masson</mark> first described the ruins of Harappa in 1826.<div class=\"pts\"><b>📚 Also know</b><ul><li>Alexander Cunningham (first Director-General of ASI) visited later; Daya Ram Sahni excavated it in 1921 under Sir John Marshall.</li><li>Indus civilisation is also called the Harappan civilisation after its first excavated site.</li></ul></div>",
+     "ta": {
+      "text": "ஹரப்பாவுக்கு 1826-இல் முதலில் வருகை தந்தவர்",
+      "options": [
+       "அம்ரி",
+       "சார்லஸ் மேசன்",
+       "அலெக்சாண்டர் பர்ன்ஸ்",
+       "சர் ஜான் மார்ஷல்"
+      ],
+      "explanation": "<mark class=\"key\">சார்லஸ் மேசன்</mark> 1826-இல் ஹரப்பாவின் இடிபாடுகளை முதலில் விவரித்தார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அலெக்சாண்டர் கன்னிங்ஹாம் (இந்தியத் தொல்லியல் துறையின் முதல் தலைமை இயக்குநர்) பின்னர் வருகை தந்தார்; சர் ஜான் மார்ஷலின் கீழ் 1921-இல் தயாராம் சாஹ்னி அதை அகழ்வாய்வு செய்தார்.</li><li>முதலில் அகழ்வாய்வு செய்யப்பட்ட இடத்தின் பெயரால் சிந்துவெளி நாகரிகம் ஹரப்பா நாகரிகம் எனவும் அழைக்கப்படுகிறது.</li></ul></div>"
+     }
     }
    ]
   }

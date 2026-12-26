@@ -29,7 +29,17 @@
       "18 days"
      ],
      "answer": 2,
-     "explanation": "Together = ab/(a + b) = 18 × 36/54 = <mark class=\"key\">12 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A and B together: ab/(a + b) days.</li><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (men × days × hours ÷ work).</li></ul></div>"
+     "explanation": "Together = ab/(a + b) = 18 × 36/54 = <mark class=\"key\">12 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A and B together: ab/(a + b) days.</li><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (men × days × hours ÷ work).</li></ul></div>",
+     "ta": {
+      "text": "A ஒரு வேலையை 18 நாட்களிலும் B 36 நாட்களிலும் முடிப்பர். இருவரும் சேர்ந்து வேலை செய்தால் எவ்வளவு காலம் ஆகும்?",
+      "options": [
+       "14 நாட்கள்",
+       "27 நாட்கள்",
+       "12 நாட்கள்",
+       "18 நாட்கள்"
+      ],
+      "explanation": "சேர்ந்து = ab/(a + b) = 18 × 36/54 = <mark class=\"key\">12 நாட்கள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>A, B இருவரும் சேர்ந்து: ab/(a + b) நாட்கள்.</li><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (ஆட்கள் × நாட்கள் × மணிகள் ÷ வேலை).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -42,7 +52,17 @@
       "3 3/7 hours"
      ],
      "answer": 2,
-     "explanation": "Net per hour = 1/6 + 1/8 − 1/12 = 5/24 → time = <mark class=\"key\">4 4/5 hours</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A and B together: ab/(a + b) days.</li><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (men × days × hours ÷ work).</li></ul></div>"
+     "explanation": "Net per hour = 1/6 + 1/8 − 1/12 = 5/24 → time = <mark class=\"key\">4 4/5 hours</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A and B together: ab/(a + b) days.</li><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (men × days × hours ÷ work).</li></ul></div>",
+     "ta": {
+      "text": "A, B குழாய்கள் ஒரு தொட்டியை முறையே 6, 8 மணி நேரத்தில் நிரப்பும்; C குழாய் அதை 12 மணி நேரத்தில் காலி செய்யும். மூன்றும் ஒரே நேரத்தில் திறக்கப்பட்டால், தொட்டி எத்தனை மணி நேரத்தில் நிரம்பும்?",
+      "options": [
+       "9 3/5 மணி நேரம்",
+       "6 4/5 மணி நேரம்",
+       "4 4/5 மணி நேரம்",
+       "3 3/7 மணி நேரம்"
+      ],
+      "explanation": "ஒரு மணி நேர நிகர நிரப்பல் = 1/6 + 1/8 − 1/12 = 5/24 → நேரம் = <mark class=\"key\">4 4/5 மணி நேரம்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>A, B இருவரும் சேர்ந்து: ab/(a + b) நாட்கள்.</li><li>M₁D₁H₁/W₁ = M₂D₂H₂/W₂ (ஆட்கள் × நாட்கள் × மணிகள் ÷ வேலை).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -55,7 +75,17 @@
       "₹6,000"
      ],
      "answer": 2,
-     "explanation": "Amount = 15,000 × (120/100)<sup>2</sup> = ₹21,600 → CI = ₹21,600 − ₹15,000 = <mark class=\"key\">₹6,600</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For 2 years: CI − SI = P(R/100)² · for 3 years: P(R/100)²(3 + R/100).</li><li>10% for 2 years → 21% total · 10% for 3 years → 33.1% total.</li></ul></div>"
+     "explanation": "Amount = 15,000 × (120/100)<sup>2</sup> = ₹21,600 → CI = ₹21,600 − ₹15,000 = <mark class=\"key\">₹6,600</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>For 2 years: CI − SI = P(R/100)² · for 3 years: P(R/100)²(3 + R/100).</li><li>10% for 2 years → 21% total · 10% for 3 years → 33.1% total.</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு ஒருமுறை கூட்டப்படும் 20% வீதத்தில் ₹15,000-க்கு 2 ஆண்டுகளுக்கான கூட்டுவட்டியைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "தொகை = 15,000 × (120/100)<sup>2</sup> = ₹21,600 → கூட்டுவட்டி = ₹21,600 − ₹15,000 = <mark class=\"key\">₹6,600</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>2 ஆண்டுகளுக்கு: கூட்டுவட்டி − தனிவட்டி = P(R/100)² · 3 ஆண்டுகளுக்கு: P(R/100)²(3 + R/100).</li><li>10% 2 ஆண்டுகளுக்கு → மொத்தம் 21% · 10% 3 ஆண்டுகளுக்கு → மொத்தம் 33.1%.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -68,7 +98,17 @@
       "36,000"
      ],
      "answer": 3,
-     "explanation": "Wall = 72 m³ = 7,20,00,000 cm³; one brick = 2000 cm³ → <mark class=\"key\">36,000 bricks</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Sphere: V = ⁴⁄₃πr³, SA = 4πr² · hemisphere TSA = 3πr².</li><li>Cube: V = a³, TSA = 6a² · cuboid: V = lbh, TSA = 2(lb + bh + hl).</li></ul></div>"
+     "explanation": "Wall = 72 m³ = 7,20,00,000 cm³; one brick = 2000 cm³ → <mark class=\"key\">36,000 bricks</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Sphere: V = ⁴⁄₃πr³, SA = 4πr² · hemisphere TSA = 3πr².</li><li>Cube: V = a³, TSA = 6a² · cuboid: V = lbh, TSA = 2(lb + bh + hl).</li></ul></div>",
+     "ta": {
+      "text": "6 மீ. × 4 மீ. × 3 மீ. அளவுள்ள சுவர் கட்ட 20 செ.மீ. × 10 செ.மீ. × 10 செ.மீ. அளவுள்ள எத்தனை செங்கற்கள் தேவை (சாந்தைப் புறக்கணிக்க)?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "சுவர் = 72 m³ = 7,20,00,000 cm³; ஒரு செங்கல் = 2000 cm³ → <mark class=\"key\">36,000 செங்கற்கள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>கோளம்: V = ⁴⁄₃πr³, புறப்பரப்பு = 4πr² · அரைக்கோள மொ.பு.ப. = 3πr².</li><li>கனசதுரம்: V = a³, மொ.பு.ப. = 6a² · கனச்செவ்வகம்: V = lbh, மொ.பு.ப. = 2(lb + bh + hl).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -81,7 +121,17 @@
       "5% loss"
      ],
      "answer": 0,
-     "explanation": "Same SP, same % gain and loss → always a loss of (r/10)²% = (5/10)² = <mark class=\"key\">¼% loss</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li></ul></div>"
+     "explanation": "Same SP, same % gain and loss → always a loss of (r/10)²% = (5/10)² = <mark class=\"key\">¼% loss</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>x% of y = y% of x (e.g. 8% of 50 = 50% of 8 = 4).</li><li>Gain% and loss% are always on the cost price; discount is always on the marked price.</li></ul></div>",
+     "ta": {
+      "text": "இரு மிதிவண்டிகள் ஒரே விலைக்கு விற்கப்படுகின்றன; ஒன்று 5% இலாபத்திலும் மற்றொன்று 5% நட்டத்திலும். மொத்த விளைவு",
+      "options": [
+       "¼% நட்டம்",
+       "இலாபமும் இல்லை, நட்டமும் இல்லை",
+       "¼% இலாபம்",
+       "5% நட்டம்"
+      ],
+      "explanation": "ஒரே விற்பனை விலை, ஒரே சதவீத இலாபம், நட்டம் → எப்போதும் (r/10)²% நட்டம் = (5/10)² = <mark class=\"key\">¼% நட்டம்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>y-இன் x% = x-இன் y% (எ.கா. 50-இன் 8% = 8-இன் 50% = 4).</li><li>இலாப%, நட்ட% எப்போதும் அடக்கவிலையின் மீது; தள்ளுபடி எப்போதும் குறித்த விலையின் மீது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -94,7 +144,17 @@
       "54"
      ],
      "answer": 0,
-     "explanation": "New total 9 × 47 = 423, old total 8 × 45 = 360 → new number = <mark class=\"key\">63</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Average of first n natural numbers = (n + 1)/2.</li><li>Average = sum ÷ number of items.</li></ul></div>"
+     "explanation": "New total 9 × 47 = 423, old total 8 × 45 = 360 → new number = <mark class=\"key\">63</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Average of first n natural numbers = (n + 1)/2.</li><li>Average = sum ÷ number of items.</li></ul></div>",
+     "ta": {
+      "text": "8 எண்களின் சராசரி 45. மேலும் ஓர் எண் சேர்க்கப்படும்போது சராசரி 47 ஆகிறது. புதிய எண் எது?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "புதிய மொத்தம் 9 × 47 = 423, பழைய மொத்தம் 8 × 45 = 360 → புதிய எண் = <mark class=\"key\">63</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதல் n இயல் எண்களின் சராசரி = (n + 1)/2.</li><li>சராசரி = கூடுதல் ÷ உறுப்புகளின் எண்ணிக்கை.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -107,7 +167,17 @@
       "20 days"
      ],
      "answer": 0,
-     "explanation": "In 5 days they finish 5(1/18 + 1/36) = 5/12. Left = 7/12 → B needs 7/12 × 36 = <mark class=\"key\">21 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>If A takes a days, A does 1/a of the work in one day.</li><li>Wages are shared in the ratio of work done (efficiency × days).</li></ul></div>"
+     "explanation": "In 5 days they finish 5(1/18 + 1/36) = 5/12. Left = 7/12 → B needs 7/12 × 36 = <mark class=\"key\">21 days</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>If A takes a days, A does 1/a of the work in one day.</li><li>Wages are shared in the ratio of work done (efficiency × days).</li></ul></div>",
+     "ta": {
+      "text": "A, B ஒரு வேலையை முறையே 18, 36 நாட்களில் செய்வர். இருவரும் 5 நாட்கள் சேர்ந்து வேலை செய்த பின் A விலகுகிறார். மீதி வேலையை B இன்னும் எத்தனை நாட்களில் முடிப்பார்?",
+      "options": [
+       "21 நாட்கள்",
+       "23 நாட்கள்",
+       "26 நாட்கள்",
+       "20 நாட்கள்"
+      ],
+      "explanation": "5 நாட்களில் முடித்தது 5(1/18 + 1/36) = 5/12. மீதி = 7/12 → B-க்கு 7/12 × 36 = <mark class=\"key\">21 நாட்கள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>A ஒரு வேலையை a நாட்களில் முடித்தால், ஒரு நாளில் வேலையின் 1/a பங்கைச் செய்வார்.</li><li>கூலி செய்த வேலையின் விகிதத்தில் (திறன் × நாட்கள்) பகிரப்படும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -120,7 +190,17 @@
       "173"
      ],
      "answer": 0,
-     "explanation": "LCM(12, 18, 30) = 180 → required = 180 + 7 = <mark class=\"key\">187</mark><br><span class=\"tip\">💡 Tip: Same remainder in each case → LCM + remainder.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li><li>HCF always divides the LCM; two consecutive numbers always have HCF 1.</li></ul></div>"
+     "explanation": "LCM(12, 18, 30) = 180 → required = 180 + 7 = <mark class=\"key\">187</mark><br><span class=\"tip\">💡 Tip: Same remainder in each case → LCM + remainder.</span><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li><li>HCF always divides the LCM; two consecutive numbers always have HCF 1.</li></ul></div>",
+     "ta": {
+      "text": "12, 18, 30 ஆகியவற்றால் வகுக்கும்போது ஒவ்வொரு முறையும் மீதி 7 தரும் மிகச்சிறிய எண்ணைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மீ.சி.ம.(12, 18, 30) = 180 → தேவையான எண் = 180 + 7 = <mark class=\"key\">187</mark><br><span class=\"tip\">💡 குறிப்பு: ஒவ்வொரு முறையும் ஒரே மீதி → மீ.சி.ம. + மீதி.</span><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பின்னங்களின் மீ.பொ.கா. = தொகுதிகளின் மீ.பொ.கா. ÷ பகுதிகளின் மீ.சி.ம.; பின்னங்களின் மீ.சி.ம. = தொகுதிகளின் மீ.சி.ம. ÷ பகுதிகளின் மீ.பொ.கா.</li><li>மீ.பொ.கா. எப்போதும் மீ.சி.ம.-ஐ வகுக்கும்; அடுத்தடுத்த இரு எண்களின் மீ.பொ.கா. எப்போதும் 1.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -133,7 +213,17 @@
       "8 years"
      ],
      "answer": 2,
-     "explanation": "SI = ₹1,800 → T = 100 × SI/(PR) = 100 × 1,800/(2,500 × 12) = <mark class=\"key\">6 years</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li><li>For SI the interest is the same every year; for CI it grows every year.</li></ul></div>"
+     "explanation": "SI = ₹1,800 → T = 100 × SI/(PR) = 100 × 1,800/(2,500 × 12) = <mark class=\"key\">6 years</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>A sum becomes n times in T years at SI → R = 100(n − 1)/T.</li><li>For SI the interest is the same every year; for CI it grows every year.</li></ul></div>",
+     "ta": {
+      "text": "ஆண்டுக்கு 12% தனிவட்டியில் ₹2,500 எத்தனை ஆண்டுகளில் ₹4,300 ஆகும்?",
+      "options": [
+       "7 ஆண்டுகள்",
+       "12 ஆண்டுகள்",
+       "6 ஆண்டுகள்",
+       "8 ஆண்டுகள்"
+      ],
+      "explanation": "தனிவட்டி = ₹1,800 → T = 100 × தனிவட்டி/(PR) = 100 × 1,800/(2,500 × 12) = <mark class=\"key\">6 ஆண்டுகள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தனிவட்டியில் T ஆண்டுகளில் ஒரு தொகை n மடங்கானால் → R = 100(n − 1)/T.</li><li>தனிவட்டியில் ஒவ்வோர் ஆண்டும் வட்டி ஒன்றே; கூட்டுவட்டியில் அது ஒவ்வோர் ஆண்டும் கூடும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -146,7 +236,17 @@
       "144 seconds"
      ],
      "answer": 1,
-     "explanation": "LCM(8, 12, 18) = <mark class=\"key\">72 seconds</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF always divides the LCM; two consecutive numbers always have HCF 1.</li><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li></ul></div>"
+     "explanation": "LCM(8, 12, 18) = <mark class=\"key\">72 seconds</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>HCF always divides the LCM; two consecutive numbers always have HCF 1.</li><li>HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.</li></ul></div>",
+     "ta": {
+      "text": "மூன்று மணிகள் முறையே 8, 12, 18 வினாடி இடைவெளிகளில் ஒலிக்கின்றன. இப்போது அவை ஒன்றாக ஒலித்தால், மீண்டும் எத்தனை வினாடிகளுக்குப் பின் ஒன்றாக ஒலிக்கும்?",
+      "options": [
+       "38 வினாடிகள்",
+       "72 வினாடிகள்",
+       "2 வினாடிகள்",
+       "144 வினாடிகள்"
+      ],
+      "explanation": "மீ.சி.ம.(8, 12, 18) = <mark class=\"key\">72 வினாடிகள்</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>மீ.பொ.கா. எப்போதும் மீ.சி.ம.-ஐ வகுக்கும்; அடுத்தடுத்த இரு எண்களின் மீ.பொ.கா. எப்போதும் 1.</li><li>பின்னங்களின் மீ.பொ.கா. = தொகுதிகளின் மீ.பொ.கா. ÷ பகுதிகளின் மீ.சி.ம.; பின்னங்களின் மீ.சி.ம. = தொகுதிகளின் மீ.சி.ம. ÷ பகுதிகளின் மீ.பொ.கா.</li></ul></div>"
+     }
     }
    ]
   },
@@ -164,7 +264,17 @@
       "FDQGOH"
      ],
      "answer": 3,
-     "explanation": "Each letter moves +3 (P → S) → CANDLE becomes <mark class=\"key\">FDQGOH</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Common codes: shift +k / −k, opposite letter (27 − n), reverse order, position sum.</li><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li></ul></div>"
+     "explanation": "Each letter moves +3 (P → S) → CANDLE becomes <mark class=\"key\">FDQGOH</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Common codes: shift +k / −k, opposite letter (27 − n), reverse order, position sum.</li><li>Opposite letters add up to 27: A–Z, B–Y, C–X, M–N.</li></ul></div>",
+     "ta": {
+      "text": "ஒரு குறியீட்டில் PLANET என்பது SODQHW என எழுதப்படுகிறது. அதே குறியீட்டில் CANDLE எவ்வாறு எழுதப்படும்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "ஒவ்வோர் எழுத்தும் +3 நகர்கிறது (P → S) → CANDLE என்பது <mark class=\"key\">FDQGOH</mark> ஆகும்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பொதுவான குறியீடுகள்: +k / −k நகர்வு, எதிர் எழுத்து (27 − n), தலைகீழ் வரிசை, இட எண் கூடுதல்.</li><li>எதிர் எழுத்துகளின் கூடுதல் 27: A–Z, B–Y, C–X, M–N.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -177,7 +287,17 @@
       "27"
      ],
      "answer": 1,
-     "explanation": "All the others are perfect cubes; <mark class=\"key\">500</mark> is not.<div class=\"pts\"><b>📚 Also know</b><ul><li>For letter groups, find the gap pattern inside each group.</li><li>Test simple properties first: even/odd, prime, square, cube, multiple of a number.</li></ul></div>"
+     "explanation": "All the others are perfect cubes; <mark class=\"key\">500</mark> is not.<div class=\"pts\"><b>📚 Also know</b><ul><li>For letter groups, find the gap pattern inside each group.</li><li>Test simple properties first: even/odd, prime, square, cube, multiple of a number.</li></ul></div>",
+     "ta": {
+      "text": "பொருந்தாததைக் கண்டறிக: 500, 1000, 8, 343, 27",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "மற்றவை அனைத்தும் முழுக் கனங்கள்; <mark class=\"key\">500</mark> கனம் அல்ல.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>எழுத்துக் குழுக்களுக்கு, ஒவ்வொரு குழுவுக்குள்ளும் இடைவெளி அமைப்பைக் கண்டறிக.</li><li>முதலில் எளிய பண்புகளைச் சோதிக்க: இரட்டை/ஒற்றை, பகா எண், வர்க்கம், கனம், ஓர் எண்ணின் மடங்கு.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -190,7 +310,17 @@
       "120"
      ],
      "answer": 3,
-     "explanation": "Rule: n → n² − 1. So 11 → <mark class=\"key\">120</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li><li>Check differences first; if they grow, check the differences of the differences.</li></ul></div>"
+     "explanation": "Rule: n → n² − 1. So 11 → <mark class=\"key\">120</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li><li>Check differences first; if they grow, check the differences of the differences.</li></ul></div>",
+     "ta": {
+      "text": "8 : 63 :: 11 : ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "விதி: n → n² − 1. எனவே 11 → <mark class=\"key\">120</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>1–20 வரையிலான வர்க்கங்களும் 1–12 வரையிலான கனங்களும் தொடர் வினாக்களில் நேரத்தை மிச்சப்படுத்தும்.</li><li>முதலில் வித்தியாசங்களைப் பாருங்கள்; அவை கூடினால், வித்தியாசங்களின் வித்தியாசங்களைப் பாருங்கள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -203,7 +333,17 @@
       "119"
      ],
      "answer": 2,
-     "explanation": "Pattern: ×1, ×2, ×3, ×4, ×5 → <mark class=\"key\">120</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li></ul></div>"
+     "explanation": "Pattern: ×1, ×2, ×3, ×4, ×5 → <mark class=\"key\">120</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Look for ×, squares (n²), cubes (n³), n² ± 1 or two series mixed alternately.</li><li>Squares 1–20 and cubes 1–12 save a lot of time in series questions.</li></ul></div>",
+     "ta": {
+      "text": "அடுத்த உறுப்பைக் காண்க: 1, 1, 2, 6, 24, ?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "அமைப்பு: ×1, ×2, ×3, ×4, ×5 → <mark class=\"key\">120</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>×, வர்க்கங்கள் (n²), கனங்கள் (n³), n² ± 1, அல்லது மாறி மாறி வரும் இரு தொடர்களைத் தேடுக.</li><li>1–20 வரையிலான வர்க்கங்களும் 1–12 வரையிலான கனங்களும் தொடர் வினாக்களில் நேரத்தை மிச்சப்படுத்தும்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -216,7 +356,17 @@
       "41"
      ],
      "answer": 0,
-     "explanation": "Replace the symbols: 35 ÷ 8 × 8 + 9 → BODMAS → <mark class=\"key\">44</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Replace every symbol first, then apply BODMAS.</li><li>BODMAS: Brackets, Orders, Division, Multiplication, Addition, Subtraction.</li></ul></div>"
+     "explanation": "Replace the symbols: 35 ÷ 8 × 8 + 9 → BODMAS → <mark class=\"key\">44</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Replace every symbol first, then apply BODMAS.</li><li>BODMAS: Brackets, Orders, Division, Multiplication, Addition, Subtraction.</li></ul></div>",
+     "ta": {
+      "text": "'+' என்பது ÷, '−' என்பது ×, '÷' என்பது + எனில், 35 + 8 − 8 ÷ 9-இன் மதிப்பைக் காண்க.",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "குறிகளை மாற்ற: 35 ÷ 8 × 8 + 9 → BODMAS → <mark class=\"key\">44</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>முதலில் எல்லாக் குறிகளையும் மாற்றி, பின் BODMAS-ஐப் பயன்படுத்துக.</li><li>BODMAS: அடைப்புக்குறி, அடுக்கு, வகுத்தல், பெருக்கல், கூட்டல், கழித்தல்.</li></ul></div>"
+     }
     }
    ]
   },
@@ -234,7 +384,17 @@
       "Pegan"
      ],
      "answer": 2,
-     "explanation": "Malayaman Thirumudi <mark class=\"key\">Kaari</mark> was famous for giving horses.<div class=\"pts\"><b>📚 Also know</b><ul><li>Paari gave his chariot to a jasmine creeper · Pegan gave his shawl to a peacock · Athiyaman gave the rare amla (nellikani) to Avvaiyar.</li></ul></div>"
+     "explanation": "Malayaman Thirumudi <mark class=\"key\">Kaari</mark> was famous for giving horses.<div class=\"pts\"><b>📚 Also know</b><ul><li>Paari gave his chariot to a jasmine creeper · Pegan gave his shawl to a peacock · Athiyaman gave the rare amla (nellikani) to Avvaiyar.</li></ul></div>",
+     "ta": {
+      "text": "கடையெழு வள்ளல்களுள் தேவைப்பட்டோருக்குக் குதிரைகளை வழங்கியவர் யார்?",
+      "options": [
+       "அதியமான்",
+       "பாரி",
+       "காரி",
+       "பேகன்"
+      ],
+      "explanation": "மலையமான் திருமுடிக் <mark class=\"key\">காரி</mark> குதிரைகளை வழங்கியதற்குப் புகழ்பெற்றவர்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பாரி முல்லைக் கொடிக்குத் தேர் ஈந்தான் · பேகன் மயிலுக்குப் போர்வை ஈந்தான் · அதியமான் அரிய நெல்லிக்கனியை ஔவையாருக்கு ஈந்தான்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -247,7 +407,17 @@
       "Thanjavur"
      ],
      "answer": 1,
-     "explanation": "The oldest Roman (Republican-era) coins were found at <mark class=\"key\">Karur</mark> (ancient Vanji, Chera capital), in the Amaravathi river bed.<div class=\"pts\"><b>📚 Also know</b><ul><li>Arikamedu (Puducherry) was an Indo-Roman trading port.</li><li>Roman trade brought gold coins for pepper, pearls and muslin.</li></ul></div>"
+     "explanation": "The oldest Roman (Republican-era) coins were found at <mark class=\"key\">Karur</mark> (ancient Vanji, Chera capital), in the Amaravathi river bed.<div class=\"pts\"><b>📚 Also know</b><ul><li>Arikamedu (Puducherry) was an Indo-Roman trading port.</li><li>Roman trade brought gold coins for pepper, pearls and muslin.</li></ul></div>",
+     "ta": {
+      "text": "தமிழ்நாட்டில் மிகப் பழமையான ரோமானியக் குடியரசுக் கால நாணயங்கள் கண்டெடுக்கப்பட்ட இடம்",
+      "options": [
+       "சென்னை",
+       "கரூர்",
+       "மதுரை",
+       "தஞ்சாவூர்"
+      ],
+      "explanation": "மிகப் பழமையான ரோமானிய (குடியரசுக் கால) நாணயங்கள் அமராவதி ஆற்றுப் படுகையில், <mark class=\"key\">கரூரில்</mark> (பண்டைய வஞ்சி, சேரர் தலைநகர்) கண்டெடுக்கப்பட்டன.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அரிக்கமேடு (புதுச்சேரி) ஓர் இந்திய–ரோமானிய வணிகத் துறைமுகம்.</li><li>ரோமானிய வணிகம் மிளகு, முத்து, மெல்லிய துணிக்காகத் தங்க நாணயங்களைக் கொண்டுவந்தது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -260,7 +430,17 @@
       "Aayar"
      ],
      "answer": 1,
-     "explanation": "Marutham (fertile river plains) — <mark class=\"key\">Uzhavar</mark> (farmers); deity Indiran.<div class=\"pts\"><b>📚 Also know</b><ul><li>Kurinji — Kuravar (hills) · Mullai — Idaiyar/Aayar (forests, cattle) · Neithal — Paradavar (coast) · Palai — Maravar/Eyinar (dry land).</li></ul></div>"
+     "explanation": "Marutham (fertile river plains) — <mark class=\"key\">Uzhavar</mark> (farmers); deity Indiran.<div class=\"pts\"><b>📚 Also know</b><ul><li>Kurinji — Kuravar (hills) · Mullai — Idaiyar/Aayar (forests, cattle) · Neithal — Paradavar (coast) · Palai — Maravar/Eyinar (dry land).</li></ul></div>",
+     "ta": {
+      "text": "மருத நில மக்கள்",
+      "options": [
+       "குறவர்",
+       "உழவர்",
+       "இடையர்",
+       "ஆயர்"
+      ],
+      "explanation": "மருதம் (வளமான ஆற்றுச் சமவெளிகள்) — <mark class=\"key\">உழவர்</mark>; தெய்வம் இந்திரன்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>குறிஞ்சி — குறவர் (மலை) · முல்லை — இடையர்/ஆயர் (காடு, கால்நடை) · நெய்தல் — பரதவர் (கடற்கரை) · பாலை — மறவர்/எயினர் (வறண்ட நிலம்).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -273,7 +453,17 @@
       "Sati"
      ],
      "answer": 1,
-     "explanation": "She led the fight to abolish the <mark class=\"key\">Devadasi system</mark> (Madras Devadasis Act, 1947), and also worked for raising the marriage age.<div class=\"pts\"><b>📚 Also know</b><ul><li>She was India's first woman legislator (1926) and founded the Adyar Cancer Institute.</li></ul></div>"
+     "explanation": "She led the fight to abolish the <mark class=\"key\">Devadasi system</mark> (Madras Devadasis Act, 1947), and also worked for raising the marriage age.<div class=\"pts\"><b>📚 Also know</b><ul><li>She was India's first woman legislator (1926) and founded the Adyar Cancer Institute.</li></ul></div>",
+     "ta": {
+      "text": "டாக்டர் முத்துலட்சுமி ரெட்டி எந்தச் சமூகத் தீமைக்கு எதிராகப் போராடினார்?",
+      "options": [
+       "குழந்தைத் திருமணம்",
+       "தேவதாசி முறை",
+       "வரதட்சணை முறை",
+       "உடன்கட்டை"
+      ],
+      "explanation": "அவர் <mark class=\"key\">தேவதாசி முறையை</mark> ஒழிக்கும் போராட்டத்தை முன்னெடுத்தார் (சென்னை தேவதாசிகள் சட்டம், 1947); திருமண வயதை உயர்த்தவும் பாடுபட்டார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவர் இந்தியாவின் முதல் பெண் சட்டமன்ற உறுப்பினர் (1926); அடையாறு புற்றுநோய் நிறுவனத்தை நிறுவினார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -286,7 +476,17 @@
       "15"
      ],
      "answer": 2,
-     "explanation": "Kamaraj was CM from 1954 to 1963 — about <mark class=\"key\">9 years</mark>; he resigned under the Kamaraj Plan to work for the party.<div class=\"pts\"><b>📚 Also know</b><ul><li>He is called 'Kingmaker' and 'Kalvi Thanthai'.</li></ul></div>"
+     "explanation": "Kamaraj was CM from 1954 to 1963 — about <mark class=\"key\">9 years</mark>; he resigned under the Kamaraj Plan to work for the party.<div class=\"pts\"><b>📚 Also know</b><ul><li>He is called 'Kingmaker' and 'Kalvi Thanthai'.</li></ul></div>",
+     "ta": {
+      "text": "காமராசர் தமிழ்நாட்டின் (சென்னை மாநிலத்தின்) முதலமைச்சராக எத்தனை ஆண்டுகள் பணியாற்றினார்?",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "காமராசர் 1954 முதல் 1963 வரை — ஏறக்குறைய <mark class=\"key\">9 ஆண்டுகள்</mark> முதலமைச்சராக இருந்தார்; கட்சிப் பணிக்காகக் 'காமராஜர் திட்டத்தின்' கீழ் பதவி விலகினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவர் 'கிங்மேக்கர்', 'கல்வித் தந்தை' என அழைக்கப்படுகிறார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -299,7 +499,17 @@
       "Parvathi Devi"
      ],
      "answer": 0,
-     "explanation": "<mark class=\"key\">Rukmini Lakshmipathi</mark> was arrested at Vedaranyam (1930); she was also the first woman minister of Madras Presidency (1946).<div class=\"pts\"><b>📚 Also know</b><ul><li>Rajaji led the Vedaranyam salt march from Tiruchi.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Rukmini Lakshmipathi</mark> was arrested at Vedaranyam (1930); she was also the first woman minister of Madras Presidency (1946).<div class=\"pts\"><b>📚 Also know</b><ul><li>Rajaji led the Vedaranyam salt march from Tiruchi.</li></ul></div>",
+     "ta": {
+      "text": "உப்புச் சத்தியாகிரகத்தில் கைது செய்யப்பட்ட முதல் பெண்ணும், தமிழ்நாடு மாகாணக் காங்கிரஸ் குழுவின் தலைவருமானவர் யார்?",
+      "options": [
+       "ருக்மணி லட்சுமிபதி",
+       "சரோஜினி நாயுடு",
+       "அம்புஜம்மாள்",
+       "பார்வதி தேவி"
+      ],
+      "explanation": "<mark class=\"key\">ருக்மணி லட்சுமிபதி</mark> வேதாரண்யத்தில் (1930) கைது செய்யப்பட்டார்; சென்னை மாகாணத்தின் முதல் பெண் அமைச்சரும் (1946) ஆவார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ராஜாஜி திருச்சியிலிருந்து வேதாரண்யம் உப்பு யாத்திரையை நடத்தினார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -312,7 +522,17 @@
       "Republic Party"
      ],
      "answer": 0,
-     "explanation": "After returning in 1932 Periyar proposed the <mark class=\"key\">Self-Respect Socialist Party</mark> (Samadharma Katchi) with Singaravelar's support.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Erode Plan (1932) set its socialist programme.</li><li>Dravidar Kazhagam was formed in 1944.</li></ul></div>"
+     "explanation": "After returning in 1932 Periyar proposed the <mark class=\"key\">Self-Respect Socialist Party</mark> (Samadharma Katchi) with Singaravelar's support.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Erode Plan (1932) set its socialist programme.</li><li>Dravidar Kazhagam was formed in 1944.</li></ul></div>",
+     "ta": {
+      "text": "சோவியத் ஒன்றியப் பயணத்துக்குப் பின் ஈ.வெ.ரா. பெரியார் திட்டமிட்ட சமூகச் சீர்திருத்தப் பிரிவு",
+      "options": [
+       "சுயமரியாதை சமதர்மக் கட்சி",
+       "திராவிடர் கழகம்",
+       "தனித்தமிழ் இயக்கம்",
+       "குடியரசுக் கட்சி"
+      ],
+      "explanation": "1932-இல் திரும்பிய பின் பெரியார் சிங்காரவேலரின் ஆதரவுடன் <mark class=\"key\">சுயமரியாதை சமதர்மக் கட்சியை</mark> முன்மொழிந்தார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>ஈரோடு திட்டம் (1932) அதன் சமதர்மத் திட்டத்தை வகுத்தது.</li><li>திராவிடர் கழகம் 1944-இல் உருவானது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -325,7 +545,17 @@
       "Pathuppattu"
      ],
      "answer": 0,
-     "explanation": "<mark class=\"key\">Tolkappiyam</mark> is the oldest available Tamil grammar (letters, words and the subject matter of poetry).<div class=\"pts\"><b>📚 Also know</b><ul><li>Agathiyam (by Agathiyar) is earlier but is lost.</li><li>Nannool (Pavanandhi Munivar) is a later grammar (13th century).</li></ul></div>"
+     "explanation": "<mark class=\"key\">Tolkappiyam</mark> is the oldest available Tamil grammar (letters, words and the subject matter of poetry).<div class=\"pts\"><b>📚 Also know</b><ul><li>Agathiyam (by Agathiyar) is earlier but is lost.</li><li>Nannool (Pavanandhi Munivar) is a later grammar (13th century).</li></ul></div>",
+     "ta": {
+      "text": "கிறிஸ்து பிறப்புக்கு முற்பட்ட காலத்தைச் சேர்ந்ததாகக் கருதப்படும், இலக்கணம் மற்றும் செய்யுள் பற்றிய மிகப் பழமையான நூல்",
+      "options": [
+       "தொல்காப்பியம்",
+       "மதுரைக்காஞ்சி",
+       "பட்டினப்பாலை",
+       "பத்துப்பாட்டு"
+      ],
+      "explanation": "<mark class=\"key\">தொல்காப்பியம்</mark> கிடைக்கப்பெற்றுள்ள மிகப் பழமையான தமிழ் இலக்கண நூல் (எழுத்து, சொல், செய்யுளின் பொருள்).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அகத்தியம் (அகத்தியர்) இதற்கு முந்தையது; ஆனால் அது கிடைக்கவில்லை.</li><li>நன்னூல் (பவணந்தி முனிவர்) பிற்கால இலக்கணம் (13-ஆம் நூற்றாண்டு).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -338,7 +568,17 @@
       "Periyapuranam"
      ],
      "answer": 2,
-     "explanation": "<mark class=\"key\">Kalingathuparani</mark> (Jayamkondar) describes Kulothunga I's Kalinga war and Chola life.<div class=\"pts\"><b>📚 Also know</b><ul><li>Parani — a war poem praising a hero who killed 1000 elephants.</li><li>Periyapuranam (Sekkizhar, Kulothunga II) — lives of the 63 Nayanmars.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Kalingathuparani</mark> (Jayamkondar) describes Kulothunga I's Kalinga war and Chola life.<div class=\"pts\"><b>📚 Also know</b><ul><li>Parani — a war poem praising a hero who killed 1000 elephants.</li><li>Periyapuranam (Sekkizhar, Kulothunga II) — lives of the 63 Nayanmars.</li></ul></div>",
+     "ta": {
+      "text": "சோழ வம்சத்தின் சமூக, அரசியல் நிலைகளை விவரிக்கும் இலக்கியப் படைப்பு எது?",
+      "options": [
+       "திருக்குறள்",
+       "நாலடியார்",
+       "கலிங்கத்துப்பரணி",
+       "பெரியபுராணம்"
+      ],
+      "explanation": "<mark class=\"key\">கலிங்கத்துப்பரணி</mark> (ஜெயங்கொண்டார்) முதலாம் குலோத்துங்கனின் கலிங்கப் போரையும் சோழர் வாழ்வையும் விவரிக்கிறது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>பரணி — ஆயிரம் யானைகளைக் கொன்ற வீரனைப் போற்றும் போர் இலக்கியம்.</li><li>பெரியபுராணம் (சேக்கிழார், இரண்டாம் குலோத்துங்கன் காலம்) — 63 நாயன்மார்களின் வரலாறு.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -351,7 +591,17 @@
       "(a)2 (b)1 (c)4 (d)3"
      ],
      "answer": 2,
-     "explanation": "Vallalar — 'doctor of hunger' (Sathya Dharma Salai) · Seethalai Sathanar · Kurumuni = Agathiyar · Silambuchelvar = Ma.Po.Si (M.P. Sivagnanam).<br>Answer: <mark class=\"key\">(a)3 (b)4 (c)1 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Ma.Po.Si fought for Thiruthani to stay in Tamil Nadu.</li></ul></div>"
+     "explanation": "Vallalar — 'doctor of hunger' (Sathya Dharma Salai) · Seethalai Sathanar · Kurumuni = Agathiyar · Silambuchelvar = Ma.Po.Si (M.P. Sivagnanam).<br>Answer: <mark class=\"key\">(a)3 (b)4 (c)1 (d)2</mark><div class=\"pts\"><b>📚 Also know</b><ul><li>Ma.Po.Si fought for Thiruthani to stay in Tamil Nadu.</li></ul></div>",
+     "ta": {
+      "text": "பொருத்துக:<br>(a) பசிப்பிணி மருத்துவர் (b) நன்னூல் புலவர் (c) குறுமுனி (d) சிலம்புச் செல்வர்<br>1. அகத்தியர் 2. ம.பொ. சிவஞானம் 3. வள்ளலார் 4. சீத்தலைச் சாத்தனார்",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "வள்ளலார் — 'பசிப்பிணி மருத்துவர்' (சத்திய தருமச்சாலை) · சீத்தலைச் சாத்தனார் · குறுமுனி = அகத்தியர் · சிலம்புச் செல்வர் = ம.பொ.சி. (ம.பொ. சிவஞானம்).<br>விடை: <mark class=\"key\">(a)3 (b)4 (c)1 (d)2</mark><div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>திருத்தணி தமிழ்நாட்டில் இருக்க ம.பொ.சி. போராடினார்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -364,7 +614,17 @@
       "S. Satyamurthi"
      ],
      "answer": 0,
-     "explanation": "Dr. <mark class=\"key\">T.M. Nair</mark>, with Sir P. Theagaraya Chetty and Dr. C. Natesa Mudaliar, founded the South Indian Liberal Federation (Justice Party) in 1916.<div class=\"pts\"><b>📚 Also know</b><ul><li>First Justice Party ministry: A. Subbarayalu Reddiar (1920).</li></ul></div>"
+     "explanation": "Dr. <mark class=\"key\">T.M. Nair</mark>, with Sir P. Theagaraya Chetty and Dr. C. Natesa Mudaliar, founded the South Indian Liberal Federation (Justice Party) in 1916.<div class=\"pts\"><b>📚 Also know</b><ul><li>First Justice Party ministry: A. Subbarayalu Reddiar (1920).</li></ul></div>",
+     "ta": {
+      "text": "நீதிக்கட்சியை நிறுவியவர்",
+      "options": [
+       "டி.எம். நாயர்",
+       "பி. சுப்பராயன்",
+       "பி.எஸ். குமாரசாமி ராஜா",
+       "எஸ். சத்தியமூர்த்தி"
+      ],
+      "explanation": "டாக்டர் <mark class=\"key\">டி.எம். நாயர்</mark>, சர் பிட்டி தியாகராய செட்டி, டாக்டர் சி. நடேச முதலியார் ஆகியோருடன் சேர்ந்து 1916-இல் தென்னிந்திய நலவுரிமைச் சங்கத்தை (நீதிக்கட்சி) நிறுவினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>நீதிக்கட்சியின் முதல் அமைச்சரவை: ஏ. சுப்பராயலு ரெட்டியார் (1920).</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -377,7 +637,17 @@
       "It was led by the Muslim League"
      ],
      "answer": 0,
-     "explanation": "The Justice Party felt Home Rule would mean rule by the <mark class=\"key\">Brahmin</mark> elite who dominated the Congress then.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Home Rule League (1916) was started by Annie Besant (Madras) and Tilak (Poona).</li></ul></div>"
+     "explanation": "The Justice Party felt Home Rule would mean rule by the <mark class=\"key\">Brahmin</mark> elite who dominated the Congress then.<div class=\"pts\"><b>📚 Also know</b><ul><li>The Home Rule League (1916) was started by Annie Besant (Madras) and Tilak (Poona).</li></ul></div>",
+     "ta": {
+      "text": "நீதிக்கட்சி தன்னாட்சி இயக்கத்தை எதிர்த்ததற்குக் காரணம்",
+      "options": [
+       "அது பிராமணர்களால் தலைமை தாங்கப்பட்டது",
+       "அது பிரிட்டிஷ் ஆதரவு இயக்கம்",
+       "அது முழு விடுதலையைக் கோரியது",
+       "அது முஸ்லிம் லீகால் தலைமை தாங்கப்பட்டது"
+      ],
+      "explanation": "தன்னாட்சி என்பது அப்போது காங்கிரஸில் ஆதிக்கம் செலுத்திய <mark class=\"key\">பிராமண</mark> மேட்டுக்குடியினரின் ஆட்சியாகும் என நீதிக்கட்சி கருதியது.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>தன்னாட்சி இயக்கம் (1916) அன்னி பெசன்ட் (சென்னை), திலகர் (பூனா) ஆகியோரால் தொடங்கப்பட்டது.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -390,7 +660,17 @@
       "1971"
      ],
      "answer": 0,
-     "explanation": "The DMK won the 1967 election and Anna became CM on 6 March <mark class=\"key\">1967</mark> (he died on 3 February 1969).<div class=\"pts\"><b>📚 Also know</b><ul><li>He was the first non-Congress CM of Madras State.</li></ul></div>"
+     "explanation": "The DMK won the 1967 election and Anna became CM on 6 March <mark class=\"key\">1967</mark> (he died on 3 February 1969).<div class=\"pts\"><b>📚 Also know</b><ul><li>He was the first non-Congress CM of Madras State.</li></ul></div>",
+     "ta": {
+      "text": "சி.என். அண்ணாதுரை முதலமைச்சரான ஆண்டு",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "explanation": "1967 தேர்தலில் தி.மு.க. வென்று, 6 மார்ச் <mark class=\"key\">1967</mark> அன்று அண்ணா முதலமைச்சரானார் (3 பிப்ரவரி 1969 அன்று மறைந்தார்).<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>அவர் சென்னை மாநிலத்தின் முதல் காங்கிரஸ் அல்லாத முதலமைச்சர்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -403,7 +683,17 @@
       "Thomas R. Trautmann"
      ],
      "answer": 0,
-     "explanation": "<mark class=\"key\">Gananath Obeyesekere</mark> wrote 'The Cult of the Goddess Pattini' (1984).<div class=\"pts\"><b>📚 Also know</b><ul><li>Gajabahu of Sri Lanka attended the consecration of the Kannagi temple by Cheran Senguttuvan.</li><li>Silappathikaram — Ilango Adigal.</li></ul></div>"
+     "explanation": "<mark class=\"key\">Gananath Obeyesekere</mark> wrote 'The Cult of the Goddess Pattini' (1984).<div class=\"pts\"><b>📚 Also know</b><ul><li>Gajabahu of Sri Lanka attended the consecration of the Kannagi temple by Cheran Senguttuvan.</li><li>Silappathikaram — Ilango Adigal.</li></ul></div>",
+     "ta": {
+      "text": "சிலப்பதிகாரத்தின் கண்ணகியை இலங்கையின் பத்தினி வழிபாட்டுடன் சேர்த்து ஆய்வு செய்த மானுடவியலாளர் யார்?",
+      "options": [
+       "கணநாத் ஒபேசேகரே",
+       "கிளாட் லெவி-ஸ்ட்ராஸ்",
+       "நிக்கோலஸ் பி. டர்க்ஸ்",
+       "தாமஸ் ஆர். டிரவுட்மன்"
+      ],
+      "explanation": "<mark class=\"key\">கணநாத் ஒபேசேகரே</mark> 'The Cult of the Goddess Pattini' (1984) என்ற நூலை எழுதினார்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சேரன் செங்குட்டுவன் நிறுவிய கண்ணகி கோயில் குடமுழுக்கில் இலங்கையின் கஜபாகு கலந்துகொண்டான்.</li><li>சிலப்பதிகாரம் — இளங்கோவடிகள்.</li></ul></div>"
+     }
     },
     {
      "type": "mcq",
@@ -416,7 +706,17 @@
       "Salem Plan"
      ],
      "answer": 1,
-     "explanation": "Periyar and Singaravelar drew up the <mark class=\"key\">Erode Plan</mark> (1932) with socialist goals after Periyar's visit to the USSR.<div class=\"pts\"><b>📚 Also know</b><ul><li>Singaravelar — first to celebrate May Day in India (Madras, 1923).</li><li>First Self-Respect conference: Chengalpattu (1929).</li></ul></div>"
+     "explanation": "Periyar and Singaravelar drew up the <mark class=\"key\">Erode Plan</mark> (1932) with socialist goals after Periyar's visit to the USSR.<div class=\"pts\"><b>📚 Also know</b><ul><li>Singaravelar — first to celebrate May Day in India (Madras, 1923).</li><li>First Self-Respect conference: Chengalpattu (1929).</li></ul></div>",
+     "ta": {
+      "text": "சுயமரியாதைக்காரர்களும் பொதுவுடைமைவாதிகளும் இணைந்து வகுத்த திட்டம் எவ்வாறு அழைக்கப்பட்டது?",
+      "options": [
+       "செங்கல்பட்டுத் திட்டம்",
+       "ஈரோடு திட்டம்",
+       "விருதுநகர்த் திட்டம்",
+       "சேலம் திட்டம்"
+      ],
+      "explanation": "பெரியாரின் சோவியத் பயணத்துக்குப் பின் பெரியாரும் சிங்காரவேலரும் சமதர்ம நோக்கங்களுடன் <mark class=\"key\">ஈரோடு திட்டத்தை</mark> (1932) வகுத்தனர்.<div class=\"pts\"><b>📚 இதையும் அறிக</b><ul><li>சிங்காரவேலர் — இந்தியாவில் முதன்முதலில் மே தினம் கொண்டாடியவர் (சென்னை, 1923).</li><li>முதல் சுயமரியாதை மாநாடு: செங்கல்பட்டு (1929).</li></ul></div>"
+     }
     }
    ]
   }
